@@ -14,6 +14,37 @@
     document.querySelectorAll(".quick-links > a").forEach(link => link.hidden = q.length > 0 && !normalize(link.innerText).includes(q));
   });
 
+
+
+  // Menú principal: solo un grupo abierto; cerrar al elegir, tocar fuera o pulsar Escape.
+  const nav = document.querySelector(".main-nav");
+  if (nav) {
+    const groups = [...nav.querySelectorAll("details.nav-group")];
+    const closeGroups = (except = null) => groups.forEach(group => {
+      if (group !== except) group.open = false;
+    });
+    groups.forEach(group => {
+      const summary = group.querySelector("summary");
+      summary.addEventListener("click", () => {
+        // El navegador alterna el grupo después del evento click.
+        closeGroups(group);
+      });
+      group.querySelectorAll(".nav-menu a").forEach(link => {
+        link.addEventListener("click", () => closeGroups());
+      });
+    });
+    document.addEventListener("click", event => {
+      if (!nav.contains(event.target)) closeGroups();
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && groups.some(group => group.open)) {
+        const opened = groups.find(group => group.open);
+        closeGroups();
+        opened?.querySelector("summary")?.focus();
+      }
+    });
+  }
+
   const panel = document.getElementById("accessibility-panel");
   const toggle = document.getElementById("accessibility-toggle");
   if (!panel || !toggle) return;
