@@ -220,7 +220,7 @@
     "Consultar acceso":"Check access",
     "Visitar fuente oficial":"Visit official source",
     "Animación, ciencia y recursos educativos para compartir entre generaciones.":"Animation, science and educational resources to share across generations.",
-    "Historias de inclusión y diversidad":"Stories of inclusion and diversity",
+    "Historias de inclusión y diversidad":"Stories of inclusion and diversity",,
 
     "Acción":"Action",
     "Fantasía":"Fantasy",
