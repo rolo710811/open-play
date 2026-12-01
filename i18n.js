@@ -193,7 +193,7 @@
     "Misterio · Drama":"Mystery · Drama",
     "Película · Ciencia ficción":"Film · Science fiction",
     "Película · Fantasía":"Film · Fantasy",
-    " de 50 títulos":" of 50 titles"
+    " de 50 títulos":" of 50 titles",
 
     "Encuentra dónde verlo":"Find where to watch",
     "Busca un título y consulta opciones de disponibilidad en Canadá. Los resultados dependen del país y pueden cambiar.":"Search for a title and check availability in Canada. Results vary by country and may change.",
@@ -220,7 +220,7 @@
     "Consultar acceso":"Check access",
     "Visitar fuente oficial":"Visit official source",
     "Animación, ciencia y recursos educativos para compartir entre generaciones.":"Animation, science and educational resources to share across generations.",
-    "Historias de inclusión y diversidad":"Stories of inclusion and diversity"
+    "Historias de inclusión y diversidad":"Stories of inclusion and diversity",
 
     "Acción":"Action",
     "Fantasía":"Fantasy",
