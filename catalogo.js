@@ -40,7 +40,7 @@
     count.textContent = filtered.length + " títulos en el directorio";
     results.innerHTML = filtered.length ? filtered.map(item => {
       const searchUrl = "https://www.justwatch.com/ca/search?q=" + encodeURIComponent(item.name);
-      return '<article class="catalog-item"><span class="catalog-kicker">'+item.type+' · '+item.country+'</span><h3>'+item.name+'</h3><p>'+item.year+' · '+item.genre+'</p><a href="'+searchUrl+'" target="_blank" rel="noopener noreferrer">Consultar dónde verlo ↗</a></article>';
+      return '<article class="catalog-item" data-search="'+item.name+' '+item.type+' '+item.genre+' '+item.country+'"><span class="catalog-kicker">'+item.type+' · '+item.country+'</span><h3>'+item.name+'</h3><p>'+item.year+' · '+item.genre+'</p><a href="'+searchUrl+'" target="_blank" rel="noopener noreferrer">Consultar dónde verlo ↗</a></article>';
     }).join("") : '<p class="catalog-empty">No encontramos títulos con esa búsqueda. Prueba con otro nombre o categoría.</p>';
   }
   query.addEventListener("input",render);
@@ -64,7 +64,7 @@
     animeCount.textContent = filtered.length + " de 50 títulos";
     animeResults.innerHTML = filtered.length ? filtered.map(item => {
       const url = "https://www.justwatch.com/ca/search?q=" + encodeURIComponent(item.name);
-      return '<article class="catalog-item"><span class="catalog-kicker">ANIME · '+String(animeTitles.indexOf(item)+1).padStart(2,"0")+'</span><h3>'+item.name+'</h3><p>'+item.genre+'</p><a href="'+url+'" target="_blank" rel="noopener noreferrer">Consultar dónde verlo ↗</a></article>';
+      return '<article class="catalog-item" data-search="'+item.name+' '+item.genre+' anime"><span class="catalog-kicker">ANIME · '+String(animeTitles.indexOf(item)+1).padStart(2,"0")+'</span><h3>'+item.name+'</h3><p>'+item.genre+'</p><a href="'+url+'" target="_blank" rel="noopener noreferrer">Consultar dónde verlo ↗</a></article>';
     }).join("") : '<p class="catalog-empty">No encontramos ese anime. Prueba con otro título o género.</p>';
   }
   animeQuery.addEventListener("input",renderAnime);
