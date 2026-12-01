@@ -74,3 +74,51 @@
   document.getElementById("reset-accessibility").addEventListener("click",() => { settings = {...defaults}; apply(settings); try { localStorage.removeItem("openPlayAccessibility"); } catch {} controls.font.focus(); });
   document.addEventListener("keydown",event => { if(event.key === "Escape" && !panel.hidden){ panel.hidden = true; toggle.setAttribute("aria-expanded","false"); toggle.focus(); } });
 })();
+
+/* Instalación PWA de OPEN PLAY */
+(() => {
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./service-worker.js").catch(error => {
+        console.error("OPEN PLAY: no se pudo registrar el modo de aplicación.", error);
+      });
+    });
+  }
+
+  const installButton = document.getElementById("install-app");
+  if (!installButton) return;
+
+  let installPrompt = null;
+  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+  const isStandalone = window.matchMedia("(display-mode: standalone)").matches ||
+    window.navigator.standalone === true;
+
+  if (isStandalone) {
+    installButton.hidden = true;
+    return;
+  }
+
+  window.addEventListener("beforeinstallprompt", event => {
+    event.preventDefault();
+    installPrompt = event;
+    installButton.hidden = false;
+  });
+
+  installButton.addEventListener("click", async () => {
+    if (installPrompt) {
+      installPrompt.prompt();
+      await installPrompt.userChoice;
+      installPrompt = null;
+      installButton.hidden = true;
+      return;
+    }
+
+    if (isIOS) {
+      alert("Para instalar OPEN PLAY en tu iPhone o iPad: pulsa Compartir en Safari y selecciona «Añadir a pantalla de inicio».");
+    } else {
+      alert("Para instalar OPEN PLAY, abre el menú de tu navegador (Chrome o Edge) y selecciona «Instalar OPEN PLAY» o «Agregar a pantalla principal».");
+    }
+  });
+})();
