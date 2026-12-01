@@ -46,4 +46,29 @@
   query.addEventListener("input",render);
   type.addEventListener("change",render);
   render();
+
+  const animeTitles = [{"name":"Naruto","genre":"Acción · Aventura"},{"name":"One Piece","genre":"Aventura · Fantasía"},{"name":"Dragon Ball Z","genre":"Acción · Artes marciales"},{"name":"Dragon Ball","genre":"Acción · Aventura"},{"name":"Attack on Titan","genre":"Acción · Drama"},{"name":"Death Note","genre":"Suspenso · Misterio"},{"name":"Demon Slayer: Kimetsu no Yaiba","genre":"Acción · Fantasía"},{"name":"Jujutsu Kaisen","genre":"Acción · Sobrenatural"},{"name":"My Hero Academia","genre":"Superhéroes · Acción"},{"name":"Fullmetal Alchemist: Brotherhood","genre":"Fantasía · Aventura"},{"name":"Hunter x Hunter","genre":"Aventura · Acción"},{"name":"Bleach","genre":"Acción · Sobrenatural"},{"name":"Pokémon","genre":"Aventura · Familiar"},{"name":"Sailor Moon","genre":"Fantasía · Romance"},{"name":"One Punch Man","genre":"Acción · Comedia"},{"name":"Tokyo Ghoul","genre":"Terror · Fantasía"},{"name":"Spy x Family","genre":"Comedia · Espionaje"},{"name":"Chainsaw Man","genre":"Acción · Terror"},{"name":"Haikyu!!","genre":"Deportes · Drama"},{"name":"Your Name","genre":"Película · Romance"},{"name":"Cowboy Bebop","genre":"Ciencia ficción · Acción"},{"name":"Neon Genesis Evangelion","genre":"Ciencia ficción · Drama"},{"name":"JoJo's Bizarre Adventure","genre":"Aventura · Acción"},{"name":"Code Geass","genre":"Ciencia ficción · Drama"},{"name":"Steins;Gate","genre":"Ciencia ficción · Suspenso"},{"name":"Vinland Saga","genre":"Histórico · Acción"},{"name":"Black Clover","genre":"Fantasía · Acción"},{"name":"Fairy Tail","genre":"Fantasía · Aventura"},{"name":"The Seven Deadly Sins","genre":"Fantasía · Aventura"},{"name":"Sword Art Online","genre":"Fantasía · Ciencia ficción"},{"name":"Mob Psycho 100","genre":"Acción · Comedia"},{"name":"Dr. Stone","genre":"Ciencia · Aventura"},{"name":"Tokyo Revengers","genre":"Drama · Acción"},{"name":"Blue Lock","genre":"Deportes · Drama"},{"name":"Berserk","genre":"Fantasía oscura"},{"name":"Monster","genre":"Suspenso · Crimen"},{"name":"Frieren: Beyond Journey's End","genre":"Fantasía · Aventura"},{"name":"The Apothecary Diaries","genre":"Misterio · Drama"},{"name":"Rurouni Kenshin","genre":"Histórico · Acción"},{"name":"Inuyasha","genre":"Fantasía · Romance"},{"name":"Yu-Gi-Oh!","genre":"Aventura · Fantasía"},{"name":"Digimon Adventure","genre":"Aventura · Familiar"},{"name":"Crayon Shin-chan","genre":"Comedia · Familiar"},{"name":"Detective Conan","genre":"Misterio · Crimen"},{"name":"Akira","genre":"Película · Ciencia ficción"},{"name":"Spirited Away","genre":"Película · Fantasía"},{"name":"Princess Mononoke","genre":"Película · Fantasía"},{"name":"Howl's Moving Castle","genre":"Película · Fantasía"},{"name":"A Silent Voice","genre":"Película · Drama"},{"name":"Dragon Ball Super","genre":"Acción · Aventura"}];
+  const animeSection = document.createElement("section");
+  animeSection.className = "section dark-section anime-top-section";
+  animeSection.id = "anime-top-50";
+  animeSection.innerHTML = '<div class="section-head"><div><p class="eyebrow red">SELECCIÓN OPEN PLAY</p><h2>Anime Top 50</h2><p class="section-sub">50 títulos populares para explorar. Busca cada serie o película y consulta dónde está disponible legalmente en Canadá.</p></div></div><div class="catalog-controls"><input id="anime-query" type="search" placeholder="Buscar anime por nombre o género..." aria-label="Buscar anime"><select id="anime-genre" aria-label="Filtrar anime por género"><option value="">Todos los géneros</option><option value="Acción">Acción</option><option value="Aventura">Aventura</option><option value="Fantasía">Fantasía</option><option value="Drama">Drama</option><option value="Ciencia ficción">Ciencia ficción</option><option value="Película">Películas</option><option value="Comedia">Comedia</option></select></div><p class="catalog-count" id="anime-count" aria-live="polite"></p><div class="catalog-results" id="anime-results"></div><p class="disclaimer">La lista es una selección editorial, no un ranking oficial. La disponibilidad cambia y algunos títulos requieren suscripción. El enlace consulta JustWatch Canadá; no garantiza que el anime sea gratuito.</p>';
+  document.querySelector("footer").before(animeSection);
+  const animeQuery = animeSection.querySelector("#anime-query");
+  const animeGenre = animeSection.querySelector("#anime-genre");
+  const animeResults = animeSection.querySelector("#anime-results");
+  const animeCount = animeSection.querySelector("#anime-count");
+  function renderAnime(){
+    const q = animeQuery.value.trim().toLocaleLowerCase("es");
+    const genre = animeGenre.value.toLocaleLowerCase("es");
+    const filtered = animeTitles.filter(item => (!genre || item.genre.toLocaleLowerCase("es").includes(genre)) && (!q || (item.name+" "+item.genre).toLocaleLowerCase("es").includes(q)));
+    animeCount.textContent = filtered.length + " de 50 títulos";
+    animeResults.innerHTML = filtered.length ? filtered.map(item => {
+      const url = "https://www.justwatch.com/ca/search?q=" + encodeURIComponent(item.name);
+      return '<article class="catalog-item"><span class="catalog-kicker">ANIME · '+String(animeTitles.indexOf(item)+1).padStart(2,"0")+'</span><h3>'+item.name+'</h3><p>'+item.genre+'</p><a href="'+url+'" target="_blank" rel="noopener noreferrer">Consultar dónde verlo ↗</a></article>';
+    }).join("") : '<p class="catalog-empty">No encontramos ese anime. Prueba con otro título o género.</p>';
+  }
+  animeQuery.addEventListener("input",renderAnime);
+  animeGenre.addEventListener("change",renderAnime);
+  renderAnime();
+
 })();
