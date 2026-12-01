@@ -279,3 +279,29 @@ html.high-contrast .photographer-link{color:#ffdf00!important;text-decoration:un
 html.light-mode .language-switch{border-color:#aaa;color:#444}
 html.light-mode .language-option{color:#444}
 html.light-mode .language-option.is-active{color:#111}
+
+
+/* Botón de instalación de la aplicación */
+.install-app-button{
+  flex:0 0 auto;
+  border:1px solid #ed1c24;
+  border-radius:22px;
+  background:#ed1c24;
+  color:#fff;
+  padding:8px 13px;
+  font:600 12px "DM Sans",sans-serif;
+  cursor:pointer;
+  white-space:nowrap;
+}
+.install-app-button:hover{background:#c9151c;border-color:#c9151c}
+.install-app-button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.install-app-button[hidden]{display:none}
+@media(max-width:900px){
+  .topbar{gap:12px}
+  .install-app-button{padding:7px 10px;font-size:11px}
+}
+@media(max-width:640px){
+  .topbar{flex-wrap:wrap;height:auto;min-height:76px;padding:12px 4%;gap:10px}
+  .install-app-button{margin-left:auto}
+  .language-switch{flex:0 0 auto}
+}
