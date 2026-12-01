@@ -117,3 +117,11 @@ html.high-contrast .discover-link,html.high-contrast .discover-filter[aria-press
   .nav-menu a:last-child{border-bottom:0}
 }
 @media(prefers-reduced-motion:reduce){.nav-group>summary:after,.nav-group[open]>.nav-menu{animation:none!important;transition:none!important}}
+
+
+/* Fotógrafos: nombres individuales con enlaces accesibles */
+.photographer-link{display:inline;color:#f08a8e;text-decoration:underline;text-decoration-color:#ed1c2466;text-underline-offset:3px;font-weight:600}
+.photographer-link:hover,.photographer-link:focus-visible{color:#fff;text-decoration-color:#ed1c24}
+.name-separator{color:#888;padding:0 2px}
+html.light-mode .photographer-link{color:#a3131b}
+html.high-contrast .photographer-link{color:#ffdf00!important;text-decoration:underline}
