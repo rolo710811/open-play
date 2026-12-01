@@ -110,6 +110,226 @@
       ],
       "cost": "Gratuito",
       "accessibility": "Consultar idiomas y herramientas de accesibilidad del curso"
+    },
+    {
+      "id": "arte-prado",
+      "category": "Arte · España",
+      "title": "Colección del Museo del Prado",
+      "description": "Pintura europea y española, obras maestras, artistas y recorridos por la colección.",
+      "provider": "Museo Nacional del Prado · España",
+      "url": "https://www.museodelprado.es/coleccion",
+      "language": [
+        "es",
+        "en"
+      ],
+      "cost": "Consulta digital gratuita; condiciones de reproducción según obra",
+      "accessibility": "Consultar textos alternativos, audio y opciones disponibles en cada ficha"
+    },
+    {
+      "id": "arte-bellasartes",
+      "category": "Arte · Argentina",
+      "title": "Colección digital de Bellas Artes",
+      "description": "Más de dos mil obras con imágenes, textos, audios y recorridos sugeridos.",
+      "provider": "Museo Nacional de Bellas Artes · Argentina",
+      "url": "https://www.bellasartes.gob.ar/en/collection/search/",
+      "language": [
+        "es",
+        "en"
+      ],
+      "cost": "Exploración digital gratuita",
+      "accessibility": "Incluye textos y grabaciones de audio en parte de la colección"
+    },
+    {
+      "id": "arte-soumaya",
+      "category": "Arte · México",
+      "title": "Museo Soumaya",
+      "description": "Pintura, escultura, artes decorativas y colecciones de distintas épocas.",
+      "provider": "Museo Soumaya · México",
+      "url": "https://www.museosoumaya.org/",
+      "language": [
+        "es"
+      ],
+      "cost": "Consulta del sitio y colecciones gratuita; verifica condiciones de visita",
+      "accessibility": "Consultar recursos de accesibilidad y descripción de cada exposición"
+    },
+    {
+      "id": "arte-mambo",
+      "category": "Arte · Colombia",
+      "title": "Museo de Arte Moderno de Bogotá",
+      "description": "Arte moderno y contemporáneo colombiano e internacional, exposiciones y actividades.",
+      "provider": "MAMBO · Colombia",
+      "url": "https://www.mambogota.com/",
+      "language": [
+        "es"
+      ],
+      "cost": "Información y contenidos digitales de consulta; exposiciones presenciales pueden tener costo",
+      "accessibility": "Consultar formatos accesibles anunciados por el museo"
+    },
+    {
+      "id": "arte-national-gallery",
+      "category": "Art · Canada",
+      "title": "Collection and exhibitions",
+      "description": "Explore Canadian and international art, artists, exhibitions and collection highlights.",
+      "provider": "National Gallery of Canada · Canada",
+      "url": "https://www.gallery.ca/collection",
+      "language": [
+        "en",
+        "fr"
+      ],
+      "cost": "Online collection browsing is free; onsite admission may cost",
+      "accessibility": "Check individual collection records and visitor accessibility information"
+    },
+    {
+      "id": "arte-met",
+      "category": "Art · United States",
+      "title": "The Met Collection",
+      "description": "Explore art from around the world and across 5,000 years of history.",
+      "provider": "The Metropolitan Museum of Art · United States",
+      "url": "https://www.metmuseum.org/art/collection",
+      "language": [
+        "en",
+        "es"
+      ],
+      "cost": "Free online collection access; selected images are open access under CC0",
+      "accessibility": "Check image descriptions, audio and accessibility features on each page"
+    },
+    {
+      "id": "arte-louvre",
+      "category": "Art · France",
+      "title": "Louvre Collections",
+      "description": "Search artworks, objects and archival records from the collections of the Louvre.",
+      "provider": "Musée du Louvre · France",
+      "url": "https://collections.louvre.fr/en/",
+      "language": [
+        "en",
+        "fr"
+      ],
+      "cost": "Free online collection search; image reuse rights vary by work",
+      "accessibility": "Check language and accessibility options on individual records"
+    },
+    {
+      "id": "doc-rtvc",
+      "category": "Documentales · Colombia",
+      "title": "Documentales colombianos",
+      "description": "Historias del país, naturaleza, memoria, ciencia y personajes de Colombia.",
+      "provider": "RTVCPlay · Colombia",
+      "url": "https://rtvcplay.co/peliculas-documentales",
+      "language": [
+        "es"
+      ],
+      "cost": "Catálogo anunciado como gratuito; disponibilidad puede variar",
+      "accessibility": "Consultar subtítulos, audio y clasificación de cada título"
+    },
+    {
+      "id": "doc-rtve",
+      "category": "Documentales · España",
+      "title": "Documentales de RTVE",
+      "description": "Series documentales de historia, cultura, sociedad, ciencia y actualidad.",
+      "provider": "RTVE Play · España",
+      "url": "https://www.rtve.es/play/documentales/",
+      "language": [
+        "es"
+      ],
+      "cost": "Selección gratuita; pueden existir restricciones geográficas",
+      "accessibility": "Consultar subtítulos y opciones de audio por programa"
+    },
+    {
+      "id": "doc-dw",
+      "category": "Documentales · Alemania",
+      "title": "DW Documental",
+      "description": "Documentales en español sobre sociedad, historia, ciencia, medioambiente y mundo.",
+      "provider": "DW · Alemania",
+      "url": "https://www.dw.com/es/",
+      "language": [
+        "es",
+        "en",
+        "de"
+      ],
+      "cost": "Muchos contenidos digitales gratuitos; disponibilidad variable",
+      "accessibility": "Buscar subtítulos y transcripciones en cada publicación"
+    },
+    {
+      "id": "doc-frontline",
+      "category": "Documentaries · United States",
+      "title": "FRONTLINE",
+      "description": "Investigative documentaries and in-depth reporting on major issues and events.",
+      "provider": "PBS FRONTLINE · United States",
+      "url": "https://www.pbs.org/wgbh/frontline/",
+      "language": [
+        "en"
+      ],
+      "cost": "Many films are available free online; availability may vary",
+      "accessibility": "Check captions, transcripts and audio description for each film"
+    },
+    {
+      "id": "doc-nfb",
+      "category": "Documentales · Canadá",
+      "title": "Documentary films",
+      "description": "Documentales canadienses e internacionales sobre cultura, pueblos indígenas, historia y sociedad.",
+      "provider": "National Film Board of Canada · Canada",
+      "url": "https://www.nfb.ca/subjects/documentary/",
+      "language": [
+        "en",
+        "fr"
+      ],
+      "cost": "Selección gratuita; algunos contenidos y regiones pueden variar",
+      "accessibility": "Consultar subtítulos, transcripciones y audiodescripción según el título"
+    },
+    {
+      "id": "doc-aljazeera",
+      "category": "Documentaries · Qatar / International",
+      "title": "Witness documentaries",
+      "description": "Historias humanas y reportajes documentales desde distintas regiones del mundo.",
+      "provider": "Al Jazeera English · International",
+      "url": "https://www.aljazeera.com/program/witness/",
+      "language": [
+        "en"
+      ],
+      "cost": "Episodios seleccionados disponibles gratuitamente",
+      "accessibility": "Consultar subtítulos y transcripciones por episodio"
+    },
+    {
+      "id": "doc-tv5",
+      "category": "Documentales · Francofonía",
+      "title": "Documentaires",
+      "description": "Documentales de historia, sociedad, cultura y medioambiente de distintos países francófonos.",
+      "provider": "TV5MONDEplus · Francofonía",
+      "url": "https://www.tv5mondeplus.com/es/documentaires",
+      "language": [
+        "fr",
+        "es"
+      ],
+      "cost": "Acceso gratuito sin registro según el servicio; catálogo regional",
+      "accessibility": "Consultar subtítulos y opciones de idioma en cada programa"
+    },
+    {
+      "id": "doc-arte",
+      "category": "Documentales · Europa",
+      "title": "ARTE Documentales",
+      "description": "Documentales europeos e internacionales sobre arte, cultura, ciencia, historia y sociedad.",
+      "provider": "ARTE · Europa",
+      "url": "https://www.arte.tv/es/",
+      "language": [
+        "es",
+        "en",
+        "fr",
+        "de"
+      ],
+      "cost": "Selección gratuita; disponibilidad regional",
+      "accessibility": "Consultar subtítulos y versiones de idioma por documental"
+    },
+    {
+      "id": "doc-nhk",
+      "category": "Documentaries · Japan",
+      "title": "NHK WORLD-JAPAN On Demand",
+      "description": "Documentales y programas sobre Japón, naturaleza, tecnología, cultura y vida cotidiana.",
+      "provider": "NHK WORLD-JAPAN · Japan",
+      "url": "https://www3.nhk.or.jp/nhkworld/en/ondemand/",
+      "language": [
+        "en"
+      ],
+      "cost": "Programas seleccionados gratuitos; catálogo sujeto a cambios",
+      "accessibility": "Consultar subtítulos disponibles en cada programa"
     }
   ]
 }
