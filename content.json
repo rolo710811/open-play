@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "title": "OPEN PLAY — Descubre, aprende y disfruta",
+  "items": [
+    {
+      "id": "cine-corto",
+      "category": "Cortometrajes",
+      "title": "Cortometrajes y cine breve",
+      "description": "Historias breves, animación y cine de autor para descubrir nuevas voces.",
+      "provider": "National Film Board of Canada",
+      "url": "https://www.nfb.ca/",
+      "language": [
+        "es",
+        "en"
+      ],
+      "cost": "Gratuito; catálogo y disponibilidad sujetos a cambios",
+      "accessibility": "Consultar subtítulos y audiodescripción en cada obra"
+    },
+    {
+      "id": "cine-independiente",
+      "category": "Cine independiente",
+      "title": "Cine independiente",
+      "description": "Producciones de autor, nuevas miradas y cinematografías diversas.",
+      "provider": "ARTE",
+      "url": "https://www.arte.tv/",
+      "language": [
+        "es",
+        "en",
+        "fr",
+        "de"
+      ],
+      "cost": "Selección gratuita; disponibilidad regional",
+      "accessibility": "Consultar opciones de subtítulos por título"
+    },
+    {
+      "id": "cine-mundo",
+      "category": "Cine internacional",
+      "title": "Cine del mundo",
+      "description": "Películas y colecciones de distintas regiones y culturas.",
+      "provider": "Internet Archive",
+      "url": "https://archive.org/details/movies",
+      "language": [
+        "varios"
+      ],
+      "cost": "Acceso gratuito a materiales disponibles; derechos variables",
+      "accessibility": "Las funciones de accesibilidad dependen de cada archivo"
+    },
+    {
+      "id": "familiar",
+      "category": "Contenido familiar",
+      "title": "Aprender y disfrutar en familia",
+      "description": "Animación, ciencia y recursos educativos para compartir entre generaciones.",
+      "provider": "PBS Kids",
+      "url": "https://pbskids.org/",
+      "language": [
+        "en"
+      ],
+      "cost": "Recursos gratuitos; disponibilidad según región",
+      "accessibility": "Revisar controles, subtítulos y opciones de cada recurso"
+    },
+    {
+      "id": "arte-cultura",
+      "category": "Arte y cultura",
+      "title": "Museos, arte y patrimonio",
+      "description": "Explora pintura, fotografía, arquitectura, diseño y colecciones de museos.",
+      "provider": "Google Arts & Culture",
+      "url": "https://artsandculture.google.com/",
+      "language": [
+        "varios"
+      ],
+      "cost": "Acceso gratuito a la exploración digital",
+      "accessibility": "La accesibilidad varía según la exposición"
+    },
+    {
+      "id": "ciencia",
+      "category": "Ciencia y descubrimiento",
+      "title": "Ciencia para explorar",
+      "description": "Astronomía, naturaleza, tecnología e investigaciones para todas las edades.",
+      "provider": "NASA",
+      "url": "https://www.nasa.gov/",
+      "language": [
+        "en"
+      ],
+      "cost": "Gratuito",
+      "accessibility": "Consultar subtítulos y transcripciones en cada recurso"
+    },
+    {
+      "id": "inclusion",
+      "category": "Inclusión y diversidad",
+      "title": "Historias de inclusión y diversidad",
+      "description": "Recursos sobre discapacidad, diversidad cultural, derechos humanos y participación.",
+      "provider": "UNESCO",
+      "url": "https://www.unesco.org/",
+      "language": [
+        "varios"
+      ],
+      "cost": "Recursos de consulta gratuitos",
+      "accessibility": "La disponibilidad de formatos accesibles varía por publicación"
+    },
+    {
+      "id": "alfabetizacion",
+      "category": "Aprendizaje digital",
+      "title": "Aprendizaje para todas las edades",
+      "description": "Cursos y guías para desarrollar conocimientos y habilidades digitales.",
+      "provider": "Khan Academy",
+      "url": "https://www.khanacademy.org/",
+      "language": [
+        "en",
+        "es"
+      ],
+      "cost": "Gratuito",
+      "accessibility": "Consultar idiomas y herramientas de accesibilidad del curso"
+    }
+  ]
+}
