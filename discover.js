@@ -24,14 +24,32 @@
     "doc-tv5": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=82",
     "doc-arte": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=82",
     "doc-nhk": "https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=900&q=82"
+,
+    "arte-smarthistory": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=82",
+    "arte-getty-portal": "https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=900&q=82",
+    "arte-reina-sofia-archivo": "https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=900&q=82",
+    "arte-smithsonian": "https://images.unsplash.com/photo-1561839561-b13bcfe95249?auto=format&fit=crop&w=900&q=82",
+    "arte-banrep": "https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=900&q=82",
+    "historia-world-history": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=900&q=82",
+    "historia-senalmemoria": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=82",
+    "foto-eastman": "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=82",
+    "foto-icp": "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=82",
+    "foto-mapfre": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=82",
+    "foto-europeana": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=82",
+    "foto-inah": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=82",
+    "doc-art21": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=82",
+    "doc-rtve-arte": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=82",
+    "doc-arte-historia": "https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=900&q=82",
+    "doc-caixaforum": "https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=900&q=82"
   };
   const labels = {cine:"Cine", cultura:"Arte y cultura", ciencia:"Ciencia", comunidad:"Inclusión y aprendizaje"};
   const categoryFor = item => {
     if (/cine|cortometrajes/i.test(item.category)) return "Cine";
+    if (/documental/i.test(item.category)) return "Documentales";
+    if (/fotografía|fotografia/i.test(item.category)) return "Fotografía";
+    if (/historia/i.test(item.category)) return "Historia";
     if (/arte|cultura/i.test(item.category)) return "Arte y cultura";
     if (/ciencia/i.test(item.category)) return "Ciencia";
-    if (/documental/i.test(item.category)) return "Documentales";
-    if (/arte|art ·/i.test(item.category)) return "Arte y cultura";
     return "Inclusión y aprendizaje";
   };
   const make = (tag, className, text) => { const el=document.createElement(tag); if(className) el.className=className; if(text!==undefined) el.textContent=text; return el; };
