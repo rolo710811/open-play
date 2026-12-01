@@ -6,3 +6,9 @@
 @media(max-width:1000px){.topbar{gap:20px}.main-nav{gap:12px}.main-nav>a,.nav-group>summary{font-size:12px}}
 @media(max-width:700px){.main-nav{order:3;width:100%;overflow:visible;display:flex;flex-wrap:wrap;align-items:center;gap:6px 17px;padding:6px 0 2px}.main-nav>a,.nav-group>summary{font-size:12px;padding:8px 0}.nav-group{position:static}.nav-menu{position:static;width:100%;min-width:0;margin:0 0 7px;box-shadow:none;background:#111;border-color:#ffffff18;grid-template-columns:repeat(2,minmax(0,1fr))}.nav-group[open]{width:100%}.nav-group[open]>summary{color:#ff777c}.nav-menu a{font-size:12px;padding:10px}.topbar{gap:10px}.search-wrap{max-width:56%}.search-wrap input{width:100%;min-width:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* Submenús siempre verticales: una opción por fila */
+.nav-menu{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;align-items:stretch;width:max-content;min-width:230px}
+.nav-menu a{display:block;width:100%;text-align:left;white-space:normal}
+@media(max-width:700px){.nav-menu{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;width:100%;min-width:0}.nav-menu a{width:100%;text-align:left}}
