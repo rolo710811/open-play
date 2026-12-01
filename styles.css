@@ -22,3 +22,36 @@
   .nav-group>summary{width:100%}
   .nav-menu{width:100%;min-width:0;margin:3px 0 8px}
 }
+
+/* OPEN PLAY: accesibilidad y preferencias de lectura */
+html{scroll-padding-top:90px}
+body{line-height:1.55}
+button,select,input{font:inherit}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ffbf47!important;outline-offset:3px!important}
+.accessibility-tools{position:fixed;right:18px;bottom:18px;z-index:1000}
+.accessibility-toggle{border:2px solid #fff;background:#ed1c24;color:#fff;border-radius:28px;padding:13px 18px;font-weight:700;box-shadow:0 5px 24px #0008;cursor:pointer}
+.accessibility-panel{position:absolute;right:0;bottom:60px;width:min(330px,calc(100vw - 32px));padding:20px;background:#171717;color:#fff;border:2px solid #fff;border-radius:10px;box-shadow:0 12px 40px #000b}
+.accessibility-panel[hidden]{display:none}
+.accessibility-panel h2{font-size:19px;margin:0 0 15px}
+.accessibility-panel>label:not(.setting-check){display:block;font-size:14px;font-weight:700;margin:12px 0 5px}
+.accessibility-panel select{width:100%;padding:10px;background:#080808;color:#fff;border:1px solid #aaa;border-radius:5px}
+.setting-check{display:flex;gap:10px;align-items:center;margin:14px 0;font-size:14px}
+.setting-check input{width:20px;height:20px;accent-color:#ed1c24}
+.reset-accessibility{width:100%;padding:10px;border:1px solid #ddd;background:transparent;color:#fff;border-radius:5px;cursor:pointer}
+.accessibility-note{font-size:11px;color:#ccc;margin:12px 0 0}
+html[data-text-size="large"] body{font-size:112.5%}
+html[data-text-size="xlarge"] body{font-size:125%}
+html.wide-reading body{letter-spacing:.025em;line-height:1.9}
+html.wide-reading p,html.wide-reading li{max-width:75ch}
+html.high-contrast{--bg:#000;--panel:#000;--muted:#fff;--red:#ffdf00;--white:#fff}
+html.high-contrast body,html.high-contrast .topbar,html.high-contrast .dark-section,html.high-contrast .service-card,html.high-contrast .catalog-item,html.high-contrast .accessibility-panel{background:#000!important;color:#fff!important}
+html.high-contrast a,html.high-contrast small,html.high-contrast p{color:#fff!important}
+html.high-contrast :focus-visible{outline:4px solid #ffdf00!important}
+html.light-mode{--bg:#f7f7f7;--panel:#fff;--muted:#444;--white:#171717}
+html.light-mode body,html.light-mode .topbar,html.light-mode .dark-section,html.light-mode .service-card,html.light-mode .catalog-item,html.light-mode .nav-menu{background:#f7f7f7!important;color:#171717!important}
+html.light-mode .service-card,html.light-mode .catalog-item,html.light-mode .nav-menu{border-color:#bbb}
+html.light-mode .service-card small,html.light-mode .section-sub,html.light-mode .card-info p{color:#444}
+html.light-mode .accessibility-panel{background:#fff;color:#171717;border-color:#333}
+html.light-mode .accessibility-panel select{background:#fff;color:#171717}
+html.light-mode .reset-accessibility{color:#171717;border-color:#555}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
