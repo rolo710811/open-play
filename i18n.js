@@ -42,13 +42,62 @@
   };
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
-  const textNodes = [];
-  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-  while (walker.nextNode()) {
-    const node = walker.currentNode;
-    const value = normalize(node.nodeValue);
-    if (value && dictionary[value]) textNodes.push({node, value, original:node.nodeValue});
-  }
+  const textNodes = new Map();
+  const attributeNodes = new Map();
+  const reverseDictionary = {};
+  Object.entries(dictionary).forEach(([es,en]) => { if (!reverseDictionary[en]) reverseDictionary[en] = es; });
+  const translateDynamic = (value, english) => {
+    const clean = normalize(value);
+    if (english) {
+      if (dictionary[clean]) return dictionary[clean];
+      let match = clean.match(/^(\d+) títulos en el directorio$/);
+      if (match) return match[1] + " titles in the directory";
+      match = clean.match(/^(\d+) de 50 títulos$/);
+      if (match) return match[1] + " of 50 titles";
+      match = clean.match(/^(\d+) recursos disponibles en esta selección\.$/);
+      if (match) return match[1] + " resources available in this selection.";
+      if (clean.startsWith("Accesibilidad: ")) return "Accessibility: " + (dictionary[clean.slice(15)] || clean.slice(15));
+      if (clean.startsWith("Visitar fuente oficial: ")) return "Visit official source: " + clean.slice(23);
+      return clean;
+    }
+    if (reverseDictionary[clean]) return reverseDictionary[clean];
+    let match = clean.match(/^(\d+) titles in the directory$/);
+    if (match) return match[1] + " títulos en el directorio";
+    match = clean.match(/^(\d+) of 50 titles$/);
+    if (match) return match[1] + " de 50 títulos";
+    match = clean.match(/^(\d+) resources available in this selection\.$/);
+    if (match) return match[1] + " recursos disponibles en esta selección.";
+    if (clean.startsWith("Accessibility: ")) return "Accesibilidad: " + (reverseDictionary[clean.slice(15)] || clean.slice(15));
+    if (clean.startsWith("Visit official source: ")) return "Visitar fuente oficial: " + clean.slice(23);
+    return clean;
+  };
+  const collect = root => {
+    if (!root) return;
+    if (root.nodeType === Node.TEXT_NODE) {
+      const value = normalize(root.nodeValue);
+      if (value && (dictionary[value] || reverseDictionary[value] || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles)$/.test(value))) {
+        if (!textNodes.has(root)) textNodes.set(root, root.nodeValue);
+      }
+      return;
+    }
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) {
+      const node = walker.currentNode;
+      const value = normalize(node.nodeValue);
+      if (value && (dictionary[value] || reverseDictionary[value] || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles)$/.test(value) || value.startsWith("Accesibilidad: ") || value.startsWith("Accessibility: "))) {
+        if (!textNodes.has(node)) textNodes.set(node, node.nodeValue);
+      }
+    }
+    const elements = root.nodeType === Node.ELEMENT_NODE ? [root, ...root.querySelectorAll("*")] : [...root.querySelectorAll("*")];
+    elements.forEach(el => ["placeholder","aria-label","title"].forEach(attr => {
+      const value = el.getAttribute(attr);
+      if (value && (dictionary[normalize(value)] || reverseDictionary[normalize(value)] || value.startsWith("Visitar fuente oficial: ") || value.startsWith("Visit official source: "))) {
+        if (!attributeNodes.has(el)) attributeNodes.set(el,{});
+        if (!(attr in attributeNodes.get(el))) attributeNodes.get(el)[attr] = value;
+      }
+    }));
+  };
+  collect(document.body);
   const attrs = [
     [document.getElementById("search"),"placeholder","Buscar títulos, historia, deportes...","Search titles, history, sports..."],
     [document.getElementById("search"),"aria-label","Buscar contenido","Search content"],
@@ -64,12 +113,16 @@
   const setLanguage = lang => {
     const english = lang === "en";
     document.documentElement.lang = lang;
-    textNodes.forEach(({node,value,original}) => {
-      const translated = english ? dictionary[value] : value;
+    collect(document.body);
+    textNodes.forEach((original,node) => {
       const leading = original.match(/^\s*/)?.[0] || "";
       const trailing = original.match(/\s*$/)?.[0] || "";
-      node.nodeValue = leading + translated + trailing;
+      node.nodeValue = leading + translateDynamic(original,english) + trailing;
     });
+    attributeNodes.forEach((originals,el) => Object.entries(originals).forEach(([attr,original]) => {
+      const value = translateDynamic(original,english);
+      if (value) el.setAttribute(attr,value);
+    }));
     attrs.forEach(([el,attr,es,en]) => { if (el) el.setAttribute(attr, english ? en : es); });
     document.title = english ? titleEn : titleEs;
     const description = document.querySelector('meta[name="description"]');
@@ -83,8 +136,16 @@
     });
     try { localStorage.setItem("openPlayLanguage",lang); } catch {}
   };
-  controls.forEach(button => button.addEventListener("click",() => setLanguage(button.dataset.language)));
+  let currentLanguage = "es";
+  const applyLanguage = lang => { currentLanguage = lang; setLanguage(lang); };
+  controls.forEach(button => button.addEventListener("click",() => applyLanguage(button.dataset.language)));
   let saved = "es";
   try { saved = localStorage.getItem("openPlayLanguage") || "es"; } catch {}
-  setLanguage(saved === "en" ? "en" : "es");
+  applyLanguage(saved === "en" ? "en" : "es");
+  const observer = new MutationObserver(records => {
+    let added = false;
+    records.forEach(record => record.addedNodes.forEach(node => { collect(node); added = true; }));
+    if (added) setLanguage(currentLanguage);
+  });
+  observer.observe(document.body,{childList:true,subtree:true});
 })();
