@@ -230,7 +230,7 @@
     if (!root) return;
     if (root.nodeType === Node.TEXT_NODE) {
       const value = normalize(root.nodeValue);
-      if (value && (dictionary[value] || reverseDictionary[value] || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles)$/.test(value))) {
+      if (value && (dictionary[value] || reverseDictionary[value] || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value) || value.startsWith("Accesibilidad: ") || value.startsWith("Accessibility: "))) {
         if (!textNodes.has(root)) textNodes.set(root, root.nodeValue);
       }
       return;
@@ -239,7 +239,7 @@
     while (walker.nextNode()) {
       const node = walker.currentNode;
       const value = normalize(node.nodeValue);
-      if (value && (dictionary[value] || reverseDictionary[value] || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles)$/.test(value) || value.startsWith("Accesibilidad: ") || value.startsWith("Accessibility: "))) {
+      if (value && (dictionary[value] || reverseDictionary[value] || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value) || value.startsWith("Accesibilidad: ") || value.startsWith("Accessibility: "))) {
         if (!textNodes.has(node)) textNodes.set(node, node.nodeValue);
       }
     }
