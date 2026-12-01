@@ -5,21 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="OPEN PLAY: descubre películas, series, televisión en vivo, música y producciones colombianas en plataformas gratuitas y oficiales.">
   <meta name="theme-color" content="#090909">
-  <title>OPEN PLAY — Tu entretenimiento, abierto</title>
+  <title>OPEN PLAY — Un mundo de posibilidades para todos</title>
+  <meta name="description" content="OPEN PLAY: entretenimiento, cultura y aprendizaje accesibles para todas las personas. Descubre recursos oficiales y gratuitos cuando estén disponibles.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+  <div class="accessibility-tools">
+    <button id="accessibility-toggle" class="accessibility-toggle" type="button" aria-expanded="false" aria-controls="accessibility-panel">Accesibilidad <span aria-hidden="true">◉</span></button>
+    <section id="accessibility-panel" class="accessibility-panel" aria-label="Preferencias de accesibilidad" hidden>
+      <h2>Personaliza tu experiencia</h2>
+      <label for="font-size-setting">Tamaño del texto</label>
+      <select id="font-size-setting"><option value="normal">Normal</option><option value="large">Grande</option><option value="xlarge">Muy grande</option></select>
+      <label class="setting-check"><input id="contrast-setting" type="checkbox"> Alto contraste</label>
+      <label class="setting-check"><input id="spacing-setting" type="checkbox"> Mayor espaciado de lectura</label>
+      <label class="setting-check"><input id="light-setting" type="checkbox"> Modo claro</label>
+      <button id="reset-accessibility" type="button" class="reset-accessibility">Restablecer preferencias</button>
+      <p class="accessibility-note">Tus preferencias se guardan en este dispositivo.</p>
+    </section>
+  </div>
   <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="OPEN PLAY inicio"><span>OPEN</span><b>PLAY</b><i>●</i></a>
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="nav-home" href="#inicio">Inicio</a>
-      <details class="nav-group"><summary>Ver contenido</summary><div class="nav-menu"><a href="#colombia">Producciones colombianas</a><a href="#cine">Películas</a><a href="#series">Series y televisión</a><a href="#documentales">Documentales</a><a href="#anime-top-50">Anime Top 50</a></div></details>
+      <details class="nav-group"><summary>Ver contenido</summary><div class="nav-menu"><a href="#colombia">Producciones colombianas</a><a href="#cine">Películas</a><a href="#series">Series y televisión</a><a href="#documentales">Documentales</a><a href="#anime-top-50">Anime Top 50</a><a href="#cine-corto">Cortometrajes</a><a href="#cine-independiente">Cine independiente</a><a href="#cine-mundo">Cine internacional</a><a href="#familiar">Contenido familiar</a></div></details>
       <details class="nav-group"><summary>En directo</summary><div class="nav-menu"><a href="#series">Canales y televisión</a><a href="#noticias-tv">Noticias del mundo</a><a href="#deportes">Deportes</a></div></details>
-      <details class="nav-group"><summary>Aprender y explorar</summary><div class="nav-menu"><a href="#historia">Historia y patrimonio</a><a href="#literatura">Libros y literatura</a><a href="#diana-uribe">Diana Uribe</a><a href="#aprende">Educación y cultura</a><a href="#musica">Música y radio</a></div></details>
+      <details class="nav-group"><summary>Aprender y explorar</summary><div class="nav-menu"><a href="#historia">Historia y patrimonio</a><a href="#literatura">Libros y literatura</a><a href="#diana-uribe">Diana Uribe</a><a href="#aprende">Educación y cultura</a><a href="#musica">Música y radio</a><a href="#arte-cultura">Arte y cultura</a><a href="#ciencia">Ciencia y descubrimiento</a><a href="#inclusion">Inclusión y diversidad</a><a href="#alfabetizacion">Aprendizaje digital</a></div></details>
     </nav>
     <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar títulos, historia, deportes..." aria-label="Buscar contenido"></label>
   </header>
@@ -28,11 +43,11 @@
     <section class="hero" id="contenido-principal">
       <div class="hero-shade"></div>
       <div class="hero-content">
-        <p class="eyebrow"><span class="live-dot"></span> ENTRETENIMIENTO SIN FRONTERAS</p>
-        <h1>Tu próximo<br><em>play</em> comienza aquí.</h1>
-        <p class="hero-copy">Películas, series, televisión y música. Explora contenido gratuito y descubre dónde verlo en plataformas oficiales.</p>
+        <p class="eyebrow"><span class="live-dot"></span> ENTRETENIMIENTO, CULTURA Y APRENDIZAJE</p>
+        <h1>Un mundo de<br><em>posibilidades</em><br>para todos.</h1>
+        <p class="hero-copy">Descubre, aprende y disfruta. Un espacio para todos, con recursos culturales, educativos y de entretenimiento en fuentes oficiales.</p>
         <div class="hero-actions"><a class="btn btn-red" href="#colombia">Explorar Colombia <span>→</span></a><a class="btn btn-ghost" href="#catalogo">Ver catálogo</a></div>
-        <div class="hero-note">GRATUITO · ABIERTO · EN LA WEB</div>
+        <div class="hero-note">ABIERTO · INCLUSIVO · PARA DESCUBRIR</div>
       </div>
       <div class="hero-side"><span>OPEN PLAY</span><small>ENTERTAINMENT</small></div>
     </section>
@@ -40,7 +55,7 @@
     <section class="quick-links" aria-label="Categorías">
       <a href="#colombia"><span>🇨🇴</span><b>Orgullo colombiano</b><small>Historias de nuestra tierra</small></a>
       <a href="#cine"><span>▣</span><b>Cine</b><small>Películas para descubrir</small></a>
-      <a href="#tv"><span>◉</span><b>Televisión</b><small>Canales y señal en vivo</small></a>
+      <a href="#series"><span>◉</span><b>Televisión</b><small>Canales y señal en vivo</small></a>
       <a href="#musica"><span>♫</span><b>Música</b><small>Sonidos para cada momento</small></a>
     </section>
 
@@ -188,8 +203,9 @@
     <section class="music-band" id="musica"><div><p class="eyebrow red">DALE PLAY</p><h2>La música también<br>tiene su espacio.</h2><p>Explora música independiente, radio y sonidos de todo el mundo.</p></div><div class="music-links"><a href="https://www.jamendo.com/" target="_blank" rel="noopener"><b>JAMENDO</b><span>Música independiente ↗</span></a><a href="https://radio.garden/" target="_blank" rel="noopener"><b>RADIO GARDEN</b><span>Radios del mundo ↗</span></a><a href="https://www.youtube.com/" target="_blank" rel="noopener"><b>YOUTUBE</b><span>Canales musicales oficiales ↗</span></a></div></section>
   </main>
 
-  <footer><a class="brand" href="#inicio"><span>OPEN</span><b>PLAY</b><i>●</i></a><p>Un punto de encuentro para descubrir entretenimiento gratuito y legal.</p><small>© 2026 OPEN PLAY · Proyecto independiente. Las marcas y contenidos pertenecen a sus respectivos propietarios.</small></footer>
+  <footer><a class="brand" href="#inicio"><span>OPEN</span><b>PLAY</b><i>●</i></a><p>Un mundo de posibilidades para todos. Descubre entretenimiento, cultura y aprendizaje en fuentes oficiales.</p><small>© 2026 OPEN PLAY · Proyecto independiente. Las marcas y contenidos pertenecen a sus respectivos propietarios.</small></footer>
   <script src="app.js"></script>
   <script src="catalogo.js"></script>
+  <script src="discover.js"></script>
 </body>
 </html>
