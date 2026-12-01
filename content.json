@@ -547,6 +547,19 @@
       ],
       "cost": "Acceso y registro pueden variar según título y territorio; revisar condiciones",
       "accessibility": "Consultar subtítulos y audiodescripción en cada ficha"
+    },
+    {
+      "id": "historia-cultopedia",
+      "category": "Historia",
+      "title": "Cultopedia · Historia y divulgación cultural",
+      "description": "Canal de divulgación cultural asociado a Diana Uribe, con narraciones y series sobre historia mundial, guerras, revoluciones, culturas y acontecimientos que marcaron la humanidad.",
+      "provider": "Cultopedia · YouTube",
+      "url": "https://www.youtube.com/@cultopedia",
+      "language": [
+        "es"
+      ],
+      "cost": "Acceso gratuito a los videos públicos de YouTube; pueden aparecer anuncios y las condiciones dependen de la plataforma.",
+      "accessibility": "Consultar subtítulos automáticos o disponibles en cada video; la calidad y exactitud pueden variar."
     }
   ]
 }
