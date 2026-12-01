@@ -194,6 +194,33 @@
     "Película · Ciencia ficción":"Film · Science fiction",
     "Película · Fantasía":"Film · Fantasy",
     " de 50 títulos":" of 50 titles"
+
+    "Encuentra dónde verlo":"Find where to watch",
+    "Busca un título y consulta opciones de disponibilidad en Canadá. Los resultados dependen del país y pueden cambiar.":"Search for a title and check availability in Canada. Results vary by country and may change.",
+    "Escribe el nombre de una película o serie...":"Enter a movie or series title...",
+    "Buscar en el directorio":"Search the directory",
+    "Filtrar por tipo":"Filter by type",
+    "Todas las categorías":"All categories",
+    "Consultar dónde verlo ↗":"Check where to watch ↗",
+    "No encontramos títulos con esa búsqueda. Prueba con otro nombre o categoría.":"No titles found. Try another name or category.",
+    "Este directorio no aloja películas ni episodios. El botón consulta servicios y catálogos externos; OPEN PLAY no garantiza que un título esté disponible gratis o en una plataforma determinada.":"This directory does not host films or episodes. The button checks external services and catalogues; OPEN PLAY cannot guarantee that a title is available for free or on a specific platform.",
+    "SELECCIÓN OPEN PLAY":"OPEN PLAY SELECTION",
+    "Buscar anime por nombre o género...":"Search anime by title or genre...",
+    "Buscar anime":"Search anime",
+    "Filtrar anime por género":"Filter anime by genre",
+    "Todos los géneros":"All genres",
+    "No encontramos resultados. Prueba otra palabra o categoría.":"No results found. Try another word or category.",
+    "Descubre por temas":"Discover by topic",
+    "Explora historias, ideas y conocimientos de distintas partes del mundo.":"Explore stories, ideas and knowledge from around the world.",
+    "Buscar en Descubre por temas":"Search Discover by topic",
+    "¿Qué te gustaría descubrir?":"What would you like to discover?",
+    "Filtrar por categoría":"Filter by category",
+    "La disponibilidad, el idioma, la gratuidad y las opciones de accesibilidad pueden variar según el país y cada contenido. Comprueba los detalles en la fuente oficial.":"Availability, language, free access and accessibility options may vary by country and content. Check details at the official source.",
+    "Acceso gratuito indicado":"Free access indicated",
+    "Consultar acceso":"Check access",
+    "Visitar fuente oficial":"Visit official source",
+    "Animación, ciencia y recursos educativos para compartir entre generaciones.":"Animation, science and educational resources to share across generations.",
+    "Historias de inclusión y diversidad":"Stories of inclusion and diversity"
   };
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
@@ -212,7 +239,7 @@
       match = clean.match(/^(\d+) recursos disponibles en esta selección\.$/);
       if (match) return match[1] + " resources available in this selection.";
       if (clean.startsWith("Accesibilidad: ")) return "Accessibility: " + (dictionary[clean.slice(15)] || clean.slice(15));
-      if (clean.startsWith("Visitar fuente oficial: ")) return "Visit official source: " + clean.slice(23);
+      if (clean.startsWith("Visitar fuente oficial: ")) return "Visit official source: " + clean.slice(24);
       return clean;
     }
     if (reverseDictionary[clean]) return reverseDictionary[clean];
