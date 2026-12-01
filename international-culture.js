@@ -1,0 +1,75 @@
+(() => {
+  const section = document.createElement("section");
+  section.className = "section dark-section";
+  section.id = "arte-paises";
+  const groups = [
+    {regionEs:"AMÉRICA DEL NORTE",regionEn:"NORTH AMERICA",titleEs:"Canadá y Estados Unidos",titleEn:"Canada and the United States",items:[
+      ["CANADÁ","Art Gallery of Ontario – Colección","Art Gallery of Ontario – Collection","Colección de arte canadiense e internacional, con exposiciones y recursos digitales.","Canadian and international art collection, exhibitions and digital resources.","https://ago.ca/collection"],
+      ["CANADÁ","Library and Archives Canada – Fotografías","Library and Archives Canada – Photographs","Archivos fotográficos, retratos, paisajes y memoria documental de Canadá.","Photographic archives, portraits, landscapes and documentary history of Canada.","https://www.bac-lac.gc.ca/eng/collectionsearch/Pages/collectionsearch.aspx"],
+      ["ESTADOS UNIDOS","Smithsonian Open Access","Smithsonian Open Access","Millones de imágenes y objetos digitales de museos y archivos; identifica los recursos CC0.","Millions of digital images and objects from museums and archives; look for CC0 resources.","https://www.si.edu/openaccess"],
+      ["ESTADOS UNIDOS","The Met – Colección","The Met – Collection","Arte de distintas culturas y épocas, con búsqueda por artista, título y periodo.","Art from cultures and eras around the world, searchable by artist, title and period.","https://www.metmuseum.org/art/collection"]
+    ]},
+    {regionEs:"AMÉRICA LATINA",regionEn:"LATIN AMERICA",titleEs:"México, Brasil, Colombia, Argentina y Perú",titleEn:"Mexico, Brazil, Colombia, Argentina and Peru",items:[
+      ["MÉXICO","Museo Amparo – Colección","Museo Amparo – Collection","Arte prehispánico, virreinal, moderno y contemporáneo de México.","Pre-Hispanic, colonial, modern and contemporary Mexican art.","https://museoamparo.com/colecciones"],
+      ["MÉXICO","Museo Nacional de Arte (MUNAL)","National Museum of Art (MUNAL)","Pintura y escultura mexicana desde el siglo XVI hasta la primera mitad del XX.","Mexican painting and sculpture from the 16th century to the first half of the 20th century.","https://munal.mx/"],
+      ["BRASIL","Pinacoteca de São Paulo","Pinacoteca de São Paulo","Colección y exposiciones de arte brasileño desde el siglo XIX hasta la actualidad.","Brazilian art collection and exhibitions from the 19th century to today.","https://pinacoteca.org.br/"],
+      ["BRASIL","Instituto Moreira Salles – Fotografía","Instituto Moreira Salles – Photography","Colección de fotografía, exposiciones, investigación y revista ZUM.","Photography collection, exhibitions, research and ZUM magazine.","https://ims.com.br/"],
+      ["COLOMBIA","Banrepcultural – Arte y cultura","Banrepcultural – Art and Culture","Museos, bibliotecas, colecciones de arte, historia y patrimonio colombiano.","Museums, libraries, art collections, history and Colombian heritage.","https://www.banrepcultural.org/"],
+      ["COLOMBIA","Biblioteca Digital de Bogotá","Bogotá Digital Library","Libros, fotografías, documentos y colecciones sobre la memoria de Bogotá.","Books, photographs, documents and collections on Bogotá's memory.","https://www.bibliotecadigitaldebogota.gov.co/"],
+      ["ARGENTINA","MALBA – Colección","MALBA – Collection","Arte moderno y contemporáneo de América Latina, artistas y exposiciones.","Modern and contemporary Latin American art, artists and exhibitions.","https://www.malba.org.ar/coleccion/"],
+      ["PERÚ","Museo Larco – Colección","Museo Larco – Collection","Arte del antiguo Perú y objetos arqueológicos de las culturas precolombinas.","Ancient Peruvian art and archaeological objects from pre-Columbian cultures.","https://www.museolarco.org/"]
+    ]},
+    {regionEs:"EUROPA",regionEn:"EUROPE",titleEs:"Reino Unido, Francia, España, Italia, Alemania y Países Bajos",titleEn:"United Kingdom, France, Spain, Italy, Germany and the Netherlands",items:[
+      ["REINO UNIDO","Tate – Colección","Tate – Collection","Arte británico e internacional, desde obras históricas hasta prácticas contemporáneas.","British and international art, from historical works to contemporary practice.","https://www.tate.org.uk/art"],
+      ["REINO UNIDO","Victoria and Albert Museum – Colecciones","Victoria and Albert Museum – Collections","Diseño, fotografía, moda, artes decorativas y cultura visual.","Design, photography, fashion, decorative arts and visual culture.","https://www.vam.ac.uk/collections"],
+      ["FRANCIA","Louvre – Colecciones","Louvre – Collections","Pintura, escultura, antigüedades y patrimonio artístico de distintas civilizaciones.","Painting, sculpture, antiquities and artistic heritage from many civilizations.","https://collections.louvre.fr/en/"],
+      ["FRANCIA","Gallica – Biblioteca Nacional de Francia","Gallica – French National Library","Fotografías, grabados, libros, mapas y prensa histórica digitalizada.","Digitized photographs, prints, books, maps and historical newspapers.","https://gallica.bnf.fr/"],
+      ["ESPAÑA","Museo del Prado – Colección","Museo del Prado – Collection","Pintura europea y española, con fichas de obras y artistas.","European and Spanish painting, with artwork and artist records.","https://www.museodelprado.es/coleccion"],
+      ["ESPAÑA","Biblioteca Digital Hispánica","Hispanic Digital Library","Fotografía histórica, grabados, mapas, manuscritos y publicaciones de España.","Historical photography, prints, maps, manuscripts and publications from Spain.","https://www.bne.es/es/catalogos/biblioteca-digital-hispanica"],
+      ["ITALIA","Uffizi Galleries – Colección","Uffizi Galleries – Collection","Obras maestras del Renacimiento italiano y arte europeo.","Italian Renaissance masterpieces and European art.","https://www.uffizi.it/en/artworks"],
+      ["ALEMANIA","Staatliche Museen zu Berlin – Colecciones","Berlin State Museums – Collections","Arte, arqueología, fotografía y cultura material en museos de Berlín.","Art, archaeology, photography and material culture across Berlin museums.","https://www.smb.museum/en/collections-research/"],
+      ["PAÍSES BAJOS","Rijksmuseum – Colección","Rijksmuseum – Collection","Arte e historia neerlandesa, fotografía y objetos históricos.","Dutch art and history, photography and historical objects.","https://www.rijksmuseum.nl/en/collection"]
+    ]},
+    {regionEs:"ASIA",regionEn:"ASIA",titleEs:"Japón, India, China y Corea del Sur",titleEn:"Japan, India, China and South Korea",items:[
+      ["JAPÓN","Tokyo National Museum – Colección","Tokyo National Museum – Collection","Pintura, caligrafía, escultura, artes decorativas y arqueología japonesa y asiática.","Japanese and Asian painting, calligraphy, sculpture, decorative arts and archaeology.","https://www.tnm.jp/modules/r_free_page/index.php?id=95&lang=en"],
+      ["JAPÓN","National Museum of Art – Catálogo conjunto","National Museum of Art – Union Catalogue","Búsqueda de obras en los museos nacionales de arte de Japón.","Search artworks across Japan's national art museums.","https://search.artmuseums.go.jp/"],
+      ["INDIA","Museum of Art & Photography (MAP)","Museum of Art & Photography (MAP)","Arte, fotografía, textiles y cultura visual de India y el sur de Asia.","Art, photography, textiles and visual culture from India and South Asia.","https://map-india.org/"],
+      ["CHINA","The Palace Museum – Colecciones","The Palace Museum – Collections","Patrimonio artístico e histórico de la Ciudad Prohibida y las colecciones imperiales.","Artistic and historical heritage of the Forbidden City and imperial collections.","https://en.dpm.org.cn/"],
+      ["COREA DEL SUR","National Museum of Korea – Colección","National Museum of Korea – Collection","Arte, arqueología y patrimonio cultural coreano.","Korean art, archaeology and cultural heritage.","https://www.museum.go.kr/site/eng/home"]
+    ]},
+    {regionEs:"ÁFRICA Y OCEANÍA",regionEn:"AFRICA AND OCEANIA",titleEs:"Sudáfrica, Ghana y Australia",titleEn:"South Africa, Ghana and Australia",items:[
+      ["SUDÁFRICA","Iziko Museums – Colecciones","Iziko Museums – Collections","Arte sudafricano, historia, patrimonio y colecciones de Ciudad del Cabo.","South African art, history, heritage and Cape Town collections.","https://www.iziko.org.za/"],
+      ["GHANA","Nuku Studio – Fotografía y cultura visual","Nuku Studio – Photography and Visual Culture","Plataforma cultural de Tamale dedicada a la fotografía y las narrativas visuales africanas.","Tamale-based cultural platform dedicated to photography and African visual narratives.","https://www.nukustudio.org/"],
+      ["AUSTRALIA","Art Gallery of New South Wales – Colección","Art Gallery of New South Wales – Collection","Arte australiano, indígena e internacional, con exposiciones y recursos digitales.","Australian, First Nations and international art, exhibitions and digital resources.","https://www.artgallery.nsw.gov.au/collection/"],
+      ["AUSTRALIA","National Library of Australia – Trove","National Library of Australia – Trove","Fotografías, periódicos, mapas y materiales culturales de colecciones australianas.","Photographs, newspapers, maps and cultural materials from Australian collections.","https://trove.nla.gov.au/"]
+    ]}
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const card = item => '<a class="service-card" data-search="'+esc(item[0]+" "+item[1]+" "+item[2]+" "+item[3]+" "+item[4])+'" href="'+esc(item[5])+'" target="_blank" rel="noopener noreferrer"><b class="service-mark">'+esc(item[0])+'</b><span><strong data-es="'+esc(item[1])+'" data-en="'+esc(item[2])+'">'+esc(item[1])+'</strong><small data-es="'+esc(item[3])+'" data-en="'+esc(item[4])+'">'+esc(item[3])+'</small></span><i>↗</i></a>';
+  section.innerHTML = '<div class="section-head"><div><p class="eyebrow red" data-es="ARTE, PATRIMONIO Y FOTOGRAFÍA POR PAÍSES" data-en="ART, HERITAGE AND PHOTOGRAPHY BY COUNTRY">ARTE, PATRIMONIO Y FOTOGRAFÍA POR PAÍSES</p><h2 data-es="Una mirada al mundo, país por país" data-en="Explore the world, country by country">Una mirada al mundo, país por país</h2><p class="section-sub" data-es="Instituciones, museos, archivos y colecciones de referencia. Enlaces seleccionados para descubrir el arte, la historia y la fotografía de distintas regiones." data-en="Leading institutions, museums, archives and collections. Curated links to discover art, history and photography across regions.">Instituciones, museos, archivos y colecciones de referencia. Enlaces seleccionados para descubrir el arte, la historia y la fotografía de distintas regiones.</p></div></div>' +
+    groups.map(g => '<div class="section-head"><div><p class="eyebrow red" data-es="'+esc(g.regionEs)+'" data-en="'+esc(g.regionEn)+'">'+esc(g.regionEs)+'</p><h3 data-es="'+esc(g.titleEs)+'" data-en="'+esc(g.titleEn)+'">'+esc(g.titleEs)+'</h3></div></div><div class="service-grid">'+g.items.map(card).join("")+'</div>').join("") +
+    '<p class="disclaimer" data-es="Selección editorial de instituciones y proyectos culturales. Los enlaces llevan a sus sitios originales; la disponibilidad de imágenes, idiomas y derechos de reutilización depende de cada institución." data-en="An editorial selection of cultural institutions and projects. Links lead to original websites; image availability, languages and reuse rights depend on each institution.">Selección editorial de instituciones y proyectos culturales. Los enlaces llevan a sus sitios originales; la disponibilidad de imágenes, idiomas y derechos de reutilización depende de cada institución.</p>';
+  const main = document.querySelector("main");
+  const science = document.getElementById("ciencia");
+  if (main && science && !document.getElementById("arte-paises")) main.insertBefore(section, science);
+  const applyLanguage = lang => {
+    section.querySelectorAll("[data-es][data-en]").forEach(el => { el.textContent = el.dataset[lang] || el.dataset.es; });
+  };
+  const currentLanguage = () => localStorage.getItem("openPlayLanguage") === "en" ? "en" : "es";
+  applyLanguage(currentLanguage());
+  document.querySelectorAll(".language-option").forEach(button => button.addEventListener("click", () => {
+    window.setTimeout(() => applyLanguage(button.dataset.language === "en" ? "en" : "es"), 0);
+  }));
+  const nav = document.querySelector(".nav-group:last-of-type .nav-menu");
+  if (nav && !nav.querySelector('a[href="#arte-paises"]')) {
+    const link = document.createElement("a");
+    link.href = "#arte-paises";
+    link.dataset.es = "Arte y fotografía por países";
+    link.dataset.en = "Art and photography by country";
+    link.textContent = currentLanguage() === "en" ? link.dataset.en : link.dataset.es;
+    link.addEventListener("click", () => {
+      window.setTimeout(() => { link.textContent = currentLanguage() === "en" ? link.dataset.en : link.dataset.es; }, 0);
+    });
+    nav.append(link);
+  }
+})();
