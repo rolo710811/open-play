@@ -8,7 +8,17 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
 
-/* Submenús siempre verticales: una opción por fila */
-.nav-menu{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;align-items:stretch;width:max-content;min-width:230px}
-.nav-menu a{display:block;width:100%;text-align:left;white-space:normal}
-@media(max-width:700px){.nav-menu{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-flow:row!important;width:100%;min-width:0}.nav-menu a{width:100%;text-align:left}}
+
+
+/* Menús desplegables en cascada: el contenido aparece debajo del título */
+.nav-group{display:flex;flex-direction:column;align-items:stretch;position:relative}
+.nav-group>summary{width:max-content}
+.nav-menu{position:static!important;display:none!important;grid-template-columns:1fr!important;grid-auto-flow:row!important;gap:2px;width:100%;min-width:230px;margin:4px 0 8px;padding:7px;background:#171717;border:1px solid #ffffff24;border-radius:7px;box-shadow:0 10px 24px #0008}
+.nav-group[open]>.nav-menu{display:grid!important}
+.nav-menu a{display:block!important;width:100%;padding:11px 12px;text-align:left;white-space:normal;border-radius:4px}
+@media(max-width:700px){
+  .main-nav{align-items:stretch}
+  .nav-group{width:100%;flex-basis:100%}
+  .nav-group>summary{width:100%}
+  .nav-menu{width:100%;min-width:0;margin:3px 0 8px}
+}
