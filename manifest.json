@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "OPEN PLAY",
+  "short_name": "OPEN PLAY",
+  "description": "Entretenimiento, cultura y aprendizaje en fuentes oficiales.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "categories": ["entertainment", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "icons/open-play.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
