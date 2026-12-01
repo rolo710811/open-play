@@ -54,6 +54,8 @@
   if (main && science && !document.getElementById("arte-paises")) main.insertBefore(section, science);
   const applyLanguage = lang => {
     section.querySelectorAll("[data-es][data-en]").forEach(el => { el.textContent = el.dataset[lang] || el.dataset.es; });
+    const navLink = document.querySelector('.nav-group:last-of-type .nav-menu a[href="#arte-paises"]');
+    if (navLink) navLink.textContent = navLink.dataset[lang] || navLink.dataset.es;
   };
   const currentLanguage = () => localStorage.getItem("openPlayLanguage") === "en" ? "en" : "es";
   applyLanguage(currentLanguage());
