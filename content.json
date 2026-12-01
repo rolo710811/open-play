@@ -330,6 +330,223 @@
       ],
       "cost": "Programas seleccionados gratuitos; catálogo sujeto a cambios",
       "accessibility": "Consultar subtítulos disponibles en cada programa"
+    },
+    {
+      "id": "arte-smarthistory",
+      "category": "Arte y artistas",
+      "title": "Smarthistory · Historia del arte",
+      "description": "Miles de videos y ensayos de especialistas para conocer obras, movimientos, culturas y artistas de distintas épocas.",
+      "provider": "Smarthistory · Estados Unidos",
+      "url": "https://smarthistory.org/",
+      "language": [
+        "en"
+      ],
+      "cost": "Gratuito, sin anuncios ni muros de pago",
+      "accessibility": "Consultar subtítulos y transcripciones en cada video"
+    },
+    {
+      "id": "arte-getty-portal",
+      "category": "Arte y artistas",
+      "title": "Getty Research Portal",
+      "description": "Libros digitalizados, catálogos de exposiciones y publicaciones para investigar historia del arte, arquitectura y cultura visual.",
+      "provider": "Getty Research Institute · Estados Unidos / red internacional",
+      "url": "https://www.getty.edu/research/tools/portal/",
+      "language": [
+        "en",
+        "varios"
+      ],
+      "cost": "Acceso gratuito a publicaciones digitalizadas; licencias según obra",
+      "accessibility": "Consultar texto digital, lector de pantalla y formato de cada documento"
+    },
+    {
+      "id": "arte-reina-sofia-archivo",
+      "category": "Arte y artistas",
+      "title": "Archivos del Museo Reina Sofía",
+      "description": "Documentos, fotografías, correspondencia y materiales audiovisuales de artistas, críticos y movimientos artísticos, con especial atención a Latinoamérica.",
+      "provider": "Museo Reina Sofía · España",
+      "url": "https://www.museoreinasofia.es/en/library/collections/archives/",
+      "language": [
+        "es",
+        "en"
+      ],
+      "cost": "Consulta digital gratuita; algunas consultas pueden requerir condiciones específicas",
+      "accessibility": "La accesibilidad depende del documento digitalizado"
+    },
+    {
+      "id": "arte-smithsonian",
+      "category": "Arte y artistas",
+      "title": "Smithsonian · Arte y artistas",
+      "description": "Colecciones de arte americano, africano y de otras culturas, además de archivos y recursos sobre artistas e historia visual.",
+      "provider": "Smithsonian Institution · Estados Unidos",
+      "url": "https://www.si.edu/es/explore/art",
+      "language": [
+        "en",
+        "es"
+      ],
+      "cost": "Consulta digital gratuita; derechos de imagen varían",
+      "accessibility": "Consultar descripción de imágenes, subtítulos y opciones de cada recurso"
+    },
+    {
+      "id": "arte-banrep",
+      "category": "Arte y artistas",
+      "title": "Banrepcultural · Arte y patrimonio",
+      "description": "Biblioteca, exposiciones, artistas, historia cultural y patrimonio colombiano desde una de las principales redes culturales del país.",
+      "provider": "Banco de la República · Colombia",
+      "url": "https://www.banrepcultural.org/",
+      "language": [
+        "es"
+      ],
+      "cost": "Consulta de recursos digitales gratuita",
+      "accessibility": "Las opciones accesibles varían según exposición y material"
+    },
+    {
+      "id": "historia-world-history",
+      "category": "Historia",
+      "title": "World History Encyclopedia",
+      "description": "Artículos, mapas, imágenes, videos y modelos 3D para explorar civilizaciones, acontecimientos y patrimonio mundial.",
+      "provider": "World History Encyclopedia · Internacional",
+      "url": "https://www.worldhistory.org/",
+      "language": [
+        "en",
+        "es"
+      ],
+      "cost": "Consulta gratuita; algunos contenidos editoriales pueden tener formatos distintos",
+      "accessibility": "Consultar subtítulos, transcripciones y alternativas textuales"
+    },
+    {
+      "id": "historia-senalmemoria",
+      "category": "Historia",
+      "title": "Señal Memoria · Archivo audiovisual de Colombia",
+      "description": "Documentos sonoros, programas históricos, noticieros cinematográficos y colecciones que conservan la memoria de Colombia.",
+      "provider": "Señal Memoria · RTVC · Colombia",
+      "url": "https://www.senalmemoria.co/",
+      "language": [
+        "es"
+      ],
+      "cost": "Consulta gratuita de contenidos publicados; catálogo sujeto a disponibilidad",
+      "accessibility": "La accesibilidad depende de cada audio, video o documento"
+    },
+    {
+      "id": "foto-eastman",
+      "category": "Fotografía",
+      "title": "George Eastman Museum · Colecciones fotográficas",
+      "description": "Más de 400.000 objetos fotográficos, archivos de cine, historia de la cámara y selecciones de películas digitalizadas.",
+      "provider": "George Eastman Museum · Estados Unidos",
+      "url": "https://www.eastman.org/gem-home",
+      "language": [
+        "en"
+      ],
+      "cost": "Consulta de colecciones y recursos digitales gratuita; algunas actividades son de pago",
+      "accessibility": "Consultar subtítulos y descripciones en cada material audiovisual"
+    },
+    {
+      "id": "foto-icp",
+      "category": "Fotografía",
+      "title": "International Center of Photography · Colección",
+      "description": "Fotografía histórica y contemporánea, más de 200.000 impresiones y materiales relacionados, exposiciones y recursos educativos.",
+      "provider": "International Center of Photography · Estados Unidos",
+      "url": "https://www.icp.org/collections",
+      "language": [
+        "en"
+      ],
+      "cost": "Consulta de la colección en línea gratuita; reproducciones sujetas a derechos",
+      "accessibility": "Consultar las opciones disponibles en cada ficha"
+    },
+    {
+      "id": "foto-mapfre",
+      "category": "Fotografía",
+      "title": "Fundación MAPFRE · Fotografía",
+      "description": "Exposiciones, historia de la fotografía y obras de fotógrafos clásicos y contemporáneos de distintas partes del mundo.",
+      "provider": "Fundación MAPFRE · España",
+      "url": "https://www.fundacionmapfre.org/arte-y-cultura/",
+      "language": [
+        "es"
+      ],
+      "cost": "Consulta de contenidos digitales gratuita; algunas exposiciones presenciales requieren entrada",
+      "accessibility": "Consultar recursos accesibles y visitas virtuales disponibles"
+    },
+    {
+      "id": "foto-europeana",
+      "category": "Fotografía",
+      "title": "Europeana · Fotografía y patrimonio visual",
+      "description": "Fotografías, imágenes históricas y objetos culturales procedentes de museos, bibliotecas y archivos europeos.",
+      "provider": "Europeana · Unión Europea",
+      "url": "https://www.europeana.eu/en/collections/topic/photography",
+      "language": [
+        "en",
+        "varios"
+      ],
+      "cost": "Consulta gratuita; reutilización depende de la licencia de cada objeto",
+      "accessibility": "Las descripciones y formatos accesibles varían según la institución"
+    },
+    {
+      "id": "foto-inah",
+      "category": "Fotografía",
+      "title": "Fototeca Nacional · México",
+      "description": "Archivo fotográfico histórico de México: autores, colecciones, retratos, paisajes y memoria visual del país.",
+      "provider": "Instituto Nacional de Antropología e Historia · México",
+      "url": "https://mediateca.inah.gob.mx/",
+      "language": [
+        "es"
+      ],
+      "cost": "Consulta digital gratuita; uso de imágenes sujeto a derechos y condiciones del INAH",
+      "accessibility": "Consultar la descripción y calidad de digitalización de cada imagen"
+    },
+    {
+      "id": "doc-art21",
+      "category": "Documentales",
+      "title": "Art21 · Documentales sobre artistas",
+      "description": "Películas y series que muestran el proceso creativo, las ideas y los estudios de artistas contemporáneos de todo el mundo.",
+      "provider": "Art21 · Estados Unidos",
+      "url": "https://art21.org/watch/library/",
+      "language": [
+        "en"
+      ],
+      "cost": "Biblioteca de películas disponible gratuitamente; disponibilidad de episodios puede variar",
+      "accessibility": "Los videos seleccionados incluyen subtítulos; revisar cada episodio"
+    },
+    {
+      "id": "doc-rtve-arte",
+      "category": "Documentales",
+      "title": "RTVE Play · Documentales de arte y cultura",
+      "description": "Documentales sobre pintura, escultura, fotografía, arquitectura, literatura, música, cine y artistas.",
+      "provider": "RTVE · España",
+      "url": "https://www.rtve.es/play/colecciones/play-documentales-arte-cultura/314/",
+      "language": [
+        "es"
+      ],
+      "cost": "Selección gratuita en línea; disponibilidad geográfica y temporal variable",
+      "accessibility": "Consultar subtítulos y opciones de cada documental"
+    },
+    {
+      "id": "doc-arte-historia",
+      "category": "Documentales",
+      "title": "ARTE · Documentales de historia",
+      "description": "Series y documentales sobre civilizaciones, grandes personajes, acontecimientos históricos y cultura visual.",
+      "provider": "ARTE · Europa",
+      "url": "https://www.arte.tv/es/videos/historia",
+      "language": [
+        "es",
+        "en",
+        "fr",
+        "de"
+      ],
+      "cost": "Selección gratuita; catálogo y derechos dependen del país",
+      "accessibility": "Consultar subtítulos y pistas de audio de cada título"
+    },
+    {
+      "id": "doc-caixaforum",
+      "category": "Documentales",
+      "title": "CaixaForum+ · Documentales de arte",
+      "description": "Selección de películas documentales sobre artistas, movimientos, obras, museos y procesos creativos.",
+      "provider": "CaixaForum+ · España",
+      "url": "https://caixaforumplus.org/s/seleccion-documentales-de-arte-caixaforumplus",
+      "language": [
+        "es",
+        "en"
+      ],
+      "cost": "Acceso y registro pueden variar según título y territorio; revisar condiciones",
+      "accessibility": "Consultar subtítulos y audiodescripción en cada ficha"
     }
   ]
 }
