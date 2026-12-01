@@ -221,6 +221,12 @@
     "Visitar fuente oficial":"Visit official source",
     "Animación, ciencia y recursos educativos para compartir entre generaciones.":"Animation, science and educational resources to share across generations.",
     "Historias de inclusión y diversidad":"Stories of inclusion and diversity"
+
+    "Acción":"Action",
+    "Fantasía":"Fantasy",
+    "Ciencia ficción":"Science fiction",
+    "Fantasía · Ciencia ficción":"Fantasy · Science fiction",
+    "Película · Drama":"Film · Drama"
   };
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
