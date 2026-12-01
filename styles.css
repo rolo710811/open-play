@@ -55,3 +55,42 @@ html.light-mode .accessibility-panel{background:#fff;color:#171717;border-color:
 html.light-mode .accessibility-panel select{background:#fff;color:#171717}
 html.light-mode .reset-accessibility{color:#171717;border-color:#555}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* OPEN PLAY: catálogo visual "Descubre por temas" */
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.discover-tools{max-width:520px;margin:0 0 16px}
+.discover-search{width:100%;padding:13px 16px;border:1px solid #ffffff35;border-radius:7px;background:#171717;color:#fff;font:inherit;font-size:14px}
+.discover-search::placeholder{color:#aaa}
+.discover-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.discover-filter{padding:9px 15px;border:1px solid #ffffff38;border-radius:30px;background:#171717;color:#eee;cursor:pointer;font-size:12px}
+.discover-filter[aria-pressed="true"]{background:#ed1c24;border-color:#ed1c24;color:#fff;font-weight:700}
+.discover-filter:hover{border-color:#ed1c24}
+.discover-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.discover-card{min-width:0;overflow:hidden;border:1px solid #ffffff18;border-radius:9px;background:#171717;transition:transform .2s,border-color .2s}
+.discover-card:hover{transform:translateY(-4px);border-color:#ed1c2477}
+.discover-card[hidden]{display:none!important}
+.discover-media{height:165px;position:relative;overflow:hidden;background:linear-gradient(135deg,#552126,#172c3c 55%,#111)}
+.discover-media img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s}
+.discover-card:hover .discover-media img{transform:scale(1.04)}
+.discover-media:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#0009);pointer-events:none}
+.discover-image-label{position:absolute;z-index:1;left:12px;bottom:11px;padding:5px 9px;border-radius:20px;background:#090909c9;color:#fff;font-size:10px;font-weight:700}
+.discover-media.image-fallback:before{content:"OPEN PLAY";position:absolute;inset:0;display:grid;place-items:center;color:#ffffff55;font:700 30px "Space Grotesk";letter-spacing:3px}
+.discover-card-body{padding:15px;display:flex;flex-direction:column;min-height:260px}
+.discover-provider{font-size:10px;color:#ed777c;letter-spacing:.5px;margin:0 0 7px}
+.discover-card h3{font:700 18px/1.15 "Space Grotesk";margin:0 0 9px}
+.discover-description{font-size:12px;line-height:1.55;color:#c4c4c4;margin:0 0 13px}
+.discover-tags{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px}
+.discover-tag{font-size:9px;padding:4px 7px;border:1px solid #ffffff28;border-radius:20px;color:#ddd}
+.discover-access{font-size:10px;line-height:1.5;color:#999;margin:0 0 13px}
+.discover-link{display:inline-flex;align-items:center;justify-content:center;margin-top:auto;padding:10px 12px;border-radius:5px;background:#ed1c24;color:#fff;font-size:11px;font-weight:700;text-align:center}
+.discover-link:hover{background:#c9161d}
+.discover-status{font-size:12px;color:#bbb;margin:14px 0 0}
+html.light-mode .discover-card,html.light-mode .discover-filter,html.light-mode .discover-search{background:#fff;color:#171717;border-color:#aaa}
+html.light-mode .discover-description,html.light-mode .discover-status,html.light-mode .discover-access{color:#444}
+html.light-mode .discover-tag{color:#333;border-color:#aaa}
+html.high-contrast .discover-card,html.high-contrast .discover-filter,html.high-contrast .discover-search{background:#000!important;color:#fff!important;border:2px solid #fff}
+html.high-contrast .discover-link,html.high-contrast .discover-filter[aria-pressed="true"]{background:#ffdf00!important;color:#000!important}
+@media(max-width:1000px){.discover-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.discover-grid{grid-template-columns:1fr}.discover-media{height:190px}.discover-card-body{min-height:0}.discover-filters{gap:6px}.discover-filter{font-size:11px;padding:8px 12px}}
+@media(prefers-reduced-motion:reduce){.discover-card,.discover-media img{transition:none!important}}
