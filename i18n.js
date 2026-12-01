@@ -37,7 +37,7 @@
     "Más de 35.000 obras que documentan la fotografía moderna y contemporánea desde múltiples perspectivas.":"More than 35,000 works documenting modern and contemporary photography from diverse perspectives.",
     "Magnum Photos – Photographer A–Z":"Magnum Photos – Photographer A–Z",
     "Directorio oficial de autores de Magnum Photos, con acceso a sus ensayos visuales y reportajes.":"Official directory of Magnum Photos members, with access to their visual essays and photo stories.",
-    "Los nombres enlazan a búsquedas del catálogo Prints &amp; Photographs de la Library of Congress. No todos los autores tienen registros digitalizados en ese archivo; consulta también los directorios y colecciones institucionales de ICP, IPHF, Magnum Photos y World Press Photo.":"Names link to searches in the Library of Congress Prints & Photographs catalogue. Not every photographer has digitized records in that archive; also consult the institutional directories and collections of ICP, IPHF, Magnum Photos and World Press Photo."
+    "Los nombres enlazan a búsquedas del catálogo Prints & Photographs de la Library of Congress. No todos los autores tienen registros digitalizados en ese archivo; consulta también los directorios y colecciones institucionales de ICP, IPHF, Magnum Photos y World Press Photo.":"Names link to searches in the Library of Congress Prints & Photographs catalogue. Not every photographer has digitized records in that archive; also consult the institutional directories and collections of ICP, IPHF, Magnum Photos and World Press Photo."
   };
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
@@ -73,6 +73,8 @@
     document.title = english ? titleEn : titleEs;
     const description = document.querySelector('meta[name="description"]');
     if (description) description.content = english ? descEn : descEs;
+    const languageGroup = document.querySelector(".language-switch");
+    if (languageGroup) languageGroup.setAttribute("aria-label", english ? "Language selector" : "Selector de idioma");
     controls.forEach(button => {
       const active = button.dataset.language === lang;
       button.classList.toggle("is-active",active);
