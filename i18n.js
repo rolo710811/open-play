@@ -495,6 +495,32 @@
   "Leer la historia completa": "Read the full story",
   "NASA, Solar Power Satellite Concept, 1976. Ilustración conceptual; imagen de dominio público.": "NASA, Solar Power Satellite Concept, 1976. Concept illustration; public-domain image.",
   "Richard Felton Outcault, The Yellow Kid and Buster Brown, 1907. Library of Congress.": "Richard Felton Outcault, The Yellow Kid and Buster Brown, 1907. Library of Congress."
+,
+    "Construyamos este espacio entre todos": "Let’s build this space together",
+    "Queremos conocer qué has descubierto, qué temas te gustaría explorar y cómo podemos hacer que OPEN PLAY sea más útil, accesible y enriquecedor.": "We want to hear what you have discovered, which topics you would like to explore, and how OPEN PLAY can become more useful, accessible and enriching.",
+    "Todos los mensajes se revisan antes de publicarse. Solo mostraremos el nombre o seudónimo y el comentario que hayas autorizado. No compartas datos sensibles, direcciones, teléfonos ni información privada.": "Every message is reviewed before publication. We will only display the name or pseudonym and the comment you have authorized. Do not share sensitive data, addresses, phone numbers or private information.",
+    "Comentarios aprobados": "Approved comments",
+    "Estamos cargando los comentarios de la comunidad…": "Loading community comments…",
+    "Comparte tu opinión": "Share your thoughts",
+    "Cuéntanos qué piensas de OPEN PLAY, recomienda un recurso o propón un tema.": "Tell us what you think of OPEN PLAY, recommend a resource or suggest a topic.",
+    "Nombre o seudónimo": "Name or pseudonym",
+    "¿Cómo quieres aparecer?": "How would you like to appear?",
+    "Correo electrónico (opcional)": "Email address (optional)",
+    "Solo para responderte; no se publicará": "Only so we can reply; it will not be published",
+    "Tema del comentario": "Comment topic",
+    "Selecciona un tema": "Select a topic",
+    "Opinión sobre OPEN PLAY": "Thoughts on OPEN PLAY",
+    "Arte y cultura": "Art and culture",
+    "Música, cine y literatura": "Music, cinema and literature",
+    "Historia y ciencia": "History and science",
+    "Diseño y tecnología": "Design and technology",
+    "Sugerencia de contenido": "Content suggestion",
+    "Tu comentario": "Your comment",
+    "Escribe aquí tu opinión o recomendación…": "Write your thoughts or recommendation here…",
+    "Autorizo que OPEN PLAY publique mi nombre o seudónimo y este comentario únicamente si supera la moderación.": "I authorize OPEN PLAY to publish my name or pseudonym and this comment only if it passes moderation.",
+    "Enviar comentario": "Submit comment",
+    "El correo es opcional y nunca se mostrará públicamente. Al enviar, tu mensaje se remitirá mediante FormSubmit a OPEN PLAY para revisión. Consulta la": "Email is optional and will never be displayed publicly. When you submit, your message is sent through FormSubmit to OPEN PLAY for review. Read the",
+    "política de privacidad": "privacy policy"
 });
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
