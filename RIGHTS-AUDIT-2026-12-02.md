@@ -75,3 +75,17 @@ The following precautionary changes have now been committed to the safety branch
 - Added entries for the creator-supplied portrait (`images/rolando-camelo.jpg`) and the original OPEN PLAY SVG icon. The portrait is authorized for this site's use by the user; photographer/underlying ownership details are not independently documented, so no broader reuse is assumed.
 
 The changes were merged into `main` on 2026-12-02 (merge commit `412b33ec68d862932351f24b2808bdbec84cf090`). Publication by GitHub Pages has not been visually verified in a live browser; allow the normal deployment cycle and then check the homepage, Discover cards, Design section and affected article pages. The two retained Library of Congress assets still require periodic verification of their item records and visible credits. This update is not a legal guarantee.
+
+
+## Replacement update — 2026-12-02
+
+The previously withheld visual slots have been filled with original vector illustrations created specifically for OPEN PLAY. No new third-party photographs or artwork have been introduced.
+
+- Replaced the 26 removed Unsplash category thumbnails with eight original subject illustrations (cinema, documentary, family learning, art and culture, science, inclusion, photography and history). Each of the 41 catalogue cards now selects an illustration according to its category.
+- Replaced the seven homepage feature placeholders with original illustrations for Leo Matiz (symbolic camera/landscape, not a portrait), art history, photography history, cinema history, comics history (no Marvel characters or logos), Tolstoy/literature (not a portrait), and science.
+- Replaced the two design-feature placeholders with original Bauhaus/modernist-geometric and digital-art illustrations. The Bauhaus illustration is an original composition and does not reproduce a historical poster.
+- Replaced the missing Leo Matiz page image with an original symbolic illustration and an explicit caption explaining that it is not a historical photograph or portrait.
+- Added all 17 original SVG assets to `rights-register.csv` as IMG-047–IMG-063. The 26 original Unsplash records now state that those remote assets have been replaced and are no longer used.
+- The existing Mississippi John Hurt and Capitol militia images in the blues article data remain the only externally sourced editorial photographs currently embedded in the article data; they retain their item-specific Library of Congress source links and credits.
+
+These replacement illustrations are original vector artwork for the OPEN PLAY project. They are not photographs, archival records, or depictions of the actual historical individuals mentioned in the articles. Source files are in `images/openplay/subjects/` and `images/openplay/editorial/`. This update records the intended provenance; it does not constitute a legal guarantee.
