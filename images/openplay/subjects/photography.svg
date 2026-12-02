@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Fotografía</title><desc id="desc">Ilustración original sobre cámara, luz y memoria visual.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b2638"/><stop offset="1" stop-color="#594d4a"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="1010" cy="140" r="210" fill="#d8a86b" opacity=".18"/><circle cx="120" cy="720" r="270" fill="#000" opacity=".14"/>
+<g transform="translate(300 180)"><rect x="0" y="90" width="600" height="340" rx="38" fill="#10151e" stroke="#e8c58d" stroke-width="14"/><path d="M130 90l55-80h220l60 80" fill="#e8c58d"/><circle cx="300" cy="260" r="145" fill="#263f50" stroke="#e8c58d" stroke-width="22"/><circle cx="300" cy="260" r="92" fill="#9fc0ba"/><circle cx="300" cy="260" r="46" fill="#152633"/><circle cx="500" cy="150" r="24" fill="#d76e55"/></g>
+<path d="M0 630Q280 560 520 660T1200 620V800H0Z" fill="#070707" opacity=".2"/>
+<text x="64" y="92" fill="#fff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">OPEN PLAY · ORIGINAL ARTWORK</text>
+<text x="64" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="2">FOTOGRAFÍA</text>
+</svg>
