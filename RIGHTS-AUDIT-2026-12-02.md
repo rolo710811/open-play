@@ -124,3 +124,10 @@ Removed the Museo Nacional de Colombia biographical portrait from the homepage a
 - Updated the article references to current Library of Congress research pages and the British Film Institute's account of early cinema.
 - Updated the reading renderer to display section headings, which were previously present in the article data but not rendered on the page.
 - Activated the cinema feature card, added the reading URL to the sitemap and incremented the service-worker cache version.
+
+
+## Editorial reading expansion — 2 December 2026
+- Added bilingual editorial readings for James Joyce and *Ulysses*, Vivaldi and *The Four Seasons*, and the history of proportion in art.
+- Added credits and licence records for the contextual photographs. The Joyce image is a generic antique-book photograph, not a reproduction of a protected edition.
+- Reworked the Leo Matiz profile as an editorial essay in Spanish and English. The generic vintage-camera image is clearly labelled as neither a portrait nor equipment attributed to Matiz; no Matiz photographs are reproduced without verifiable permission.
+- Expanded the music feature to use the same horizontal card width as the other featured editorial boxes by aligning its section padding with the site-wide section grid.
