@@ -1172,6 +1172,9 @@
   "Creé OPEN PLAY con una idea sencilla: la cultura debe ser una puerta abierta. Un lugar desde el que podamos acercarnos al arte, la fotografía, la música, el diseño, la historia, la ciencia y tantas otras expresiones que nos ayudan a comprender mejor el mundo.": "I created OPEN PLAY with a simple idea: culture should be an open door. A place from which we can approach art, photography, music, design, history, science and many other expressions that help us better understand the world.",
   "Mi recorrido por el diseño gráfico, la comunicación, el periodismo y la fotografía me ha enseñado que las imágenes, las palabras y las ideas no existen aisladas: dialogan con su tiempo, conservan memoria y pueden despertar nuevas preguntas. Quise reunir esa curiosidad en un espacio que invite a explorar, aprender y descubrir.": "My journey through graphic design, communication, journalism and photography has taught me that images, words and ideas do not exist in isolation: they engage with their time, preserve memory and can spark new questions. I wanted to bring that curiosity together in a space that invites people to explore, learn and discover."
 });
+  Object.assign(dictionary, {
+  "OPEN PLAY no pretende ser dueño de la cultura ni reemplazar a sus creadores, instituciones o archivos. Es una plataforma independiente que selecciona y organiza caminos para llegar a fuentes, obras y conocimientos. Por eso damos importancia al contexto, las referencias, los créditos y el respeto por los derechos de autor.": "OPEN PLAY does not claim ownership of culture or seek to replace its creators, institutions or archives. It is an independent platform that curates pathways to sources, works and knowledge. That is why context, references, credits and respect for copyright matter to us."
+});
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
