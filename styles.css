@@ -360,3 +360,18 @@ html.light-mode .article-hero-image figcaption{color:#555}
 .history-resources-head h3{font-size:clamp(20px,2.5vw,28px);margin:0}
 @media(max-width:900px){.history-intro-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.history-intro-grid{grid-template-columns:1fr;gap:10px}.history-theme{min-height:0;padding:17px}}
+
+/* Lecturas editoriales: mismo ritmo de sección y jerarquía visual */
+.editorial-promo{display:flex;align-items:flex-start;gap:18px;margin:34px 0 4px;padding:24px 0;border-top:1px solid #ffffff20;border-bottom:1px solid #ffffff20;background:transparent}
+.editorial-promo-icon{flex:0 0 54px;width:54px;height:54px;display:grid;place-items:center;border:1px solid #ffffff2a;border-radius:50%;color:var(--red);font-size:27px}
+.editorial-promo h3{font:600 clamp(19px,2.2vw,24px)/1.2 "Space Grotesk";margin:2px 0 8px;color:#f6f2ed}
+.editorial-promo p:not(.eyebrow){font-size:13px;line-height:1.7;color:#aaa;max-width:720px;margin:0 0 12px}
+.editorial-promo a{display:inline-block;color:#f0b1a5;font-size:11px;font-weight:800;letter-spacing:.4px}
+.editorial-promo a span{padding-left:5px}
+.design-title-line{display:flex;align-items:center;gap:18px}
+.design-section-icon{flex:0 0 58px;width:58px;height:58px;display:grid;place-items:center;border:1px solid #ffffff30;border-radius:50%;font-size:30px;color:var(--red)}
+.curated-design{border-top:1px solid #ffffff1b;border-bottom:1px solid #ffffff1b}
+.curated-design+.curated-design{margin-top:0}
+.curated-design .section-head{margin-bottom:30px}
+.curated-category{margin-top:34px}
+@media(max-width:700px){.editorial-promo{gap:13px;padding:20px 0}.editorial-promo-icon{flex-basis:44px;width:44px;height:44px;font-size:22px}.design-title-line{align-items:flex-start;gap:12px}.design-section-icon{flex-basis:44px;width:44px;height:44px;font-size:23px}}
