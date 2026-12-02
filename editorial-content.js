@@ -1117,12 +1117,6 @@ window.OPEN_PLAY_ARTICLES.es.design = {
   category: "DISEÑO · BAUHAUS",
   title: "Bauhaus: el punto de inflexión que cambió el diseño moderno",
   dek: "En apenas catorce años, una escuela alemana imaginó otra relación entre arte, oficio, industria y vida cotidiana. Su historia no cabe en una silla tubular ni en una fachada de vidrio: fue, sobre todo, una manera nueva de pensar cómo diseñamos el mundo.",
-  image: {
-    url: "https://upload.wikimedia.org/wikipedia/commons/8/87/Dessau_asv2022-08_img23_Bauhaus.jpg",
-    alt: "Vista exterior del edificio principal de la Bauhaus en Dessau, con su fachada de vidrio y volúmenes geométricos.",
-    credit: "Bauhausgebäude, Dessau. Fotografía: Thomas Wolf, 2022. Wikimedia Commons, CC BY-SA.",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Dessau_asv2022-08_img23_Bauhaus.jpg"
-  },
   sections: [
     ["", "Hay edificios que parecen anunciar que el futuro ya llegó. El edificio de la Bauhaus en Dessau, con sus grandes superficies de vidrio, sus volúmenes asimétricos y una transparencia casi desafiante, todavía produce esa impresión. Pero la Bauhaus fue mucho más que una imagen reconocible del modernismo. Fue una pregunta lanzada en medio de una Europa que intentaba reconstruirse después de la Primera Guerra Mundial: ¿por qué el arte debía vivir separado de los objetos, los espacios y las cosas que forman parte de la vida de todos los días?"],
     ["", "Walter Gropius fundó la escuela en Weimar en 1919 con una ambición que hoy puede parecernos natural, pero entonces resultaba profundamente provocadora: reunir arte, artesanía y arquitectura en un mismo proyecto. Pintores, escultores, tejedores, tipógrafos, arquitectos y artesanos podían compartir talleres y métodos. La enseñanza comenzaba por observar los materiales, experimentar con el color, comprender la forma y aprender haciendo. No se trataba de decorar objetos después de fabricarlos, sino de pensar desde el principio cómo debían funcionar, cómo podían construirse y qué relación establecerían con las personas."],
@@ -1143,12 +1137,6 @@ window.OPEN_PLAY_ARTICLES.en.design = {
   category: "DESIGN · BAUHAUS",
   title: "Bauhaus: the turning point that changed modern design",
   dek: "In just fourteen years, a German school imagined a different relationship between art, craft, industry and everyday life. Its story cannot be reduced to a tubular chair or a glass façade. Above all, it offered a new way of thinking about how we design the world.",
-  image: {
-    url: "https://upload.wikimedia.org/wikipedia/commons/8/87/Dessau_asv2022-08_img23_Bauhaus.jpg",
-    alt: "Exterior view of the main Bauhaus building in Dessau, with its glass façade and geometric volumes.",
-    credit: "Bauhausgebäude, Dessau. Photograph: Thomas Wolf, 2022. Wikimedia Commons, CC BY-SA.",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Dessau_asv2022-08_img23_Bauhaus.jpg"
-  },
   sections: [
     ["", "Some buildings seem to announce that the future has already arrived. The Bauhaus building in Dessau, with its broad glass surfaces, asymmetrical volumes and almost defiant transparency, still creates that impression. Yet the Bauhaus was much more than a recognizable image of modernism. It posed a question in a Europe trying to rebuild after the First World War: why should art remain separate from the objects, spaces and things that shape everyday life?"],
     ["", "Walter Gropius founded the school in Weimar in 1919 with an ambition that may seem natural today but was deeply provocative at the time: to bring art, craft and architecture into a shared project. Painters, sculptors, weavers, typographers, architects and craftspeople could work side by side, sharing workshops and methods. Teaching began with observing materials, experimenting with colour, understanding form and learning through making. The point was not to decorate an object after it had been produced, but to think from the beginning about how it should work, how it could be made and what kind of relationship it would establish with people."],
