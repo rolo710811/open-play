@@ -1,0 +1,43 @@
+(() => {
+  const main = document.querySelector("main");
+  if (!main || document.getElementById("diseno")) return;
+  const esc = value => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const groups = [
+    {heading:"DISEÑO GRÁFICO Y COMUNICACIÓN VISUAL",items:[
+      ["AIGA Design Archives","Archivo de proyectos de diseño, identidad, tipografía, editorial, ilustración y comunicación visual.","https://designarchives.aiga.org/"],
+      ["The People’s Graphic Design Archive","Archivo colaborativo que conserva historias, piezas y procesos del diseño gráfico desde perspectivas diversas.","https://peoplesgdarchive.org/"],
+      ["Letterform Archive","Colecciones de tipografía, lettering, libros y cultura visual para estudiar la historia de las formas gráficas.","https://letterformarchive.org/"],
+      ["Victoria and Albert Museum","Colecciones de diseño gráfico, carteles, objetos y cultura visual del museo.","https://www.vam.ac.uk/collections"]
+    ]},
+    {heading:"DISEÑO DE INTERIORES, MOBILIARIO Y OBJETO",items:[
+      ["Vitra Design Museum – Online Collection","Mobiliario, iluminación, textiles y archivos de diseñadores; una referencia para estudiar forma, función y materialidad.","https://collection.design-museum.de/en/"],
+      ["Cooper Hewitt – Design Collection","Colección del Smithsonian dedicada al diseño, sus objetos, procesos y transformaciones en la vida cotidiana.","https://collection.cooperhewitt.org/"],
+      ["Design Museum – Collection","Una colección que reúne diseño gráfico, arquitectura, moda, mobiliario, producto y transporte.","https://designmuseum.org/about-the-museum/design-museum-collection"]
+    ]},
+    {heading:"ARQUITECTURA, ESPACIO Y CIUDAD",items:[
+      ["Canadian Centre for Architecture – Archives","Planos, dibujos, fotografías y archivos que permiten investigar cómo se conciben y transforman los espacios.","https://www.cca.qc.ca/en/archives/"],
+      ["RIBA Collections","Colecciones y archivos del Royal Institute of British Architects para explorar la historia y la práctica de la arquitectura.","https://www.architecture.com/explore-architecture/collections"],
+      ["ArchDaily","Proyectos, obras construidas, entrevistas y análisis de arquitectura contemporánea de distintas partes del mundo.","https://www.archdaily.com/"]
+    ]}
+  ];
+  const card = item => '<a class="service-card" data-search="'+esc(item.join(" "))+'" href="'+esc(item[2])+'" target="_blank" rel="noopener noreferrer"><b class="service-mark">DESIGN</b><span><strong>'+esc(item[0])+'</strong><small>'+esc(item[1])+'</small></span><i>↗</i></a>';
+  const design = document.createElement("section");
+  design.className = "section dark-section curated-design";
+  design.id = "diseno";
+  design.innerHTML = '<div class="section-head"><div><p class="eyebrow red">DISEÑO · CULTURA · VIDA COTIDIANA</p><h2>Diseño: dar forma a las ideas y al espacio</h2><p class="section-sub">El diseño conecta pensamiento, función y sensibilidad. Explora cómo transformamos mensajes, objetos, interiores y ciudades mediante decisiones visuales, materiales y espaciales.</p></div></div>' +
+    groups.map(g => '<div class="curated-category"><div class="section-head"><div><p class="eyebrow red">'+g.heading+'</p></div></div><div class="service-grid">'+g.items.map(card).join("")+'</div></div>').join("") +
+    '<p class="disclaimer">Selección editorial para explorar archivos y colecciones. La disponibilidad de imágenes y las condiciones de reutilización dependen de cada institución.</p>';
+  const tech = document.createElement("section");
+  tech.className = "section curated-design";
+  tech.id = "tecnologia-arte";
+  const techItems = [
+    ["Whitney Museum – artport","Galería y archivo de obras creadas para internet: net art, narrativas interactivas, mundos virtuales y proyectos con IA.","https://whitney.org/artport"],
+    ["Ars Electronica Archive","Archivo de arte digital y multimedia desde 1979: instalaciones, animación, arte interactivo, realidad virtual y cruces entre arte y ciencia.","https://ars.electronica.art/archive/en/"],
+    ["Rhizome Archive","Archivo dedicado a preservar obras de internet, net art y proyectos digitales que forman parte de la historia cultural de la red.","https://archive.rhizome.org/"],
+    ["Open Art Institute","Plataforma abierta que reúne obras de colecciones de museos y propone exposiciones digitales para explorar el arte en línea.","https://www.openartinstitute.org/"]
+  ];
+  tech.innerHTML = '<div class="section-head"><div><p class="eyebrow red">ARTE DIGITAL · NUEVOS MEDIOS · INNOVACIÓN</p><h2>Cuando la tecnología se convierte en arte</h2><p class="section-sub">El código, los datos, la inteligencia artificial, la realidad virtual y los medios interactivos también pueden ser lenguajes artísticos. Aquí la tecnología no es solo una herramienta: puede convertirse en materia, concepto y experiencia.</p></div></div><div class="service-grid">'+techItems.map(item=>'<a class="service-card" data-search="'+esc(item.join(" "))+'" href="'+esc(item[2])+'" target="_blank" rel="noopener noreferrer"><b class="service-mark">NEW MEDIA</b><span><strong>'+esc(item[0])+'</strong><small>'+esc(item[1])+'</small></span><i>↗</i></a>').join("")+'</div><p class="disclaimer">Las obras digitales pueden depender de navegadores, software o tecnologías que cambian con el tiempo. Algunas piezas archivadas pueden no ejecutarse en dispositivos actuales.</p>';
+  const literature = document.getElementById("literatura");
+  if (literature) { main.insertBefore(design, literature); main.insertBefore(tech, literature); }
+  else { main.append(design, tech); }
+})();
