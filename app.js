@@ -52,28 +52,97 @@
     font: document.getElementById("font-size-setting"),
     contrast: document.getElementById("contrast-setting"),
     spacing: document.getElementById("spacing-setting"),
-    light: document.getElementById("light-setting")
+    light: document.getElementById("light-setting"),
+    underline: document.getElementById("underline-setting"),
+    motion: document.getElementById("motion-setting")
   };
-  const defaults = {font:"normal",contrast:false,spacing:false,light:false};
-  const read = () => { try { return {...defaults,...JSON.parse(localStorage.getItem("openPlayAccessibility") || "{}")}; } catch { return defaults; } };
-  const apply = settings => {
-    document.documentElement.dataset.textSize = settings.font;
-    document.documentElement.classList.toggle("high-contrast", !!settings.contrast);
-    document.documentElement.classList.toggle("wide-reading", !!settings.spacing);
-    document.documentElement.classList.toggle("light-mode", !!settings.light);
-    controls.font.value = settings.font;
-    controls.contrast.checked = !!settings.contrast;
-    controls.spacing.checked = !!settings.spacing;
-    controls.light.checked = !!settings.light;
+  const defaults = {font:"normal",contrast:false,spacing:false,light:false,underline:false,motion:false};
+  const read = () => {
+    try {
+      const saved = JSON.parse(localStorage.getItem("openPlayAccessibility") || "{}");
+      return {...defaults,...saved,font:["normal","large","xlarge"].includes(saved.font) ? saved.font : "normal"};
+    } catch { return {...defaults}; }
+  };
+  const apply = value => {
+    document.documentElement.dataset.textSize = value.font;
+    document.documentElement.classList.toggle("high-contrast",!!value.contrast);
+    document.documentElement.classList.toggle("wide-reading",!!value.spacing);
+    document.documentElement.classList.toggle("light-mode",!!value.light);
+    document.documentElement.classList.toggle("underline-links",!!value.underline);
+    document.documentElement.classList.toggle("reduce-motion",!!value.motion);
+    Object.entries(controls).forEach(([key,control]) => {
+      if (!control) return;
+      if (key === "font") control.value = value.font;
+      else control.checked = !!value[key];
+    });
   };
   let settings = read();
   apply(settings);
-  const save = () => { settings = {font:controls.font.value,contrast:controls.contrast.checked,spacing:controls.spacing.checked,light:controls.light.checked}; apply(settings); try { localStorage.setItem("openPlayAccessibility",JSON.stringify(settings)); } catch {} };
-  toggle.addEventListener("click", () => { const open = toggle.getAttribute("aria-expanded") !== "true"; toggle.setAttribute("aria-expanded",String(open)); panel.hidden = !open; if(open) panel.querySelector("select").focus(); });
-  Object.values(controls).forEach(control => control.addEventListener("change",save));
-  document.getElementById("reset-accessibility").addEventListener("click",() => { settings = {...defaults}; apply(settings); try { localStorage.removeItem("openPlayAccessibility"); } catch {} controls.font.focus(); });
-  document.addEventListener("keydown",event => { if(event.key === "Escape" && !panel.hidden){ panel.hidden = true; toggle.setAttribute("aria-expanded","false"); toggle.focus(); } });
-})();
+  const save = () => {
+    settings = {font:controls.font.value,contrast:controls.contrast.checked,spacing:controls.spacing.checked,light:controls.light.checked,underline:controls.underline.checked,motion:controls.motion.checked};
+    apply(settings);
+    try { localStorage.setItem("openPlayAccessibility",JSON.stringify(settings)); } catch {}
+  };
+  const closePanel = () => { panel.hidden = true; toggle.setAttribute("aria-expanded","false"); toggle.focus(); };
+  toggle.addEventListener("click",() => {
+    const opening = toggle.getAttribute("aria-expanded") !== "true";
+    toggle.setAttribute("aria-expanded",String(opening));
+    panel.hidden = !opening;
+    if (opening) panel.querySelector("select")?.focus();
+  });
+  Object.values(controls).forEach(control => control?.addEventListener("change",save));
+  document.getElementById("reset-accessibility")?.addEventListener("click",() => {
+    settings = {...defaults}; apply(settings);
+    try { localStorage.removeItem("openPlayAccessibility"); } catch {}
+    controls.font.focus();
+  });
+  document.addEventListener("keydown",event => { if (event.key === "Escape" && !panel.hidden) closePanel(); });
+  document.addEventListener("click",event => {
+    if (!panel.hidden && !panel.contains(event.target) && !toggle.contains(event.target)) {
+      panel.hidden = true; toggle.setAttribute("aria-expanded","false");
+    }
+  });
+
+  // Lectura en voz alta con las voces disponibles en el navegador.
+  const readButton = document.getElementById("read-aloud-start");
+  const pauseButton = document.getElementById("read-aloud-pause");
+  const stopButton = document.getElementById("read-aloud-stop");
+  const rateControl = document.getElementById("speech-rate");
+  const speechStatus = document.getElementById("speech-status");
+  const speechSupported = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+  const setSpeechStatus = message => { if (speechStatus) speechStatus.textContent = message; };
+  if (!speechSupported) {
+    [readButton,pauseButton,stopButton,rateControl].forEach(control => { if (control) control.disabled = true; });
+    setSpeechStatus("La lectura en voz alta no está disponible en este navegador. Puedes usar el lector de pantalla de tu dispositivo.");
+  } else {
+    readButton?.addEventListener("click",() => {
+      const selected = window.getSelection()?.toString().trim();
+      const main = document.querySelector("main");
+      const content = selected || (main?.innerText || "").trim();
+      if (!content) { setSpeechStatus("No se encontró texto para leer."); return; }
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(content.slice(0,18000));
+      utterance.lang = document.documentElement.lang === "en" ? "en-CA" : "es-ES";
+      utterance.rate = Number(rateControl?.value || 1);
+      utterance.onstart = () => setSpeechStatus("Lectura en curso.");
+      utterance.onend = () => setSpeechStatus("Lectura finalizada.");
+      utterance.onerror = () => setSpeechStatus("No fue posible completar la lectura. Prueba otra voz del dispositivo.");
+      window.speechSynthesis.speak(utterance);
+      if (content.length > 18000) setSpeechStatus("Se leerán los primeros 18.000 caracteres. Selecciona un fragmento para escuchar una parte concreta.");
+    });
+    pauseButton?.addEventListener("click",() => {
+      if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+        window.speechSynthesis.pause(); setSpeechStatus("Lectura pausada.");
+      } else if (window.speechSynthesis.paused) {
+        window.speechSynthesis.resume(); setSpeechStatus("Lectura reanudada.");
+      } else setSpeechStatus("Primero inicia la lectura.");
+    });
+    stopButton?.addEventListener("click",() => { window.speechSynthesis.cancel(); setSpeechStatus("Lectura detenida."); });
+    rateControl?.addEventListener("change",() => {
+      if (window.speechSynthesis.speaking) setSpeechStatus("La velocidad se aplicará a la próxima lectura.");
+    });
+    window.addEventListener("pagehide",() => window.speechSynthesis.cancel());
+  }})();
 
 /* Instalación PWA de OPEN PLAY */
 (() => {
