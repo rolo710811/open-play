@@ -6,11 +6,14 @@
   const languageButtons = [...document.querySelectorAll("button[data-lang]")];
 
   if (!root || !database.es || !database.es[key]) {
-    if (root) root.innerHTML = '<h1>Lectura no encontrada</h1><a href="index.html">Volver a OPEN PLAY</a>';
+    let preferred = "es";
+    try { preferred = localStorage.getItem("openPlayLanguage") === "en" ? "en" : "es"; } catch {}
+    if (root) root.innerHTML = preferred === "en" ? '<h1>Reading not found</h1><a href="index.html">Back to OPEN PLAY</a>' : '<h1>Lectura no encontrada</h1><a href="index.html">Volver a OPEN PLAY</a>';
     return;
   }
 
   let lang = "es";
+  try { lang = localStorage.getItem("openPlayLanguage") === "en" ? "en" : "es"; } catch {}
 
   const render = () => {
     const item = (database[lang] && database[lang][key]) || database.es[key];
