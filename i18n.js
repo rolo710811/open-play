@@ -511,9 +511,10 @@
       if (value) el.setAttribute(attr,value);
     }));
     attrs.forEach(([el,attr,es,en]) => { if (el) el.setAttribute(attr, english ? en : es); });
-    document.title = english ? titleEn : titleEs;
+    const isArticlePage = !!document.querySelector(".article-page") || document.body.classList.contains("editorial-page");
+    if (!isArticlePage) document.title = english ? titleEn : titleEs;
     const description = document.querySelector('meta[name="description"]');
-    if (description) description.content = english ? descEn : descEs;
+    if (description && !isArticlePage) description.content = english ? descEn : descEs;
     const languageGroup = document.querySelector(".language-switch");
     if (languageGroup) languageGroup.setAttribute("aria-label", english ? "Language selector" : "Selector de idioma");
     controls.forEach(button => {
