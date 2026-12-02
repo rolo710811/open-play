@@ -10,8 +10,8 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icons/open-play.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/open-play.svg">
-  <title>OPEN PLAY — Cultura, conocimiento y aprendizaje</title>
-  <meta name="description" content="OPEN PLAY: una guía abierta para explorar cultura, arte, historia, fotografía y aprendizaje mediante recursos y colecciones de fuentes confiables.">
+  <title>OPEN PLAY — Cultura, pensamiento y creación</title>
+  <meta name="description" content="OPEN PLAY: un espacio para explorar el pensamiento, la imaginación y las expresiones culturales que dan sentido a nuestra experiencia humana.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -36,9 +36,15 @@
     <a class="brand" href="#inicio" aria-label="OPEN PLAY inicio"><span>OPEN</span><b>PLAY</b><i>●</i></a>
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="nav-home" href="#inicio">Inicio</a>
-      <details class="nav-group"><summary>Ver contenido</summary><div class="nav-menu"><a href="#colombia">Producciones colombianas</a><a href="#cine">Películas</a><a href="#series">Series y televisión</a><a href="#documentales">Documentales</a><a href="#anime">Anime Top 50</a><a href="#cine">Cortometrajes</a><a href="#cine">Cine independiente</a><a href="#cine">Cine internacional</a><a href="#catalogo">Contenido familiar</a></div></details>
-      <details class="nav-group"><summary>En directo</summary><div class="nav-menu"><a href="#series">Canales y televisión</a><a href="#noticias-tv">Noticias del mundo</a><a href="#deportes">Deportes</a></div></details>
-      <details class="nav-group"><summary>Aprender y explorar</summary><div class="nav-menu"><a href="#personaje-destacado">Personaje destacado</a><a href="#comunidad">Comunidad OPEN PLAY</a><a href="#historia">Historia y patrimonio</a><a href="#literatura">Libros y literatura</a><a href="#diana-uribe">Diana Uribe</a><a href="#aprende">Educación y cultura</a><a href="#musica">Música y radio</a><a href="#arte-cultura">Arte y cultura</a><a href="#ciencia">Ciencia y descubrimiento</a><a href="#fotografia">Fotografía y archivos visuales</a><a href="#fotoperiodismo">Fotoperiodismo y actualidad</a><a href="#grandes-fotografos">Fotógrafos y autores</a><a href="#fotografos-historia">Maestros y pioneros</a><a href="#fotografos-latinoamerica">Fotógrafos latinoamericanos</a><a href="#fotografos-actuales">Fotógrafos actuales</a><a href="#aprende">Inclusión y diversidad</a><a href="#aprende">Aprendizaje digital</a></div></details>
+      <a href="#personaje-destacado">Destacado</a>
+      <details class="nav-group"><summary>Arte</summary><div class="nav-menu">
+        <a href="#arte-cultura">Arte y cultura</a><a href="#fotografia">Fotografía</a><a href="#catalogo">Video y cine</a>
+        <a href="#colombia">Cine colombiano</a><a href="#series">Series y televisión</a><a href="#documentales">Documentales</a><a href="#anime">Anime y animación</a>
+        <a href="#musica">Música</a><a href="#diseno">Diseño gráfico, interiores y arquitectura</a><a href="#tecnologia-arte">Tecnología como arte</a>
+        <a href="#literatura">Literatura, escritores y libros</a><a href="#historia">Historia y patrimonio</a><a href="#diana-uribe">Historia y pensamiento · Diana Uribe</a>
+        <a href="#aprende">Educación y conocimiento</a><a href="#arte-paises">Arte y cultura por países</a><a href="#noticias-tv">Periodismo y actualidad</a><a href="#deportes">Deporte y cultura visual</a>
+      </div></details>
+      <a href="#ciencia">Ciencia</a><a href="#comunidad">OPEN PLAY Community</a>
     </nav>
     <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar títulos, historia, deportes..." aria-label="Buscar contenido"></label>
     <button id="install-app" class="install-app-button" type="button" aria-label="Install OPEN PLAY application">Instalar app</button>
@@ -50,44 +56,22 @@
       <div class="hero-shade"></div>
       <div class="hero-content">
         <p class="eyebrow"><span class="live-dot"></span> CULTURA, CONOCIMIENTO Y APRENDIZAJE</p>
-        <h1>Un mundo de<br><em>posibilidades</em><br>para todos.</h1>
-        <p class="hero-copy">Explora el arte, la historia, la fotografía y las ideas que nos ayudan a comprender el mundo. Una selección de museos, archivos, bibliotecas y recursos educativos de acceso abierto.</p>
+        <h1>La cultura como<br><em>memoria viva</em></h1>
+        <p class="hero-copy">El arte y el pensamiento son formas de encuentro: conservan lo que fuimos, cuestionan lo que somos e imaginan lo que todavía podemos llegar a ser. OPEN PLAY reúne voces, obras y conocimientos para mirar el mundo con curiosidad, sensibilidad y sentido crítico.</p>
         <div class="hero-actions"><a class="btn btn-red" href="#arte-cultura">Explorar cultura <span>→</span></a><a class="btn btn-ghost" href="#aprende">Aprender y descubrir</a></div>
-        <div class="hero-note">ABIERTO · INCLUSIVO · PARA DESCUBRIR</div>
+        <div class="hero-note">CULTURA · MEMORIA · IMAGINACIÓN</div>
       </div>
       <div class="hero-side"><span>OPEN PLAY</span><small>CULTURE · KNOWLEDGE · LEARNING</small></div>
     </section>
 
     <section class="quick-links" aria-label="Categorías">
-      <a href="#historia"><span>⌛</span><b>Historia y patrimonio</b><small>Comprender nuestro pasado</small></a>
-      <a href="#arte-cultura"><span>◇</span><b>Arte y cultura</b><small>Obras, artistas y museos</small></a>
-      <a href="#fotografia"><span>▧</span><b>Fotografía</b><small>Autores y archivos visuales</small></a>
-      <a href="#aprende"><span>✦</span><b>Aprendizaje</b><small>Ideas y conocimiento abierto</small></a>
+      <a href="#personaje-destacado"><span>✦</span><b>Destacado</b><small>Una voz que deja huella</small></a>
+      <a href="#arte-cultura"><span>◇</span><b>Arte</b><small>Expresiones de la experiencia humana</small></a>
+      <a href="#diseno"><span>▧</span><b>Diseño</b><small>Ideas que toman forma</small></a>
+      <a href="#ciencia"><span>⌘</span><b>Ciencia</b><small>Preguntar, investigar, comprender</small></a>
     </section>
 
-    <section class="section" id="colombia">
-      <div class="section-head"><div><p class="eyebrow red">HECHO EN COLOMBIA</p><h2>Orgullo colombiano <span>🇨🇴</span></h2><p class="section-sub">Novelas, series y producciones que hacen parte de nuestra memoria audiovisual.</p></div><a class="text-link" href="https://rtvcplay.co/" target="_blank" rel="noopener">Explorar RTVCPlay ↗</a></div>
-      <div class="card-grid" id="colombia-grid">
-        <article class="media-card" data-search="los pecados de ines de hinojosa serie colombiana historia"><div class="poster poster-one"><span>CLÁSICO COLOMBIANO</span><strong>Los pecados<br>de Inés de Hinojosa</strong></div><div class="card-info"><h3>Los pecados de Inés de Hinojosa</h3><p>Serie histórica · Colombia</p><a href="https://rtvcplay.co/" target="_blank" rel="noopener">Buscar en RTVCPlay ↗</a></div></article>
-        <article class="media-card" data-search="senora isabel novela colombiana drama"><div class="poster poster-two"><span>DRAMA</span><strong>Señora<br>Isabel</strong></div><div class="card-info"><h3>Señora Isabel</h3><p>Novela · Colombia</p><a href="https://www.canalrcn.com/" target="_blank" rel="noopener">Canal RCN ↗</a></div></article>
-        <article class="media-card" data-search="dejemonos de vainas comedia colombiana"><div class="poster poster-three"><span>COMEDIA</span><strong>Dejémonos<br>de vainas</strong></div><div class="card-info"><h3>Dejémonos de vainas</h3><p>Comedia · Colombia</p><a href="https://rtvcplay.co/" target="_blank" rel="noopener">Buscar en RTVCPlay ↗</a></div></article>
-        <article class="media-card" data-search="pedro el escamoso novela colombiana comedia"><div class="poster poster-four"><span>FENÓMENO</span><strong>Pedro el<br>Escamoso</strong></div><div class="card-info"><h3>Pedro el Escamoso</h3><p>Novela · Colombia</p><a href="https://www.caracoltv.com/" target="_blank" rel="noopener">Caracol Televisión ↗</a></div></article>
-        <article class="media-card" data-search="pasion de gavilanes novela colombiana"><div class="poster poster-five"><span>ROMANCE</span><strong>Pasión de<br>Gavilanes</strong></div><div class="card-info"><h3>Pasión de Gavilanes</h3><p>Novela · Colombia</p><a href="https://www.canalrcn.com/" target="_blank" rel="noopener">Canal RCN ↗</a></div></article>
-        <article class="media-card" data-search="la reina del flow serie colombiana musica"><div class="poster poster-six"><span>MÚSICA Y ACCIÓN</span><strong>La Reina<br>del Flow</strong></div><div class="card-info"><h3>La Reina del Flow</h3><p>Serie · Colombia</p><a href="https://www.caracoltv.com/" target="_blank" rel="noopener">Caracol Televisión ↗</a></div></article>
-      </div>
-      <p class="disclaimer">La disponibilidad de cada título puede variar. OPEN PLAY dirige a catálogos y canales oficiales; no aloja ni reproduce contenido protegido.</p>
-    </section>
-
-    <section class="section dark-section" id="catalogo">
-      <div class="section-head"><div><p class="eyebrow red">DESCUBRE ALGO NUEVO</p><h2>Explora el catálogo</h2><p class="section-sub">Accesos a bibliotecas gratuitas y legales para encontrar qué ver.</p></div></div>
-      <div class="wide-grid" id="cine">
-        <a class="wide-card archive" href="https://archive.org/details/feature_films" target="_blank" rel="noopener"><span>01 / CINE</span><strong>Películas<br>para descubrir</strong><small>Internet Archive · Colección de cine</small><b class="circle-arrow">↗</b></a>
-        <a class="wide-card public" href="https://www.plex.tv/watch-free/" target="_blank" rel="noopener"><span>02 / STREAMING</span><strong>Canales y películas<br>gratis</strong><small>Plex · Contenido gratuito con anuncios</small><b class="circle-arrow">↗</b></a>
-        <a class="wide-card classic" href="https://cineenlinea.filmoteca.unam.mx/" target="_blank" rel="noopener noreferrer"><span>03 / CULTURA</span><strong>Cine y memoria<br>audiovisual</strong><small>Filmoteca UNAM · Cine gratuito y archivo</small><b class="circle-arrow">↗</b></a>
-      </div>
-    </section>
-
-    <section class="section featured-person-section" id="personaje-destacado">
+<section class="section featured-person-section" id="personaje-destacado">
 <div class="section-head"><div><p class="eyebrow red">PERSONAJE DESTACADO · CULTURA Y FOTOGRAFÍA</p><h2>Una mirada que hizo historia</h2><p class="section-sub">Cada edición destacará a una persona cuya obra, pensamiento o trayectoria haya dejado huella en la cultura.</p></div></div>
 <article class="featured-person-card">
 <a class="featured-person-image" href="https://www.fundacionleomatiz.org/?lang=es" target="_blank" rel="noopener noreferrer" aria-label="Ver imagen y obra de Leo Matiz en la Fundación Leo Matiz"><img src="https://static.wixstatic.com/media/2e6663_d9fde0fc7a5b4d97b9904a32642b95d2~mv2.png/v1/fill/w_980%2Ch_490%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/2e6663_d9fde0fc7a5b4d97b9904a32642b95d2~mv2.png" alt="Retrato de Leo Matiz, fotógrafo colombiano, publicado por la Fundación Leo Matiz" loading="lazy"></a>
@@ -96,123 +80,7 @@
 <p>Su historia nos invita a mirar la fotografía no solo como una imagen, sino como documento, memoria y lenguaje cultural.</p>
 <a class="btn btn-red" href="personaje-leo-matiz.html">Conoce su historia completa <span>→</span></a><small class="image-credit">Imagen: Fundación Leo Matiz. Consulta la fuente original y sus condiciones de uso.</small></div></article></section>
 
-    <section class="section" id="series">
-      <div class="section-head"><div><p class="eyebrow red">PARA MARATONEAR</p><h2>Series y televisión</h2><p class="section-sub">Entra directamente a servicios y canales con opciones gratuitas.</p></div></div>
-      <div class="service-grid">
-        <a class="service-card" href="https://rtvcplay.co/" target="_blank" rel="noopener"><b class="service-mark">RTVC</b><span><strong>RTVCPlay</strong><small>Series, documentales y televisión pública colombiana.</small></span><i>↗</i></a>
-        <a class="service-card" href="https://www.pluto.tv/" target="_blank" rel="noopener"><b class="service-mark purple">PLUTO</b><span><strong>Pluto TV</strong><small>Canales en vivo y contenido bajo demanda gratuito.</small></span><i>↗</i></a>
-        <a class="service-card" href="https://www.youtube.com/" target="_blank" rel="noopener"><b class="service-mark red-mark">▶</b><span><strong>YouTube</strong><small>Canales oficiales, programas y emisiones en directo.</small></span><i>↗</i></a>
-        <a class="service-card" href="https://www.canalrcn.com/" target="_blank" rel="noopener"><b class="service-mark">RCN</b><span><strong>Canal RCN</strong><small>Producciones y contenidos oficiales de Colombia.</small></span><i>↗</i></a>
-        <a class="service-card" href="https://www.caracoltv.com/" target="_blank" rel="noopener"><b class="service-mark">CARACOL</b><span><strong>Caracol Televisión</strong><small>Novelas, series y programas del canal.</small></span><i>↗</i></a>
-        <a class="service-card" href="https://www.senalcolombia.tv/" target="_blank" rel="noopener"><b class="service-mark">Señal</b><span><strong>Señal Colombia</strong><small>Cultura, documentales y programación pública.</small></span><i>↗</i></a>
-        <a class="service-card" href="https://www.documaniatv.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">DOCU</b><span><strong>Documania TV</strong><small>Directorio externo de documentales en español: historia, ciencia, naturaleza y más.</small></span><i>↗</i></a>
-      </div>
-    </section>
-
-
-    <section class="section dark-section" id="documentales">
-      <div class="section-head"><div><p class="eyebrow red">HISTORIAS REALES</p><h2>Documentales y conocimiento</h2><p class="section-sub">Explora documentales y series documentales en canales y plataformas oficiales. La reproducción completa puede requerir una suscripción o acceso mediante tu proveedor de televisión.</p></div></div>
-      <div class="service-grid">
-        <a class="service-card" data-search="documentales canada historia ciencia naturaleza nfb onf" href="https://www.nfb.ca/documentary/" target="_blank" rel="noopener noreferrer"><b class="service-mark">NFB</b><span><strong>NFB / ONF</strong><small>Miles de documentales y animaciones gratuitos, sin anuncios ni suscripción.</small></span><i>↗</i></a>
-                <a class="service-card" data-search="history channel canada documentales historia civilizaciones guerras arqueologia ciencia" href="https://www.youtube.com/@HISTORYCanada" target="_blank" rel="noopener noreferrer"><b class="service-mark">HISTORY</b><span><strong>HISTORY Channel Canada</strong><small>Canal oficial de HISTORY en YouTube: series, episodios, historias y documentales sobre acontecimientos y personajes del pasado.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="national geographic nat geo documentales naturaleza ciencia exploracion historia watch free" href="https://www.youtube.com/@NatGeo" target="_blank" rel="noopener noreferrer"><b class="service-mark">NAT GEO</b><span><strong>National Geographic</strong><small>Canal oficial de National Geographic en YouTube: documentales y videos sobre naturaleza, ciencia, exploración e historia.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="discovery channel discovery plus documentales ciencia naturaleza aventura historia" href="https://www.youtube.com/@DiscoveryLAT" target="_blank" rel="noopener noreferrer"><b class="service-mark">DISCOVERY+</b><span><strong>Discovery Channel – YouTube</strong><small>Canal oficial de Discovery Latinoamérica en YouTube: episodios, series y videos sobre ciencia, naturaleza, aventura y descubrimientos.</small></span><i>↗</i></a>
-<a class="service-card" data-search="dw documentary documentales historia ciencia politica actualidad" href="https://www.youtube.com/@DWDocumentary" target="_blank" rel="noopener noreferrer"><b class="service-mark">DW</b><span><strong>DW Documentary</strong><small>Documentales internacionales sobre historia, ciencia, sociedad y actualidad.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="arte tv documentales cultura cine historia europa" href="https://www.arte.tv/" target="_blank" rel="noopener noreferrer"><b class="service-mark">ARTE</b><span><strong>ARTE.tv</strong><small>Documentales, cultura, arte y cine. La disponibilidad depende del país.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="documania tv documentales español historia ciencia naturaleza" href="https://www.documaniatv.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">DOCU</b><span><strong>Documania TV</strong><small>Portal externo de documentales en español; revisa sus condiciones y anuncios.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="pbs documentaries science nature history" href="https://www.pbs.org/" target="_blank" rel="noopener noreferrer"><b class="service-mark">PBS</b><span><strong>PBS</strong><small>Programas y documentales educativos; algunos contenidos tienen límites geográficos.</small></span><i>↗</i></a>
-      </div>
-      <p class="disclaimer">OPEN PLAY funciona como guía de descubrimiento y enlaza a los sitios originales. La disponibilidad puede cambiar según el país.</p>
-    </section>
-
-    <section class="section" id="anime">
-      <div class="section-head"><div><p class="eyebrow red">ANIMACIÓN JAPONESA</p><h2>Anime para todos los gustos</h2><p class="section-sub">Opciones legales con selecciones gratuitas, anuncios o canales oficiales. No todos los títulos están disponibles en Canadá.</p></div></div>
-      <div class="service-grid">
-        <a class="service-card" data-search="anime tubi naruto peliculas series anime gratis" href="https://tubitv.com/category/anime" target="_blank" rel="noopener noreferrer"><b class="service-mark">TUBI</b><span><strong>Tubi – Anime</strong><small>Anime gratuito con anuncios; el catálogo cambia por región.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="anime pluto tv canales anime gratis" href="https://pluto.tv/" target="_blank" rel="noopener noreferrer"><b class="service-mark purple">PLUTO</b><span><strong>Pluto TV</strong><small>Canales gratuitos y programación de anime cuando está disponible.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="retrocrush anime clasico japonés" href="https://www.retrocrush.tv/" target="_blank" rel="noopener noreferrer"><b class="service-mark">RETRO</b><span><strong>RetroCrush</strong><small>Anime clásico y de culto; confirma disponibilidad desde Canadá.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="pokemon anime episodios oficiales youtube" href="https://www.youtube.com/@Pokemon" target="_blank" rel="noopener noreferrer"><b class="service-mark">PKMN</b><span><strong>Pokémon – Canal oficial</strong><small>Videos y episodios seleccionados publicados oficialmente.</small></span><i>↗</i></a>
-      </div>
-      <p class="disclaimer">Para series recientes y temporadas completas puede ser necesaria una suscripción. Evitamos enlaces a copias no autorizadas.</p>
-    </section>
-
-
-    <section class="section dark-section" id="deportes">
-      <div class="section-head"><div><p class="eyebrow red">EN VIVO Y BAJO DEMANDA</p><h2>Eventos deportivos gratuitos</h2><p class="section-sub">Transmisiones oficiales, competencias seleccionadas, repeticiones y resúmenes. La programación depende de los derechos y la región.</p></div></div>
-      <div class="service-grid">
-        <a class="service-card" data-search="cbc gem deportes en vivo canada hockey olympics sports" href="https://gem.cbc.ca/" target="_blank" rel="noopener noreferrer"><b class="service-mark">CBC</b><span><strong>CBC Gem</strong><small>Deportes y eventos seleccionados en Canadá; parte del contenido es gratuito.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="fifa plus futbol partidos en vivo archivo mundial gratis" href="https://www.fifa.com/en/watch" target="_blank" rel="noopener noreferrer"><b class="service-mark">FIFA+</b><span><strong>FIFA+</strong><small>Partidos seleccionados en vivo, archivo de fútbol, documentales y repeticiones gratuitas.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="red bull tv deportes extremos carreras surf ciclismo snowboard en vivo" href="https://www.redbull.com/ca-en/events" target="_blank" rel="noopener noreferrer"><b class="service-mark">RED BULL</b><span><strong>Red Bull TV</strong><small>Eventos y videos gratuitos de deportes extremos, ciclismo, surf, nieve y motor.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="olympics olympic channel deportes highlights replays" href="https://olympics.com/en/" target="_blank" rel="noopener noreferrer"><b class="service-mark">OLYMPIC</b><span><strong>Olympics.com</strong><small>Videos, resúmenes, historias y repeticiones olímpicas gratuitas.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="youtube deportes canales oficiales transmisiones ligas federaciones" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark red-mark">▶</b><span><strong>YouTube – Canales oficiales</strong><small>Federaciones y ligas publican partidos, eventos y resúmenes gratuitos.</small></span><i>↗</i></a>
-      </div>
-      <p class="disclaimer">No todos los partidos de las grandes ligas se transmiten gratis. Evitamos páginas de retransmisión no autorizada; consulta siempre la programación oficial.</p>
-    </section>
-
-    <section class="section" id="historia">
-      <div class="section-head"><div><p class="eyebrow red">MEMORIA Y CIVILIZACIONES</p><h2>Historia y patrimonio</h2><p class="section-sub">Museos, archivos, bibliotecas y proyectos educativos para explorar la historia de Colombia y del mundo.</p></div></div>
-      <div class="service-grid">
-        <a class="service-card" data-search="banrepcultural biblioteca virtual historia colombia archivos patrimonio" href="https://www.banrepcultural.org/biblioteca-virtual" target="_blank" rel="noopener noreferrer"><b class="service-mark">BANREP</b><span><strong>Biblioteca Virtual Banrepcultural</strong><small>Libros, documentos, archivos sonoros y exposiciones sobre Colombia.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="senal memoria radio television historia colombia archivo audiovisual" href="https://www.senalmemoria.co/" target="_blank" rel="noopener noreferrer"><b class="service-mark">SEÑAL</b><span><strong>Señal Memoria</strong><small>Archivo histórico de radio y televisión de Colombia.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="world history encyclopedia historia antigua civilizaciones" href="https://www.worldhistory.org/" target="_blank" rel="noopener noreferrer"><b class="service-mark">WHE</b><span><strong>World History Encyclopedia</strong><small>Artículos educativos sobre historia antigua, culturas y civilizaciones.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="europeana historia patrimonio museos archivos digitales europa" href="https://www.europeana.eu/" target="_blank" rel="noopener noreferrer"><b class="service-mark">EURO</b><span><strong>Europeana</strong><small>Fotografías, mapas, obras de arte, documentos y colecciones históricas.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="library of congress digital collections history documents" href="https://www.loc.gov/collections/" target="_blank" rel="noopener noreferrer"><b class="service-mark">LOC</b><span><strong>Library of Congress</strong><small>Fotografías, mapas, manuscritos, periódicos y documentos históricos.</small></span><i>↗</i></a>
-              <a class="service-card" data-search="dpla digital public library america archivos historia fotografias documentos mapas" href="https://dp.la/" target="_blank" rel="noopener noreferrer"><b class="service-mark">DPLA</b><span><strong>Digital Public Library of America</strong><small>Fotografías, documentos, mapas y colecciones digitales de bibliotecas, archivos y museos de Estados Unidos.</small></span><i>↗</i></a>
-</div>
-    </section>
-
-    <section class="section dark-section" id="literatura">
-      <div class="section-head"><div><p class="eyebrow red">LEER Y ESCUCHAR</p><h2>Literatura y bibliotecas digitales</h2><p class="section-sub">Clásicos, literatura en español, libros electrónicos y audiolibros de acceso gratuito.</p></div></div>
-      <div class="service-grid">
-        <a class="service-card" data-search="project gutenberg libros ebooks literatura clasica gratis" href="https://www.gutenberg.org/" target="_blank" rel="noopener noreferrer"><b class="service-mark">PG</b><span><strong>Project Gutenberg</strong><small>Libros gratuitos de dominio público para leer en línea o descargar.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="biblioteca virtual miguel cervantes literatura espanola hispanoamericana" href="https://www.cervantesvirtual.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">CERVANTES</b><span><strong>Biblioteca Virtual Miguel de Cervantes</strong><small>Literatura española e hispanoamericana, autores, obras y estudios.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="librivox audiolibros gratuitos dominio publico español" href="https://librivox.org/" target="_blank" rel="noopener noreferrer"><b class="service-mark">LIBRI</b><span><strong>LibriVox</strong><small>Audiolibros gratuitos de obras de dominio público, leídos por voluntarios.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="biblioteca virtual banco republica colombia libros literatura autores colombianos" href="https://babel.banrepcultural.org/digital/" target="_blank" rel="noopener noreferrer"><b class="service-mark">BLAA</b><span><strong>Biblioteca Virtual del Banco de la República</strong><small>Libros, manuscritos, prensa histórica y patrimonio literario colombiano.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="internet archive books biblioteca digital libros" href="https://archive.org/details/texts" target="_blank" rel="noopener noreferrer"><b class="service-mark">IA</b><span><strong>Internet Archive – Books</strong><small>Biblioteca digital con libros y publicaciones; algunos títulos requieren préstamo digital.</small></span><i>↗</i></a>
-      </div>
-      <p class="disclaimer">La disponibilidad y los derechos de cada libro dependen del país. Project Gutenberg se centra principalmente en obras cuyo copyright ha expirado en Estados Unidos.</p>
-    </section>
-
-    <section class="section" id="diana-uribe">
-      <div class="section-head"><div><p class="eyebrow red">HISTORIA CONTADA EN ESPAÑOL</p><h2>Diana Uribe</h2><p class="section-sub">La historiadora y divulgadora colombiana: viajes por la historia, las culturas, la música, el cine y los acontecimientos del mundo.</p></div></div>
-      <div class="service-grid">
-        <a class="service-card" data-search="diana uribe sitio oficial podcast historia colombia" href="https://www.dianauribe.fm/" target="_blank" rel="noopener noreferrer"><b class="service-mark">DU</b><span><strong>DianaUribe.fm – Sitio oficial</strong><small>Podcast, series de historia y contenidos especiales.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="diana uribe youtube historia podcast videos" href="https://www.youtube.com/@DianaUribefm" target="_blank" rel="noopener noreferrer"><b class="service-mark red-mark">▶</b><span><strong>Canal oficial de YouTube</strong><small>Videos y episodios sobre historia universal, Colombia, cultura y actualidad.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="cultopedia diana uribe historia mundial guerras revoluciones divulgacion cultural youtube" href="https://www.youtube.com/@cultopedia" target="_blank" rel="noopener noreferrer"><b class="service-mark red-mark">▶</b><span><strong>Cultopedia – Canal de historia de Diana Uribe</strong><small>Series y narraciones sobre historia mundial, guerras, revoluciones, culturas y divulgación cultural.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="diana uribe podcast apple podcasts historia" href="https://podcasts.apple.com/ca/podcast/dianauribe-fm/id1440323217" target="_blank" rel="noopener noreferrer"><b class="service-mark">POD</b><span><strong>DianaUribe.fm – Podcast</strong><small>Escucha episodios desde plataformas de podcast.</small></span><i>↗</i></a>
-      </div>
-      <p class="disclaimer">Los enlaces llevan a sus canales oficiales. Algunos contenidos o series especiales pueden tener condiciones de acceso propias.</p>
-    </section>
-
-
-    <section class="section dark-section" id="noticias-tv">
-      <div class="section-head"><div><p class="eyebrow red">NOTICIAS Y SEÑALES INTERNACIONALES</p><h2>Canales de televisión y noticias del mundo</h2><p class="section-sub">Señales oficiales, noticias en directo y programación internacional. El acceso puede variar según el país y los derechos de emisión.</p></div></div>
-      <div class="service-grid">
-        <a class="service-card" data-search="rt russia today rt en español noticias internacional televisión en vivo" href="https://rtespanol.com/programas/documentales" target="_blank" rel="noopener noreferrer"><b class="service-mark">RT</b><span><strong>RT en Español</strong><small>Noticias, programas y actualidad internacional. Consulta la señal y los contenidos disponibles desde Canadá.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="france 24 español noticias directo televisión internacional" href="https://www.france24.com/es/" target="_blank" rel="noopener noreferrer"><b class="service-mark">F24</b><span><strong>France 24 en Español</strong><small>Noticias internacionales y señal en directo en español.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="euronews español noticias directo europa mundo" href="https://es.euronews.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">EURO</b><span><strong>Euronews en Español</strong><small>Actualidad europea e internacional, videos y emisiones.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="al jazeera english live news international" href="https://www.aljazeera.com/watch_now/" target="_blank" rel="noopener noreferrer"><b class="service-mark">AJ</b><span><strong>Al Jazeera English</strong><small>Noticias internacionales y transmisión en directo en inglés.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="teleSUR español noticias latinoamerica señal en vivo" href="https://www.telesurtv.net/" target="_blank" rel="noopener noreferrer"><b class="service-mark">TS</b><span><strong>teleSUR</strong><small>Noticias y actualidad de América Latina en español.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="dw español noticias directo alemania mundo" href="https://www.dw.com/es/" target="_blank" rel="noopener noreferrer"><b class="service-mark">DW</b><span><strong>DW Español</strong><small>Noticias, reportajes, análisis y programas desde Alemania.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="cgtn español noticias china internacional televisión" href="https://espanol.cgtn.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">CGTN</b><span><strong>CGTN Español</strong><small>Noticias y programas internacionales en español.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="rtve canal 24 horas noticias directo españa" href="https://www.rtve.es/play/videos/directo/canal-24h/" target="_blank" rel="noopener noreferrer"><b class="service-mark">24H</b><span><strong>RTVE – Canal 24h</strong><small>Canal informativo público de España; revisa posibles restricciones geográficas.</small></span><i>↗</i></a>
-      </div>
-      <div class="section-head"><div><p class="eyebrow red">VOCES DE AMÉRICA LATINA</p><h2>Más noticias por país</h2><p class="section-sub">Accede a los portales oficiales de canales colombianos, argentinos, mexicanos y chilenos. Las emisiones en directo pueden tener horarios o restricciones regionales.</p></div></div>
-      <div class="service-grid">
-        <a class="service-card" data-search="ntn24 colombia noticias latinoamerica internacional en vivo" href="https://www.ntn24.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">NTN24</b><span><strong>NTN24 – Colombia</strong><small>Noticias de Colombia y cobertura continua de América Latina e internacional.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="canal trece colombia señal en vivo cultura musica noticias" href="https://canaltrece.com.co/senalen-vivo/canaltrece/" target="_blank" rel="noopener noreferrer"><b class="service-mark">TRECE</b><span><strong>Canal Trece – Colombia</strong><small>Señal en vivo del canal público regional, con cultura, música y actualidad.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="canal capital bogota colombia television publica en vivo" href="https://www.canalcapital.gov.co/" target="_blank" rel="noopener noreferrer"><b class="service-mark">CAPITAL</b><span><strong>Canal Capital – Colombia</strong><small>Televisión pública de Bogotá: información, cultura y contenidos ciudadanos.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="teleantioquia canal regional colombia noticias programas" href="https://www.teleantioquia.co/" target="_blank" rel="noopener noreferrer"><b class="service-mark">TA</b><span><strong>Teleantioquia – Colombia</strong><small>Canal público regional con noticias y programación de Antioquia.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="telepacifico canal regional colombia noticias cultura" href="https://telepacifico.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">TP</b><span><strong>Telepacífico – Colombia</strong><small>Televisión pública del Pacífico colombiano, cultura y actualidad regional.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="tn todo noticias argentina en vivo actualidad" href="https://tn.com.ar/" target="_blank" rel="noopener noreferrer"><b class="service-mark">TN</b><span><strong>TN – Todo Noticias / Argentina</strong><small>Noticias, entrevistas y cobertura de la actualidad argentina.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="c5n argentina noticias señal en vivo" href="https://www.c5n.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">C5N</b><span><strong>C5N – Argentina</strong><small>Canal informativo argentino con noticias, análisis y coberturas especiales.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="milenio noticias mexico television actualidad" href="https://www.milenio.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">MILENIO</b><span><strong>Milenio – México</strong><small>Noticias, entrevistas y seguimiento de la actualidad mexicana.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="24 horas tvn chile noticias señal en vivo" href="https://www.24horas.cl/" target="_blank" rel="noopener noreferrer"><b class="service-mark">24H</b><span><strong>24 Horas TVN – Chile</strong><small>Canal informativo chileno con noticias y transmisiones especiales.</small></span><i>↗</i></a>
-      </div>
-      <p class="disclaimer">RT es un medio financiado por el Estado ruso. Como con cualquier canal informativo, recomendamos contrastar sus noticias con otras fuentes y consultar distintas perspectivas. OPEN PLAY facilita el acceso a los sitios oficiales, no respalda editorialmente sus contenidos.</p>
-    </section>
-    
-    <section class="section dark-section" id="arte-cultura">
+<section class="section dark-section" id="arte-cultura">
       <div class="section-head"><div><p class="eyebrow red">MUSEOS, ARTISTAS Y COLECCIONES</p><h2>Arte y cultura del mundo</h2><p class="section-sub">Explora obras, movimientos artísticos, exposiciones virtuales y colecciones de museos.</p></div></div>
       <div class="service-grid">
         <a class="service-card" data-search="google arts culture arte exposiciones virtuales museos artistas" href="https://artsandculture.google.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">G&C</b><span><strong>Google Arts & Culture</strong><small>Exposiciones virtuales, obras, artistas y recorridos por museos y colecciones de todo el mundo.</small></span><i>↗</i></a>
@@ -223,19 +91,7 @@
 </div>
     </section>
 
-
-    <section class="section dark-section" id="ciencia">
-      <div class="section-head"><div><p class="eyebrow red">EL UNIVERSO, LA TIERRA Y LA INVESTIGACIÓN</p><h2>Ciencia y descubrimiento</h2><p class="section-sub">Imágenes, videos y recursos educativos para explorar el espacio, nuestro planeta y los avances científicos.</p></div></div>
-      <div class="service-grid">
-        <a class="service-card" data-search="nasa images video library espacio astronomia tierra planetas misiones espaciales ciencia" href="https://images.nasa.gov/" target="_blank" rel="noopener noreferrer"><b class="service-mark">NASA</b><span><strong>NASA Image and Video Library</strong><small>Busca y explora fotografías, videos y archivos de audio de misiones espaciales, la Tierra, astronomía y aeronáutica.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="nasa earth observatory fotografia satelital clima tierra océanos ciencia" href="https://earthobservatory.nasa.gov/" target="_blank" rel="noopener noreferrer"><b class="service-mark">NASA EARTH</b><span><strong>NASA Earth Observatory</strong><small>Imágenes, reportajes y datos visuales sobre el clima, los océanos, los ecosistemas y los cambios del planeta.</small></span><i>↗</i></a>
-        <a class="service-card" data-search="nasa scientific visualization studio animaciones videos ciencia espacio tierra" href="https://svs.gsfc.nasa.gov/" target="_blank" rel="noopener noreferrer"><b class="service-mark">NASA SVS</b><span><strong>NASA Scientific Visualization Studio</strong><small>Visualizaciones científicas, animaciones y videos sobre fenómenos terrestres y espaciales.</small></span><i>↗</i></a>
-      </div>
-      <p class="disclaimer">La mayoría de los materiales de NASA son de acceso público, pero algunas imágenes pueden incluir derechos de terceros, marcas o restricciones. Revisa las pautas de uso y los créditos de cada recurso.</p>
-    </section>
-
-
-    <section class="section" id="fotografia">
+<section class="section" id="fotografia">
       <div class="section-head"><div><p class="eyebrow red">IMÁGENES QUE CUENTAN HISTORIAS</p><h2>Fotografía y archivos visuales</h2><p class="section-sub">Fotografía histórica, colecciones de museos, imágenes de dominio público y recursos para investigar la memoria visual.</p></div></div>
       <div class="service-grid">
         <a class="service-card" data-search="smithsonian open access fotografia imagenes museo colecciones archivos CC0" href="https://www.si.edu/openaccess" target="_blank" rel="noopener noreferrer"><b class="service-mark">SMITHSONIAN</b><span><strong>Smithsonian Open Access</strong><small>Millones de imágenes y objetos digitales de museos, bibliotecas, archivos y centros de investigación; identifica los recursos CC0 para reutilizarlos.</small></span><i>↗</i></a>
@@ -304,6 +160,143 @@
       <p class="disclaimer">Los enlaces conducen a perfiles de fotógrafos, portafolios, exposiciones y registros de colecciones institucionales. La disponibilidad de obras y biografías varía según cada autor; cuando no existe una página individual fiable, se enlaza a una colección o archivo especializado claramente identificado.</p><p class="disclaimer">Esta selección es editorial y abierta: no pretende establecer un ranking definitivo. Incluye distintas épocas, países, géneros y perspectivas. Algunos autores históricos ya fallecieron; los nombres contemporáneos representan trayectorias y proyectos de distintas generaciones. Para estudiar o reutilizar fotografías, consulta siempre la fuente original, los créditos y las licencias.</p>
     </section>
 
+<section class="section dark-section" id="catalogo">
+      <div class="section-head"><div><p class="eyebrow red">DESCUBRE ALGO NUEVO</p><h2>Video y cine: historias que nos transforman</h2><p class="section-sub">Cine, memoria audiovisual y narrativas que amplían nuestra forma de comprender el mundo.</p></div></div>
+      <div class="wide-grid" id="cine">
+        <a class="wide-card archive" href="https://archive.org/details/feature_films" target="_blank" rel="noopener"><span>01 / CINE</span><strong>Películas<br>para descubrir</strong><small>Internet Archive · Colección de cine</small><b class="circle-arrow">↗</b></a>
+        <a class="wide-card public" href="https://www.plex.tv/watch-free/" target="_blank" rel="noopener"><span>02 / STREAMING</span><strong>Canales y películas<br>gratis</strong><small>Plex · Contenido gratuito con anuncios</small><b class="circle-arrow">↗</b></a>
+        <a class="wide-card classic" href="https://cineenlinea.filmoteca.unam.mx/" target="_blank" rel="noopener noreferrer"><span>03 / CULTURA</span><strong>Cine y memoria<br>audiovisual</strong><small>Filmoteca UNAM · Cine gratuito y archivo</small><b class="circle-arrow">↗</b></a>
+      </div>
+    </section>
+
+<section class="section" id="colombia">
+      <div class="section-head"><div><p class="eyebrow red">HECHO EN COLOMBIA</p><h2>Orgullo colombiano <span>🇨🇴</span></h2><p class="section-sub">Novelas, series y producciones que hacen parte de nuestra memoria audiovisual.</p></div><a class="text-link" href="https://rtvcplay.co/" target="_blank" rel="noopener">Explorar RTVCPlay ↗</a></div>
+      <div class="card-grid" id="colombia-grid">
+        <article class="media-card" data-search="los pecados de ines de hinojosa serie colombiana historia"><div class="poster poster-one"><span>CLÁSICO COLOMBIANO</span><strong>Los pecados<br>de Inés de Hinojosa</strong></div><div class="card-info"><h3>Los pecados de Inés de Hinojosa</h3><p>Serie histórica · Colombia</p><a href="https://rtvcplay.co/" target="_blank" rel="noopener">Buscar en RTVCPlay ↗</a></div></article>
+        <article class="media-card" data-search="senora isabel novela colombiana drama"><div class="poster poster-two"><span>DRAMA</span><strong>Señora<br>Isabel</strong></div><div class="card-info"><h3>Señora Isabel</h3><p>Novela · Colombia</p><a href="https://www.canalrcn.com/" target="_blank" rel="noopener">Canal RCN ↗</a></div></article>
+        <article class="media-card" data-search="dejemonos de vainas comedia colombiana"><div class="poster poster-three"><span>COMEDIA</span><strong>Dejémonos<br>de vainas</strong></div><div class="card-info"><h3>Dejémonos de vainas</h3><p>Comedia · Colombia</p><a href="https://rtvcplay.co/" target="_blank" rel="noopener">Buscar en RTVCPlay ↗</a></div></article>
+        <article class="media-card" data-search="pedro el escamoso novela colombiana comedia"><div class="poster poster-four"><span>FENÓMENO</span><strong>Pedro el<br>Escamoso</strong></div><div class="card-info"><h3>Pedro el Escamoso</h3><p>Novela · Colombia</p><a href="https://www.caracoltv.com/" target="_blank" rel="noopener">Caracol Televisión ↗</a></div></article>
+        <article class="media-card" data-search="pasion de gavilanes novela colombiana"><div class="poster poster-five"><span>ROMANCE</span><strong>Pasión de<br>Gavilanes</strong></div><div class="card-info"><h3>Pasión de Gavilanes</h3><p>Novela · Colombia</p><a href="https://www.canalrcn.com/" target="_blank" rel="noopener">Canal RCN ↗</a></div></article>
+        <article class="media-card" data-search="la reina del flow serie colombiana musica"><div class="poster poster-six"><span>MÚSICA Y ACCIÓN</span><strong>La Reina<br>del Flow</strong></div><div class="card-info"><h3>La Reina del Flow</h3><p>Serie · Colombia</p><a href="https://www.caracoltv.com/" target="_blank" rel="noopener">Caracol Televisión ↗</a></div></article>
+      </div>
+      <p class="disclaimer">La disponibilidad de cada título puede variar. OPEN PLAY dirige a catálogos y canales oficiales; no aloja ni reproduce contenido protegido.</p>
+    </section>
+
+<section class="section" id="series">
+      <div class="section-head"><div><p class="eyebrow red">PARA MARATONEAR</p><h2>Series y televisión</h2><p class="section-sub">Entra directamente a servicios y canales con opciones gratuitas.</p></div></div>
+      <div class="service-grid">
+        <a class="service-card" href="https://rtvcplay.co/" target="_blank" rel="noopener"><b class="service-mark">RTVC</b><span><strong>RTVCPlay</strong><small>Series, documentales y televisión pública colombiana.</small></span><i>↗</i></a>
+        <a class="service-card" href="https://www.pluto.tv/" target="_blank" rel="noopener"><b class="service-mark purple">PLUTO</b><span><strong>Pluto TV</strong><small>Canales en vivo y contenido bajo demanda gratuito.</small></span><i>↗</i></a>
+        <a class="service-card" href="https://www.youtube.com/" target="_blank" rel="noopener"><b class="service-mark red-mark">▶</b><span><strong>YouTube</strong><small>Canales oficiales, programas y emisiones en directo.</small></span><i>↗</i></a>
+        <a class="service-card" href="https://www.canalrcn.com/" target="_blank" rel="noopener"><b class="service-mark">RCN</b><span><strong>Canal RCN</strong><small>Producciones y contenidos oficiales de Colombia.</small></span><i>↗</i></a>
+        <a class="service-card" href="https://www.caracoltv.com/" target="_blank" rel="noopener"><b class="service-mark">CARACOL</b><span><strong>Caracol Televisión</strong><small>Novelas, series y programas del canal.</small></span><i>↗</i></a>
+        <a class="service-card" href="https://www.senalcolombia.tv/" target="_blank" rel="noopener"><b class="service-mark">Señal</b><span><strong>Señal Colombia</strong><small>Cultura, documentales y programación pública.</small></span><i>↗</i></a>
+        <a class="service-card" href="https://www.documaniatv.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">DOCU</b><span><strong>Documania TV</strong><small>Directorio externo de documentales en español: historia, ciencia, naturaleza y más.</small></span><i>↗</i></a>
+      </div>
+    </section>
+
+<section class="section dark-section" id="documentales">
+      <div class="section-head"><div><p class="eyebrow red">HISTORIAS REALES</p><h2>Documentales y conocimiento</h2><p class="section-sub">Explora documentales y series documentales en canales y plataformas oficiales. La reproducción completa puede requerir una suscripción o acceso mediante tu proveedor de televisión.</p></div></div>
+      <div class="service-grid">
+        <a class="service-card" data-search="documentales canada historia ciencia naturaleza nfb onf" href="https://www.nfb.ca/documentary/" target="_blank" rel="noopener noreferrer"><b class="service-mark">NFB</b><span><strong>NFB / ONF</strong><small>Miles de documentales y animaciones gratuitos, sin anuncios ni suscripción.</small></span><i>↗</i></a>
+                <a class="service-card" data-search="history channel canada documentales historia civilizaciones guerras arqueologia ciencia" href="https://www.youtube.com/@HISTORYCanada" target="_blank" rel="noopener noreferrer"><b class="service-mark">HISTORY</b><span><strong>HISTORY Channel Canada</strong><small>Canal oficial de HISTORY en YouTube: series, episodios, historias y documentales sobre acontecimientos y personajes del pasado.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="national geographic nat geo documentales naturaleza ciencia exploracion historia watch free" href="https://www.youtube.com/@NatGeo" target="_blank" rel="noopener noreferrer"><b class="service-mark">NAT GEO</b><span><strong>National Geographic</strong><small>Canal oficial de National Geographic en YouTube: documentales y videos sobre naturaleza, ciencia, exploración e historia.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="discovery channel discovery plus documentales ciencia naturaleza aventura historia" href="https://www.youtube.com/@DiscoveryLAT" target="_blank" rel="noopener noreferrer"><b class="service-mark">DISCOVERY+</b><span><strong>Discovery Channel – YouTube</strong><small>Canal oficial de Discovery Latinoamérica en YouTube: episodios, series y videos sobre ciencia, naturaleza, aventura y descubrimientos.</small></span><i>↗</i></a>
+<a class="service-card" data-search="dw documentary documentales historia ciencia politica actualidad" href="https://www.youtube.com/@DWDocumentary" target="_blank" rel="noopener noreferrer"><b class="service-mark">DW</b><span><strong>DW Documentary</strong><small>Documentales internacionales sobre historia, ciencia, sociedad y actualidad.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="arte tv documentales cultura cine historia europa" href="https://www.arte.tv/" target="_blank" rel="noopener noreferrer"><b class="service-mark">ARTE</b><span><strong>ARTE.tv</strong><small>Documentales, cultura, arte y cine. La disponibilidad depende del país.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="documania tv documentales español historia ciencia naturaleza" href="https://www.documaniatv.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">DOCU</b><span><strong>Documania TV</strong><small>Portal externo de documentales en español; revisa sus condiciones y anuncios.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="pbs documentaries science nature history" href="https://www.pbs.org/" target="_blank" rel="noopener noreferrer"><b class="service-mark">PBS</b><span><strong>PBS</strong><small>Programas y documentales educativos; algunos contenidos tienen límites geográficos.</small></span><i>↗</i></a>
+      </div>
+      <p class="disclaimer">OPEN PLAY funciona como guía de descubrimiento y enlaza a los sitios originales. La disponibilidad puede cambiar según el país.</p>
+    </section>
+
+<section class="section" id="anime">
+      <div class="section-head"><div><p class="eyebrow red">ANIMACIÓN Y CULTURA VISUAL</p><h2>Anime y animación</h2><p class="section-sub">Opciones legales con selecciones gratuitas, anuncios o canales oficiales. No todos los títulos están disponibles en Canadá.</p></div></div>
+      <div class="service-grid">
+        <a class="service-card" data-search="anime tubi naruto peliculas series anime gratis" href="https://tubitv.com/category/anime" target="_blank" rel="noopener noreferrer"><b class="service-mark">TUBI</b><span><strong>Tubi – Anime</strong><small>Anime gratuito con anuncios; el catálogo cambia por región.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="anime pluto tv canales anime gratis" href="https://pluto.tv/" target="_blank" rel="noopener noreferrer"><b class="service-mark purple">PLUTO</b><span><strong>Pluto TV</strong><small>Canales gratuitos y programación de anime cuando está disponible.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="retrocrush anime clasico japonés" href="https://www.retrocrush.tv/" target="_blank" rel="noopener noreferrer"><b class="service-mark">RETRO</b><span><strong>RetroCrush</strong><small>Anime clásico y de culto; confirma disponibilidad desde Canadá.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="pokemon anime episodios oficiales youtube" href="https://www.youtube.com/@Pokemon" target="_blank" rel="noopener noreferrer"><b class="service-mark">PKMN</b><span><strong>Pokémon – Canal oficial</strong><small>Videos y episodios seleccionados publicados oficialmente.</small></span><i>↗</i></a>
+      </div>
+      <p class="disclaimer">Para series recientes y temporadas completas puede ser necesaria una suscripción. Evitamos enlaces a copias no autorizadas.</p>
+    </section>
+
+<section class="section dark-section" id="noticias-tv">
+      <div class="section-head"><div><p class="eyebrow red">NOTICIAS Y SEÑALES INTERNACIONALES</p><h2>Canales de televisión y noticias del mundo</h2><p class="section-sub">Señales oficiales, noticias en directo y programación internacional. El acceso puede variar según el país y los derechos de emisión.</p></div></div>
+      <div class="service-grid">
+        <a class="service-card" data-search="rt russia today rt en español noticias internacional televisión en vivo" href="https://rtespanol.com/programas/documentales" target="_blank" rel="noopener noreferrer"><b class="service-mark">RT</b><span><strong>RT en Español</strong><small>Noticias, programas y actualidad internacional. Consulta la señal y los contenidos disponibles desde Canadá.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="france 24 español noticias directo televisión internacional" href="https://www.france24.com/es/" target="_blank" rel="noopener noreferrer"><b class="service-mark">F24</b><span><strong>France 24 en Español</strong><small>Noticias internacionales y señal en directo en español.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="euronews español noticias directo europa mundo" href="https://es.euronews.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">EURO</b><span><strong>Euronews en Español</strong><small>Actualidad europea e internacional, videos y emisiones.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="al jazeera english live news international" href="https://www.aljazeera.com/watch_now/" target="_blank" rel="noopener noreferrer"><b class="service-mark">AJ</b><span><strong>Al Jazeera English</strong><small>Noticias internacionales y transmisión en directo en inglés.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="teleSUR español noticias latinoamerica señal en vivo" href="https://www.telesurtv.net/" target="_blank" rel="noopener noreferrer"><b class="service-mark">TS</b><span><strong>teleSUR</strong><small>Noticias y actualidad de América Latina en español.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="dw español noticias directo alemania mundo" href="https://www.dw.com/es/" target="_blank" rel="noopener noreferrer"><b class="service-mark">DW</b><span><strong>DW Español</strong><small>Noticias, reportajes, análisis y programas desde Alemania.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="cgtn español noticias china internacional televisión" href="https://espanol.cgtn.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">CGTN</b><span><strong>CGTN Español</strong><small>Noticias y programas internacionales en español.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="rtve canal 24 horas noticias directo españa" href="https://www.rtve.es/play/videos/directo/canal-24h/" target="_blank" rel="noopener noreferrer"><b class="service-mark">24H</b><span><strong>RTVE – Canal 24h</strong><small>Canal informativo público de España; revisa posibles restricciones geográficas.</small></span><i>↗</i></a>
+      </div>
+      <div class="section-head"><div><p class="eyebrow red">VOCES DE AMÉRICA LATINA</p><h2>Más noticias por país</h2><p class="section-sub">Accede a los portales oficiales de canales colombianos, argentinos, mexicanos y chilenos. Las emisiones en directo pueden tener horarios o restricciones regionales.</p></div></div>
+      <div class="service-grid">
+        <a class="service-card" data-search="ntn24 colombia noticias latinoamerica internacional en vivo" href="https://www.ntn24.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">NTN24</b><span><strong>NTN24 – Colombia</strong><small>Noticias de Colombia y cobertura continua de América Latina e internacional.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="canal trece colombia señal en vivo cultura musica noticias" href="https://canaltrece.com.co/senalen-vivo/canaltrece/" target="_blank" rel="noopener noreferrer"><b class="service-mark">TRECE</b><span><strong>Canal Trece – Colombia</strong><small>Señal en vivo del canal público regional, con cultura, música y actualidad.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="canal capital bogota colombia television publica en vivo" href="https://www.canalcapital.gov.co/" target="_blank" rel="noopener noreferrer"><b class="service-mark">CAPITAL</b><span><strong>Canal Capital – Colombia</strong><small>Televisión pública de Bogotá: información, cultura y contenidos ciudadanos.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="teleantioquia canal regional colombia noticias programas" href="https://www.teleantioquia.co/" target="_blank" rel="noopener noreferrer"><b class="service-mark">TA</b><span><strong>Teleantioquia – Colombia</strong><small>Canal público regional con noticias y programación de Antioquia.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="telepacifico canal regional colombia noticias cultura" href="https://telepacifico.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">TP</b><span><strong>Telepacífico – Colombia</strong><small>Televisión pública del Pacífico colombiano, cultura y actualidad regional.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="tn todo noticias argentina en vivo actualidad" href="https://tn.com.ar/" target="_blank" rel="noopener noreferrer"><b class="service-mark">TN</b><span><strong>TN – Todo Noticias / Argentina</strong><small>Noticias, entrevistas y cobertura de la actualidad argentina.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="c5n argentina noticias señal en vivo" href="https://www.c5n.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">C5N</b><span><strong>C5N – Argentina</strong><small>Canal informativo argentino con noticias, análisis y coberturas especiales.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="milenio noticias mexico television actualidad" href="https://www.milenio.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">MILENIO</b><span><strong>Milenio – México</strong><small>Noticias, entrevistas y seguimiento de la actualidad mexicana.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="24 horas tvn chile noticias señal en vivo" href="https://www.24horas.cl/" target="_blank" rel="noopener noreferrer"><b class="service-mark">24H</b><span><strong>24 Horas TVN – Chile</strong><small>Canal informativo chileno con noticias y transmisiones especiales.</small></span><i>↗</i></a>
+      </div>
+      <p class="disclaimer">RT es un medio financiado por el Estado ruso. Como con cualquier canal informativo, recomendamos contrastar sus noticias con otras fuentes y consultar distintas perspectivas. OPEN PLAY facilita el acceso a los sitios oficiales, no respalda editorialmente sus contenidos.</p>
+    </section>
+
+<section class="section dark-section" id="deportes">
+      <div class="section-head"><div><p class="eyebrow red">EN VIVO Y BAJO DEMANDA</p><h2>Eventos deportivos gratuitos</h2><p class="section-sub">Transmisiones oficiales, competencias seleccionadas, repeticiones y resúmenes. La programación depende de los derechos y la región.</p></div></div>
+      <div class="service-grid">
+        <a class="service-card" data-search="cbc gem deportes en vivo canada hockey olympics sports" href="https://gem.cbc.ca/" target="_blank" rel="noopener noreferrer"><b class="service-mark">CBC</b><span><strong>CBC Gem</strong><small>Deportes y eventos seleccionados en Canadá; parte del contenido es gratuito.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="fifa plus futbol partidos en vivo archivo mundial gratis" href="https://www.fifa.com/en/watch" target="_blank" rel="noopener noreferrer"><b class="service-mark">FIFA+</b><span><strong>FIFA+</strong><small>Partidos seleccionados en vivo, archivo de fútbol, documentales y repeticiones gratuitas.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="red bull tv deportes extremos carreras surf ciclismo snowboard en vivo" href="https://www.redbull.com/ca-en/events" target="_blank" rel="noopener noreferrer"><b class="service-mark">RED BULL</b><span><strong>Red Bull TV</strong><small>Eventos y videos gratuitos de deportes extremos, ciclismo, surf, nieve y motor.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="olympics olympic channel deportes highlights replays" href="https://olympics.com/en/" target="_blank" rel="noopener noreferrer"><b class="service-mark">OLYMPIC</b><span><strong>Olympics.com</strong><small>Videos, resúmenes, historias y repeticiones olímpicas gratuitas.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="youtube deportes canales oficiales transmisiones ligas federaciones" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark red-mark">▶</b><span><strong>YouTube – Canales oficiales</strong><small>Federaciones y ligas publican partidos, eventos y resúmenes gratuitos.</small></span><i>↗</i></a>
+      </div>
+      <p class="disclaimer">No todos los partidos de las grandes ligas se transmiten gratis. Evitamos páginas de retransmisión no autorizada; consulta siempre la programación oficial.</p>
+    </section>
+
+<section class="music-band" id="musica"><div><p class="eyebrow red">DALE PLAY</p><h2>La música también<br>tiene su espacio.</h2><p>Explora música independiente, radio y sonidos de todo el mundo.</p></div><div class="music-links"><a href="https://www.jamendo.com/" target="_blank" rel="noopener"><b>JAMENDO</b><span>Música independiente ↗</span></a><a href="https://radio.garden/" target="_blank" rel="noopener"><b>RADIO GARDEN</b><span>Radios del mundo ↗</span></a><a href="https://www.youtube.com/" target="_blank" rel="noopener"><b>YOUTUBE</b><span>Canales musicales oficiales ↗</span></a><a href="https://musicmap.info/" target="_blank" rel="noopener noreferrer"><b>MUSICMAP</b><span>Mapa interactivo de géneros y conexiones musicales ↗</span></a><a href="https://radiooooo.com/" target="_blank" rel="noopener noreferrer"><b>RADIOOOOO</b><span>Viaja por décadas y países a través de la música ↗</span></a></div></section>
+
+<section class="section dark-section" id="literatura">
+      <div class="section-head"><div><p class="eyebrow red">LEER Y ESCUCHAR</p><h2>Literatura y bibliotecas digitales</h2><p class="section-sub">Clásicos, literatura en español, libros electrónicos y audiolibros de acceso gratuito.</p></div></div>
+      <div class="service-grid">
+        <a class="service-card" data-search="project gutenberg libros ebooks literatura clasica gratis" href="https://www.gutenberg.org/" target="_blank" rel="noopener noreferrer"><b class="service-mark">PG</b><span><strong>Project Gutenberg</strong><small>Libros gratuitos de dominio público para leer en línea o descargar.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="biblioteca virtual miguel cervantes literatura espanola hispanoamericana" href="https://www.cervantesvirtual.com/" target="_blank" rel="noopener noreferrer"><b class="service-mark">CERVANTES</b><span><strong>Biblioteca Virtual Miguel de Cervantes</strong><small>Literatura española e hispanoamericana, autores, obras y estudios.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="librivox audiolibros gratuitos dominio publico español" href="https://librivox.org/" target="_blank" rel="noopener noreferrer"><b class="service-mark">LIBRI</b><span><strong>LibriVox</strong><small>Audiolibros gratuitos de obras de dominio público, leídos por voluntarios.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="biblioteca virtual banco republica colombia libros literatura autores colombianos" href="https://babel.banrepcultural.org/digital/" target="_blank" rel="noopener noreferrer"><b class="service-mark">BLAA</b><span><strong>Biblioteca Virtual del Banco de la República</strong><small>Libros, manuscritos, prensa histórica y patrimonio literario colombiano.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="internet archive books biblioteca digital libros" href="https://archive.org/details/texts" target="_blank" rel="noopener noreferrer"><b class="service-mark">IA</b><span><strong>Internet Archive – Books</strong><small>Biblioteca digital con libros y publicaciones; algunos títulos requieren préstamo digital.</small></span><i>↗</i></a>
+      </div>
+      <p class="disclaimer">La disponibilidad y los derechos de cada libro dependen del país. Project Gutenberg se centra principalmente en obras cuyo copyright ha expirado en Estados Unidos.</p>
+    </section>
+
+<section class="section" id="historia">
+      <div class="section-head"><div><p class="eyebrow red">MEMORIA Y CIVILIZACIONES</p><h2>Historia y patrimonio</h2><p class="section-sub">Museos, archivos, bibliotecas y proyectos educativos para explorar la historia de Colombia y del mundo.</p></div></div>
+      <div class="service-grid">
+        <a class="service-card" data-search="banrepcultural biblioteca virtual historia colombia archivos patrimonio" href="https://www.banrepcultural.org/biblioteca-virtual" target="_blank" rel="noopener noreferrer"><b class="service-mark">BANREP</b><span><strong>Biblioteca Virtual Banrepcultural</strong><small>Libros, documentos, archivos sonoros y exposiciones sobre Colombia.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="senal memoria radio television historia colombia archivo audiovisual" href="https://www.senalmemoria.co/" target="_blank" rel="noopener noreferrer"><b class="service-mark">SEÑAL</b><span><strong>Señal Memoria</strong><small>Archivo histórico de radio y televisión de Colombia.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="world history encyclopedia historia antigua civilizaciones" href="https://www.worldhistory.org/" target="_blank" rel="noopener noreferrer"><b class="service-mark">WHE</b><span><strong>World History Encyclopedia</strong><small>Artículos educativos sobre historia antigua, culturas y civilizaciones.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="europeana historia patrimonio museos archivos digitales europa" href="https://www.europeana.eu/" target="_blank" rel="noopener noreferrer"><b class="service-mark">EURO</b><span><strong>Europeana</strong><small>Fotografías, mapas, obras de arte, documentos y colecciones históricas.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="library of congress digital collections history documents" href="https://www.loc.gov/collections/" target="_blank" rel="noopener noreferrer"><b class="service-mark">LOC</b><span><strong>Library of Congress</strong><small>Fotografías, mapas, manuscritos, periódicos y documentos históricos.</small></span><i>↗</i></a>
+              <a class="service-card" data-search="dpla digital public library america archivos historia fotografias documentos mapas" href="https://dp.la/" target="_blank" rel="noopener noreferrer"><b class="service-mark">DPLA</b><span><strong>Digital Public Library of America</strong><small>Fotografías, documentos, mapas y colecciones digitales de bibliotecas, archivos y museos de Estados Unidos.</small></span><i>↗</i></a>
+</div>
+    </section>
+
+<section class="section" id="diana-uribe">
+      <div class="section-head"><div><p class="eyebrow red">HISTORIA CONTADA EN ESPAÑOL</p><h2>Diana Uribe</h2><p class="section-sub">La historiadora y divulgadora colombiana: viajes por la historia, las culturas, la música, el cine y los acontecimientos del mundo.</p></div></div>
+      <div class="service-grid">
+        <a class="service-card" data-search="diana uribe sitio oficial podcast historia colombia" href="https://www.dianauribe.fm/" target="_blank" rel="noopener noreferrer"><b class="service-mark">DU</b><span><strong>DianaUribe.fm – Sitio oficial</strong><small>Podcast, series de historia y contenidos especiales.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="diana uribe youtube historia podcast videos" href="https://www.youtube.com/@DianaUribefm" target="_blank" rel="noopener noreferrer"><b class="service-mark red-mark">▶</b><span><strong>Canal oficial de YouTube</strong><small>Videos y episodios sobre historia universal, Colombia, cultura y actualidad.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="cultopedia diana uribe historia mundial guerras revoluciones divulgacion cultural youtube" href="https://www.youtube.com/@cultopedia" target="_blank" rel="noopener noreferrer"><b class="service-mark red-mark">▶</b><span><strong>Cultopedia – Canal de historia de Diana Uribe</strong><small>Series y narraciones sobre historia mundial, guerras, revoluciones, culturas y divulgación cultural.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="diana uribe podcast apple podcasts historia" href="https://podcasts.apple.com/ca/podcast/dianauribe-fm/id1440323217" target="_blank" rel="noopener noreferrer"><b class="service-mark">POD</b><span><strong>DianaUribe.fm – Podcast</strong><small>Escucha episodios desde plataformas de podcast.</small></span><i>↗</i></a>
+      </div>
+      <p class="disclaimer">Los enlaces llevan a sus canales oficiales. Algunos contenidos o series especiales pueden tener condiciones de acceso propias.</p>
+    </section>
+
 <section class="section dark-section" id="aprende">
       <div class="section-head"><div><p class="eyebrow red">APRENDE ALGO NUEVO</p><h2>Educación, cultura y conocimiento</h2><p class="section-sub">Más espacios públicos y educativos para ver, escuchar y aprender sin costo.</p></div></div>
       <div class="service-grid">
@@ -314,18 +307,68 @@
               <a class="service-card" data-search="open library libros catalogo prestamo digital literatura" href="https://openlibrary.org/" target="_blank" rel="noopener noreferrer"><b class="service-mark">OL</b><span><strong>Open Library</strong><small>Catálogo colaborativo para descubrir millones de libros; las opciones de lectura y préstamo dependen de cada título.</small></span><i>↗</i></a>
 </div>
     </section>
-    <section class="section dark-section community-section" id="comunidad">
-<div class="section-head"><div><p class="eyebrow red">TU VOZ TAMBIÉN CUENTA</p><h2>Comunidad OPEN PLAY</h2><p class="section-sub">Comparte tus opiniones, recomienda recursos culturales y ayúdanos a mejorar esta plataforma.</p></div></div>
+
+<section class="section dark-section" id="ciencia">
+      <div class="section-head"><div><p class="eyebrow red">EL UNIVERSO, LA TIERRA Y LA INVESTIGACIÓN</p><h2>Ciencia y descubrimiento</h2><p class="section-sub">Imágenes, videos y recursos educativos para explorar el espacio, nuestro planeta y los avances científicos.</p></div></div>
+      <div class="service-grid">
+        <a class="service-card" data-search="nasa images video library espacio astronomia tierra planetas misiones espaciales ciencia" href="https://images.nasa.gov/" target="_blank" rel="noopener noreferrer"><b class="service-mark">NASA</b><span><strong>NASA Image and Video Library</strong><small>Busca y explora fotografías, videos y archivos de audio de misiones espaciales, la Tierra, astronomía y aeronáutica.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="nasa earth observatory fotografia satelital clima tierra océanos ciencia" href="https://earthobservatory.nasa.gov/" target="_blank" rel="noopener noreferrer"><b class="service-mark">NASA EARTH</b><span><strong>NASA Earth Observatory</strong><small>Imágenes, reportajes y datos visuales sobre el clima, los océanos, los ecosistemas y los cambios del planeta.</small></span><i>↗</i></a>
+        <a class="service-card" data-search="nasa scientific visualization studio animaciones videos ciencia espacio tierra" href="https://svs.gsfc.nasa.gov/" target="_blank" rel="noopener noreferrer"><b class="service-mark">NASA SVS</b><span><strong>NASA Scientific Visualization Studio</strong><small>Visualizaciones científicas, animaciones y videos sobre fenómenos terrestres y espaciales.</small></span><i>↗</i></a>
+      </div>
+      <p class="disclaimer">La mayoría de los materiales de NASA son de acceso público, pero algunas imágenes pueden incluir derechos de terceros, marcas o restricciones. Revisa las pautas de uso y los créditos de cada recurso.</p>
+    </section>
+
+<section class="section dark-section community-section" id="comunidad">
+<div class="section-head"><div><p class="eyebrow red">TU VOZ TAMBIÉN CUENTA</p><h2>OPEN PLAY Community</h2><p class="section-sub">Comparte tus opiniones, recomienda recursos culturales y ayúdanos a mejorar esta plataforma.</p></div></div>
 <div class="community-intro"><div><h3>Construyamos este espacio entre todos</h3><p>Queremos conocer qué has descubierto, qué temas te gustaría explorar y cómo podemos hacer que OPEN PLAY sea más útil, accesible y enriquecedor.</p><p class="community-moderation">Los comentarios serán públicos y estarán sujetos a normas de convivencia y moderación. No publiques datos personales, información privada, spam ni contenido ofensivo.</p></div>
 <div class="community-status"><strong>Comentarios de la comunidad</strong><p>Estamos preparando el sistema de participación y moderación para que puedas opinar directamente desde OPEN PLAY.</p><small>Próximamente · Español e inglés</small></div></div></section>
-    <section class="music-band" id="musica"><div><p class="eyebrow red">DALE PLAY</p><h2>La música también<br>tiene su espacio.</h2><p>Explora música independiente, radio y sonidos de todo el mundo.</p></div><div class="music-links"><a href="https://www.jamendo.com/" target="_blank" rel="noopener"><b>JAMENDO</b><span>Música independiente ↗</span></a><a href="https://radio.garden/" target="_blank" rel="noopener"><b>RADIO GARDEN</b><span>Radios del mundo ↗</span></a><a href="https://www.youtube.com/" target="_blank" rel="noopener"><b>YOUTUBE</b><span>Canales musicales oficiales ↗</span></a><a href="https://musicmap.info/" target="_blank" rel="noopener noreferrer"><b>MUSICMAP</b><span>Mapa interactivo de géneros y conexiones musicales ↗</span></a><a href="https://radiooooo.com/" target="_blank" rel="noopener noreferrer"><b>RADIOOOOO</b><span>Viaja por décadas y países a través de la música ↗</span></a></div></section>
+
+
+
+    
+
+    
+
+    
+
+    
+
+
+    
+
+    
+
+
+    
+
+    
+
+    
+
+    
+
+
+    
+    
+    
+
+
+    
+
+
+    
+
+
+    
+    
   </main>
 
-  <footer><a class="brand" href="#inicio"><span>OPEN</span><b>PLAY</b><i>●</i></a><p>Un mundo de posibilidades para todos. Descubre entretenimiento, cultura y aprendizaje en fuentes oficiales.</p><small>© 2026 OPEN PLAY. Creado y desarrollado por Rolando Camelo. Todos los derechos reservados sobre la identidad, el diseño y la selección editorial original de esta plataforma. OPEN PLAY es un proyecto independiente y no reclama propiedad sobre películas, documentales, fotografías, obras de arte, marcas, logotipos ni materiales de terceros; estos pertenecen a sus respectivos titulares y se enlazan a sus fuentes oficiales. La reproducción, descarga y reutilización de cada contenido se rige por las condiciones y licencias de su propietario.</small></footer>
+  <footer><a class="brand" href="#inicio"><span>OPEN</span><b>PLAY</b><i>●</i></a><p>La cultura no es un destino: es una forma de mirar, preguntar y transformar el mundo.</p><small>© 2026 OPEN PLAY. Creado y desarrollado por Rolando Camelo. Todos los derechos reservados sobre la identidad, el diseño y la selección editorial original de esta plataforma. OPEN PLAY es un proyecto independiente y no reclama propiedad sobre películas, documentales, fotografías, obras de arte, marcas, logotipos ni materiales de terceros; estos pertenecen a sus respectivos titulares y se enlazan a sus fuentes oficiales. La reproducción, descarga y reutilización de cada contenido se rige por las condiciones y licencias de su propietario.</small></footer>
   <script src="app.js"></script>
   <script src="i18n.js"></script>
-  <script src="catalogo.js"></script>
+  
   <script src="discover.js"></script>
   <script src="international-culture.js"></script>
+  <script src="design.js"></script>
 </body>
 </html>
