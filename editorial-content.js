@@ -329,3 +329,124 @@ window.OPEN_PLAY_ARTICLES.en.art = {
     ]
   ]
 };
+
+
+/* OPEN PLAY · Nueva lectura destacada: cine. */
+window.OPEN_PLAY_ARTICLES.es.cinema = {
+  "category": "CINE · HISTORIA AUDIOVISUAL",
+  "title": "El cine: cuando las imágenes aprendieron a moverse",
+  "dek": "El cine nació de experimentos científicos, dispositivos ópticos y la fascinación humana por representar el movimiento. En poco más de un siglo se convirtió en una de las formas más influyentes de narrar, documentar y compartir experiencias.",
+  "image": {
+    "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00180348/00180348.jpg",
+    "alt": "Fotograma de Mounted Police Charge, película muda de 1896: varios policías montados a caballo avanzan hacia la cámara en Central Park, Nueva York.",
+    "credit": "Mounted Police Charge, William Heise / Edison Manufacturing Company, 1896. Fotograma de la colección audiovisual de la Library of Congress.",
+    "sourceUrl": "https://www.loc.gov/item/00694253/"
+  },
+  "sections": [
+    [
+      "Antes del cine: el deseo de ver el movimiento",
+      "Mucho antes de las salas de cine, inventores y científicos experimentaron con imágenes secuenciales y aparatos ópticos. Juguetes visuales como el zoótropo y el praxinoscopio producían la ilusión de movimiento mediante dibujos sucesivos. Los estudios de Eadweard Muybridge y Étienne-Jules Marey ayudaron a analizar el movimiento y demostraron el potencial de la fotografía para registrar acciones en fracciones de segundo."
+    ],
+    [
+      "Cámaras, película y proyección",
+      "El desarrollo del cine necesitó resolver varios problemas a la vez: capturar imágenes en secuencia, disponer de un soporte flexible y conseguir que el público pudiera verlas. Los experimentos de William Kennedy Laurie Dickson y Thomas Edison condujeron al kinetógrafo y al kinetoscopio. En Francia, los hermanos Lumière desarrollaron un cinematógrafo portátil que permitía filmar, imprimir y proyectar imágenes ante un grupo de espectadores. A finales del siglo XIX, el cine empezó a convertirse en un acontecimiento público."
+    ],
+    [
+      "De registrar la realidad a inventar mundos",
+      "Las primeras películas mostraban escenas cotidianas, calles, fábricas, espectáculos y acontecimientos. Muy pronto, cineastas como Georges Méliès exploraron trucos, escenografías y efectos que transformaron la cámara en una herramienta para la fantasía. El montaje permitió organizar el tiempo y el espacio, relacionar planos y construir relatos que no dependían de una sola toma."
+    ],
+    [
+      "El lenguaje cinematográfico se transforma",
+      "Durante el siglo XX, el cine desarrolló recursos narrativos y visuales: movimientos de cámara, iluminación, composición, actuación, montaje, sonido sincronizado y color. Las industrias cinematográficas de distintos países crearon estilos propios y dialogaron entre sí. El cine también se convirtió en una herramienta para documentar conflictos, cambios sociales, culturas y vidas que pocas veces aparecían en los relatos oficiales."
+    ],
+    [
+      "El documental y la memoria colectiva",
+      "Una película puede ser ficción, registro documental o una combinación de ambos. Los documentales seleccionan imágenes, voces, testimonios y sonidos para construir una interpretación de la realidad. Por eso es importante preguntar quién produce una película, qué fuentes utiliza, qué voces aparecen y cuáles quedan fuera. El cine no es una ventana neutral: su punto de vista también forma parte de la historia que cuenta."
+    ],
+    [
+      "Preservar películas es preservar historia",
+      "El material cinematográfico es frágil. Los soportes de nitrato y acetato pueden deteriorarse, y muchas películas tempranas se perdieron antes de que existieran programas sistemáticos de conservación. Archivos como la Library of Congress preservan películas, documentos de producción y materiales relacionados. La restauración y la digitalización permiten que nuevas generaciones estudien obras que de otro modo podrían desaparecer."
+    ],
+    [
+      "Mirar cine con atención",
+      "Una lectura crítica del cine puede observar el encuadre, la luz, el sonido, el ritmo, el montaje y la relación entre imagen y palabra. También puede reconocer las condiciones históricas de producción y distribución. Ver una película no es solamente seguir una historia: es aprender a interpretar un lenguaje audiovisual que influye en nuestra memoria y en nuestra manera de imaginar el mundo."
+    ]
+  ],
+  "refs": [
+    [
+      "Library of Congress · Motion Pictures in the Library of Congress",
+      "https://wwws.loc.gov/rr/mopic/mpcoll.html"
+    ],
+    [
+      "Library of Congress · Early Motion Pictures Free of Copyright Restrictions",
+      "https://wwws.loc.gov/rr/mopic/earlymps.html"
+    ],
+    [
+      "Library of Congress · The Paper Print Film Collection",
+      "https://www.loc.gov/collections/early-films-of-new-york-1898-to-1906/articles-and-essays/the-paper-print-film-collection-at-the-library-of-congress/"
+    ],
+    [
+      "Library of Congress · National Film Registry: Descriptions and Essays",
+      "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.cinema = {
+  "category": "CINEMA · AUDIOVISUAL HISTORY",
+  "title": "Cinema: when images learned to move",
+  "dek": "Cinema emerged from scientific experiments, optical devices and the human fascination with representing movement. In little more than a century, it became one of the most influential ways to tell stories, document events and share experiences.",
+  "image": {
+    "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00180348/00180348.jpg",
+    "alt": "A frame from Mounted Police Charge, an 1896 silent film: mounted police officers ride toward the camera in Central Park, New York.",
+    "credit": "Mounted Police Charge, William Heise / Edison Manufacturing Company, 1896. Frame from the Library of Congress motion-picture collection.",
+    "sourceUrl": "https://www.loc.gov/item/00694253/"
+  },
+  "sections": [
+    [
+      "Before cinema: the desire to see movement",
+      "Long before movie theatres, inventors and scientists experimented with sequential images and optical devices. Visual toys such as the zoetrope and praxinoscope created the illusion of movement through successive drawings. The motion studies of Eadweard Muybridge and Étienne-Jules Marey helped analyze movement and demonstrated photography’s potential to record actions in fractions of a second."
+    ],
+    [
+      "Cameras, film stock and projection",
+      "Cinema required several problems to be solved at once: capturing images in sequence, finding a flexible support and allowing audiences to view the result. The experiments of William Kennedy Laurie Dickson and Thomas Edison led to the kinetograph and kinetoscope. In France, the Lumière brothers developed a portable cinematograph that could record, print and project moving images for groups of spectators. By the end of the nineteenth century, cinema was becoming a public event."
+    ],
+    [
+      "From recording reality to inventing worlds",
+      "Early films showed everyday scenes, streets, factories, performances and public events. Filmmakers such as Georges Méliès soon explored tricks, sets and effects that turned the camera into a tool for fantasy. Editing made it possible to organize time and space, connect shots and build stories that did not depend on a single take."
+    ],
+    [
+      "The language of cinema changes",
+      "During the twentieth century, cinema developed visual and narrative tools: camera movement, lighting, composition, performance, editing, synchronized sound and colour. Film industries in different countries created distinctive styles and influenced one another. Cinema also became a way to document conflicts, social change, cultures and lives that rarely appeared in official accounts."
+    ],
+    [
+      "Documentary film and collective memory",
+      "A film may be fiction, documentary record or a combination of both. Documentaries select images, voices, testimony and sound to construct an interpretation of reality. It is therefore important to ask who made a film, which sources it uses, whose voices are heard and whose are missing. Cinema is not a neutral window: its point of view is part of the story it tells."
+    ],
+    [
+      "Preserving films means preserving history",
+      "Motion-picture materials are fragile. Nitrate and acetate supports can deteriorate, and many early films were lost before systematic preservation programmes existed. Archives such as the Library of Congress preserve films, production documents and related materials. Restoration and digitization allow new generations to study works that might otherwise disappear."
+    ],
+    [
+      "Watching cinema attentively",
+      "A critical reading of film can examine framing, light, sound, rhythm, editing and the relationship between image and words. It can also consider the historical conditions of production and distribution. Watching a film is more than following a story: it is learning to interpret an audiovisual language that shapes memory and our ability to imagine the world."
+    ]
+  ],
+  "refs": [
+    [
+      "Library of Congress · Motion Pictures in the Library of Congress",
+      "https://wwws.loc.gov/rr/mopic/mpcoll.html"
+    ],
+    [
+      "Library of Congress · Early Motion Pictures Free of Copyright Restrictions",
+      "https://wwws.loc.gov/rr/mopic/earlymps.html"
+    ],
+    [
+      "Library of Congress · The Paper Print Film Collection",
+      "https://www.loc.gov/collections/early-films-of-new-york-1898-to-1906/articles-and-essays/the-paper-print-film-collection-at-the-library-of-congress/"
+    ],
+    [
+      "Library of Congress · National Film Registry: Descriptions and Essays",
+      "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/"
+    ]
+  ]
+};
