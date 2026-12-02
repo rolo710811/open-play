@@ -7,6 +7,7 @@ Last updated: 2026-12-02
 - [x] Publish bilingual legal and transparency page (initial project policy; not legal advice).
 - [x] Add robots.txt and sitemap.xml.
 - [x] Add canonical and social metadata to key pages.
+- [x] Standardize canonical URLs, Open Graph URLs, robots.txt and sitemap.xml on https://openplayculture.com/.
 - [x] Add an asset-rights register with 41 direct image assets identified so far (homepage, editorial articles and dynamic thumbnails); every entry remains pending verification.
 - [ ] Verify every image, thumbnail, illustration, video embed and third-party media item against its exact source record and licence.
 - [ ] Obtain written permission or replace any item whose licence/permission cannot be confirmed.
@@ -17,8 +18,8 @@ Last updated: 2026-12-02
 - [ ] Add a public correction and takedown procedure.
 
 ## Analytics and search tools — not yet connected
-- [ ] Create/confirm Google Search Console property for https://rolo710811.github.io/open-play/ and verify ownership.
-- [ ] Submit https://rolo710811.github.io/open-play/sitemap.xml.
+- [ ] Create/confirm Google Search Console property for https://openplayculture.com/ and verify ownership.
+- [ ] Submit https://openplayculture.com/sitemap.xml.
 - [ ] Create Google Analytics 4 property and provide the Measurement ID (G-XXXXXXXXXX).
 - [ ] Decide whether to add a consent interface before enabling non-essential analytics, considering intended audience and visitor jurisdictions.
 - [ ] Update the privacy policy to name the analytics provider, data collected, purposes, retention and available choices before enabling tracking.
