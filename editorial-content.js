@@ -106,12 +106,6 @@ window.OPEN_PLAY_ARTICLES.es.photography = {
   "category": "FOTOGRAFÍA · HISTORIA VISUAL",
   "title": "Fotografía: cuando la luz se convirtió en memoria",
   "dek": "Desde las primeras placas del siglo XIX hasta las imágenes digitales que circulan hoy, la fotografía ha cambiado nuestra manera de observar, recordar y contar el mundo. Su historia es también una historia de tecnología, arte, periodismo y poder.",
-  "image": {
-    "url": "https://cdn.mediatheque.epmoo.fr/link/3c9igq/qud1bx8tooq8a1s.jpg",
-    "alt": "Daguerrotipo de una joven sentada, realizado aproximadamente en 1850; retrato monocromo enmarcado en una placa.",
-    "credit": "Daguerrotipo anónimo, Jeune femme assise, hacia 1850. Imagen consultada en la colección del Musée d’Orsay.",
-    "sourceUrl": "https://www.musee-orsay.fr/fr/oeuvres/jeune-femme-assise-27329"
-  },
   "sections": [
     [
       "Antes de la cámara: aprender a fijar la luz",
@@ -165,12 +159,6 @@ window.OPEN_PLAY_ARTICLES.en.photography = {
   "category": "PHOTOGRAPHY · VISUAL HISTORY",
   "title": "Photography: when light became memory",
   "dek": "From the first nineteenth-century plates to the digital images we share today, photography has changed how we observe, remember and tell the story of the world. Its history is also a history of technology, art, journalism and power.",
-  "image": {
-    "url": "https://cdn.mediatheque.epmoo.fr/link/3c9igq/qud1bx8tooq8a1s.jpg",
-    "alt": "Daguerreotype of a seated young woman, made around 1850; a monochrome portrait in a framed plate.",
-    "credit": "Anonymous daguerreotype, Jeune femme assise, c. 1850. Image consulted in the Musée d’Orsay collection.",
-    "sourceUrl": "https://www.musee-orsay.fr/fr/oeuvres/jeune-femme-assise-27329"
-  },
   "sections": [
     [
       "Before the camera: learning to fix light",
@@ -227,12 +215,6 @@ window.OPEN_PLAY_ARTICLES.es.art = {
   "category": "ARTE · HISTORIA Y CULTURA VISUAL",
   "title": "El arte: una forma de mirar y comprender el mundo",
   "dek": "El arte no es solamente una colección de objetos bellos. Es una manera de interpretar la experiencia humana, conservar memorias, expresar conflictos y abrir preguntas. Cada obra nace de un tiempo y un lugar, pero puede seguir dialogando con personas de otras generaciones.",
-  "image": {
-    "url": "https://cdn.sanity.io/images/cctd4ker/production/f9b94dd2401dc0c3cf75402dd0ae714a666d3332-760x583.jpg?auto=format&fit=clip&q=75&w=2048",
-    "alt": "The Harvesters, pintura de Pieter Bruegel el Viejo de 1565: campesinos trabajan y descansan entre campos de trigo bajo un gran árbol.",
-    "credit": "Pieter Bruegel the Elder, The Harvesters, 1565. The Metropolitan Museum of Art; imagen identificada como Open Access.",
-    "sourceUrl": "https://www.metmuseum.org/policies/image-resources"
-  },
   "sections": [
     [
       "El arte comienza con una mirada",
@@ -286,12 +268,6 @@ window.OPEN_PLAY_ARTICLES.en.art = {
   "category": "ART · HISTORY AND VISUAL CULTURE",
   "title": "Art: a way of seeing and understanding the world",
   "dek": "Art is more than a collection of beautiful objects. It is a way to interpret human experience, preserve memory, express conflict and open questions. Each work emerges from a particular time and place, yet it can continue to speak to people across generations.",
-  "image": {
-    "url": "https://cdn.sanity.io/images/cctd4ker/production/f9b94dd2401dc0c3cf75402dd0ae714a666d3332-760x583.jpg?auto=format&fit=clip&q=75&w=2048",
-    "alt": "The Harvesters, a 1565 painting by Pieter Bruegel the Elder: farm workers labour and rest among wheat fields beneath a large tree.",
-    "credit": "Pieter Bruegel the Elder, The Harvesters, 1565. The Metropolitan Museum of Art; image identified as Open Access.",
-    "sourceUrl": "https://www.metmuseum.org/policies/image-resources"
-  },
   "sections": [
     [
       "Art begins with looking",
@@ -348,12 +324,6 @@ window.OPEN_PLAY_ARTICLES.es.cinema = {
   "category": "CINE · HISTORIA AUDIOVISUAL",
   "title": "El cine: cuando las imágenes aprendieron a moverse",
   "dek": "El cine nació de experimentos científicos, dispositivos ópticos y la fascinación humana por representar el movimiento. En poco más de un siglo se convirtió en una de las formas más influyentes de narrar, documentar y compartir experiencias.",
-  "image": {
-    "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00180348/00180348.jpg",
-    "alt": "Fotograma de Mounted Police Charge, película muda de 1896: varios policías montados a caballo avanzan hacia la cámara en Central Park, Nueva York.",
-    "credit": "Mounted Police Charge, William Heise / Edison Manufacturing Company, 1896. Fotograma de la colección audiovisual de la Library of Congress.",
-    "sourceUrl": "https://www.loc.gov/item/00694253/"
-  },
   "sections": [
     [
       "Antes del cine: el deseo de ver el movimiento",
@@ -407,12 +377,6 @@ window.OPEN_PLAY_ARTICLES.en.cinema = {
   "category": "CINEMA · AUDIOVISUAL HISTORY",
   "title": "Cinema: when images learned to move",
   "dek": "Cinema emerged from scientific experiments, optical devices and the human fascination with representing movement. In little more than a century, it became one of the most influential ways to tell stories, document events and share experiences.",
-  "image": {
-    "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00180348/00180348.jpg",
-    "alt": "A frame from Mounted Police Charge, an 1896 silent film: mounted police officers ride toward the camera in Central Park, New York.",
-    "credit": "Mounted Police Charge, William Heise / Edison Manufacturing Company, 1896. Frame from the Library of Congress motion-picture collection.",
-    "sourceUrl": "https://www.loc.gov/item/00694253/"
-  },
   "sections": [
     [
       "Before cinema: the desire to see movement",
@@ -587,12 +551,6 @@ window.OPEN_PLAY_ARTICLES.es.literature = {
   "category": "LITERATURA · LIBROS Y CULTURA",
   "title": "La literatura: historias que amplían nuestra experiencia",
   "dek": "Leer es entrar en contacto con otras vidas, épocas y maneras de pensar. La literatura conserva lenguas, imaginarios y conflictos, pero también transforma la forma en que entendemos nuestra propia experiencia. Sus historias viajan en la voz, el manuscrito, el libro impreso y los formatos digitales.",
-  "image": {
-    "url": "https://tile.loc.gov/image-services/iiif/service%3Agdc%3Agdcwdl%3Awd%3Al_%3A04%3A10%3A2_%3A00%3A1%3Awdl_04102_001%3Absb00004647_00005/full/pct%3A100/0/default.jpg",
-    "alt": "Página iluminada de la Biblia de Gutenberg del siglo XV, con dos columnas de texto gótico y una gran letra inicial azul decorada en rojo.",
-    "credit": "Gutenberg Bible, hoja en pergamino del siglo XV. Library of Congress.",
-    "sourceUrl": "https://www.loc.gov/item/2021666734/"
-  },
   "sections": [
     [
       "Antes del libro: la palabra compartida",
@@ -646,12 +604,6 @@ window.OPEN_PLAY_ARTICLES.en.literature = {
   "category": "LITERATURE · BOOKS AND CULTURE",
   "title": "Literature: stories that expand our experience",
   "dek": "Reading brings us into contact with other lives, periods and ways of thinking. Literature preserves languages, imagination and conflict, while also transforming how we understand our own experience. Stories travel through voice, manuscript, printed book and digital formats.",
-  "image": {
-    "url": "https://tile.loc.gov/image-services/iiif/service%3Agdc%3Agdcwdl%3Awd%3Al_%3A04%3A10%3A2_%3A00%3A1%3Awdl_04102_001%3Absb00004647_00005/full/pct%3A100/0/default.jpg",
-    "alt": "An illuminated page from the fifteenth-century Gutenberg Bible, with two columns of Gothic text and a large blue initial decorated in red.",
-    "credit": "Gutenberg Bible, fifteenth-century vellum leaf. Library of Congress.",
-    "sourceUrl": "https://www.loc.gov/item/2021666734/"
-  },
   "sections": [
     [
       "Before the book: the shared word",
@@ -708,12 +660,6 @@ window.OPEN_PLAY_ARTICLES.es.science = {
   "category": "CIENCIA · CURIOSIDAD E INVESTIGACIÓN",
   "title": "La ciencia: preguntar, investigar y comprender",
   "dek": "La ciencia es una manera organizada de explorar el mundo. No consiste únicamente en memorizar datos: implica formular preguntas, observar, reunir evidencias, contrastar explicaciones y comunicar resultados. Su conocimiento cambia mediante la investigación colectiva.",
-  "image": {
-    "url": "https://science.nasa.gov/wp-content/uploads/2023/04/eta-carinae-hubble20thpic-jpg.webp",
-    "alt": "La Nebulosa Carina observada por Hubble: grandes columnas de gas y polvo iluminadas por estrellas jóvenes.",
-    "credit": "Mystic Mountain, Carina Nebula. NASA, ESA and the Hubble 20th Anniversary Team.",
-    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/science-highlights/exploring-the-birth-of-stars/"
-  },
   "sections": [
     [
       "La curiosidad es el comienzo",
@@ -767,12 +713,6 @@ window.OPEN_PLAY_ARTICLES.en.science = {
   "category": "SCIENCE · CURIOSITY AND RESEARCH",
   "title": "Science: asking, investigating and understanding",
   "dek": "Science is an organized way of exploring the world. It is not simply about memorizing facts: it involves asking questions, observing, gathering evidence, comparing explanations and communicating results. Knowledge changes through collective research.",
-  "image": {
-    "url": "https://science.nasa.gov/wp-content/uploads/2023/04/eta-carinae-hubble20thpic-jpg.webp",
-    "alt": "The Carina Nebula observed by Hubble: towering columns of gas and dust illuminated by young stars.",
-    "credit": "Mystic Mountain, Carina Nebula. NASA, ESA and the Hubble 20th Anniversary Team.",
-    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/science-highlights/exploring-the-birth-of-stars/"
-  },
   "sections": [
     [
       "Curiosity is the beginning",
@@ -829,12 +769,6 @@ window.OPEN_PLAY_ARTICLES.es.design = {
   "category": "DISEÑO · OBJETOS, ESPACIOS Y COMUNICACIÓN",
   "title": "El diseño: pensar para dar forma a la vida cotidiana",
   "dek": "El diseño conecta ideas con necesidades reales. Está presente en los objetos que usamos, los espacios que habitamos y los mensajes que leemos. Diseñar implica observar, investigar, tomar decisiones y evaluar sus consecuencias.",
-  "image": {
-    "url": "https://images.metmuseum.org/CRDImages/ad/original/DP104401.jpg",
-    "alt": "Silla lateral atribuida a Duncan Phyfe, de caoba y latón, fabricada en Nueva York entre 1791 y 1818; su respaldo y base forman una estructura geométrica curva.",
-    "credit": "Attributed to Duncan Phyfe, Side Chair, 1791–1818. The Metropolitan Museum of Art, Open Access (Public Domain).",
-    "sourceUrl": "https://www.metmuseum.org/art/collection/search/1896"
-  },
   "sections": [
     [
       "Diseñar comienza con una pregunta",
@@ -888,12 +822,6 @@ window.OPEN_PLAY_ARTICLES.en.design = {
   "category": "DESIGN · OBJECTS, SPACES AND COMMUNICATION",
   "title": "Design: thinking to shape everyday life",
   "dek": "Design connects ideas with real needs. It is present in the objects we use, the spaces we inhabit and the messages we read. Designing involves observing, researching, making decisions and evaluating their consequences.",
-  "image": {
-    "url": "https://images.metmuseum.org/CRDImages/ad/original/DP104401.jpg",
-    "alt": "Side chair attributed to Duncan Phyfe, made of mahogany and brass in New York between 1791 and 1818; its back and base form a curved geometric structure.",
-    "credit": "Attributed to Duncan Phyfe, Side Chair, 1791–1818. The Metropolitan Museum of Art, Open Access (Public Domain).",
-    "sourceUrl": "https://www.metmuseum.org/art/collection/search/1896"
-  },
   "sections": [
     [
       "Design begins with a question",
@@ -950,12 +878,6 @@ window.OPEN_PLAY_ARTICLES.es.digitalart = {
   "category": "ARTE DIGITAL · TECNOLOGÍA Y CULTURA",
   "title": "Cuando la tecnología se convierte en arte",
   "dek": "La tecnología no solo cambia las herramientas de creación: también puede convertirse en material, lenguaje y tema de una obra. Desde los experimentos electrónicos y el arte por computadora hasta las instalaciones interactivas y los sistemas generativos, artistas e investigadores han explorado nuevas formas de imaginar y participar.",
-  "image": {
-    "url": "https://live.staticflickr.com/2838/9457838283_7a5a7faac4.jpg",
-    "alt": "Ilustración conceptual de NASA de 1976: una gran estructura orbital de energía solar con paneles y antenas aparece sobre la Tierra.",
-    "credit": "NASA, Solar Power Satellite, 1976. Crédito: NASA; sin restricciones de uso conocidas según NASA on The Commons.",
-    "sourceUrl": "https://www.flickr.com/photos/nasacommons/9457838283"
-  },
   "sections": [
     [
       "La tecnología también puede ser un lenguaje",
@@ -1013,12 +935,6 @@ window.OPEN_PLAY_ARTICLES.en.digitalart = {
   "category": "DIGITAL ART · TECHNOLOGY AND CULTURE",
   "title": "When technology becomes art",
   "dek": "Technology does more than change creative tools: it can become the material, language and subject of an artwork. From electronic experiments and computer art to interactive installations and generative systems, artists and researchers have explored new ways to imagine and participate.",
-  "image": {
-    "url": "https://live.staticflickr.com/2838/9457838283_7a5a7faac4.jpg",
-    "alt": "NASA concept illustration from 1976: a large orbital solar-power structure with panels and antennas appears above Earth.",
-    "credit": "NASA, Solar Power Satellite, 1976. Credit: NASA; no known copyright restrictions according to NASA on The Commons.",
-    "sourceUrl": "https://www.flickr.com/photos/nasacommons/9457838283"
-  },
   "sections": [
     [
       "Technology can also be a language",
@@ -1076,12 +992,6 @@ window.OPEN_PLAY_ARTICLES.es.comicanime = {
   "category": "CÓMIC Y ANIME · NARRATIVA VISUAL",
   "title": "El cómic y el anime: historias que cobran vida en imágenes",
   "dek": "El cómic y la animación combinan dibujo, secuencia, ritmo y narración para construir mundos y personajes. Sus lenguajes han evolucionado en periódicos, libros, revistas, cine, televisión y plataformas digitales, conectando culturas y generaciones.",
-  "image": {
-    "url": "https://www.loc.gov/static/exhibitions/comic-art/images/objects/early-years-1890s-to-1920s/02833u_enlarge.jpg",
-    "alt": "Página de cómic de Richard Felton Outcault con una secuencia de viñetas en la que aparecen The Yellow Kid y Buster Brown.",
-    "credit": "Richard Felton Outcault, The Yellow Kid and Buster Brown, 1907. Library of Congress.",
-    "sourceUrl": "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/early-years-1890s-to-1920s/the-yellow-kid-and-buster-brown/"
-  },
   "sections": [
     [
       "Antes del cómic moderno: imágenes que cuentan",
@@ -1143,12 +1053,6 @@ window.OPEN_PLAY_ARTICLES.en.comicanime = {
   "category": "COMICS & ANIME · VISUAL STORYTELLING",
   "title": "Comics and anime: stories brought to life through images",
   "dek": "Comics and animation combine drawing, sequence, rhythm and storytelling to build worlds and characters. Their languages have evolved in newspapers, books, magazines, film, television and digital platforms, connecting cultures and generations.",
-  "image": {
-    "url": "https://www.loc.gov/static/exhibitions/comic-art/images/objects/early-years-1890s-to-1920s/02833u_enlarge.jpg",
-    "alt": "A comic page by Richard Felton Outcault showing a sequence of panels featuring The Yellow Kid and Buster Brown.",
-    "credit": "Richard Felton Outcault, The Yellow Kid and Buster Brown, 1907. Library of Congress.",
-    "sourceUrl": "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/early-years-1890s-to-1920s/the-yellow-kid-and-buster-brown/"
-  },
   "sections": [
     [
       "Before modern comics: images that tell stories",
