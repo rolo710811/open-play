@@ -451,6 +451,14 @@
   "The Capitol a barrack, National Guard D.C. Militia, mayo de 1861. Library of Congress.": "The Capitol a barrack, National Guard D.C. Militia, May 1861. Library of Congress.",
   "Gutenberg Bible, hoja en pergamino del siglo XV. Library of Congress.": "Gutenberg Bible, fifteenth-century vellum leaf. Library of Congress."
 });
+  Object.assign(dictionary, {
+  "LECTURA DESTACADA · PENSAMIENTO CIENTÍFICO": "FEATURED READING · SCIENTIFIC THINKING",
+  "La ciencia: preguntar, investigar y comprender": "Science: asking, investigating and understanding",
+  "La curiosidad, la evidencia y el trabajo colectivo como herramientas para conocer el mundo.": "Curiosity, evidence and collective work as tools for understanding the world.",
+  "La ciencia no consiste solamente en acumular datos. Es una forma de investigar: formular preguntas, observar, contrastar explicaciones y comunicar resultados que otras personas puedan revisar.": "Science is not simply about accumulating facts. It is a way of investigating: asking questions, observing, comparing explanations and communicating results that others can review.",
+  "Esta lectura presenta la ciencia como una actividad humana, colectiva y en constante revisión, fundamental para comprender el mundo y tomar decisiones informadas.": "This reading presents science as a human, collective and continually reviewed activity that is essential to understanding the world and making informed decisions.",
+  "Leer la historia completa": "Read the full story"
+});
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
