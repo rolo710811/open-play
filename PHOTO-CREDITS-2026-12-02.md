@@ -7,7 +7,7 @@ The following photographs are embedded from their source collections; OPEN PLAY 
 | Use | Photograph / creator | Source record | Reuse status |
 |---|---|---|---|
 | Cinema thumbnail and cinema-history feature | *Old film projector* — Shyamal | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Old_film_projector.jpg) | CC0 1.0 |
-| Documentary, photography thumbnails; Leo Matiz contextual image; photography-history feature | *Vintage camera* — Pr7013 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vintage_camera.jpg) | CC0 1.0. The Leo Matiz page labels it clearly as a contextual camera photograph, not a portrait or his work. |
+| Documentary and photography thumbnails; photography-history feature | *Vintage camera* — Pr7013 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vintage_camera.jpg) | CC0 1.0. No longer used for the Leo Matiz portrait. |
 | Family learning thumbnail | *A Sideview of an Empty Classroom* — Paul The Writer | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Sideview_of_an_Empty_Classroom.jpg) | CC0 1.0 |
 | Art/culture thumbnail and art-history feature | *Art Gallery* — DDDmark | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg) | Public domain, released by copyright holder |
 | Science thumbnail and science feature | *Laboratory* — Bill Branson / National Cancer Institute | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laboratory.jpg) | U.S. federal government work; public domain |
@@ -24,3 +24,5 @@ The following photographs are embedded from their source collections; OPEN PLAY 
 - Creative Commons BY-SA material requires attribution and share-alike compliance. Credits are shown in the relevant visible thumbnail or feature caption.
 - Public-domain status can vary by country, especially for historical works. This register documents the status shown by the source; it is not legal advice or a guarantee for every territory.
 - The image assets remain hosted by Wikimedia Commons or the Library of Congress. OPEN PLAY embeds them remotely and does not copy the original binary files into this GitHub repository.
+
+| Homepage featured person and Leo Matiz biography | Biographical portrait of Leo Matiz holding a camera; photographer and date not identified in the page's visible caption | [Museo Nacional de Colombia — Leo Matiz biography](https://www.museonacional.gov.co/sitio/leomatiz/bio.html) · [image file](https://www.museonacional.gov.co/sitio/leomatiz/images/LeoMatizBio.jpg) | Museum site terms permit unaltered use for non-commercial personal/cultural websites without advertising, sponsorship, fees or product sales; source URL credit required. The image is displayed without cropping. Reconfirm terms if the site's business model changes. |
