@@ -27,3 +27,11 @@ The following photographs are embedded from their source collections; OPEN PLAY 
 
 
 | Homepage featured person and Leo Matiz biography | *Vintage camera.jpg* — Pr7013 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vintage_camera.jpg) | CC0 1.0. Public-domain dedication by the photographer; image is used as an editorial symbol of photography, not as a portrait of Leo Matiz. |
+
+
+## New editorial reading photographs — 2 December 2026
+
+- **Classicviolin.jpg** — Sarahginny, Wikimedia Commons. Public-domain dedication by the photographer. Used for the Vivaldi editorial reading. Source: https://commons.wikimedia.org/wiki/File:Classicviolin.jpg
+- **Antique book page turning.jpg** — Pics_Pd, Wikimedia Commons. CC0 1.0. Used as a generic book photograph for the James Joyce / *Ulysses* reading, not as a reproduction of a specific edition. Source: https://commons.wikimedia.org/wiki/File:Antique_book_page_turning.jpg
+- **Art Gallery.jpg** — DDDmark, Wikimedia Commons. Public domain. Used as a contextual gallery photograph for the art and proportion reading. Source: https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg
+- **Vintage camera.jpg** — Pr7013, Wikimedia Commons. CC0 1.0. Used as a generic camera image on the Leo Matiz editorial profile; it is explicitly not a portrait or equipment attributed to Matiz. Source: https://commons.wikimedia.org/wiki/File:Vintage_camera.jpg
