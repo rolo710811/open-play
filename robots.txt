@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rolo710811.github.io/open-play/sitemap.xml
+Sitemap: https://openplayculture.com/sitemap.xml
