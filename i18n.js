@@ -459,6 +459,14 @@
   "Esta lectura presenta la ciencia como una actividad humana, colectiva y en constante revisión, fundamental para comprender el mundo y tomar decisiones informadas.": "This reading presents science as a human, collective and continually reviewed activity that is essential to understanding the world and making informed decisions.",
   "Leer la historia completa": "Read the full story"
 });
+  Object.assign(dictionary, {
+  "LECTURA DESTACADA · CULTURA DEL DISEÑO": "FEATURED READING · DESIGN CULTURE",
+  "El diseño: pensar para dar forma a la vida cotidiana": "Design: thinking to shape everyday life",
+  "Objetos, espacios y comunicación: cómo las ideas se convierten en experiencias.": "Objects, spaces and communication: how ideas become experiences.",
+  "El diseño conecta necesidades humanas con decisiones de forma, función, material y comunicación. Está presente en los objetos que usamos, los espacios que habitamos y los mensajes que organizan nuestra vida diaria.": "Design connects human needs with decisions about form, function, material and communication. It is present in the objects we use, the spaces we inhabit and the messages that organize daily life.",
+  "Esta lectura propone observar el diseño como un proceso de investigación, creación y responsabilidad, más allá de las tendencias visuales.": "This reading approaches design as a process of research, creation and responsibility, beyond visual trends.",
+  "Leer la historia completa": "Read the full story"
+});
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
