@@ -427,6 +427,15 @@
   "Leer la historia completa": "Read the full story",
   "Pieter Bruegel el Viejo, The Harvesters, 1565. The Metropolitan Museum of Art. Imagen Open Access; consulta la ficha y las condiciones de uso.": "Pieter Bruegel the Elder, The Harvesters, 1565. The Metropolitan Museum of Art. Open Access image; check the object record and terms of use."
 });
+  Object.assign(dictionary, {
+  "LECTURA DESTACADA · HISTORIA DEL CINE": "FEATURED READING · HISTORY OF CINEMA",
+  "El cine: cuando las imágenes aprendieron a moverse": "Cinema: when images learned to move",
+  "De los primeros experimentos al lenguaje audiovisual que transformó nuestra cultura.": "From early experiments to the audiovisual language that transformed our culture.",
+  "El cine comenzó como una exploración de la luz, la fotografía y el movimiento. Muy pronto pasó de registrar escenas cotidianas a construir mundos imaginarios, narrar acontecimientos y proponer nuevas formas de mirar la sociedad.": "Cinema began as an exploration of light, photography and movement. It soon moved beyond recording everyday scenes to build imaginary worlds, tell stories and offer new ways of looking at society.",
+  "Esta lectura recorre sus orígenes, la evolución de su lenguaje y la importancia de conservar las películas como parte de nuestra memoria colectiva.": "This reading explores cinema’s origins, the evolution of its language and the importance of preserving films as part of our collective memory.",
+  "Leer la historia completa": "Read the full story",
+  "Mounted Police Charge, William Heise / Edison Manufacturing Company, 1896. Library of Congress.": "Mounted Police Charge, William Heise / Edison Manufacturing Company, 1896. Library of Congress."
+});
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
