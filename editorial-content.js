@@ -1158,12 +1158,7 @@ window.OPEN_PLAY_ARTICLES.es.literature = {
   category: "LITERATURA · LEÓN TOLSTÓI E HISTORIA",
   title: "León Tolstói: la conciencia de un escritor ante la revolución rusa",
   dek: "Tolstói murió en 1910, siete años antes de las revoluciones de 1917. Sin embargo, sus preguntas sobre la desigualdad, el poder y la violencia siguieron resonando en una Rusia que estaba a punto de cambiar para siempre.",
-  image: {
-    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/L.N.Tolstoy_Prokudin-Gorsky.jpg",
-    alt: "Retrato en color de León Tolstói sentado en Yasnaia Poliana, fotografiado por Serguéi Prokudin-Gorski en 1908.",
-    credit: "Serguéi Prokudin-Gorski, León Tolstói en Yasnaia Poliana, 1908. Wikimedia Commons, dominio público.",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg"
-  },
+  
   sections: [
     ["", "Hay algo extraordinario en la manera en que León Tolstói observa a sus personajes: no los deja tranquilos dentro de sus propias certezas. Los acompaña por salones aristocráticos, campos de batalla, casas humildes y conflictos familiares, pero tarde o temprano los enfrenta con una pregunta que parece sencilla y termina siendo incómoda: ¿cómo debería vivir una persona cuando el mundo que la rodea está construido sobre la desigualdad y el sufrimiento de otros? Esa inquietud atraviesa novelas como Guerra y paz y Anna Karénina, y se vuelve todavía más directa en sus escritos filosóficos y sociales."],
     ["", "Tolstói nació en 1828 en una familia aristocrática y conoció desde dentro los privilegios de la Rusia imperial. Esa posición no lo mantuvo al margen de las contradicciones de su época. Con los años, su mirada se volvió cada vez más crítica frente a la riqueza, la autoridad, la guerra y las instituciones que justificaban la obediencia. Su transformación no fue lineal ni sencilla: fue un escritor célebre que cuestionó su propia clase, un hombre religioso que entró en conflicto con la Iglesia ortodoxa y un pensador que desconfiaba de la violencia incluso cuando se presentaba como instrumento de liberación."],
@@ -1184,12 +1179,7 @@ window.OPEN_PLAY_ARTICLES.en.literature = {
   category: "LITERATURE · LEO TOLSTOY AND HISTORY",
   title: "Leo Tolstoy: a writer's conscience in the face of the Russian Revolution",
   dek: "Tolstoy died in 1910, seven years before the revolutions of 1917. Yet his questions about inequality, power and violence continued to echo in a Russia on the verge of profound change.",
-  image: {
-    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/L.N.Tolstoy_Prokudin-Gorsky.jpg",
-    alt: "Colour portrait of Leo Tolstoy seated at Yasnaya Polyana, photographed by Sergei Prokudin-Gorsky in 1908.",
-    credit: "Sergei Prokudin-Gorsky, Leo Tolstoy at Yasnaya Polyana, 1908. Wikimedia Commons, public domain.",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg"
-  },
+  
   sections: [
     ["", "There is something remarkable about the way Leo Tolstoy looks at his characters: he never lets them remain comfortably inside their own certainties. He follows them through aristocratic drawing rooms, battlefields, humble homes and family conflicts, but sooner or later he confronts them with a question that sounds simple and becomes deeply uncomfortable: how should a person live when the world around them is built on the inequality and suffering of others? That unease runs through novels such as War and Peace and Anna Karenina, and becomes even more direct in his philosophical and social writings."],
     ["", "Tolstoy was born in 1828 into an aristocratic family and knew the privileges of imperial Russia from the inside. That position did not keep him away from the contradictions of his age. Over time, his outlook became increasingly critical of wealth, authority, war and the institutions that demanded obedience. His transformation was neither simple nor linear: he was a celebrated writer who questioned his own class, a religious thinker who came into conflict with the Russian Orthodox Church, and a man who distrusted violence even when it was presented as an instrument of liberation."],
@@ -1211,12 +1201,7 @@ window.OPEN_PLAY_ARTICLES.es.comicanime = {
   category: "CÓMIC Y ANIME · HISTORIA DEL CÓMIC",
   title: "Marvel: el comienzo de una leyenda hecha de tinta, imaginación y personajes imperfectos",
   dek: "Antes de conquistar las salas de cine, Marvel fue una aventura editorial nacida en los quioscos de Nueva York. Su historia comenzó con otra compañía, otros nombres y una pequeña colección de personajes que terminaría transformando la cultura popular.",
-  image: {
-    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg",
-    alt: "Vista de una exposición dedicada al arte de los cómics Marvel, con páginas y materiales gráficos presentados al público.",
-    credit: "Cité internationale de la bande dessinée et de l'image, Exposition Super-héros & Cie. L'art des comics Marvel, 2024. CC BY-SA 4.0.",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg"
-  },
+  
   sections: [
     ["", "Mucho antes de que sus personajes llenaran las pantallas, Marvel vivía en las páginas baratas y coloridas que los lectores encontraban en los quioscos. El origen no fue una gran epopeya empresarial, sino una apuesta editorial en una industria joven, veloz y competitiva. En 1939, el editor Martin Goodman entró en el negocio de los comic books con una compañía llamada Timely Publications. Ese mismo año apareció Marvel Comics #1, una antología que reunió varias historias y presentó a dos figuras que dejarían huella: la Antorcha Humana original, un androide capaz de envolverse en llamas, y Namor, el príncipe submarino creado por Bill Everett."],
     ["", "El éxito de aquellas primeras publicaciones ayudó a consolidar el negocio. Durante los años siguientes llegaron nuevos títulos y talentos, entre ellos Joe Simon y Jack Kirby, responsables de la creación de Capitán América, que debutó en 1941. El personaje apareció en una portada imposible de ignorar: golpeaba a Adolf Hitler cuando Estados Unidos todavía no había entrado oficialmente en la Segunda Guerra Mundial. Los cómics no estaban aislados de su época; absorbían los temores, las tensiones políticas y el deseo de heroísmo de una sociedad que veía cómo el mundo se precipitaba hacia la guerra."],
@@ -1238,12 +1223,7 @@ window.OPEN_PLAY_ARTICLES.en.comicanime = {
   category: "COMICS & ANIME · COMIC BOOK HISTORY",
   title: "Marvel: the beginning of a legend made of ink, imagination and imperfect heroes",
   dek: "Long before its characters conquered movie theatres, Marvel was a publishing adventure born on New York newsstands. Its story began under another company name, with a different cast of creators and a small group of characters that would eventually reshape popular culture.",
-  image: {
-    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg",
-    alt: "View of an exhibition devoted to Marvel comic-book art, with pages and graphic materials on display.",
-    credit: "Cité internationale de la bande dessinée et de l'image, Exposition Super-héros & Cie. L'art des comics Marvel, 2024. CC BY-SA 4.0.",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg"
-  },
+  
   sections: [
     ["", "Long before its characters filled cinema screens, Marvel lived in the inexpensive, colourful pages readers found on newsstands. Its beginning was not a grand corporate epic but a publishing gamble in a young, fast-moving and fiercely competitive industry. In 1939, publisher Martin Goodman entered the comic-book business with a company called Timely Publications. That same year Marvel Comics #1 appeared, an anthology bringing together several stories and introducing two figures who would leave a lasting mark: the original Human Torch, an android able to surround himself with flames, and Namor, the Sub-Mariner, created by Bill Everett."],
     ["", "The success of those early publications helped establish the business. New titles and creative talents followed, including Joe Simon and Jack Kirby, who created Captain America, first published in 1941. The character appeared on an unforgettable cover, punching Adolf Hitler at a time when the United States had not yet officially entered the Second World War. Comics were never isolated from their moment; they absorbed the fears, political tensions and desire for heroism of a society watching the world move towards war."],
