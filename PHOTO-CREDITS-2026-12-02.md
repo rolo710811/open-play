@@ -41,3 +41,10 @@ The following photographs are embedded from their source collections; OPEN PLAY 
 
 - **Modular Data Center.jpg** — Tsgrayson, Wikimedia Commons. CC0 1.0 Universal Public Domain Dedication. Used as a contemporary contextual photograph for the digital art and technology feature. Source: https://commons.wikimedia.org/wiki/File:Modular_Data_Center.jpg
 - **L.N.Tolstoy Prokudin-Gorsky Portrait.jpg** — Sergei Prokudin-Gorsky, 1908. Wikimedia Commons, Public Domain Mark 1.0. Portrait used for the Leo Tolstoy editorial feature and article. Source: https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky_Portrait.jpg
+
+
+## Editorial image updates — 2 December 2026
+
+- **Boland Mills Map.jpg** — FrankFlanagan, Wikimedia Commons. CC0 1.0 Universal Public Domain Dedication. Used as a conceptual map of Dublin connected to James Joyce’s literary geography. Source: https://commons.wikimedia.org/wiki/File:Boland_Mills_Map.jpg
+- **Classic Comics (Unsplash).jpg** — Mitch Rosen, Wikimedia Commons. CC0 1.0 Universal Public Domain Dedication; originally published on Unsplash on 6 February 2017 under the former CC0 terms. Used as a contextual photograph of classic comic books; it does not depict Marvel characters or a Marvel publication. Source: https://commons.wikimedia.org/wiki/File:Classic_Comics_(Unsplash).jpg
+- **Vivaldi reading** — deferred at the editor’s request; removed from the homepage and public sitemap for now. The article draft is retained in `editorial-content.js` for later publication.
