@@ -378,3 +378,28 @@ html.light-mode .article-hero-image figcaption{color:#555}
 
 /* La lectura destacada de Música ocupa todo el ancho de la sección */
 .music-band>.music-feature-card{grid-column:1 / -1;width:100%;min-width:0;box-sizing:border-box}
+
+
+/* Accesibilidad ampliada OPEN PLAY */
+.accessibility-tools{right:18px;bottom:18px}
+.accessibility-toggle{min-height:48px;min-width:48px;font-size:15px}
+.accessibility-panel{max-height:min(78vh,720px);overflow-y:auto;overscroll-behavior:contain}
+.accessibility-panel select,.accessibility-panel button{min-height:44px;font-size:15px}
+.accessibility-panel h3{font-size:16px;margin:16px 0 8px}
+.reading-tools{border-top:1px solid #777;padding-top:10px;margin-top:14px}
+.reading-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.reading-buttons button{border:1px solid #ddd;background:#292929;color:#fff;border-radius:6px;padding:9px 5px;font-weight:700;cursor:pointer}
+.reading-buttons button:hover,.reading-buttons button:focus-visible{background:#ed1c24;color:#fff}
+.accessibility-note{font-size:13px;line-height:1.5}
+.setting-check{min-height:42px;font-size:15px}
+.setting-check input{flex:0 0 22px;width:22px;height:22px}
+html.underline-links a:not(.brand){text-decoration:underline!important;text-decoration-thickness:2px!important;text-underline-offset:3px!important}
+html.reduce-motion,html.reduce-motion *{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+html[data-text-size="large"] body{font-size:120%}
+html[data-text-size="xlarge"] body{font-size:150%}
+html[data-text-size="xlarge"] .main-nav a,html[data-text-size="xlarge"] .nav-group>summary{font-size:1rem}
+html[data-text-size="xlarge"] button,html[data-text-size="xlarge"] input,html[data-text-size="xlarge"] select{font-size:1rem}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #ffbf47!important;outline-offset:4px!important}
+button,a,summary,select,input{touch-action:manipulation}
+@media(max-width:700px){.accessibility-tools{right:12px;bottom:12px}.accessibility-toggle{padding:12px 15px}.accessibility-panel{right:0;bottom:58px;width:min(360px,calc(100vw - 24px));max-height:72vh}}
+@media(prefers-reduced-motion:reduce){html,html *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
