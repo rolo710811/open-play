@@ -503,3 +503,7 @@ main > section:not(.hero):not(.quick-links) {
 html.light-mode .article-coming-soon{color:#333;border-color:#888}
 html.high-contrast .article-coming-soon{color:#fff;border:2px solid #fff}
 @media(max-width:760px){.leo-featured-card{grid-template-columns:1fr;gap:14px}.leo-featured-card .featured-person-image,.leo-featured-card .featured-person-image img{height:220px;min-height:0;max-height:220px}}
+
+/* Keep the Leo Matiz editorial image compact on the full profile page as well. */
+.leo-editorial-page .creator-illustration img{max-height:340px;object-fit:cover;object-position:center}
+@media(max-width:760px){.leo-editorial-page .creator-illustration img{max-height:230px}}
