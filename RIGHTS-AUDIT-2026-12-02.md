@@ -99,3 +99,14 @@ At the user's request, the original vector illustrations were replaced in the vi
 ## Leo Matiz portrait update — 2026-12-02
 
 The repeated vintage-camera image has been replaced in the homepage featured-person card and Leo Matiz biography with the biographical portrait shown on the Museo Nacional de Colombia's official Leo Matiz page. The source page's terms allow unaltered use for non-commercial personal/cultural websites provided there is no advertising, sponsorship, fee or product sale and the source URL is credited. The image is displayed without cropping or other alteration. The museum page's visible caption does not identify the photographer or date; this limitation is disclosed in the image caption and photo-credit register (IMG-076). If OPEN PLAY adds advertising, sponsorships, paid access or product sales, this use must be re-authorized or the image removed. The old CC0 vintage-camera image remains only in its separate Discover/photography contexts.
+
+
+## Pre-launch audit corrections — 2026-12-02
+
+- Removed the Leo Tolstoy portrait from the homepage pending jurisdiction-specific rights verification. The accompanying note now explains the temporary removal; no unverified portrait is presented.
+- Confirmed that the editorial database currently contains only the Blues article in Spanish and English. The seven other homepage feature links previously pointed to article keys that do not exist. Those calls to action are now clearly marked “Lectura en preparación” rather than sending visitors to broken pages. They must be re-enabled only after the corresponding articles have actually been written and checked.
+- Added article-specific canonical, description and Open Graph metadata for the currently published Blues reading. The sitemap now lists that article URL rather than the generic reading shell.
+- Updated the privacy policy in Spanish and English to explain that voluntary contributions are processed externally by PayPal.Me and that OPEN PLAY does not directly handle payment details.
+- Bumped the service-worker cache version so returning visitors can receive the updated homepage, legal text, sitemap-linked reading metadata and article-link status.
+- The Leo Matiz portrait from the Museo Nacional de Colombia remains in use, unaltered and with the source credit. Its use is still conditional on the Museum's non-commercial terms; written clarification is required regarding the site's voluntary donation link. This audit does not claim that permission has been conclusively cleared.
+- Analytics, Search Console, Bing Webmaster Tools, external HTTPS/browser checks and hands-on accessibility/device testing remain outstanding. No analytics identifiers were added because none have been supplied or verified.
