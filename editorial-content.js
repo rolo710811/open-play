@@ -1253,3 +1253,156 @@ window.OPEN_PLAY_ARTICLES.en.comicanime = {
     ["Wikimedia Commons · Marvel Comics exhibition photograph and license", "https://commons.wikimedia.org/wiki/File:Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg"]
   ]
 };
+
+
+/* OPEN PLAY · Lecturas editoriales ampliadas: arte, literatura y música. */
+window.OPEN_PLAY_ARTICLES.es.proportion = {
+  category: "ARTE · HISTORIA DE LAS IDEAS",
+  title: "El canon y la proporción en el arte: una búsqueda, no una regla universal",
+  dek: "Desde Vitruvio hasta Leonardo, artistas y pensadores han estudiado las relaciones entre las partes y el conjunto. Pero la proporción nunca ha sido una fórmula única: cada época y cultura ha construido sus propias maneras de representar el cuerpo, la belleza y el equilibrio.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Art_Gallery.jpg",
+    alt: "Interior de una galería de arte con obras expuestas.",
+    credit: "DDDmark, Art Gallery. Wikimedia Commons, dominio público.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg"
+  },
+  sections: [
+    ["Medir el mundo para comprenderlo", "La proporción aparece cuando observamos cómo se relacionan las partes de una forma: la altura con la anchura, un elemento con otro, una figura con el espacio que la contiene. En arquitectura, escultura, pintura y diseño, estas relaciones pueden producir equilibrio, tensión, ritmo o movimiento. No son únicamente operaciones matemáticas; también expresan decisiones culturales y estéticas."],
+    ["Vitruvio y la tradición clásica", "En el tratado De architectura, el arquitecto romano Vitruvio relacionó la arquitectura con las proporciones del cuerpo humano. Su idea de que un edificio debía guardar relaciones coherentes entre sus partes influyó en generaciones posteriores. Durante el Renacimiento, los textos clásicos volvieron a ocupar un lugar central y artistas y arquitectos exploraron cómo traducir esas ideas a dibujos, edificios y objetos."],
+    ["Leonardo: observar, medir y dibujar", "Hacia 1490, Leonardo da Vinci estudió las proporciones del cuerpo humano a partir de observaciones y modelos teóricos. Su célebre figura inscrita en un círculo y un cuadrado dialoga con las ideas de Vitruvio, pero no debe entenderse como una plantilla que describa todos los cuerpos. Es una investigación gráfica sobre medida, geometría, anatomía y representación."],
+    ["El canon cambia con las culturas y los tiempos", "La historia del arte no ofrece una única proporción ideal. Las convenciones del arte egipcio, las esculturas griegas, las imágenes medievales, las tradiciones asiáticas y las prácticas artísticas de los pueblos originarios responden a propósitos distintos. En algunas obras importa la escala simbólica; en otras, la observación naturalista, la narración, el ritual o la experimentación formal. Compararlas permite comprender que los cánones son construcciones históricas."],
+    ["De la regla a la decisión creativa", "En el arte moderno y contemporáneo, muchos creadores han cuestionado las normas heredadas, deformando, fragmentando o reorganizando las figuras. En diseño, las proporciones siguen siendo herramientas útiles para organizar tipografía, imágenes, objetos y espacios, pero no sustituyen el juicio crítico. Una relación puede funcionar en un contexto y resultar inadecuada en otro."],
+    ["Aprender a mirar las relaciones", "Al observar una obra, podemos preguntarnos qué partes dominan, cómo se distribuye el peso visual, qué escala se establece entre figura y entorno y qué intención comunica esa organización. La proporción deja entonces de ser una receta para convertirse en una forma de lectura: una manera de descubrir cómo se construye el significado visual."]
+  ],
+  refs: [
+    ["Royal Collection Trust · Studies of human proportion by Leonardo da Vinci", "https://www.rct.uk/collection/919132/recto-the-proportions-of-a-standing-kneeling-and-sitting-man-verso-notes-on-human-proportion"],
+    ["The Metropolitan Museum of Art · The Renaissance", "https://www.metmuseum.org/essays"],
+    ["Encyclopaedia Britannica · Vitruvius", "https://www.britannica.com/biography/Vitruvius"]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.proportion = {
+  category: "ART · HISTORY OF IDEAS",
+  title: "Canon and proportion in art: a search, not a universal rule",
+  dek: "From Vitruvius to Leonardo, artists and thinkers have studied the relationships between parts and the whole. Yet proportion has never been a single formula: every period and culture has developed its own ways of representing the body, beauty and balance.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Art_Gallery.jpg",
+    alt: "Interior of an art gallery with works on display.",
+    credit: "DDDmark, Art Gallery. Wikimedia Commons, public domain.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg"
+  },
+  sections: [
+    ["Measuring the world to understand it", "Proportion appears when we observe how parts relate to a form: height to width, one element to another, or a figure to the space around it. In architecture, sculpture, painting and design, these relationships can create balance, tension, rhythm or movement. They are not merely mathematical operations; they also express cultural and aesthetic choices."],
+    ["Vitruvius and the classical tradition", "In De architectura, the Roman architect Vitruvius connected architecture with the proportions of the human body. His idea that a building should maintain coherent relationships among its parts influenced later generations. During the Renaissance, classical texts regained prominence, and artists and architects explored how those ideas could be translated into drawings, buildings and objects."],
+    ["Leonardo: observing, measuring and drawing", "Around 1490, Leonardo da Vinci studied human proportions through observation and theoretical models. His famous figure inscribed in a circle and square engages with Vitruvius’s ideas, but it should not be understood as a template describing every body. It is a graphic investigation of measurement, geometry, anatomy and representation."],
+    ["The canon changes across cultures and time", "Art history does not offer one ideal proportion. The conventions of Egyptian art, Greek sculpture, medieval images, Asian traditions and the artistic practices of Indigenous peoples serve different purposes. Some works privilege symbolic scale; others emphasize naturalistic observation, narrative, ritual or formal experimentation. Comparing them shows that canons are historical constructions."],
+    ["From rule to creative decision", "Modern and contemporary artists have often challenged inherited norms by distorting, fragmenting or reorganizing figures. In design, proportion remains a useful tool for organizing typography, images, objects and spaces, but it cannot replace critical judgment. A relationship may work in one context and be unsuitable in another."],
+    ["Learning to see relationships", "When looking at an artwork, we can ask which parts dominate, how visual weight is distributed, what scale is established between figure and setting, and what intention that arrangement communicates. Proportion then becomes more than a recipe: it becomes a way of reading how visual meaning is made."]
+  ],
+  refs: [
+    ["Royal Collection Trust · Studies of human proportion by Leonardo da Vinci", "https://www.rct.uk/collection/919132/recto-the-proportions-of-a-standing-kneeling-and-sitting-man-verso-notes-on-human-proportion"],
+    ["The Metropolitan Museum of Art · Essays on art history", "https://www.metmuseum.org/essays"],
+    ["Encyclopaedia Britannica · Vitruvius", "https://www.britannica.com/biography/Vitruvius"]
+  ]
+};
+
+window.OPEN_PLAY_ARTICLES.es.ulysses = {
+  category: "LITERATURA · JAMES JOYCE",
+  title: "James Joyce y Ulises: un día común convertido en una revolución literaria",
+  dek: "Publicado en París en 1922, Ulises convirtió un día en Dublín en una exploración extraordinaria de la memoria, el lenguaje y la conciencia. Su lectura puede ser exigente, pero su influencia cambió para siempre las posibilidades de la novela moderna.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Antique_book_page_turning.jpg",
+    alt: "Páginas de un libro antiguo pasando lentamente.",
+    credit: "Pics_Pd, Antique book page turning. Wikimedia Commons, CC0 1.0.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Antique_book_page_turning.jpg"
+  },
+  sections: [
+    ["Dublín como universo literario", "James Joyce nació en Dublín en 1882 y convirtió la ciudad en el gran territorio de su obra. En Ulises, la acción transcurre principalmente el 16 de junio de 1904. La fecha no es un simple dato: organiza el recorrido de los personajes por calles, casas, pubs y espacios públicos, mientras la ciudad aparece como un organismo hecho de recuerdos, conversaciones, sonidos y contrastes sociales."],
+    ["Un héroe lejos de la épica tradicional", "El protagonista Leopold Bloom no es un guerrero ni un héroe clásico. Es un hombre corriente que trabaja, camina, come, conversa, recuerda y enfrenta pequeñas tensiones cotidianas. A su lado, Stephen Dedalus busca una posición en el mundo, mientras Molly Bloom aporta una perspectiva decisiva sobre el deseo, la intimidad y la memoria. Joyce transforma gestos comunes en materia narrativa."],
+    ["La estructura de la Odisea", "El título remite a Ulises, el nombre latino de Odiseo, y propone un diálogo libre con la Odisea de Homero. Joyce no reproduce el poema antiguo de manera literal. Reorganiza motivos como el viaje, la hospitalidad, la tentación y el regreso dentro de una jornada urbana. La relación entre ambos libros funciona como una arquitectura de ecos, no como una equivalencia exacta entre personajes."],
+    ["Una novela que cambia de voz", "Cada episodio experimenta con recursos distintos: monólogo interior, parodia, diálogo teatral, imitación de estilos periodísticos, asociaciones sonoras y juegos de palabras. El lector no recibe siempre una narración estable; entra y sale de la conciencia de los personajes. Esa libertad formal permite que pensamientos fugaces, recuerdos y percepciones tengan tanta importancia como los acontecimientos externos."],
+    ["La dificultad también forma parte de la experiencia", "Ulises puede desconcertar por sus referencias culturales, sus cambios de estilo y su lenguaje. No es necesario comprender cada alusión para seguir el movimiento de la novela. Una primera lectura puede concentrarse en los personajes, la ciudad y las voces; después, las notas y guías críticas ayudan a reconocer las conexiones literarias, históricas y musicales."],
+    ["Publicación, controversia e influencia", "La primera edición apareció en París en 1922, publicada por Shakespeare and Company, la librería y editorial de Sylvia Beach. La circulación de la novela estuvo marcada por controversias sobre su contenido y por dificultades de distribución en distintos países. Con el tiempo se convirtió en una de las obras centrales del modernismo literario y en un punto de referencia para escritores que ampliaron las posibilidades de la narración."],
+    ["Una invitación a recorrer la ciudad", "Leer Ulises es aceptar que una vida aparentemente ordinaria contiene múltiples capas. La novela nos recuerda que la literatura puede transformar un trayecto, una conversación o un pensamiento en una experiencia compleja. También invita a mirar Dublín con otros ojos: como un espacio donde la historia personal y la historia colectiva se cruzan a cada paso."]
+  ],
+  refs: [
+    ["National Library of Ireland · Catalogue record for the 1922 first edition of Ulysses", "https://catalogue.nli.ie/Record/vtls000076469"],
+    ["The Joyce Project · Ulysses archive and episode guide", "https://joyceproject.com/archive/"],
+    ["Bibliothèque nationale de France · Ulysses, James Joyce (1922)", "https://catalogue.bnf.fr/ark:/12148/cb11943692j"]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.ulysses = {
+  category: "LITERATURE · JAMES JOYCE",
+  title: "James Joyce and Ulysses: an ordinary day turned into a literary revolution",
+  dek: "Published in Paris in 1922, Ulysses turned a day in Dublin into an extraordinary exploration of memory, language and consciousness. It can be demanding to read, but its influence changed the possibilities of the modern novel.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Antique_book_page_turning.jpg",
+    alt: "Pages of an old book slowly turning.",
+    credit: "Pics_Pd, Antique book page turning. Wikimedia Commons, CC0 1.0.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Antique_book_page_turning.jpg"
+  },
+  sections: [
+    ["Dublin as a literary universe", "James Joyce was born in Dublin in 1882 and made the city the central territory of his work. In Ulysses, the action takes place mainly on 16 June 1904. The date is more than a detail: it organizes the characters’ movements through streets, homes, pubs and public spaces, while the city emerges as an organism made of memories, conversations, sounds and social contrasts."],
+    ["A hero far from traditional epic", "The protagonist, Leopold Bloom, is neither a warrior nor a classical hero. He is an ordinary man who works, walks, eats, talks, remembers and faces everyday tensions. Alongside him, Stephen Dedalus searches for his place in the world, while Molly Bloom offers a decisive perspective on desire, intimacy and memory. Joyce turns ordinary gestures into narrative material."],
+    ["The structure of the Odyssey", "The title refers to Ulysses, the Latin name for Odysseus, and proposes a free dialogue with Homer’s Odyssey. Joyce does not reproduce the ancient poem literally. He rearranges motifs such as travel, hospitality, temptation and return within an urban day. The relationship between the two books works as an architecture of echoes, not an exact one-to-one mapping of characters."],
+    ["A novel that changes its voice", "Each episode experiments with different devices: interior monologue, parody, theatrical dialogue, imitations of journalistic styles, sound associations and wordplay. The reader is not always given a stable narrative voice; instead, we move in and out of the characters’ consciousness. This formal freedom gives fleeting thoughts, memories and perceptions as much importance as external events."],
+    ["Difficulty is part of the experience", "Ulysses can be bewildering because of its cultural references, stylistic shifts and language. A reader does not need to understand every allusion to follow the novel’s movement. A first reading can focus on the characters, the city and the voices; notes and critical guides can later reveal literary, historical and musical connections."],
+    ["Publication, controversy and influence", "The first edition appeared in Paris in 1922, published by Shakespeare and Company, the bookshop and publishing house run by Sylvia Beach. The novel’s circulation was marked by controversy over its content and by distribution difficulties in several countries. Over time, it became a central work of literary modernism and a reference point for writers who expanded the possibilities of narrative."],
+    ["An invitation to walk through the city", "Reading Ulysses means accepting that an apparently ordinary life contains many layers. The novel reminds us that literature can turn a journey, a conversation or a thought into a complex experience. It also invites us to see Dublin differently: as a place where personal and collective histories meet at every turn."]
+  ],
+  refs: [
+    ["National Library of Ireland · Catalogue record for the 1922 first edition of Ulysses", "https://catalogue.nli.ie/Record/vtls000076469"],
+    ["The Joyce Project · Ulysses archive and episode guide", "https://joyceproject.com/archive/"],
+    ["Bibliothèque nationale de France · Ulysses, James Joyce (1922)", "https://catalogue.bnf.fr/ark:/12148/cb11943692j"]
+  ]
+};
+
+window.OPEN_PLAY_ARTICLES.es.vivaldi = {
+  category: "MÚSICA · BARROCO",
+  title: "Vivaldi y Las cuatro estaciones: cuando la naturaleza se convirtió en música",
+  dek: "Publicados en 1725 como los cuatro primeros conciertos de una colección mayor, estos conciertos para violín transformaron sonidos, climas y escenas de la naturaleza en una experiencia musical llena de imaginación, contraste y movimiento.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Classicviolin.jpg",
+    alt: "Primer plano de un violín clásico.",
+    credit: "Sarahginny, Classicviolin.jpg. Wikimedia Commons, dominio público.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Classicviolin.jpg"
+  },
+  sections: [
+    ["Un compositor en la Venecia del Barroco", "Antonio Vivaldi nació en Venecia en 1678. Fue violinista, compositor y sacerdote, y desarrolló buena parte de su actividad profesional en el Ospedale della Pietà, una institución veneciana que ofrecía formación musical a niñas y jóvenes. Su trabajo como compositor y músico circuló por distintas ciudades europeas y contribuyó a la evolución del concierto barroco."],
+    ["Cuatro conciertos dentro de una colección mayor", "Lo que hoy llamamos Las cuatro estaciones no apareció originalmente como una obra independiente. Son los cuatro primeros conciertos de Opus 8, una colección de doce publicada en Ámsterdam en 1725 bajo el título Il cimento dell’armonia e dell’inventione. Cada concierto está dedicado a una estación: primavera, verano, otoño e invierno."],
+    ["La música describe sin necesidad de palabras", "Vivaldi empleó recursos instrumentales para sugerir pájaros, corrientes de agua, tormentas, calor, viento, caza y frío. Los conciertos se acompañaron de sonetos descriptivos y la partitura incluye referencias que relacionan versos con pasajes musicales. La autoría de esos poemas no está establecida con certeza; es posible que Vivaldi participara en su escritura."],
+    ["Una arquitectura de contrastes", "Cada concierto está organizado en tres movimientos, generalmente rápido, lento y rápido. El violín solista dialoga con el conjunto de cuerdas y el bajo continuo. La alternancia entre el tutti orquestal y los episodios del solista crea una estructura dinámica: la música regresa a ideas reconocibles y, al mismo tiempo, se aventura en pasajes virtuosos y descriptivos."],
+    ["Cuatro paisajes, cuatro experiencias", "La primavera anuncia el despertar de la naturaleza; el verano acumula calor y termina en tormenta; el otoño evoca la cosecha, la celebración y la caza; el invierno alterna el temblor del frío con momentos de quietud. Estas imágenes no son una traducción literal de un paisaje, sino una interpretación musical que combina observación, convención poética e imaginación."],
+    ["Una obra antigua que sigue hablando", "La popularidad actual de Las cuatro estaciones puede hacer que olvidemos su audacia. Vivaldi no se limitó a poner música a cuatro títulos: articuló una narración sonora en la que la técnica del concierto, el virtuosismo y la representación de la naturaleza se refuerzan mutuamente. Escucharla con atención permite reconocer detalles que suelen perderse cuando se convierte en música de fondo."],
+    ["Escuchar con contexto", "Las partituras originales y las grabaciones actuales no son lo mismo desde el punto de vista de los derechos. La composición de Vivaldi pertenece al repertorio de dominio público, pero una interpretación y su grabación pueden estar protegidas. Para explorar la obra, conviene acudir a bibliotecas musicales, archivos y grabaciones autorizadas, comprobando siempre las condiciones de cada edición."]
+  ],
+  refs: [
+    ["Chamber Music Society of Lincoln Center · Vivaldi: The Four Seasons", "https://www.chambermusicsociety.org/about-the-music/compositions/vivaldi-four-seasons"],
+    ["Library of Congress · The Four Seasons: first-edition score and preservation notes", "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/The-Four-Seasons_Furuya.pdf"],
+    ["IMSLP · Le quattro stagioni (Vivaldi, Antonio)", "https://imslp.org/wiki/Le_quattro_stagioni_%28Vivaldi%2C_Antonio%29"]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.vivaldi = {
+  category: "MUSIC · BAROQUE",
+  title: "Vivaldi and The Four Seasons: when nature became music",
+  dek: "Published in 1725 as the first four concertos of a larger collection, these violin concertos transformed sounds, weather and scenes from nature into a musical experience full of imagination, contrast and movement.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Classicviolin.jpg",
+    alt: "Close-up of a classical violin.",
+    credit: "Sarahginny, Classicviolin.jpg. Wikimedia Commons, public domain.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Classicviolin.jpg"
+  },
+  sections: [
+    ["A composer in Baroque Venice", "Antonio Vivaldi was born in Venice in 1678. He was a violinist, composer and priest, and carried out much of his professional activity at the Ospedale della Pietà, a Venetian institution that provided musical training to girls and young women. His work as a composer and musician travelled across European cities and contributed to the development of the Baroque concerto."],
+    ["Four concertos within a larger collection", "What we now call The Four Seasons was not originally published as a standalone work. These are the first four concertos in Opus 8, a collection of twelve published in Amsterdam in 1725 under the title Il cimento dell’armonia e dell’inventione. Each concerto is devoted to a season: spring, summer, autumn and winter."],
+    ["Music describes without needing words", "Vivaldi used instrumental devices to suggest birds, flowing water, storms, heat, wind, hunting and cold. The concertos were accompanied by descriptive sonnets, and the score includes references connecting lines of poetry to musical passages. The authorship of those poems is not established with certainty; Vivaldi may have contributed to their writing."],
+    ["An architecture of contrasts", "Each concerto is organized in three movements, generally fast, slow and fast. The solo violin converses with the string ensemble and basso continuo. The alternation between orchestral tutti and solo episodes creates a dynamic structure: recognizable ideas return while the music ventures into virtuosic and descriptive passages."],
+    ["Four landscapes, four experiences", "Spring announces nature’s awakening; summer builds heat and ends in a storm; autumn evokes harvest, celebration and hunting; winter alternates the shivering of cold with moments of stillness. These images are not literal translations of a landscape but musical interpretations combining observation, poetic convention and imagination."],
+    ["An old work that still speaks", "The current popularity of The Four Seasons can make us forget its daring. Vivaldi did not simply set four titles to music: he shaped a sonic narrative in which concerto technique, virtuosity and the representation of nature reinforce one another. Listening closely reveals details that are often lost when the work becomes background music."],
+    ["Listening with context", "Vivaldi’s original compositions and modern recordings are not the same from a rights perspective. The composition is in the public domain, but a performance and its recording may be protected. To explore the work, use music libraries, archives and authorized recordings, always checking the conditions of each edition."]
+  ],
+  refs: [
+    ["Chamber Music Society of Lincoln Center · Vivaldi: The Four Seasons", "https://www.chambermusicsociety.org/about-the-music/compositions/vivaldi-four-seasons"],
+    ["Library of Congress · The Four Seasons: first-edition score and preservation notes", "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/The-Four-Seasons_Furuya.pdf"],
+    ["IMSLP · Le quattro stagioni (Vivaldi, Antonio)", "https://imslp.org/wiki/Le_quattro_stagioni_%28Vivaldi%2C_Antonio%29"]
+  ]
+};
