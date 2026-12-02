@@ -412,3 +412,7 @@ button,a,summary,select,input{touch-action:manipulation}
 .editorial-hero-image figcaption a{color:#f0b1a5;text-decoration:underline;text-underline-offset:3px}
 html.light-mode .editorial-hero-image figcaption{color:#444}
 @media(max-width:700px){.editorial-hero-image{margin:22px 0 28px}.editorial-hero-image img{max-height:360px}}
+
+
+/* Nota de accesibilidad para recursos audiovisuales externos */
+.media-access-note{margin:24px 0 0;padding:16px 18px;border-left:3px solid #ed1c24;background:#ffffff08;color:#c9c9c9;font-size:13px;line-height:1.7}.media-access-note strong{color:#fff}html.light-mode .media-access-note{background:#fff;color:#333}html.light-mode .media-access-note strong{color:#111}html.high-contrast .media-access-note{background:#000!important;color:#fff!important;border:2px solid #fff}
