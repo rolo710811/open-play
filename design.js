@@ -14,6 +14,11 @@
       ["Cooper Hewitt – Design Collection","Colección del Smithsonian dedicada al diseño, sus objetos, procesos y transformaciones en la vida cotidiana.","https://collection.cooperhewitt.org/"],
       ["Design Museum – Collection","Una colección que reúne diseño gráfico, arquitectura, moda, mobiliario, producto y transporte.","https://designmuseum.org/about-the-museum/design-museum-collection"]
     ]},
+    {heading:"DISEÑO MULTIMEDIA, DIGITAL Y DE EXPERIENCIA",items:[
+      ["Google Material Design","Sistema de diseño para crear experiencias digitales, interfaces, productos y servicios coherentes y accesibles.","https://m3.material.io/"],
+      ["Apple Human Interface Guidelines","Principios y recursos para diseñar experiencias de usuario en aplicaciones y entornos digitales.","https://developer.apple.com/design/human-interface-guidelines/"],
+      ["Blender","Herramientas y documentación para modelado 3D, animación, composición, efectos visuales y creación multimedia.","https://www.blender.org/"]
+    ]},
     {heading:"ARQUITECTURA, ESPACIO Y CIUDAD",items:[
       ["Canadian Centre for Architecture – Archives","Planos, dibujos, fotografías y archivos que permiten investigar cómo se conciben y transforman los espacios.","https://www.cca.qc.ca/en/archives/"],
       ["RIBA Collections","Colecciones y archivos del Royal Institute of British Architects para explorar la historia y la práctica de la arquitectura.","https://www.architecture.com/explore-architecture/collections"],
