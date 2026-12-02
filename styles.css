@@ -403,3 +403,12 @@ html[data-text-size="xlarge"] button,html[data-text-size="xlarge"] input,html[da
 button,a,summary,select,input{touch-action:manipulation}
 @media(max-width:700px){.accessibility-tools{right:12px;bottom:12px}.accessibility-toggle{padding:12px 15px}.accessibility-panel{right:0;bottom:58px;width:min(360px,calc(100vw - 24px));max-height:72vh}}
 @media(prefers-reduced-motion:reduce){html,html *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+
+/* OPEN PLAY · Imagen editorial en las lecturas destacadas */
+.editorial-hero-image{margin:30px 0 38px}
+.editorial-hero-image img{display:block;width:100%;max-height:520px;object-fit:cover;object-position:center;border-radius:10px;background:#222}
+.editorial-hero-image figcaption{font-size:12px;line-height:1.6;color:#aaa;margin-top:10px}
+.editorial-hero-image figcaption a{color:#f0b1a5;text-decoration:underline;text-underline-offset:3px}
+html.light-mode .editorial-hero-image figcaption{color:#444}
+@media(max-width:700px){.editorial-hero-image{margin:22px 0 28px}.editorial-hero-image img{max-height:360px}}
