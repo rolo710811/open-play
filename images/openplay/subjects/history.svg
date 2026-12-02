@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Historia</title><desc id="desc">Ilustración original sobre archivos, memoria y tiempo.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3a2b28"/><stop offset="1" stop-color="#866347"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="1010" cy="140" r="210" fill="#dfc69b" opacity=".18"/><circle cx="120" cy="720" r="270" fill="#000" opacity=".14"/>
+<g transform="translate(360 140)"><rect x="0" y="40" width="420" height="490" rx="14" fill="#e6d4b1"/><path d="M50 120H370M50 190H340M50 260H370M50 330H300" stroke="#8b6b4c" stroke-width="14" stroke-linecap="round"/><circle cx="570" cy="180" r="120" fill="none" stroke="#dfc69b" stroke-width="22"/><path d="M570 95V185l80 55" stroke="#dfc69b" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M510 350l120 120m0-120L510 470" stroke="#d47756" stroke-width="20"/></g>
+<path d="M0 630Q280 560 520 660T1200 620V800H0Z" fill="#070707" opacity=".2"/>
+<text x="64" y="92" fill="#fff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">OPEN PLAY · ORIGINAL ARTWORK</text>
+<text x="64" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="2">HISTORIA</text>
+</svg>
