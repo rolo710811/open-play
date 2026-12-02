@@ -507,7 +507,3 @@ html.high-contrast .article-coming-soon{color:#fff;border:2px solid #fff}
 /* Keep the Leo Matiz editorial image compact on the full profile page as well. */
 .leo-editorial-page .creator-illustration img{max-height:340px;object-fit:cover;object-position:center}
 @media(max-width:760px){.leo-editorial-page .creator-illustration img{max-height:230px}}
-
-/* Compact image treatment for the Leo Matiz full editorial profile. */
-.leo-editorial-page .creator-illustration img{max-height:340px;object-fit:cover;object-position:center}
-@media(max-width:760px){.leo-editorial-page .creator-illustration img{max-height:230px}}
