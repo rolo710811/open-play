@@ -18,6 +18,19 @@
 
     document.documentElement.lang = lang;
     document.title = item.title + " | OPEN PLAY";
+    const canonicalUrl = "https://openplayculture.com/lecturas.html?tema=" + encodeURIComponent(key);
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) { canonical = document.createElement("link"); canonical.rel = "canonical"; document.head.appendChild(canonical); }
+    canonical.href = canonicalUrl;
+    let description = document.querySelector('meta[name="description"]');
+    if (!description) { description = document.createElement("meta"); description.name = "description"; document.head.appendChild(description); }
+    description.content = item.dek;
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.content = item.title + " | OPEN PLAY";
+    const ogDescription = document.querySelector('meta[property="og:description"]');
+    if (ogDescription) ogDescription.content = item.dek;
+    const ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.content = canonicalUrl;
 
     const back = lang === "es" ? "← Volver a OPEN PLAY" : "← Back to OPEN PLAY";
     const reading = lang === "es" ? "LECTURA EDITORIAL" : "EDITORIAL READING";
