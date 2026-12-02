@@ -110,36 +110,37 @@
   const rateControl = document.getElementById("speech-rate");
   const speechStatus = document.getElementById("speech-status");
   const speechSupported = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+  const languageMessage = (es,en) => document.documentElement.lang === "en" ? en : es;
   const setSpeechStatus = message => { if (speechStatus) speechStatus.textContent = message; };
   if (!speechSupported) {
     [readButton,pauseButton,stopButton,rateControl].forEach(control => { if (control) control.disabled = true; });
-    setSpeechStatus("La lectura en voz alta no está disponible en este navegador. Puedes usar el lector de pantalla de tu dispositivo.");
+    setSpeechStatus(languageMessage("La lectura en voz alta no está disponible en este navegador. Puedes usar el lector de pantalla de tu dispositivo.","Read-aloud is not available in this browser. You can use your device screen reader."));
   } else {
     readButton?.addEventListener("click",() => {
       const selected = window.getSelection()?.toString().trim();
       const main = document.querySelector("main");
       const content = selected || (main?.innerText || "").trim();
-      if (!content) { setSpeechStatus("No se encontró texto para leer."); return; }
+      if (!content) { setSpeechStatus(languageMessage("No se encontró texto para leer.","No text was found to read.")); return; }
       window.speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(content.slice(0,18000));
       utterance.lang = document.documentElement.lang === "en" ? "en-CA" : "es-ES";
       utterance.rate = Number(rateControl?.value || 1);
-      utterance.onstart = () => setSpeechStatus("Lectura en curso.");
-      utterance.onend = () => setSpeechStatus("Lectura finalizada.");
-      utterance.onerror = () => setSpeechStatus("No fue posible completar la lectura. Prueba otra voz del dispositivo.");
+      utterance.onstart = () => setSpeechStatus(languageMessage("Lectura en curso.","Reading in progress."));
+      utterance.onend = () => setSpeechStatus(languageMessage("Lectura finalizada.","Reading finished."));
+      utterance.onerror = () => setSpeechStatus(languageMessage("No fue posible completar la lectura. Prueba otra voz del dispositivo.","Reading could not be completed. Try another voice on your device."));
       window.speechSynthesis.speak(utterance);
-      if (content.length > 18000) setSpeechStatus("Se leerán los primeros 18.000 caracteres. Selecciona un fragmento para escuchar una parte concreta.");
+      if (content.length > 18000) setSpeechStatus(languageMessage("Se leerán los primeros 18.000 caracteres. Selecciona un fragmento para escuchar una parte concreta.","The first 18,000 characters will be read. Select a passage to listen to a specific section."));
     });
     pauseButton?.addEventListener("click",() => {
       if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
-        window.speechSynthesis.pause(); setSpeechStatus("Lectura pausada.");
+        window.speechSynthesis.pause(); setSpeechStatus(languageMessage("Lectura pausada.","Reading paused."));
       } else if (window.speechSynthesis.paused) {
-        window.speechSynthesis.resume(); setSpeechStatus("Lectura reanudada.");
-      } else setSpeechStatus("Primero inicia la lectura.");
+        window.speechSynthesis.resume(); setSpeechStatus(languageMessage("Lectura reanudada.","Reading resumed."));
+      } else setSpeechStatus(languageMessage("Primero inicia la lectura.","Start reading first."));
     });
-    stopButton?.addEventListener("click",() => { window.speechSynthesis.cancel(); setSpeechStatus("Lectura detenida."); });
+    stopButton?.addEventListener("click",() => { window.speechSynthesis.cancel(); setSpeechStatus(languageMessage("Lectura detenida.","Reading stopped.")); });
     rateControl?.addEventListener("change",() => {
-      if (window.speechSynthesis.speaking) setSpeechStatus("La velocidad se aplicará a la próxima lectura.");
+      if (window.speechSynthesis.speaking) setSpeechStatus(languageMessage("La velocidad se aplicará a la próxima lectura.","The new speed will apply to the next reading."));
     });
     window.addEventListener("pagehide",() => window.speechSynthesis.cancel());
   }})();
@@ -185,9 +186,9 @@
     }
 
     if (isIOS) {
-      alert("Para instalar OPEN PLAY en tu iPhone o iPad: pulsa Compartir en Safari y selecciona «Añadir a pantalla de inicio».");
+      alert(languageMessage("Para instalar OPEN PLAY en tu iPhone o iPad: pulsa Compartir en Safari y selecciona «Añadir a pantalla de inicio».","To install OPEN PLAY on your iPhone or iPad: tap Share in Safari and choose “Add to Home Screen”."));
     } else {
-      alert("Para instalar OPEN PLAY, abre el menú de tu navegador (Chrome o Edge) y selecciona «Instalar OPEN PLAY» o «Agregar a pantalla principal».");
+      alert(languageMessage("Para instalar OPEN PLAY, abre el menú de tu navegador (Chrome o Edge) y selecciona «Instalar OPEN PLAY» o «Agregar a pantalla principal».","To install OPEN PLAY, open your browser menu (Chrome or Edge) and select “Install OPEN PLAY” or “Add to Home screen”."));
     }
   });
 })();
