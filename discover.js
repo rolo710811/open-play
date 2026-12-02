@@ -59,8 +59,8 @@
       const categoryName=categoryFor(item);
       const imageByCategory={
         "Cine":"https://commons.wikimedia.org/wiki/Special:FilePath/Old%20film%20projector.jpg?width=1400",
-        "Documentales":"https://commons.wikimedia.org/wiki/Special:FilePath/Vintage%20camera.jpg?width=1400",
-        "Fotografía":"https://commons.wikimedia.org/wiki/Special:FilePath/Vintage%20camera.jpg?width=1400",
+        "Documentales":"https://commons.wikimedia.org/wiki/Special:FilePath/Collection%20of%20old%20cameras.jpg?width=1400",
+        "Fotografía":"https://commons.wikimedia.org/wiki/Special:FilePath/Collection%20of%20old%20cameras.jpg?width=1400",
         "Historia":"https://tile.loc.gov/storage-services/service/pnp/ppmsca/87800/87880v.jpg",
         "Arte y cultura":"https://commons.wikimedia.org/wiki/Special:FilePath/Art%20Gallery.jpg?width=1400",
         "Ciencia":"https://commons.wikimedia.org/wiki/Special:FilePath/Laboratory.jpg?width=1400",

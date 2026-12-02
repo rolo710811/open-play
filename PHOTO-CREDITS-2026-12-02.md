@@ -7,7 +7,7 @@ The following photographs are embedded from their source collections; OPEN PLAY 
 | Use | Photograph / creator | Source record | Reuse status |
 |---|---|---|---|
 | Cinema thumbnail and cinema-history feature | *Old film projector* — Shyamal | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Old_film_projector.jpg) | CC0 1.0 |
-| Documentary and photography thumbnails; photography-history feature | *Vintage camera* — Pr7013 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vintage_camera.jpg) | CC0 1.0. No longer used for the Leo Matiz portrait. |
+| Documentary and photography thumbnails; photography-history feature | *Collection of old cameras* — Wilfredor | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Collection_of_old_cameras.jpg) | CC0 1.0. Replaces the previous vintage-camera photograph; original file is not modified. |
 | Family learning thumbnail | *A Sideview of an Empty Classroom* — Paul The Writer | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Sideview_of_an_Empty_Classroom.jpg) | CC0 1.0 |
 | Art/culture thumbnail and art-history feature | *Art Gallery* — DDDmark | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg) | Public domain, released by copyright holder |
 | Science thumbnail and science feature | *Laboratory* — Bill Branson / National Cancer Institute | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laboratory.jpg) | U.S. federal government work; public domain |
