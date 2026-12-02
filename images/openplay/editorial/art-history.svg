@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Historia del arte</title><desc id="desc">Ilustración editorial original sobre la historia y diversidad de las artes.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#382b40"/><stop offset="1" stop-color="#9a4c42"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="1010" cy="140" r="210" fill="#e7c17d" opacity=".18"/><circle cx="120" cy="720" r="270" fill="#000" opacity=".14"/>
+<g transform="translate(320 150)"><rect x="0" y="0" width="530" height="500" rx="18" fill="#e9dfcb"/><rect x="34" y="34" width="462" height="432" fill="#273847"/><circle cx="260" cy="190" r="115" fill="#d9865d"/><path d="M34 360Q140 260 245 370T496 350V466H34Z" fill="#8ba08a"/><path d="M600 100h170v170H600z" fill="#e8bd68"/><path d="M600 310h170v170H600z" fill="#a85a55"/></g>
+<path d="M0 630Q280 560 520 660T1200 620V800H0Z" fill="#070707" opacity=".2"/>
+<text x="64" y="92" fill="#fff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">OPEN PLAY · ORIGINAL ARTWORK</text>
+<text x="64" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="2">HISTORIA DEL ARTE</text>
+</svg>

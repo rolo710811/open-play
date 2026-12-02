@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Documentales</title><desc id="desc">Ilustración editorial sobre observación, memoria y narración documental.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102c32"/><stop offset="1" stop-color="#47756c"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="1010" cy="140" r="210" fill="#d6b477" opacity=".18"/><circle cx="120" cy="720" r="270" fill="#000" opacity=".14"/>
+<g transform="translate(340 150)"><rect x="0" y="70" width="500" height="390" rx="20" fill="#0b171a" stroke="#d6b477" stroke-width="10"/><rect x="32" y="105" width="436" height="320" fill="#9cb6a3"/><path d="M32 345L150 230l90 80 105-140 123 165v90H32Z" fill="#365c58"/><circle cx="330" cy="190" r="48" fill="#e7c88f"/><path d="M570 120l120 65v250l-120 65Z" fill="#d6b477"/><circle cx="650" cy="310" r="48" fill="#102c32"/></g>
+<path d="M0 630Q280 560 520 660T1200 620V800H0Z" fill="#070707" opacity=".2"/>
+<text x="64" y="92" fill="#fff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">OPEN PLAY · ORIGINAL ARTWORK</text>
+<text x="64" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="2">DOCUMENTALES</text>
+</svg>

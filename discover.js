@@ -36,7 +36,7 @@
     const grid=make("div","discover-grid");
     grid.setAttribute("aria-live","polite");
     const status=make("p","discover-status"); status.setAttribute("aria-live","polite");
-    const disclaimer=make("p","disclaimer","La disponibilidad, el idioma, la gratuidad y las opciones de accesibilidad pueden variar según el país y cada contenido. Comprueba los detalles en la fuente oficial.");
+    const disclaimer=make("p","disclaimer","Las miniaturas son ilustraciones originales creadas para OPEN PLAY. La disponibilidad, el idioma, la gratuidad y las opciones de accesibilidad pueden variar según el país y cada contenido. Comprueba los detalles en la fuente oficial.");
     section.append(head,tools,filters,grid,status,disclaimer);
     const categories=["Todos",...new Set(data.items.map(categoryFor))];
     let active="Todos";
@@ -56,10 +56,24 @@
       const card=make("article","discover-card");
       card.dataset.search=[item.category,item.title,item.description,item.provider,(item.language||[]).join(" ")].join(" ").toLocaleLowerCase();
       const media=make("div","discover-media");
-      // Sustituye miniaturas sin licencia individual verificada por un recurso gráfico neutro.
-      media.classList.add("image-fallback");
+      const categoryName=categoryFor(item);
+      const imageByCategory={
+        "Cine":"images/openplay/subjects/cinema.svg",
+        "Documentales":"images/openplay/subjects/documentary.svg",
+        "Fotografía":"images/openplay/subjects/photography.svg",
+        "Historia":"images/openplay/subjects/history.svg",
+        "Arte y cultura":"images/openplay/subjects/art-culture.svg",
+        "Ciencia":"images/openplay/subjects/science.svg",
+        "Inclusión y aprendizaje":"images/openplay/subjects/inclusion.svg"
+      };
+      const thumbnail=make("img","discover-thumbnail");
+      thumbnail.src=imageByCategory[categoryName]||"images/openplay/subjects/art-culture.svg";
+      thumbnail.alt="";
+      thumbnail.loading="lazy";
+      thumbnail.decoding="async";
+      thumbnail.setAttribute("aria-hidden","true");
       const category=make("span","discover-image-label",item.category);
-      media.append(category);
+      media.append(thumbnail,category);
       const body=make("div","discover-card-body");
       body.append(make("p","discover-provider",item.provider),make("h3","",item.title),make("p","discover-description",item.description));
       const tags=make("div","discover-tags");
