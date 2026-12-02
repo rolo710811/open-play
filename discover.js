@@ -76,7 +76,7 @@
         "Inclusión y aprendizaje":"Manucorera · CC BY-SA 4.0"
       };
       const thumbnail=make("img","discover-thumbnail");
-      thumbnail.src=imageByCategory[categoryName]||"images/openplay/subjects/art-culture.svg";
+      thumbnail.src=imageByCategory[categoryName]||"https://commons.wikimedia.org/wiki/Special:FilePath/Art_Gallery.jpg?width=1400";
       thumbnail.alt="";
       thumbnail.loading="lazy";
       thumbnail.decoding="async";
