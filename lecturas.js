@@ -41,6 +41,7 @@
 
     const imageFigure = item.image ? '<figure class="editorial-hero-image"><img src="' + item.image.url + '" alt="' + item.image.alt + '" loading="lazy" decoding="async"><figcaption>' + item.image.credit + ' <a href="' + item.image.sourceUrl + '" target="_blank" rel="noopener noreferrer">' + (lang === "es" ? "Consultar fuente original" : "View original source") + ' ↗</a></figcaption></figure>' : '';
     const paragraphs = item.sections.map((part, index) =>
+      (part[0] ? '<h2>' + part[0] + '</h2>' : '') +
       '<p' + (index === 0 ? ' class="editorial-opening"' : '') + '>' + part[1] + '</p>'
     ).join("");
     root.innerHTML = '<article class="editorial-article" aria-labelledby="reading-title"><p class="eyebrow red">' + item.category + '</p><p class="editorial-kicker">' + reading + '</p><h1 id="reading-title">' + item.title + '</h1><p class="editorial-dek">' + item.dek + '</p>' + imageFigure + '<div class="editorial-rule"><span>OPEN PLAY</span><span>✦</span><span>' + (lang === "es" ? "IDEAS EN MOVIMIENTO" : "IDEAS IN MOTION") + '</span></div><div class="editorial-body">' + paragraphs + '</div><section class="editorial-sources" aria-labelledby="reading-sources-heading"><h2 id="reading-sources-heading">' + sources + '</h2><ol>' + item.refs.map(ref => '<li><a href="' + ref[1] + '" target="_blank" rel="noopener noreferrer">' + ref[0] + ' ↗</a></li>').join("") + '</ol><p>' + note + '</p></section><a class="editorial-back-bottom" href="index.html">' + back + '</a></article>';

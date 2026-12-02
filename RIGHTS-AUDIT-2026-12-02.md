@@ -115,3 +115,12 @@ The repeated vintage-camera image has been replaced in the homepage featured-per
 ## Leo Matiz image replacement — 2026-12-02
 
 Removed the Museo Nacional de Colombia biographical portrait from the homepage and Leo Matiz article because the available page did not provide complete photographer/date metadata and the Museum's terms restrict use to non-commercial contexts. Replaced it with *Vintage camera.jpg* by Pr7013 (Wikimedia Commons), dedicated under CC0 1.0. The caption explicitly identifies it as an editorial image of vintage cameras, not a portrait of Leo Matiz. This removes the prior image-specific Museum permission dependency; it does not constitute legal advice or clear any other assets on the site.
+
+
+## First restored editorial reading — early cinema — 2026-12-02
+
+- Published the bilingual reading “Antes de Hollywood: los primeros pasos del cine” / “Before Hollywood: the first steps of cinema” at `lecturas.html?tema=cinema`.
+- Added a credited CC0 1.0 photograph of an antique film projector by Shyamal, sourced from Wikimedia Commons; the image is linked to its file page.
+- Updated the article references to current Library of Congress research pages and the British Film Institute's account of early cinema.
+- Updated the reading renderer to display section headings, which were previously present in the article data but not rendered on the page.
+- Activated the cinema feature card, added the reading URL to the sitemap and incremented the service-worker cache version.
