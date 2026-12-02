@@ -951,10 +951,10 @@ window.OPEN_PLAY_ARTICLES.es.digitalart = {
   "title": "Cuando la tecnología se convierte en arte",
   "dek": "La tecnología no solo cambia las herramientas de creación: también puede convertirse en material, lenguaje y tema de una obra. Desde los experimentos electrónicos y el arte por computadora hasta las instalaciones interactivas y los sistemas generativos, artistas e investigadores han explorado nuevas formas de imaginar y participar.",
   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/NASA_solar_power_satellite_concept_1976.jpg/1920px-NASA_solar_power_satellite_concept_1976.jpg?_=20070405020613",
+    "url": "https://live.staticflickr.com/2838/9457838283_7a5a7faac4.jpg",
     "alt": "Ilustración conceptual de NASA de 1976: una gran estructura orbital de energía solar con paneles y antenas aparece sobre la Tierra.",
-    "credit": "NASA, Solar Power Satellite Concept, 1976. Ilustración conceptual de la colección NASA; imagen de dominio público.",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_solar_power_satellite_concept_1976.jpg"
+    "credit": "NASA, Solar Power Satellite, 1976. Crédito: NASA; sin restricciones de uso conocidas según NASA on The Commons.",
+    "sourceUrl": "https://www.flickr.com/photos/nasacommons/9457838283"
   },
   "sections": [
     [
@@ -1014,10 +1014,10 @@ window.OPEN_PLAY_ARTICLES.en.digitalart = {
   "title": "When technology becomes art",
   "dek": "Technology does more than change creative tools: it can become the material, language and subject of an artwork. From electronic experiments and computer art to interactive installations and generative systems, artists and researchers have explored new ways to imagine and participate.",
   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/NASA_solar_power_satellite_concept_1976.jpg/1920px-NASA_solar_power_satellite_concept_1976.jpg?_=20070405020613",
+    "url": "https://live.staticflickr.com/2838/9457838283_7a5a7faac4.jpg",
     "alt": "NASA concept illustration from 1976: a large orbital solar-power structure with panels and antennas appears above Earth.",
-    "credit": "NASA, Solar Power Satellite Concept, 1976. NASA concept illustration; public-domain image.",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_solar_power_satellite_concept_1976.jpg"
+    "credit": "NASA, Solar Power Satellite, 1976. Credit: NASA; no known copyright restrictions according to NASA on The Commons.",
+    "sourceUrl": "https://www.flickr.com/photos/nasacommons/9457838283"
   },
   "sections": [
     [
