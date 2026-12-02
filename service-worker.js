@@ -9,6 +9,10 @@ const APP_SHELL = [
   "./international-culture.js",
   "./design.js",
   "./personaje-leo-matiz.html",
+  "./lecturas.html",
+  "./lecturas.js",
+  "./editorial-content.js",
+  "./editorial.css",
   "./manifest.json",
   "./icons/open-play.svg"
 ];
