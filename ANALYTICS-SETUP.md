@@ -1,16 +1,16 @@
 # OPEN PLAY — analytics and search setup
 
-No analytics tracking has been added to the site in this preparation phase.
+No analytics tracking has been added to the site in this preparation phase. The production domain is https://openplayculture.com/; use this domain for Search Console, GA4 and Bing Webmaster Tools.
 
 ## Google Search Console
 1. Sign in to Google Search Console with the Google account that will own the site property.
-2. Add the URL-prefix property: https://rolo710811.github.io/open-play/
+2. Add the URL-prefix property: https://openplayculture.com/
 3. Complete the verification method Google offers for this GitHub Pages setup.
-4. After verification, submit: https://rolo710811.github.io/open-play/sitemap.xml
+4. After verification, submit: https://openplayculture.com/sitemap.xml
 5. Monitor indexing, search queries, impressions, clicks, click-through rate and page experience.
 
 ## Google Analytics 4
-1. Create a GA4 property and a Web data stream for https://rolo710811.github.io/open-play/
+1. Create a GA4 property and a Web data stream for https://openplayculture.com/
 2. Copy the Measurement ID (format G-XXXXXXXXXX).
 3. Do not publish the ID in a public issue or message if you prefer to keep it private; provide it directly when requesting integration.
 4. Before adding the tracking code, decide on the privacy/consent approach for visitors in Canada and other intended jurisdictions.
