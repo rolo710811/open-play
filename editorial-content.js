@@ -689,3 +689,124 @@ window.OPEN_PLAY_ARTICLES.en.literature = {
     ]
   ]
 };
+
+
+/* OPEN PLAY · Nueva lectura destacada: ciencia. */
+window.OPEN_PLAY_ARTICLES.es.science = {
+  "category": "CIENCIA · CURIOSIDAD E INVESTIGACIÓN",
+  "title": "La ciencia: preguntar, investigar y comprender",
+  "dek": "La ciencia es una manera organizada de explorar el mundo. No consiste únicamente en memorizar datos: implica formular preguntas, observar, reunir evidencias, contrastar explicaciones y comunicar resultados. Su conocimiento cambia mediante la investigación colectiva.",
+  "image": {
+    "url": "https://science.nasa.gov/wp-content/uploads/2023/04/eta-carinae-hubble20thpic-jpg.webp",
+    "alt": "La Nebulosa Carina observada por Hubble: grandes columnas de gas y polvo iluminadas por estrellas jóvenes.",
+    "credit": "Mystic Mountain, Carina Nebula. NASA, ESA and the Hubble 20th Anniversary Team.",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/science-highlights/exploring-the-birth-of-stars/"
+  },
+  "sections": [
+    [
+      "La curiosidad es el comienzo",
+      "Muchas investigaciones empiezan con una pregunta: ¿por qué ocurre algo?, ¿cómo funciona?, ¿qué cambiaría si modificamos una condición? La curiosidad permite reconocer patrones y detectar problemas, pero una pregunta debe poder investigarse con métodos y evidencias adecuados."
+    ],
+    [
+      "Observar, proponer y poner a prueba",
+      "Según la disciplina, los científicos realizan experimentos, miden fenómenos, analizan muestras, construyen modelos o comparan observaciones. Las hipótesis proponen explicaciones que pueden evaluarse. El proceso no siempre es lineal: los resultados pueden generar nuevas preguntas y pruebas."
+    ],
+    [
+      "La evidencia necesita análisis",
+      "Los datos no se interpretan por sí solos. Es necesario revisar cómo fueron obtenidos, qué instrumentos se utilizaron, qué limitaciones existen y si hay otras explicaciones. Repetir mediciones y permitir que otros equipos revisen los resultados ayuda a detectar errores y fortalecer conclusiones."
+    ],
+    [
+      "La ciencia es colectiva",
+      "Los avances suelen surgir del trabajo de equipos, instituciones y redes internacionales. La revisión por pares, la publicación de métodos y la discusión entre especialistas permiten examinar resultados y acumular conocimiento."
+    ],
+    [
+      "La incertidumbre no es una debilidad",
+      "Las explicaciones científicas tienen distintos grados de confianza y pueden revisarse cuando aparecen nuevas evidencias. Reconocer límites, márgenes de error y preguntas abiertas es parte de una práctica rigurosa."
+    ],
+    [
+      "Ciencia, tecnología y sociedad",
+      "La investigación amplía el conocimiento y puede producir herramientas, tratamientos y soluciones. Sus aplicaciones también plantean preguntas éticas: quién se beneficia, qué riesgos existen, cómo se protege la información y qué impactos ambientales pueden producirse."
+    ],
+    [
+      "Leer información científica",
+      "Ante una afirmación científica conviene identificar la fuente original, la fecha, los autores, el método y la escala de la evidencia. También hay que distinguir un estudio aislado de un conjunto de investigaciones y evitar titulares que prometen certezas que los datos no respaldan."
+    ]
+  ],
+  "refs": [
+    [
+      "National Academies · Science Literacy: Concepts, Contexts, and Consequences",
+      "https://www.nationalacademies.org/publications/23595"
+    ],
+    [
+      "NASA Science · The Scientific Method and Climate Change: How Scientists Know",
+      "https://science.nasa.gov/earth/climate-change/the-scientific-method-and-climate-change-how-scientists-know/"
+    ],
+    [
+      "NASA Science · Exploring the Birth of Stars",
+      "https://science.nasa.gov/mission/hubble/science/science-highlights/exploring-the-birth-of-stars/"
+    ],
+    [
+      "NASA Science · Hubble Images",
+      "https://science.nasa.gov/mission/hubble/multimedia/hubble-images/"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.science = {
+  "category": "SCIENCE · CURIOSITY AND RESEARCH",
+  "title": "Science: asking, investigating and understanding",
+  "dek": "Science is an organized way of exploring the world. It is not simply about memorizing facts: it involves asking questions, observing, gathering evidence, comparing explanations and communicating results. Knowledge changes through collective research.",
+  "image": {
+    "url": "https://science.nasa.gov/wp-content/uploads/2023/04/eta-carinae-hubble20thpic-jpg.webp",
+    "alt": "The Carina Nebula observed by Hubble: towering columns of gas and dust illuminated by young stars.",
+    "credit": "Mystic Mountain, Carina Nebula. NASA, ESA and the Hubble 20th Anniversary Team.",
+    "sourceUrl": "https://science.nasa.gov/mission/hubble/science/science-highlights/exploring-the-birth-of-stars/"
+  },
+  "sections": [
+    [
+      "Curiosity is the beginning",
+      "Many investigations start with a question: Why does something happen? How does it work? What would change if one condition were altered? Curiosity helps us recognize patterns and identify problems, but a question must be investigated with suitable methods and evidence."
+    ],
+    [
+      "Observe, propose and test",
+      "Depending on the discipline, scientists conduct experiments, measure phenomena, analyze samples, build models or compare observations. Hypotheses propose explanations that can be evaluated. The process is not always linear: results may generate new questions and tests."
+    ],
+    [
+      "Evidence requires analysis",
+      "Data do not interpret themselves. Researchers examine how evidence was collected, which instruments were used, what limitations exist and whether alternatives are possible. Repeating measurements and allowing other teams to review results help identify errors and strengthen conclusions."
+    ],
+    [
+      "Science is collective",
+      "Scientific advances often emerge from teams, institutions and international networks. Peer review, publication of methods and discussion among specialists allow results to be examined and knowledge to accumulate."
+    ],
+    [
+      "Uncertainty is not a weakness",
+      "Scientific explanations have different degrees of confidence and may be revised when new evidence appears. Recognizing limits, margins of error and open questions is part of rigorous practice."
+    ],
+    [
+      "Science, technology and society",
+      "Research expands knowledge and can produce tools, treatments and solutions. Its applications also raise ethical questions: who benefits, what risks exist, how information is protected and what environmental impacts may occur."
+    ],
+    [
+      "Reading scientific information",
+      "When encountering a scientific claim, identify the original source, date, authors, method and scale of evidence. Distinguish a single study from a body of research and avoid headlines that promise certainty unsupported by data."
+    ]
+  ],
+  "refs": [
+    [
+      "National Academies · Science Literacy: Concepts, Contexts, and Consequences",
+      "https://www.nationalacademies.org/publications/23595"
+    ],
+    [
+      "NASA Science · The Scientific Method and Climate Change: How Scientists Know",
+      "https://science.nasa.gov/earth/climate-change/the-scientific-method-and-climate-change-how-scientists-know/"
+    ],
+    [
+      "NASA Science · Exploring the Birth of Stars",
+      "https://science.nasa.gov/mission/hubble/science/science-highlights/exploring-the-birth-of-stars/"
+    ],
+    [
+      "NASA Science · Hubble Images",
+      "https://science.nasa.gov/mission/hubble/multimedia/hubble-images/"
+    ]
+  ]
+};
