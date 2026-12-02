@@ -12,7 +12,6 @@ const APP_SHELL = [
   "./personaje-leo-matiz.html",
   "./leo-matiz-language.js",
   "./community.js",
-  "./community-approved.json",
   "./lecturas.html",
   "./lecturas.js",
   "./editorial-content.js",
@@ -42,6 +41,12 @@ self.addEventListener("fetch", event => {
   const request = event.request;
   const url = new URL(request.url);
   if (request.method !== "GET" || url.origin !== self.location.origin) return;
+
+  // Approved community comments must always be fetched fresh after moderation.
+  if (url.pathname.endsWith("/community-approved.json")) {
+    event.respondWith(fetch(request, { cache: "no-store" }));
+    return;
+  }
 
   if (request.mode === "navigate") {
     event.respondWith(
