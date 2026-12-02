@@ -1,4 +1,4 @@
-const CACHE_NAME = "open-play-shell-v36";
+const CACHE_NAME = "open-play-shell-v37";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -11,6 +11,8 @@ const APP_SHELL = [
   "./design.js",
   "./personaje-leo-matiz.html",
   "./leo-matiz-language.js",
+  "./community.js",
+  "./community-approved.json",
   "./lecturas.html",
   "./lecturas.js",
   "./editorial-content.js",
