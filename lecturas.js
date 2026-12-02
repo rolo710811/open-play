@@ -1,22 +1,53 @@
 (() => {
-  const params=new URLSearchParams(location.search);
-  const key=params.get("tema")||"blues";
-  const root=document.getElementById("lectura");
-  const database=window.OPEN_PLAY_ARTICLES||{};
-  if(!database.es||!database.es[key]){root.innerHTML='<h1>Lectura no encontrada</h1><a href="index.html">Volver a OPEN PLAY</a>';return;}
-  let lang="es";
-  const render=()=>{
-    const item=database[lang][key];
-    document.documentElement.lang=lang;
-    document.title=item.title+" | OPEN PLAY";
-    const back=lang==="es"?"← Volver a OPEN PLAY":"← Back to OPEN PLAY";
-    const reading=lang==="es"?"LECTURA EDITORIAL":"EDITORIAL READING";
-    const sources=lang==="es"?"Referencias y fuentes de consulta":"References and research sources";
-    const note=lang==="es"?"Este artículo es una elaboración editorial original basada en las fuentes que se indican al final. Se han resumido y contextualizado ideas; no se reproducen fragmentos extensos de obras protegidas. Consulta las fuentes para ampliar, verificar y conocer sus condiciones de uso.":"This is an original editorial article based on the sources listed below. Ideas have been summarized and contextualized; no extensive passages from copyrighted works are reproduced. Consult the sources to explore further, verify details, and review their terms of use.";
-    root.innerHTML='<article class="editorial-article"><p class="eyebrow red">'+item.category+'</p><p class="editorial-kicker">'+reading+'</p><h1>'+item.title+'</h1><p class="editorial-dek">'+item.dek+'</p><div class="editorial-rule"><span>OPEN PLAY</span><span>✦</span><span>IDEAS EN MOVIMIENTO</span></div><div class="editorial-body">'+item.sections.map((part,i)=>'<section><h2>'+part[0]+'</h2><p>'+part[1]+'</p></section>').join("")+'</div><section class="editorial-sources"><h2>'+sources+'</h2><ol>'+item.refs.map(ref=>'<li><a href="'+ref[1]+'" target="_blank" rel="noopener noreferrer">'+ref[0]+' ↗</a></li>').join("")+'</ol><p>'+note+'</p></section><a class="editorial-back-bottom" href="index.html">'+back+'</a></article>';
-    document.querySelector(".editorial-back").textContent=back;
-    document.querySelectorAll("[data-lang]").forEach(btn=>{const active=btn.dataset.lang===lang;btn.classList.toggle("is-active",active);btn.setAttribute("aria-pressed",String(active));});
+  const params = new URLSearchParams(window.location.search);
+  const key = params.get("tema") || "blues";
+  const root = document.getElementById("lectura");
+  const database = window.OPEN_PLAY_ARTICLES || {};
+  const languageButtons = [...document.querySelectorAll("button[data-lang]")];
+
+  if (!root || !database.es || !database.es[key]) {
+    if (root) root.innerHTML = '<h1>Lectura no encontrada</h1><a href="index.html">Volver a OPEN PLAY</a>';
+    return;
+  }
+
+  let lang = "es";
+
+  const render = () => {
+    const item = (database[lang] && database[lang][key]) || database.es[key];
+    if (!item) return;
+
+    document.documentElement.lang = lang;
+    document.title = item.title + " | OPEN PLAY";
+
+    const back = lang === "es" ? "← Volver a OPEN PLAY" : "← Back to OPEN PLAY";
+    const reading = lang === "es" ? "LECTURA EDITORIAL" : "EDITORIAL READING";
+    const sources = lang === "es" ? "Referencias y fuentes de consulta" : "References and research sources";
+    const note = lang === "es"
+      ? "Este artículo es una elaboración editorial original basada en las fuentes que se indican al final. Se han resumido y contextualizado ideas; no se reproducen fragmentos extensos de obras protegidas. Consulta las fuentes para ampliar, verificar y conocer sus condiciones de uso."
+      : "This is an original editorial article based on the sources listed below. Ideas have been summarized and contextualized; no extensive passages from copyrighted works are reproduced. Consult the sources to explore further, verify details, and review their terms of use.";
+
+    root.innerHTML = '<article class="editorial-article"><p class="eyebrow red">' + item.category + '</p><p class="editorial-kicker">' + reading + '</p><h1>' + item.title + '</h1><p class="editorial-dek">' + item.dek + '</p><div class="editorial-rule"><span>OPEN PLAY</span><span>✦</span><span>' + (lang === "es" ? "IDEAS EN MOVIMIENTO" : "IDEAS IN MOTION") + '</span></div><div class="editorial-body">' + item.sections.map(part => '<section><h2>' + part[0] + '</h2><p>' + part[1] + '</p></section>').join("") + '</div><section class="editorial-sources"><h2>' + sources + '</h2><ol>' + item.refs.map(ref => '<li><a href="' + ref[1] + '" target="_blank" rel="noopener noreferrer">' + ref[0] + ' ↗</a></li>').join("") + '</ol><p>' + note + '</p></section><a class="editorial-back-bottom" href="index.html">' + back + '</a></article>';
+
+    const backLink = document.querySelector(".editorial-back");
+    if (backLink) backLink.textContent = back;
+
+    languageButtons.forEach(button => {
+      const active = button.getAttribute("data-lang") === lang;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
   };
-  document.querySelectorAll("[data-lang]").forEach(btn=>btn.addEventListener("click",()=>{lang=btn.dataset.lang;render();}));
+
+  languageButtons.forEach(button => {
+    button.addEventListener("click", event => {
+      event.preventDefault();
+      const requestedLanguage = button.getAttribute("data-lang");
+      if (requestedLanguage !== "es" && requestedLanguage !== "en") return;
+      if (!database[requestedLanguage] || !database[requestedLanguage][key]) return;
+      lang = requestedLanguage;
+      render();
+    });
+  });
+
   render();
 })();
