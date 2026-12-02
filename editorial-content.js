@@ -1080,7 +1080,7 @@ window.OPEN_PLAY_ARTICLES.es.comicanime = {
     "url": "https://www.loc.gov/static/exhibitions/comic-art/images/objects/early-years-1890s-to-1920s/02833u_enlarge.jpg",
     "alt": "Página de cómic de Richard Felton Outcault con una secuencia de viñetas en la que aparecen The Yellow Kid y Buster Brown.",
     "credit": "Richard Felton Outcault, The Yellow Kid and Buster Brown, 1907. Library of Congress.",
-    "sourceUrl": "https://www.loc.gov/pictures/item/2001698002/"
+    "sourceUrl": "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/early-years-1890s-to-1920s/the-yellow-kid-and-buster-brown/"
   },
   "sections": [
     [
@@ -1147,7 +1147,7 @@ window.OPEN_PLAY_ARTICLES.en.comicanime = {
     "url": "https://www.loc.gov/static/exhibitions/comic-art/images/objects/early-years-1890s-to-1920s/02833u_enlarge.jpg",
     "alt": "A comic page by Richard Felton Outcault showing a sequence of panels featuring The Yellow Kid and Buster Brown.",
     "credit": "Richard Felton Outcault, The Yellow Kid and Buster Brown, 1907. Library of Congress.",
-    "sourceUrl": "https://www.loc.gov/pictures/item/2001698002/"
+    "sourceUrl": "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/early-years-1890s-to-1920s/the-yellow-kid-and-buster-brown/"
   },
   "sections": [
     [
