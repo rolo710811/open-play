@@ -931,3 +931,266 @@ window.OPEN_PLAY_ARTICLES.en.design = {
     ]
   ]
 };
+
+
+/* OPEN PLAY · Nuevas lecturas destacadas: arte digital y cómic/anime. */
+window.OPEN_PLAY_ARTICLES.es.digitalart = {
+  "category": "ARTE DIGITAL · TECNOLOGÍA Y CULTURA",
+  "title": "Cuando la tecnología se convierte en arte",
+  "dek": "La tecnología no solo cambia las herramientas de creación: también puede convertirse en material, lenguaje y tema de una obra. Desde los experimentos electrónicos y el arte por computadora hasta las instalaciones interactivas y los sistemas generativos, artistas e investigadores han explorado nuevas formas de imaginar y participar.",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/NASA_solar_power_satellite_concept_1976.jpg/1920px-NASA_solar_power_satellite_concept_1976.jpg?_=20070405020613",
+    "alt": "Ilustración conceptual de NASA de 1976: una gran estructura orbital de energía solar con paneles y antenas aparece sobre la Tierra.",
+    "credit": "NASA, Solar Power Satellite Concept, 1976. Ilustración conceptual de la colección NASA; imagen de dominio público.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_solar_power_satellite_concept_1976.jpg"
+  },
+  "sections": [
+    [
+      "La tecnología también puede ser un lenguaje",
+      "Una herramienta no determina por sí sola el resultado artístico. El código, los circuitos, los datos, las pantallas, los sensores y las redes pueden convertirse en materiales con los que se construyen formas, sonidos, movimientos y experiencias. La tecnología deja de ser solamente un medio para producir una obra y pasa a formar parte de su significado."
+    ],
+    [
+      "Los primeros experimentos electrónicos y digitales",
+      "Desde mediados del siglo XX, artistas, ingenieros y científicos exploraron osciloscopios, computadoras, plotters y sistemas electrónicos para crear imágenes y sonidos. Estas experiencias cuestionaron las fronteras entre arte, investigación y tecnología. También abrieron debates sobre la autoría: detrás de una imagen generada por una máquina existen decisiones humanas, instrucciones y procesos de selección."
+    ],
+    [
+      "Del objeto a la experiencia interactiva",
+      "El arte digital puede existir como imagen, animación, instalación, entorno virtual, obra en internet o experiencia participativa. En algunas piezas, el público modifica el resultado mediante movimientos, decisiones o datos. La obra ya no es necesariamente un objeto estable: puede ser un sistema que cambia con el tiempo y con la participación de otras personas."
+    ],
+    [
+      "Internet como espacio de creación",
+      "El net art utiliza la red como medio, lugar de circulación y tema de reflexión. Sitios, navegadores, enlaces, comunidades y bases de datos pueden formar parte de la obra. Estos proyectos cuestionan cómo se organiza la información, quién controla las plataformas y de qué manera la vida digital transforma las relaciones culturales."
+    ],
+    [
+      "Inteligencia artificial y autoría",
+      "Los sistemas generativos permiten producir imágenes, texto, sonido y movimiento a partir de modelos entrenados con datos. Su uso artístico plantea preguntas sobre autoría, consentimiento, derechos, sesgos, transparencia y trabajo creativo. Es importante conocer cómo se produjo una obra y distinguir entre una herramienta que asiste al artista y un sistema al que se atribuyen decisiones creativas."
+    ],
+    [
+      "Conservar obras que dependen de la tecnología",
+      "Una obra digital puede dejar de funcionar cuando desaparecen un programa, un dispositivo, un navegador o un servicio en línea. Los archivos y museos investigan cómo documentar, emular y preservar estas piezas sin perder su contexto. Conservar arte digital implica cuidar tanto los archivos como las instrucciones, las versiones y las condiciones de interacción."
+    ],
+    [
+      "Mirar críticamente el arte tecnológico",
+      "La novedad técnica no garantiza una obra significativa. Conviene preguntarse qué experiencia propone, qué idea explora, cómo utiliza sus herramientas y qué consecuencias sociales o ambientales produce. El arte tecnológico puede celebrar la innovación, pero también cuestionar la vigilancia, la automatización, el consumo y las desigualdades digitales."
+    ]
+  ],
+  "refs": [
+    [
+      "Victoria and Albert Museum · Digital Art",
+      "https://www.vam.ac.uk/articles/digital-art"
+    ],
+    [
+      "Whitney Museum of American Art · artport",
+      "https://whitney.org/artport"
+    ],
+    [
+      "Ars Electronica Archive",
+      "https://ars.electronica.art/archive/en/"
+    ],
+    [
+      "Rhizome · Net Art Anthology",
+      "https://anthology.rhizome.org/"
+    ],
+    [
+      "Computer History Museum · Oral History of Aaron Marcus",
+      "https://archive.computerhistory.org/resources/access/text/2021/03/102795827-05-01-acc.pdf"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.digitalart = {
+  "category": "DIGITAL ART · TECHNOLOGY AND CULTURE",
+  "title": "When technology becomes art",
+  "dek": "Technology does more than change creative tools: it can become the material, language and subject of an artwork. From electronic experiments and computer art to interactive installations and generative systems, artists and researchers have explored new ways to imagine and participate.",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/NASA_solar_power_satellite_concept_1976.jpg/1920px-NASA_solar_power_satellite_concept_1976.jpg?_=20070405020613",
+    "alt": "NASA concept illustration from 1976: a large orbital solar-power structure with panels and antennas appears above Earth.",
+    "credit": "NASA, Solar Power Satellite Concept, 1976. NASA concept illustration; public-domain image.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_solar_power_satellite_concept_1976.jpg"
+  },
+  "sections": [
+    [
+      "Technology can also be a language",
+      "A tool does not determine the artistic result on its own. Code, circuits, data, screens, sensors and networks can become materials for building forms, sounds, movement and experiences. Technology stops being only a means of producing a work and becomes part of its meaning."
+    ],
+    [
+      "Early electronic and digital experiments",
+      "From the mid-twentieth century, artists, engineers and scientists explored oscilloscopes, computers, plotters and electronic systems to create images and sounds. These experiments questioned the boundaries between art, research and technology. They also opened debates about authorship: behind a machine-generated image are human decisions, instructions and processes of selection."
+    ],
+    [
+      "From object to interactive experience",
+      "Digital art may exist as an image, animation, installation, virtual environment, online artwork or participatory experience. In some works, audiences change the result through movement, decisions or data. The artwork is no longer necessarily a stable object; it can be a system that changes over time and through participation."
+    ],
+    [
+      "The internet as a creative space",
+      "Net art uses the network as a medium, a place of circulation and a subject for reflection. Websites, browsers, links, communities and databases can become part of the artwork. These projects question how information is organized, who controls platforms and how digital life transforms cultural relationships."
+    ],
+    [
+      "Artificial intelligence and authorship",
+      "Generative systems can produce images, text, sound and movement from models trained on data. Their artistic use raises questions about authorship, consent, rights, bias, transparency and creative labour. It is important to understand how a work was made and distinguish a tool that assists an artist from a system to which creative decisions are attributed."
+    ],
+    [
+      "Preserving works that depend on technology",
+      "A digital artwork may stop functioning when software, hardware, a browser or an online service disappears. Archives and museums investigate how to document, emulate and preserve these works without losing their context. Preserving digital art means caring for files as well as instructions, versions and conditions of interaction."
+    ],
+    [
+      "Looking critically at technological art",
+      "Technical novelty does not guarantee a meaningful artwork. Ask what experience it proposes, which idea it explores, how it uses its tools and what social or environmental consequences it produces. Technological art may celebrate innovation, but it can also question surveillance, automation, consumption and digital inequality."
+    ]
+  ],
+  "refs": [
+    [
+      "Victoria and Albert Museum · Digital Art",
+      "https://www.vam.ac.uk/articles/digital-art"
+    ],
+    [
+      "Whitney Museum of American Art · artport",
+      "https://whitney.org/artport"
+    ],
+    [
+      "Ars Electronica Archive",
+      "https://ars.electronica.art/archive/en/"
+    ],
+    [
+      "Rhizome · Net Art Anthology",
+      "https://anthology.rhizome.org/"
+    ],
+    [
+      "Computer History Museum · Oral History of Aaron Marcus",
+      "https://archive.computerhistory.org/resources/access/text/2021/03/102795827-05-01-acc.pdf"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.es.comicanime = {
+  "category": "CÓMIC Y ANIME · NARRATIVA VISUAL",
+  "title": "El cómic y el anime: historias que cobran vida en imágenes",
+  "dek": "El cómic y la animación combinan dibujo, secuencia, ritmo y narración para construir mundos y personajes. Sus lenguajes han evolucionado en periódicos, libros, revistas, cine, televisión y plataformas digitales, conectando culturas y generaciones.",
+  "image": {
+    "url": "https://www.loc.gov/static/exhibitions/comic-art/images/objects/early-years-1890s-to-1920s/02833u_enlarge.jpg",
+    "alt": "Página de cómic de Richard Felton Outcault con una secuencia de viñetas en la que aparecen The Yellow Kid y Buster Brown.",
+    "credit": "Richard Felton Outcault, The Yellow Kid and Buster Brown, 1907. Library of Congress.",
+    "sourceUrl": "https://www.loc.gov/pictures/item/2001698002/"
+  },
+  "sections": [
+    [
+      "Antes del cómic moderno: imágenes que cuentan",
+      "Las narraciones visuales existen desde mucho antes de los periódicos y las historietas. Grabados, caricaturas, libros ilustrados y secuencias de imágenes combinaron texto y dibujo para relatar acontecimientos, satirizar costumbres o compartir historias. El cómic moderno se consolidó cuando la publicación seriada y la repetición de personajes permitieron desarrollar relatos a través de distintas entregas."
+    ],
+    [
+      "La prensa y el nacimiento de una cultura popular",
+      "A finales del siglo XIX, los suplementos ilustrados de los periódicos ayudaron a popularizar las tiras cómicas. Personajes como The Yellow Kid de Richard F. Outcault mostraron el potencial comercial y narrativo de las viñetas. El formato evolucionó con globos de diálogo, secuencias, recursos gráficos y estilos que reflejaban la vida urbana y los cambios sociales."
+    ],
+    [
+      "La gramática de la página",
+      "Una historieta organiza el tiempo mediante viñetas, encuadres, silencios, repeticiones y transiciones. El tamaño de una imagen puede ralentizar una escena; una sucesión de cuadros pequeños puede acelerar la acción. Las líneas de movimiento, las onomatopeyas, el color y la composición ayudan a comunicar sensaciones que no dependen únicamente del texto."
+    ],
+    [
+      "Manga: tradición, industria y diversidad",
+      "El manga japonés reúne una amplia variedad de géneros, públicos y estilos. Sus antecedentes se relacionan con tradiciones gráficas y editoriales diversas, mientras que su expansión moderna estuvo marcada por revistas, autores, editoriales y nuevas formas de distribución. No existe un único tipo de manga: sus temas abarcan vida cotidiana, aventura, ciencia ficción, historia, deporte, humor y reflexión social."
+    ],
+    [
+      "Del dibujo a la animación",
+      "El anime transforma el dibujo y otros recursos visuales en movimiento mediante secuencias, montaje, sonido y actuación de voz. La animación japonesa comenzó a desarrollarse en las primeras décadas del siglo XX y evolucionó con cortometrajes, televisión y largometrajes. Sus técnicas, estilos y formas de producción cambiaron con la tecnología y con la colaboración de artistas, estudios y equipos especializados."
+    ],
+    [
+      "Historias que viajan entre medios y culturas",
+      "Cómics, manga, anime, videojuegos y cine se influyen mutuamente. Una historia puede pasar de la página a la pantalla y transformarse en cada adaptación. La circulación internacional ha creado comunidades de lectores y espectadores, pero también exige reconocer los contextos culturales de las obras y evitar reducir toda una tradición a unos pocos títulos conocidos."
+    ],
+    [
+      "Leer imágenes con mirada crítica",
+      "Además de disfrutar una historia, podemos observar cómo representa género, edad, clase, identidad, tecnología y relaciones de poder. También conviene reconocer las condiciones laborales de la industria, la autoría de artistas y guionistas, y las diferencias entre una obra original, una adaptación y un producto derivado. El lenguaje visual merece la misma atención crítica que la literatura o el cine."
+    ]
+  ],
+  "refs": [
+    [
+      "Library of Congress · Comic Art: 120 Years of Panels and Pages",
+      "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/"
+    ],
+    [
+      "Library of Congress · Comics and Comic Books: A Research Guide",
+      "https://guides.loc.gov/comic-books/comic-book-history/early-comic-art"
+    ],
+    [
+      "Japanese Animated Film Classics · National Film Center, Japan",
+      "https://animation.filmarchives.jp/en/index.html"
+    ],
+    [
+      "Japanese Animated Film Classics · FAQ about the films",
+      "https://animation.filmarchives.jp/en/aboutworks.html"
+    ],
+    [
+      "Victoria and Albert Museum · Japan: Myths to Manga",
+      "https://www.vam.ac.uk/exhibitions/japan-myths-to-manga"
+    ],
+    [
+      "The Japan Foundation, Sydney · The Evolution of Mechanical Bodies in Japanese Anime",
+      "https://sydney.jpf.go.jp/events/giant-robots-cute-androids/"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.comicanime = {
+  "category": "COMICS & ANIME · VISUAL STORYTELLING",
+  "title": "Comics and anime: stories brought to life through images",
+  "dek": "Comics and animation combine drawing, sequence, rhythm and storytelling to build worlds and characters. Their languages have evolved in newspapers, books, magazines, film, television and digital platforms, connecting cultures and generations.",
+  "image": {
+    "url": "https://www.loc.gov/static/exhibitions/comic-art/images/objects/early-years-1890s-to-1920s/02833u_enlarge.jpg",
+    "alt": "A comic page by Richard Felton Outcault showing a sequence of panels featuring The Yellow Kid and Buster Brown.",
+    "credit": "Richard Felton Outcault, The Yellow Kid and Buster Brown, 1907. Library of Congress.",
+    "sourceUrl": "https://www.loc.gov/pictures/item/2001698002/"
+  },
+  "sections": [
+    [
+      "Before modern comics: images that tell stories",
+      "Visual narratives existed long before newspapers and comic books. Prints, caricatures, illustrated books and sequences of images combined text and drawing to report events, satirize customs or share stories. Modern comics took shape as serial publication and recurring characters made it possible to develop narratives across successive installments."
+    ],
+    [
+      "The press and the rise of popular culture",
+      "In the late nineteenth century, illustrated newspaper supplements helped popularize comic strips. Characters such as Richard F. Outcault’s The Yellow Kid demonstrated the commercial and narrative potential of panels. The format evolved through speech balloons, sequences, graphic devices and styles that reflected urban life and social change."
+    ],
+    [
+      "The grammar of the page",
+      "A comic organizes time through panels, framing, silence, repetition and transitions. A large image can slow a scene; a sequence of small frames can accelerate action. Motion lines, sound effects, colour and composition communicate feelings that do not depend on words alone."
+    ],
+    [
+      "Manga: tradition, industry and diversity",
+      "Japanese manga encompasses a wide range of genres, audiences and styles. Its background is connected to varied graphic and publishing traditions, while its modern expansion was shaped by magazines, creators, publishers and new forms of distribution. There is no single type of manga: its subjects include everyday life, adventure, science fiction, history, sport, humour and social reflection."
+    ],
+    [
+      "From drawing to animation",
+      "Anime transforms drawing and other visual resources into movement through sequences, editing, sound and voice acting. Japanese animation began developing in the early twentieth century and evolved through short films, television and feature films. Its techniques, styles and production methods changed with technology and the work of artists, studios and specialist teams."
+    ],
+    [
+      "Stories travelling across media and cultures",
+      "Comics, manga, anime, video games and cinema influence one another. A story can move from page to screen and change with each adaptation. International circulation has created communities of readers and viewers, while also requiring us to recognize the cultural contexts of works and avoid reducing an entire tradition to a few familiar titles."
+    ],
+    [
+      "Reading images critically",
+      "Beyond enjoying a story, we can observe how it represents gender, age, class, identity, technology and power. It is also useful to recognize working conditions in the industry, the authorship of artists and writers, and the differences between an original work, an adaptation and a derivative product. Visual language deserves the same critical attention as literature or cinema."
+    ]
+  ],
+  "refs": [
+    [
+      "Library of Congress · Comic Art: 120 Years of Panels and Pages",
+      "https://www.loc.gov/exhibitions/comic-art/about-this-exhibition/"
+    ],
+    [
+      "Library of Congress · Comics and Comic Books: A Research Guide",
+      "https://guides.loc.gov/comic-books/comic-book-history/early-comic-art"
+    ],
+    [
+      "Japanese Animated Film Classics · National Film Center, Japan",
+      "https://animation.filmarchives.jp/en/index.html"
+    ],
+    [
+      "Japanese Animated Film Classics · FAQ about the films",
+      "https://animation.filmarchives.jp/en/aboutworks.html"
+    ],
+    [
+      "Victoria and Albert Museum · Japan: Myths to Manga",
+      "https://www.vam.ac.uk/exhibitions/japan-myths-to-manga"
+    ],
+    [
+      "The Japan Foundation, Sydney · The Evolution of Mechanical Bodies in Japanese Anime",
+      "https://sydney.jpf.go.jp/events/giant-robots-cute-androids/"
+    ]
+  ]
+};
