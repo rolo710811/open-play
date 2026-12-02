@@ -110,3 +110,8 @@ The repeated vintage-camera image has been replaced in the homepage featured-per
 - Bumped the service-worker cache version so returning visitors can receive the updated homepage, legal text, sitemap-linked reading metadata and article-link status.
 - The Leo Matiz portrait from the Museo Nacional de Colombia remains in use, unaltered and with the source credit. Its use is still conditional on the Museum's non-commercial terms; written clarification is required regarding the site's voluntary donation link. This audit does not claim that permission has been conclusively cleared.
 - Analytics, Search Console, Bing Webmaster Tools, external HTTPS/browser checks and hands-on accessibility/device testing remain outstanding. No analytics identifiers were added because none have been supplied or verified.
+
+
+## Leo Matiz image replacement — 2026-12-02
+
+Removed the Museo Nacional de Colombia biographical portrait from the homepage and Leo Matiz article because the available page did not provide complete photographer/date metadata and the Museum's terms restrict use to non-commercial contexts. Replaced it with *Vintage camera.jpg* by Pr7013 (Wikimedia Commons), dedicated under CC0 1.0. The caption explicitly identifies it as an editorial image of vintage cameras, not a portrait of Leo Matiz. This removes the prior image-specific Museum permission dependency; it does not constitute legal advice or clear any other assets on the site.
