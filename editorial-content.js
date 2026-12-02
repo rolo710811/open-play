@@ -1407,3 +1407,30 @@ window.OPEN_PLAY_ARTICLES.en.vivaldi = {
     ["IMSLP · Le quattro stagioni (Vivaldi, Antonio)", "https://imslp.org/wiki/Le_quattro_stagioni_%28Vivaldi%2C_Antonio%29"]
   ]
 };
+
+
+/* Editorial photographs for the Bauhaus and Marvel readings. */
+window.OPEN_PLAY_ARTICLES.es.design.image = {
+  url: "https://commons.wikimedia.org/wiki/Special:FilePath/Bauhaus-Dessau_main_building.jpg?width=1400",
+  alt: "Edificio principal de la Bauhaus en Dessau, Alemania, con su fachada acristalada.",
+  credit: "Cethegus, Bauhaus-Dessau main building. Wikimedia Commons, dominio público.",
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_main_building.jpg"
+};
+window.OPEN_PLAY_ARTICLES.en.design.image = {
+  url: "https://commons.wikimedia.org/wiki/Special:FilePath/Bauhaus-Dessau_main_building.jpg?width=1400",
+  alt: "The main Bauhaus building in Dessau, Germany, with its glass facade.",
+  credit: "Cethegus, Bauhaus-Dessau main building. Wikimedia Commons, public domain.",
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_main_building.jpg"
+};
+window.OPEN_PLAY_ARTICLES.es.comicanime.image = {
+  url: "https://commons.wikimedia.org/wiki/Special:FilePath/Vintage-printer-occupation-art.jpg?width=1400",
+  alt: "Taller histórico de imprenta; fotografía contextual sobre la producción editorial, no una publicación ni un personaje de Marvel.",
+  credit: "Autor no identificado, Vintage-printer-occupation-art.jpg. Wikimedia Commons, CC0 1.0.",
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vintage-printer-occupation-art.jpg"
+};
+window.OPEN_PLAY_ARTICLES.en.comicanime.image = {
+  url: "https://commons.wikimedia.org/wiki/Special:FilePath/Vintage-printer-occupation-art.jpg?width=1400",
+  alt: "Historic printing workshop; a contextual photograph of publishing, not a Marvel publication or character.",
+  credit: "Unknown author, Vintage-printer-occupation-art.jpg. Wikimedia Commons, CC0 1.0.",
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vintage-printer-occupation-art.jpg"
+};
