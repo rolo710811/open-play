@@ -467,6 +467,21 @@
   "Esta lectura propone observar el diseño como un proceso de investigación, creación y responsabilidad, más allá de las tendencias visuales.": "This reading approaches design as a process of research, creation and responsibility, beyond visual trends.",
   "Leer la historia completa": "Read the full story"
 });
+  Object.assign(dictionary, {
+  "LECTURA DESTACADA · ARTE DIGITAL": "FEATURED READING · DIGITAL ART",
+  "Cuando la tecnología se convierte en arte": "When technology becomes art",
+  "Código, datos, redes e inteligencia artificial como nuevos lenguajes creativos.": "Code, data, networks and artificial intelligence as new creative languages.",
+  "La tecnología no solo ofrece herramientas: también puede convertirse en material y tema de una obra. Artistas e investigadores han explorado las posibilidades expresivas de los sistemas electrónicos, las computadoras, internet y los medios interactivos.": "Technology does more than provide tools: it can also become the material and subject of an artwork. Artists and researchers have explored the expressive possibilities of electronic systems, computers, the internet and interactive media.",
+  "Esta lectura recorre algunos de esos cruces y plantea preguntas sobre autoría, acceso, preservación y responsabilidad en la cultura digital.": "This reading explores some of these intersections and raises questions about authorship, access, preservation and responsibility in digital culture.",
+  "LECTURA DESTACADA · NARRATIVA VISUAL": "FEATURED READING · VISUAL STORYTELLING",
+  "El cómic y el anime: historias que cobran vida en imágenes": "Comics and anime: stories brought to life through images",
+  "De las primeras tiras de prensa a la animación japonesa y las narrativas digitales.": "From early newspaper strips to Japanese animation and digital storytelling.",
+  "El cómic y el anime combinan dibujo, secuencia, ritmo y narración para construir personajes y mundos. Sus lenguajes han viajado entre periódicos, libros, cine, televisión y plataformas digitales, creando nuevas formas de contar historias.": "Comics and anime combine drawing, sequence, rhythm and storytelling to build characters and worlds. Their languages have travelled through newspapers, books, film, television and digital platforms, creating new ways to tell stories.",
+  "Esta lectura explora sus orígenes, sus recursos visuales y los intercambios culturales que han ampliado sus posibilidades.": "This reading explores their origins, visual devices and the cultural exchanges that have expanded their possibilities.",
+  "Leer la historia completa": "Read the full story",
+  "NASA, Solar Power Satellite Concept, 1976. Ilustración conceptual; imagen de dominio público.": "NASA, Solar Power Satellite Concept, 1976. Concept illustration; public-domain image.",
+  "Richard Felton Outcault, The Yellow Kid and Buster Brown, 1907. Library of Congress.": "Richard Felton Outcault, The Yellow Kid and Buster Brown, 1907. Library of Congress."
+});
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
