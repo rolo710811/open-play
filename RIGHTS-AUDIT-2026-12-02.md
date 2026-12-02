@@ -65,11 +65,13 @@ The following precautionary changes have now been committed to the safety branch
 
 - Removed the 26 remote Unsplash thumbnails from the “Descubre por temas” cards. The cards now use a neutral OPEN PLAY graphic treatment instead of loading those photos.
 - Withheld the Leo Matiz Foundation portrait, The Met Harvesters embed, EPMOO daguerreotype, Mounted Police Charge frame, Marvel exhibition photo and Hubble/NASA image from the homepage. Their editorial text remains.
+- Also withheld the Bauhaus building photo in `design.js` because the displayed creator credit conflicted with the rights-register/audit finding, and removed the NASA on The Commons/Flickr image in the technology feature pending item-level verification.
 - Withheld the Tolstoy portrait pending confirmation of the public-domain position applicable to Canada and other intended territories.
 - Removed unverified image objects from the editorial article data for the EPMOO daguerreotype, Met side chair, LOC Gutenberg Bible image, NASA/Flickr image and LOC comic-art image. The article renderer omits the image area when no cleared image is present.
 - Retained the Mississippi John Hurt photograph (LOC item 2020731157) and the Capitol militia photograph (LOC item 2009631455), with source attribution and links.
 - The Leo Matiz biography remains available, but its photograph is temporarily omitted pending written permission or a specific reuse licence.
 - Added neutral placeholders and explicit notices where a homepage feature image was withheld.
 - Rebuilt `rights-register.csv` as a valid, consistently quoted CSV that preserves each original record in an audit field and adds a clear action/status. The duplicate Mississippi John Hurt entry is marked as consolidated under IMG-006.
+- Added entries for the creator-supplied portrait (`images/rolando-camelo.jpg`) and the original OPEN PLAY SVG icon. The portrait is authorized for this site's use by the user; photographer/underlying ownership details are not independently documented, so no broader reuse is assumed.
 
 The changes are source-level updates only. They have not yet been merged into `main`, published by GitHub Pages, or visually tested in a live browser. The two retained Library of Congress assets still require periodic verification of their item records and visible credits. This update is not a legal guarantee.
