@@ -131,3 +131,10 @@ Removed the Museo Nacional de Colombia biographical portrait from the homepage a
 - Added credits and licence records for the contextual photographs. The Joyce image is a generic antique-book photograph, not a reproduction of a protected edition.
 - Reworked the Leo Matiz profile as an editorial essay in Spanish and English. The generic vintage-camera image is clearly labelled as neither a portrait nor equipment attributed to Matiz; no Matiz photographs are reproduced without verifiable permission.
 - Expanded the music feature to use the same horizontal card width as the other featured editorial boxes by aligning its section padding with the site-wide section grid.
+
+
+## OPEN PLAY Community and image refresh — 2 December 2026
+- Replaced the generic old monitor image in the digital-art feature with a contemporary modular data-centre photograph by Tsgrayson, released under CC0 1.0.
+- Restored a historical portrait of Leo Tolstoy by Sergei Prokudin-Gorsky (1908), marked Public Domain Mark 1.0 on Wikimedia Commons. Added it to the homepage feature and the Spanish/English editorial article.
+- Replaced the “coming soon” Community placeholder with a bilingual comment-submission form, explicit publication consent, spam honeypot, and a public list that renders only moderator-approved comments from community-approved.json.
+- Community submissions are sent to OPEN PLAY through FormSubmit for manual review. No submission is automatically published. The privacy policy now explains the external processor, the optional email field, and the publication approval process.
