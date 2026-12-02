@@ -436,6 +436,21 @@
   "Leer la historia completa": "Read the full story",
   "Mounted Police Charge, William Heise / Edison Manufacturing Company, 1896. Library of Congress.": "Mounted Police Charge, William Heise / Edison Manufacturing Company, 1896. Library of Congress."
 });
+  Object.assign(dictionary, {
+  "LECTURA DESTACADA · MEMORIA Y SOCIEDAD": "FEATURED READING · MEMORY AND SOCIETY",
+  "La historia: aprender a leer las huellas del pasado": "History: learning to read the traces of the past",
+  "Fuentes, archivos y distintas voces para comprender cómo se construye el conocimiento histórico.": "Sources, archives and many voices for understanding how historical knowledge is built.",
+  "La historia no es una simple sucesión de fechas. Es una investigación que reúne documentos, imágenes, objetos y testimonios para comprender cómo vivieron las personas y cómo cambiaron las sociedades.": "History is not simply a sequence of dates. It is an investigation that brings together documents, images, objects and testimony to understand how people lived and how societies changed.",
+  "Esta lectura propone una mirada crítica sobre las fuentes, la memoria colectiva y las voces que forman parte —o quedan fuera— de los relatos históricos.": "This reading offers a critical perspective on sources, collective memory and the voices included in—or left out of—historical narratives.",
+  "LECTURA DESTACADA · HISTORIA DE LOS LIBROS": "FEATURED READING · HISTORY OF BOOKS",
+  "La literatura: historias que amplían nuestra experiencia": "Literature: stories that expand our experience",
+  "De la tradición oral al libro digital: las formas en que las historias viajan entre generaciones.": "From oral tradition to the digital book: how stories travel across generations.",
+  "La literatura conserva lenguas, imaginarios y experiencias humanas. Sus historias han circulado en la voz, los manuscritos, los libros impresos y los formatos digitales, transformando la manera en que las sociedades comparten ideas.": "Literature preserves languages, imagination and human experience. Its stories have travelled through voice, manuscripts, printed books and digital formats, transforming how societies share ideas.",
+  "Esta lectura recorre algunos momentos de esa historia y propone acercarse a los libros como obras, objetos culturales y espacios de conversación.": "This reading explores moments in that history and invites us to approach books as works, cultural objects and spaces for conversation.",
+  "Leer la historia completa": "Read the full story",
+  "The Capitol a barrack, National Guard D.C. Militia, mayo de 1861. Library of Congress.": "The Capitol a barrack, National Guard D.C. Militia, May 1861. Library of Congress.",
+  "Gutenberg Bible, hoja en pergamino del siglo XV. Library of Congress.": "Gutenberg Bible, fifteenth-century vellum leaf. Library of Congress."
+});
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
