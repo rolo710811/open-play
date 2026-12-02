@@ -366,7 +366,20 @@ window.OPEN_PLAY_ARTICLES.es.cinema = {
       "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/"
     ],
     [
-      "Library of Congresswindow.OPEN_PLAY_ARTICLES.en.cinema = {
+      "Library of Congress · Early Cinema: Research Guide and Timeline",
+      "https://guides.loc.gov/chronicling-america-early-cinema"
+    ],
+    [
+      "Library of Congress · The Paper Print Film Collection",
+      "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/about-this-collection/"
+    ],
+    [
+      "BFI · In the beginning: cinema’s murky origin story",
+      "https://www.bfi.org.uk/sight-and-sound/features/origins-cinema-early-inventors-pioneers"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.cinema = {
   "category": "CINEMA · AUDIOVISUAL HISTORY",
   "title": "Before Hollywood: the first steps of cinema",
   "dek": "Before Hollywood became synonymous with cinema, inventors, photographers and artists in several countries were experimenting with moving images. From individual viewing devices to public screenings, this story traces how a technical curiosity became a new popular and artistic language.",
