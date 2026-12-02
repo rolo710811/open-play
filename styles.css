@@ -477,3 +477,15 @@ html.light-mode .creator-portrait{border-color:#bbb;box-shadow:0 12px 30px #0002
 
 /* Keep the Museo Nacional portrait unaltered and fully visible */
 .featured-person-image img{object-fit:contain;object-position:center;background:#252525}
+
+/* OPEN PLAY · Ritmo vertical uniforme entre todas las secciones principales */
+main > section:not(.hero):not(.quick-links) {
+  padding-top: 68px;
+  padding-bottom: 68px;
+}
+@media (max-width: 700px) {
+  main > section:not(.hero):not(.quick-links) {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+}
