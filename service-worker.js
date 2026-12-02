@@ -1,13 +1,13 @@
-const CACHE_NAME = "open-play-shell-v7";
+const CACHE_NAME = "open-play-shell-v8";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./i18n.js",
-  "./catalogo.js",
   "./discover.js",
   "./international-culture.js",
+  "./design.js",
   "./personaje-leo-matiz.html",
   "./manifest.json",
   "./icons/open-play.svg"
