@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Leo Matiz · mirada y memoria</title><desc id="desc">Ilustración simbólica original sobre fotografía documental colombiana; no es un retrato del fotógrafo.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#192b35"/><stop offset="1" stop-color="#6e4039"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="1010" cy="140" r="210" fill="#e6bd77" opacity=".18"/><circle cx="120" cy="720" r="270" fill="#000" opacity=".14"/>
+<g transform="translate(290 150)"><circle cx="310" cy="240" r="210" fill="#e4b875" opacity=".9"/><path d="M95 360L260 130l100 120 105-160 145 270Z" fill="#466b66"/><rect x="120" y="260" width="480" height="250" rx="24" fill="#111a21" stroke="#f1e3c7" stroke-width="14"/><circle cx="360" cy="385" r="105" fill="#34505c" stroke="#e7c98d" stroke-width="22"/><circle cx="360" cy="385" r="42" fill="#0b1118"/><rect x="200" y="215" width="160" height="48" rx="10" fill="#f1e3c7"/></g>
+<path d="M0 630Q280 560 520 660T1200 620V800H0Z" fill="#070707" opacity=".2"/>
+<text x="64" y="92" fill="#fff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">OPEN PLAY · ORIGINAL ARTWORK</text>
+<text x="64" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="2">LEO MATIZ · MIRADA Y MEMORIA</text>
+</svg>
