@@ -322,8 +322,14 @@ window.OPEN_PLAY_ARTICLES.en.art = {
 /* OPEN PLAY · Nueva lectura destacada: cine. */
 window.OPEN_PLAY_ARTICLES.es.cinema = {
   "category": "CINE · HISTORIA AUDIOVISUAL",
-  "title": "El cine: cuando las imágenes aprendieron a moverse",
-  "dek": "El cine nació de experimentos científicos, dispositivos ópticos y la fascinación humana por representar el movimiento. En poco más de un siglo se convirtió en una de las formas más influyentes de narrar, documentar y compartir experiencias.",
+  "title": "Antes de Hollywood: los primeros pasos del cine",
+  "dek": "Antes de que Hollywood se convirtiera en sinónimo de cine, inventores, fotógrafos y artistas de distintos países experimentaban con imágenes en movimiento. De los primeros visores individuales a las proyecciones públicas, esta historia revela cómo una curiosidad técnica se transformó en un nuevo lenguaje artístico y popular.",
+    "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_film_projector.jpg?width=1400",
+    "alt": "Proyector cinematográfico antiguo, símbolo de los primeros años de la exhibición de películas.",
+    "credit": "Old film projector — Shyamal. Wikimedia Commons, CC0 1.0.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_film_projector.jpg"
+  },
   "sections": [
     [
       "Antes del cine: el deseo de ver el movimiento",
@@ -356,27 +362,20 @@ window.OPEN_PLAY_ARTICLES.es.cinema = {
   ],
   "refs": [
     [
-      "Library of Congress · Motion Pictures in the Library of Congress",
-      "https://wwws.loc.gov/rr/mopic/mpcoll.html"
+      "Library of Congress · History of Edison Motion Pictures",
+      "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/"
     ],
     [
-      "Library of Congress · Early Motion Pictures Free of Copyright Restrictions",
-      "https://wwws.loc.gov/rr/mopic/earlymps.html"
-    ],
-    [
-      "Library of Congress · The Paper Print Film Collection",
-      "https://www.loc.gov/collections/early-films-of-new-york-1898-to-1906/articles-and-essays/the-paper-print-film-collection-at-the-library-of-congress/"
-    ],
-    [
-      "Library of Congress · National Film Registry: Descriptions and Essays",
-      "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/"
-    ]
-  ]
-};
-window.OPEN_PLAY_ARTICLES.en.cinema = {
+      "Library of Congresswindow.OPEN_PLAY_ARTICLES.en.cinema = {
   "category": "CINEMA · AUDIOVISUAL HISTORY",
-  "title": "Cinema: when images learned to move",
-  "dek": "Cinema emerged from scientific experiments, optical devices and the human fascination with representing movement. In little more than a century, it became one of the most influential ways to tell stories, document events and share experiences.",
+  "title": "Before Hollywood: the first steps of cinema",
+  "dek": "Before Hollywood became synonymous with cinema, inventors, photographers and artists in several countries were experimenting with moving images. From individual viewing devices to public screenings, this story traces how a technical curiosity became a new popular and artistic language.",
+    "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_film_projector.jpg?width=1400",
+    "alt": "An antique motion-picture projector, representing the early years of film exhibition.",
+    "credit": "Old film projector — Shyamal. Wikimedia Commons, CC0 1.0.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_film_projector.jpg"
+  },
   "sections": [
     [
       "Before cinema: the desire to see movement",
@@ -409,20 +408,20 @@ window.OPEN_PLAY_ARTICLES.en.cinema = {
   ],
   "refs": [
     [
-      "Library of Congress · Motion Pictures in the Library of Congress",
-      "https://wwws.loc.gov/rr/mopic/mpcoll.html"
+      "Library of Congress · History of Edison Motion Pictures",
+      "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/"
     ],
     [
-      "Library of Congress · Early Motion Pictures Free of Copyright Restrictions",
-      "https://wwws.loc.gov/rr/mopic/earlymps.html"
+      "Library of Congress · Early Cinema: Research Guide and Timeline",
+      "https://guides.loc.gov/chronicling-america-early-cinema"
     ],
     [
       "Library of Congress · The Paper Print Film Collection",
-      "https://www.loc.gov/collections/early-films-of-new-york-1898-to-1906/articles-and-essays/the-paper-print-film-collection-at-the-library-of-congress/"
+      "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/about-this-collection/"
     ],
     [
-      "Library of Congress · National Film Registry: Descriptions and Essays",
-      "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/"
+      "BFI · In the beginning: cinema’s murky origin story",
+      "https://www.bfi.org.uk/sight-and-sound/features/origins-cinema-early-inventors-pioneers"
     ]
   ]
 };
