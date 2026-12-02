@@ -1348,7 +1348,7 @@ window.OPEN_PLAY_ARTICLES.en.ulysses = {
   dek: "Published in Paris in 1922, Ulysses turned a day in Dublin into an extraordinary exploration of memory, language and consciousness. It can be demanding to read, but its influence changed the possibilities of the modern novel.",
   image: {
     url: "https://commons.wikimedia.org/wiki/Special:FilePath/Boland_Mills_Map.jpg?width=1400",
-    alt: "Pages of an old book slowly turning.",
+    alt: "Map of Dublin with references to places connected with James Joyce’s works.",
     credit: "FrankFlanagan, Boland Mills Map. Wikimedia Commons, CC0 1.0.",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Boland_Mills_Map.jpg"
   },
