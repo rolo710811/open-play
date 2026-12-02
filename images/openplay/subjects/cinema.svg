@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Cine</title><desc id="desc">Ilustración editorial abstracta sobre cine y lenguaje audiovisual.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171b31"/><stop offset="1" stop-color="#6b2b31"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="1010" cy="140" r="210" fill="#f4b24c" opacity=".18"/><circle cx="120" cy="720" r="270" fill="#000" opacity=".14"/>
+<g transform="translate(300 170)"><rect x="0" y="70" width="590" height="390" rx="24" fill="#0b0c12" stroke="#f4b24c" stroke-width="12"/><rect x="35" y="105" width="520" height="320" fill="#d8d5c8"/><path d="M35 345L220 205l110 95 95-130 130 175v80H35Z" fill="#bd5b45"/><circle cx="410" cy="185" r="55" fill="#f4b24c"/><rect x="100" y="0" width="390" height="65" rx="10" fill="#f4b24c"/><g fill="#171b31"><circle cx="145" cy="32" r="15"/><circle cx="220" cy="32" r="15"/><circle cx="295" cy="32" r="15"/><circle cx="370" cy="32" r="15"/><circle cx="445" cy="32" r="15"/></g></g>
+<path d="M0 630Q280 560 520 660T1200 620V800H0Z" fill="#070707" opacity=".2"/>
+<text x="64" y="92" fill="#fff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">OPEN PLAY · ORIGINAL ARTWORK</text>
+<text x="64" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="2">CINE</text>
+</svg>
