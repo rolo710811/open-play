@@ -1206,3 +1206,166 @@ window.OPEN_PLAY_ARTICLES.en.comicanime = {
     ]
   ]
 };
+
+
+/* OPEN PLAY · Revisión editorial temática: Bauhaus, Tolstói y Marvel. */
+window.OPEN_PLAY_ARTICLES.es.design = {
+  category: "DISEÑO · BAUHAUS",
+  title: "Bauhaus: el punto de inflexión que cambió el diseño moderno",
+  dek: "En apenas catorce años, una escuela alemana imaginó otra relación entre arte, oficio, industria y vida cotidiana. Su historia no cabe en una silla tubular ni en una fachada de vidrio: fue, sobre todo, una manera nueva de pensar cómo diseñamos el mundo.",
+  image: {
+    url: "https://upload.wikimedia.org/wikipedia/commons/8/87/Dessau_asv2022-08_img23_Bauhaus.jpg",
+    alt: "Vista exterior del edificio principal de la Bauhaus en Dessau, con su fachada de vidrio y volúmenes geométricos.",
+    credit: "Bauhausgebäude, Dessau. Fotografía: Thomas Wolf, 2022. Wikimedia Commons, CC BY-SA.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Dessau_asv2022-08_img23_Bauhaus.jpg"
+  },
+  sections: [
+    ["", "Hay edificios que parecen anunciar que el futuro ya llegó. El edificio de la Bauhaus en Dessau, con sus grandes superficies de vidrio, sus volúmenes asimétricos y una transparencia casi desafiante, todavía produce esa impresión. Pero la Bauhaus fue mucho más que una imagen reconocible del modernismo. Fue una pregunta lanzada en medio de una Europa que intentaba reconstruirse después de la Primera Guerra Mundial: ¿por qué el arte debía vivir separado de los objetos, los espacios y las cosas que forman parte de la vida de todos los días?"],
+    ["", "Walter Gropius fundó la escuela en Weimar en 1919 con una ambición que hoy puede parecernos natural, pero entonces resultaba profundamente provocadora: reunir arte, artesanía y arquitectura en un mismo proyecto. Pintores, escultores, tejedores, tipógrafos, arquitectos y artesanos podían compartir talleres y métodos. La enseñanza comenzaba por observar los materiales, experimentar con el color, comprender la forma y aprender haciendo. No se trataba de decorar objetos después de fabricarlos, sino de pensar desde el principio cómo debían funcionar, cómo podían construirse y qué relación establecerían con las personas."],
+    ["", "Con el traslado a Dessau en 1925, esa idea entró en contacto directo con la industria. La escuela empezó a mirar con más atención la producción en serie, los nuevos materiales y la posibilidad de diseñar objetos útiles, claros y accesibles. El metal, el vidrio, el acero y el hormigón dejaron de ser simples recursos técnicos para convertirse en parte del lenguaje. La tipografía se volvió más directa; la fotografía y el diseño gráfico exploraron nuevas composiciones; los muebles buscaron ligereza y una relación honesta entre estructura y uso. Detrás de esa apariencia sobria había una convicción: la forma podía expresar una manera distinta de vivir."],
+    ["", "A veces se cuenta la Bauhaus como si hubiera sido una sola voz. En realidad, fue una comunidad llena de diferencias. Gropius defendió la unión entre arte y producción; Hannes Meyer insistió en la responsabilidad social del diseño y en responder a necesidades concretas; Mies van der Rohe condujo la última etapa en un contexto político cada vez más hostil. También es importante recuperar los nombres de mujeres como Anni Albers, Gunta Stölzl y Marianne Brandt, cuyas aportaciones fueron decisivas aunque durante mucho tiempo recibieran menos atención que las de sus colegas hombres."],
+    ["", "La escuela pasó de Weimar a Dessau y luego a Berlín. En 1933, bajo la presión del régimen nazi, terminó cerrando. Su final no significó su desaparición: docentes y estudiantes llevaron sus ideas a otros países, a nuevas escuelas, estudios y proyectos. La influencia se extendió por la arquitectura, el mobiliario, la fotografía, la identidad visual, la enseñanza del diseño y hasta la manera en que hoy pensamos una interfaz o un objeto cotidiano."],
+    ["", "Quizá el mayor legado de la Bauhaus no sea un estilo que podamos copiar con líneas rectas, colores primarios y muebles de acero. Su verdadera herencia está en haber cambiado la pregunta. En lugar de comenzar por cómo debe verse algo, nos invita a pensar para quién existe, qué necesidad atiende, con qué recursos se produce y qué consecuencias tiene. Más que una estética, fue un punto de inflexión: el momento en que el diseño empezó a reclamar un lugar central en la construcción de la vida moderna."]
+  ],
+  refs: [
+    ["Stiftung Bauhaus Dessau · Chronology", "https://bauhaus-dessau.de/en/institution/chronology/"],
+    ["Stiftung Bauhaus Dessau · Bauhaus Building", "https://bauhaus-dessau.de/en/venues/bauhaus-building/"],
+    ["The Metropolitan Museum of Art · The Bauhaus, 1919–1933", "https://www.metmuseum.org/essays/the-bauhaus-1919-1933"],
+    ["UNESCO World Heritage Centre · Bauhaus and its Sites in Weimar, Dessau and Bernau", "https://whc.unesco.org/en/list/729/"],
+    ["European Parliamentary Research Service · The Bauhaus movement: Where are the women?", "https://www.europarl.europa.eu/RegData/etudes/BRIE/2021/689355/EPRS_BRI(2021)689355_EN.pdf"]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.design = {
+  category: "DESIGN · BAUHAUS",
+  title: "Bauhaus: the turning point that changed modern design",
+  dek: "In just fourteen years, a German school imagined a different relationship between art, craft, industry and everyday life. Its story cannot be reduced to a tubular chair or a glass façade. Above all, it offered a new way of thinking about how we design the world.",
+  image: {
+    url: "https://upload.wikimedia.org/wikipedia/commons/8/87/Dessau_asv2022-08_img23_Bauhaus.jpg",
+    alt: "Exterior view of the main Bauhaus building in Dessau, with its glass façade and geometric volumes.",
+    credit: "Bauhausgebäude, Dessau. Photograph: Thomas Wolf, 2022. Wikimedia Commons, CC BY-SA.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Dessau_asv2022-08_img23_Bauhaus.jpg"
+  },
+  sections: [
+    ["", "Some buildings seem to announce that the future has already arrived. The Bauhaus building in Dessau, with its broad glass surfaces, asymmetrical volumes and almost defiant transparency, still creates that impression. Yet the Bauhaus was much more than a recognizable image of modernism. It posed a question in a Europe trying to rebuild after the First World War: why should art remain separate from the objects, spaces and things that shape everyday life?"],
+    ["", "Walter Gropius founded the school in Weimar in 1919 with an ambition that may seem natural today but was deeply provocative at the time: to bring art, craft and architecture into a shared project. Painters, sculptors, weavers, typographers, architects and craftspeople could work side by side, sharing workshops and methods. Teaching began with observing materials, experimenting with colour, understanding form and learning through making. The point was not to decorate an object after it had been produced, but to think from the beginning about how it should work, how it could be made and what kind of relationship it would establish with people."],
+    ["", "When the school moved to Dessau in 1925, that idea entered into direct contact with industry. The Bauhaus paid closer attention to mass production, new materials and the possibility of designing useful, clear and accessible objects. Metal, glass, steel and concrete became more than technical resources; they became part of a visual language. Typography grew more direct, photography and graphic design explored new compositions, and furniture sought lightness and an honest relationship between structure and use. Behind the restrained appearance was a conviction: form could express a different way of living."],
+    ["", "The Bauhaus is sometimes described as if it had spoken with a single voice. In reality, it was a community of disagreements and changing ideas. Gropius defended the union of art and production; Hannes Meyer insisted on design's social responsibility and its response to concrete needs; Mies van der Rohe led the final period under increasingly hostile political conditions. It is also essential to recover the names of women such as Anni Albers, Gunta Stölzl and Marianne Brandt, whose contributions were decisive even though they long received less attention than their male colleagues."],
+    ["", "The school moved from Weimar to Dessau and then to Berlin. In 1933, under pressure from the Nazi regime, it closed. Its end did not mean its disappearance: teachers and students carried its ideas to other countries, schools, studios and projects. Its influence spread through architecture, furniture, photography, visual identity, design education and even the way we now think about an interface or an everyday object."],
+    ["", "Perhaps the Bauhaus's greatest legacy is not a style to be copied through straight lines, primary colours and steel furniture. Its real inheritance lies in changing the question. Instead of beginning with how something should look, it asks us to consider who it is for, what need it serves, what resources are used to make it and what consequences it carries. More than an aesthetic, it was a turning point: the moment design claimed a central role in shaping modern life."]
+  ],
+  refs: [
+    ["Stiftung Bauhaus Dessau · Chronology", "https://bauhaus-dessau.de/en/institution/chronology/"],
+    ["Stiftung Bauhaus Dessau · Bauhaus Building", "https://bauhaus-dessau.de/en/venues/bauhaus-building/"],
+    ["The Metropolitan Museum of Art · The Bauhaus, 1919–1933", "https://www.metmuseum.org/essays/the-bauhaus-1919-1933"],
+    ["UNESCO World Heritage Centre · Bauhaus and its Sites in Weimar, Dessau and Bernau", "https://whc.unesco.org/en/list/729/"],
+    ["European Parliamentary Research Service · The Bauhaus movement: Where are the women?", "https://www.europarl.europa.eu/RegData/etudes/BRIE/2021/689355/EPRS_BRI(2021)689355_EN.pdf"]
+  ]
+};
+
+window.OPEN_PLAY_ARTICLES.es.literature = {
+  category: "LITERATURA · LEÓN TOLSTÓI E HISTORIA",
+  title: "León Tolstói: la conciencia de un escritor ante la revolución rusa",
+  dek: "Tolstói murió en 1910, siete años antes de las revoluciones de 1917. Sin embargo, sus preguntas sobre la desigualdad, el poder y la violencia siguieron resonando en una Rusia que estaba a punto de cambiar para siempre.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/L.N.Tolstoy_Prokudin-Gorsky.jpg",
+    alt: "Retrato en color de León Tolstói sentado en Yasnaia Poliana, fotografiado por Serguéi Prokudin-Gorski en 1908.",
+    credit: "Serguéi Prokudin-Gorski, León Tolstói en Yasnaia Poliana, 1908. Wikimedia Commons, dominio público.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg"
+  },
+  sections: [
+    ["", "Hay algo extraordinario en la manera en que León Tolstói observa a sus personajes: no los deja tranquilos dentro de sus propias certezas. Los acompaña por salones aristocráticos, campos de batalla, casas humildes y conflictos familiares, pero tarde o temprano los enfrenta con una pregunta que parece sencilla y termina siendo incómoda: ¿cómo debería vivir una persona cuando el mundo que la rodea está construido sobre la desigualdad y el sufrimiento de otros? Esa inquietud atraviesa novelas como Guerra y paz y Anna Karénina, y se vuelve todavía más directa en sus escritos filosóficos y sociales."],
+    ["", "Tolstói nació en 1828 en una familia aristocrática y conoció desde dentro los privilegios de la Rusia imperial. Esa posición no lo mantuvo al margen de las contradicciones de su época. Con los años, su mirada se volvió cada vez más crítica frente a la riqueza, la autoridad, la guerra y las instituciones que justificaban la obediencia. Su transformación no fue lineal ni sencilla: fue un escritor célebre que cuestionó su propia clase, un hombre religioso que entró en conflicto con la Iglesia ortodoxa y un pensador que desconfiaba de la violencia incluso cuando se presentaba como instrumento de liberación."],
+    ["", "En sus últimos años defendió una forma radical de no violencia y sostuvo que ninguna transformación moral podía imponerse por la fuerza. Rechazaba tanto la violencia del Estado como la de quienes pretendían combatirlo mediante las armas. Esa postura lo acercó a comunidades y lectores que buscaron formas de vida más sencillas, cooperativas y coherentes con la conciencia individual. Sus ideas viajaron mucho más allá de Rusia; influyeron, entre otros, en Mahatma Gandhi. Pero Tolstói no quiso convertirse en fundador de una doctrina cerrada ni aceptaba que otros hablaran en su nombre."],
+    ["", "La relación entre Tolstói y la revolución rusa exige una precisión histórica importante. El escritor murió en noviembre de 1910, antes de las dos revoluciones de 1917: la de febrero, que derribó la monarquía, y la de octubre, que llevó a los bolcheviques al poder. No fue testigo de esos acontecimientos ni participó en ellos. Sin embargo, su pensamiento ya formaba parte de los debates sobre la injusticia social, la autoridad y la posibilidad de cambiar la sociedad. Después de su muerte, grupos muy distintos discutieron su legado, y las ideas tolstoianas fueron interpretadas —a veces de manera contradictoria— en medio de la revolución y sus consecuencias."],
+    ["", "Ese contraste hace que su figura resulte especialmente interesante. Mientras una parte de la Rusia revolucionaria buscaba transformar las estructuras políticas mediante la toma del poder, Tolstói había insistido en que la transformación debía comenzar también en la conducta cotidiana, en la responsabilidad personal y en la negativa a colaborar con la violencia. No ofrecía un programa político para la Rusia de 1917; ofrecía una crítica moral que no encajaba fácilmente en los proyectos de ningún partido."],
+    ["", "Leer hoy a Tolstói no significa aceptar todas sus respuestas ni convertirlo en una figura intocable. Algunas de sus posiciones reflejan los límites y las tensiones de su tiempo. Pero su literatura conserva una fuerza poco común: nos hace mirar la historia desde la experiencia de las personas y no solamente desde los nombres de los gobernantes o las fechas de las batallas. En ese sentido, su obra sigue conversando con la revolución rusa desde una distancia singular: la de un escritor que murió antes de verla, pero cuyas preguntas continuaron vivas cuando el viejo mundo imperial se derrumbó."]
+  ],
+  refs: [
+    ["Cambridge University Press · Anniversary Essays on Tolstoy, Introduction", "https://www.cambridge.org/core/books/abs/anniversary-essays-on-tolstoy/introduction/FF61166FE0E2982841C56955E0EB5581"],
+    ["Cambridge University Press · Tolstoy in Context: Tolstoyans", "https://www.cambridge.org/core/books/abs/tolstoy-in-context/tolstoyans/BF7813CC32022D8B828CEF4A7AED519F"],
+    ["Harvard Davis Center · Beyond War and Peace: Tolstoy’s Theory of Nonviolence", "https://daviscenter.fas.harvard.edu/insights/beyond-war-and-peace-tolstoys-theory-nonviolence"],
+    ["United States Holocaust Memorial Museum · The Russian Revolution: An Introduction", "https://encyclopedia.ushmm.org/content/en/article/the-russian-revolution-1917"],
+    ["Konstantin Troitsky · The problem of revolution and the idea of non-violence in the discussion about Leo Tolstoy (1917–1928)", "https://iphras.ru/uplfile/ethics/biblio/tolstoy/troitskiy.tolstoy1.pdf"]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.literature = {
+  category: "LITERATURE · LEO TOLSTOY AND HISTORY",
+  title: "Leo Tolstoy: a writer's conscience in the face of the Russian Revolution",
+  dek: "Tolstoy died in 1910, seven years before the revolutions of 1917. Yet his questions about inequality, power and violence continued to echo in a Russia on the verge of profound change.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/L.N.Tolstoy_Prokudin-Gorsky.jpg",
+    alt: "Colour portrait of Leo Tolstoy seated at Yasnaya Polyana, photographed by Sergei Prokudin-Gorsky in 1908.",
+    credit: "Sergei Prokudin-Gorsky, Leo Tolstoy at Yasnaya Polyana, 1908. Wikimedia Commons, public domain.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg"
+  },
+  sections: [
+    ["", "There is something remarkable about the way Leo Tolstoy looks at his characters: he never lets them remain comfortably inside their own certainties. He follows them through aristocratic drawing rooms, battlefields, humble homes and family conflicts, but sooner or later he confronts them with a question that sounds simple and becomes deeply uncomfortable: how should a person live when the world around them is built on the inequality and suffering of others? That unease runs through novels such as War and Peace and Anna Karenina, and becomes even more direct in his philosophical and social writings."],
+    ["", "Tolstoy was born in 1828 into an aristocratic family and knew the privileges of imperial Russia from the inside. That position did not keep him away from the contradictions of his age. Over time, his outlook became increasingly critical of wealth, authority, war and the institutions that demanded obedience. His transformation was neither simple nor linear: he was a celebrated writer who questioned his own class, a religious thinker who came into conflict with the Russian Orthodox Church, and a man who distrusted violence even when it was presented as an instrument of liberation."],
+    ["", "In his later years he defended a radical form of nonviolence and argued that no moral transformation could be imposed by force. He rejected both state violence and the violence of those who sought to fight the state with weapons. His ideas brought him into contact with readers and communities seeking simpler, cooperative ways of life grounded in individual conscience. They travelled far beyond Russia and influenced, among others, Mahatma Gandhi. Yet Tolstoy did not want to become the founder of a closed doctrine, nor did he accept that others should speak in his name."],
+    ["", "The relationship between Tolstoy and the Russian Revolution requires an important historical distinction. The writer died in November 1910, before the two revolutions of 1917: the February Revolution, which brought down the monarchy, and the October Revolution, which brought the Bolsheviks to power. He did not witness or take part in those events. His thought, however, was already part of debates about social injustice, authority and the possibility of changing society. After his death, very different groups argued over his legacy, and Tolstoyan ideas were interpreted—sometimes in contradictory ways—amid the revolution and its aftermath."],
+    ["", "That contrast makes his place in history especially compelling. While part of revolutionary Russia sought to transform political structures by taking state power, Tolstoy had insisted that change must also begin in everyday conduct, personal responsibility and a refusal to cooperate with violence. He offered no political programme for Russia in 1917; he offered a moral critique that did not fit comfortably into any party's project."],
+    ["", "Reading Tolstoy today does not mean accepting every answer he gave or turning him into an untouchable figure. Some of his positions reflect the limits and tensions of his own time. Yet his literature retains an uncommon force: it asks us to look at history through the experience of people, not only through the names of rulers or the dates of battles. In that sense, his work continues to speak to the Russian Revolution from a singular distance: that of a writer who died before seeing it, but whose questions remained alive as the old imperial world collapsed."]
+  ],
+  refs: [
+    ["Cambridge University Press · Anniversary Essays on Tolstoy, Introduction", "https://www.cambridge.org/core/books/abs/anniversary-essays-on-tolstoy/introduction/FF61166FE0E2982841C56955E0EB5581"],
+    ["Cambridge University Press · Tolstoy in Context: Tolstoyans", "https://www.cambridge.org/core/books/abs/tolstoy-in-context/tolstoyans/BF7813CC32022D8B828CEF4A7AED519F"],
+    ["Harvard Davis Center · Beyond War and Peace: Tolstoy’s Theory of Nonviolence", "https://daviscenter.fas.harvard.edu/insights/beyond-war-and-peace-tolstoys-theory-nonviolence"],
+    ["United States Holocaust Memorial Museum · The Russian Revolution: An Introduction", "https://encyclopedia.ushmm.org/content/en/article/the-russian-revolution-1917"],
+    ["Konstantin Troitsky · The problem of revolution and the idea of non-violence in the discussion about Leo Tolstoy (1917–1928)", "https://iphras.ru/uplfile/ethics/biblio/tolstoy/troitskiy.tolstoy1.pdf"]
+  ]
+};
+
+window.OPEN_PLAY_ARTICLES.es.comicanime = {
+  category: "CÓMIC Y ANIME · HISTORIA DEL CÓMIC",
+  title: "Marvel: el comienzo de una leyenda hecha de tinta, imaginación y personajes imperfectos",
+  dek: "Antes de conquistar las salas de cine, Marvel fue una aventura editorial nacida en los quioscos de Nueva York. Su historia comenzó con otra compañía, otros nombres y una pequeña colección de personajes que terminaría transformando la cultura popular.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg",
+    alt: "Vista de una exposición dedicada al arte de los cómics Marvel, con páginas y materiales gráficos presentados al público.",
+    credit: "Cité internationale de la bande dessinée et de l'image, Exposition Super-héros & Cie. L'art des comics Marvel, 2024. CC BY-SA 4.0.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg"
+  },
+  sections: [
+    ["", "Mucho antes de que sus personajes llenaran las pantallas, Marvel vivía en las páginas baratas y coloridas que los lectores encontraban en los quioscos. El origen no fue una gran epopeya empresarial, sino una apuesta editorial en una industria joven, veloz y competitiva. En 1939, el editor Martin Goodman entró en el negocio de los comic books con una compañía llamada Timely Publications. Ese mismo año apareció Marvel Comics #1, una antología que reunió varias historias y presentó a dos figuras que dejarían huella: la Antorcha Humana original, un androide capaz de envolverse en llamas, y Namor, el príncipe submarino creado por Bill Everett."],
+    ["", "El éxito de aquellas primeras publicaciones ayudó a consolidar el negocio. Durante los años siguientes llegaron nuevos títulos y talentos, entre ellos Joe Simon y Jack Kirby, responsables de la creación de Capitán América, que debutó en 1941. El personaje apareció en una portada imposible de ignorar: golpeaba a Adolf Hitler cuando Estados Unidos todavía no había entrado oficialmente en la Segunda Guerra Mundial. Los cómics no estaban aislados de su época; absorbían los temores, las tensiones políticas y el deseo de heroísmo de una sociedad que veía cómo el mundo se precipitaba hacia la guerra."],
+    ["", "Después de la guerra, el gusto del público cambió y la editorial atravesó distintas etapas. Timely dio paso al nombre Atlas, mientras los géneros de terror, ciencia ficción, romance, humor y aventura ocuparon buena parte de sus publicaciones. La compañía no siguió una línea recta hacia el éxito. Como tantas editoriales, tuvo que adaptarse a las ventas, a las modas y a las transformaciones del mercado. Esa etapa suele quedar en segundo plano cuando se cuenta la historia de Marvel, pero ayuda a entender que el universo que conocemos hoy fue el resultado de décadas de ensayo, reinvención y trabajo colectivo."],
+    ["", "El gran giro llegó a comienzos de los años sesenta. Con Stan Lee en la edición y la escritura, y con artistas como Jack Kirby y Steve Ditko, apareció una generación de héroes con problemas que no se resolvían únicamente con superpoderes. Los Cuatro Fantásticos, Hulk, Thor, Iron Man, Spider-Man y los X-Men convivían con dudas, conflictos familiares, dificultades económicas, prejuicios y responsabilidades que a menudo pesaban tanto como sus enemigos. La diferencia estaba en el tono: los héroes podían discutir, equivocarse, sentirse solos y no tener todas las respuestas. El mundo fantástico empezaba a parecerse, de una manera inesperada, al mundo de sus lectores."],
+    ["", "Ese cambio también transformó la forma de contar. Los personajes compartían escenarios, se cruzaban entre distintas series y construían una continuidad que invitaba a seguir leyendo. Los dibujantes no eran simples ejecutores de guiones: el ritmo de la página, la energía de las viñetas y la composición visual eran parte esencial de la narración. Kirby aportó una escala casi cósmica; Ditko desarrolló una sensibilidad gráfica singular; Lee convirtió el diálogo con los lectores en parte de la identidad editorial. La llamada Edad Marvel fue una creación colectiva, aunque su historia también exige reconocer las tensiones sobre autoría, crédito y condiciones de trabajo que acompañaron a la industria."],
+    ["", "Con el paso del tiempo, Marvel se expandió a la televisión, la animación, los videojuegos y el cine. La llegada del universo cinematográfico en el siglo XXI llevó sus historias a una audiencia global, pero el fenómeno no nació en Hollywood. Se había construido durante décadas entre escritores, dibujantes, entintadores, coloristas, rotulistas, editores y lectores. La pantalla amplificó un mundo que ya existía en el papel."],
+    ["", "Mirar los comienzos de Marvel permite entender algo más que el nacimiento de una marca. Sus primeras décadas muestran cómo el cómic puede absorber la historia de su tiempo y, al mismo tiempo, inventar nuevas formas de imaginarla. Detrás de cada máscara hay decisiones editoriales, estilos gráficos, discusiones creativas y una comunidad de artistas que convirtió una publicación de quiosco en uno de los lenguajes populares más influyentes del último siglo."]
+  ],
+  refs: [
+    ["The Strand Magazine · The History of Marvel Comics", "https://strandmag.com/the-history-of-marvel-comics/"],
+    ["Science Fiction Encyclopedia · Marvel Comics", "https://sf-encyclopedia.com/entry/marvel_comics"],
+    ["Marvel · Official website and publishing history", "https://www.marvel.com/comics"],
+    ["SUNY Open Access Repository · Scholarly research on the history of comic books and Timely Publications", "https://soar.suny.edu/bitstreams/545070b5-e3c3-48f9-9f62-86b152bae25f/download"],
+    ["Wikimedia Commons · Marvel Comics exhibition photograph and license", "https://commons.wikimedia.org/wiki/File:Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg"]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.comicanime = {
+  category: "COMICS & ANIME · COMIC BOOK HISTORY",
+  title: "Marvel: the beginning of a legend made of ink, imagination and imperfect heroes",
+  dek: "Long before its characters conquered movie theatres, Marvel was a publishing adventure born on New York newsstands. Its story began under another company name, with a different cast of creators and a small group of characters that would eventually reshape popular culture.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg",
+    alt: "View of an exhibition devoted to Marvel comic-book art, with pages and graphic materials on display.",
+    credit: "Cité internationale de la bande dessinée et de l'image, Exposition Super-héros & Cie. L'art des comics Marvel, 2024. CC BY-SA 4.0.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg"
+  },
+  sections: [
+    ["", "Long before its characters filled cinema screens, Marvel lived in the inexpensive, colourful pages readers found on newsstands. Its beginning was not a grand corporate epic but a publishing gamble in a young, fast-moving and fiercely competitive industry. In 1939, publisher Martin Goodman entered the comic-book business with a company called Timely Publications. That same year Marvel Comics #1 appeared, an anthology bringing together several stories and introducing two figures who would leave a lasting mark: the original Human Torch, an android able to surround himself with flames, and Namor, the Sub-Mariner, created by Bill Everett."],
+    ["", "The success of those early publications helped establish the business. New titles and creative talents followed, including Joe Simon and Jack Kirby, who created Captain America, first published in 1941. The character appeared on an unforgettable cover, punching Adolf Hitler at a time when the United States had not yet officially entered the Second World War. Comics were never isolated from their moment; they absorbed the fears, political tensions and desire for heroism of a society watching the world move towards war."],
+    ["", "After the war, public taste changed and the publisher moved through several phases. Timely gave way to the Atlas name, while horror, science fiction, romance, humour and adventure filled many of its pages. The company did not follow a straight road to success. Like other publishers, it had to adapt to sales, trends and a changing market. This period is often overlooked in popular accounts of Marvel, yet it helps explain that the universe we know today grew out of decades of experimentation, reinvention and collective work."],
+    ["", "The major turning point came in the early 1960s. With Stan Lee in editing and writing, and artists such as Jack Kirby and Steve Ditko, a new generation of heroes appeared with problems that superpowers alone could not solve. The Fantastic Four, Hulk, Thor, Iron Man, Spider-Man and the X-Men lived with doubts, family conflicts, financial difficulties, prejudice and responsibilities that could weigh as heavily as their enemies. The tone was different: heroes could argue, make mistakes, feel lonely and lack all the answers. The fantastic world began to resemble, in an unexpected way, the world of its readers."],
+    ["", "This shift also changed storytelling. Characters shared settings, crossed into one another's series and built a continuity that invited readers to keep following them. Artists were not simply carrying out scripts: page rhythm, the energy of panels and visual composition were essential parts of the narrative. Kirby brought an almost cosmic scale; Ditko developed a singular graphic sensibility; Lee made the conversation with readers part of the publisher's identity. The so-called Marvel Age was a collective creation, although its history also requires us to acknowledge the disputes over authorship, credit and working conditions that shaped the industry."],
+    ["", "Over time, Marvel expanded into television, animation, video games and cinema. The arrival of the Marvel Cinematic Universe in the twenty-first century brought its stories to a global audience, but the phenomenon did not begin in Hollywood. It had been built over decades by writers, pencillers, inkers, colourists, letterers, editors and readers. The screen amplified a world that had already existed on paper."],
+    ["", "Looking back at Marvel's beginnings reveals more than the birth of a brand. Its early decades show how comics can absorb the history of their time while inventing new ways to imagine it. Behind every mask are editorial decisions, graphic styles, creative arguments and a community of artists who turned a newsstand publication into one of the most influential forms of popular storytelling of the last century."]
+  ],
+  refs: [
+    ["The Strand Magazine · The History of Marvel Comics", "https://strandmag.com/the-history-of-marvel-comics/"],
+    ["Science Fiction Encyclopedia · Marvel Comics", "https://sf-encyclopedia.com/entry/marvel_comics"],
+    ["Marvel · Official website and publishing history", "https://www.marvel.com/comics"],
+    ["SUNY Open Access Repository · Scholarly research on the history of comic books and Timely Publications", "https://soar.suny.edu/bitstreams/545070b5-e3c3-48f9-9f62-86b152bae25f/download"],
+    ["Wikimedia Commons · Marvel Comics exhibition photograph and license", "https://commons.wikimedia.org/wiki/File:Exposition_Super-h%C3%A9ros_%26_Cie._L%27art_des_comics_Marvel_2.jpg"]
+  ]
+};
