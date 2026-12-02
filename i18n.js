@@ -414,6 +414,10 @@
   "Imagen: daguerrotipo anónimo, hacia 1850. Musée d’Orsay.": "Image: anonymous daguerreotype, c. 1850. Musée d’Orsay.",
   "Consultar la ficha y sus condiciones de uso.": "View the object record and its terms of use."
 });
+  Object.assign(dictionary, {
+    "Accesibilidad audiovisual:": "Audiovisual accessibility:",
+    "OPEN PLAY enlaza a plataformas externas. La disponibilidad de subtítulos, transcripciones y audiodescripción depende de cada título, servicio y región. Al abrir un video, busca las opciones “CC”, “Subtitles” o “Transcript” cuando estén disponibles. OPEN PLAY no modifica ni añade subtítulos a contenidos de terceros.": "OPEN PLAY links to external platforms. Captions, transcripts and audio description depend on each title, service and region. When you open a video, look for “CC”, “Subtitles” or “Transcript” options when available. OPEN PLAY does not modify or add captions to third-party content."
+  });
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
