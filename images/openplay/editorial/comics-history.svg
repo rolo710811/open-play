@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Historia del cómic</title><desc id="desc">Ilustración original de lenguaje gráfico de cómic; no incluye personajes ni marcas registradas.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#292a43"/><stop offset="1" stop-color="#a4473f"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="1010" cy="140" r="210" fill="#f2cf72" opacity=".18"/><circle cx="120" cy="720" r="270" fill="#000" opacity=".14"/>
+<g transform="translate(250 140)"><path d="M40 40H330V300H40Z" fill="#f4e6c8" stroke="#111" stroke-width="14"/><path d="M360 40H650V300H360Z" fill="#e9bd64" stroke="#111" stroke-width="14"/><path d="M40 330H650V540H40Z" fill="#8db4a4" stroke="#111" stroke-width="14"/><path d="M100 210l65-115 65 115Z" fill="#c75c4e"/><circle cx="500" cy="165" r="72" fill="#c75c4e"/><path d="M140 430q100-130 200 0t200 0" fill="none" stroke="#29334a" stroke-width="22"/><path d="M720 120l50-60 50 60-50 60Z" fill="#f2cf72"/></g>
+<path d="M0 630Q280 560 520 660T1200 620V800H0Z" fill="#070707" opacity=".2"/>
+<text x="64" y="92" fill="#fff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">OPEN PLAY · ORIGINAL ARTWORK</text>
+<text x="64" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="2">HISTORIA DEL CÓMIC</text>
+</svg>
