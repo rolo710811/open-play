@@ -1,5 +1,18 @@
 (() => {
   const dictionary = {
+    "Editorial del creador": "Creator’s editorial",
+    "Apoya a OPEN PLAY ↗": "Support OPEN PLAY ↗",
+    "Apoya a OPEN PLAY": "Support OPEN PLAY",
+    "UNA NOTA DEL CREADOR": "A NOTE FROM THE CREATOR",
+    "Una ventana abierta al conocimiento": "An open window to knowledge",
+    "Por qué nació OPEN PLAY y qué quisiera compartir con quienes llegan hasta aquí.": "Why OPEN PLAY was created and what I hope to share with everyone who visits.",
+    "Rolando Camelo": "Rolando Camelo",
+    "Creador de OPEN PLAY": "Creator of OPEN PLAY",
+    "Creé OPEN PLAY con una idea sencilla: la cultura debe ser una puerta abierta. Un lugar desde el que podamos acercarnos al arte, la fotografía, la música, el diseño, la historia, la ciencia y tantas otras expresiones que nos ayudan a comprender mejor el mundo.": "I created OPEN PLAY around a simple idea: culture should be an open door. A place where we can approach art, photography, music, design, history, science and many other expressions that help us better understand the world.",
+    "Mi recorrido por el diseño gráfico, la comunicación, el periodismo y la fotografía me ha enseñado que las imágenes, las palabras y las ideas no existen aisladas: dialogan con su tiempo, conservan memoria y pueden despertar nuevas preguntas. Quise reunir esa curiosidad en un espacio que invite a explorar, aprender y descubrir.": "My path through graphic design, communication, journalism and photography has taught me that images, words and ideas do not exist in isolation: they engage with their time, preserve memory and can raise new questions. I wanted to bring that curiosity together in a space that invites people to explore, learn and discover.",
+    "OPEN PLAY no pretende ser dueño de la cultura ni reemplazar a sus creadores, instituciones o archivos. Es una plataforma independiente que selecciona y organiza caminos para llegar a fuentes, obras y conocimientos. Por eso damos importancia al contexto, las referencias, los créditos y el respeto por los derechos de autor.": "OPEN PLAY does not claim ownership of culture or seek to replace its creators, institutions or archives. It is an independent platform that selects and organizes pathways to sources, works and knowledge. That is why context, references, credits and respect for copyright matter here.",
+    "Me gustaría que cada visita deje algo: una idea, una imagen, una pregunta, un artista por conocer o un tema que despierte el deseo de investigar más. No hace falta saberlo todo para comenzar; basta con mantener la curiosidad abierta.": "I hope every visit leaves something behind: an idea, an image, a question, an artist to discover or a subject that sparks the desire to learn more. You do not need to know everything to begin; you only need to keep your curiosity open.",
+    "Gracias por explorar OPEN PLAY y por formar parte de este proyecto.": "Thank you for exploring OPEN PLAY and being part of this project.",
     "Historia":"History",
     "Historia universal y civilizaciones":"World history & civilizations",
     "Historia contada · Diana Uribe":"History told · Diana Uribe",
