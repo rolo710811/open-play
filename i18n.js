@@ -1,5 +1,9 @@
 (() => {
   const dictionary = {
+    "DISEÑO MULTIMEDIA, DIGITAL Y DE EXPERIENCIA":"MULTIMEDIA, DIGITAL & EXPERIENCE DESIGN",
+    "Sistema de diseño para crear experiencias digitales, interfaces, productos y servicios coherentes y accesibles.":"A design system for creating consistent and accessible digital experiences, interfaces, products and services.",
+    "Principios y recursos para diseñar experiencias de usuario en aplicaciones y entornos digitales.":"Principles and resources for designing user experiences in apps and digital environments.",
+    "Herramientas y documentación para modelado 3D, animación, composición, efectos visuales y creación multimedia.":"Tools and documentation for 3D modelling, animation, compositing, visual effects and multimedia creation.",
     "Archivo de proyectos de diseño, identidad, tipografía, editorial, ilustración y comunicación visual.":"An archive of design, identity, typography, editorial, illustration and visual communication projects.",
     "Archivo colaborativo que conserva historias, piezas y procesos del diseño gráfico desde perspectivas diversas.":"A collaborative archive preserving graphic design histories, artefacts and processes from diverse perspectives.",
     "Colecciones de tipografía, lettering, libros y cultura visual para estudiar la historia de las formas gráficas.":"Collections of typography, lettering, books and visual culture for studying the history of graphic form.",
