@@ -450,3 +450,242 @@ window.OPEN_PLAY_ARTICLES.en.cinema = {
     ]
   ]
 };
+
+
+/* OPEN PLAY · Nuevas lecturas destacadas: historia y literatura. */
+window.OPEN_PLAY_ARTICLES.es.history = {
+  "category": "HISTORIA · MEMORIA Y SOCIEDAD",
+  "title": "La historia: aprender a leer las huellas del pasado",
+  "dek": "La historia no es una lista de fechas ni un relato cerrado. Es una forma de investigar cómo vivieron las personas, qué decisiones transformaron las sociedades y por qué el presente tiene las características que conocemos. Para comprenderla necesitamos preguntas, fuentes y distintas perspectivas.",
+  "image": {
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/87800/87880v.jpg",
+    "alt": "Fotografía histórica de 1861: una milicia de Washington se forma frente al Capitolio de Estados Unidos, cuyo edificio aparece parcialmente ocupado como cuartel.",
+    "credit": "The Capitol a barrack, National Guard D.C. Militia, Captain Tate, mayo de 1861. Library of Congress.",
+    "sourceUrl": "https://www.loc.gov/pictures/item/2009631455/"
+  },
+  "sections": [
+    [
+      "El pasado no llega completo hasta nosotros",
+      "Ninguna generación conserva todo lo que ocurrió. Una parte del pasado permanece en documentos, fotografías, edificios, objetos, mapas, cartas, periódicos, testimonios y tradiciones orales. Otra parte desaparece o queda fuera de los archivos. Por eso la historia comienza con una pregunta y con la búsqueda de huellas que permitan investigarla."
+    ],
+    [
+      "Las fuentes necesitan contexto",
+      "Una fuente primaria se produce en el periodo o en las circunstancias que se estudian: una carta, un registro, una fotografía, un discurso o un objeto. Una fuente secundaria analiza e interpreta esas evidencias posteriormente. Ninguna fuente habla por sí sola. Es necesario conocer quién la produjo, con qué propósito, para quién y bajo qué condiciones."
+    ],
+    [
+      "Una imagen también es un documento histórico",
+      "Las fotografías pueden mostrar personas, espacios, objetos y acontecimientos, pero también requieren una lectura crítica. El encuadre, el momento elegido, la identificación de quienes aparecen y la circulación de la imagen influyen en su significado. Los archivos fotográficos permiten comparar escenas y estudiar cambios sociales, siempre que se consulten las descripciones y los datos de procedencia."
+    ],
+    [
+      "La historia tiene muchas voces",
+      "Durante mucho tiempo, los relatos oficiales dieron prioridad a gobiernos, líderes militares y grupos con poder para producir documentos. La investigación histórica también busca recuperar experiencias de mujeres, trabajadores, comunidades indígenas, personas esclavizadas, migrantes y grupos que dejaron menos registros escritos. Escuchar esas voces no elimina el análisis: amplía las preguntas y permite comprender mejor las relaciones sociales."
+    ],
+    [
+      "Archivos, memoria y responsabilidad",
+      "Conservar documentos no significa que todos estén disponibles ni que puedan reutilizarse sin condiciones. Los archivos describen, organizan y protegen materiales que pueden ser frágiles o sensibles. La UNESCO reconoce el patrimonio documental —manuscritos, archivos, películas, grabaciones y otros registros— como parte de la memoria compartida de la humanidad."
+    ],
+    [
+      "Las interpretaciones cambian con nuevas evidencias",
+      "La historia es una disciplina de investigación. Nuevos documentos, métodos, hallazgos arqueológicos y preguntas sociales pueden modificar interpretaciones anteriores. Revisar una explicación no significa que todo sea relativo: significa comparar evidencias, evaluar su calidad y argumentar con transparencia."
+    ],
+    [
+      "Comprender el pasado ayuda a pensar el presente",
+      "Estudiar historia permite reconocer continuidades y rupturas, comprender el origen de instituciones y conflictos, y observar cómo las decisiones humanas producen consecuencias. No ofrece recetas automáticas para el futuro, pero sí herramientas para cuestionar simplificaciones, reconocer distintas experiencias y participar con mayor criterio en la vida pública."
+    ]
+  ],
+  "refs": [
+    [
+      "Library of Congress · Civil War Photographs, 1861–1865",
+      "https://www.loc.gov/pictures/item/94837685/"
+    ],
+    [
+      "Library of Congress · Civil War Glass Negatives and Related Prints",
+      "https://www.loc.gov/static/collections/civil-war-glass-negatives/about-this-collection/overview.html"
+    ],
+    [
+      "UNESCO · Documentary Heritage",
+      "https://www.unesco.org/en/communication-information/priorities/documentary-heritage-mow"
+    ],
+    [
+      "UNESCO · Living Memory: Archives as Living Heritage",
+      "https://www.unesco.org/en/archives/livingmemory"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.history = {
+  "category": "HISTORY · MEMORY AND SOCIETY",
+  "title": "History: learning to read the traces of the past",
+  "dek": "History is not a list of dates or a closed narrative. It is a way of investigating how people lived, which decisions transformed societies and why the present has the features we recognize. Understanding it requires questions, sources and multiple perspectives.",
+  "image": {
+    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/87800/87880v.jpg",
+    "alt": "Historical photograph from 1861: a Washington militia forms ranks in front of the United States Capitol, whose building is partly occupied as a barracks.",
+    "credit": "The Capitol a barrack, National Guard D.C. Militia, Captain Tate, May 1861. Library of Congress.",
+    "sourceUrl": "https://www.loc.gov/pictures/item/2009631455/"
+  },
+  "sections": [
+    [
+      "The past does not reach us in its entirety",
+      "No generation preserves everything that happened. Part of the past remains in documents, photographs, buildings, objects, maps, letters, newspapers, testimony and oral traditions. Other parts disappear or remain outside archives. History therefore begins with a question and a search for traces that can be investigated."
+    ],
+    [
+      "Sources need context",
+      "A primary source was created during the period or circumstances being studied: a letter, record, photograph, speech or object. A secondary source analyzes and interprets such evidence later. No source speaks for itself. We need to ask who produced it, for what purpose, for whom and under which conditions."
+    ],
+    [
+      "An image is also a historical document",
+      "Photographs can show people, places, objects and events, but they also require critical reading. Framing, the chosen moment, the identification of people and the circulation of an image shape its meaning. Photographic archives allow researchers to compare scenes and study social change, provided they consult descriptions and provenance information."
+    ],
+    [
+      "History has many voices",
+      "For a long time, official narratives prioritized governments, military leaders and groups with the power to produce documents. Historical research also seeks to recover the experiences of women, workers, Indigenous communities, enslaved people, migrants and groups that left fewer written records. Listening to those voices does not replace analysis; it broadens the questions and deepens our understanding of social relationships."
+    ],
+    [
+      "Archives, memory and responsibility",
+      "Preserving documents does not mean that every item is available or can be reused without conditions. Archives describe, organize and protect materials that may be fragile or sensitive. UNESCO recognizes documentary heritage—manuscripts, archives, films, recordings and other records—as part of humanity’s shared memory."
+    ],
+    [
+      "Interpretations change with new evidence",
+      "History is a research discipline. New documents, methods, archaeological findings and social questions can change earlier interpretations. Revising an explanation does not mean that everything is relative; it means comparing evidence, evaluating its quality and arguing transparently."
+    ],
+    [
+      "Understanding the past helps us think about the present",
+      "Studying history helps us recognize continuities and ruptures, understand the origins of institutions and conflicts, and see how human decisions produce consequences. It does not offer automatic recipes for the future, but it provides tools to question simplifications, recognize different experiences and participate more thoughtfully in public life."
+    ]
+  ],
+  "refs": [
+    [
+      "Library of Congress · Civil War Photographs, 1861–1865",
+      "https://www.loc.gov/pictures/item/94837685/"
+    ],
+    [
+      "Library of Congress · Civil War Glass Negatives and Related Prints",
+      "https://www.loc.gov/static/collections/civil-war-glass-negatives/about-this-collection/overview.html"
+    ],
+    [
+      "UNESCO · Documentary Heritage",
+      "https://www.unesco.org/en/communication-information/priorities/documentary-heritage-mow"
+    ],
+    [
+      "UNESCO · Living Memory: Archives as Living Heritage",
+      "https://www.unesco.org/en/archives/livingmemory"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.es.literature = {
+  "category": "LITERATURA · LIBROS Y CULTURA",
+  "title": "La literatura: historias que amplían nuestra experiencia",
+  "dek": "Leer es entrar en contacto con otras vidas, épocas y maneras de pensar. La literatura conserva lenguas, imaginarios y conflictos, pero también transforma la forma en que entendemos nuestra propia experiencia. Sus historias viajan en la voz, el manuscrito, el libro impreso y los formatos digitales.",
+  "image": {
+    "url": "https://tile.loc.gov/image-services/iiif/service%3Agdc%3Agdcwdl%3Awd%3Al_%3A04%3A10%3A2_%3A00%3A1%3Awdl_04102_001%3Absb00004647_00005/full/pct%3A100/0/default.jpg",
+    "alt": "Página iluminada de la Biblia de Gutenberg del siglo XV, con dos columnas de texto gótico y una gran letra inicial azul decorada en rojo.",
+    "credit": "Gutenberg Bible, hoja en pergamino del siglo XV. Library of Congress.",
+    "sourceUrl": "https://www.loc.gov/item/2021666734/"
+  },
+  "sections": [
+    [
+      "Antes del libro: la palabra compartida",
+      "La literatura no comenzó con la imprenta. Durante siglos, relatos, poemas, cantos y genealogías circularon mediante la memoria y la narración oral. En distintas culturas, estas formas transmitieron conocimientos, valores, preguntas y explicaciones sobre el mundo. La escritura permitió fijar algunas de esas voces, aunque nunca reemplazó por completo la tradición oral."
+    ],
+    [
+      "Manuscritos, copistas y bibliotecas",
+      "Antes de la impresión mecánica, los textos se copiaban a mano en soportes como papiro, pergamino y papel. Copistas, traductores, ilustradores y comunidades religiosas o académicas participaron en la conservación y circulación de obras. Los manuscritos muestran que un libro es también un objeto material: su letra, sus márgenes, sus ilustraciones y sus marcas de uso cuentan parte de su historia."
+    ],
+    [
+      "La imprenta transformó la circulación de las ideas",
+      "La impresión con tipos móviles en Europa durante el siglo XV aceleró la producción de libros y amplió las posibilidades de difusión. La Biblia de Gutenberg es uno de los testimonios más conocidos de ese cambio. Sin embargo, la expansión de la lectura dependió también de la alfabetización, los idiomas, el costo de los libros, las redes comerciales y las instituciones educativas."
+    ],
+    [
+      "La literatura dialoga con la sociedad",
+      "Las obras literarias pueden explorar el amor, la memoria, la injusticia, la identidad, el poder, el exilio y la vida cotidiana. Algunas cuestionan las normas de su tiempo; otras preservan formas de hablar y experiencias que podrían quedar fuera de los registros oficiales. Leer desde distintas regiones y épocas permite reconocer tanto diferencias culturales como preocupaciones compartidas."
+    ],
+    [
+      "Los géneros y las formas siguen cambiando",
+      "Poesía, cuento, novela, teatro, ensayo, crónica, literatura infantil y escritura experimental ofrecen modos diferentes de organizar una experiencia. Las fronteras entre géneros no son rígidas: una obra puede mezclar investigación, autobiografía, ficción, imagen y reflexión. Cada forma propone un ritmo y una relación particular con el lector."
+    ],
+    [
+      "Del papel a las bibliotecas digitales",
+      "Hoy es posible consultar manuscritos digitalizados, libros de dominio público, revistas, audiolibros y publicaciones electrónicas. Las bibliotecas digitales facilitan el acceso, pero la disponibilidad de una obra no significa que todas sus ediciones o traducciones estén libres de derechos. Conviene revisar la ficha bibliográfica, la fecha, la edición y las condiciones de uso."
+    ],
+    [
+      "Leer es construir una conversación",
+      "Una lectura profunda no consiste solamente en recordar el argumento. También implica observar la voz narrativa, el lenguaje, la estructura, el contexto y las preguntas que la obra deja abiertas. Compartir interpretaciones, contrastar traducciones y regresar a un texto con el tiempo permite descubrir nuevos sentidos."
+    ]
+  ],
+  "refs": [
+    [
+      "Library of Congress · The Gutenberg Bible: A Resource Guide",
+      "https://guides.loc.gov/gutenberg"
+    ],
+    [
+      "British Library · Explore the Collection",
+      "https://www.bl.uk/collection/explore-the-collection"
+    ],
+    [
+      "Library of Congress · The History of the Book",
+      "https://www.loc.gov/exhibits/treasures/trm033.html"
+    ],
+    [
+      "Project Gutenberg · About",
+      "https://www.gutenberg.org/about/"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.literature = {
+  "category": "LITERATURE · BOOKS AND CULTURE",
+  "title": "Literature: stories that expand our experience",
+  "dek": "Reading brings us into contact with other lives, periods and ways of thinking. Literature preserves languages, imagination and conflict, while also transforming how we understand our own experience. Stories travel through voice, manuscript, printed book and digital formats.",
+  "image": {
+    "url": "https://tile.loc.gov/image-services/iiif/service%3Agdc%3Agdcwdl%3Awd%3Al_%3A04%3A10%3A2_%3A00%3A1%3Awdl_04102_001%3Absb00004647_00005/full/pct%3A100/0/default.jpg",
+    "alt": "An illuminated page from the fifteenth-century Gutenberg Bible, with two columns of Gothic text and a large blue initial decorated in red.",
+    "credit": "Gutenberg Bible, fifteenth-century vellum leaf. Library of Congress.",
+    "sourceUrl": "https://www.loc.gov/item/2021666734/"
+  },
+  "sections": [
+    [
+      "Before the book: the shared word",
+      "Literature did not begin with the printing press. For centuries, stories, poems, songs and genealogies circulated through memory and oral storytelling. In many cultures, these forms transmitted knowledge, values, questions and explanations of the world. Writing made it possible to preserve some of those voices, although it never fully replaced oral tradition."
+    ],
+    [
+      "Manuscripts, scribes and libraries",
+      "Before mechanical printing, texts were copied by hand onto materials such as papyrus, parchment and paper. Scribes, translators, illustrators and religious or scholarly communities helped preserve and circulate works. Manuscripts show that a book is also a material object: its script, margins, illustrations and marks of use tell part of its history."
+    ],
+    [
+      "Printing transformed the circulation of ideas",
+      "Movable-type printing in fifteenth-century Europe accelerated book production and expanded the possibilities for sharing ideas. The Gutenberg Bible is one of the best-known witnesses to this change. Yet the spread of reading also depended on literacy, language, the cost of books, trade networks and educational institutions."
+    ],
+    [
+      "Literature is in conversation with society",
+      "Literary works can explore love, memory, injustice, identity, power, exile and everyday life. Some challenge the norms of their time; others preserve ways of speaking and experiences that might be absent from official records. Reading across regions and periods helps us recognize both cultural differences and shared concerns."
+    ],
+    [
+      "Genres and forms keep changing",
+      "Poetry, short stories, novels, theatre, essays, chronicles, children’s literature and experimental writing offer different ways of organizing experience. Boundaries between genres are not rigid: a work may combine research, autobiography, fiction, image and reflection. Each form proposes a particular rhythm and relationship with the reader."
+    ],
+    [
+      "From paper to digital libraries",
+      "Today we can consult digitized manuscripts, public-domain books, journals, audiobooks and electronic publications. Digital libraries broaden access, but the availability of a work does not mean that every edition or translation is free of rights. It is useful to check the bibliographic record, date, edition and terms of use."
+    ],
+    [
+      "Reading builds a conversation",
+      "Deep reading is more than remembering a plot. It also involves noticing narrative voice, language, structure, context and the questions a work leaves open. Sharing interpretations, comparing translations and returning to a text over time can reveal new meanings."
+    ]
+  ],
+  "refs": [
+    [
+      "Library of Congress · The Gutenberg Bible: A Resource Guide",
+      "https://guides.loc.gov/gutenberg"
+    ],
+    [
+      "British Library · Explore the Collection",
+      "https://www.bl.uk/collection/explore-the-collection"
+    ],
+    [
+      "Library of Congress · The History of the Book",
+      "https://www.loc.gov/exhibits/treasures/trm033.html"
+    ],
+    [
+      "Project Gutenberg · About",
+      "https://www.gutenberg.org/about/"
+    ]
+  ]
+};
