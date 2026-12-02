@@ -560,6 +560,19 @@
       ],
       "cost": "Acceso gratuito a los videos públicos de YouTube; pueden aparecer anuncios y las condiciones dependen de la plataforma.",
       "accessibility": "Consultar subtítulos automáticos o disponibles en cada video; la calidad y exactitud pueden variar."
+    },
+    {
+      "id": "historia-fall-of-civilizations",
+      "category": "Historia",
+      "title": "Fall of Civilizations · Paul Cooper",
+      "description": "Podcast narrativo en inglés, presentado por el escritor e historiador Paul Cooper. Cada episodio reconstruye la historia de una civilización, desde su desarrollo y vida cotidiana hasta las transformaciones que marcaron su destino.",
+      "provider": "Paul Cooper · Fall of Civilizations",
+      "url": "https://fallofcivilizationspodcast.com/",
+      "language": [
+        "en"
+      ],
+      "cost": "Episodios públicos disponibles gratuitamente en las plataformas enlazadas; opciones de apoyo voluntario.",
+      "accessibility": "Algunos episodios incluyen subtítulos en YouTube; revisa las opciones de cada publicación. La disponibilidad de transcripciones varía."
     }
   ]
 }
