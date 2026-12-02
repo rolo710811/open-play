@@ -1,4 +1,4 @@
-const CACHE_NAME = "open-play-shell-v30";
+const CACHE_NAME = "open-play-shell-v31";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -15,7 +15,8 @@ const APP_SHELL = [
   "./editorial-content.js",
   "./editorial.css",
   "./manifest.json",
-  "./icons/open-play.svg"
+  "./icons/open-play.svg",
+  "./images/rolando-camelo.jpg"
 ];
 
 self.addEventListener("install", event => {
