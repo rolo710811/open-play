@@ -337,7 +337,7 @@ window.OPEN_PLAY_ARTICLES.es.cinema = {
     ],
     [
       "Cámaras, película y proyección",
-      "El desarrollo del cine necesitó resolver varios problemas a la vez: capturar imágenes en secuencia, disponer de un soporte flexible y conseguir que el público pudiera verlas. Los experimentos de William Kennedy Laurie Dickson y Thomas Edison condujeron al kinetógrafo y al kinetoscopio. En Francia, los hermanos Lumière desarrollaron un cinematógrafo portátil que permitía filmar, imprimir y proyectar imágenes ante un grupo de espectadores. A finales del siglo XIX, el cine empezó a convertirse en un acontecimiento público."
+      "El desarrollo del cine necesitó resolver varios problemas a la vez: capturar imágenes en secuencia, disponer de un soporte flexible y conseguir que el público pudiera verlas. Los experimentos de William Kennedy Laurie Dickson y Thomas Edison condujeron al kinetógrafo y al kinetoscopio. En 1894, los salones de kinetoscopios de Nueva York ofrecían películas a espectadores individuales: cada persona miraba por una abertura, en lugar de compartir una proyección. En Francia, los hermanos Lumière desarrollaron un cinematógrafo portátil que permitía filmar, imprimir y proyectar imágenes ante un grupo. La exhibición pública de pago que organizaron en París el 28 de diciembre de 1895 se convirtió en una fecha emblemática, aunque el cine nació de una cadena de experimentos y aportaciones internacionales, no de un único instante."
     ],
     [
       "De registrar la realidad a inventar mundos",
@@ -396,7 +396,7 @@ window.OPEN_PLAY_ARTICLES.en.cinema = {
     ],
     [
       "Cameras, film stock and projection",
-      "Cinema required several problems to be solved at once: capturing images in sequence, finding a flexible support and allowing audiences to view the result. The experiments of William Kennedy Laurie Dickson and Thomas Edison led to the kinetograph and kinetoscope. In France, the Lumière brothers developed a portable cinematograph that could record, print and project moving images for groups of spectators. By the end of the nineteenth century, cinema was becoming a public event."
+      "Cinema required several problems to be solved at once: capturing images in sequence, finding a flexible support and allowing audiences to view the result. The experiments of William Kennedy Laurie Dickson and Thomas Edison led to the kinetograph and kinetoscope. In 1894, kinetoscope parlours in New York offered films to individual viewers, who watched through a peephole rather than sharing a projection. In France, the Lumière brothers developed a portable cinematograph that could record, print and project moving images for groups. Their paid public screening in Paris on 28 December 1895 became an emblematic date, although cinema emerged from a chain of experiments and international contributions rather than a single moment."
     ],
     [
       "From recording reality to inventing worlds",
