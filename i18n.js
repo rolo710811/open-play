@@ -1254,6 +1254,23 @@
   "Inglés": "English",
   "varios": "Various languages"
 });
+  Object.assign(dictionary, {
+  "Fall of Civilizations · Paul Cooper": "Fall of Civilizations · Paul Cooper",
+  "Podcast narrativo en inglés, presentado por el escritor e historiador Paul Cooper. Cada episodio reconstruye la historia de una civilización, desde su desarrollo y vida cotidiana hasta las transformaciones que marcaron su destino.": "A narrative history podcast in English, presented by writer and historian Paul Cooper. Each episode traces a civilization’s history, from its development and everyday life to the changes that shaped its fate.",
+  "Paul Cooper · Fall of Civilizations": "Paul Cooper · Fall of Civilizations",
+  "Episodios públicos disponibles gratuitamente en las plataformas enlazadas; opciones de apoyo voluntario.": "Public episodes are available free on the linked platforms; voluntary support options are available.",
+  "Algunos episodios incluyen subtítulos en YouTube; revisa las opciones de cada publicación. La disponibilidad de transcripciones varía.": "Some episodes include YouTube captions; check each publication for available options. Transcripts vary.",
+  "HISTORY TOLD IN ENGLISH": "HISTORY TOLD IN ENGLISH",
+  "Historia contada en inglés": "History told in English",
+  "Narradores y divulgadores que acercan la historia mundial a través de relatos documentados y accesibles.": "Storytellers and educators who bring world history closer through accessible, well-researched narratives.",
+  "Podcast narrativo en inglés sobre el ascenso, la vida y la caída de distintas civilizaciones. Una propuesta de escucha inmersiva para quienes disfrutan la historia contada como un gran relato.": "An English-language narrative podcast about the rise, life and fall of civilizations. An immersive listening experience for anyone who enjoys history told as a compelling story.",
+  "Listen to the latest episode": "Listen to the latest episode",
+  "Una puerta de entrada a la historia del Imperio Majapahit, en el sudeste asiático medieval. Audio en inglés.": "An introduction to the history of the Majapahit Empire in medieval Southeast Asia. Audio in English.",
+  "La selección enlaza al sitio y a los canales oficiales del creador. Los episodios públicos pueden escucharse en las plataformas indicadas; las opciones de subtítulos y transcripción dependen de cada publicación.": "This selection links to the creator’s official website and channels. Public episodes can be heard on the listed platforms; captions and transcripts depend on each publication.",
+  "Lee la historia completa": "Read the full story",
+  "Lectura en preparación": "Coming soon"
+});
+  Object.assign(dictionary, {"HISTORIA CONTADA EN INGLÉS":"HISTORY TOLD IN ENGLISH","Escuchar un episodio destacado":"Listen to a featured episode"});
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();

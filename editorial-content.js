@@ -1,4 +1,4 @@
-/* OPEN PLAY · Artículo editorial original disponible actualmente: blues. */
+/* OPEN PLAY · Lecturas editoriales originales bilingües; cada pieza incluye referencias y créditos. */
 window.OPEN_PLAY_ARTICLES = {
   "es": {
     "blues": {
@@ -211,112 +211,8 @@ window.OPEN_PLAY_ARTICLES.en.photography = {
 
 
 /* OPEN PLAY · Nueva lectura destacada: arte. */
-window.OPEN_PLAY_ARTICLES.es.art = {
-  "category": "ARTE · HISTORIA Y CULTURA VISUAL",
-  "title": "El arte: una forma de mirar y comprender el mundo",
-  "dek": "El arte no es solamente una colección de objetos bellos. Es una manera de interpretar la experiencia humana, conservar memorias, expresar conflictos y abrir preguntas. Cada obra nace de un tiempo y un lugar, pero puede seguir dialogando con personas de otras generaciones.",
-  "sections": [
-    [
-      "El arte comienza con una mirada",
-      "Una obra de arte puede representar el mundo, transformarlo o cuestionar la forma en que lo entendemos. Una pintura, una escultura, una fotografía, una instalación o una pieza digital no comunican únicamente por su tema: también lo hacen mediante la forma, el material, el color, el ritmo, la escala y el espacio. Aprender a mirar implica detenerse y observar cómo se construye esa experiencia."
-    ],
-    [
-      "No existe una sola historia del arte",
-      "Durante mucho tiempo, muchos relatos presentaron la historia del arte como una secuencia centrada en Europa. Hoy la investigación amplía esa mirada y estudia las tradiciones de África, Asia, América, Oceanía y los pueblos originarios, además de los intercambios entre culturas. Las obras se comprenden mejor cuando se estudian sus contextos, sus comunidades y las relaciones históricas que hicieron posible su creación."
-    ],
-    [
-      "Las obras hablan de su tiempo",
-      "El arte está conectado con la vida social. La religión, la política, el comercio, los sistemas de poder, las migraciones, los avances científicos y los cambios tecnológicos influyen en los temas y las formas de creación. En The Harvesters, por ejemplo, Pieter Bruegel el Viejo representa el trabajo agrícola y los ritmos de la vida campesina del siglo XVI. La escena permite observar tanto decisiones pictóricas como aspectos de una sociedad."
-    ],
-    [
-      "Técnica, material y oficio también cuentan",
-      "Los materiales no son simples soportes. Piedra, madera, pigmentos, papel, metal, textiles, fotografía, sonido y código digital ofrecen posibilidades diferentes y plantean límites. Las técnicas requieren conocimientos, herramientas y procesos de trabajo. Observar cómo se hizo una obra ayuda a entender por qué tiene determinada apariencia y qué decisiones tomó su creador."
-    ],
-    [
-      "Del museo al espacio público y digital",
-      "Museos, archivos, galerías, bibliotecas y espacios comunitarios conservan y comparten obras, pero también influyen en la manera en que se interpretan. Las exposiciones seleccionan, ordenan y relacionan piezas; los catálogos aportan información; los archivos permiten investigar procedencias y contextos. Las colecciones digitales amplían el acceso, aunque las condiciones de reproducción y reutilización deben revisarse en cada obra."
-    ],
-    [
-      "Aprender a observar sin buscar una respuesta única",
-      "Una primera lectura puede comenzar con preguntas sencillas: ¿qué veo?, ¿cómo está organizada la composición?, ¿qué materiales reconozco?, ¿qué sensaciones produce?, ¿qué contexto conozco y qué información me falta? Después podemos comparar interpretaciones y consultar fuentes. El objetivo no es encontrar una única explicación correcta, sino construir una mirada informada, sensible y abierta a la discusión."
-    ],
-    [
-      "El arte como memoria y posibilidad",
-      "Las obras conservan rastros de ideas, técnicas, conflictos y formas de vida. También imaginan futuros y permiten ensayar otras maneras de relacionarnos con el mundo. Acercarse al arte es entrar en conversación con personas y culturas que quizá vivieron en circunstancias muy distintas, pero dejaron preguntas que todavía nos conciernen."
-    ]
-  ],
-  "refs": [
-    [
-      "The Metropolitan Museum of Art · Heilbrunn Timeline of Art History",
-      "https://www.metmuseum.org/essays/timeline-of-art-history"
-    ],
-    [
-      "The Metropolitan Museum of Art · Open Access",
-      "https://www.metmuseum.org/hubs/open-access"
-    ],
-    [
-      "The Metropolitan Museum of Art · Image and Data Resources",
-      "https://www.metmuseum.org/policies/image-resources"
-    ],
-    [
-      "Smithsonian Collections Search Center · About the collections",
-      "https://collections.si.edu/search/about.htm"
-    ]
-  ]
-};
-window.OPEN_PLAY_ARTICLES.en.art = {
-  "category": "ART · HISTORY AND VISUAL CULTURE",
-  "title": "Art: a way of seeing and understanding the world",
-  "dek": "Art is more than a collection of beautiful objects. It is a way to interpret human experience, preserve memory, express conflict and open questions. Each work emerges from a particular time and place, yet it can continue to speak to people across generations.",
-  "sections": [
-    [
-      "Art begins with looking",
-      "A work of art may represent the world, transform it or question how we understand it. A painting, sculpture, photograph, installation or digital work communicates not only through its subject but also through form, material, colour, rhythm, scale and space. Learning to look means slowing down and noticing how an experience is constructed."
-    ],
-    [
-      "There is no single history of art",
-      "For a long time, many accounts presented art history as a sequence centred on Europe. Research now broadens that perspective by studying traditions from Africa, Asia, the Americas, Oceania and Indigenous peoples, as well as exchanges between cultures. Works become more meaningful when we consider their contexts, communities and the historical relationships that made their creation possible."
-    ],
-    [
-      "Works speak about their time",
-      "Art is connected to social life. Religion, politics, trade, systems of power, migration, scientific advances and technological change influence the subjects and forms of creative work. In The Harvesters, for example, Pieter Bruegel the Elder depicts agricultural labour and the rhythms of sixteenth-century rural life. The scene invites us to examine both pictorial choices and aspects of a society."
-    ],
-    [
-      "Technique, material and craft matter",
-      "Materials are not simply supports. Stone, wood, pigments, paper, metal, textiles, photography, sound and digital code offer different possibilities and impose different limits. Techniques require knowledge, tools and processes. Looking at how a work was made helps us understand its appearance and the decisions behind it."
-    ],
-    [
-      "From museums to public and digital spaces",
-      "Museums, archives, galleries, libraries and community spaces preserve and share works, while also shaping how they are interpreted. Exhibitions select, arrange and connect objects; catalogues provide information; archives help researchers investigate provenance and context. Digital collections broaden access, although reproduction and reuse conditions must be checked for each work."
-    ],
-    [
-      "Learning to observe without seeking one answer",
-      "A first reading can begin with simple questions: What do I see? How is the composition organized? Which materials can I recognize? What does it make me feel? What context do I know, and what information is missing? We can then compare interpretations and consult reliable sources. The aim is not to find one correct explanation, but to develop an informed, sensitive and open-minded perspective."
-    ],
-    [
-      "Art as memory and possibility",
-      "Works preserve traces of ideas, techniques, conflicts and ways of life. They also imagine futures and allow us to test other ways of relating to the world. Approaching art means entering a conversation with people and cultures that may have lived in very different circumstances, yet left questions that still concern us."
-    ]
-  ],
-  "refs": [
-    [
-      "The Metropolitan Museum of Art · Heilbrunn Timeline of Art History",
-      "https://www.metmuseum.org/essays/timeline-of-art-history"
-    ],
-    [
-      "The Metropolitan Museum of Art · Open Access",
-      "https://www.metmuseum.org/hubs/open-access"
-    ],
-    [
-      "The Metropolitan Museum of Art · Image and Data Resources",
-      "https://www.metmuseum.org/policies/image-resources"
-    ],
-    [
-      "Smithsonian Collections Search Center · About the collections",
-      "https://collections.si.edu/search/about.htm"
-    ]
-  ]
-};
+
+
 
 
 /* OPEN PLAY · Nueva lectura destacada: cine. */
@@ -1347,4 +1243,243 @@ window.OPEN_PLAY_ARTICLES.en.comicanime.image = {
   alt: "Historic printing workshop; a contextual photograph of publishing, not a Marvel publication or character.",
   credit: "Unknown author, Vintage-printer-occupation-art.jpg. Wikimedia Commons, CC0 1.0.",
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Vintage-printer-occupation-art.jpg"
+};
+
+
+/* OPEN PLAY · New bilingual editorial readings: Bauhaus and Marvel. */
+window.OPEN_PLAY_ARTICLES.es.bauhaus = {
+  "category": "DISEÑO · HISTORIA · BAUHAUS",
+  "title": "Bauhaus: la escuela que cambió nuestra manera de diseñar",
+  "dek": "Entre 1919 y 1933, una escuela alemana reunió arte, artesanía, arquitectura e industria para replantear los objetos y espacios de la vida moderna. Su historia no es solo la de una estética: también es la de una experiencia educativa, social y política.",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bauhaus-Dessau_main_building.jpg",
+    "alt": "Edificio principal de la Bauhaus en Dessau, diseñado por Walter Gropius.",
+    "credit": "Cethegus, Bauhaus-Dessau main building. Wikimedia Commons; dedicación de dominio público indicada en la ficha.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_main_building.jpg"
+  },
+  "sections": [
+    [
+      "Una escuela para un mundo que debía reconstruirse",
+      "La Bauhaus nació en Weimar en 1919, después de la Primera Guerra Mundial. Walter Gropius reunió una escuela de bellas artes y una escuela de artes aplicadas con una ambición que iba más allá de formar artistas: quería acercar arquitectura, pintura, escultura y oficios para que colaboraran en la construcción de un entorno nuevo. La idea respondía a una época de cambios profundos, escasez y debate sobre el papel de la cultura en la sociedad."
+    ],
+    [
+      "Aprender con las manos, los materiales y la mirada",
+      "Su enseñanza combinó un curso preliminar con talleres especializados. El alumnado experimentaba con color, forma, textura, materiales y construcción antes de profundizar en áreas como metal, carpintería, tejido, cerámica, tipografía y pintura mural. Artistas como Paul Klee y Wassily Kandinsky participaron en la enseñanza. No se trataba de copiar un estilo, sino de desarrollar una manera de observar, probar y resolver problemas."
+    ],
+    [
+      "Del taller a la industria",
+      "En sus primeros años, la escuela puso el acento en el trabajo artesanal y la unión de las artes. A partir de 1923, Gropius impulsó una relación más directa con la tecnología y la producción industrial. La consigna «arte y tecnología: una nueva unidad» resumió ese cambio. Los talleres empezaron a desarrollar prototipos que podían fabricarse en serie, con la intención de acercar objetos funcionales y bien diseñados a la vida cotidiana."
+    ],
+    [
+      "Dessau: el edificio también enseñaba",
+      "En 1925 la Bauhaus se trasladó a Dessau. El nuevo edificio, diseñado por Gropius e inaugurado en 1926, hizo visible parte de sus ideas: estructura clara, grandes superficies acristaladas, circulación pensada y espacios relacionados con las actividades de la escuela. Arquitectura, mobiliario, señalización y equipamiento formaban parte de una misma conversación sobre cómo se vive y se trabaja."
+    ],
+    [
+      "Una historia más amplia que sus nombres famosos",
+      "La Bauhaus suele recordarse por Gropius, Klee, Kandinsky, Breuer y Mies van der Rohe, pero su historia también debe reconocer a diseñadoras y docentes como Gunta Stölzl, Anni Albers, Marianne Brandt y Lilly Reich. Las mujeres encontraron oportunidades creativas, aunque con frecuencia fueron dirigidas hacia el taller textil y enfrentaron barreras dentro de la propia institución. Mirar esa dimensión permite comprender tanto su innovación como sus límites."
+    ],
+    [
+      "Presiones políticas, cierre y legado",
+      "La escuela cambió de dirección, ciudad y programa varias veces. La presión de gobiernos locales conservadores y, finalmente, del nazismo hizo inviable su continuidad. Tras el cierre definitivo en Berlín en 1933, docentes y estudiantes difundieron sus ideas en otros países. La Bauhaus no inventó por sí sola el diseño moderno, pero articuló debates sobre función, producción, educación y vida cotidiana que siguen siendo relevantes."
+    ],
+    [
+      "¿Qué significa hoy diseñar con criterio Bauhaus?",
+      "Su legado no consiste en llenar todo de líneas rectas, formas geométricas o colores primarios. Consiste en preguntar para quién se diseña, cómo se fabrica algo, qué materiales utiliza, qué necesidad resuelve y qué impacto tiene en el espacio y en la vida de las personas. Esa actitud crítica —más que una fórmula visual— es quizá su herencia más útil."
+    ]
+  ],
+  "refs": [
+    [
+      "Bauhaus-Archiv · The Bauhaus: The Idea Behind the School and Its Educational Programme",
+      "https://www.bauhaus.de/en/discover/article/the-bauhaus-idea-and-programme/"
+    ],
+    [
+      "The Metropolitan Museum of Art · The Bauhaus, 1919–1933",
+      "https://www.metmuseum.org/essays/the-bauhaus-1919-1933"
+    ],
+    [
+      "UNESCO World Heritage Centre · Bauhaus and its Sites in Weimar, Dessau and Bernau",
+      "https://whc.unesco.org/en/list/729"
+    ],
+    [
+      "Bauhaus Dessau Foundation · Chronology",
+      "https://bauhaus-dessau.de/en/institution/chronology/"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.bauhaus = {
+  "category": "DESIGN · HISTORY · BAUHAUS",
+  "title": "Bauhaus: the school that changed the way we design",
+  "dek": "Between 1919 and 1933, a German school brought art, craft, architecture and industry together to rethink the objects and spaces of modern life. Its story is not only about an aesthetic; it is also about an educational, social and political experiment.",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Bauhaus-Dessau_main_building.jpg",
+    "alt": "Main Bauhaus building in Dessau, designed by Walter Gropius.",
+    "credit": "Cethegus, Bauhaus-Dessau main building. Wikimedia Commons; public-domain dedication indicated on the file record.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_main_building.jpg"
+  },
+  "sections": [
+    [
+      "A school for a world that needed rebuilding",
+      "The Bauhaus was founded in Weimar in 1919, after the First World War. Walter Gropius brought together a fine-arts school and a school of applied arts with an ambition that went beyond training artists: he wanted architecture, painting, sculpture and crafts to work together in shaping a new environment. The idea emerged at a time of profound change, scarcity and debate about culture’s role in society."
+    ],
+    [
+      "Learning through hands, materials and observation",
+      "Its teaching combined a preliminary course with specialist workshops. Students experimented with colour, form, texture, materials and construction before moving into fields such as metalwork, carpentry, weaving, ceramics, typography and mural painting. Artists including Paul Klee and Wassily Kandinsky took part in teaching. The aim was not to copy a style, but to develop ways of observing, testing and solving problems."
+    ],
+    [
+      "From the workshop to industry",
+      "In its early years, the school emphasized craftsmanship and the unity of the arts. From 1923, Gropius pushed for a closer relationship with technology and industrial production. The phrase “art and technology: a new unity” captured this shift. Workshops began developing prototypes that could be manufactured in series, with the goal of bringing functional, well-designed objects into everyday life."
+    ],
+    [
+      "Dessau: the building became part of the lesson",
+      "In 1925 the Bauhaus moved to Dessau. The new building, designed by Gropius and opened in 1926, made some of its ideas visible: a clear structure, extensive glazing, carefully planned circulation and spaces connected to the school’s activities. Architecture, furniture, signage and equipment became part of a shared conversation about how people live and work."
+    ],
+    [
+      "A story larger than its famous names",
+      "The Bauhaus is often remembered through Gropius, Klee, Kandinsky, Breuer and Mies van der Rohe, but its history must also recognize designers and teachers such as Gunta Stölzl, Anni Albers, Marianne Brandt and Lilly Reich. Women found creative opportunities, although they were often channelled into the weaving workshop and faced barriers within the institution itself. This dimension helps us understand both its innovation and its limitations."
+    ],
+    [
+      "Political pressure, closure and legacy",
+      "The school changed directors, locations and programmes several times. Pressure from conservative local governments and, ultimately, the Nazi regime made its continuation impossible. After it closed in Berlin in 1933, teachers and students carried its ideas to other countries. The Bauhaus did not single-handedly invent modern design, but it brought together debates about function, production, education and everyday life that remain relevant."
+    ],
+    [
+      "What does it mean to design with a Bauhaus mindset today?",
+      "Its legacy is not a recipe of straight lines, geometric shapes or primary colours. It is a set of questions: who is this for, how will it be made, which materials does it use, what need does it address, and how does it affect people and their surroundings? That critical attitude—more than a visual formula—may be its most useful inheritance."
+    ]
+  ],
+  "refs": [
+    [
+      "Bauhaus-Archiv · The Bauhaus: The Idea Behind the School and Its Educational Programme",
+      "https://www.bauhaus.de/en/discover/article/the-bauhaus-idea-and-programme/"
+    ],
+    [
+      "The Metropolitan Museum of Art · The Bauhaus, 1919–1933",
+      "https://www.metmuseum.org/essays/the-bauhaus-1919-1933"
+    ],
+    [
+      "UNESCO World Heritage Centre · Bauhaus and its Sites in Weimar, Dessau and Bernau",
+      "https://whc.unesco.org/en/list/729"
+    ],
+    [
+      "Bauhaus Dessau Foundation · Chronology",
+      "https://bauhaus-dessau.de/en/institution/chronology/"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.es.marvel = {
+  "category": "CÓMIC · HISTORIA EDITORIAL · CULTURA POPULAR",
+  "title": "Marvel: del quiosco de 1939 a un universo de historias",
+  "dek": "Antes de convertirse en una potencia del cine y el entretenimiento, Marvel fue una aventura editorial que comenzó con Timely Publications. Su recorrido permite entender cómo cambiaron los cómics, sus personajes y la cultura popular durante el siglo XX.",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Classic_Comics_(Unsplash).jpg",
+    "alt": "Ejemplares de cómics clásicos expuestos en una tienda; fotografía contextual, no una publicación de Marvel.",
+    "credit": "Mitch Rosen, Classic Comics. Wikimedia Commons, CC0 1.0; fotografía contextual, no reproduce personajes ni publicaciones de Marvel.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Classic_Comics_(Unsplash).jpg"
+  },
+  "sections": [
+    [
+      "Antes de Marvel: una industria que estaba naciendo",
+      "En los años treinta, los comic books se consolidaron como un formato popular y económico en Estados Unidos. El editor Martin Goodman entró en ese mercado y organizó la línea editorial que sería conocida como Timely. En octubre de 1939 apareció Marvel Comics #1, una publicación antológica que reunió varias historias y presentó, entre otros personajes, a la Antorcha Humana original, un androide creado por Carl Burgos, y a Namor, el Príncipe Submarino, creado por Bill Everett."
+    ],
+    [
+      "La Edad de Oro y los héroes de guerra",
+      "El éxito de los primeros personajes abrió paso a nuevas series. En 1941, Joe Simon y Jack Kirby crearon a Captain America, cuyo primer número mostró al héroe enfrentándose a Adolf Hitler antes de la entrada de Estados Unidos en la Segunda Guerra Mundial. Los cómics reflejaron el clima político de su tiempo: aventura, patriotismo, temor al conflicto y una cultura de masas que encontraba en las viñetas un espacio para imaginar respuestas."
+    ],
+    [
+      "De Timely a Atlas: adaptarse para sobrevivir",
+      "Después de la guerra, el interés del público cambió. La editorial exploró géneros como romance, western, humor, ciencia ficción y terror. Durante los años cincuenta se asoció con el nombre Atlas. Este tránsito recuerda que la historia de Marvel no fue una línea inevitable hacia el éxito: fue una empresa que tuvo que responder a transformaciones del mercado, regulaciones, gustos lectores y nuevas formas de distribución."
+    ],
+    [
+      "La revolución de los años sesenta",
+      "A comienzos de los sesenta, la marca Marvel se consolidó en una nueva etapa. Fantastic Four #1, publicado en 1961, reunió a personajes con conflictos personales y relaciones imperfectas, además de poderes extraordinarios. Stan Lee y Jack Kirby, junto con otros creadores como Steve Ditko, desarrollaron héroes que discutían, cometían errores, tenían problemas económicos o se sentían excluidos. Spider-Man, Hulk, Thor y los X-Men ampliaron ese universo narrativo."
+    ],
+    [
+      "Los personajes también hablan de su época",
+      "Los superhéroes pueden leerse como entretenimiento, pero también como reflejo de debates sociales. La ciencia, la carrera espacial, la Guerra Fría, los movimientos por los derechos civiles, la discriminación y las tensiones sobre la identidad aparecen transformados en metáforas y aventuras. No todas las historias abordaron esos temas de la misma manera, y su lectura crítica permite reconocer tanto sus aportes como sus contradicciones."
+    ],
+    [
+      "Del papel a la pantalla: una expansión cultural",
+      "Con el paso de las décadas, los personajes llegaron a la televisión, la animación, los videojuegos y el cine. Las adaptaciones hicieron que públicos nuevos se acercaran a historias creadas para la página impresa, pero no son equivalentes a los cómics originales: cada medio tiene sus propias decisiones narrativas, visuales y comerciales. La expansión audiovisual también convirtió a Marvel en una marca global y abrió debates sobre propiedad intelectual, franquicias y concentración de la industria cultural."
+    ],
+    [
+      "Recordar a quienes hacen los cómics",
+      "La historia de Marvel no pertenece únicamente a sus personajes ni a una sola figura pública. Es el resultado del trabajo de guionistas, dibujantes, entintadores, coloristas, rotulistas, editores, impresores y equipos de producción. Reconocer esa colaboración ayuda a mirar el cómic como una forma de arte y trabajo colectivo, y a valorar la autoría de quienes construyen cada página."
+    ]
+  ],
+  "refs": [
+    [
+      "Marvel · Namor: The Golden Age Hero",
+      "https://www.marvel.com/characters/namor/in-comics"
+    ],
+    [
+      "Marvel · Captain America Comics (1941) #1",
+      "https://www.marvel.com/comics/issue/7849/avengers_1963_4"
+    ],
+    [
+      "Marvel · Fantastic Four Must-Reads",
+      "https://share.marvel.com/comics/discover/27/fantastic-four-must-reads"
+    ],
+    [
+      "Marvel · Marvel: Universe of Super Heroes exhibition",
+      "https://www.marvel.com/articles/live-events/visit-the-marvel-universe-of-super-heroes-exhibition-at-philadelphia-s-franklin-institute"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.marvel = {
+  "category": "COMICS · PUBLISHING HISTORY · POPULAR CULTURE",
+  "title": "Marvel: from a 1939 newsstand to a universe of stories",
+  "dek": "Long before it became a film and entertainment powerhouse, Marvel began as a publishing venture under Timely Publications. Its journey helps explain how comics, their characters and popular culture changed throughout the twentieth century.",
+  "image": {
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Classic_Comics_(Unsplash).jpg",
+    "alt": "Classic comic books displayed in a shop; a contextual photograph, not a Marvel publication.",
+    "credit": "Mitch Rosen, Classic Comics. Wikimedia Commons, CC0 1.0; contextual photograph, not a depiction of Marvel characters or publications.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Classic_Comics_(Unsplash).jpg"
+  },
+  "sections": [
+    [
+      "Before Marvel: an industry taking shape",
+      "In the 1930s, comic books became an affordable and popular format in the United States. Publisher Martin Goodman entered this market and organized the publishing line that would become known as Timely. In October 1939, Marvel Comics #1 appeared as an anthology bringing together several stories. It introduced, among other characters, the original Human Torch, an android created by Carl Burgos, and Namor, the Sub-Mariner, created by Bill Everett."
+    ],
+    [
+      "The Golden Age and wartime heroes",
+      "The early characters’ success led to new series. In 1941, Joe Simon and Jack Kirby created Captain America; the first issue showed the hero confronting Adolf Hitler before the United States entered the Second World War. Comics reflected the political climate of their time: adventure, patriotism, fear of conflict and a mass culture that found in panels a space to imagine responses."
+    ],
+    [
+      "From Timely to Atlas: adapting to survive",
+      "After the war, audience interests shifted. The publisher explored genres such as romance, westerns, humour, science fiction and horror. During the 1950s it became associated with the Atlas name. This transition reminds us that Marvel’s history was not an inevitable march toward success: it was a business responding to market changes, regulation, readers’ tastes and new forms of distribution."
+    ],
+    [
+      "The revolution of the 1960s",
+      "In the early 1960s, the Marvel brand entered a new phase. Fantastic Four #1, published in 1961, brought together characters with personal conflicts and imperfect relationships as well as extraordinary powers. Stan Lee and Jack Kirby, alongside other creators such as Steve Ditko, developed heroes who argued, made mistakes, struggled financially or felt excluded. Spider-Man, the Hulk, Thor and the X-Men expanded this narrative universe."
+    ],
+    [
+      "Characters also speak to their time",
+      "Superheroes can be read as entertainment, but also as reflections of social debates. Science, the space race, the Cold War, civil rights movements, discrimination and questions of identity appear as metaphors and adventures. Not every story addressed these subjects in the same way; critical reading helps us recognize both their contributions and their contradictions."
+    ],
+    [
+      "From the page to the screen: a cultural expansion",
+      "Over the decades, the characters moved into television, animation, video games and cinema. Adaptations introduced new audiences to stories created for the printed page, but they are not interchangeable with the original comics: each medium makes its own narrative, visual and commercial choices. This audiovisual expansion also turned Marvel into a global brand and opened debates about intellectual property, franchises and concentration in the cultural industries."
+    ],
+    [
+      "Remembering the people who make comics",
+      "Marvel’s history belongs neither only to its characters nor to a single public figure. It is the result of the work of writers, pencillers, inkers, colourists, letterers, editors, printers and production teams. Recognizing that collaboration helps us see comics as an art form and a collective labour, and value the authorship of the people who build each page."
+    ]
+  ],
+  "refs": [
+    [
+      "Marvel · Namor: The Golden Age Hero",
+      "https://www.marvel.com/characters/namor/in-comics"
+    ],
+    [
+      "Marvel · Captain America Comics (1941) #1",
+      "https://www.marvel.com/comics/issue/7849/avengers_1963_4"
+    ],
+    [
+      "Marvel · Fantastic Four Must-Reads",
+      "https://share.marvel.com/comics/discover/27/fantastic-four-must-reads"
+    ],
+    [
+      "Marvel · Marvel: Universe of Super Heroes exhibition",
+      "https://www.marvel.com/articles/live-events/visit-the-marvel-universe-of-super-heroes-exhibition-at-philadelphia-s-franklin-institute"
+    ]
+  ]
 };
