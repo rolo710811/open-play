@@ -418,6 +418,15 @@
     "Accesibilidad audiovisual:": "Audiovisual accessibility:",
     "OPEN PLAY enlaza a plataformas externas. La disponibilidad de subtítulos, transcripciones y audiodescripción depende de cada título, servicio y región. Al abrir un video, busca las opciones “CC”, “Subtitles” o “Transcript” cuando estén disponibles. OPEN PLAY no modifica ni añade subtítulos a contenidos de terceros.": "OPEN PLAY links to external platforms. Captions, transcripts and audio description depend on each title, service and region. When you open a video, look for “CC”, “Subtitles” or “Transcript” options when available. OPEN PLAY does not modify or add captions to third-party content."
   });
+  Object.assign(dictionary, {
+  "LECTURA DESTACADA · HISTORIA DEL ARTE": "FEATURED READING · ART HISTORY",
+  "El arte: una forma de mirar y comprender el mundo": "Art: a way of seeing and understanding the world",
+  "Obras, contextos y culturas: aprender a observar más allá de la superficie.": "Works, contexts and cultures: learning to look beyond the surface.",
+  "El arte conserva memorias, expresa ideas y nos invita a cuestionar lo que damos por sentado. Cada obra reúne decisiones de forma, técnica y material, pero también refleja una época, una comunidad y una manera de comprender el mundo.": "Art preserves memories, expresses ideas and invites us to question what we take for granted. Each work brings together decisions about form, technique and material, while also reflecting a time, a community and a way of understanding the world.",
+  "Esta lectura propone recorrer la historia del arte desde una mirada amplia, crítica y abierta a distintas tradiciones culturales.": "This reading explores art history through a broad, critical perspective that remains open to different cultural traditions.",
+  "Leer la historia completa": "Read the full story",
+  "Pieter Bruegel el Viejo, The Harvesters, 1565. The Metropolitan Museum of Art. Imagen Open Access; consulta la ficha y las condiciones de uso.": "Pieter Bruegel the Elder, The Harvesters, 1565. The Metropolitan Museum of Art. Open Access image; check the object record and terms of use."
+});
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
