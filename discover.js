@@ -1,5 +1,5 @@
 (() => {
-  // No se cargan miniaturas remotas sin ficha individual de procedencia y licencia.
+  // Fotografías de Wikimedia Commons y Library of Congress; créditos en el registro PHOTO-CREDITS-2026-12-02.md.
   const imageById = {};
   const labels = {cine:"Cine", cultura:"Arte y cultura", ciencia:"Ciencia", comunidad:"Inclusión y aprendizaje"};
   const categoryFor = item => {
@@ -36,7 +36,7 @@
     const grid=make("div","discover-grid");
     grid.setAttribute("aria-live","polite");
     const status=make("p","discover-status"); status.setAttribute("aria-live","polite");
-    const disclaimer=make("p","disclaimer","Las miniaturas son ilustraciones originales creadas para OPEN PLAY. La disponibilidad, el idioma, la gratuidad y las opciones de accesibilidad pueden variar según el país y cada contenido. Comprueba los detalles en la fuente oficial.");
+    const disclaimer=make("p","disclaimer","Las miniaturas son fotografías de archivos y colecciones con condiciones de reutilización identificadas. Consulta los créditos y licencias en el registro de derechos de OPEN PLAY. La disponibilidad, el idioma y la accesibilidad de cada recurso externo pueden variar.");
     section.append(head,tools,filters,grid,status,disclaimer);
     const categories=["Todos",...new Set(data.items.map(categoryFor))];
     let active="Todos";
@@ -58,13 +58,22 @@
       const media=make("div","discover-media");
       const categoryName=categoryFor(item);
       const imageByCategory={
-        "Cine":"images/openplay/subjects/cinema.svg",
-        "Documentales":"images/openplay/subjects/documentary.svg",
-        "Fotografía":"images/openplay/subjects/photography.svg",
-        "Historia":"images/openplay/subjects/history.svg",
-        "Arte y cultura":"images/openplay/subjects/art-culture.svg",
-        "Ciencia":"images/openplay/subjects/science.svg",
-        "Inclusión y aprendizaje":"images/openplay/subjects/inclusion.svg"
+        "Cine":"https://commons.wikimedia.org/wiki/Special:FilePath/Old%20film%20projector.jpg?width=1400",
+        "Documentales":"https://commons.wikimedia.org/wiki/Special:FilePath/Vintage%20camera.jpg?width=1400",
+        "Fotografía":"https://commons.wikimedia.org/wiki/Special:FilePath/Vintage%20camera.jpg?width=1400",
+        "Historia":"https://tile.loc.gov/storage-services/service/pnp/ppmsca/87800/87880v.jpg",
+        "Arte y cultura":"https://commons.wikimedia.org/wiki/Special:FilePath/Art%20Gallery.jpg?width=1400",
+        "Ciencia":"https://commons.wikimedia.org/wiki/Special:FilePath/Laboratory.jpg?width=1400",
+        "Inclusión y aprendizaje":"https://commons.wikimedia.org/wiki/Special:FilePath/Rampa%20de%20acceso%20para%20personas%20con%20movilidad%20reducida.jpg?width=1400"
+      };
+      const creditByCategory={
+        "Cine":"Shyamal · CC0 1.0",
+        "Documentales":"Pr7013 · CC0 1.0",
+        "Fotografía":"Pr7013 · CC0 1.0",
+        "Historia":"John Wood · Library of Congress · sin restricciones conocidas",
+        "Arte y cultura":"DDDmark · dominio público",
+        "Ciencia":"Bill Branson / NCI · dominio público",
+        "Inclusión y aprendizaje":"Manucorera · CC BY-SA 4.0"
       };
       const thumbnail=make("img","discover-thumbnail");
       thumbnail.src=imageByCategory[categoryName]||"images/openplay/subjects/art-culture.svg";
@@ -73,7 +82,8 @@
       thumbnail.decoding="async";
       thumbnail.setAttribute("aria-hidden","true");
       const category=make("span","discover-image-label",item.category);
-      media.append(thumbnail,category);
+      const imageCredit=make("small","discover-image-credit",creditByCategory[categoryName]||"Fuente y licencia registradas en OPEN PLAY");
+      media.append(thumbnail,category,imageCredit);
       const body=make("div","discover-card-body");
       body.append(make("p","discover-provider",item.provider),make("h3","",item.title),make("p","discover-description",item.description));
       const tags=make("div","discover-tags");
