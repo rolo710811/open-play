@@ -810,3 +810,124 @@ window.OPEN_PLAY_ARTICLES.en.science = {
     ]
   ]
 };
+
+
+/* OPEN PLAY · Nueva lectura destacada: diseño. */
+window.OPEN_PLAY_ARTICLES.es.design = {
+  "category": "DISEÑO · OBJETOS, ESPACIOS Y COMUNICACIÓN",
+  "title": "El diseño: pensar para dar forma a la vida cotidiana",
+  "dek": "El diseño conecta ideas con necesidades reales. Está presente en los objetos que usamos, los espacios que habitamos y los mensajes que leemos. Diseñar implica observar, investigar, tomar decisiones y evaluar sus consecuencias.",
+  "image": {
+    "url": "https://images.metmuseum.org/CRDImages/ad/original/DP104401.jpg",
+    "alt": "Silla lateral atribuida a Duncan Phyfe, de caoba y latón, fabricada en Nueva York entre 1791 y 1818; su respaldo y base forman una estructura geométrica curva.",
+    "credit": "Attributed to Duncan Phyfe, Side Chair, 1791–1818. The Metropolitan Museum of Art, Open Access (Public Domain).",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/1896"
+  },
+  "sections": [
+    [
+      "Diseñar comienza con una pregunta",
+      "Un proyecto parte de una necesidad, una oportunidad o un problema. Antes de elegir colores, materiales o formas, conviene observar a las personas, comprender el contexto y definir qué se quiere mejorar. La investigación ayuda a distinguir entre una preferencia personal y una necesidad real."
+    ],
+    [
+      "La forma y la función dialogan",
+      "El diseño busca relaciones entre uso, forma, experiencia y comunicación. Un objeto puede ser cómodo y resistente, pero también expresar una identidad cultural. Un espacio puede facilitar tareas y generar bienestar o pertenencia. La función y la sensibilidad se influyen mutuamente."
+    ],
+    [
+      "El contexto cambia las decisiones",
+      "No existe una solución universal para todos los lugares y usuarios. Cultura, clima, economía, tecnología, costumbres y accesibilidad influyen en cada proyecto. Diseñar para una comunidad requiere escucharla y reconocer sus diferencias."
+    ],
+    [
+      "Materiales y responsabilidad",
+      "Cada elección material tiene consecuencias: extracción de recursos, energía, transporte, mantenimiento, durabilidad y fin de vida. El diseño responsable considera el ciclo de vida, reduce residuos y favorece soluciones reparables, adaptables y duraderas."
+    ],
+    [
+      "Disciplinas conectadas",
+      "La comunicación visual organiza información e identidad; el diseño de producto estudia objetos y su relación con el cuerpo; el diseño de interiores trabaja con circulación, luz, escala, acústica y materiales. Arquitectura y diseño urbano conectan estas decisiones con edificios y ciudades."
+    ],
+    [
+      "Accesibilidad desde el inicio",
+      "Un diseño de calidad considera distintas edades, capacidades, idiomas y experiencias sensoriales. La accesibilidad no debería añadirse al final: contraste, legibilidad, circulación, alcance, señalización y opciones de interacción deben estudiarse desde las primeras etapas."
+    ],
+    [
+      "Evaluar también es diseñar",
+      "Prototipos, pruebas con usuarios y revisión de resultados permiten descubrir problemas antes de que una solución sea definitiva. El diseño es iterativo: observar, proponer, probar, escuchar y mejorar. Su valor depende de cómo funciona y a quién beneficia."
+    ]
+  ],
+  "refs": [
+    [
+      "The Metropolitan Museum of Art · Side Chair, attributed to Duncan Phyfe",
+      "https://www.metmuseum.org/art/collection/search/1896"
+    ],
+    [
+      "Cooper Hewitt, Smithsonian Design Museum · Collections",
+      "https://www.cooperhewitt.org/collections/"
+    ],
+    [
+      "Victoria and Albert Museum · Design",
+      "https://www.vam.ac.uk/collections/design"
+    ],
+    [
+      "Bauhaus Kooperation · The Bauhaus",
+      "https://bauhauskooperation.de/wissen/das-bauhaus/"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.design = {
+  "category": "DESIGN · OBJECTS, SPACES AND COMMUNICATION",
+  "title": "Design: thinking to shape everyday life",
+  "dek": "Design connects ideas with real needs. It is present in the objects we use, the spaces we inhabit and the messages we read. Designing involves observing, researching, making decisions and evaluating their consequences.",
+  "image": {
+    "url": "https://images.metmuseum.org/CRDImages/ad/original/DP104401.jpg",
+    "alt": "Side chair attributed to Duncan Phyfe, made of mahogany and brass in New York between 1791 and 1818; its back and base form a curved geometric structure.",
+    "credit": "Attributed to Duncan Phyfe, Side Chair, 1791–1818. The Metropolitan Museum of Art, Open Access (Public Domain).",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/1896"
+  },
+  "sections": [
+    [
+      "Design begins with a question",
+      "A project starts with a need, an opportunity or a problem. Before choosing colours, materials or shapes, it is useful to observe people, understand the context and define what should improve. Research helps distinguish a personal preference from a genuine need."
+    ],
+    [
+      "Form and function are in dialogue",
+      "Design seeks relationships between use, form, experience and communication. An object can be comfortable and durable while expressing cultural identity. A space can support activities and create well-being or belonging. Function and sensitivity influence one another."
+    ],
+    [
+      "Context changes decisions",
+      "There is no universal solution for every place and user. Culture, climate, economics, technology, customs and accessibility influence each project. Designing for a community requires listening and recognizing differences."
+    ],
+    [
+      "Materials and responsibility",
+      "Every material choice has consequences: resource extraction, energy, transportation, maintenance, durability and end of life. Responsible design considers life cycles, reduces waste and favours repairable, adaptable and long-lasting solutions."
+    ],
+    [
+      "Connected disciplines",
+      "Visual communication organizes information and identity; product design studies objects and their relationship with the body; interior design works with circulation, light, scale, acoustics and materials. Architecture and urban design connect these decisions to buildings and cities."
+    ],
+    [
+      "Accessibility from the beginning",
+      "Quality design considers different ages, abilities, languages and sensory experiences. Accessibility should not be added at the end: contrast, legibility, circulation, reach, signage and interaction options belong in the earliest stages."
+    ],
+    [
+      "Evaluation is also design",
+      "Prototypes, user testing and reviewing results reveal problems before a solution becomes final. Design is iterative: observe, propose, test, listen and improve. Its value depends on how it works and whom it benefits."
+    ]
+  ],
+  "refs": [
+    [
+      "The Metropolitan Museum of Art · Side Chair, attributed to Duncan Phyfe",
+      "https://www.metmuseum.org/art/collection/search/1896"
+    ],
+    [
+      "Cooper Hewitt, Smithsonian Design Museum · Collections",
+      "https://www.cooperhewitt.org/collections/"
+    ],
+    [
+      "Victoria and Albert Museum · Design",
+      "https://www.vam.ac.uk/collections/design"
+    ],
+    [
+      "Bauhaus Kooperation · The Bauhaus",
+      "https://bauhauskooperation.de/wissen/das-bauhaus/"
+    ]
+  ]
+};
