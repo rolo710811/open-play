@@ -1,4 +1,4 @@
-/* OPEN PLAY · Artículo editorial original disponible actualmente: blues. */
+/* OPEN PLAY · Lecturas editoriales originales bilingües; cada pieza incluye referencias y créditos. */
 window.OPEN_PLAY_ARTICLES = {
   "es": {
     "blues": {
@@ -1408,7 +1408,7 @@ window.OPEN_PLAY_ARTICLES.es.marvel = {
   "refs": [
     [
       "Marvel · Namor: The Golden Age Hero",
-      "https://latency.marvel.com/comics/discover/1105/namor-the-golden-age-hero"
+      "https://www.marvel.com/characters/namor/in-comics"
     ],
     [
       "Marvel · Captain America Comics (1941) #1",
@@ -1467,7 +1467,7 @@ window.OPEN_PLAY_ARTICLES.en.marvel = {
   "refs": [
     [
       "Marvel · Namor: The Golden Age Hero",
-      "https://latency.marvel.com/comics/discover/1105/namor-the-golden-age-hero"
+      "https://www.marvel.com/characters/namor/in-comics"
     ],
     [
       "Marvel · Captain America Comics (1941) #1",
