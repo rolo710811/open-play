@@ -1,5 +1,14 @@
 (() => {
   const dictionary = {
+    "Documentales y conocimiento":"Documentaries and knowledge",
+    "Explora documentales y series documentales en canales y plataformas oficiales. La reproducción completa puede requerir una suscripción o acceso mediante tu proveedor de televisión.":"Explore documentaries and documentary series from official channels and platforms. Full viewing may require a subscription or access through your TV provider.",
+    "HISTORY Channel Canada":"HISTORY Channel Canada",
+    "Series y documentales sobre historia, civilizaciones, arqueología, tecnología y grandes acontecimientos. Algunos episodios requieren proveedor de TV o STACKTV.":"Series and documentaries about history, civilizations, archaeology, technology and major events. Some episodes require a TV provider or STACKTV.",
+    "National Geographic":"National Geographic",
+    "Documentales de naturaleza, ciencia, exploración e historia. Consulta la selección gratuita; otros títulos pueden requerir Disney+ o acceso de TV.":"Documentaries about nature, science, exploration and history. Check the free selection; other titles may require Disney+ or TV access.",
+    "Discovery+ – Documentales":"Discovery+ – Documentaries",
+    "Catálogo de documentales y series de Discovery y otras marcas. La reproducción completa requiere suscripción.":"A catalogue of documentaries and series from Discovery and other brands. Full viewing requires a subscription.",
+
     "Volver a OPEN PLAY":"Back to OPEN PLAY",
     "PERSONAJE DESTACADO · FOTOGRAFÍA COLOMBIANA":"FEATURED FIGURE · COLOMBIAN PHOTOGRAPHY",
     "Leo Matiz: la mirada que convirtió la fotografía en memoria":"Leo Matiz: the eye that turned photography into memory",
