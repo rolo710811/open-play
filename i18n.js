@@ -1,5 +1,19 @@
 (() => {
   const dictionary = {
+    "Archivo de proyectos de diseño, identidad, tipografía, editorial, ilustración y comunicación visual.":"An archive of design, identity, typography, editorial, illustration and visual communication projects.",
+    "Archivo colaborativo que conserva historias, piezas y procesos del diseño gráfico desde perspectivas diversas.":"A collaborative archive preserving graphic design histories, artefacts and processes from diverse perspectives.",
+    "Colecciones de tipografía, lettering, libros y cultura visual para estudiar la historia de las formas gráficas.":"Collections of typography, lettering, books and visual culture for studying the history of graphic form.",
+    "Colecciones de diseño gráfico, carteles, objetos y cultura visual del museo.":"The museum’s collections of graphic design, posters, objects and visual culture.",
+    "Mobiliario, iluminación, textiles y archivos de diseñadores; una referencia para estudiar forma, función y materialidad.":"Furniture, lighting, textiles and designer archives: a resource for studying form, function and materiality.",
+    "Colección del Smithsonian dedicada al diseño, sus objetos, procesos y transformaciones en la vida cotidiana.":"The Smithsonian’s design collection, exploring objects, processes and design’s role in everyday life.",
+    "Una colección que reúne diseño gráfico, arquitectura, moda, mobiliario, producto y transporte.":"A collection spanning graphic design, architecture, fashion, furniture, product and transport.",
+    "Planos, dibujos, fotografías y archivos que permiten investigar cómo se conciben y transforman los espacios.":"Drawings, photographs and archives for researching how spaces are conceived and transformed.",
+    "Colecciones y archivos del Royal Institute of British Architects para explorar la historia y la práctica de la arquitectura.":"Collections and archives from the Royal Institute of British Architects exploring architectural history and practice.",
+    "Proyectos, obras construidas, entrevistas y análisis de arquitectura contemporánea de distintas partes del mundo.":"Projects, built work, interviews and analysis of contemporary architecture from around the world.",
+    "Galería y archivo de obras creadas para internet: net art, narrativas interactivas, mundos virtuales y proyectos con IA.":"An online gallery and archive of internet-based art: net art, interactive narratives, virtual worlds and AI-driven projects.",
+    "Archivo de arte digital y multimedia desde 1979: instalaciones, animación, arte interactivo, realidad virtual y cruces entre arte y ciencia.":"A digital and media art archive since 1979, including installations, animation, interactive art, virtual reality and art-science projects.",
+    "Archivo dedicado a preservar obras de internet, net art y proyectos digitales que forman parte de la historia cultural de la red.":"An archive preserving internet art, net art and digital projects that form part of the web’s cultural history.",
+    "Plataforma abierta que reúne obras de colecciones de museos y propone exposiciones digitales para explorar el arte en línea.":"An open platform bringing together museum collection works and digital exhibitions for exploring art online.",
     "La cultura como":"Culture as",
     "memoria viva":"living memory",
     "El arte y el pensamiento son formas de encuentro: conservan lo que fuimos, cuestionan lo que somos e imaginan lo que todavía podemos llegar a ser. OPEN PLAY reúne voces, obras y conocimientos para mirar el mundo con curiosidad, sensibilidad y sentido crítico.":"Art and thought are forms of encounter: they preserve what we were, question who we are, and imagine what we may yet become. OPEN PLAY brings together voices, works and knowledge to see the world with curiosity, sensitivity and critical thought.",
@@ -402,10 +416,10 @@
     [document.querySelector(".brand"),"aria-label","OPEN PLAY inicio","OPEN PLAY home"]
   ];
   const attrOriginals = attrs.map(([el,attr,es]) => [el,attr,es]);
-  const titleEs = "OPEN PLAY — Un mundo de posibilidades para todos";
-  const titleEn = "OPEN PLAY — A world of possibilities for everyone";
-  const descEs = "OPEN PLAY: entretenimiento, cultura y aprendizaje accesibles para todas las personas. Descubre recursos oficiales y gratuitos cuando estén disponibles.";
-  const descEn = "OPEN PLAY: accessible entertainment, culture and learning for everyone. Discover official resources and free content where available.";
+  const titleEs = "OPEN PLAY — Cultura, pensamiento y creación";
+  const titleEn = "OPEN PLAY — Culture, thought & creation";
+  const descEs = "OPEN PLAY: un espacio para explorar el pensamiento, la imaginación y las expresiones culturales que dan sentido a nuestra experiencia humana.";
+  const descEn = "OPEN PLAY: a space to explore thought, imagination and cultural expressions that give meaning to the human experience.";
   const setLanguage = lang => {
     const english = lang === "en";
     document.documentElement.lang = lang;
