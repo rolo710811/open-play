@@ -28,10 +28,18 @@
     submit.disabled=true;status.textContent=msg("Enviando tu comentario…","Sending your comment…");
     try{
       const response=await fetch(form.action,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)});
-      const result=await response.json();
-      if(!response.ok||!(result.success==="true"||result.success===true))throw new Error("not accepted");
+      const raw=await response.text();
+      let result={};
+      try{result=JSON.parse(raw);}catch{}
+      if(!response.ok||!(result.success==="true"||result.success===true)){
+        const reason=typeof result.message==="string"&&result.message.trim()?result.message.trim():"HTTP "+response.status;
+        throw new Error(reason);
+      }
       form.reset();status.textContent=msg("Tu comentario fue recibido y está pendiente de revisión. Gracias por participar.","Your comment was received and is awaiting review. Thank you for taking part.");
-    }catch{status.textContent=msg("No pudimos enviar el comentario. Inténtalo de nuevo más tarde.","We could not send your comment. Please try again later.");}
+    }catch(error){
+      const reason=error&&typeof error.message==="string"?error.message:"";
+      status.textContent=reason?msg("FormSubmit informa: "+reason,"FormSubmit reports: "+reason):msg("No se pudo conectar con FormSubmit. Comprueba tu conexión e inténtalo de nuevo.","Could not connect to FormSubmit. Check your connection and try again.");
+    }
     finally{submit.disabled=false;}
   });
   document.querySelectorAll(".language-option").forEach(button=>button.addEventListener("click",()=>window.setTimeout(render,0)));
