@@ -31,7 +31,7 @@
   design.id = "diseno";
   design.innerHTML = '<div class="section-head design-section-head"><div><p class="eyebrow red">DISEÑO · CULTURA · VIDA COTIDIANA</p><div class="design-title-line"><span class="design-section-icon" aria-hidden="true">▧</span><div><h2>Diseño: dar forma a las ideas y al espacio</h2><p class="section-sub">El diseño conecta pensamiento, función y sensibilidad. Explora cómo transformamos mensajes, objetos, interiores y ciudades mediante decisiones visuales, materiales y espaciales.</p></div></div></div></div>' +
     groups.map(g => '<div class="curated-category"><div class="section-head"><div><p class="eyebrow red">'+g.heading+'</p></div></div><div class="service-grid">'+g.items.map(card).join("")+'</div></div>').join("") +
-    "<aside class=\"editorial-promo\"><span class=\"editorial-promo-icon\" aria-hidden=\"true\">▦</span><div><p class=\"eyebrow red\">LECTURA OPEN PLAY</p><h3>Bauhaus: el punto de quiebre que cambió nuestra manera de diseñar</h3><p>Más que un estilo visual, una escuela que transformó la relación entre arte, oficio, industria y vida cotidiana.</p><a href=\"lecturas.html?tema=bauhaus\">Leer el artículo completo <span aria-hidden=\"true\">→</span></a></div></aside>" +
+
     '<p class="disclaimer">Selección editorial para explorar archivos y colecciones. La disponibilidad de imágenes y las condiciones de reutilización dependen de cada institución.</p>';
   const tech = document.createElement("section");
   tech.className = "section curated-design";
