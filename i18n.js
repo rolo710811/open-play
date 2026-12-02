@@ -1270,6 +1270,7 @@
   "Lee la historia completa": "Read the full story",
   "Lectura en preparación": "Coming soon"
 });
+  Object.assign(dictionary, {"HISTORIA CONTADA EN INGLÉS":"HISTORY TOLD IN ENGLISH","Escuchar un episodio destacado":"Listen to a featured episode"});
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
