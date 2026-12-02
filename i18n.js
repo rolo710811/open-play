@@ -1247,6 +1247,13 @@
   "Me gustaría que cada visita deje algo: una idea, una imagen, una pregunta, un artista por conocer o un tema que despierte el deseo de investigar más. No hace falta saberlo todo para comenzar; basta con mantener la curiosidad abierta.": "I hope every visit leaves something behind: an idea, an image, a question, an artist to discover or a topic that inspires further research. You do not need to know everything to begin; you only need to keep your curiosity open.",
   "© 2026 OPEN PLAY. Creado y desarrollado por Rolando Camelo. Todos los derechos reservados sobre la identidad, el diseño y la selección editorial original de esta plataforma. OPEN PLAY es un proyecto independiente y no reclama propiedad sobre películas, documentales, fotografías, obras de arte, marcas, logotipos ni materiales de terceros; estos pertenecen a sus respectivos titulares y se enlazan a sus fuentes oficiales. La reproducción, descarga y reutilización de cada contenido se rige por las condiciones y licencias de su propietario.": "© 2026 OPEN PLAY. Created and developed by Rolando Camelo. All rights reserved in the identity, design and original editorial selection of this platform. OPEN PLAY is an independent project and does not claim ownership of films, documentaries, photographs, artworks, trademarks, logos or third-party materials; these belong to their respective rights holders and are linked to their official sources. Reproduction, downloading and reuse of each item are governed by its owner's terms and licences."
 });
+  Object.assign(dictionary, {
+  "Cine": "Cinema",
+  "Ciencia": "Science",
+  "Inclusión y aprendizaje": "Inclusion and learning",
+  "Inglés": "English",
+  "varios": "Various languages"
+});
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
@@ -1970,6 +1977,7 @@
   "Aracataca, 1917 · Bogotá, 1998. Photographer, photojournalist, artist and cultural promoter.": "Aracataca, 1917 · Bogotá, 1998. Fotógrafo, reportero gráfico, artista y promotor cultural.",
   "An open window to knowledge": "Una ventana abierta al conocimiento"
 });
+  Object.assign(reverseDictionary, {"Cinema":"Cine","Science":"Ciencia","Inclusion and learning":"Inclusión y aprendizaje","English":"Inglés","Various languages":"varios"});
   const translateDynamic = (value, english) => {
     const clean = normalize(value);
     if (english) {
