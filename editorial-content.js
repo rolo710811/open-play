@@ -5,6 +5,12 @@ window.OPEN_PLAY_ARTICLES = {
       "category": "MÚSICA · HISTORIA SOCIAL",
       "title": "El blues: cuando una comunidad convirtió la experiencia en música",
       "dek": "Antes de convertirse en una raíz del jazz, el rhythm and blues y el rock, el blues fue una forma de expresión nacida de la experiencia afroamericana en el sur de Estados Unidos. Su historia también habla de memoria, migración, trabajo y dignidad.",
+            "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mississippi_John_Hurt,_blues_singer,_in_NYC.jpg",
+        "alt": "Mississippi John Hurt, cantante y guitarrista de blues, fotografiado en Nueva York en 1965.",
+        "credit": "Bernard Gotfryd, Mississippi John Hurt, New York, 1965. Library of Congress.",
+        "sourceUrl": "https://www.loc.gov/item/2020731157/"
+      },
       "sections": [
         [
           "Una música que no nació en un escenario",
@@ -48,6 +54,12 @@ window.OPEN_PLAY_ARTICLES = {
       "category": "MUSIC · SOCIAL HISTORY",
       "title": "The blues: when a community turned lived experience into music",
       "dek": "Before becoming a root of jazz, rhythm and blues, and rock, the blues was a form of expression shaped by African American life in the southern United States. Its story is also about memory, migration, work, and dignity.",
+            "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mississippi_John_Hurt,_blues_singer,_in_NYC.jpg",
+        "alt": "Mississippi John Hurt, blues singer and guitarist, photographed in New York in 1965.",
+        "credit": "Bernard Gotfryd, Mississippi John Hurt, New York, 1965. Library of Congress.",
+        "sourceUrl": "https://www.loc.gov/item/2020731157/"
+      },
       "sections": [
         [
           "A music that was not born on a stage",
