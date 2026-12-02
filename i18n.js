@@ -404,6 +404,16 @@
     "Fantasía · Ciencia ficción":"Fantasy · Science fiction",
     "Película · Drama":"Film · Drama"
   };
+  Object.assign(dictionary, {
+  "LECTURA DESTACADA · HISTORIA DE LA FOTOGRAFÍA": "FEATURED READING · HISTORY OF PHOTOGRAPHY",
+  "Fotografía: cuando la luz se convirtió en memoria": "Photography: when light became memory",
+  "De los primeros retratos a la imagen digital: una historia de arte, tecnología y memoria.": "From early portraits to digital images: a history of art, technology and memory.",
+  "La fotografía no solo permitió conservar lo que vemos. Transformó la manera en que las personas construyen recuerdos, documentan acontecimientos y cuentan sus propias historias. Desde las primeras placas del siglo XIX hasta las imágenes digitales, cada avance técnico abrió nuevas posibilidades y también nuevas preguntas sobre la verdad y la representación.": "Photography did more than preserve what we see. It transformed how people build memories, document events and tell their own stories. From the first nineteenth-century plates to digital images, each technical advance opened new possibilities and raised new questions about truth and representation.",
+  "Esta lectura recorre sus principales transformaciones y propone mirar las fotografías con curiosidad, contexto y sentido crítico.": "This reading follows photography’s major transformations and invites us to look at images with curiosity, context and critical thought.",
+  "Leer la historia completa": "Read the full story",
+  "Imagen: daguerrotipo anónimo, hacia 1850. Musée d’Orsay.": "Image: anonymous daguerreotype, c. 1850. Musée d’Orsay.",
+  "Consultar la ficha y sus condiciones de uso.": "View the object record and its terms of use."
+});
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
