@@ -208,3 +208,124 @@ window.OPEN_PLAY_ARTICLES.en.photography = {
     ]
   ]
 };
+
+
+/* OPEN PLAY · Nueva lectura destacada: arte. */
+window.OPEN_PLAY_ARTICLES.es.art = {
+  "category": "ARTE · HISTORIA Y CULTURA VISUAL",
+  "title": "El arte: una forma de mirar y comprender el mundo",
+  "dek": "El arte no es solamente una colección de objetos bellos. Es una manera de interpretar la experiencia humana, conservar memorias, expresar conflictos y abrir preguntas. Cada obra nace de un tiempo y un lugar, pero puede seguir dialogando con personas de otras generaciones.",
+  "image": {
+    "url": "https://cdn.sanity.io/images/cctd4ker/production/f9b94dd2401dc0c3cf75402dd0ae714a666d3332-760x583.jpg?auto=format&fit=clip&q=75&w=2048",
+    "alt": "The Harvesters, pintura de Pieter Bruegel el Viejo de 1565: campesinos trabajan y descansan entre campos de trigo bajo un gran árbol.",
+    "credit": "Pieter Bruegel the Elder, The Harvesters, 1565. The Metropolitan Museum of Art; imagen identificada como Open Access.",
+    "sourceUrl": "https://www.metmuseum.org/policies/image-resources"
+  },
+  "sections": [
+    [
+      "El arte comienza con una mirada",
+      "Una obra de arte puede representar el mundo, transformarlo o cuestionar la forma en que lo entendemos. Una pintura, una escultura, una fotografía, una instalación o una pieza digital no comunican únicamente por su tema: también lo hacen mediante la forma, el material, el color, el ritmo, la escala y el espacio. Aprender a mirar implica detenerse y observar cómo se construye esa experiencia."
+    ],
+    [
+      "No existe una sola historia del arte",
+      "Durante mucho tiempo, muchos relatos presentaron la historia del arte como una secuencia centrada en Europa. Hoy la investigación amplía esa mirada y estudia las tradiciones de África, Asia, América, Oceanía y los pueblos originarios, además de los intercambios entre culturas. Las obras se comprenden mejor cuando se estudian sus contextos, sus comunidades y las relaciones históricas que hicieron posible su creación."
+    ],
+    [
+      "Las obras hablan de su tiempo",
+      "El arte está conectado con la vida social. La religión, la política, el comercio, los sistemas de poder, las migraciones, los avances científicos y los cambios tecnológicos influyen en los temas y las formas de creación. En The Harvesters, por ejemplo, Pieter Bruegel el Viejo representa el trabajo agrícola y los ritmos de la vida campesina del siglo XVI. La escena permite observar tanto decisiones pictóricas como aspectos de una sociedad."
+    ],
+    [
+      "Técnica, material y oficio también cuentan",
+      "Los materiales no son simples soportes. Piedra, madera, pigmentos, papel, metal, textiles, fotografía, sonido y código digital ofrecen posibilidades diferentes y plantean límites. Las técnicas requieren conocimientos, herramientas y procesos de trabajo. Observar cómo se hizo una obra ayuda a entender por qué tiene determinada apariencia y qué decisiones tomó su creador."
+    ],
+    [
+      "Del museo al espacio público y digital",
+      "Museos, archivos, galerías, bibliotecas y espacios comunitarios conservan y comparten obras, pero también influyen en la manera en que se interpretan. Las exposiciones seleccionan, ordenan y relacionan piezas; los catálogos aportan información; los archivos permiten investigar procedencias y contextos. Las colecciones digitales amplían el acceso, aunque las condiciones de reproducción y reutilización deben revisarse en cada obra."
+    ],
+    [
+      "Aprender a observar sin buscar una respuesta única",
+      "Una primera lectura puede comenzar con preguntas sencillas: ¿qué veo?, ¿cómo está organizada la composición?, ¿qué materiales reconozco?, ¿qué sensaciones produce?, ¿qué contexto conozco y qué información me falta? Después podemos comparar interpretaciones y consultar fuentes. El objetivo no es encontrar una única explicación correcta, sino construir una mirada informada, sensible y abierta a la discusión."
+    ],
+    [
+      "El arte como memoria y posibilidad",
+      "Las obras conservan rastros de ideas, técnicas, conflictos y formas de vida. También imaginan futuros y permiten ensayar otras maneras de relacionarnos con el mundo. Acercarse al arte es entrar en conversación con personas y culturas que quizá vivieron en circunstancias muy distintas, pero dejaron preguntas que todavía nos conciernen."
+    ]
+  ],
+  "refs": [
+    [
+      "The Metropolitan Museum of Art · Heilbrunn Timeline of Art History",
+      "https://www.metmuseum.org/essays/timeline-of-art-history"
+    ],
+    [
+      "The Metropolitan Museum of Art · Open Access",
+      "https://www.metmuseum.org/hubs/open-access"
+    ],
+    [
+      "The Metropolitan Museum of Art · Image and Data Resources",
+      "https://www.metmuseum.org/policies/image-resources"
+    ],
+    [
+      "Smithsonian Collections Search Center · About the collections",
+      "https://collections.si.edu/search/about.htm"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.art = {
+  "category": "ART · HISTORY AND VISUAL CULTURE",
+  "title": "Art: a way of seeing and understanding the world",
+  "dek": "Art is more than a collection of beautiful objects. It is a way to interpret human experience, preserve memory, express conflict and open questions. Each work emerges from a particular time and place, yet it can continue to speak to people across generations.",
+  "image": {
+    "url": "https://cdn.sanity.io/images/cctd4ker/production/f9b94dd2401dc0c3cf75402dd0ae714a666d3332-760x583.jpg?auto=format&fit=clip&q=75&w=2048",
+    "alt": "The Harvesters, a 1565 painting by Pieter Bruegel the Elder: farm workers labour and rest among wheat fields beneath a large tree.",
+    "credit": "Pieter Bruegel the Elder, The Harvesters, 1565. The Metropolitan Museum of Art; image identified as Open Access.",
+    "sourceUrl": "https://www.metmuseum.org/policies/image-resources"
+  },
+  "sections": [
+    [
+      "Art begins with looking",
+      "A work of art may represent the world, transform it or question how we understand it. A painting, sculpture, photograph, installation or digital work communicates not only through its subject but also through form, material, colour, rhythm, scale and space. Learning to look means slowing down and noticing how an experience is constructed."
+    ],
+    [
+      "There is no single history of art",
+      "For a long time, many accounts presented art history as a sequence centred on Europe. Research now broadens that perspective by studying traditions from Africa, Asia, the Americas, Oceania and Indigenous peoples, as well as exchanges between cultures. Works become more meaningful when we consider their contexts, communities and the historical relationships that made their creation possible."
+    ],
+    [
+      "Works speak about their time",
+      "Art is connected to social life. Religion, politics, trade, systems of power, migration, scientific advances and technological change influence the subjects and forms of creative work. In The Harvesters, for example, Pieter Bruegel the Elder depicts agricultural labour and the rhythms of sixteenth-century rural life. The scene invites us to examine both pictorial choices and aspects of a society."
+    ],
+    [
+      "Technique, material and craft matter",
+      "Materials are not simply supports. Stone, wood, pigments, paper, metal, textiles, photography, sound and digital code offer different possibilities and impose different limits. Techniques require knowledge, tools and processes. Looking at how a work was made helps us understand its appearance and the decisions behind it."
+    ],
+    [
+      "From museums to public and digital spaces",
+      "Museums, archives, galleries, libraries and community spaces preserve and share works, while also shaping how they are interpreted. Exhibitions select, arrange and connect objects; catalogues provide information; archives help researchers investigate provenance and context. Digital collections broaden access, although reproduction and reuse conditions must be checked for each work."
+    ],
+    [
+      "Learning to observe without seeking one answer",
+      "A first reading can begin with simple questions: What do I see? How is the composition organized? Which materials can I recognize? What does it make me feel? What context do I know, and what information is missing? We can then compare interpretations and consult reliable sources. The aim is not to find one correct explanation, but to develop an informed, sensitive and open-minded perspective."
+    ],
+    [
+      "Art as memory and possibility",
+      "Works preserve traces of ideas, techniques, conflicts and ways of life. They also imagine futures and allow us to test other ways of relating to the world. Approaching art means entering a conversation with people and cultures that may have lived in very different circumstances, yet left questions that still concern us."
+    ]
+  ],
+  "refs": [
+    [
+      "The Metropolitan Museum of Art · Heilbrunn Timeline of Art History",
+      "https://www.metmuseum.org/essays/timeline-of-art-history"
+    ],
+    [
+      "The Metropolitan Museum of Art · Open Access",
+      "https://www.metmuseum.org/hubs/open-access"
+    ],
+    [
+      "The Metropolitan Museum of Art · Image and Data Resources",
+      "https://www.metmuseum.org/policies/image-resources"
+    ],
+    [
+      "Smithsonian Collections Search Center · About the collections",
+      "https://collections.si.edu/search/about.htm"
+    ]
+  ]
+};
