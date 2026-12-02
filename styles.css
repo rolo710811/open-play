@@ -341,3 +341,12 @@ html.high-contrast .featured-person-card,html.high-contrast .community-status{ba
 html.light-mode .article-body,html.light-mode .article-body h2{color:#222}
 html.light-mode .article-hero-image figcaption{color:#555}
 @media(max-width:700px){.article-page{padding:30px 5% 55px}.article-page h1{font-size:36px}.article-body{font-size:15px}}
+
+/* Curated design and digital-art sections */
+.curated-category{margin-top:28px}
+.curated-category .section-head{margin:0 0 12px}
+.curated-category .section-head .eyebrow{font-size:10px;letter-spacing:1.5px}
+.curated-design .service-grid{margin-top:18px}
+.curated-design .service-card{min-height:112px}
+.curated-design .service-mark{min-width:66px;text-align:center}
+@media(max-width:700px){.curated-category{margin-top:22px}.curated-design .service-card{min-height:100px}}
