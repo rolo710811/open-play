@@ -2005,7 +2005,9 @@
   };
   const collect = root => {
     if (!root) return;
+    const managedEditorialNode = node => node?.parentElement?.closest("[data-leo-language], #lectura");
     if (root.nodeType === Node.TEXT_NODE) {
+      if (managedEditorialNode(root)) return;
       const value = normalize(root.nodeValue);
       if (value && (dictionary[value] || reverseDictionary[value] || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value) || value.startsWith("Accesibilidad: ") || value.startsWith("Accessibility: "))) {
         if (!textNodes.has(root)) textNodes.set(root, root.nodeValue);
@@ -2015,19 +2017,23 @@
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     while (walker.nextNode()) {
       const node = walker.currentNode;
+      if (managedEditorialNode(node)) continue;
       const value = normalize(node.nodeValue);
       if (value && (dictionary[value] || reverseDictionary[value] || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value) || value.startsWith("Accesibilidad: ") || value.startsWith("Accessibility: "))) {
         if (!textNodes.has(node)) textNodes.set(node, node.nodeValue);
       }
     }
     const elements = root.nodeType === Node.ELEMENT_NODE ? [root, ...root.querySelectorAll("*")] : [...root.querySelectorAll("*")];
-    elements.forEach(el => ["placeholder","aria-label","title","alt"].forEach(attr => {
+    elements.forEach(el => {
+      if (el.closest("[data-leo-language], #lectura")) return;
+      ["placeholder","aria-label","title","alt"].forEach(attr => {
       const value = el.getAttribute(attr);
       if (value && (dictionary[normalize(value)] || reverseDictionary[normalize(value)] || value.startsWith("Visitar fuente oficial: ") || value.startsWith("Visit official source: "))) {
         if (!attributeNodes.has(el)) attributeNodes.set(el,{});
         if (!(attr in attributeNodes.get(el))) attributeNodes.get(el)[attr] = value;
       }
-    }));
+    });
+    });
   };
   collect(document.body);
   const attrs = [
