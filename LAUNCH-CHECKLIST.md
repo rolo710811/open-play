@@ -7,7 +7,7 @@ Last updated: 2026-12-02
 - [x] Publish bilingual legal and transparency page (initial project policy; not legal advice).
 - [x] Add robots.txt and sitemap.xml.
 - [x] Add canonical and social metadata to key pages.
-- [x] Add an asset-rights register with known homepage images marked for verification.
+- [x] Add an asset-rights register with 41 direct image assets identified so far (homepage, editorial articles and dynamic thumbnails); every entry remains pending verification.
 - [ ] Verify every image, thumbnail, illustration, video embed and third-party media item against its exact source record and licence.
 - [ ] Obtain written permission or replace any item whose licence/permission cannot be confirmed.
 - [ ] Confirm attribution and share-alike obligations for Creative Commons items.
