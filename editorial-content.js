@@ -87,3 +87,124 @@ window.OPEN_PLAY_ARTICLES = {
     }
   }
 };
+
+
+/* OPEN PLAY · Nueva lectura destacada: fotografía. */
+window.OPEN_PLAY_ARTICLES.es.photography = {
+  "category": "FOTOGRAFÍA · HISTORIA VISUAL",
+  "title": "Fotografía: cuando la luz se convirtió en memoria",
+  "dek": "Desde las primeras placas del siglo XIX hasta las imágenes digitales que circulan hoy, la fotografía ha cambiado nuestra manera de observar, recordar y contar el mundo. Su historia es también una historia de tecnología, arte, periodismo y poder.",
+  "image": {
+    "url": "https://cdn.mediatheque.epmoo.fr/link/3c9igq/qud1bx8tooq8a1s.jpg",
+    "alt": "Daguerrotipo de una joven sentada, realizado aproximadamente en 1850; retrato monocromo enmarcado en una placa.",
+    "credit": "Daguerrotipo anónimo, Jeune femme assise, hacia 1850. Imagen consultada en la colección del Musée d’Orsay.",
+    "sourceUrl": "https://www.musee-orsay.fr/fr/oeuvres/jeune-femme-assise-27329"
+  },
+  "sections": [
+    [
+      "Antes de la cámara: aprender a fijar la luz",
+      "Durante siglos, artistas y científicos estudiaron cómo proyectar imágenes mediante la cámara oscura. El gran desafío era conservar esa proyección. En el siglo XIX, Nicéphore Niépce, Louis Daguerre y William Henry Fox Talbot participaron —con métodos distintos— en los experimentos que hicieron posible fijar imágenes sobre superficies sensibles a la luz. En 1839, la presentación pública del daguerrotipo marcó un momento decisivo para la difusión de la fotografía."
+    ],
+    [
+      "Una imagen única y una nueva forma de reproducir",
+      "El daguerrotipo producía una imagen detallada sobre una placa metálica y cada pieza era única. Otros procesos, como el calotipo de Talbot, incorporaron el negativo y permitieron obtener múltiples copias. Con el tiempo llegaron nuevas emulsiones, placas de vidrio, película flexible y cámaras más fáciles de transportar. Cada avance modificó quién podía fotografiar, qué podía registrarse y cómo circulaban las imágenes."
+    ],
+    [
+      "El retrato: identidad, familia y memoria",
+      "La fotografía transformó la manera en que las personas representaban su identidad. Los estudios de retrato, los álbumes familiares y las fotografías de comunidades hicieron posible conservar rostros y momentos que antes dependían de la pintura o del recuerdo oral. Sin embargo, una imagen nunca está fuera de su contexto: también puede reflejar jerarquías sociales, convenciones culturales y relaciones desiguales entre quien fotografía y quien aparece frente a la cámara."
+    ],
+    [
+      "La fotografía salió a la calle",
+      "A medida que los equipos se hicieron más manejables, la cámara acompañó expediciones, guerras, transformaciones urbanas y escenas de la vida cotidiana. La fotografía documental y el fotoperiodismo ampliaron el registro de la realidad, mientras que las vanguardias exploraron el montaje, la abstracción, el movimiento y nuevas formas de composición. La imagen se convirtió en documento, argumento, obra artística y herramienta de comunicación masiva."
+    ],
+    [
+      "Del cuarto oscuro a la imagen digital",
+      "La fotografía digital cambió el proceso de captura, edición, almacenamiento y circulación. Hoy una imagen puede producirse, modificarse y compartirse en segundos; los teléfonos integran varias cámaras y programas que calculan enfoque, exposición y color. Estas posibilidades no eliminan las decisiones humanas: encuadre, selección, edición y contexto siguen influyendo en lo que una fotografía comunica."
+    ],
+    [
+      "Mirar también significa verificar",
+      "Una fotografía puede informar, conmover, persuadir o manipular. Para leerla críticamente conviene preguntar quién la realizó, cuándo y dónde, con qué propósito, qué queda fuera del encuadre y si ha sido editada. En el entorno digital también debemos distinguir entre una fotografía documental, una imagen compuesta y una imagen generada artificialmente. La alfabetización visual es hoy parte de la cultura y del pensamiento crítico."
+    ],
+    [
+      "La memoria no está solamente en la imagen",
+      "Los archivos fotográficos preservan huellas de personas, territorios y acontecimientos, pero su valor depende también de la descripción, la identificación y el cuidado de los originales. Fechas, nombres, lugares y procedencias ayudan a que una imagen pueda investigarse y comprenderse. Fotografiar es producir una imagen; conservarla y contextualizarla permite que siga hablando a otras generaciones."
+    ]
+  ],
+  "refs": [
+    [
+      "The Metropolitan Museum of Art · The Daguerreian Era and Early American Photography on Paper, 1839–60",
+      "https://www.metmuseum.org/essays/the-daguerreian-era-and-early-american-photography-on-paper-1839-1860"
+    ],
+    [
+      "The Metropolitan Museum of Art · Department of Photographs",
+      "https://www.metmuseum.org/departments/photographs"
+    ],
+    [
+      "Library of Congress · Prints and Photographs Online Catalog: About",
+      "https://www.loc.gov/pictures/about/"
+    ],
+    [
+      "The Metropolitan Museum of Art · New Vision Photography",
+      "https://www.metmuseum.org/essays/the-new-vision-of-photography"
+    ]
+  ]
+};
+window.OPEN_PLAY_ARTICLES.en.photography = {
+  "category": "PHOTOGRAPHY · VISUAL HISTORY",
+  "title": "Photography: when light became memory",
+  "dek": "From the first nineteenth-century plates to the digital images we share today, photography has changed how we observe, remember and tell the story of the world. Its history is also a history of technology, art, journalism and power.",
+  "image": {
+    "url": "https://cdn.mediatheque.epmoo.fr/link/3c9igq/qud1bx8tooq8a1s.jpg",
+    "alt": "Daguerreotype of a seated young woman, made around 1850; a monochrome portrait in a framed plate.",
+    "credit": "Anonymous daguerreotype, Jeune femme assise, c. 1850. Image consulted in the Musée d’Orsay collection.",
+    "sourceUrl": "https://www.musee-orsay.fr/fr/oeuvres/jeune-femme-assise-27329"
+  },
+  "sections": [
+    [
+      "Before the camera: learning to fix light",
+      "For centuries, artists and scientists studied how to project images through the camera obscura. The great challenge was preserving that projection. In the nineteenth century, Nicéphore Niépce, Louis Daguerre and William Henry Fox Talbot took part—in different ways—in the experiments that made it possible to fix images on light-sensitive surfaces. The public presentation of the daguerreotype in 1839 marked a decisive moment in photography’s wider circulation."
+    ],
+    [
+      "A unique image and a new way to make copies",
+      "The daguerreotype produced a detailed image on a metal plate, and each plate was unique. Other processes, such as Talbot’s calotype, introduced the negative and made multiple prints possible. New emulsions, glass plates, flexible film and more portable cameras followed. Each advance changed who could take photographs, what could be recorded and how images travelled."
+    ],
+    [
+      "Portraiture: identity, family and memory",
+      "Photography transformed the ways people represented themselves. Portrait studios, family albums and photographs of communities made it possible to preserve faces and moments that had once depended on painting or oral memory. Yet no image exists outside its context: photographs can also reflect social hierarchies, cultural conventions and unequal relationships between the person behind the camera and the person in front of it."
+    ],
+    [
+      "Photography moved into the street",
+      "As equipment became more portable, cameras accompanied expeditions, wars, urban change and everyday life. Documentary photography and photojournalism expanded the visual record, while avant-garde artists explored montage, abstraction, movement and new forms of composition. The image became a document, an argument, an artwork and a tool of mass communication."
+    ],
+    [
+      "From the darkroom to the digital image",
+      "Digital photography changed the capture, editing, storage and circulation of images. Today a photograph can be made, altered and shared in seconds; phones combine several cameras with software that calculates focus, exposure and colour. These possibilities do not remove human decisions: framing, selection, editing and context still shape what a photograph communicates."
+    ],
+    [
+      "Looking also means verifying",
+      "A photograph can inform, move, persuade or manipulate. To read it critically, ask who made it, when and where, for what purpose, what lies outside the frame and whether it has been edited. In digital environments we must also distinguish documentary photographs from composites and AI-generated images. Visual literacy is now part of culture and critical thinking."
+    ],
+    [
+      "Memory lives beyond the image",
+      "Photographic archives preserve traces of people, places and events, but their value also depends on description, identification and care for original materials. Dates, names, locations and provenance help make an image researchable and understandable. Taking a photograph creates an image; preserving and contextualizing it allows that image to speak to future generations."
+    ]
+  ],
+  "refs": [
+    [
+      "The Metropolitan Museum of Art · The Daguerreian Era and Early American Photography on Paper, 1839–60",
+      "https://www.metmuseum.org/essays/the-daguerreian-era-and-early-american-photography-on-paper-1839-1860"
+    ],
+    [
+      "The Metropolitan Museum of Art · Department of Photographs",
+      "https://www.metmuseum.org/departments/photographs"
+    ],
+    [
+      "Library of Congress · Prints and Photographs Online Catalog: About",
+      "https://www.loc.gov/pictures/about/"
+    ],
+    [
+      "The Metropolitan Museum of Art · New Vision Photography",
+      "https://www.metmuseum.org/essays/the-new-vision-of-photography"
+    ]
+  ]
+};
