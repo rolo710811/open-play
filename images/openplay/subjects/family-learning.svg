@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Aprendizaje</title><desc id="desc">Ilustración original sobre aprendizaje, curiosidad y experiencias familiares.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#273b52"/><stop offset="1" stop-color="#8a6a43"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="1010" cy="140" r="210" fill="#e7c57e" opacity=".18"/><circle cx="120" cy="720" r="270" fill="#000" opacity=".14"/>
+<g transform="translate(280 170)"><path d="M70 130Q280 30 490 130V430Q280 340 70 430Z" fill="#f4e7c7"/><path d="M490 130Q700 30 910 130V430Q700 340 490 430Z" fill="#d8c59e"/><path d="M490 130V430" stroke="#273b52" stroke-width="12"/><circle cx="260" cy="245" r="75" fill="#d36d4f"/><circle cx="710" cy="245" r="75" fill="#557f78"/><path d="M205 340h110M655 340h110" stroke="#273b52" stroke-width="18" stroke-linecap="round"/></g>
+<path d="M0 630Q280 560 520 660T1200 620V800H0Z" fill="#070707" opacity=".2"/>
+<text x="64" y="92" fill="#fff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">OPEN PLAY · ORIGINAL ARTWORK</text>
+<text x="64" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="2">APRENDIZAJE</text>
+</svg>
