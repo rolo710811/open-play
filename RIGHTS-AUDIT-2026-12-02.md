@@ -1,0 +1,59 @@
+# OPEN PLAY — Rights audit
+Audit date: 2026-12-02
+Scope: third-party images and image URLs listed in `rights-register.csv` and found in the current homepage, editorial content, design script and Leo Matiz page.
+Status: preliminary source-and-license review. This is not a legal opinion and does not replace permission from a rights holder where required.
+
+## Summary
+
+- The register contains 41 data rows, but it is not consistently valid CSV: at least one record contains unquoted commas that shift columns, and the Mississippi John Hurt image is duplicated (IMG-006 / IMG-011).
+- The site code contains repeat uses of several images, so the 41 register rows should not be interpreted as 41 unique works.
+- Three high-confidence reuse cases were found in official or institutional records: The Met's The Harvesters (Public Domain / Open Access); the Library of Congress Mississippi John Hurt photograph (Rights Advisory: “No known restrictions on publication”); and the Library of Congress photograph of the Capitol militia (Rights Advisory: “No known restrictions on publication”).
+- The Tolstoy photograph is marked Public Domain on its Wikimedia Commons file page, with a rationale based on the photographer's death in 1944 and public-domain status in countries with life-plus-80-years-or-less terms. Canada currently has a life-plus-70-year term for general works; this supports public-domain status in Canada, subject to the precise applicable rule and any separate restoration issues.
+- The Bauhaus exterior photograph by A. Savin is licensed under the Free Art License (FAL 1.3). It requires attribution and compliance with that licence; the Commons file page asks for the credit “A.Savin, Wikipedia”. Verify the exact credit is visible next to every use.
+- The 26 Unsplash CDN image URLs in discover.js are hosted on images.unsplash.com. Unsplash's standard licence permits free commercial and non-commercial use without mandatory attribution, but the individual source pages and any model/property-release issues have not been identified. Keep them conditional until the precise photo pages and subject context are documented.
+- Several other assets have no verified item-level licence or reproduction permission and should be held from publication until cleared or replaced.
+
+## Item-level findings
+
+| Asset / work | Finding | Action |
+|---|---|---|
+| The Harvesters, Pieter Bruegel the Elder, Met object 19.164 | Met object page identifies the painting as Public Domain and says Open Access public-domain images may be used without restriction or fee. | May remain. Credit the artist, title, date, The Metropolitan Museum of Art and object page. |
+| Mississippi John Hurt, Bernard Gotfryd, LOC item 2020731157 | LOC record gives photographer/date and “No known restrictions on publication”. | May remain with accurate caption and direct LOC item link. Correct the register's duplicated/misaligned entry. |
+| The Capitol a barrack / D.C. Militia, John Wood, LOC item 2009631455 | LOC record gives title, photographer/date and “No known restrictions on publication”. | May remain with corrected title, photographer, date and LOC item link. |
+| Leo Tolstoy portrait, Prokudin-Gorsky, 1908 | Commons file page identifies photographer, date and Public Domain Mark / public-domain rationale. | May remain provisionally with photographer, title/date and Commons source credit; retain territorial-rights note in register. |
+| Bauhaus main building, A. Savin, 2022 | Commons file page states Free Art License; attribution wording “A.Savin, Wikipedia”. | May remain only if required attribution is displayed and FAL conditions are followed. Verify each use. |
+| Leo Matiz portrait from Fundación Leo Matiz | Foundation page identifies the subject and promotes preservation/dissemination, but the page does not itself grant a reuse licence for this specific portrait. | Hold/remove the image until written permission or a specific reuse licence is obtained. A source credit alone is insufficient. |
+| Daguerreotype from EPMOO media library | Exact catalogue item, photographer, rights holder and reuse terms not established. | Hold/remove until the catalogue record and terms are verified. |
+| Mounted Police Charge, 1896 | Current asset URL is a LOC image service, but the exact LOC catalogue record and its rights advisory were not established in this audit. A third-party mirror describes the work as public domain, which is not sufficient by itself. | Hold until exact LOC item record is identified; otherwise replace. |
+| Marvel exhibition photograph | The Commons file page and licence could not be reliably retrieved during this review; visible credit on the homepage card is also unconfirmed. | Hold until exact file page, licence, creator, attribution and share-alike requirements are confirmed. |
+| Eta Carinae / Hubble image | NASA's general media policy permits many NASA images but explicitly excludes third-party copyrighted material unless separately cleared. The exact image's complete credit/rights notice was not verified. | Hold until exact NASA/ESA/Hubble source record and credit line are confirmed. |
+| LOC World Digital Library image in editorial-content.js | Exact object record and item-specific rights statement not matched to the image URL. | Hold until the catalogue record and rights statement are recorded. |
+| Met image DP104401.jpg in editorial-content.js | Exact object page and Open Access status for this particular image were not matched. The museum's general Open Access policy is not enough without confirming this image is marked Public Domain/Open Access. | Hold until exact object record is confirmed. |
+| Flickr image 9457838283_7a5a7faac4.jpg | Photographer, original Flickr page and licence were not identified from the CDN URL. | Hold until original Flickr page and licence are confirmed. |
+| LOC Comic Art image 02833u_enlarge.jpg | Exact item record and rights statement not established. | Hold until item-level LOC record is found. |
+| 26 Unsplash CDN thumbnails in discover.js (IMG-019–IMG-044) | Unsplash standard licence allows commercial and non-commercial use without mandatory attribution; however, exact photo pages and model/property-release context are not in the register. | Conditional: retain only after recording the individual Unsplash photo page and checking subject/property context. Add optional photographer credit where practical. |
+
+## Additional corrections
+
+1. Add the creator-supplied portrait `images/rolando-camelo.jpg` to the register as user-provided material, with the user's express permission for use on OPEN PLAY.
+2. Add the OPEN PLAY SVG icon/logo as original site artwork if it is used on pages or in the PWA.
+3. Normalize `rights-register.csv` into valid CSV with every field quoted where necessary. Repair the duplicate/misaligned Mississippi John Hurt record.
+4. Ensure every editorial image has a visible credit/caption and a link to the exact source record where practical. A bibliography link elsewhere in an article is not a substitute for an image credit.
+5. Do not rely on remote image hosting as evidence of permission. Keep a copy of the source record, licence text or written permission in the project archive.
+6. Check image rights separately from the rights to the underlying artwork, architecture, trademarks, identifiable people and private property depicted.
+
+## Sources checked
+
+- The Met, The Harvesters, object 19.164: https://www.metmuseum.org/art/collection/search/435809
+- The Met Open Access programme (described on the object page): https://www.metmuseum.org/about-the-met/policies-and-documents/open-access
+- Library of Congress, Mississippi John Hurt, item 2020731157: https://www.loc.gov/item/2020731157/
+- Library of Congress, The Capitol a barrack, item 2009631455: https://www.loc.gov/pictures/item/2009631455/
+- Wikimedia Commons, L.N. Tolstoy Prokudin-Gorsky: https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg
+- Wikimedia Commons, Bauhaus main building by A. Savin: https://commons.wikimedia.org/wiki/File:Dessau_asv2022-08_img23_Bauhaus.jpg
+- Unsplash License: https://unsplash.com/license
+- Unsplash releases and trademarks guidance: https://help.unsplash.com/en/articles/2612329-releases-and-trademarks
+- NASA Images and Media Usage Guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+## Launch gate
+
+Do not describe the image library as fully rights-cleared yet. The unresolved assets above should be removed/hidden or replaced before launch unless their exact licence or written permission is documented. This audit is a documented review of the current code and records, not a legal guarantee.
