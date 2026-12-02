@@ -1322,10 +1322,10 @@ window.OPEN_PLAY_ARTICLES.es.ulysses = {
   title: "James Joyce y Ulises: un día común convertido en una revolución literaria",
   dek: "Publicado en París en 1922, Ulises convirtió un día en Dublín en una exploración extraordinaria de la memoria, el lenguaje y la conciencia. Su lectura puede ser exigente, pero su influencia cambió para siempre las posibilidades de la novela moderna.",
   image: {
-    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Antique_book_page_turning.jpg",
-    alt: "Páginas de un libro antiguo pasando lentamente.",
-    credit: "Pics_Pd, Antique book page turning. Wikimedia Commons, CC0 1.0.",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Antique_book_page_turning.jpg"
+    url: "https://commons.wikimedia.org/wiki/Special:FilePath/Boland_Mills_Map.jpg?width=1400",
+    alt: "Mapa de Dublín con referencias a lugares vinculados con las obras de James Joyce.",
+    credit: "FrankFlanagan, Boland Mills Map. Wikimedia Commons, CC0 1.0.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Boland_Mills_Map.jpg"
   },
   sections: [
     ["Dublín como universo literario", "James Joyce nació en Dublín en 1882 y convirtió la ciudad en el gran territorio de su obra. En Ulises, la acción transcurre principalmente el 16 de junio de 1904. La fecha no es un simple dato: organiza el recorrido de los personajes por calles, casas, pubs y espacios públicos, mientras la ciudad aparece como un organismo hecho de recuerdos, conversaciones, sonidos y contrastes sociales."],
@@ -1347,10 +1347,10 @@ window.OPEN_PLAY_ARTICLES.en.ulysses = {
   title: "James Joyce and Ulysses: an ordinary day turned into a literary revolution",
   dek: "Published in Paris in 1922, Ulysses turned a day in Dublin into an extraordinary exploration of memory, language and consciousness. It can be demanding to read, but its influence changed the possibilities of the modern novel.",
   image: {
-    url: "https://commons.wikimedia.org/wiki/Special:Redirect/file/Antique_book_page_turning.jpg",
+    url: "https://commons.wikimedia.org/wiki/Special:FilePath/Boland_Mills_Map.jpg?width=1400",
     alt: "Pages of an old book slowly turning.",
-    credit: "Pics_Pd, Antique book page turning. Wikimedia Commons, CC0 1.0.",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Antique_book_page_turning.jpg"
+    credit: "FrankFlanagan, Boland Mills Map. Wikimedia Commons, CC0 1.0.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Boland_Mills_Map.jpg"
   },
   sections: [
     ["Dublin as a literary universe", "James Joyce was born in Dublin in 1882 and made the city the central territory of his work. In Ulysses, the action takes place mainly on 16 June 1904. The date is more than a detail: it organizes the characters’ movements through streets, homes, pubs and public spaces, while the city emerges as an organism made of memories, conversations, sounds and social contrasts."],
