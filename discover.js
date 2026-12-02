@@ -132,9 +132,9 @@
     search.addEventListener("input",update);
     update();
     const music=document.getElementById("musica");
-    main.insertBefore(section,music||null);
-    const nav=document.querySelector(".nav-group:last-of-type .nav-menu");
-    if(nav&&!nav.querySelector('a[href="#descubrir"]')){const a=document.createElement("a");a.href="#descubrir";a.textContent="Descubre por temas";nav.append(a);}
+    main.append(section);
+    const nav=document.querySelector(".main-nav");
+    if(nav&&!nav.querySelector('a[href="#descubrir"]')){const a=document.createElement("a");a.href="#descubrir";a.textContent="Discover by topic";nav.append(a);}
   };
   load().catch(error=>console.error("OPEN PLAY:",error));
 })();
