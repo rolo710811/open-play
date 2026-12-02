@@ -17,11 +17,11 @@ Status: preliminary source-and-license review. This is not a legal opinion and d
 
 | Asset / work | Finding | Action |
 |---|---|---|
-| The Harvesters, Pieter Bruegel the Elder, Met object 19.164 | Met object page identifies the painting as Public Domain and says Open Access public-domain images may be used without restriction or fee. | May remain. Credit the artist, title, date, The Metropolitan Museum of Art and object page. |
+| The Harvesters, Pieter Bruegel the Elder, Met object 19.164 | Met object page identifies the painting as Public Domain and says Open Access public-domain images may be used without restriction or fee. The exact CDN image file used on the site was not independently mapped to that object record. | Withheld from the current site until the exact image file is matched to the object record. |
 | Mississippi John Hurt, Bernard Gotfryd, LOC item 2020731157 | LOC record gives photographer/date and “No known restrictions on publication”. | May remain with accurate caption and direct LOC item link. Correct the register's duplicated/misaligned entry. |
 | The Capitol a barrack / D.C. Militia, John Wood, LOC item 2009631455 | LOC record gives title, photographer/date and “No known restrictions on publication”. | May remain with corrected title, photographer, date and LOC item link. |
-| Leo Tolstoy portrait, Prokudin-Gorsky, 1908 | Commons file page identifies photographer, date and Public Domain Mark / public-domain rationale. | May remain provisionally with photographer, title/date and Commons source credit; retain territorial-rights note in register. |
-| Bauhaus main building, A. Savin, 2022 | Commons file page states Free Art License; attribution wording “A.Savin, Wikipedia”. | May remain only if required attribution is displayed and FAL conditions are followed. Verify each use. |
+| Leo Tolstoy portrait, Prokudin-Gorsky, 1908 | Commons file page identifies photographer, date and Public Domain Mark / public-domain rationale; territorial application requires confirmation. | Withheld pending confirmation of the public-domain position applicable in Canada and intended territories. |
+| Bauhaus main building, 2022 | Commons file page indicates a Free Art License, but the site credit conflicts with the audit's recorded attribution and must be reconciled. | Withheld pending verification of the exact creator, file page, attribution and FAL conditions. |
 | Leo Matiz portrait from Fundación Leo Matiz | Foundation page identifies the subject and promotes preservation/dissemination, but the page does not itself grant a reuse licence for this specific portrait. | Hold/remove the image until written permission or a specific reuse licence is obtained. A source credit alone is insufficient. |
 | Daguerreotype from EPMOO media library | Exact catalogue item, photographer, rights holder and reuse terms not established. | Hold/remove until the catalogue record and terms are verified. |
 | Mounted Police Charge, 1896 | Current asset URL is a LOC image service, but the exact LOC catalogue record and its rights advisory were not established in this audit. A third-party mirror describes the work as public domain, which is not sufficient by itself. | Hold until exact LOC item record is identified; otherwise replace. |
@@ -31,7 +31,7 @@ Status: preliminary source-and-license review. This is not a legal opinion and d
 | Met image DP104401.jpg in editorial-content.js | Exact object page and Open Access status for this particular image were not matched. The museum's general Open Access policy is not enough without confirming this image is marked Public Domain/Open Access. | Hold until exact object record is confirmed. |
 | Flickr image 9457838283_7a5a7faac4.jpg | Photographer, original Flickr page and licence were not identified from the CDN URL. | Hold until original Flickr page and licence are confirmed. |
 | LOC Comic Art image 02833u_enlarge.jpg | Exact item record and rights statement not established. | Hold until item-level LOC record is found. |
-| 26 Unsplash CDN thumbnails in discover.js (IMG-019–IMG-044) | Unsplash standard licence allows commercial and non-commercial use without mandatory attribution; however, exact photo pages and model/property-release context are not in the register. | Conditional: retain only after recording the individual Unsplash photo page and checking subject/property context. Add optional photographer credit where practical. |
+| 26 Unsplash CDN thumbnails in discover.js (IMG-019–IMG-044) | Unsplash standard licence allows commercial and non-commercial use without mandatory attribution; however, exact photo pages and model/property-release context are not in the register. | Withheld from the current deployment. Restore only after recording each individual photo page and checking subject/property context. |
 
 ## Additional corrections
 
@@ -67,7 +67,7 @@ The following precautionary changes have now been committed to the safety branch
 - Withheld the Leo Matiz Foundation portrait, The Met Harvesters embed, EPMOO daguerreotype, Mounted Police Charge frame, Marvel exhibition photo and Hubble/NASA image from the homepage. Their editorial text remains.
 - Also withheld the Bauhaus building photo in `design.js` because the displayed creator credit conflicted with the rights-register/audit finding, and removed the NASA on The Commons/Flickr image in the technology feature pending item-level verification.
 - Withheld the Tolstoy portrait pending confirmation of the public-domain position applicable to Canada and other intended territories.
-- Removed unverified image objects from the editorial article data for the EPMOO daguerreotype, Met side chair, LOC Gutenberg Bible image, NASA/Flickr image and LOC comic-art image. The article renderer omits the image area when no cleared image is present.
+- Removed unverified image objects from the editorial article data for the EPMOO daguerreotype, Met side chair, LOC Gutenberg Bible image, NASA/Flickr image, LOC comic-art image, Tolstoy portrait and Marvel exhibition photograph. The article renderer omits the image area when no cleared image is present.
 - Retained the Mississippi John Hurt photograph (LOC item 2020731157) and the Capitol militia photograph (LOC item 2009631455), with source attribution and links.
 - The Leo Matiz biography remains available, but its photograph is temporarily omitted pending written permission or a specific reuse licence.
 - Added neutral placeholders and explicit notices where a homepage feature image was withheld.
