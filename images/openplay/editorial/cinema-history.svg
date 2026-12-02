@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Historia del cine</title><desc id="desc">Ilustración editorial original sobre el nacimiento del lenguaje cinematográfico.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c1e35"/><stop offset="1" stop-color="#713a3c"/></linearGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="1010" cy="140" r="210" fill="#efc26f" opacity=".18"/><circle cx="120" cy="720" r="270" fill="#000" opacity=".14"/>
+<g transform="translate(300 140)"><rect x="0" y="70" width="600" height="400" rx="20" fill="#10131c" stroke="#eac47d" stroke-width="14"/><rect x="36" y="108" width="528" height="324" fill="#d8d2bd"/><path d="M36 360l160-145 120 110 100-135 148 160v82H36Z" fill="#b65c4a"/><circle cx="405" cy="190" r="48" fill="#efc26f"/><g fill="#10131c"><rect x="60" y="0" width="90" height="58"/><rect x="190" y="0" width="90" height="58"/><rect x="320" y="0" width="90" height="58"/><rect x="450" y="0" width="90" height="58"/></g></g>
+<path d="M0 630Q280 560 520 660T1200 620V800H0Z" fill="#070707" opacity=".2"/>
+<text x="64" y="92" fill="#fff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">OPEN PLAY · ORIGINAL ARTWORK</text>
+<text x="64" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="2">HISTORIA DEL CINE</text>
+</svg>
