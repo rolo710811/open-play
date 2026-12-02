@@ -350,3 +350,13 @@ html.light-mode .article-hero-image figcaption{color:#555}
 .curated-design .service-card{min-height:112px}
 .curated-design .service-mark{min-width:66px;text-align:center}
 @media(max-width:700px){.curated-category{margin-top:22px}.curated-design .service-card{min-height:100px}}
+
+/* Dedicated History section */
+.history-intro-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0 38px}
+.history-theme{padding:20px;border:1px solid rgba(255,255,255,.13);border-radius:12px;background:rgba(255,255,255,.035);min-height:150px}
+.history-theme b{font-size:11px;letter-spacing:1.2px;color:var(--accent,#d84a3a)}
+.history-theme p{margin:12px 0 0;line-height:1.65;color:var(--muted,#b9b9b9);font-size:14px}
+.history-resources-head{margin-top:28px}
+.history-resources-head h3{font-size:clamp(20px,2.5vw,28px);margin:0}
+@media(max-width:900px){.history-intro-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.history-intro-grid{grid-template-columns:1fr;gap:10px}.history-theme{min-height:0;padding:17px}}
