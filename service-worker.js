@@ -1,4 +1,4 @@
-const CACHE_NAME = "open-play-shell-v35";
+const CACHE_NAME = "open-play-shell-v36";
 const APP_SHELL = [
   "./",
   "./index.html",
