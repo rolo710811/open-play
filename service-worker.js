@@ -1,4 +1,4 @@
-const CACHE_NAME = "open-play-shell-v36";
+const CACHE_NAME = "open-play-shell-v37";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -11,6 +11,7 @@ const APP_SHELL = [
   "./design.js",
   "./personaje-leo-matiz.html",
   "./leo-matiz-language.js",
+  "./community.js",
   "./lecturas.html",
   "./lecturas.js",
   "./editorial-content.js",
@@ -40,6 +41,12 @@ self.addEventListener("fetch", event => {
   const request = event.request;
   const url = new URL(request.url);
   if (request.method !== "GET" || url.origin !== self.location.origin) return;
+
+  // Approved community comments must always be fetched fresh after moderation.
+  if (url.pathname.endsWith("/community-approved.json")) {
+    event.respondWith(fetch(request, { cache: "no-store" }));
+    return;
+  }
 
   if (request.mode === "navigate") {
     event.respondWith(

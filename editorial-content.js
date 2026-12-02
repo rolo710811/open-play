@@ -1170,6 +1170,12 @@ window.OPEN_PLAY_ARTICLES.es.literature = {
   category: "LITERATURA · LEÓN TOLSTÓI E HISTORIA",
   title: "León Tolstói: la conciencia de un escritor ante la revolución rusa",
   dek: "Tolstói murió en 1910, siete años antes de las revoluciones de 1917. Sin embargo, sus preguntas sobre la desigualdad, el poder y la violencia siguieron resonando en una Rusia que estaba a punto de cambiar para siempre.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:FilePath/L.N.Tolstoy_Prokudin-Gorsky_Portrait.jpg?width=1400",
+    alt: "León Tolstói sentado en un sillón en Yasnaya Polyana, fotografiado por Serguéi Prokudin-Gorski en 1908.",
+    credit: "Serguéi Prokudin-Gorski, León Tolstói en Yasnaya Polyana, 1908. Wikimedia Commons, Public Domain Mark 1.0.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky_Portrait.jpg"
+  },
   
   sections: [
     ["La conciencia moral como pregunta literaria", "Hay algo extraordinario en la manera en que León Tolstói observa a sus personajes: no los deja tranquilos dentro de sus propias certezas. Los acompaña por salones aristocráticos, campos de batalla, casas humildes y conflictos familiares, pero tarde o temprano los enfrenta con una pregunta que parece sencilla y termina siendo incómoda: ¿cómo debería vivir una persona cuando el mundo que la rodea está construido sobre la desigualdad y el sufrimiento de otros? Esa inquietud atraviesa novelas como Guerra y paz y Anna Karénina, y se vuelve todavía más directa en sus escritos filosóficos y sociales."],
@@ -1191,6 +1197,12 @@ window.OPEN_PLAY_ARTICLES.en.literature = {
   category: "LITERATURE · LEO TOLSTOY AND HISTORY",
   title: "Leo Tolstoy: a writer's conscience in the face of the Russian Revolution",
   dek: "Tolstoy died in 1910, seven years before the revolutions of 1917. Yet his questions about inequality, power and violence continued to echo in a Russia on the verge of profound change.",
+  image: {
+    url: "https://commons.wikimedia.org/wiki/Special:FilePath/L.N.Tolstoy_Prokudin-Gorsky_Portrait.jpg?width=1400",
+    alt: "Leo Tolstoy seated in an armchair at Yasnaya Polyana, photographed by Sergei Prokudin-Gorsky in 1908.",
+    credit: "Sergei Prokudin-Gorsky, Leo Tolstoy at Yasnaya Polyana, 1908. Wikimedia Commons, Public Domain Mark 1.0.",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky_Portrait.jpg"
+  },
   
   sections: [
     ["Moral conscience as a literary question", "There is something remarkable about the way Leo Tolstoy looks at his characters: he never lets them remain comfortably inside their own certainties. He follows them through aristocratic drawing rooms, battlefields, humble homes and family conflicts, but sooner or later he confronts them with a question that sounds simple and becomes deeply uncomfortable: how should a person live when the world around them is built on the inequality and suffering of others? That unease runs through novels such as War and Peace and Anna Karenina, and becomes even more direct in his philosophical and social writings."],

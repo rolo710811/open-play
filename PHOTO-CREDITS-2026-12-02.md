@@ -35,3 +35,9 @@ The following photographs are embedded from their source collections; OPEN PLAY 
 - **Antique book page turning.jpg** — Pics_Pd, Wikimedia Commons. CC0 1.0. Used as a generic book photograph for the James Joyce / *Ulysses* reading, not as a reproduction of a specific edition. Source: https://commons.wikimedia.org/wiki/File:Antique_book_page_turning.jpg
 - **Art Gallery.jpg** — DDDmark, Wikimedia Commons. Public domain. Used as a contextual gallery photograph for the art and proportion reading. Source: https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg
 - **Vintage camera.jpg** — Pr7013, Wikimedia Commons. CC0 1.0. Used as a generic camera image on the Leo Matiz editorial profile; it is explicitly not a portrait or equipment attributed to Matiz. Source: https://commons.wikimedia.org/wiki/File:Vintage_camera.jpg
+
+
+## New editorial images — 2 December 2026
+
+- **Modular Data Center.jpg** — Tsgrayson, Wikimedia Commons. CC0 1.0 Universal Public Domain Dedication. Used as a contemporary contextual photograph for the digital art and technology feature. Source: https://commons.wikimedia.org/wiki/File:Modular_Data_Center.jpg
+- **L.N.Tolstoy Prokudin-Gorsky Portrait.jpg** — Sergei Prokudin-Gorsky, 1908. Wikimedia Commons, Public Domain Mark 1.0. Portrait used for the Leo Tolstoy editorial feature and article. Source: https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky_Portrait.jpg
