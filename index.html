@@ -40,6 +40,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="experience.css">
 </head>
 <body>
   <div class="accessibility-tools">
@@ -64,6 +65,54 @@
       <p class="accessibility-note">Tus preferencias se guardan en este dispositivo. La lectura en voz alta depende de las voces disponibles en tu navegador.</p>
     </section>
   </div>
+  <div class="user-experience" id="user-experience">
+    <button id="experience-toggle" class="experience-toggle" type="button" aria-expanded="false" aria-controls="experience-panel"><span class="experience-toggle-mark" aria-hidden="true">✦</span><span>Tu experiencia</span></button>
+    <section id="experience-panel" class="experience-panel" aria-label="Tu experiencia en OPEN PLAY" hidden>
+      <header class="experience-heading">
+        <div><h2>Tu experiencia</h2><p>Personaliza el ambiente de OPEN PLAY a tu manera.</p></div>
+        <button id="experience-close" class="experience-close" type="button" aria-label="Cerrar menú">×</button>
+      </header>
+      <section class="experience-section" aria-labelledby="experience-music-title">
+        <h3 id="experience-music-title">Música ambiental</h3>
+        <p class="experience-help">Elige una atmósfera. La música solo comienza cuando pulsas Reproducir.</p>
+        <div class="experience-tracks">
+          <button class="experience-track" type="button" data-track="forest-mist" aria-pressed="false"><strong>Forest Mist Whispers</strong><small>Calma · Naturaleza</small></button>
+          <button class="experience-track" type="button" data-track="latin-lovers" aria-pressed="false"><strong>Latin Lovers</strong><small>Ritmo · Energía</small></button>
+          <button class="experience-track" type="button" data-track="smooth-jazz" aria-pressed="false"><strong>Smooth Like Jazz</strong><small>Elegancia · Lectura</small></button>
+          <button class="experience-track" type="button" data-track="spanish-heart" aria-pressed="false"><strong>Spanish Heart</strong><small>Calidez · Inspiración</small></button>
+        </div>
+        <div class="experience-player">
+          <button id="experience-play" type="button" disabled>Reproducir</button>
+          <button id="experience-pause" class="secondary" type="button" disabled>Pausar</button>
+          <label class="experience-volume" for="experience-volume">Volumen <input id="experience-volume" type="range" min="0" max="1" step="0.01" value="0.35"></label>
+        </div>
+        <p id="experience-status" class="experience-status" role="status" aria-live="polite">Selecciona una pista y pulsa Reproducir cuando quieras escucharla.</p>
+        <audio id="experience-audio" preload="none"></audio>
+      </section>
+      <section class="experience-section" aria-labelledby="experience-style-title">
+        <h3 id="experience-style-title">Estilo visual</h3>
+        <p class="experience-help">Cambia el ambiente visual sin alterar el contenido.</p>
+        <div class="experience-options">
+          <button class="experience-choice" type="button" data-style="modern" aria-pressed="true">Moderno</button>
+          <button class="experience-choice" type="button" data-style="antique" aria-pressed="false">Antiguo</button>
+          <button class="experience-choice" type="button" data-style="surrealist" aria-pressed="false">Surrealista</button>
+          <button class="experience-choice" type="button" data-style="impressionist" aria-pressed="false">Impresionista</button>
+        </div>
+      </section>
+      <section class="experience-section" aria-labelledby="experience-color-title">
+        <h3 id="experience-color-title">Color de acento</h3>
+        <p class="experience-help">Escoge el tono que acompañará los detalles de la revista.</p>
+        <div class="experience-options">
+          <button class="experience-choice" type="button" data-color="original" aria-pressed="true">Rojo original</button>
+          <button class="experience-choice" type="button" data-color="ocean" aria-pressed="false">Azul océano</button>
+          <button class="experience-choice" type="button" data-color="amber" aria-pressed="false">Ámbar</button>
+          <button class="experience-choice" type="button" data-color="violet" aria-pressed="false">Violeta</button>
+        </div>
+      </section>
+      <button id="experience-reset" class="experience-reset" type="button">Restablecer experiencia</button>
+    </section>
+  </div>
+
   <a class="skip-link" href="#inicio">Saltar al contenido</a>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="OPEN PLAY inicio"><span>OPEN</span><b>PLAY</b><i>●</i></a>
@@ -548,6 +597,7 @@
 
   <footer><a class="brand" href="#inicio"><span>OPEN</span><b>PLAY</b><i>●</i></a><p>La cultura no es un destino: es una forma de mirar, preguntar y transformar el mundo.</p><nav aria-label="Enlaces del sitio"><a href="#editorial-creador">Editorial del creador</a> · <a href="legal.html">Privacidad, derechos y políticas / Privacy, rights & policies</a></nav><a class="btn btn-red footer-donate" href="https://paypal.me/OpenPlayCulture" target="_blank" rel="noopener noreferrer">Apoya a OPEN PLAY <span>→</span></a><small>© 2026 OPEN PLAY. Creado y desarrollado por Rolando Camelo. Todos los derechos reservados sobre la identidad, el diseño y la selección editorial original de esta plataforma. OPEN PLAY es un proyecto independiente y no reclama propiedad sobre películas, documentales, fotografías, obras de arte, marcas, logotipos ni materiales de terceros; estos pertenecen a sus respectivos titulares y se enlazan a sus fuentes oficiales. La reproducción, descarga y reutilización de cada contenido se rige por las condiciones y licencias de su propietario.</small></footer>
   <script src="app.js"></script>
+  <script src="experience.js"></script>
   <script src="i18n.js"></script>
   <script src="community.js" defer></script>
   

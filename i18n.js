@@ -1,5 +1,30 @@
 (() => {
   const dictionary = {
+    "Tu experiencia": "Your experience",
+    "Personaliza el ambiente de OPEN PLAY a tu manera.": "Personalize the OPEN PLAY atmosphere your way.",
+    "Música ambiental": "Ambient music",
+    "Elige una atmósfera. La música solo comienza cuando pulsas Reproducir.": "Choose an atmosphere. Music only starts when you press Play.",
+    "Calma · Naturaleza": "Calm · Nature",
+    "Ritmo · Energía": "Rhythm · Energy",
+    "Elegancia · Lectura": "Elegance · Reading",
+    "Calidez · Inspiración": "Warmth · Inspiration",
+    "Reproducir": "Play",
+    "Pausar": "Pause",
+    "Volumen": "Volume",
+    "Estilo visual": "Visual style",
+    "Cambia el ambiente visual sin alterar el contenido.": "Change the visual atmosphere without altering the content.",
+    "Moderno": "Modern",
+    "Antiguo": "Antique",
+    "Surrealista": "Surrealist",
+    "Impresionista": "Impressionist",
+    "Color de acento": "Accent colour",
+    "Escoge el tono que acompañará los detalles de la revista.": "Choose the tone that will accompany the magazine's details.",
+    "Rojo original": "Original red",
+    "Azul océano": "Ocean blue",
+    "Ámbar": "Amber",
+    "Violeta": "Violet",
+    "Restablecer experiencia": "Reset experience",
+    "Cerrar menú": "Close menu",
     "Editorial del creador": "Creator’s editorial",
     "Apoya a OPEN PLAY ↗": "Support OPEN PLAY ↗",
     "Apoya a OPEN PLAY": "Support OPEN PLAY",
@@ -2091,6 +2116,7 @@
       button.setAttribute("aria-pressed",String(active));
     });
     try { localStorage.setItem("openPlayLanguage",lang); } catch {}
+    document.dispatchEvent(new CustomEvent("openplay:languagechange",{detail:{language:lang}}));
   };
   let currentLanguage = "es";
   const applyLanguage = lang => { currentLanguage = lang; setLanguage(lang); };
