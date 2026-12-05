@@ -581,3 +581,10 @@ html.high-contrast .service-card{background:#000!important;color:#fff!important;
 html.light-mode .service-card,html.light-mode .discover-card{background:#f5f3eb!important;color:#203b35!important}
 html.high-contrast .service-card,html.high-contrast .discover-card{background:#000!important;color:#fff!important;border:2px solid #fff!important}
 html.high-contrast .service-card strong,html.high-contrast .service-card small,html.high-contrast .discover-card h3,html.high-contrast .discover-card p{color:#fff!important}
+
+
+/* Photographer links — replace legacy red with OPEN PLAY forest green */
+.card-info a,.text-link,.text-link:hover{color:#315f51!important}
+#fotografia a:not(.btn),#fotoperiodismo a:not(.btn),#grandes-fotografos a:not(.btn),
+#fotografia .text-link,#fotoperiodismo .text-link,#grandes-fotografos .text-link{color:#315f51!important}
+#fotografia a:hover,#fotoperiodismo a:hover,#grandes-fotografos a:hover,.card-info a:hover{color:#66877f!important}
