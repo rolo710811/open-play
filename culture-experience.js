@@ -9,9 +9,9 @@
   spanish:{label:"Spanish Heart",file:"mixkit-spanish-heart-974.mp3"}
  };
  const styles=[["gallery","Gallery"],["cinematic","Cinematic"],["contemporary","Contemporary"],["organic","Organic"],["editorial","Editorial"]];
- const palettes=[["terracotta","Rosewood"],["indigo","Índigo"],["jade","Jade"],["ochre","Ocre"],["ocean","Océano"]];
- let prefs={style:"gallery",palette:"jade",mood:"calm"};
- try{prefs={...prefs,...JSON.parse(localStorage.getItem("openPlayCultureExperience")||"{}")}}catch{}
+ const palettes=[["mist","Blue Mist"],["glacier","Glacier"],["atlantic","Atlantic"],["periwinkle","Periwinkle"]];
+ let prefs={style:"gallery",palette:"mist",mood:"calm"};
+ try{prefs={...prefs,...JSON.parse(localStorage.getItem("openPlayCultureExperience")||"{}")}}catch{}\n if(!palettes.some(([value])=>value===prefs.palette))prefs.palette="mist";
  const audio=new Audio();audio.loop=true;audio.preload="none";audio.volume=.35;
  const save=()=>{try{localStorage.setItem("openPlayCultureExperience",JSON.stringify(prefs))}catch{}};
  const apply=()=>{root.dataset.opStyle=prefs.style;root.dataset.opPalette=prefs.palette;};
@@ -41,6 +41,6 @@
  host.querySelector("#op-play").addEventListener("click",async()=>{const track=tracks[prefs.mood]||tracks.calm;const src=musicBase+track.file;if(!audio.src.endsWith(track.file)){audio.src=src}try{await audio.play();status.textContent="Now playing: "+track.label}else{status.textContent="Choose play to start your soundtrack."}});
  host.querySelector("#op-stop").addEventListener("click",()=>{audio.pause();status.textContent="Sound paused."});
  host.querySelector("#op-volume").addEventListener("input",e=>audio.volume=Number(e.target.value));
- host.querySelector("#op-reset").addEventListener("click",()=>{prefs={style:"gallery",palette:"terracotta",mood:"calm"};save();apply();render("op-styles",styles,"style");render("op-palettes",palettes,"palette");mood.value="calm";audio.pause();audio.currentTime=0;status.textContent="Your experience has been reset."});
+ host.querySelector("#op-reset").addEventListener("click",()=>{prefs={style:"gallery",palette:"mist",mood:"calm"};save();apply();render("op-styles",styles,"style");render("op-palettes",palettes,"palette");mood.value="calm";audio.pause();audio.currentTime=0;status.textContent="Your experience has been reset."});
  window.addEventListener("pagehide",()=>audio.pause());
 })();
