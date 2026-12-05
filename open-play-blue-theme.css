@@ -272,3 +272,30 @@ footer p,footer small,footer a:not(.brand),.site-footer p,.site-footer small,
 }
 
 /* Final cache refresh after all page references were updated. */
+
+
+/* Restore the translucent editorial hero artwork in the midnight-blue identity */
+.hero{isolation:isolate!important;position:relative!important;overflow:hidden!important}
+.hero:before{
+ content:""!important;position:absolute!important;
+ right:1.5%!important;top:3%!important;width:min(62vw,790px)!important;height:96%!important;
+ border-radius:0!important;transform:none!important;opacity:.48!important;
+ background:
+  linear-gradient(90deg,#0b1522 0%,rgba(11,21,34,.18) 36%,rgba(11,21,34,0) 72%),
+  url("images/openplay/hero-culture-blue.svg") center right/contain no-repeat!important;
+ box-shadow:none!important;filter:saturate(.82)!important;
+ mix-blend-mode:screen!important;pointer-events:none!important;z-index:0!important;
+}
+.hero:after{
+ color:rgba(168,210,242,.09)!important;z-index:1!important;
+ text-shadow:0 0 55px rgba(143,197,237,.12)!important;
+}
+.hero-shade{
+ z-index:1!important;
+ background:linear-gradient(90deg,#0b1522 0%,rgba(11,21,34,.97) 32%,rgba(11,21,34,.72) 58%,rgba(11,21,34,.2) 100%)!important;
+}
+.hero-content,.hero-side{z-index:2!important}
+@media(max-width:700px){
+ .hero:before{right:-24%!important;top:10%!important;width:112vw!important;height:85%!important;opacity:.26!important;background-position:center right!important}
+ .hero-shade{background:linear-gradient(90deg,#0b1522 0%,rgba(11,21,34,.9) 60%,rgba(11,21,34,.55) 100%)!important}
+}
