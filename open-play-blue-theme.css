@@ -159,3 +159,114 @@ html.high-contrast .service-card,html.high-contrast .catalog-item,html.high-cont
 }
 
 /* Theme deployment trigger: all page links now reference this shared stylesheet. */
+
+
+/* FINAL HARD OVERRIDE — eradicate legacy ivory/cream rules, including light-mode selectors */
+html,html.light-mode,html.light-mode body,body.light-mode,
+html.light-mode body:not(.editorial-page),body:not(.editorial-page){
+ background:#0b1522!important;color:#f1f6fc!important;
+}
+html.light-mode main,html.light-mode main>.section,html.light-mode main>.dark-section,
+html.light-mode .section,html.light-mode .dark-section{
+ background:transparent!important;color:#f1f6fc!important;
+}
+html.light-mode .topbar,html.light-mode .editorial-top,
+html.light-mode .search-wrap,html.light-mode .nav-menu,
+html.light-mode .search-results,html.light-mode .modal-content,
+html.light-mode .accessibility-panel{
+ background:#13263a!important;color:#f1f6fc!important;border-color:#355675!important;
+}
+html.light-mode .topbar{
+ background:rgba(8,19,33,.97)!important;border-bottom:1px solid #355675!important;
+}
+html.light-mode .topbar button,html.light-mode .language-option,
+html.light-mode .install-app-button{
+ background:#172c42!important;color:#dceafa!important;border-color:#456987!important;
+}
+html.light-mode .quick-links,
+.quick-links{
+ background:#10243a!important;background-image:none!important;
+ border:1px solid #456987!important;color:#f1f6fc!important;
+ box-shadow:0 12px 30px rgba(0,0,0,.22)!important;
+ transition:background-color .28s ease,border-color .28s ease,box-shadow .28s ease!important;
+}
+.quick-links>a,html.light-mode .quick-links>a{
+ background:#132b43!important;background-image:none!important;
+ color:#eaf4fc!important;border-color:#355675!important;
+ border-radius:8px!important;
+ transition:background-color .28s ease,color .28s ease,border-color .28s ease,transform .28s ease,box-shadow .28s ease!important;
+}
+.quick-links>a b,html.light-mode .quick-links>a b,
+.quick-links>a span,html.light-mode .quick-links>a span{color:#eaf4fc!important;transition:color .28s ease!important}
+.quick-links>a small,html.light-mode .quick-links>a small{color:#b8cde0!important;transition:color .28s ease!important}
+.quick-links>a:hover,quick-links>a:focus-visible,
+html.light-mode .quick-links>a:hover,html.light-mode .quick-links>a:focus-visible{
+ background:#8fc5ed!important;background-image:none!important;
+ border-color:#b9dcf7!important;color:#10243a!important;
+ box-shadow:0 10px 24px rgba(8,19,33,.22)!important;
+ transform:translateY(-3px)!important;
+}
+.quick-links>a:hover b,.quick-links>a:hover span,
+html.light-mode .quick-links>a:hover b,html.light-mode .quick-links>a:hover span,
+.quick-links>a:focus-visible b,.quick-links>a:focus-visible span{color:#10243a!important}
+.quick-links>a:hover small,html.light-mode .quick-links>a:hover small,
+.quick-links>a:focus-visible small{color:#203f5a!important}
+.service-card,.discover-card,.resource-card,.source-card,.archive-card,.access-card,
+.featured-person-card,.community-form-panel,.catalog-item,.media-card,.wide-card,
+html.light-mode .service-card,html.light-mode .discover-card,
+html.light-mode .resource-card,html.light-mode .source-card,
+html.light-mode .archive-card,html.light-mode .access-card,
+html.light-mode .featured-person-card,html.light-mode .community-form-panel{
+ background:#13263a!important;background-image:none!important;
+ color:#f1f6fc!important;border:1px solid #355675!important;
+ box-shadow:0 10px 28px rgba(0,0,0,.22)!important;
+}
+.service-card:hover,.discover-card:hover,.resource-card:hover,.source-card:hover,
+.archive-card:hover,.access-card:hover,
+html.light-mode .service-card:hover,html.light-mode .discover-card:hover,
+html.light-mode .resource-card:hover,html.light-mode .source-card:hover,
+html.light-mode .archive-card:hover,html.light-mode .access-card:hover{
+ background:#8fc5ed!important;background-image:none!important;
+ border-color:#b9dcf7!important;color:#10243a!important;
+ box-shadow:0 14px 30px rgba(0,0,0,.24)!important;
+}
+.service-card strong,.service-card small,.discover-card h3,.discover-card p,
+.discover-card small,.resource-card h3,.resource-card p,.source-card h3,
+.source-card p,.archive-card h3,.archive-card p,.access-card h3,.access-card p,
+.featured-person-copy h3,.featured-person-copy p,.community-form-panel h3,
+.community-form-panel p,html.light-mode .service-card strong,
+html.light-mode .service-card small,html.light-mode .discover-card h3,
+html.light-mode .discover-card p{color:#dceafa!important}
+.service-card:hover strong,.service-card:hover small,.discover-card:hover h3,
+.discover-card:hover p,.discover-card:hover small,.resource-card:hover h3,
+.resource-card:hover p,.source-card:hover h3,.source-card:hover p,
+.archive-card:hover h3,.archive-card:hover p,.access-card:hover h3,
+.access-card:hover p{color:#10243a!important}
+.service-card .service-mark,.discover-tag,.resource-card .tag,
+.source-card .tag,.archive-card .tag{
+ background:#1d3b57!important;color:#dceeff!important;border-color:#456987!important;
+}
+.discover-link,.resource-card a,.source-card a,.archive-card a,.access-card a,
+.btn-red,.button-red,.community-submit{
+ background:#4f86b8!important;color:#fff!important;border-color:#679bc9!important;
+}
+.discover-link:hover,.resource-card a:hover,.source-card a:hover,
+.archive-card a:hover,.access-card a:hover,.btn-red:hover,
+.button-red:hover,.community-submit:hover{
+ background:#8fc5ed!important;color:#10243a!important;border-color:#b9dcf7!important;
+}
+#community-form input:not([type=checkbox]),#community-form select,
+#community-form textarea,html.light-mode #community-form input:not([type=checkbox]),
+html.light-mode #community-form select,html.light-mode #community-form textarea{
+ background:#172c42!important;color:#f1f6fc!important;border:1px solid #456987!important;
+}
+#community-form input::placeholder,#community-form textarea::placeholder{color:#a9bfd2!important}
+footer,.site-footer,html.light-mode footer,html.light-mode .site-footer{
+ background:#081321!important;color:#c8d7e5!important;border-color:#355675!important;
+}
+footer p,footer small,footer a:not(.brand),.site-footer p,.site-footer small,
+.site-footer a:not(.brand){color:#c8d7e5!important}
+@media(prefers-reduced-motion:reduce){
+ .quick-links,.quick-links>a,.service-card,.discover-card,.resource-card,
+ .source-card,.archive-card,.access-card{transition:none!important}
+}
