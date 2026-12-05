@@ -315,3 +315,35 @@ body.editorial-page,body:not(.home-page){
  .editorial-body,.article-body{font-size:16px!important;line-height:1.85!important}
  .editorial-article h1,.article-page h1{letter-spacing:-.035em!important}
 }
+
+
+/* FINAL OVERRIDE — remove legacy pale/cream surfaces from all internal pages */
+html:has(body.editorial-page),html:has(body:not(.home-page):not(:has(.home-hero))){background:#0b1522!important;color:#f1f6fc!important}
+body.editorial-page,body:has(.article-page),body:has(.editorial-main),body:has(.legal-main){
+ background:#0b1522!important;color:#f1f6fc!important
+}
+.editorial-main,.article-page,.legal-main,.editorial-article,.legal-language,
+.editorial-body,.article-body,.legal-section{
+ background:transparent!important;color:#c8d7e5!important
+}
+.editorial-rule,.editorial-sources,.legal-intro,.article-image-note,
+.editorial-body blockquote,.creator-illustration,.creator-portrait{
+ background:#13263a!important;color:#c8d7e5!important;
+ border-color:#355675!important
+}
+.editorial-top,.topbar.article-topbar,.editorial-footer{
+ background:#081321!important;color:#f1f6fc!important;border-color:#355675!important
+}
+.editorial-article h1,.editorial-article h2,.article-page h1,.article-page h2,
+.legal-main h1,.legal-section h2,.legal-section h3,
+.editorial-sources h2{color:#f1f6fc!important}
+.editorial-dek,.article-lead,.editorial-body p,.article-body p,
+.legal-section p,.legal-intro,.editorial-sources li,
+.editorial-sources p{color:#c8d7e5!important}
+.editorial-kicker,.eyebrow.red,.legal-main .eyebrow{color:#8fc5ed!important}
+.editorial-body a,.article-body a,.editorial-sources a,.legal-section a,
+.editorial-hero-image figcaption a{color:#a8d2f2!important}
+.legal-section{border-color:#355675!important}
+.legal-switch button[aria-pressed=true],.language-option.is-active{
+ background:#315f87!important;color:#fff!important;border-color:#527da4!important
+}
