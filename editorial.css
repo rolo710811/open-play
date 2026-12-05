@@ -42,3 +42,19 @@ body.editorial-page{background:#e8e6de!important;color:#203b35!important}
 .editorial-back-bottom{background:#294440!important;color:#fff!important}
 .legal-section{border-color:#c4cec2!important}
 .legal-switch button[aria-pressed=true]{background:#294440!important;color:#fff!important;border-color:#294440!important}
+
+
+/* Match every internal note/article to the OPEN PLAY home typography */
+body.editorial-page,body{font-family:"Manrope",sans-serif!important}
+.editorial-main,.editorial-article,.editorial-body,.article-page,.article-body,
+.editorial-dek,.article-lead,.editorial-sources,.legal-section,.legal-intro,
+.editorial-footer,.editorial-kicker,.editorial-rule{font-family:"Manrope",sans-serif!important}
+.editorial-article h1,.editorial-article h2,.editorial-article h3,
+.article-page h1,.article-page h2,.article-page h3,
+.editorial-sources h2,.legal-main h1,.legal-section h2,.legal-section h3,
+.editorial-top .brand,.topbar.article-topbar .brand{font-family:"Space Grotesk",sans-serif!important}
+.editorial-body,.article-body{font-size:16px!important;line-height:1.85!important;letter-spacing:0!important}
+.editorial-article h1,.article-page h1{letter-spacing:-1.8px!important;line-height:1.04!important}
+.editorial-article h2,.article-page h2{letter-spacing:-.7px!important;line-height:1.15!important}
+.editorial-body a,.article-body a,.editorial-sources a,.legal-section a{color:#315f51!important;text-decoration:underline;text-decoration-color:#91aaa0!important;text-underline-offset:3px}
+.editorial-body a:hover,.article-body a:hover,.editorial-sources a:hover,.legal-section a:hover{color:#66877f!important}
