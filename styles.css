@@ -535,3 +535,18 @@ html.high-contrast .article-coming-soon{color:#fff;border:2px solid #fff}
 .discover-card .discover-media{background:#203936!important}
 .discover-card .discover-image-label{background:#294440!important;color:#f0eee6!important}
 .discover-status,.disclaimer{color:#596a62!important}
+
+
+/* International culture access links — deep green cards, light typography */
+.service-grid .service-card,.service-card{
+ background:#294440!important;color:#f0eee6!important;border:1px solid #55736a!important;
+ box-shadow:0 10px 26px rgba(29,53,48,.12)!important;border-radius:8px!important;
+ transition:transform .2s ease,background .2s ease,border-color .2s ease!important;
+}
+.service-card:hover{background:#36564f!important;border-color:#91aaa0!important;transform:translateY(-2px)}
+.service-card .service-mark{background:#91aaa0!important;color:#263b3c!important;border:1px solid #b7c9bb!important}
+.service-card strong{color:#f3f0e8!important}
+.service-card small{color:#d3dfd6!important}
+.service-card>i{color:#b7c9bb!important}
+html.light-mode .service-card{background:#294440!important;color:#f0eee6!important}
+html.high-contrast .service-card{background:#000!important;color:#fff!important;border:2px solid #fff!important}
