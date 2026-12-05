@@ -9,8 +9,8 @@
   spanish:{label:"Spanish Heart",file:"mixkit-spanish-heart-974.mp3"}
  };
  const styles=[["gallery","Gallery"],["cinematic","Cinematic"],["contemporary","Contemporary"],["organic","Organic"],["editorial","Editorial"]];
- const palettes=[["terracotta","Terracotta"],["indigo","Índigo"],["jade","Jade"],["ochre","Ocre"],["ocean","Océano"]];
- let prefs={style:"gallery",palette:"terracotta",mood:"calm"};
+ const palettes=[["terracotta","Rosewood"],["indigo","Índigo"],["jade","Jade"],["ochre","Ocre"],["ocean","Océano"]];
+ let prefs={style:"gallery",palette:"jade",mood:"calm"};
  try{prefs={...prefs,...JSON.parse(localStorage.getItem("openPlayCultureExperience")||"{}")}}catch{}
  const audio=new Audio();audio.loop=true;audio.preload="none";audio.volume=.35;
  const save=()=>{try{localStorage.setItem("openPlayCultureExperience",JSON.stringify(prefs))}catch{}};
