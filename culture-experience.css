@@ -489,3 +489,134 @@ figcaption,.image-caption,.image-credit{color:#9fb4c7!important}
  .nav-menu a{color:#dceafa!important;border-bottom-color:#29435d!important}
  .hero-shade{background:linear-gradient(90deg,#081321f7 0%,#10263ce8 70%,#173653b0 100%)!important}
 }
+
+
+/* OPEN PLAY — final midnight-blue cleanup and accessible contrast pass
+   This block intentionally comes last to neutralize earlier light/beige rules. */
+:root{
+ --op-ink:#f1f6fc;
+ --op-paper:#0b1522;
+ --op-muted:#c2d1df;
+ --op-line:#35516d;
+ --op-accent:#a8d2f2;
+ --op-blue:#6da6d5;
+ --op-deep:#081321;
+}
+html,body,body *{
+ scrollbar-color:#456987 #0b1522;
+}
+html,body{
+ background:#0b1522!important;
+ color:#f1f6fc!important;
+}
+body{
+ background:linear-gradient(180deg,#0b1522 0%,#101f30 52%,#0b1725 100%)!important;
+}
+.topbar,.topbar *{
+ color:#edf5fc!important;
+}
+.topbar{
+ background:#091522!important;
+ border-color:#35516d!important;
+}
+.topbar .main-nav a,.topbar .main-nav summary,.nav-group>summary{
+ color:#edf5fc!important;
+}
+.topbar .main-nav a:hover,.topbar .main-nav summary:hover,.nav-group[open]>summary{
+ color:#a8d2f2!important;
+}
+.topbar .search-wrap,.topbar .language-option,.topbar .install-app-button,
+.topbar button,.nav-group>summary{
+ background:#172c42!important;
+ border-color:#456987!important;
+}
+.topbar .search-wrap input{background:transparent!important;color:#f1f6fc!important}
+.topbar .language-option.is-active,.topbar .language-option[aria-pressed=true]{
+ background:#4f86b8!important;color:#fff!important
+}
+.topbar .nav-donate,.topbar .main-nav .nav-donate{
+ background:#4f86b8!important;color:#fff!important;border-color:#4f86b8!important
+}
+.nav-menu,.nav-group[open]>.nav-menu{
+ background:#13263a!important;border:1px solid #456987!important;
+ box-shadow:0 18px 42px rgba(0,0,0,.42)!important
+}
+.nav-menu a,.nav-menu a:visited{background:transparent!important;color:#eaf3fb!important}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:#23415e!important;color:#fff!important}
+main,main>.section,main>.dark-section,.section,.quick-links{
+ background:#0d1927!important;color:#f1f6fc!important;border-color:#35516d!important
+}
+main>.dark-section{background:#101f30!important}
+h1,h2,h3,h4,h5,h6,.section-head h2,.featured-person-copy h3,
+.creator-editorial h2,.service-card strong,.discover-card h3{
+ color:#f1f6fc!important
+}
+p,.section-sub,.section p,.hero-copy,.featured-person-copy p,
+.service-card small,.discover-description,.article p,.article-content p,
+.post-content p,.note-content p,.editorial-content p,.page-content p,
+.story-content p,.reading-content p,.longform p,.entry-content p{
+ color:#c8d7e5!important
+}
+a,.article a,.article-content a,.post-content a,.note-content a,
+.editorial-content a,.page-content a,.story-content a,.reading-content a{
+ color:#a8d2f2!important
+}
+a:hover{color:#d2eaff!important}
+small,figcaption,.image-caption,.image-credit,.hero-note,.quick-links>a small{
+ color:#b8cadb!important
+}
+.service-card,.featured-person-card,.community-form-panel,.discover-card,
+article,.article,.article-content,.post-content,.note-content,
+.editorial-content,.page-content,.story-content,.reading-content,
+.longform,.entry-content,.prose{
+ background:#13263a!important;color:#f1f6fc!important;
+ border-color:#35516d!important;
+}
+.service-card strong,.featured-person-copy h3,.discover-card h3{color:#f1f6fc!important}
+.service-card small,.featured-person-copy p,.discover-description,.discover-tag{color:#c8d7e5!important}
+.discover-filter{background:#1a3550!important;color:#eaf3fb!important;border-color:#456987!important}
+.discover-filter[aria-pressed=true]{background:#4f86b8!important;color:#fff!important}
+.quick-links>a{background:transparent!important;border-color:#35516d!important}
+.quick-links>a span,.quick-links>a b{color:#eaf3fb!important}
+.quick-links>a small{color:#b8cadb!important}
+footer,.site-footer{
+ background:#081321!important;color:#eaf3fb!important;border-color:#35516d!important
+}
+footer h2,footer h3,footer a,.site-footer h2,.site-footer h3,.site-footer a{color:#eaf3fb!important}
+footer p,.site-footer p,footer small,.site-footer small{color:#c2d1df!important}
+input,select,textarea,.search-wrap{
+ background:#13263a!important;color:#f1f6fc!important;border-color:#456987!important
+}
+input::placeholder,textarea::placeholder{color:#afc2d4!important;opacity:1!important}
+label{color:#e4eef8!important}
+button:not(.btn):not(.op-launch):not(.op-chip):not(.op-action){
+ background-color:#172c42!important;color:#edf5fc!important;border-color:#456987!important
+}
+.accessibility-toggle,.accessibility-panel,.accessibility-panel *{
+ color:#edf5fc!important
+}
+.accessibility-toggle,.accessibility-panel{
+ background:#13263a!important;border-color:#456987!important
+}
+.accessibility-panel select,.accessibility-panel button{
+ background:#1a3550!important;color:#fff!important;border-color:#527da4!important
+}
+.card-info h3,.wide-card strong,.poster strong{color:#fff!important;text-shadow:0 2px 10px #06111ddd!important}
+.card-info p,.card-info a{color:#f0f6fc!important}
+#op-experience,#op-experience *{color:inherit}
+#op-experience{color:#f1f6fc!important}
+.op-panel{background:#10243a!important;color:#f1f6fc!important;border-color:#456987!important}
+.op-panel h2,.op-group h3{color:#d5eaff!important}
+.op-panel p{color:#c8d7e5!important}
+.op-chip,.op-action.secondary,.op-select{background:#1a3550!important;color:#f1f6fc!important;border-color:#527da4!important}
+.op-action{background:#4f86b8!important;color:#fff!important}
+::selection{background:#527da4!important;color:#fff!important}
+@media(max-width:700px){
+ .topbar,.main-nav{background:#091522!important}
+ .main-nav>.nav-home{background:#172c42!important;color:#edf5fc!important;border-color:#456987!important}
+ .nav-group{border-color:#35516d!important}
+ .nav-group>summary{background:#172c42!important;color:#edf5fc!important}
+ .nav-group[open]>summary{background:#23415e!important;color:#fff!important}
+ .nav-menu,.nav-group[open]>.nav-menu{background:#13263a!important;border-color:#456987!important}
+ .nav-menu a{background:transparent!important;color:#eaf3fb!important;border-color:#35516d!important}
+}
