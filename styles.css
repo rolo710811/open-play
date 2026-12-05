@@ -621,3 +621,33 @@ footer{background:#d8ded5!important;color:#40564d!important;border-top:1px solid
 footer p,footer small{color:#52635b!important}
 footer a:not(.brand){color:#315f51!important}
 html.high-contrast .community-form-panel,html.high-contrast #community-form input,html.high-contrast #community-form select,html.high-contrast #community-form textarea{background:#000!important;color:#fff!important;border:2px solid #fff!important}
+
+
+/* Rebalance large legacy black/white surfaces into OPEN PLAY forest and stone */
+.topbar{background:rgba(216,222,213,.97)!important;border-bottom:1px solid #b8c5bb!important}
+.main-nav a,.main-nav summary{color:#354b43!important}
+.main-nav a:hover,.text-link:hover{color:#54796d!important}
+.search-wrap{background:#f5f3eb!important;border-color:#b8c5bb!important;color:#54796d!important}
+.search-wrap input{color:#203b35!important}
+.quick-links{background:#d8ded5!important;border:1px solid #b8c5bb!important}
+.quick-links a{border-color:#b8c5bb!important;color:#294440!important}
+.quick-links a>span{color:#66877f!important}
+.quick-links small{color:#52635b!important}
+.dark-section{background:#294440!important;color:#f5f3eb!important}
+.dark-section .section-head h2,.dark-section h2,.dark-section h3{color:#f5f3eb!important}
+.dark-section .section-sub,.dark-section .eyebrow{color:#d3dfd6!important}
+.dark-section .text-link{color:#dce5dc!important}
+.dark-section .service-card{background:#f5f3eb!important;color:#203b35!important}
+.hero{background:radial-gradient(ellipse at 78% 48%,#54796d 0,#36564f 26%,#294440 56%,#203b35 100%)!important}
+.hero:before{background:linear-gradient(145deg,#66877f,#36564f 48%,#203b35)!important;box-shadow:0 0 100px rgba(185,208,195,.18)!important}
+.hero:after{color:rgba(245,243,235,.08)!important}
+.hero-shade{background:linear-gradient(90deg,#203b35 0%,rgba(32,59,53,.92) 37%,rgba(32,59,53,.35) 75%,rgba(32,59,53,.12))!important}
+.hero .eyebrow,.hero .hero-note{color:#dce5dc!important}
+.hero h1,.hero h2,.hero p{color:#f5f3eb!important}
+.hero .btn-red{background:#91aaa0!important;color:#203b35!important}
+.hero .btn-ghost{border-color:#b9d0c3!important;color:#f5f3eb!important}
+.nav-menu{background:#f5f3eb!important;border:1px solid #c4cec2!important;box-shadow:0 14px 34px rgba(32,59,53,.14)!important}
+.nav-menu a{color:#294440!important}
+.nav-menu a:hover{background:#dce5dc!important;color:#203b35!important}
+footer .brand span{color:#203b35!important}
+footer .brand b,footer .brand i{color:#54796d!important}
