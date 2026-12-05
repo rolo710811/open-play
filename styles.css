@@ -550,3 +550,34 @@ html.high-contrast .article-coming-soon{color:#fff;border:2px solid #fff}
 .service-card>i{color:#b7c9bb!important}
 html.light-mode .service-card{background:#294440!important;color:#f0eee6!important}
 html.high-contrast .service-card{background:#000!important;color:#fff!important;border:2px solid #fff!important}
+
+
+/* OPEN PLAY — high-legibility ivory cards and forest-green typography */
+:root{--op-card:#f5f3eb;--op-card-text:#203b35;--op-card-muted:#52635b;--op-card-line:#c4cec2;--op-sage:#66877f;--op-forest:#294440}
+.service-grid .service-card,.service-card,
+.discover-card,.resource-card,.source-card,.archive-card,.access-card{
+ background:#f5f3eb!important;color:#203b35!important;border:1px solid #c4cec2!important;
+ box-shadow:0 7px 20px rgba(32,59,53,.09)!important;border-radius:8px!important;
+}
+.service-card:hover,.discover-card:hover,.resource-card:hover,.source-card:hover,.archive-card:hover,.access-card:hover{
+ background:#fffdf7!important;border-color:#66877f!important;transform:translateY(-2px)
+}
+.service-card strong,.discover-card h3,.resource-card h3,.source-card h3,.archive-card h3,.access-card h3,
+.discover-card strong,.resource-card strong,.source-card strong,.archive-card strong,.access-card strong{
+ color:#203b35!important;text-shadow:none!important
+}
+.service-card small,.discover-card p,.resource-card p,.source-card p,.archive-card p,.access-card p,
+.discover-description,.discover-access{color:#52635b!important}
+.service-card .service-mark{background:#294440!important;color:#f5f3eb!important;border:1px solid #294440!important}
+.service-card>i{color:#456f62!important}
+.discover-provider,.resource-card .provider,.source-card .provider,.archive-card .provider{color:#456f62!important;font-weight:700}
+.discover-tag,.resource-card .tag,.source-card .tag,.archive-card .tag{background:#dce5dc!important;color:#294440!important;border:1px solid #b8c8ba!important}
+.discover-link,.resource-card a,.source-card a,.archive-card a,.access-card a{background:#294440!important;color:#fff!important;border:1px solid #294440!important}
+.discover-link:hover,.resource-card a:hover,.source-card a:hover,.archive-card a:hover,.access-card a:hover{background:#456f62!important;color:#fff!important}
+.discover-card .discover-media{background:#dce5dc!important}
+.discover-card .discover-image-label{background:#294440!important;color:#fff!important}
+.discover-card .discover-image-credit{color:#52635b!important}
+.discover-status,.disclaimer{color:#52635b!important}
+html.light-mode .service-card,html.light-mode .discover-card{background:#f5f3eb!important;color:#203b35!important}
+html.high-contrast .service-card,html.high-contrast .discover-card{background:#000!important;color:#fff!important;border:2px solid #fff!important}
+html.high-contrast .service-card strong,html.high-contrast .service-card small,html.high-contrast .discover-card h3,html.high-contrast .discover-card p{color:#fff!important}
