@@ -588,3 +588,36 @@ html.high-contrast .service-card strong,html.high-contrast .service-card small,h
 #fotografia a:not(.btn),#fotoperiodismo a:not(.btn),#grandes-fotografos a:not(.btn),
 #fotografia .text-link,#fotoperiodismo .text-link,#grandes-fotografos .text-link{color:#315f51!important}
 #fotografia a:hover,#fotoperiodismo a:hover,#grandes-fotografos a:hover,.card-info a:hover{color:#66877f!important}
+
+
+/* OPEN PLAY — global palette pass: soften legacy black/white UI */
+:root{--op-paper:#e8e6de;--op-ivory:#f5f3eb;--op-ink:#203b35;--op-muted:#52635b;--op-forest:#294440;--op-sage:#66877f;--op-border:#c4cec2;--op-soft:#dce5dc}
+body{background-color:#e8e6de;color:#203b35}
+.community-form-panel{background:#f5f3eb!important;border:1px solid #c4cec2!important;color:#203b35!important;box-shadow:0 10px 28px rgba(32,59,53,.08)}
+.community-form-panel h3,.community-form-panel strong{color:#203b35!important}
+.community-form-panel>p,#community-form label:not(.community-consent){color:#40564d!important}
+#community-form input:not([type=checkbox]),#community-form select,#community-form textarea{background:#fffdf7!important;color:#203b35!important;border:1px solid #aebeb2!important}
+#community-form input:focus,#community-form select:focus,#community-form textarea:focus{outline:2px solid #66877f!important}
+.community-consent,.community-privacy{color:#52635b!important}
+.community-privacy a{color:#315f51!important}
+.community-consent input{accent-color:#54796d!important}
+.community-comment{border-color:#c4cec2!important;color:#354b43!important}
+.community-comment time{color:#65766d!important}
+.community-form-status{color:#315f51!important}
+.article-coming-soon{border-color:#91aaa0!important;background:#dce5dc!important;color:#294440!important}
+.image-credit,.image-caption,.image-note{background:rgba(41,68,64,.88)!important;color:#f5f3eb!important}
+.featured-person-image img{background:#dce5dc!important}
+/* Buttons and links: remove legacy red accents without changing danger/error states */
+.btn-red,.button-red,.community-submit{background:#54796d!important;border-color:#54796d!important;color:#fff!important}
+.btn-red:hover,.button-red:hover,.community-submit:hover{background:#294440!important;border-color:#294440!important}
+.eyebrow.red,.section-head .eyebrow.red{color:#54796d!important}
+/* Forms, controls and utility panels use warm paper and forest ink */
+input,select,textarea{accent-color:#54796d}
+.accessibility-panel,.nav-menu,.search-results,.modal-content{background:#f5f3eb;color:#203b35;border-color:#c4cec2}
+.accessibility-panel h2,.accessibility-panel h3,.nav-menu a,.search-results a{color:#294440}
+.accessibility-panel label,.accessibility-note{color:#52635b}
+.accessibility-panel button{background:#294440;color:#fff;border-color:#294440}
+footer{background:#d8ded5!important;color:#40564d!important;border-top:1px solid #b8c5bb!important}
+footer p,footer small{color:#52635b!important}
+footer a:not(.brand){color:#315f51!important}
+html.high-contrast .community-form-panel,html.high-contrast #community-form input,html.high-contrast #community-form select,html.high-contrast #community-form textarea{background:#000!important;color:#fff!important;border:2px solid #fff!important}
