@@ -299,3 +299,23 @@ footer p,footer small,footer a:not(.brand),.site-footer p,.site-footer small,
  .hero:before{right:-24%!important;top:10%!important;width:112vw!important;height:85%!important;opacity:.26!important;background-position:center right!important}
  .hero-shade{background:linear-gradient(90deg,#0b1522 0%,rgba(11,21,34,.9) 60%,rgba(11,21,34,.55) 100%)!important}
 }
+
+
+/* OPEN PLAY — definitive midnight-blue surfaces and readable editorial text */
+:root{color-scheme:dark!important;--op-bg:#0b1522;--op-surface:#13263a;--op-surface-2:#172c42;--op-border:#355675;--op-text:#f1f6fc;--op-copy:#d2dfeb;--op-muted:#b5c8d9;--op-accent:#8fc5ed}
+html,html.light-mode,body,body.light-mode,html.light-mode body{background:#0b1522!important;color:#f1f6fc!important;color-scheme:dark!important}
+body,body.editorial-page,body:not(.home-page){background:linear-gradient(180deg,#0b1522 0%,#101f30 58%,#0b1725 100%)!important;color:#f1f6fc!important}
+main,.section,.dark-section,main>.section,main>.dark-section,html.light-mode main,html.light-mode .section,html.light-mode .dark-section{background:transparent!important;color:#f1f6fc!important}
+.service-card,.discover-card,.resource-card,.source-card,.archive-card,.access-card,.featured-person-card,.community-form-panel,.community-welcome,.catalog-item,.media-card,.wide-card,.music-feature-card,.history-theme,.editorial-rule,.editorial-sources,.article-image-note,.article-note,.media-access-note,.accessibility-panel,.search-results,.modal-content,.editorial-intro,html.light-mode .service-card,html.light-mode .discover-card,html.light-mode .resource-card,html.light-mode .source-card,html.light-mode .archive-card,html.light-mode .access-card,html.light-mode .featured-person-card,html.light-mode .community-form-panel,html.light-mode .history-theme,html.light-mode .editorial-sources{background:#13263a!important;background-image:none!important;color:#d2dfeb!important;border-color:#355675!important}
+.editorial-promo,.creator-editorial{background:linear-gradient(135deg,#10243a 0%,#0b1522 100%)!important;color:#d2dfeb!important;border-color:#355675!important}
+.editorial-promo h3,.creator-editorial h2,.creator-signature span,.featured-person-copy h3,.section h2,.section h3,.editorial-article h1,.editorial-article h2,.article-page h1,.article-page h2{color:#f1f6fc!important}
+.editorial-promo p:not(.eyebrow),.creator-editorial-copy p,.featured-person-copy p,.history-theme p,.section-sub,.article-body,.article-body p,.editorial-body,.editorial-body p,.editorial-dek,.article-lead,.editorial-sources li,.editorial-sources p{color:#d2dfeb!important}
+.editorial-promo a,.editorial-body a,.article-body a,.editorial-sources a,.editorial-hero-image figcaption a,.section a:not(.btn):not(.brand){color:#a8d2f2!important}
+.editorial-promo-icon,.design-section-icon,.history-theme{border-color:#456987!important}
+.btn-red,.button-red,.community-submit,.footer-donate,.nav-donate,.discover-link,.resource-card a,.source-card a,.archive-card a,.access-card a{background:#315f87!important;color:#f5f9fd!important;border-color:#527da4!important}
+.btn-red:hover,.button-red:hover,.community-submit:hover,.footer-donate:hover,.nav-donate:hover,.discover-link:hover,.resource-card a:hover,.source-card a:hover,.archive-card a:hover,.access-card a:hover{background:#8fc5ed!important;color:#10243a!important;border-color:#b9dcf7!important}
+html.light-mode .editorial-top,html.light-mode .editorial-footer,html.light-mode .topbar,html.light-mode .main-nav,html.light-mode .nav-menu,html.light-mode .accessibility-panel{background:#081321!important;color:#f1f6fc!important;border-color:#355675!important}
+html.light-mode .editorial-body,html.light-mode .article-body,html.light-mode .editorial-article,html.light-mode .legal-main,html.light-mode .legal-section{background:transparent!important;color:#d2dfeb!important}
+.eyebrow.red,.editorial-kicker,.editorial-article>.eyebrow,.article-page .eyebrow{color:#8fc5ed!important}
+::selection{background:#8fc5ed!important;color:#10243a!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
