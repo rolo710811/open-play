@@ -515,3 +515,23 @@ html.high-contrast .article-coming-soon{color:#fff;border:2px solid #fff}
 .music-feature-card .featured-person-image{height:100%;min-height:330px}
 .music-feature-card .featured-person-image img{height:100%;min-height:330px;object-fit:cover;object-position:center}
 @media(max-width:760px){.music-feature-card .featured-person-image,.music-feature-card .featured-person-image img{height:240px;min-height:240px;max-height:240px}}
+
+
+/* OPEN PLAY — cultural resource access cards */
+.discover-card,.resource-card,.source-card,.archive-card,.access-card{
+ background:#294440!important;color:#f0eee6!important;border:1px solid #55736a!important;
+ box-shadow:0 10px 26px rgba(29,53,48,.10)!important;border-radius:8px!important;
+}
+.discover-card h3,.resource-card h3,.source-card h3,.archive-card h3,.access-card h3,
+.discover-card strong,.resource-card strong,.source-card strong,.archive-card strong,.access-card strong{
+ color:#f3f0e8!important;text-shadow:none!important;
+}
+.discover-card p,.resource-card p,.source-card p,.archive-card p,.access-card p,
+.discover-description,.discover-access{color:#d6e0d8!important}
+.discover-provider,.resource-card .provider,.source-card .provider,.archive-card .provider{color:#b9d0c3!important}
+.discover-tag,.resource-card .tag,.source-card .tag,.archive-card .tag{background:#36564f!important;color:#e8eee7!important;border-color:#6f8e80!important}
+.discover-link,.resource-card a,.source-card a,.archive-card a,.access-card a{background:#91aaa0!important;color:#263b3c!important;border-color:#91aaa0!important}
+.discover-link:hover,.resource-card a:hover,.source-card a:hover,.archive-card a:hover,.access-card a:hover{background:#b7c9bb!important;color:#203633!important}
+.discover-card .discover-media{background:#203936!important}
+.discover-card .discover-image-label{background:#294440!important;color:#f0eee6!important}
+.discover-status,.disclaimer{color:#596a62!important}
