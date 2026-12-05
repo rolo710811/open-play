@@ -651,3 +651,67 @@ html.high-contrast .community-form-panel,html.high-contrast #community-form inpu
 .nav-menu a:hover{background:#dce5dc!important;color:#203b35!important}
 footer .brand span{color:#203b35!important}
 footer .brand b,footer .brand i{color:#54796d!important}
+
+
+/* OPEN PLAY signature palette — luminous blue / ice / Atlantic */
+:root{--op-paper:#edf3f8;--op-ivory:#f8fbfe;--op-ink:#263b50;--op-muted:#5e7184;--op-forest:#365b7c;--op-sage:#789bbd;--op-border:#d1deea;--op-soft:#e3edf6;--op-accent:#6f94b8;--op-deep:#29445f}
+html,body{background:#edf3f8!important;color:#263b50!important}
+body{background-color:#edf3f8!important}
+.topbar{background:linear-gradient(180deg,#f8fbfe 0%,#e4edf5 100%)!important;border-bottom:1px solid #cbd9e6!important;box-shadow:0 8px 24px rgba(48,76,103,.08)!important}
+.topbar .brand,.topbar .brand span,.main-nav a,.main-nav summary{color:#263b50!important}
+.topbar .brand b,.topbar .brand i{color:#6f94b8!important}
+.topbar .main-nav a:hover,.topbar .main-nav summary:hover{color:#527da4!important}
+.topbar .search-wrap{background:#edf3f8!important;border-color:#cbd9e6!important;color:#527da4!important}
+.topbar .search-wrap input{color:#263b50!important}
+.topbar .language-option,.topbar .install-app-button,.topbar button{background:#f8fbfe!important;color:#365b7c!important;border-color:#cbd9e6!important}
+.topbar .language-option.is-active,.topbar .language-option[aria-pressed=true],.topbar .nav-donate{background:#527da4!important;color:#fff!important;border-color:#527da4!important}
+.topbar .nav-donate:hover{background:#365b7c!important}
+.nav-menu,.search-results,.modal-content,.accessibility-panel{background:#f8fbfe!important;color:#263b50!important;border-color:#d1deea!important}
+.nav-menu a,.search-results a,.accessibility-panel h2,.accessibility-panel h3{color:#365b7c!important}
+.nav-menu a:hover{background:#e3edf6!important}
+.search-wrap{background:#f8fbfe!important;border-color:#d1deea!important}
+.quick-links{background:#e4edf5!important;border-color:#d1deea!important}
+.quick-links a{border-color:#d1deea!important;color:#365b7c!important}
+.quick-links a span,.eyebrow.red,.section-head .eyebrow.red{color:#6f94b8!important}
+.quick-links small,.section-sub{color:#5e7184!important}
+main>.section,main>.dark-section{background:#edf3f8!important;color:#263b50!important}
+.section-head h2,.section h2,.music-band h2,.section-head h3{color:#263b50!important}
+.service-card,.featured-person-card,.community-form-panel,.discover-card,.resource-card,.source-card,.archive-card,.access-card{background:#f8fbfe!important;color:#263b50!important;border-color:#d1deea!important;box-shadow:0 8px 24px rgba(48,76,103,.07)!important}
+.service-card strong,.featured-person-copy h3,.discover-card h3,.resource-card h3,.source-card h3,.archive-card h3,.access-card h3{color:#263b50!important;text-shadow:none!important}
+.service-card small,.featured-person-copy p,.discover-card p,.resource-card p,.source-card p,.archive-card p,.access-card p,.discover-description{color:#5e7184!important}
+.service-card>i,.featured-person-copy .featured-role,.discover-provider{color:#6f94b8!important}
+.service-card:hover,.discover-card:hover,.resource-card:hover,.source-card:hover,.archive-card:hover,.access-card:hover{background:#fff!important;border-color:#9bb7d1!important}
+.service-card .service-mark{background:#e3edf6!important;color:#365b7c!important;border-color:#c5d7e7!important}
+.discover-tag,.resource-card .tag,.source-card .tag,.archive-card .tag{background:#e3edf6!important;color:#365b7c!important;border-color:#cbd9e6!important}
+.discover-link,.resource-card a,.source-card a,.archive-card a,.access-card a,.btn-red,.button-red,.community-submit{background:#527da4!important;border-color:#527da4!important;color:#fff!important}
+.discover-link:hover,.resource-card a:hover,.source-card a:hover,.archive-card a:hover,.access-card a:hover,.btn-red:hover,.button-red:hover,.community-submit:hover{background:#365b7c!important;border-color:#365b7c!important;color:#fff!important}
+.btn-ghost{border-color:#c5d7e7!important;color:#365b7c!important}
+.btn-ghost:hover{background:#e3edf6!important}
+.hero{background:radial-gradient(ellipse at 78% 42%,#789bbd 0%,#527da4 28%,#365b7c 62%,#29445f 100%)!important}
+.hero:before{background:radial-gradient(ellipse at 78% 40%,#dce9f555 0,transparent 35%),linear-gradient(120deg,transparent 40%,#edf3f812 40.2%,transparent 40.6%)!important}
+.hero:after{color:#edf3f824!important}
+.hero-shade{background:linear-gradient(90deg,#29445ff5 0%,#29445fce 54%,#29445f35 100%)!important}
+.hero .eyebrow,.hero .hero-note,.hero-copy,.hero-side small{color:#e3edf6!important}
+.hero h1,.hero h2,.hero-side{color:#f8fbfe!important}
+.hero h1 em{color:#c8dced!important}
+.hero .btn-red{background:#c8dced!important;color:#29445f!important;border-color:#c8dced!important}
+.hero .btn-ghost{border-color:#d7e5f1aa!important;color:#f8fbfe!important}
+footer,.site-footer{background:#29445f!important;color:#eaf2f9!important;border-color:#496987!important}
+footer p,footer small{color:#d1deea!important}
+footer a:not(.brand){color:#c8dced!important}
+footer .brand span{color:#f8fbfe!important}footer .brand b,footer .brand i{color:#a9c5df!important}
+.community-form-panel h3,.community-form-panel strong{color:#263b50!important}
+.community-form-panel>p,#community-form label:not(.community-consent){color:#405a72!important}
+#community-form input:not([type=checkbox]),#community-form select,#community-form textarea{background:#fff!important;color:#263b50!important;border-color:#c1d2e2!important}
+#community-form input:focus,#community-form select:focus,#community-form textarea:focus{outline:2px solid #789bbd!important}
+.community-consent,.community-privacy,.community-comment time{color:#5e7184!important}
+.community-privacy a,.community-comment a,.card-info a,.text-link{color:#456f98!important}
+.community-consent input,input,select,textarea{accent-color:#527da4!important}
+.community-comment{border-color:#d1deea!important;color:#405a72!important}
+.community-form-status{color:#365b7c!important}
+.article-coming-soon{border-color:#c1d2e2!important;background:#e3edf6!important;color:#365b7c!important}
+.image-credit,.image-caption,.image-note{background:rgba(41,68,95,.88)!important;color:#f8fbfe!important}
+.accessibility-toggle,.accessibility-panel button{background:#527da4!important;color:#fff!important;border-color:#527da4!important}
+.accessibility-panel label,.accessibility-note{color:#5e7184!important}
+footer .brand span{color:#f8fbfe!important}
+@media(max-width:700px){.hero-shade{background:linear-gradient(90deg,#29445ff2 0%,#29445fce 70%,#29445f88 100%)!important}}
