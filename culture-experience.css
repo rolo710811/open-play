@@ -202,3 +202,16 @@ h1,h2,h3,h4,.section-head h2,.featured-person-copy h3,.creator-editorial h2{
  .hero-shade{background:linear-gradient(90deg,#263b3cf2 0%,#263b3cce 70%,#263b3c88 100%)!important}
  .hero h1{font-size:clamp(42px,11vw,64px)!important;letter-spacing:-.045em!important}
 }
+
+
+/* OPEN PLAY header refinement — remove legacy orange/red controls and strengthen wordmark */
+.topbar .brand span{color:#394441!important;opacity:1!important}
+.topbar .brand b{color:#66877f!important}
+.topbar .brand i{color:#66877f!important}
+.topbar .nav-donate,.topbar .main-nav .nav-donate{background:#66877f!important;border:1px solid #66877f!important;color:#fff!important;box-shadow:none!important}
+.topbar .nav-donate:hover,.topbar .main-nav .nav-donate:hover{background:#526f68!important;border-color:#526f68!important;color:#fff!important}
+.topbar button,.topbar .install-app-button,.topbar .language-option{background:#d9ded5!important;color:#394441!important;border:1px solid #bfc9bf!important;border-radius:5px!important}
+.topbar button:hover,.topbar .install-app-button:hover,.topbar .language-option:hover{background:#cbd6cc!important;color:#263b3c!important}
+.topbar .language-option.is-active,.topbar .language-option[aria-pressed=true]{background:#66877f!important;color:#fff!important;border-color:#66877f!important}
+.topbar .install-app-button{padding:8px 12px!important;font-weight:700!important}
+.topbar .language-switch{color:#66736c!important}
