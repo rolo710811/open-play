@@ -58,3 +58,39 @@ body.editorial-page,body{font-family:"Manrope",sans-serif!important}
 .editorial-article h2,.article-page h2{letter-spacing:-.7px!important;line-height:1.15!important}
 .editorial-body a,.article-body a,.editorial-sources a,.legal-section a{color:#315f51!important;text-decoration:underline;text-decoration-color:#91aaa0!important;text-underline-offset:3px}
 .editorial-body a:hover,.article-body a:hover,.editorial-sources a:hover,.legal-section a:hover{color:#66877f!important}
+
+
+/* OPEN PLAY editorial reading experience — thoughtful, continuous and immersive */
+body.editorial-page{background:#e8e6de!important;color:#203b35!important}
+.editorial-main{max-width:1120px!important;padding:76px 32px 104px!important}
+.editorial-article{max-width:790px!important;margin:0 auto!important}
+.editorial-article h1{font-size:clamp(42px,6.2vw,72px)!important;line-height:1.02!important;letter-spacing:-2.4px!important;color:#203b35!important;max-width:780px!important;margin-bottom:22px!important}
+.editorial-dek{font-size:clamp(19px,2vw,23px)!important;line-height:1.65!important;color:#52635b!important;max-width:740px!important;font-weight:500}
+.editorial-kicker{color:#54796d!important;font-size:11px!important;letter-spacing:2.2px!important}
+.editorial-rule{margin:38px 0 44px!important;padding:16px 0!important;border-color:#c4cec2!important;color:#718078!important}
+.editorial-rule span:nth-child(2){color:#66877f!important}
+.editorial-body{max-width:740px!important;font-family:"Manrope",sans-serif!important;font-size:18px!important;line-height:1.95!important;letter-spacing:0!important;color:#354b43!important}
+.editorial-body p{margin:0 0 1.55em!important;max-width:70ch}
+.editorial-body p+p{margin-top:0!important}
+.editorial-body h2{font:600 clamp(23px,3vw,29px)/1.2 "Space Grotesk",sans-serif!important;letter-spacing:-.7px!important;color:#294440!important;margin:2.25em 0 .72em!important;max-width:720px}
+.editorial-body h2+p{margin-top:0!important}
+.editorial-body .editorial-opening:first-letter{float:none!important;font:inherit!important;color:inherit!important;padding:0!important}
+.editorial-body blockquote{border-left:3px solid #66877f;background:#f5f3eb;padding:18px 24px;color:#40564d}
+.editorial-body ul,.editorial-body ol{line-height:1.9;color:#40564d}
+.editorial-hero-image{margin:38px 0 12px!important}
+.editorial-hero-image img{width:100%;max-height:540px;object-fit:cover;border-radius:8px}
+.editorial-hero-image figcaption{font-size:12px!important;line-height:1.65!important;color:#65766d!important}
+.editorial-hero-image figcaption a{color:#315f51!important}
+.editorial-sources{margin:64px auto 0!important;padding:30px!important;background:#f5f3eb!important;border:1px solid #c4cec2!important;border-radius:8px!important;color:#40564d!important;max-width:740px}
+.editorial-sources h2{font:600 22px/1.3 "Space Grotesk",sans-serif!important;color:#294440!important}
+.editorial-sources ol{line-height:1.9!important;color:#52635b!important}
+.editorial-sources a{color:#315f51!important;text-decoration-color:#91aaa0!important}
+.editorial-sources p{font-size:13px!important;color:#65766d!important;line-height:1.8!important}
+.editorial-back-bottom{background:#294440!important;color:#f5f3eb!important;border-radius:5px!important;padding:13px 20px!important}
+.editorial-back-bottom:hover{background:#54796d!important}
+.editorial-footer{background:#d8ded5!important;color:#52635b!important;border-color:#b8c5bb!important}
+.editorial-footer p,.editorial-footer small{color:#52635b!important}
+.editorial-footer a{color:#315f51!important}
+.editorial-top{background:#d8ded5!important;border-color:#b8c5bb!important}
+.editorial-back{color:#315f51!important}
+@media(max-width:650px){.editorial-main{padding:46px 7% 68px!important}.editorial-article h1{font-size:clamp(36px,10vw,52px)!important;letter-spacing:-1.6px!important}.editorial-body{font-size:17px!important;line-height:1.85!important}.editorial-body h2{margin-top:1.8em!important}.editorial-sources{padding:20px!important}}
