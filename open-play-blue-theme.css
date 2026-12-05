@@ -199,7 +199,7 @@ html.light-mode .quick-links,
 .quick-links>a b,html.light-mode .quick-links>a b,
 .quick-links>a span,html.light-mode .quick-links>a span{color:#eaf4fc!important;transition:color .28s ease!important}
 .quick-links>a small,html.light-mode .quick-links>a small{color:#b8cde0!important;transition:color .28s ease!important}
-.quick-links>a:hover,quick-links>a:focus-visible,
+.quick-links>a:hover,.quick-links>a:focus-visible,
 html.light-mode .quick-links>a:hover,html.light-mode .quick-links>a:focus-visible{
  background:#8fc5ed!important;background-image:none!important;
  border-color:#b9dcf7!important;color:#10243a!important;
