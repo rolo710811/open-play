@@ -620,3 +620,77 @@ button:not(.btn):not(.op-launch):not(.op-chip):not(.op-action){
  .nav-menu,.nav-group[open]>.nav-menu{background:#13263a!important;border-color:#456987!important}
  .nav-menu a{background:transparent!important;color:#eaf3fb!important;border-color:#35516d!important}
 }
+
+
+/* OPEN PLAY — targeted resource cards: remove cream surfaces and harsh hover */
+#arte-paises .service-grid .service-card,
+#arte-paises .service-card,
+.discover-grid .discover-card,
+.discover-card{
+ background:#13263a!important;
+ background-image:none!important;
+ color:#edf5fc!important;
+ border:1px solid #355675!important;
+ box-shadow:0 10px 28px rgba(0,0,0,.22)!important;
+ transition:background-color .22s ease,border-color .22s ease,box-shadow .22s ease,transform .22s ease!important;
+}
+#arte-paises .service-card strong,
+#arte-paises .service-card span,
+#arte-paises .service-card small,
+#arte-paises .service-card i,
+.discover-card h3,.discover-card p,.discover-card small,
+.discover-description,.discover-access,.discover-provider{
+ color:#dceafa!important;
+ text-shadow:none!important;
+}
+#arte-paises .service-card strong,.discover-card h3{
+ color:#f1f6fc!important;
+}
+#arte-paises .service-card small,.discover-description,.discover-access{
+ color:#c2d2e1!important;
+}
+#arte-paises .service-card .service-mark{
+ background:#1d3a55!important;
+ color:#b9d9f2!important;
+ border:1px solid #456987!important;
+}
+.discover-tag{
+ background:#1b3550!important;
+ color:#dceafa!important;
+ border:1px solid #456987!important;
+}
+#arte-paises .service-card:hover,
+#arte-paises .service-card:focus-visible,
+.discover-grid .discover-card:hover,
+.discover-card:hover{
+ background:#1a3550!important;
+ background-image:none!important;
+ border-color:#648fb5!important;
+ color:#f4f8fc!important;
+ box-shadow:0 14px 30px rgba(0,0,0,.28)!important;
+ transform:translateY(-2px)!important;
+}
+#arte-paises .service-card:hover strong,
+#arte-paises .service-card:hover small,
+#arte-paises .service-card:hover i,
+.discover-card:hover h3,.discover-card:hover p,.discover-card:hover small{
+ color:#f4f8fc!important;
+}
+#arte-paises .service-card:hover .service-mark{
+ background:#294b6a!important;
+ color:#e8f4ff!important;
+ border-color:#648fb5!important;
+}
+.discover-card .discover-link{
+ background:#4f86b8!important;
+ color:#fff!important;
+ border-color:#4f86b8!important;
+}
+.discover-card .discover-link:hover{
+ background:#679bc9!important;
+ color:#fff!important;
+ border-color:#679bc9!important;
+}
+@media(prefers-reduced-motion:reduce){
+ #arte-paises .service-card,.discover-card{transition:none!important}
+}
