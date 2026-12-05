@@ -25,3 +25,20 @@ body.editorial-page,body:not(.home-page){background:#e8e6de;color:#394441}
 .legal-intro{border-left-color:#66877f}
 .legal-switch button[aria-pressed=true]{background:#66877f;color:#fff;border-color:#66877f}
 @media(max-width:650px){.editorial-main{color:#394441}}
+
+
+/* Internal reading pages — readable warm-paper edition */
+body.editorial-page{background:#e8e6de!important;color:#203b35!important}
+.editorial-top,.topbar.article-topbar{background:#d8ded5!important;color:#203b35!important;border-bottom:1px solid #b8c5bb!important;box-shadow:0 6px 20px rgba(32,59,53,.10)!important}
+.editorial-main,.editorial-article,.editorial-body{color:#354b43!important}
+.editorial-article h1,.editorial-sources h2,.legal-main h1,.legal-section h2,.legal-section h3{color:#203b35!important}
+.editorial-dek{color:#4e6259!important}
+.editorial-kicker,.editorial-rule span:nth-child(2),.editorial-body .editorial-opening:first-letter{color:#54796d!important}
+.editorial-rule,.editorial-sources,.legal-intro{background:#f5f3eb!important;border:1px solid #c4cec2!important;color:#354b43!important}
+.editorial-body{color:#354b43!important}
+.editorial-sources a,.legal-section a,.editorial-body a{color:#315f51!important;text-decoration:underline;text-underline-offset:3px}
+.editorial-footer{background:#294440!important;color:#f5f3eb!important;border-color:#55736a!important}
+.editorial-footer p,.editorial-footer small{color:#e1e8df!important}
+.editorial-back-bottom{background:#294440!important;color:#fff!important}
+.legal-section{border-color:#c4cec2!important}
+.legal-switch button[aria-pressed=true]{background:#294440!important;color:#fff!important;border-color:#294440!important}
