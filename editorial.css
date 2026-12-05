@@ -94,3 +94,33 @@ body.editorial-page{background:#e8e6de!important;color:#203b35!important}
 .editorial-top{background:#d8ded5!important;border-color:#b8c5bb!important}
 .editorial-back{color:#315f51!important}
 @media(max-width:650px){.editorial-main{padding:46px 7% 68px!important}.editorial-article h1{font-size:clamp(36px,10vw,52px)!important;letter-spacing:-1.6px!important}.editorial-body{font-size:17px!important;line-height:1.85!important}.editorial-body h2{margin-top:1.8em!important}.editorial-sources{padding:20px!important}}
+
+
+/* OPEN PLAY editorial identity — ice blue paper and Atlantic ink */
+:root{--op-paper:#edf3f8;--op-ivory:#f8fbfe;--op-ink:#263b50;--op-muted:#5e7184;--op-forest:#365b7c;--op-sage:#789bbd;--op-border:#d1deea;--op-soft:#e3edf6;--op-accent:#6f94b8;--op-deep:#29445f}
+body.editorial-page,body{background:#edf3f8!important;color:#263b50!important}
+.editorial-top,.topbar.article-topbar{background:linear-gradient(180deg,#f8fbfe 0%,#e4edf5 100%)!important;color:#263b50!important;border-bottom:1px solid #cbd9e6!important;box-shadow:0 6px 20px rgba(48,76,103,.08)!important}
+.editorial-top .brand span,.topbar.article-topbar .brand span{color:#263b50!important}
+.editorial-top .brand b,.topbar.article-topbar .brand b{color:#6f94b8!important}
+.editorial-back,.editorial-back-bottom,.editorial-body a,.article-body a,.editorial-sources a,.legal-section a{color:#456f98!important}
+.editorial-main,.editorial-article,.editorial-body,.article-page{color:#405a72!important}
+.editorial-article h1,.article-page h1,.legal-main h1,.editorial-body h2,.article-body h2,.editorial-sources h2,.legal-section h2,.legal-section h3{color:#263b50!important}
+.editorial-dek,.article-lead{color:#5e7184!important}
+.editorial-kicker,.editorial-rule span:nth-child(2){color:#6f94b8!important}
+.editorial-rule,.editorial-sources,.article-image-note,.legal-intro{background:#f8fbfe!important;border:1px solid #d1deea!important;color:#405a72!important}
+.editorial-body blockquote{border-left:3px solid #789bbd!important;background:#e3edf6!important;color:#405a72!important}
+.editorial-body ul,.editorial-body ol,.editorial-sources ol{color:#526a81!important}
+.editorial-hero-image figcaption,.editorial-sources p{color:#6a7f92!important}
+.editorial-sources{box-shadow:0 8px 24px rgba(48,76,103,.05)!important}
+.editorial-footer{background:#29445f!important;color:#eaf2f9!important;border-color:#496987!important}
+.editorial-footer p,.editorial-footer small{color:#d1deea!important}
+.editorial-footer a{color:#c8dced!important}
+.editorial-back-bottom{background:#527da4!important;color:#fff!important;border-radius:5px!important}
+.editorial-back-bottom:hover{background:#365b7c!important}
+.creator-illustration,.creator-portrait{background:#e3edf6!important;border-color:#cbd9e6!important}
+.creator-illustration figcaption{color:#5e7184!important}
+.legal-section{border-color:#d1deea!important}
+.legal-intro{border-left-color:#789bbd!important}
+.legal-switch button[aria-pressed=true]{background:#527da4!important;color:#fff!important;border-color:#527da4!important}
+.editorial-body a,.article-body a,.editorial-sources a,.legal-section a{text-decoration-color:#a9c5df!important}
+.editorial-body a:hover,.article-body a:hover,.editorial-sources a:hover,.legal-section a:hover{color:#6f94b8!important}
