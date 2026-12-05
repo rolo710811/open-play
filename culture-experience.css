@@ -732,3 +732,84 @@ button:not(.btn):not(.op-launch):not(.op-chip):not(.op-action){
  }
  #arte-paises .section-head:has(.eyebrow[data-en="EUROPE"]) h3{font-size:22px!important}
 }
+
+
+/* OPEN PLAY — regional sections: visual rhythm, line icons and editorial hierarchy */
+#arte-paises .region-heading{
+ margin:46px 0 18px!important;
+ padding:0!important;
+ background:transparent!important;
+ border:0!important;
+}
+#arte-paises .region-heading-inner{
+ position:relative!important;
+ display:flex!important;
+ align-items:center!important;
+ gap:20px!important;
+ min-height:112px!important;
+ padding:22px 28px!important;
+ overflow:hidden!important;
+ border:1px solid #355675!important;
+ border-left:3px solid #6da6d5!important;
+ border-radius:14px!important;
+ background:linear-gradient(108deg,#12283d 0%,#17334e 58%,#1b3b59 100%)!important;
+ box-shadow:0 12px 30px rgba(0,0,0,.18)!important;
+}
+#arte-paises .region-heading-inner:after{
+ content:""!important;
+ position:absolute!important;
+ width:190px!important;height:190px!important;
+ right:42px!important;top:-105px!important;
+ border:1px solid rgba(168,210,242,.12)!important;
+ border-radius:50%!important;
+ box-shadow:0 0 0 22px rgba(168,210,242,.035),0 0 0 46px rgba(168,210,242,.025)!important;
+ pointer-events:none!important;
+}
+#arte-paises .region-icon{
+ position:relative!important;z-index:1!important;
+ display:grid!important;place-items:center!important;
+ flex:0 0 58px!important;width:58px!important;height:58px!important;
+ color:#b9dcf7!important;
+ background:linear-gradient(145deg,#254967,#1b3853)!important;
+ border:1px solid #527da4!important;border-radius:16px!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 6px 16px rgba(0,0,0,.18)!important;
+}
+#arte-paises .region-icon svg{width:29px!important;height:29px!important;display:block!important}
+#arte-paises .region-heading-copy{position:relative!important;z-index:1!important;min-width:0!important}
+#arte-paises .region-heading .eyebrow{
+ margin:0 0 8px!important;color:#a8d2f2!important;
+ font-size:11px!important;font-weight:800!important;
+ letter-spacing:.2em!important;line-height:1.3!important
+}
+#arte-paises .region-heading h3{
+ margin:0!important;color:#f1f6fc!important;
+ font-family:"Space Grotesk",sans-serif!important;
+ font-size:clamp(21px,2.15vw,29px)!important;
+ font-weight:650!important;line-height:1.24!important;
+ letter-spacing:-.025em!important;max-width:900px!important;
+ text-wrap:balance!important
+}
+#arte-paises .region-index{
+ position:relative!important;z-index:1!important;
+ margin-left:auto!important;align-self:center!important;
+ color:rgba(190,219,243,.42)!important;
+ font-family:"Space Grotesk",sans-serif!important;
+ font-size:32px!important;font-weight:600!important;
+ letter-spacing:-.06em!important
+}
+#arte-paises .region-heading-2 .region-heading-inner{border-left-color:#83b6dc!important;background:linear-gradient(108deg,#12283d,#183750 62%,#20435c)!important}
+#arte-paises .region-heading-3 .region-heading-inner{border-left-color:#a0c8e8!important;background:linear-gradient(108deg,#12283d,#18344e 62%,#23445f)!important}
+#arte-paises .region-heading-4 .region-heading-inner{border-left-color:#79a9d2!important;background:linear-gradient(108deg,#12283d,#17334c 62%,#1d405e)!important}
+#arte-paises .region-heading-5 .region-heading-inner{border-left-color:#9ac6e8!important;background:linear-gradient(108deg,#12283d,#193750 62%,#21435d)!important}
+#arte-paises .region-heading .region-icon{transition:transform .22s ease,background .22s ease}
+#arte-paises .region-heading:hover .region-icon{transform:translateY(-2px);background:#2a4d6b!important}
+#arte-paises .region-heading+.service-grid{margin-top:0!important}
+@media(max-width:700px){
+ #arte-paises .region-heading{margin:32px 0 14px!important}
+ #arte-paises .region-heading-inner{gap:14px!important;min-height:96px!important;padding:17px 16px!important}
+ #arte-paises .region-icon{flex-basis:46px!important;width:46px!important;height:46px!important;border-radius:13px!important}
+ #arte-paises .region-icon svg{width:24px!important;height:24px!important}
+ #arte-paises .region-heading h3{font-size:19px!important}
+ #arte-paises .region-index{font-size:22px!important}
+}
+@media(prefers-reduced-motion:reduce){#arte-paises .region-heading .region-icon{transition:none!important}}
