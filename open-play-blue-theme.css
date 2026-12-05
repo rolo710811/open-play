@@ -157,3 +157,5 @@ html.high-contrast .service-card,html.high-contrast .catalog-item,html.high-cont
  .nav-menu,.nav-group[open]>.nav-menu{background:#13263a!important;border-color:#456987!important}
  .nav-menu a{background:transparent!important;color:#eaf3fb!important;border-color:#355675!important}
 }
+
+/* Theme deployment trigger: all page links now reference this shared stylesheet. */
