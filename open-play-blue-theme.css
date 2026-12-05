@@ -319,3 +319,33 @@ html.light-mode .editorial-body,html.light-mode .article-body,html.light-mode .e
 .eyebrow.red,.editorial-kicker,.editorial-article>.eyebrow,.article-page .eyebrow{color:#8fc5ed!important}
 ::selection{background:#8fc5ed!important;color:#10243a!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Contemporary photographers section — compact, single-line editorial heading */
+#fotografos-actuales{
+  width:100%!important;
+}
+#fotografos-actuales>div{
+  width:100%!important;max-width:none!important;
+}
+#fotografos-actuales h2{
+  font-size:clamp(1.55rem,2.15vw,2rem)!important;
+  line-height:1.16!important;
+  letter-spacing:-.035em!important;
+  margin:0 0 .45rem!important;
+  white-space:nowrap!important;
+  max-width:none!important;
+}
+#fotografos-actuales .section-sub{
+  font-size:.91rem!important;
+  line-height:1.55!important;
+  margin:.35rem 0 0!important;
+  padding:0!important;
+  max-width:100%!important;
+  text-align:left!important;
+  color:#c8d7e5!important;
+}
+@media(max-width:760px){
+  #fotografos-actuales h2{white-space:normal!important;font-size:clamp(1.45rem,5.2vw,1.8rem)!important}
+  #fotografos-actuales .section-sub{font-size:.88rem!important}
+}
