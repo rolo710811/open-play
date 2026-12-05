@@ -14,15 +14,15 @@ window.OPEN_PLAY_ARTICLES = {
       "sections": [
         [
           "Una música que no nació en un escenario",
-          "El blues no tiene un acta de nacimiento ni un inventor único. Tomó forma durante las últimas décadas del siglo XIX entre comunidades afroamericanas del sur de Estados Unidos. En su sonido confluyeron cantos de trabajo, spirituals, field hollers, baladas y otras tradiciones musicales. No fue una creación aislada: fue una práctica viva, transmitida, transformada y compartida."
+          "El blues no tiene un acta de nacimiento ni un inventor al que pueda atribuirse su creación. Se fue formando durante las últimas décadas del siglo XIX en comunidades afroamericanas del sur de Estados Unidos, allí donde la música acompañaba el trabajo, la vida religiosa, las reuniones y la transmisión oral de la memoria. En su lenguaje confluyeron los cantos de trabajo, los spirituals, los field hollers, las baladas y otras tradiciones que no permanecieron separadas, sino que se mezclaron en la experiencia cotidiana. Por eso resulta más preciso entender el blues como una cultura musical en movimiento que como un género surgido de un momento único: una práctica colectiva que cada intérprete recibió, transformó y volvió a compartir."
         ],
         [
           "La experiencia se volvió lenguaje",
-          "Su fuerza no reside únicamente en la tristeza. El blues puede expresar pérdida, humor, deseo, ironía, resistencia y celebración. La voz parece conversar con la guitarra o la armónica; una frase se repite, cambia y encuentra otra respuesta. Las llamadas blue notes y estructuras como los doce compases dieron forma a un lenguaje reconocible, pero cada intérprete lo hizo suyo."
+          "Reducir el blues a la tristeza sería confundir una de sus tonalidades con la totalidad de su expresión. En él caben la pérdida y el deseo, pero también el humor, la ironía, la celebración y una resistencia que no necesita convertirse en consigna para hacerse audible. Su forma musical reproduce algo de la conversación: la voz propone una frase, la guitarra o la armónica responde, y la repetición introduce una variación que modifica el sentido. Las blue notes y estructuras frecuentes como los doce compases ofrecen un marco reconocible; dentro de él, cada músico decide cuánto demora una nota, cómo quiebra una frase o qué silencio deja hablar. La identidad del blues nace precisamente de esa tensión entre una tradición compartida y una interpretación irrepetible."
         ],
         [
           "De los caminos rurales a las ciudades",
-          "A comienzos del siglo XX, músicos como W. C. Handy contribuyeron a llevar el blues a partituras, escenarios y públicos más amplios. La Gran Migración afroamericana trasladó a millones de personas desde el sur hacia ciudades industriales del norte. En Chicago y otros centros urbanos, el blues cambió de volumen y textura: la guitarra eléctrica, la batería y la amplificación acompañaron una nueva vida urbana."
+          "A comienzos del siglo XX, músicos y editores como W. C. Handy contribuyeron a fijar algunas formas del blues en partituras y a acercarlas a públicos más amplios. Sin embargo, esa circulación escrita fue solo una parte de una transformación mucho mayor. La Gran Migración afroamericana desplazó a millones de personas desde el sur hacia ciudades industriales del norte, llevando consigo repertorios, recuerdos y maneras de hacer música. En Chicago y otros centros urbanos, el blues encontró nuevos espacios y nuevas condiciones de escucha: la guitarra eléctrica, la batería y la amplificación modificaron su intensidad sin borrar el diálogo entre voz e instrumento. La ciudad no sustituyó al mundo rural; lo reinterpretó."
         ],
         [
           "Una influencia que atraviesa generaciones",
@@ -63,15 +63,15 @@ window.OPEN_PLAY_ARTICLES = {
       "sections": [
         [
           "A music that was not born on a stage",
-          "The blues has no birth certificate and no single inventor. It took shape in the final decades of the nineteenth century among African American communities in the southern United States. Work songs, spirituals, field hollers, ballads, and other musical traditions all contributed to its sound. It was not an isolated invention but a living practice, passed on, transformed, and shared."
+          "The blues has no birth certificate and no single inventor to whom its creation can be assigned. It took shape during the final decades of the nineteenth century within African American communities in the southern United States, where music accompanied labour, religious life, gatherings and the oral transmission of memory. Work songs, spirituals, field hollers, ballads and other traditions flowed into one another through everyday experience. It is therefore more accurate to understand the blues as a musical culture in motion than as a genre born at one identifiable moment: a collective practice that each performer inherited, transformed and passed on."
         ],
         [
           "Experience became a language",
-          "Its power is not limited to sadness. The blues can express loss, humour, desire, irony, resistance, and celebration. The voice seems to converse with the guitar or harmonica; a phrase repeats, shifts, and finds another answer. Blue notes and structures such as the twelve-bar form helped shape a recognizable language, yet each performer made it their own."
+          "To reduce the blues to sadness is to mistake one of its emotional registers for the whole of its expression. Loss and longing are present, but so are humour, irony, celebration and a form of resistance that does not need to become a slogan to be heard. Its musical structure often resembles a conversation: the voice offers a phrase, the guitar or harmonica answers, and repetition introduces a variation that changes the meaning. Blue notes and familiar forms such as the twelve-bar structure provide a recognizable framework; within it, each musician decides how long a note should linger, where a phrase should break and which silence should speak. The blues draws its identity from this tension between shared tradition and singular interpretation."
         ],
         [
           "From rural roads to the cities",
-          "In the early twentieth century, musicians such as W. C. Handy helped bring the blues into sheet music, performance venues, and wider audiences. The Great Migration moved millions of African Americans from the South to industrial cities in the North. In Chicago and other urban centres, the blues changed in volume and texture: electric guitar, drums, and amplification accompanied a new city life."
+          "In the early twentieth century, musicians and publishers such as W. C. Handy helped carry some forms of the blues into sheet music and wider public circulation. Yet print was only one part of a much larger transformation. The Great Migration moved millions of African Americans from the South to industrial cities in the North, carrying with them musical repertoires, memories and ways of making sound. In Chicago and other urban centres, the blues encountered new venues and new conditions of listening: electric guitar, drums and amplification changed its intensity without erasing the dialogue between voice and instrument. The city did not replace the rural world; it reinterpreted it."
         ],
         [
           "An influence across generations",
@@ -109,7 +109,7 @@ window.OPEN_PLAY_ARTICLES.es.photography = {
   "sections": [
     [
       "Antes de la cámara: aprender a fijar la luz",
-      "Durante siglos, artistas y científicos estudiaron cómo proyectar imágenes mediante la cámara oscura. El gran desafío era conservar esa proyección. En el siglo XIX, Nicéphore Niépce, Louis Daguerre y William Henry Fox Talbot participaron —con métodos distintos— en los experimentos que hicieron posible fijar imágenes sobre superficies sensibles a la luz. En 1839, la presentación pública del daguerrotipo marcó un momento decisivo para la difusión de la fotografía."
+      "Mucho antes de que existiera la fotografía como procedimiento, la cámara oscura ofrecía a artistas y científicos una manera de proyectar el mundo exterior sobre una superficie. El problema era que aquella imagen desaparecía: podía observarse, estudiarse y dibujarse, pero no conservarse directamente. Durante el siglo XIX, distintos investigadores buscaron una solución mediante sustancias sensibles a la luz. Nicéphore Niépce, Louis Daguerre y William Henry Fox Talbot desarrollaron procesos diferentes que permitieron fijar imágenes y reproducirlas de maneras también distintas. La presentación pública del daguerrotipo en 1839 suele señalarse como un momento decisivo, no porque la fotografía naciera de un solo gesto, sino porque comenzó entonces una transformación técnica y cultural de alcance extraordinario."
     ],
     [
       "Una imagen única y una nueva forma de reproducir",
@@ -117,7 +117,7 @@ window.OPEN_PLAY_ARTICLES.es.photography = {
     ],
     [
       "El retrato: identidad, familia y memoria",
-      "La fotografía transformó la manera en que las personas representaban su identidad. Los estudios de retrato, los álbumes familiares y las fotografías de comunidades hicieron posible conservar rostros y momentos que antes dependían de la pintura o del recuerdo oral. Sin embargo, una imagen nunca está fuera de su contexto: también puede reflejar jerarquías sociales, convenciones culturales y relaciones desiguales entre quien fotografía y quien aparece frente a la cámara."
+      "El retrato fotográfico alteró la relación entre identidad y memoria. Por primera vez, amplios sectores de la sociedad pudieron conservar y compartir imágenes de sus propios rostros, de sus familias y de los lugares a los que pertenecían, sin depender exclusivamente del retrato pintado. Los estudios fotográficos, los álbumes domésticos y los registros comunitarios hicieron de la imagen una presencia cotidiana. Pero esa democratización nunca fue completa ni neutral: el acceso a la cámara, el coste de los retratos y las convenciones sobre quién podía ser representado también reflejaban las jerarquías de cada sociedad. La fotografía preserva recuerdos, pero al mismo tiempo revela las condiciones culturales y económicas que determinan qué vidas quedan registradas."
     ],
     [
       "La fotografía salió a la calle",
@@ -166,11 +166,11 @@ window.OPEN_PLAY_ARTICLES.en.photography = {
     ],
     [
       "A unique image and a new way to make copies",
-      "The daguerreotype produced a detailed image on a metal plate, and each plate was unique. Other processes, such as Talbot’s calotype, introduced the negative and made multiple prints possible. New emulsions, glass plates, flexible film and more portable cameras followed. Each advance changed who could take photographs, what could be recorded and how images travelled."
+      "The daguerreotype produced a highly detailed image on a metal plate, and each plate was unique. Other processes, including Talbot’s calotype, introduced the negative as a means of producing multiple prints. In the decades that followed, new emulsions, glass plates, flexible film and increasingly portable cameras changed both the technical process and the social reach of photography. These developments did more than make cameras easier to use: they altered who could make images, which subjects could be recorded and how photographs circulated through families, newspapers, scientific institutions and public archives."
     ],
     [
       "Portraiture: identity, family and memory",
-      "Photography transformed the ways people represented themselves. Portrait studios, family albums and photographs of communities made it possible to preserve faces and moments that had once depended on painting or oral memory. Yet no image exists outside its context: photographs can also reflect social hierarchies, cultural conventions and unequal relationships between the person behind the camera and the person in front of it."
+      "Photographic portraiture changed the relationship between identity and memory. For the first time, broad sections of society could preserve and share images of their own faces, families and communities without relying solely on painted portraits. Studios, domestic albums and community records made photography part of everyday life. Yet this expansion was never complete or neutral: access to cameras, the cost of a sitting and the conventions governing who could be represented all reflected the hierarchies of their time. A photograph preserves memory, but it can also reveal the cultural and economic conditions that determine whose lives are recorded."
     ],
     [
       "Photography moved into the street",
