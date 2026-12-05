@@ -215,3 +215,18 @@ h1,h2,h3,h4,.section-head h2,.featured-person-copy h3,.creator-editorial h2{
 .topbar .language-option.is-active,.topbar .language-option[aria-pressed=true]{background:#66877f!important;color:#fff!important;border-color:#66877f!important}
 .topbar .install-app-button{padding:8px 12px!important;font-weight:700!important}
 .topbar .language-switch{color:#66736c!important}
+
+
+/* Distinct header surface: separate the navigation from the page canvas */
+.topbar{
+ background:#d5dbd2!important;
+ background:linear-gradient(180deg,#dce1d8 0%,#d1d8cf 100%)!important;
+ border-bottom:1px solid #aebbb0!important;
+ box-shadow:0 8px 24px rgba(39,59,54,.12)!important;
+}
+.topbar .brand{color:#2e403b!important}
+.topbar .main-nav a,.topbar .main-nav summary{color:#334640!important}
+.topbar .search-wrap{background:#c7d0c6!important;border:1px solid #b3c0b5!important}
+.topbar .language-option,.topbar .install-app-button,.topbar button{background:#e5e8e0!important;border-color:#b7c3b8!important}
+.topbar .nav-donate,.topbar .main-nav .nav-donate{background:#55766d!important;border-color:#55766d!important;color:#fff!important}
+@media(max-width:700px){.topbar{background:#d5dbd2!important;box-shadow:0 5px 18px rgba(39,59,54,.14)!important}}
