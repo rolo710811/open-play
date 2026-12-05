@@ -270,3 +270,5 @@ footer p,footer small,footer a:not(.brand),.site-footer p,.site-footer small,
  .quick-links,.quick-links>a,.service-card,.discover-card,.resource-card,
  .source-card,.archive-card,.access-card{transition:none!important}
 }
+
+/* Final cache refresh after all page references were updated. */
