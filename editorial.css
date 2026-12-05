@@ -124,3 +124,72 @@ body.editorial-page,body{background:#edf3f8!important;color:#263b50!important}
 .legal-switch button[aria-pressed=true]{background:#527da4!important;color:#fff!important;border-color:#527da4!important}
 .editorial-body a,.article-body a,.editorial-sources a,.legal-section a{text-decoration-color:#a9c5df!important}
 .editorial-body a:hover,.article-body a:hover,.editorial-sources a:hover,.legal-section a:hover{color:#6f94b8!important}
+
+
+/* OPEN PLAY — one continuous editorial system for every full-length note */
+body.editorial-page,body:has(.article-page),body:has(.editorial-main){
+ background:#f3f7fb!important;color:#29445d!important;
+}
+.editorial-top,.topbar.article-topbar{
+ min-height:76px!important;padding:14px clamp(20px,5.5vw,88px)!important;
+ background:#e8f1f8!important;border-bottom:1px solid #d0dfeb!important;
+ box-shadow:0 5px 22px rgba(41,68,95,.07)!important;
+}
+.editorial-main,.article-page{
+ width:100%!important;max-width:1440px!important;margin:0 auto!important;
+ padding:clamp(44px,6vw,88px) clamp(20px,7vw,112px) 100px!important;
+ color:#405a72!important;
+}
+.editorial-article{width:100%!important;max-width:1120px!important;margin:0 auto!important}
+.article-page>article{width:100%!important;max-width:1120px!important;margin:0 auto!important}
+.editorial-article h1,.article-page h1{
+ max-width:100%!important;font:600 clamp(42px,6vw,76px)/1.02 "Space Grotesk",sans-serif!important;
+ letter-spacing:-.055em!important;color:#29445d!important;margin:10px 0 20px!important;
+}
+.editorial-dek,.article-lead{
+ max-width:900px!important;font-size:clamp(18px,2vw,24px)!important;
+ line-height:1.65!important;color:#5e7488!important;font-weight:500!important;
+}
+.editorial-kicker,.article-page>.text-link{color:#527da4!important}
+.editorial-rule{
+ margin:34px 0 38px!important;padding:16px 0!important;
+ border-color:#d8e4ee!important;background:transparent!important;
+}
+.editorial-body,.article-body{
+ width:100%!important;max-width:900px!important;margin-inline:auto!important;
+ font:400 clamp(16px,1.2vw,18px)/1.9 "Manrope",sans-serif!important;
+ letter-spacing:0!important;color:#405a72!important;
+}
+.editorial-body p,.article-body p{max-width:74ch!important;margin:0 0 1.5em!important}
+.editorial-body h2,.article-body h2{
+ max-width:900px!important;margin:2.2em 0 .7em!important;
+ font:600 clamp(25px,3vw,34px)/1.15 "Space Grotesk",sans-serif!important;
+ letter-spacing:-.04em!important;color:#29445d!important;
+}
+.editorial-hero-image,.creator-illustration{
+ width:100%!important;max-width:1120px!important;margin:36px auto 42px!important;
+ padding:0!important;background:transparent!important;border:0!important;
+}
+.editorial-hero-image img,.creator-illustration img{
+ display:block!important;width:100%!important;max-height:680px!important;
+ object-fit:cover!important;border-radius:12px!important;
+}
+.editorial-hero-image figcaption,.creator-illustration figcaption{
+ max-width:900px!important;margin:12px auto 0!important;
+ font-size:12px!important;line-height:1.65!important;color:#6a7f92!important;
+}
+.editorial-sources{
+ width:100%!important;max-width:900px!important;margin:64px auto 0!important;
+ padding:clamp(22px,3vw,36px)!important;background:#f9fbfd!important;
+ border:1px solid #d8e4ee!important;border-radius:12px!important;
+}
+.editorial-sources h2{font:600 24px/1.2 "Space Grotesk",sans-serif!important;color:#29445d!important}
+.editorial-sources a,.editorial-body a,.article-body a{color:#456f98!important;text-decoration:underline!important;text-underline-offset:3px!important}
+.editorial-back-bottom{margin-left:max(0px,calc((100% - 900px)/2))!important;background:#527da4!important}
+.editorial-footer{padding:30px clamp(20px,5.5vw,88px)!important;background:#29445f!important}
+@media(max-width:700px){
+ .editorial-main,.article-page{padding:38px 20px 64px!important}
+ .editorial-article h1,.article-page h1{font-size:clamp(36px,10vw,52px)!important}
+ .editorial-body,.article-body{font-size:16px!important;line-height:1.82!important}
+ .editorial-hero-image img,.creator-illustration img{max-height:400px!important}
+}
