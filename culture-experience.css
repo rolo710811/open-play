@@ -694,3 +694,41 @@ button:not(.btn):not(.op-launch):not(.op-chip):not(.op-action){
 @media(prefers-reduced-motion:reduce){
  #arte-paises .service-card,.discover-card{transition:none!important}
 }
+
+
+/* International culture directory — give the EUROPE heading a clearer editorial hierarchy */
+#arte-paises .section-head:has(.eyebrow[data-en="EUROPE"]){
+ position:relative!important;
+ margin:54px auto 24px!important;
+ padding:24px 28px 22px!important;
+ background:linear-gradient(110deg,#142b42 0%,#193753 62%,#1d4160 100%)!important;
+ border:1px solid #456987!important;
+ border-left:4px solid #8fc5ed!important;
+ border-radius:12px!important;
+ box-shadow:0 12px 30px rgba(0,0,0,.2)!important;
+}
+#arte-paises .section-head:has(.eyebrow[data-en="EUROPE"]) .eyebrow{
+ color:#a8d5f5!important;
+ font-size:12px!important;
+ font-weight:800!important;
+ letter-spacing:.22em!important;
+ margin:0 0 12px!important;
+ text-shadow:0 0 16px rgba(143,197,237,.16)!important;
+}
+#arte-paises .section-head:has(.eyebrow[data-en="EUROPE"]) h3{
+ color:#f4f9ff!important;
+ font-family:"Space Grotesk",sans-serif!important;
+ font-size:clamp(23px,2.4vw,32px)!important;
+ font-weight:700!important;
+ line-height:1.25!important;
+ letter-spacing:-.025em!important;
+ max-width:900px!important;
+ margin:0!important;
+ text-wrap:balance!important;
+}
+@media(max-width:700px){
+ #arte-paises .section-head:has(.eyebrow[data-en="EUROPE"]){
+  margin:38px auto 18px!important;padding:20px 18px!important
+ }
+ #arte-paises .section-head:has(.eyebrow[data-en="EUROPE"]) h3{font-size:22px!important}
+}
