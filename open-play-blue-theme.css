@@ -1129,3 +1129,25 @@ html[data-op-style="editorial"] .quick-links{border-top:1px solid var(--art-line
 @media(max-width:700px){
  #op-experience{right:12px!important;bottom:82px!important}
 }
+
+
+/* QUICK LINKS — preserve readable labels on hover and keyboard focus. */
+html[data-op-style] .quick-links>a:hover,
+html[data-op-style] .quick-links>a:focus-visible,
+html[data-op-style] .quick-links>a:focus-visible:hover{
+ background:var(--art-accent-soft)!important;
+ background-image:none!important;
+ border-color:var(--art-accent)!important;
+ color:var(--art-ink)!important;
+ box-shadow:0 10px 26px rgba(0,0,0,.18)!important;
+}
+html[data-op-style] .quick-links>a:hover b,
+html[data-op-style] .quick-links>a:hover small,
+html[data-op-style] .quick-links>a:focus-visible b,
+html[data-op-style] .quick-links>a:focus-visible small{
+ color:var(--art-ink)!important;
+}
+html[data-op-style] .quick-links>a:hover span,
+html[data-op-style] .quick-links>a:focus-visible span{
+ color:var(--art-accent)!important;
+}
