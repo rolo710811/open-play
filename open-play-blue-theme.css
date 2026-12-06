@@ -440,3 +440,20 @@ html.light-mode .editorial-body,html.light-mode .article-body,html.light-mode .e
   #fotografia-curaduria .section-sub{font-size:.9rem!important;line-height:1.7!important}
   #fotografos-historia.photography-history-heading{margin-top:2.5rem!important;padding-top:1.6rem!important}
 }
+
+
+/* HERO ARTWORK — dedicated image layer, independent of legacy pseudo-elements */
+.hero{position:relative!important;isolation:isolate!important;overflow:hidden!important;background:#0b1522!important}
+.hero .hero-artwork{
+ position:absolute!important;z-index:0!important;right:1%!important;top:1%!important;
+ width:min(64vw,850px)!important;height:98%!important;object-fit:contain!important;
+ object-position:center right!important;display:block!important;opacity:.34!important;
+ mix-blend-mode:screen!important;filter:saturate(.9)!important;pointer-events:none!important;
+}
+.hero .hero-shade{position:absolute!important;inset:0!important;z-index:1!important;
+ background:linear-gradient(90deg,#0b1522 0%,rgba(11,21,34,.96) 30%,rgba(11,21,34,.68) 57%,rgba(11,21,34,.16) 100%)!important}
+.hero .hero-content,.hero .hero-side{position:relative!important;z-index:2!important}
+@media(max-width:700px){
+ .hero .hero-artwork{right:-27%!important;top:8%!important;width:118vw!important;height:88%!important;opacity:.23!important}
+ .hero .hero-shade{background:linear-gradient(90deg,#0b1522 0%,rgba(11,21,34,.9) 58%,rgba(11,21,34,.48) 100%)!important}
+}
