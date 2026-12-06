@@ -24,4 +24,24 @@
   document.addEventListener("click",event=>{if(!header.contains(event.target)&&button.getAttribute("aria-expanded")==="true")close();});
   window.addEventListener("resize",()=>{if(!matchMedia("(max-width: 760px)").matches)close();},{passive:true});
  });
+
+ // Accessible floating return-to-top control for long editorial pages.
+ if(!document.getElementById("op-back-to-top")){
+  const topButton=document.createElement("button");
+  topButton.id="op-back-to-top";
+  topButton.type="button";
+  topButton.className="op-back-to-top";
+  topButton.textContent="↑ Go to top";
+  topButton.setAttribute("aria-label","Go to top of page");
+  topButton.hidden=true;
+  document.body.appendChild(topButton);
+  const updateTopButton=()=>{topButton.hidden=window.scrollY<420;};
+  window.addEventListener("scroll",updateTopButton,{passive:true});
+  topButton.addEventListener("click",()=>{
+   const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+   window.scrollTo({top:0,behavior:reduceMotion?"auto":"smooth"});
+  });
+  updateTopButton();
+ }
+
 })();
