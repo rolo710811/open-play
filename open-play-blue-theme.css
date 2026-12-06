@@ -1555,3 +1555,34 @@ img,video,iframe{max-width:100%}
  .poster{height:155px!important}
  .poster strong{font-size:18px!important}
 }
+
+
+/* OPEN PLAY — navegación reorganizada por áreas editoriales */
+.topbar{z-index:100}
+.main-nav{align-items:center;gap:clamp(12px,1.35vw,22px);overflow:visible;white-space:normal}
+.main-nav>a,.nav-group>summary{font-size:13px;font-weight:700;letter-spacing:.01em}
+.nav-group>summary{padding:12px 2px}
+.nav-group>summary:after{content:"⌄";font-size:15px;margin-left:2px}
+.nav-menu{min-width:250px;max-width:min(340px,calc(100vw - 32px));padding:10px;gap:4px;border-radius:12px}
+.nav-menu a{display:flex;align-items:center;gap:11px;min-height:43px;padding:10px 12px;border-radius:8px;font-size:13px;line-height:1.35}
+.nav-menu a .mega-icon{display:inline-flex;align-items:center;justify-content:center;flex:0 0 28px;width:28px;height:28px;border:1px solid #456987;border-radius:8px;background:#1b3852;color:#a8d2f2;font-size:15px}
+.nav-menu a .mega-label{color:inherit}
+.nav-menu a:hover .mega-icon,.nav-menu a:focus-visible .mega-icon{background:#315f87;border-color:#8fc5ed;color:#fff}
+.nav-home{font-weight:800!important}
+.main-nav>a:not(.nav-donate):hover{color:#a8d2f2!important}
+.main-nav .nav-donate{font-size:12px}
+@media(min-width:761px){
+ .nav-group-arts .nav-menu{min-width:285px}
+ .nav-group-ideas .nav-menu{min-width:275px}
+ .nav-group-world .nav-menu{min-width:250px}
+}
+@media(max-width:760px){
+ .main-nav{display:none;order:8;flex:0 0 100%;width:100%;padding:8px 0 12px;gap:5px;overflow:visible}
+ .main-nav.is-mobile-open{display:flex;flex-direction:column;align-items:stretch}
+ .main-nav>a,.nav-group>summary{width:100%;min-height:42px;padding:11px 12px;border-radius:8px;background:#13263a}
+ .nav-group{width:100%;display:flex;flex-direction:column;align-items:stretch}
+ .nav-group>summary{justify-content:space-between}
+ .nav-menu{position:static;width:100%;max-width:none;min-width:0;margin:5px 0 8px;padding:7px;background:#0e1e30;box-shadow:none!important;grid-template-columns:1fr 1fr}
+ .nav-menu a{min-height:42px;font-size:12px;padding:8px}
+ .main-nav .nav-donate{width:fit-content;margin-top:6px}
+}
