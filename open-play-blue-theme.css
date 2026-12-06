@@ -1346,3 +1346,20 @@ section#editorial-creador h2::before{
     width:29px!important;height:29px!important;margin-right:9px!important;font-size:16px!important;
   }
 }
+
+
+/* OPEN PLAY — clearer editorial rhythm and breathing room between main sections */
+main > section:not(.hero):not(.quick-links) {
+  padding-top: clamp(84px, 7.2vw, 106px) !important;
+  padding-bottom: clamp(84px, 7.2vw, 106px) !important;
+  border-bottom: 1px solid rgba(143,197,237,.16) !important;
+}
+main > section:not(.hero):not(.quick-links):last-of-type {
+  border-bottom: 0 !important;
+}
+@media (max-width: 700px) {
+  main > section:not(.hero):not(.quick-links) {
+    padding-top: 62px !important;
+    padding-bottom: 62px !important;
+  }
+}
