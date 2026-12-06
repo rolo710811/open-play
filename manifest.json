@@ -2,15 +2,19 @@
   "id": "./",
   "name": "OPEN PLAY",
   "short_name": "OPEN PLAY",
-  "description": "Entretenimiento, cultura y aprendizaje en fuentes oficiales.",
+  "description": "Culture, art, ideas and discovery.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#090909",
-  "theme_color": "#090909",
-  "categories": ["entertainment", "education", "lifestyle"],
+  "background_color": "#0B1522",
+  "theme_color": "#0B1522",
+  "categories": [
+    "entertainment",
+    "education",
+    "lifestyle"
+  ],
   "icons": [
     {
       "src": "icons/open-play.svg",
