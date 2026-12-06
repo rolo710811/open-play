@@ -1,7 +1,7 @@
 const CACHE_NAME = "open-play-shell-v58";
 const APP_SHELL = [
   "./",
-  "./index.html",
+  "./index.html",\n  "./soccer.html",\n  "./soccer-page.css",
   "./legal.html",
   "./styles.css",
   "./culture-experience.css",
