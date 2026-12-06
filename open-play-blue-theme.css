@@ -1151,3 +1151,29 @@ html[data-op-style] .quick-links>a:hover span,
 html[data-op-style] .quick-links>a:focus-visible span{
  color:var(--art-accent)!important;
 }
+
+
+/* HISTORY TOPIC CARDS — clear, accessible links to deeper reading and archives. */
+html[data-op-style] .history-intro-grid>a.history-theme{
+  display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+  justify-content:flex-start!important;gap:0!important;min-height:190px!important;
+  color:#d2dfeb!important;text-decoration:none!important;cursor:pointer!important;
+  transition:transform .22s ease,border-color .22s ease,background .22s ease,box-shadow .22s ease!important;
+}
+html[data-op-style] .history-intro-grid>a.history-theme b{color:var(--art-accent,#8fc5ed)!important;line-height:1.5}
+html[data-op-style] .history-intro-grid>a.history-theme p{color:#d2dfeb!important}
+html[data-op-style] .history-intro-grid>a.history-theme .history-theme-arrow{
+  display:block!important;margin-top:auto!important;padding-top:18px!important;
+  color:var(--art-accent,#8fc5ed)!important;font-size:10px!important;font-weight:800!important;letter-spacing:1.5px!important;
+}
+html[data-op-style] .history-intro-grid>a.history-theme:hover,
+html[data-op-style] .history-intro-grid>a.history-theme:focus-visible{
+  transform:translateY(-4px)!important;background:#1b3852!important;
+  border-color:#8fc5ed!important;box-shadow:0 12px 28px rgba(0,0,0,.2)!important;
+  outline:none!important;
+}
+html[data-op-style] .history-intro-grid>a.history-theme:hover b,
+html[data-op-style] .history-intro-grid>a.history-theme:hover p,
+html[data-op-style] .history-intro-grid>a.history-theme:focus-visible b,
+html[data-op-style] .history-intro-grid>a.history-theme:focus-visible p{color:#f1f6fc!important}
+@media(max-width:600px){html[data-op-style] .history-intro-grid>a.history-theme{min-height:160px!important}}
