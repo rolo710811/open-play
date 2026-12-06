@@ -64,7 +64,7 @@
   if (main && science && !document.getElementById("arte-paises")) main.insertBefore(section, science);
   const applyLanguage = lang => {
     section.querySelectorAll("[data-es][data-en]").forEach(el => { el.textContent = el.dataset[lang] || el.dataset.es; });
-    const navLink = document.querySelector('.nav-group:last-of-type .nav-menu a[href="#arte-paises"]');
+    const navLink = document.querySelector('.nav-group-arts .nav-menu a[href="#arte-paises"]');
     if (navLink) navLink.textContent = navLink.dataset[lang] || navLink.dataset.es;
   };
   const currentLanguage = () => localStorage.getItem("openPlayLanguage") === "en" ? "en" : "es";
@@ -72,7 +72,7 @@
   document.querySelectorAll(".language-option").forEach(button => button.addEventListener("click", () => {
     window.setTimeout(() => applyLanguage(button.dataset.language === "en" ? "en" : "es"), 0);
   }));
-  const nav = document.querySelector(".nav-group:last-of-type .nav-menu");
+  const nav = document.querySelector(".nav-group-arts .nav-menu");
   if (nav && !nav.querySelector('a[href="#arte-paises"]')) {
     const link = document.createElement("a");
     link.href = "#arte-paises";
