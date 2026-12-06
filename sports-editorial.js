@@ -2,11 +2,11 @@
   const path = location.pathname.split("/").pop();
   const config = {
     "american-football.html": {
-      cls:"sport-american-football", title:"The game beyond the gridiron", intro:"Professional football is a story of changing rules, new audiences, labour, technology and the cultural power of the Sunday game.",
+      cls:"sport-american-football", title:"The game beyond the gridiron", intro:"The quarterback is the architect of modern American football: a position defined by vision, timing, leadership and the ability to read a defence in a fraction of a second. From Johnny Unitas and Otto Graham to Joe Montana, Dan Marino, John Elway, Tom Brady, Peyton Manning and Patrick Mahomes, each era has produced a different model of greatness.",
       cards:[
-        ["The 1958 championship that changed the NFL","Revisit the Colts–Giants overtime game and the television moment that helped professional football reach a national audience.","https://www.profootballhof.com/news/greatest-game-ever-played"],
-        ["How the AFL and NFL became one","Explore the rivalry, merger and Super Bowl era that reshaped professional football.","https://www.profootballhof.com/football-history/"],
-        ["The science of the modern game","Follow how strategy, analytics, equipment and player safety have changed the sport.","https://operations.nfl.com/"]
+        ["The pioneers: Unitas, Graham and Staubach","How early masters established the quarterback as the field general, combining command, improvisation and precision.","https://www.profootballhof.com/football-history/"],
+        ["The golden age: Montana, Marino and Elway","Three contrasting styles that defined the 1980s and 1990s: calm execution, spectacular passing and competitive will.","https://www.profootballhof.com/football-history/"],
+        ["The modern standard: Brady, Manning and Mahomes","A look at preparation, audibles, statistical dominance and the new creative possibilities of the position.","https://www.profootballhof.com/" ]
       ]
     },
     "college-football.html": {cls:"sport-college-football", notreDame:true},
@@ -27,43 +27,43 @@
       ]
     },
     "baseball.html": {
-      cls:"sport-baseball", title:"Baseball: a mirror of America", intro:"The history of baseball carries stories of migration, segregation, integration, labour, statistics and the rituals that connect generations.",
+      cls:"sport-baseball", title:"Baseball: a mirror of America", intro:"Lou Gehrig’s story is one of baseball’s most enduring portraits of excellence, loyalty and quiet courage. Known as the Iron Horse, the New York Yankees first baseman built an extraordinary career beside Babe Ruth, became one of the defining figures of the club’s dynasty and later faced ALS with a dignity that gave his name a meaning far beyond the ballpark.",
       cards:[
-        ["Jackie Robinson and 1947","Understand the significance of Robinson breaking Major League Baseball’s colour barrier and the wider struggle that surrounded it.","https://baseballhall.org/discover-more/stories/baseball-history/jackie-robinson"],
-        ["The Negro Leagues: a history reclaimed","Explore the extraordinary players, teams and institutions whose achievements deserve a central place in baseball history.","https://www.nlbm.com/"],
-        ["The numbers behind the national pastime","From the box score to Statcast, discover how data has changed the way the game is understood.","https://www.mlb.com/statcast"]
+        ["The Iron Horse","Gehrig’s consecutive-games streak, remarkable production and partnership with Babe Ruth made him a cornerstone of the Yankees dynasty.","https://baseballhall.org/hall-of-famers/gehrig-lou"],
+        ["A farewell that became history","His 1939 farewell at Yankee Stadium and the words ‘luckiest man’ remain among sport’s most moving moments.","https://www.lougehrig.com/"],
+        ["The legacy of ALS","How Gehrig’s diagnosis brought public attention to amyotrophic lateral sclerosis and why his legacy still reaches beyond baseball.","https://www.als.org/" ]
       ]
     },
     "tennis.html": {
-      cls:"sport-tennis", title:"Tennis, change and the power of a voice", intro:"Tennis history is written through champions and rivalries, but also through questions of access, equality, professionalism and the global growth of the sport.",
+      cls:"sport-tennis", title:"Tennis, change and the power of a voice", intro:"The four Grand Slam tournaments are the pillars of tennis: the Australian Open, Roland-Garros, Wimbledon and the US Open. Each grew from a distinct sporting culture, surface and tradition. Together they chart the transformation of tennis from an elite pastime into a global professional sport, while preserving four very different tests of skill and character.",
       cards:[
-        ["Billie Jean King and the Battle of the Sexes","Explore the 1973 match and the larger movement for equality in sport.","https://www.billiejeanking.com/"],
-        ["Wimbledon: tradition and reinvention","Discover the history of the Championships and how one tournament became a global sporting institution.","https://www.wimbledon.com/en_GB/about/history.html"],
-        ["A game played around the world","Follow the development of international tennis through the ITF and its national federations.","https://www.itftennis.com/"]
+        ["Australian Open: summer, innovation and hard courts","From its early Australasian championships to a major global event in Melbourne, the tournament reflects tennis’s expanding reach.","https://ausopen.com/history"],
+        ["Roland-Garros: the red-clay examination","The Paris championship is defined by patience, movement and the unique demands of clay-court tennis.","https://www.rolandgarros.com/en-us"],
+        ["Wimbledon and the US Open: two traditions","Grass-court heritage in London and the electric hard-court theatre of New York complete the Grand Slam story.","https://www.wimbledon.com/en_GB/about/history.html"]
       ]
     },
     "formula-1.html": {
-      cls:"sport-formula-1", title:"Formula 1: the human edge of engineering", intro:"Every Grand Prix is a meeting of design, strategy, courage and precision. The sport’s history is also a record of technological change and the pursuit of safety.",
+      cls:"sport-formula-1", title:"Formula 1: the human edge of engineering", intro:"Ayrton Senna was more than a three-time world champion. His extraordinary qualifying speed, instinct in the rain and uncompromising intensity made him one of Formula 1’s defining figures. His rivalry with Alain Prost became a defining drama of the sport, while his death at Imola in 1994 transformed the conversation about safety and left a legacy that continues through his racing, philanthropy and influence.",
       cards:[
-        ["From 1950 to the modern championship","Trace the evolution of Formula 1, its circuits, teams and championship eras.","https://www.formula1.com/en/information/history-f1-history.3o8f7W9e0KqYVQ2mZqJ3eA"],
-        ["Safety: a transformation measured in lives","Explore how drivers, engineers and governing bodies changed circuit design, cars and medical response.","https://www.fia.com/"],
-        ["The data behind a lap","Understand telemetry, tyre strategy, aerodynamics and the tiny margins that define modern racing.","https://www.formula1.com/en/results.html"]
+        ["The art of qualifying","Senna’s pole positions revealed a rare ability to extract extraordinary performance from a single lap.","https://www.formula1.com/"],
+        ["Senna and Prost: rivalry at the limit","Their contrasting temperaments and fierce championship battles became one of Formula 1’s great sporting rivalries.","https://www.mclaren.com/racing/"],
+        ["Imola 1994 and a changed sport","Senna’s legacy is inseparable from the safety reforms and renewed commitment to protecting drivers.","https://www.fia.com/" ]
       ]
     },
     "ufc.html": {
-      cls:"sport-ufc", title:"Mixed martial arts: adaptation as an art", intro:"The evolution of MMA is a story of disciplines meeting, rules developing and athletes learning to combine striking, wrestling and grappling.",
+      cls:"sport-ufc", title:"Mixed martial arts: adaptation as an art", intro:"The UFC began in 1993 as a tournament built around a provocative question: which martial art would prevail in an open contest? Its history is the story of a sport changing before the world’s eyes—from early style-versus-style contests to regulated mixed martial arts, defined weight classes, global champions, women’s divisions and athletes trained to master every range of combat.",
       cards:[
-        ["From tournament experiment to global sport","Follow the UFC’s growth and the development of modern mixed martial arts.","https://www.ufc.com/history"],
-        ["The rules that shape the contest","Explore the regulatory framework and safety standards used in professional MMA.","https://www.abcboxing.com/"],
-        ["The complete athlete","Discover how elite fighters blend technical disciplines, conditioning and tactical intelligence.","https://www.ufc.com/athletes"]
+        ["1993: the first question","The inaugural event introduced audiences to a contest between different martial arts traditions.","https://www.ufc.com/history"],
+        ["From spectacle to regulated sport","Weight classes, unified rules, athletic commissions and improved standards reshaped the competition.","https://www.abcboxing.com/"],
+        ["The champions who built the eras","From Royce Gracie and Chuck Liddell to Georges St-Pierre, Anderson Silva, Ronda Rousey and modern champions, the athletes made the UFC a global phenomenon.","https://www.ufc.com/athletes"]
       ]
     },
     "boxing.html": {
-      cls:"sport-boxing", title:"Boxing: the sweet science and its society", intro:"Boxing’s history reaches beyond the ring into questions of class, race, identity, national pride, media and the meaning of individual courage.",
+      cls:"sport-boxing", title:"Boxing: the sweet science and its society", intro:"Muhammad Ali transformed boxing into theatre. He moved with a lightness that seemed impossible for a heavyweight, floated across the ring, spoke in rhythm and made footwork, timing and psychological command part of the performance. But behind the dancer was a fierce competitor whose career intersected with race, faith, war, civil rights and a changing America.",
       cards:[
-        ["Muhammad Ali: athlete and public voice","Explore Ali’s sporting brilliance and his influence on culture, politics and civil rights.","https://www.ibhof.com/"],
-        ["The Rumble in the Jungle","Revisit the 1974 Ali–Foreman fight in Kinshasa and its place in global sporting culture.","https://www.history.com/articles/rumble-in-the-jungle-muhammad-ali-george-foreman"],
-        ["How boxing is recorded","Learn how records, weight divisions, titles and rankings are documented across professional boxing.","https://boxrec.com/"]
+        ["Float like a butterfly","Ali’s footwork, speed and ability to control distance challenged expectations of what a heavyweight could be.","https://www.ibhof.com/"],
+        ["The Rumble in the Jungle","In 1974, Ali’s tactical reinvention against George Foreman in Kinshasa became one of boxing’s defining chapters.","https://www.history.com/articles/rumble-in-the-jungle-muhammad-ali-george-foreman"],
+        ["The voice beyond the ring","His convictions and public presence made him a global cultural figure whose influence reached far beyond sport.","https://www.muhammadali.com/" ]
       ]
     }
   };
