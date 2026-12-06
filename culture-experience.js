@@ -103,3 +103,20 @@
   apply();refreshLanguage();updatePlayer();setStatus(copy("statusOff"));
   window.addEventListener("pagehide",()=>audio.pause());
 })();
+
+/* OPEN PLAY — desktop navigation opens on hover; keyboard and touch remain supported */
+(()=>{
+  const desktopHover=()=>window.matchMedia("(min-width:701px) and (hover:hover) and (pointer:fine)").matches;
+  document.querySelectorAll(".main-nav .nav-group").forEach(group=>{
+    group.addEventListener("pointerenter",()=>{
+      if(desktopHover()) group.open=true;
+    });
+    group.addEventListener("pointerleave",()=>{
+      if(desktopHover() && !group.contains(document.activeElement)) group.open=false;
+    });
+    group.addEventListener("focusin",()=>{group.open=true});
+    group.addEventListener("focusout",event=>{
+      if(!group.contains(event.relatedTarget)) group.open=false;
+    });
+  });
+})();
