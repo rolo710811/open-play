@@ -1,46 +1,101 @@
 /* OPEN PLAY — Your Culture Experience */
-(()=> {
- const root=document.documentElement;
- const musicBase=location.hostname.endsWith("github.io")?"/open-play/public/music/":"/public/music/";
- const tracks={
-  calm:{label:"Forest Mist",file:"mixkit-forest-mist-whispers-148.mp3"},
-  latin:{label:"Latin Lovers",file:"mixkit-latin-lovers-39.mp3"},
-  jazz:{label:"Smooth Jazz",file:"mixkit-smooth-like-jazz-24.mp3"},
-  spanish:{label:"Spanish Heart",file:"mixkit-spanish-heart-974.mp3"}
- };
- const styles=[["gallery","Gallery"],["cinematic","Cinematic"],["contemporary","Contemporary"],["organic","Organic"],["editorial","Editorial"]];
- const palettes=[["mist","Blue Mist"],["glacier","Glacier"],["atlantic","Atlantic"],["periwinkle","Periwinkle"]];
- let prefs={style:"gallery",palette:"mist",mood:"calm"};
- try{prefs={...prefs,...JSON.parse(localStorage.getItem("openPlayCultureExperience")||"{}")}}catch{}\n if(!palettes.some(([value])=>value===prefs.palette))prefs.palette="mist";
- const audio=new Audio();audio.loop=true;audio.preload="none";audio.volume=.35;
- const save=()=>{try{localStorage.setItem("openPlayCultureExperience",JSON.stringify(prefs))}catch{}};
- const apply=()=>{root.dataset.opStyle=prefs.style;root.dataset.opPalette=prefs.palette;};
- apply();
- const host=document.createElement("aside");host.id="op-experience";host.innerHTML=`
- <button class="op-launch" type="button" aria-expanded="false" aria-controls="op-culture-panel"><span class="op-launch-mark">✳</span><span>Your Culture Experience</span></button>
- <section class="op-panel" id="op-culture-panel" aria-label="Your Culture Experience" hidden>
- <div class="op-panel-head"><div><div class="op-kicker">OPEN PLAY / PERSONAL MODE</div><h2>Set your<br>cultural mood.</h2></div><button class="op-close" type="button" aria-label="Close">×</button></div>
- <p>Shape the atmosphere. Choose a visual language, a colour and a soundtrack for your visit.</p>
- <div class="op-group"><h3>01 / Visual worlds</h3><div class="op-chip-grid" id="op-styles"></div></div>
- <div class="op-group"><h3>02 / Colour energy</h3><div class="op-chip-grid" id="op-palettes"></div></div>
- <div class="op-group"><h3>03 / Soundtrack</h3><label class="op-kicker" for="op-mood">Choose your atmosphere</label><select class="op-select" id="op-mood"><option value="calm">Quiet / Contemplative</option><option value="latin">Rhythm / Latin energy</option><option value="jazz">Creative / Jazz mood</option><option value="spanish">Passion / Spanish guitar</option></select>
- <div class="op-actions" style="margin-top:10px"><button class="op-action" id="op-play" type="button">▶ Play ambience</button><button class="op-action secondary" id="op-stop" type="button">Ⅱ Pause</button></div>
- <label class="op-kicker" for="op-volume" style="display:block;margin-top:13px">Volume</label><input class="op-volume" id="op-volume" type="range" min="0" max="1" step=".05" value=".35"><p class="op-status" id="op-status" role="status" aria-live="polite">Sound is off until you press play.</p></div>
- <div class="op-group"><button class="op-action secondary" id="op-reset" type="button">Reset my experience</button></div>
- </section>`;
- document.body.appendChild(host);
- const launch=host.querySelector(".op-launch"),panel=host.querySelector(".op-panel");
- const close=()=>{panel.hidden=true;launch.setAttribute("aria-expanded","false");launch.focus()};
- launch.addEventListener("click",()=>{panel.hidden=!panel.hidden;launch.setAttribute("aria-expanded",String(!panel.hidden));if(!panel.hidden)panel.querySelector(".op-close").focus()});
- host.querySelector(".op-close").addEventListener("click",close);
- document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden)close()});
- const render=(id,items,key)=>{const el=host.querySelector("#"+id);el.innerHTML="";items.forEach(([value,label])=>{const b=document.createElement("button");b.type="button";b.className="op-chip";b.textContent=label;b.setAttribute("aria-pressed",String(prefs[key]===value));b.addEventListener("click",()=>{prefs[key]=value;save();apply();render(id,items,key)});el.appendChild(b)})};
- render("op-styles",styles,"style");render("op-palettes",palettes,"palette");
- const mood=host.querySelector("#op-mood"),status=host.querySelector("#op-status");mood.value=prefs.mood;
- mood.addEventListener("change",()=>{prefs.mood=mood.value;save()});
- host.querySelector("#op-play").addEventListener("click",async()=>{const track=tracks[prefs.mood]||tracks.calm;const src=musicBase+track.file;if(!audio.src.endsWith(track.file)){audio.src=src}try{await audio.play();status.textContent="Now playing: "+track.label}else{status.textContent="Choose play to start your soundtrack."}});
- host.querySelector("#op-stop").addEventListener("click",()=>{audio.pause();status.textContent="Sound paused."});
- host.querySelector("#op-volume").addEventListener("input",e=>audio.volume=Number(e.target.value));
- host.querySelector("#op-reset").addEventListener("click",()=>{prefs={style:"gallery",palette:"mist",mood:"calm"};save();apply();render("op-styles",styles,"style");render("op-palettes",palettes,"palette");mood.value="calm";audio.pause();audio.currentTime=0;status.textContent="Your experience has been reset."});
- window.addEventListener("pagehide",()=>audio.pause());
+(() => {
+  const root = document.documentElement;
+  const musicBase = location.hostname.endsWith("github.io") ? "/open-play/public/music/" : "/public/music/";
+  const tracks = {
+    calm: { label: "Forest Mist Whispers", file: "mixkit-forest-mist-whispers-148.mp3" },
+    latin: { label: "Latin Lovers", file: "mixkit-latin-lovers-39.mp3" },
+    jazz: { label: "Smooth Like Jazz", file: "mixkit-smooth-like-jazz-24.mp3" },
+    spanish: { label: "Spanish Heart", file: "mixkit-spanish-heart-974.mp3" }
+  };
+  const styles = [["gallery","Gallery","Galería"],["cinematic","Cinematic","Cinemático"],["contemporary","Contemporary","Contemporáneo"],["organic","Organic","Orgánico"],["editorial","Editorial","Editorial"]];
+  const palettes = [["mist","Blue Mist","Bruma azul","#8fc5ed"],["glacier","Glacier","Glaciar","#b7d9ef"],["atlantic","Atlantic","Atlántico","#4f86b8"],["periwinkle","Periwinkle","Azul lavanda","#9aaee0"]];
+  const defaults = {style:"gallery",palette:"mist",mood:"calm",volume:0.35};
+  let prefs = {...defaults};
+  try { prefs = {...defaults,...JSON.parse(localStorage.getItem("openPlayCultureExperience")||"{}")}; } catch {}
+  if (!styles.some(([key])=>key===prefs.style)) prefs.style=defaults.style;
+  if (!palettes.some(([key])=>key===prefs.palette)) prefs.palette=defaults.palette;
+  if (!tracks[prefs.mood]) prefs.mood=defaults.mood;
+  prefs.volume=Math.max(0,Math.min(1,Number.isFinite(Number(prefs.volume))?Number(prefs.volume):defaults.volume));
+  const audio=new Audio(); audio.loop=true; audio.preload="none"; audio.volume=prefs.volume;
+  let activeTrack="", isPlaying=false;
+  const host=document.createElement("aside"); host.id="op-experience";
+  host.innerHTML=`
+    <button class="op-launch" type="button" aria-expanded="false" aria-controls="op-culture-panel"><span class="op-launch-mark" aria-hidden="true">✳</span><span data-copy="launch">Tu experiencia</span></button>
+    <section class="op-panel" id="op-culture-panel" aria-label="Tu experiencia en OPEN PLAY" hidden>
+      <div class="op-panel-head"><div><div class="op-kicker">OPEN PLAY / PERSONAL MODE</div><h2 data-copy="title">Dale forma<br>a tu ambiente.</h2></div><button class="op-close" type="button" aria-label="Cerrar">×</button></div>
+      <p data-copy="intro">Combina una atmósfera visual y una banda sonora para acompañar tu recorrido cultural.</p>
+      <div class="op-group"><h3 data-copy="stylesTitle">01 / Estilos visuales</h3><div class="op-chip-grid" id="op-styles"></div></div>
+      <div class="op-group"><h3 data-copy="paletteTitle">02 / Paleta de color</h3><div class="op-palette-grid" id="op-palettes"></div></div>
+      <div class="op-group"><h3 data-copy="musicTitle">03 / Música ambiental</h3><label class="op-kicker" for="op-mood" data-copy="musicHelp">Elige una atmósfera sonora</label>
+        <select class="op-select" id="op-mood"><option value="calm">Forest Mist Whispers · Calma</option><option value="latin">Latin Lovers · Ritmo</option><option value="jazz">Smooth Like Jazz · Jazz</option><option value="spanish">Spanish Heart · Guitarra</option></select>
+        <div class="op-actions"><button class="op-action" id="op-play" type="button" data-copy="play">▶ Reproducir</button><button class="op-action secondary" id="op-stop" type="button" data-copy="pause" disabled>Ⅱ Pausar</button></div>
+        <label class="op-kicker op-volume-label" for="op-volume" data-copy="volume">Volumen</label><input class="op-volume" id="op-volume" type="range" min="0" max="1" step=".05">
+        <p class="op-status" id="op-status" role="status" aria-live="polite" data-copy="statusOff">La música está apagada. Pulsa reproducir cuando quieras escucharla.</p>
+      </div>
+      <div class="op-group op-reset-group"><button class="op-action secondary" id="op-reset" type="button" data-copy="reset">Restablecer experiencia</button></div>
+    </section>`;
+  document.body.appendChild(host);
+  const $=selector=>host.querySelector(selector), panel=$(".op-panel"), launch=$(".op-launch");
+  const status=$("#op-status"), mood=$("#op-mood"), play=$("#op-play"), pause=$("#op-stop"), volume=$("#op-volume");
+  const words={
+    es:{launch:"Tu experiencia",title:"Dale forma<br>a tu ambiente.",intro:"Combina una atmósfera visual y una banda sonora para acompañar tu recorrido cultural.",stylesTitle:"01 / Estilos visuales",paletteTitle:"02 / Paleta de color",musicTitle:"03 / Música ambiental",musicHelp:"Elige una atmósfera sonora",play:"▶ Reproducir",pause:"Ⅱ Pausar",volume:"Volumen",statusOff:"La música está apagada. Pulsa reproducir cuando quieras escucharla.",statusPlaying:"Reproduciendo: ",statusPaused:"Música en pausa.",statusError:"No se pudo reproducir esta pista. Inténtalo de nuevo.",reset:"Restablecer experiencia",close:"Cerrar"},
+    en:{launch:"Your experience",title:"Shape your<br>cultural mood.",intro:"Combine a visual atmosphere and a soundtrack to accompany your cultural journey.",stylesTitle:"01 / Visual styles",paletteTitle:"02 / Colour palette",musicTitle:"03 / Ambient music",musicHelp:"Choose a sound atmosphere",play:"▶ Play",pause:"Ⅱ Pause",volume:"Volume",statusOff:"Music is off. Press play whenever you want to listen.",statusPlaying:"Now playing: ",statusPaused:"Music paused.",statusError:"This track could not be played. Please try again.",reset:"Reset experience",close:"Close"}
+  };
+  const language=()=>root.lang&&root.lang.toLowerCase().startsWith("en")?"en":"es";
+  const copy=key=>words[language()][key];
+  const save=()=>{try{localStorage.setItem("openPlayCultureExperience",JSON.stringify(prefs))}catch{}};
+  const apply=()=>{root.dataset.opStyle=prefs.style;root.dataset.opPalette=prefs.palette};
+  const renderChoices=(selector,items,key,isPalette=false)=>{
+    const target=$(selector); target.replaceChildren();
+    items.forEach(([value,en,es,swatch])=>{
+      const button=document.createElement("button");button.type="button";button.className=isPalette?"op-palette":"op-chip";
+      button.setAttribute("aria-pressed",String(prefs[key]===value));
+      if(isPalette){const dot=document.createElement("span");dot.className="op-swatch";dot.style.setProperty("--swatch",swatch);dot.setAttribute("aria-hidden","true");button.append(dot)}
+      const label=document.createElement("span");label.textContent=language()==="en"?en:es;button.append(label);
+      button.addEventListener("click",()=>{prefs[key]=value;apply();save();renderChoices(selector,items,key,isPalette)});
+      target.append(button);
+    });
+  };
+  const updatePlayer=()=>{play.disabled=isPlaying;pause.disabled=!isPlaying};
+  const setStatus=value=>{status.textContent=value};
+  const closePanel=()=>{panel.hidden=true;launch.setAttribute("aria-expanded","false")};
+  const openPanel=()=>{panel.hidden=false;launch.setAttribute("aria-expanded","true");$(".op-close").focus()};
+  launch.addEventListener("click",()=>panel.hidden?openPanel():closePanel());
+  $(".op-close").addEventListener("click",()=>{closePanel();launch.focus()});
+  document.addEventListener("keydown",event=>{if(event.key==="Escape"&&!panel.hidden){closePanel();launch.focus()}});
+  document.addEventListener("click",event=>{if(!panel.hidden&&!host.contains(event.target))closePanel()});
+  mood.value=prefs.mood;volume.value=String(prefs.volume);
+  const startMusic=async()=>{
+    const track=tracks[prefs.mood],nextSrc=musicBase+track.file;
+    if(activeTrack!==prefs.mood){audio.pause();audio.src=nextSrc;activeTrack=prefs.mood}
+    audio.volume=prefs.volume;
+    try{await audio.play();isPlaying=true;setStatus(copy("statusPlaying")+track.label)}
+    catch{isPlaying=false;setStatus(copy("statusError"))}
+    updatePlayer();
+  };
+  mood.addEventListener("change",async()=>{prefs.mood=mood.value;save();if(isPlaying)await startMusic()});
+  play.addEventListener("click",startMusic);
+  pause.addEventListener("click",()=>{audio.pause();isPlaying=false;setStatus(copy("statusPaused"));updatePlayer()});
+  volume.addEventListener("input",()=>{prefs.volume=Number(volume.value);audio.volume=prefs.volume;save()});
+  audio.addEventListener("ended",()=>{isPlaying=false;updatePlayer()});
+  audio.addEventListener("pause",()=>{isPlaying=false;updatePlayer()});
+  $("#op-reset").addEventListener("click",()=>{
+    audio.pause();audio.removeAttribute("src");audio.load();activeTrack="";isPlaying=false;prefs={...defaults};
+    mood.value=prefs.mood;volume.value=String(prefs.volume);audio.volume=prefs.volume;apply();save();
+    renderChoices("#op-styles",styles,"style");renderChoices("#op-palettes",palettes,"palette",true);
+    setStatus(copy("statusOff"));updatePlayer();
+  });
+  const refreshLanguage=()=>{
+    host.querySelectorAll("[data-copy]").forEach(node=>{const key=node.dataset.copy;if(key==="title")node.innerHTML=copy(key);else node.textContent=copy(key)});
+    $(".op-close").setAttribute("aria-label",copy("close"));
+    mood.options[0].textContent=language()==="en"?"Forest Mist Whispers · Calm":"Forest Mist Whispers · Calma";
+    mood.options[1].textContent=language()==="en"?"Latin Lovers · Rhythm":"Latin Lovers · Ritmo";
+    mood.options[2].textContent="Smooth Like Jazz · Jazz";
+    mood.options[3].textContent=language()==="en"?"Spanish Heart · Guitar":"Spanish Heart · Guitarra";
+    renderChoices("#op-styles",styles,"style");renderChoices("#op-palettes",palettes,"palette",true);
+  };
+  new MutationObserver(refreshLanguage).observe(root,{attributes:true,attributeFilter:["lang"]});
+  apply();refreshLanguage();updatePlayer();setStatus(copy("statusOff"));
+  window.addEventListener("pagehide",()=>audio.pause());
 })();
