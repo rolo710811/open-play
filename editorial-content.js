@@ -109,31 +109,31 @@ window.OPEN_PLAY_ARTICLES.es.photography = {
   "sections": [
     [
       "Antes de la cámara: aprender a fijar la luz",
-      "Mucho antes de que existiera la fotografía como procedimiento, la cámara oscura ofrecía a artistas y científicos una manera de proyectar el mundo exterior sobre una superficie. El problema era que aquella imagen desaparecía: podía observarse, estudiarse y dibujarse, pero no conservarse directamente. Durante el siglo XIX, distintos investigadores buscaron una solución mediante sustancias sensibles a la luz. Nicéphore Niépce, Louis Daguerre y William Henry Fox Talbot desarrollaron procesos diferentes que permitieron fijar imágenes y reproducirlas de maneras también distintas. La presentación pública del daguerrotipo en 1839 suele señalarse como un momento decisivo, no porque la fotografía naciera de un solo gesto, sino porque comenzó entonces una transformación técnica y cultural de alcance extraordinario."
+      "Mucho antes de que la fotografía pudiera conservar una imagen, la cámara oscura ya permitía proyectar el mundo exterior sobre una superficie. Artistas y científicos estudiaban aquellas proyecciones, pero la imagen desaparecía en cuanto cambiaban las condiciones de luz: podía observarse y dibujarse, no guardarse. Durante el siglo XIX, esa limitación impulsó una búsqueda compartida. Nicéphore Niépce, Louis Daguerre y William Henry Fox Talbot desarrollaron procedimientos distintos para fijar imágenes sobre materiales sensibles a la luz y, en algunos casos, reproducirlas. La presentación pública del daguerrotipo en 1839 marcó un punto de inflexión, aunque la fotografía fue el resultado de muchos experimentos y no la invención aislada de una sola persona."
     ],
     [
       "Una imagen única y una nueva forma de reproducir",
-      "El daguerrotipo producía una imagen detallada sobre una placa metálica y cada pieza era única. Otros procesos, como el calotipo de Talbot, incorporaron el negativo y permitieron obtener múltiples copias. Con el tiempo llegaron nuevas emulsiones, placas de vidrio, película flexible y cámaras más fáciles de transportar. Cada avance modificó quién podía fotografiar, qué podía registrarse y cómo circulaban las imágenes."
+      "El daguerrotipo ofrecía una imagen muy detallada sobre una placa metálica, pero cada ejemplar era único. El calotipo de Talbot abrió otra posibilidad al introducir el negativo como matriz para producir varias copias. A partir de allí, las mejoras en emulsiones, placas de vidrio, película flexible y cámaras portátiles fueron cambiando tanto el proceso como el alcance social de la fotografía. No se trataba solamente de hacer más sencilla la toma: cada avance ampliaba los temas que podían registrarse, las personas que podían hacerlo y los caminos por los que una imagen llegaba a otros."
     ],
     [
       "El retrato: identidad, familia y memoria",
-      "El retrato fotográfico alteró la relación entre identidad y memoria. Por primera vez, amplios sectores de la sociedad pudieron conservar y compartir imágenes de sus propios rostros, de sus familias y de los lugares a los que pertenecían, sin depender exclusivamente del retrato pintado. Los estudios fotográficos, los álbumes domésticos y los registros comunitarios hicieron de la imagen una presencia cotidiana. Pero esa democratización nunca fue completa ni neutral: el acceso a la cámara, el coste de los retratos y las convenciones sobre quién podía ser representado también reflejaban las jerarquías de cada sociedad. La fotografía preserva recuerdos, pero al mismo tiempo revela las condiciones culturales y económicas que determinan qué vidas quedan registradas."
+      "El retrato fotográfico cambió la manera de construir y conservar la memoria personal. Muchas familias pudieron guardar imágenes de sus rostros, sus vínculos y los lugares que consideraban propios sin depender del retrato pintado. Los estudios, los álbumes domésticos y los archivos comunitarios incorporaron la fotografía a la vida cotidiana. Sin embargo, esa expansión no significó un acceso igualitario: el precio de una sesión, la disponibilidad de cámaras y las normas que decidían quién merecía ser retratado seguían reflejando las diferencias sociales. Una fotografía puede preservar una historia familiar y, al mismo tiempo, dejar ver las condiciones que hicieron posible —o impidieron— que ciertas personas aparecieran en ella."
     ],
     [
       "La fotografía salió a la calle",
-      "A medida que los equipos se hicieron más manejables, la cámara acompañó expediciones, guerras, transformaciones urbanas y escenas de la vida cotidiana. La fotografía documental y el fotoperiodismo ampliaron el registro de la realidad, mientras que las vanguardias exploraron el montaje, la abstracción, el movimiento y nuevas formas de composición. La imagen se convirtió en documento, argumento, obra artística y herramienta de comunicación masiva."
+      "Cuando las cámaras comenzaron a ser más manejables, la fotografía dejó de depender únicamente del estudio y salió a encontrarse con el mundo. Acompañó expediciones, conflictos, cambios urbanos y momentos ordinarios que antes rara vez quedaban registrados. El documental y el fotoperiodismo ampliaron el archivo visual de la sociedad, mientras las vanguardias investigaban el montaje, la abstracción, el movimiento y otras posibilidades formales. Así, una misma tecnología pudo servir como testimonio, instrumento de persuasión, obra artística y medio de comunicación a gran escala."
     ],
     [
       "Del cuarto oscuro a la imagen digital",
-      "La fotografía digital cambió el proceso de captura, edición, almacenamiento y circulación. Hoy una imagen puede producirse, modificarse y compartirse en segundos; los teléfonos integran varias cámaras y programas que calculan enfoque, exposición y color. Estas posibilidades no eliminan las decisiones humanas: encuadre, selección, edición y contexto siguen influyendo en lo que una fotografía comunica."
+      "La transición digital transformó cada etapa del proceso fotográfico: tomar la imagen, editarla, almacenarla y compartirla. Hoy un teléfono puede combinar varias cámaras con programas que calculan enfoque, exposición y color, y una fotografía puede circular por el mundo en cuestión de segundos. Pero la automatización no elimina la mirada de quien fotografía. Elegir el encuadre, decidir qué incluir, seleccionar una imagen y darle un contexto siguen siendo actos humanos que determinan lo que vemos y la interpretación que hacemos."
     ],
     [
       "Mirar también significa verificar",
-      "Una fotografía puede informar, conmover, persuadir o manipular. Para leerla críticamente conviene preguntar quién la realizó, cuándo y dónde, con qué propósito, qué queda fuera del encuadre y si ha sido editada. En el entorno digital también debemos distinguir entre una fotografía documental, una imagen compuesta y una imagen generada artificialmente. La alfabetización visual es hoy parte de la cultura y del pensamiento crítico."
+      "Una fotografía no habla por sí sola: puede informar, conmover, convencer o manipular según quién la produce y cómo circula. Leerla con atención implica preguntar quién la hizo, en qué momento y lugar, con qué intención, qué quedó fuera del encuadre y si la imagen fue modificada. En el entorno digital esa lectura exige, además, distinguir entre registro documental, composición manipulada e imagen generada artificialmente. Aprender a interpretar fotografías ya no es una habilidad especializada; forma parte de la cultura visual y del pensamiento crítico cotidiano."
     ],
     [
       "La memoria no está solamente en la imagen",
-      "Los archivos fotográficos preservan huellas de personas, territorios y acontecimientos, pero su valor depende también de la descripción, la identificación y el cuidado de los originales. Fechas, nombres, lugares y procedencias ayudan a que una imagen pueda investigarse y comprenderse. Fotografiar es producir una imagen; conservarla y contextualizarla permite que siga hablando a otras generaciones."
+      "Los archivos fotográficos conservan algo más que imágenes: guardan rastros de personas, comunidades, paisajes y acontecimientos. Sin embargo, una fotografía pierde parte de su capacidad para contar una historia cuando se desconoce quién aparece, dónde fue tomada o a qué momento pertenece. La descripción, las fechas, los nombres, la procedencia y el cuidado del original permiten que pueda investigarse y comprenderse. Hacer una fotografía captura un instante; conservarla con su contexto le da la posibilidad de seguir dialogando con generaciones que no estuvieron allí."
     ]
   ],
   "refs": [
@@ -162,31 +162,31 @@ window.OPEN_PLAY_ARTICLES.en.photography = {
   "sections": [
     [
       "Before the camera: learning to fix light",
-      "For centuries, artists and scientists studied how to project images through the camera obscura. The great challenge was preserving that projection. In the nineteenth century, Nicéphore Niépce, Louis Daguerre and William Henry Fox Talbot took part—in different ways—in the experiments that made it possible to fix images on light-sensitive surfaces. The public presentation of the daguerreotype in 1839 marked a decisive moment in photography’s wider circulation."
+      "Long before photographs could be preserved, the camera obscura allowed artists and scientists to project the outside world onto a surface. The image could be studied or traced, but it vanished when the light changed. During the nineteenth century, that limitation became the focus of sustained experimentation. Nicéphore Niépce, Louis Daguerre and William Henry Fox Talbot developed different processes for fixing images on light-sensitive materials, with some methods also making reproduction possible. The public presentation of the daguerreotype in 1839 marked a turning point, but photography emerged through many experiments rather than a single act of invention."
     ],
     [
       "A unique image and a new way to make copies",
-      "The daguerreotype produced a highly detailed image on a metal plate, and each plate was unique. Other processes, including Talbot’s calotype, introduced the negative as a means of producing multiple prints. In the decades that followed, new emulsions, glass plates, flexible film and increasingly portable cameras changed both the technical process and the social reach of photography. These developments did more than make cameras easier to use: they altered who could make images, which subjects could be recorded and how photographs circulated through families, newspapers, scientific institutions and public archives."
+      "The daguerreotype produced a highly detailed image on a metal plate, but each plate was a one-off object. Talbot’s calotype introduced another possibility: a negative that could serve as the basis for multiple prints. Later advances in emulsions, glass plates, flexible film and portable cameras gradually changed both the process and photography’s place in society. The consequences went beyond convenience. More people could make images, a wider range of subjects could be recorded, and photographs travelled through family albums, newspapers, scientific institutions and public archives."
     ],
     [
       "Portraiture: identity, family and memory",
-      "Photographic portraiture changed the relationship between identity and memory. For the first time, broad sections of society could preserve and share images of their own faces, families and communities without relying solely on painted portraits. Studios, domestic albums and community records made photography part of everyday life. Yet this expansion was never complete or neutral: access to cameras, the cost of a sitting and the conventions governing who could be represented all reflected the hierarchies of their time. A photograph preserves memory, but it can also reveal the cultural and economic conditions that determine whose lives are recorded."
+      "Photographic portraiture reshaped the relationship between identity and memory. Families could increasingly preserve images of their faces, relationships and communities without relying exclusively on painted portraits. Studios, household albums and community records brought photography into everyday life. Yet access was never equal: the cost of a sitting, the availability of cameras and the conventions governing who could be represented all reflected the hierarchies of the time. A portrait may preserve a personal memory, but it can also reveal the social and economic conditions that determined whose lives entered the visual record."
     ],
     [
       "Photography moved into the street",
-      "As equipment became more portable, cameras accompanied expeditions, wars, urban change and everyday life. Documentary photography and photojournalism expanded the visual record, while avant-garde artists explored montage, abstraction, movement and new forms of composition. The image became a document, an argument, an artwork and a tool of mass communication."
+      "As cameras became easier to carry, they moved beyond the studio and into expeditions, conflicts, changing cities and ordinary daily scenes. Documentary photography and photojournalism broadened the visual record, while avant-garde artists explored montage, abstraction, movement and new approaches to composition. The photograph could now function as evidence, persuasion, artwork or mass communication. Its meaning depended not only on what stood before the lens, but also on the choices made by the person behind it."
     ],
     [
       "From the darkroom to the digital image",
-      "Digital photography changed the capture, editing, storage and circulation of images. Today a photograph can be made, altered and shared in seconds; phones combine several cameras with software that calculates focus, exposure and colour. These possibilities do not remove human decisions: framing, selection, editing and context still shape what a photograph communicates."
+      "Digital technology transformed how photographs are captured, edited, stored and circulated. A phone can combine several cameras with software that calculates focus, exposure and colour, while an image can reach a global audience in seconds. Yet automation does not replace the photographer’s judgement. Framing, selection, editing and context remain human decisions, and they continue to shape what a photograph communicates and how it is understood."
     ],
     [
       "Looking also means verifying",
-      "A photograph can inform, move, persuade or manipulate. To read it critically, ask who made it, when and where, for what purpose, what lies outside the frame and whether it has been edited. In digital environments we must also distinguish documentary photographs from composites and AI-generated images. Visual literacy is now part of culture and critical thinking."
+      "A photograph is never simply a neutral window. It can inform, move, persuade or mislead, depending on who made it and how it is presented. A careful reading asks who created it, when and where, for what purpose, what remains outside the frame and whether it has been altered. In digital spaces, we must also distinguish documentary records from manipulated composites and AI-generated images. Understanding how photographs construct meaning has become an essential part of visual literacy and critical thought."
     ],
     [
       "Memory lives beyond the image",
-      "Photographic archives preserve traces of people, places and events, but their value also depends on description, identification and care for original materials. Dates, names, locations and provenance help make an image researchable and understandable. Taking a photograph creates an image; preserving and contextualizing it allows that image to speak to future generations."
+      "Photographic archives preserve more than pictures: they hold traces of people, communities, landscapes and events. Their value, however, depends on knowing who or what appears, where and when the image was made, and how the original has been cared for. Descriptions, dates, names and provenance make photographs possible to research and interpret. Taking a picture captures a moment; preserving it with its context allows that moment to remain meaningful to people who come long after it."
     ]
   ],
   "refs": [
@@ -229,31 +229,31 @@ window.OPEN_PLAY_ARTICLES.es.cinema = {
   "sections": [
     [
       "Antes del cine: el deseo de ver el movimiento",
-      "Mucho antes de las salas de cine, inventores y científicos experimentaron con imágenes secuenciales y aparatos ópticos. Juguetes visuales como el zoótropo y el praxinoscopio producían la ilusión de movimiento mediante dibujos sucesivos. Los estudios de Eadweard Muybridge y Étienne-Jules Marey ayudaron a analizar el movimiento y demostraron el potencial de la fotografía para registrar acciones en fracciones de segundo."
+      "Antes de que existieran las salas, el cine fue primero una pregunta: ¿cómo lograr que una serie de imágenes fijas pareciera moverse? Inventores y científicos exploraron esa ilusión con aparatos ópticos como el zoótropo y el praxinoscopio, que animaban dibujos al presentarlos en rápida sucesión. Más adelante, los estudios de Eadweard Muybridge y Étienne-Jules Marey utilizaron la fotografía para descomponer acciones en instantes sucesivos. Aquellos experimentos no eran todavía películas como las conocemos, pero ayudaron a imaginar y desarrollar el lenguaje que haría posible el cine."
     ],
     [
       "Cámaras, película y proyección",
-      "El desarrollo del cine necesitó resolver varios problemas a la vez: capturar imágenes en secuencia, disponer de un soporte flexible y conseguir que el público pudiera verlas. Los experimentos de William Kennedy Laurie Dickson y Thomas Edison condujeron al kinetógrafo y al kinetoscopio. En 1894, los salones de kinetoscopios de Nueva York ofrecían películas a espectadores individuales: cada persona miraba por una abertura, en lugar de compartir una proyección. En Francia, los hermanos Lumière desarrollaron un cinematógrafo portátil que permitía filmar, imprimir y proyectar imágenes ante un grupo. La exhibición pública de pago que organizaron en París el 28 de diciembre de 1895 se convirtió en una fecha emblemática, aunque el cine nació de una cadena de experimentos y aportaciones internacionales, no de un único instante."
+      "Para que el cine existiera como experiencia pública había que resolver tres desafíos: registrar imágenes consecutivas, transportarlas en un soporte flexible y proyectarlas de manera que otras personas pudieran verlas. Los experimentos de William Kennedy Laurie Dickson y Thomas Edison dieron lugar al kinetógrafo y al kinetoscopio. En 1894, los salones de Nueva York permitían mirar películas de forma individual, a través de una pequeña abertura. En Francia, los hermanos Lumière desarrollaron un cinematógrafo portátil capaz de filmar y proyectar imágenes para un grupo. La sesión de pago que organizaron en París el 28 de diciembre de 1895 quedó como una fecha emblemática; aun así, el nacimiento del cine fue un proceso internacional, construido con aportaciones sucesivas."
     ],
     [
       "De registrar la realidad a inventar mundos",
-      "Las primeras películas mostraban escenas cotidianas, calles, fábricas, espectáculos y acontecimientos. Muy pronto, cineastas como Georges Méliès exploraron trucos, escenografías y efectos que transformaron la cámara en una herramienta para la fantasía. El montaje permitió organizar el tiempo y el espacio, relacionar planos y construir relatos que no dependían de una sola toma."
+      "Las primeras películas dirigían la cámara hacia lo que ocurría alrededor: calles, fábricas, reuniones, espectáculos y escenas domésticas. Pero el medio pronto descubrió que también podía inventar realidades. Georges Méliès llevó al cine trucos, escenografías y efectos que convirtieron la cámara en una herramienta para la imaginación. A medida que el montaje permitió unir planos y reorganizar el tiempo y el espacio, las películas dejaron de ser únicamente registros de un instante y comenzaron a construir relatos."
     ],
     [
       "El lenguaje cinematográfico se transforma",
-      "Durante el siglo XX, el cine desarrolló recursos narrativos y visuales: movimientos de cámara, iluminación, composición, actuación, montaje, sonido sincronizado y color. Las industrias cinematográficas de distintos países crearon estilos propios y dialogaron entre sí. El cine también se convirtió en una herramienta para documentar conflictos, cambios sociales, culturas y vidas que pocas veces aparecían en los relatos oficiales."
+      "A lo largo del siglo XX, el cine fue construyendo una gramática propia. El movimiento de cámara, la iluminación, la composición, la actuación, el montaje, el sonido sincronizado y el color ampliaron lo que una película podía expresar. Las cinematografías de distintos países desarrollaron estilos y formas de producción que se influyeron mutuamente. Al mismo tiempo, el cine se convirtió en un espacio para registrar conflictos, transformaciones sociales y experiencias que a menudo quedaban fuera de los relatos oficiales."
     ],
     [
       "El documental y la memoria colectiva",
-      "Una película puede ser ficción, registro documental o una combinación de ambos. Los documentales seleccionan imágenes, voces, testimonios y sonidos para construir una interpretación de la realidad. Por eso es importante preguntar quién produce una película, qué fuentes utiliza, qué voces aparecen y cuáles quedan fuera. El cine no es una ventana neutral: su punto de vista también forma parte de la historia que cuenta."
+      "Entre la ficción y el documental existe un territorio amplio de formas y decisiones. Incluso cuando una película trabaja con hechos reales, selecciona imágenes, testimonios, voces y sonidos para proponer una lectura de lo ocurrido. Por eso conviene preguntarse quién la produce, qué fuentes utiliza, a quién escucha y qué experiencias deja fuera. El cine puede acercarnos a una realidad, pero nunca es una ventana completamente neutral: el punto de vista también forma parte de la historia que vemos."
     ],
     [
       "Preservar películas es preservar historia",
-      "El material cinematográfico es frágil. Los soportes de nitrato y acetato pueden deteriorarse, y muchas películas tempranas se perdieron antes de que existieran programas sistemáticos de conservación. Archivos como la Library of Congress preservan películas, documentos de producción y materiales relacionados. La restauración y la digitalización permiten que nuevas generaciones estudien obras que de otro modo podrían desaparecer."
+      "Las películas también tienen una historia material y vulnerable. Los soportes de nitrato y acetato se deterioran con el tiempo, y numerosas obras tempranas desaparecieron antes de que existieran programas sistemáticos de conservación. Instituciones como la Library of Congress resguardan películas, documentos de producción y otros materiales que permiten reconstruir ese pasado. Restaurar y digitalizar no significa simplemente mejorar una copia: es mantener accesibles obras que, sin ese trabajo, podrían perderse para siempre."
     ],
     [
       "Mirar cine con atención",
-      "Una lectura crítica del cine puede observar el encuadre, la luz, el sonido, el ritmo, el montaje y la relación entre imagen y palabra. También puede reconocer las condiciones históricas de producción y distribución. Ver una película no es solamente seguir una historia: es aprender a interpretar un lenguaje audiovisual que influye en nuestra memoria y en nuestra manera de imaginar el mundo."
+      "Mirar cine con atención supone ir más allá de la trama. Podemos observar cómo se construye cada encuadre, qué hace la luz, cómo intervienen el sonido y el ritmo, qué relaciones crea el montaje y qué ocurre entre la imagen y la palabra. También importa conocer las condiciones históricas en que una película fue producida y distribuida. Ver cine es, en ese sentido, aprender a leer un lenguaje que participa en la construcción de nuestra memoria y de nuestra imaginación."
     ]
   ],
   "refs": [
@@ -288,31 +288,31 @@ window.OPEN_PLAY_ARTICLES.en.cinema = {
   "sections": [
     [
       "Before cinema: the desire to see movement",
-      "Long before movie theatres, inventors and scientists experimented with sequential images and optical devices. Visual toys such as the zoetrope and praxinoscope created the illusion of movement through successive drawings. The motion studies of Eadweard Muybridge and Étienne-Jules Marey helped analyze movement and demonstrated photography’s potential to record actions in fractions of a second."
+      "Before movie theatres existed, cinema began as a question: how could still images appear to move? Inventors and scientists explored the illusion through optical devices such as the zoetrope and praxinoscope, which animated drawings by presenting them in rapid succession. Later, the motion studies of Eadweard Muybridge and Étienne-Jules Marey used photography to break actions into successive instants. These experiments were not films in the modern sense, but they helped establish the ideas and techniques from which cinema would emerge."
     ],
     [
       "Cameras, film stock and projection",
-      "Cinema required several problems to be solved at once: capturing images in sequence, finding a flexible support and allowing audiences to view the result. The experiments of William Kennedy Laurie Dickson and Thomas Edison led to the kinetograph and kinetoscope. In 1894, kinetoscope parlours in New York offered films to individual viewers, who watched through a peephole rather than sharing a projection. In France, the Lumière brothers developed a portable cinematograph that could record, print and project moving images for groups. Their paid public screening in Paris on 28 December 1895 became an emblematic date, although cinema emerged from a chain of experiments and international contributions rather than a single moment."
+      "For cinema to become a public experience, several challenges had to be solved: recording images in sequence, carrying them on flexible film and projecting them for an audience. The experiments of William Kennedy Laurie Dickson and Thomas Edison led to the kinetograph and kinetoscope. In 1894, New York kinetoscope parlours offered individual viewing through a small peephole. In France, the Lumière brothers developed a portable cinematograph that could record and project moving images for a group. Their paid screening in Paris on 28 December 1895 became an emblematic date, but cinema’s beginnings were international and cumulative, shaped by a succession of experiments and contributions."
     ],
     [
       "From recording reality to inventing worlds",
-      "Early films showed everyday scenes, streets, factories, performances and public events. Filmmakers such as Georges Méliès soon explored tricks, sets and effects that turned the camera into a tool for fantasy. Editing made it possible to organize time and space, connect shots and build stories that did not depend on a single take."
+      "The earliest films pointed their cameras toward the world around them: streets, factories, gatherings, performances and domestic scenes. The medium soon discovered that it could also invent worlds. Georges Méliès brought tricks, sets and special effects into filmmaking, turning the camera into an instrument of imagination. As editing made it possible to connect shots and reshape time and space, films moved beyond recording a moment and began to construct stories."
     ],
     [
       "The language of cinema changes",
-      "During the twentieth century, cinema developed visual and narrative tools: camera movement, lighting, composition, performance, editing, synchronized sound and colour. Film industries in different countries created distinctive styles and influenced one another. Cinema also became a way to document conflicts, social change, cultures and lives that rarely appeared in official accounts."
+      "Throughout the twentieth century, cinema developed a grammar of its own. Camera movement, lighting, composition, performance, editing, synchronized sound and colour expanded what a film could express. Film industries across the world created distinctive styles and influenced one another. At the same time, cinema became a means of documenting conflict, social transformation and lives that were often missing from official accounts."
     ],
     [
       "Documentary film and collective memory",
-      "A film may be fiction, documentary record or a combination of both. Documentaries select images, voices, testimony and sound to construct an interpretation of reality. It is therefore important to ask who made a film, which sources it uses, whose voices are heard and whose are missing. Cinema is not a neutral window: its point of view is part of the story it tells."
+      "Between fiction and documentary lies a wide range of forms and choices. Even a film based on real events selects images, testimony, voices and sounds to offer an interpretation of what happened. We should therefore ask who produced it, which sources it uses, whose experiences are heard and what has been left out. Cinema can bring us closer to reality, but it is never a completely neutral window: its point of view is part of the story we see."
     ],
     [
       "Preserving films means preserving history",
-      "Motion-picture materials are fragile. Nitrate and acetate supports can deteriorate, and many early films were lost before systematic preservation programmes existed. Archives such as the Library of Congress preserve films, production documents and related materials. Restoration and digitization allow new generations to study works that might otherwise disappear."
+      "Films also have a material history, and that history is fragile. Nitrate and acetate supports deteriorate over time, and many early works disappeared before systematic preservation programmes were established. Institutions such as the Library of Congress safeguard films, production documents and related materials that help reconstruct this history. Restoration and digitization do more than improve a copy: they keep works accessible that might otherwise be lost."
     ],
     [
       "Watching cinema attentively",
-      "A critical reading of film can examine framing, light, sound, rhythm, editing and the relationship between image and words. It can also consider the historical conditions of production and distribution. Watching a film is more than following a story: it is learning to interpret an audiovisual language that shapes memory and our ability to imagine the world."
+      "Watching cinema attentively means looking beyond the plot. We can examine how each frame is composed, what light contributes, how sound and rhythm guide us, what editing connects and how images interact with words. The historical conditions of production and distribution matter as well. To watch a film is also to learn a visual language that helps shape our memories and the worlds we are able to imagine."
     ]
   ],
   "refs": [
@@ -350,31 +350,31 @@ window.OPEN_PLAY_ARTICLES.es.history = {
   "sections": [
     [
       "El pasado no llega completo hasta nosotros",
-      "Ninguna generación conserva todo lo que ocurrió. Una parte del pasado permanece en documentos, fotografías, edificios, objetos, mapas, cartas, periódicos, testimonios y tradiciones orales. Otra parte desaparece o queda fuera de los archivos. Por eso la historia comienza con una pregunta y con la búsqueda de huellas que permitan investigarla."
+      "El pasado no llega hasta nosotros como un relato completo. Sobreviven documentos, fotografías, edificios, objetos, mapas, cartas, periódicos, testimonios y tradiciones orales; otras experiencias se pierden o nunca entran en los archivos. Esa ausencia también importa. Por eso la investigación histórica comienza con preguntas y con la búsqueda cuidadosa de las huellas que todavía permiten reconstruir, comparar y comprender lo ocurrido."
     ],
     [
       "Las fuentes necesitan contexto",
-      "Una fuente primaria se produce en el periodo o en las circunstancias que se estudian: una carta, un registro, una fotografía, un discurso o un objeto. Una fuente secundaria analiza e interpreta esas evidencias posteriormente. Ninguna fuente habla por sí sola. Es necesario conocer quién la produjo, con qué propósito, para quién y bajo qué condiciones."
+      "Una carta, una fotografía, un discurso, un registro administrativo o un objeto pueden ser fuentes primarias cuando proceden del periodo o de las circunstancias que se investigan. Los estudios posteriores que analizan esas evidencias son fuentes secundarias. La diferencia es importante, pero ninguna fuente ofrece una explicación completa por sí misma: hay que averiguar quién la produjo, a quién estaba dirigida, qué propósito tenía y en qué condiciones fue creada."
     ],
     [
       "Una imagen también es un documento histórico",
-      "Las fotografías pueden mostrar personas, espacios, objetos y acontecimientos, pero también requieren una lectura crítica. El encuadre, el momento elegido, la identificación de quienes aparecen y la circulación de la imagen influyen en su significado. Los archivos fotográficos permiten comparar escenas y estudiar cambios sociales, siempre que se consulten las descripciones y los datos de procedencia."
+      "Una fotografía puede aportar evidencia sobre personas, espacios y acontecimientos, pero no debe confundirse con un registro transparente de la realidad. El encuadre, el instante escogido, la identidad de quienes aparecen y la manera en que la imagen circuló influyen en lo que significa. Los archivos fotográficos permiten comparar escenas y reconocer transformaciones sociales; para hacerlo con rigor, es necesario consultar sus descripciones, fechas y datos de procedencia."
     ],
     [
       "La historia tiene muchas voces",
-      "Durante mucho tiempo, los relatos oficiales dieron prioridad a gobiernos, líderes militares y grupos con poder para producir documentos. La investigación histórica también busca recuperar experiencias de mujeres, trabajadores, comunidades indígenas, personas esclavizadas, migrantes y grupos que dejaron menos registros escritos. Escuchar esas voces no elimina el análisis: amplía las preguntas y permite comprender mejor las relaciones sociales."
+      "Durante siglos, muchos relatos históricos se organizaron alrededor de gobiernos, dirigentes militares y sectores con poder para dejar documentos. La investigación contemporánea también busca comprender las experiencias de mujeres, trabajadores, pueblos indígenas, personas esclavizadas, migrantes y comunidades cuya memoria quedó menos representada en los archivos escritos. Incorporar esas voces no significa abandonar el análisis; significa ampliar las preguntas y reconocer que una sociedad está hecha de experiencias distintas, a menudo desiguales."
     ],
     [
       "Archivos, memoria y responsabilidad",
-      "Conservar documentos no significa que todos estén disponibles ni que puedan reutilizarse sin condiciones. Los archivos describen, organizan y protegen materiales que pueden ser frágiles o sensibles. La UNESCO reconoce el patrimonio documental —manuscritos, archivos, películas, grabaciones y otros registros— como parte de la memoria compartida de la humanidad."
+      "Un archivo no es simplemente un depósito de documentos. Su trabajo incluye describir, organizar, conservar y, en ocasiones, proteger materiales frágiles o sensibles cuyo acceso puede estar sujeto a condiciones. La UNESCO reconoce el patrimonio documental —manuscritos, archivos, películas, grabaciones y otros registros— como parte de la memoria compartida de la humanidad. Cuidarlo implica también preguntarse quién puede consultarlo, cómo se interpreta y qué responsabilidades acompañan su uso."
     ],
     [
       "Las interpretaciones cambian con nuevas evidencias",
-      "La historia es una disciplina de investigación. Nuevos documentos, métodos, hallazgos arqueológicos y preguntas sociales pueden modificar interpretaciones anteriores. Revisar una explicación no significa que todo sea relativo: significa comparar evidencias, evaluar su calidad y argumentar con transparencia."
+      "La historia no permanece inmóvil. La aparición de nuevos documentos, los avances metodológicos, los hallazgos arqueológicos y las preguntas que surgen en cada época pueden llevar a revisar interpretaciones anteriores. Eso no significa que cualquier versión sea igualmente válida. Una explicación histórica debe sostenerse en evidencias, valorar su fiabilidad y hacer explícito el razonamiento que conecta las fuentes con sus conclusiones."
     ],
     [
       "Comprender el pasado ayuda a pensar el presente",
-      "Estudiar historia permite reconocer continuidades y rupturas, comprender el origen de instituciones y conflictos, y observar cómo las decisiones humanas producen consecuencias. No ofrece recetas automáticas para el futuro, pero sí herramientas para cuestionar simplificaciones, reconocer distintas experiencias y participar con mayor criterio en la vida pública."
+      "Estudiar historia ayuda a reconocer qué cambia y qué permanece, de dónde vienen ciertas instituciones y conflictos, y cómo las decisiones de las personas dejan consecuencias a largo plazo. No proporciona respuestas automáticas para los problemas actuales ni predice el futuro. Ofrece algo más útil: perspectiva para cuestionar explicaciones demasiado simples, reconocer experiencias distintas y participar en la vida pública con mayor conciencia."
     ]
   ],
   "refs": [
@@ -409,31 +409,31 @@ window.OPEN_PLAY_ARTICLES.en.history = {
   "sections": [
     [
       "The past does not reach us in its entirety",
-      "No generation preserves everything that happened. Part of the past remains in documents, photographs, buildings, objects, maps, letters, newspapers, testimony and oral traditions. Other parts disappear or remain outside archives. History therefore begins with a question and a search for traces that can be investigated."
+      "The past does not reach us as a complete account. Documents, photographs, buildings, objects, maps, letters, newspapers, testimony and oral traditions survive, while other experiences disappear or never enter an archive. Those absences matter too. Historical inquiry therefore begins with questions and with a careful search for the traces that still allow us to reconstruct, compare and understand what happened."
     ],
     [
       "Sources need context",
-      "A primary source was created during the period or circumstances being studied: a letter, record, photograph, speech or object. A secondary source analyzes and interprets such evidence later. No source speaks for itself. We need to ask who produced it, for what purpose, for whom and under which conditions."
+      "A letter, photograph, speech, administrative record or object may be a primary source when it comes from the period or circumstances under investigation. Later studies that analyze such evidence are secondary sources. The distinction matters, but neither type explains the past on its own. We need to ask who created the source, whom it addressed, what purpose it served and under what conditions it came into being."
     ],
     [
       "An image is also a historical document",
-      "Photographs can show people, places, objects and events, but they also require critical reading. Framing, the chosen moment, the identification of people and the circulation of an image shape its meaning. Photographic archives allow researchers to compare scenes and study social change, provided they consult descriptions and provenance information."
+      "A photograph can provide evidence about people, places and events, but it should not be mistaken for a transparent record of reality. Framing, the moment selected, the identification of those pictured and the way an image circulates all shape its meaning. Photographic archives allow researchers to compare scenes and trace social change, provided they consult descriptions, dates and provenance information."
     ],
     [
       "History has many voices",
-      "For a long time, official narratives prioritized governments, military leaders and groups with the power to produce documents. Historical research also seeks to recover the experiences of women, workers, Indigenous communities, enslaved people, migrants and groups that left fewer written records. Listening to those voices does not replace analysis; it broadens the questions and deepens our understanding of social relationships."
+      "For centuries, many historical narratives centred on governments, military leaders and groups with the power to leave written records. Historical research also seeks to understand the experiences of women, workers, Indigenous peoples, enslaved people, migrants and communities whose memories were less visible in official archives. Including these voices does not mean abandoning analysis; it broadens the questions and acknowledges that societies are made up of different, often unequal, experiences."
     ],
     [
       "Archives, memory and responsibility",
-      "Preserving documents does not mean that every item is available or can be reused without conditions. Archives describe, organize and protect materials that may be fragile or sensitive. UNESCO recognizes documentary heritage—manuscripts, archives, films, recordings and other records—as part of humanity’s shared memory."
+      "An archive is more than a place where documents are stored. Its work includes describing, organizing and preserving materials that may be fragile or sensitive, and access to them can involve specific conditions. UNESCO recognizes documentary heritage—manuscripts, archives, films, recordings and other records—as part of humanity’s shared memory. Caring for that heritage also means asking who can consult it, how it is interpreted and what responsibilities come with its use."
     ],
     [
       "Interpretations change with new evidence",
-      "History is a research discipline. New documents, methods, archaeological findings and social questions can change earlier interpretations. Revising an explanation does not mean that everything is relative; it means comparing evidence, evaluating its quality and arguing transparently."
+      "History is never static. Newly discovered documents, methodological developments, archaeological findings and the questions raised by each generation can lead us to reconsider earlier interpretations. That does not mean every version is equally valid. A historical explanation must be grounded in evidence, assess the reliability of its sources and make clear how its conclusions follow from them."
     ],
     [
       "Understanding the past helps us think about the present",
-      "Studying history helps us recognize continuities and ruptures, understand the origins of institutions and conflicts, and see how human decisions produce consequences. It does not offer automatic recipes for the future, but it provides tools to question simplifications, recognize different experiences and participate more thoughtfully in public life."
+      "Studying history helps us see what changes and what endures, where institutions and conflicts come from, and how human decisions leave consequences over time. It does not provide automatic answers to present problems or predict the future. It offers something more lasting: perspective to challenge oversimplified accounts, recognize different experiences and take part in public life with greater understanding."
     ]
   ],
   "refs": [
