@@ -65,6 +65,6 @@
 .world-cup-timeline>.world-cup-edition:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:#8fc5ed}
 .world-cup-timeline>.world-cup-edition:hover{border-color:#8fc5ed;background:linear-gradient(145deg,#1c3b55,#142d43);transform:translateY(-2px)}
 .world-cup-timeline>.world-cup-edition:focus-visible{outline:2px solid #d7ecfb;outline-offset:3px}
-.world-cup-timeline>.world-cup-edition:after{content:"EXPLORE EDITION ↗";display:block;margin-top:14px;color:#8fc5ed;font:700 8px 'Space Grotesk';letter-spacing:.14em}
+.world-cup-timeline>.world-cup-edition:after{content:"WATCH VIDEOS ↗";display:block;margin-top:14px;color:#8fc5ed;font:700 8px 'Space Grotesk';letter-spacing:.14em}
 .world-cup-timeline>.world-cup-edition:hover:after{color:#fff}
 @media(max-width:600px){.world-cup-timeline>.world-cup-edition{min-height:0}}
