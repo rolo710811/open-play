@@ -98,3 +98,59 @@
 .sports-detail-page .millonarios-article .millonarios-sources a{
   color:#c9dbea!important;
 }
+
+/* Editorial photographs: preserve the complete original image, avoid forced crops and upscaling */
+.sports-story-photo{
+  width:100%;
+  margin:30px 0 38px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background:linear-gradient(145deg,#0a1927,#11283b);
+  border:1px solid #35536b;
+  overflow:hidden;
+}
+.sports-story-photo img{
+  display:block;
+  width:auto;
+  max-width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+  margin:0 auto;
+}
+.sports-story-photo figcaption{
+  width:100%;
+  box-sizing:border-box;
+  padding:13px 18px;
+  color:#b8cad9;
+  font-size:10px;
+  line-height:1.8;
+  border-top:1px solid #35536b;
+}
+.millonarios-analysis{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:4vw;
+  margin:38px 0 8px;
+  padding:30px 0;
+  border-top:1px solid #45647d;
+  border-bottom:1px solid #45647d;
+}
+.millonarios-analysis h3{
+  color:#edf4fb;
+  font:600 19px/1.35 'Space Grotesk',sans-serif;
+  margin:0 0 14px;
+}
+.millonarios-analysis p{
+  color:#d1deea;
+  font:400 14px/2 Georgia,serif;
+  margin:0;
+}
+@media(max-width:700px){
+  .sports-story-photo{margin:24px 0 30px}
+  .sports-story-photo img{max-height:none;width:auto;max-width:100%}
+  .millonarios-analysis{grid-template-columns:1fr;gap:26px;margin-top:28px;padding:25px 0}
+  .millonarios-analysis p{font-size:14px;line-height:1.9}
+}
