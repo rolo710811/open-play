@@ -71,3 +71,30 @@
 .sports-detail-page .soccer-subnav a:hover{color:#edf7ff;border-color:#8fc5ed;background:#8fc5ed0f}
 @media(max-width:850px){.sports-detail-page .sports-hero{grid-template-columns:1fr;min-height:0}.sports-detail-page .sports-hero-art{height:270px}}
 @media(max-width:600px){.sports-detail-page .sports-hero{padding:55px 22px 45px}.sports-detail-page .sports-hero h1{font-size:65px}.sports-detail-page .soccer-subnav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}.sports-detail-page .soccer-subnav a{white-space:nowrap;padding:15px 13px;font-size:9px}}
+
+/* Improve editorial body-copy contrast: cool blue remains an accent, not paragraph text */
+.sports-detail-page .millonarios-article,
+.sports-detail-page .millonarios-article p,
+.sports-detail-page .millonarios-article .millonarios-lead p,
+.sports-detail-page .millonarios-article .millonarios-columns p,
+.sports-detail-page .millonarios-article .millonarios-coda{
+  color:#e0e8f0!important;
+}
+.sports-detail-page .millonarios-article .millonarios-lead p{
+  color:#f0f4f8!important;
+}
+.sports-detail-page .millonarios-article h2,
+.sports-detail-page .millonarios-article h3,
+.sports-detail-page .millonarios-columns h3{
+  color:#f3f7fb!important;
+}
+.sports-detail-page .millonarios-article .millonarios-quote,
+.sports-detail-page .millonarios-article blockquote{
+  color:#f0f5fa!important;
+}
+.sports-detail-page .millonarios-article .millonarios-sources span{
+  color:#9fc8e6!important;
+}
+.sports-detail-page .millonarios-article .millonarios-sources a{
+  color:#c9dbea!important;
+}
