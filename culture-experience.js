@@ -86,7 +86,11 @@
     renderChoices("#op-styles",styles,"style");renderChoices("#op-palettes",palettes,"palette",true);
     setStatus(copy("statusOff"));updatePlayer();
   });
+  let renderedLanguage = "";
   const refreshLanguage=()=>{
+    const nextLanguage = language();
+    if (nextLanguage === renderedLanguage) return;
+    renderedLanguage = nextLanguage;
     host.querySelectorAll("[data-copy]").forEach(node=>{const key=node.dataset.copy;if(key==="title")node.innerHTML=copy(key);else node.textContent=copy(key)});
     $(".op-close").setAttribute("aria-label",copy("close"));
     mood.options[0].textContent=language()==="en"?"Forest Mist Whispers · Calm":"Forest Mist Whispers · Calma";
