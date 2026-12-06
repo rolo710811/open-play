@@ -21,7 +21,7 @@
     ]},
     {heading:"ARQUITECTURA, ESPACIO Y CIUDAD",items:[
       ["Canadian Centre for Architecture – Archives","Planos, dibujos, fotografías y archivos que permiten investigar cómo se conciben y transforman los espacios.","https://www.cca.qc.ca/en/archives/"],
-      ["RIBA Collections","Colecciones y archivos del Royal Institute of British Architects para explorar la historia y la práctica de la arquitectura.","https://www.architecture.com/explore-architecture/collections"],
+      ["RIBA Collections","Colecciones y archivos del Royal Institute of British Architects para explorar la historia y la práctica de la arquitectura.","https://www.riba.org/explore/riba-collections/"],
       ["ArchDaily","Proyectos, obras construidas, entrevistas y análisis de arquitectura contemporánea de distintas partes del mundo.","https://www.archdaily.com/"]
     ]}
   ];
