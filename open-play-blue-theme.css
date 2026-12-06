@@ -1399,3 +1399,74 @@ main > section:not(.hero):not(.quick-links):last-of-type {
   .main-nav .nav-group { position:static!important; }
   .main-nav .nav-group > .nav-menu { z-index:10050!important; }
 }
+
+
+/* OPEN PLAY — each cultural chapter gets its own quiet visual signature */
+main > section.section,
+main > section.music-band {
+  --section-accent:#8fc5ed;
+  position:relative!important;
+  isolation:isolate!important;
+  border-top:2px solid color-mix(in srgb,var(--section-accent) 52%,transparent)!important;
+}
+main > section.section::before,
+main > section.music-band::before {
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  z-index:-1!important;
+  pointer-events:none!important;
+  background:radial-gradient(ellipse at 12% 0%,color-mix(in srgb,var(--section-accent) 13%,transparent),transparent 58%)!important;
+}
+main > section.section .section-head .eyebrow,
+main > section.music-band .eyebrow,
+main > section.featured-person-section .eyebrow {
+  display:inline-flex!important;
+  align-items:center!important;
+  width:fit-content!important;
+  max-width:100%!important;
+  padding:7px 11px!important;
+  margin-bottom:15px!important;
+  border:1px solid color-mix(in srgb,var(--section-accent) 42%,transparent)!important;
+  border-left:3px solid var(--section-accent)!important;
+  border-radius:2px 7px 7px 2px!important;
+  background:color-mix(in srgb,var(--section-accent) 9%,transparent)!important;
+  color:var(--section-accent)!important;
+  letter-spacing:.16em!important;
+}
+main > section.section .section-head h2,
+main > section.music-band h2,
+main > section.featured-person-section h2 {
+  text-wrap:balance;
+}
+#personaje-destacado{--section-accent:#b4d8f3}
+#arte-cultura{--section-accent:#8fc5ed}
+#fotografia{--section-accent:#79b7e8}
+#catalogo{--section-accent:#a5a0ed}
+#colombia{--section-accent:#79aee0}
+#series{--section-accent:#8bb8df}
+#documentales{--section-accent:#83c7d7}
+#anime{--section-accent:#aaa1ee}
+#noticias-tv{--section-accent:#8b9fe0}
+#deportes{--section-accent:#78b9cf}
+#musica{--section-accent:#a5a8ed}
+#historia{--section-accent:#8eafe0}
+#diana-uribe{--section-accent:#a8c9e8}
+#historia-ingles{--section-accent:#91b6dc}
+#literatura{--section-accent:#b1b7e8}
+#aprende{--section-accent:#83c4e8}
+#ciencia{--section-accent:#80bed9}
+#comunidad{--section-accent:#9eafe8}
+#editorial-creador{--section-accent:#b8c9e8}
+/* Remove the legacy red eyebrow treatment: OPEN PLAY remains within its blue spectrum. */
+main > section .eyebrow.red{color:var(--section-accent,#8fc5ed)!important}
+@media(max-width:700px){
+  main > section.section .section-head .eyebrow,
+  main > section.music-band .eyebrow,
+  main > section.featured-person-section .eyebrow{
+    padding:6px 9px!important;
+    margin-bottom:12px!important;
+    letter-spacing:.12em!important;
+    font-size:9px!important;
+  }
+}
