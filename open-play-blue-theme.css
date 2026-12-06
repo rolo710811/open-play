@@ -8,8 +8,8 @@
  --op-border:#355675;
  --op-border-soft:rgba(143,197,237,.18);
  --op-text:#f1f6fc;
- --op-copy:#c8d7e5;
- --op-muted:#a9bfd2;
+ --op-copy:#dce7f1;
+ --op-muted:#c3d3e2;
  --op-accent:#8fc5ed;
  --op-accent-2:#a8d2f2;
  --bg:var(--op-bg);
@@ -1585,4 +1585,43 @@ img,video,iframe{max-width:100%}
  .nav-menu{position:static;width:100%;max-width:none;min-width:0;margin:5px 0 8px;padding:7px;background:#0e1e30;box-shadow:none!important;grid-template-columns:1fr 1fr}
  .nav-menu a{min-height:42px;font-size:12px;padding:8px}
  .main-nav .nav-donate{width:fit-content;margin-top:6px}
+}
+
+
+/* Editorial body-copy contrast: readable on the midnight-blue surfaces */
+main p:not(.eyebrow):not(.hero-note):not(.live-dot),
+main li,
+main dd,
+main blockquote,
+main .section-sub,
+main .hero-copy,
+main .card-info p,
+main .card-info a,
+main .discover-description,
+main .discover-access,
+main .service-card p,
+main .media-card p,
+main .catalog-item p,
+main .featured-person-copy p,
+main .creator-editorial-copy p,
+footer p{
+ color:#dce7f1!important;
+}
+main small,
+main .meta,
+main .caption,
+main .image-credit,
+main .card-meta,
+footer small{
+ color:#c3d3e2!important;
+}
+main a:not(.btn):not(.nav-donate),
+footer a:not(.btn){
+ text-decoration-color:rgba(168,210,242,.62);
+ text-underline-offset:3px;
+}
+main a:not(.btn):not(.nav-donate):hover,
+footer a:not(.btn):hover{
+ color:#ffffff!important;
+ text-decoration-thickness:2px;
 }
