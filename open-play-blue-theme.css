@@ -1177,3 +1177,71 @@ html[data-op-style] .history-intro-grid>a.history-theme:hover p,
 html[data-op-style] .history-intro-grid>a.history-theme:focus-visible b,
 html[data-op-style] .history-intro-grid>a.history-theme:focus-visible p{color:#f1f6fc!important}
 @media(max-width:600px){html[data-op-style] .history-intro-grid>a.history-theme{min-height:160px!important}}
+
+
+/* OPEN PLAY — editorial mega navigation inspired by immersive culture platforms */
+@media (min-width:701px){
+  .topbar{position:sticky!important;overflow:visible!important}
+  .main-nav{position:static!important}
+  .nav-group{position:static!important}
+  .nav-group>summary{cursor:pointer!important;list-style:none!important;white-space:nowrap!important}
+  .nav-group>summary::-webkit-details-marker{display:none!important}
+  .nav-group>summary:after{content:"⌄"!important;display:inline-block!important;margin-left:7px!important;font-size:12px!important;transition:transform .22s ease!important}
+  .nav-group[open]>summary:after,.nav-group:hover>summary:after{transform:rotate(180deg)!important}
+  .nav-menu,.nav-group[open]>.nav-menu,
+  .nav-group:hover>.nav-menu,.nav-group:focus-within>.nav-menu{
+    display:grid!important;
+    position:absolute!important;
+    top:calc(100% + 1px)!important;
+    left:max(24px,calc((100vw - 1160px)/2))!important;
+    width:min(1160px,calc(100vw - 48px))!important;
+    max-height:min(72vh,680px)!important;
+    overflow:auto!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    gap:7px!important;
+    padding:48px 24px 24px!important;
+    border:1px solid rgba(143,197,237,.32)!important;
+    border-top:2px solid var(--op-accent,#8fc5ed)!important;
+    border-radius:0 0 15px 15px!important;
+    background:linear-gradient(145deg,rgba(19,38,58,.99),rgba(8,19,33,.99))!important;
+    box-shadow:0 28px 70px rgba(0,0,0,.52)!important;
+    backdrop-filter:blur(22px)!important;
+    z-index:10020!important;
+    animation:opMegaReveal .2s ease both!important;
+  }
+  .nav-group:first-of-type>.nav-menu:before,
+  .nav-group:nth-of-type(2)>.nav-menu:before{
+    position:absolute!important;left:25px!important;top:17px!important;
+    color:var(--op-accent,#8fc5ed)!important;
+    font:800 9px/1.2 "Manrope",sans-serif!important;
+    letter-spacing:.22em!important;
+  }
+  .nav-group:first-of-type>.nav-menu:before{content:"OPEN PLAY  /  EXPLORE CULTURE"!important}
+  .nav-group:nth-of-type(2)>.nav-menu:before{content:"OPEN PLAY  /  EXPLORE HISTORY"!important}
+  .nav-menu a{
+    display:flex!important;align-items:center!important;justify-content:space-between!important;
+    min-height:54px!important;padding:13px 14px!important;
+    border:1px solid rgba(143,197,237,.12)!important;border-radius:8px!important;
+    background:rgba(255,255,255,.025)!important;
+    color:#e4eff9!important;font-size:12px!important;line-height:1.45!important;
+    transition:background .18s ease,border-color .18s ease,transform .18s ease!important;
+  }
+  .nav-menu a:after{content:"↗"!important;color:var(--op-accent,#8fc5ed)!important;margin-left:10px!important;opacity:.72!important}
+  .nav-menu a:hover,.nav-menu a:focus-visible{
+    background:rgba(143,197,237,.13)!important;border-color:rgba(143,197,237,.48)!important;
+    color:#fff!important;transform:translateY(-2px)!important;outline:none!important;
+  }
+  @keyframes opMegaReveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(max-width:700px){
+  .nav-menu,.nav-group[open]>.nav-menu,
+  .nav-group:hover>.nav-menu,.nav-group:focus-within>.nav-menu{
+    position:static!important;left:auto!important;top:auto!important;width:100%!important;
+    max-height:none!important;overflow:visible!important;display:none!important;
+    grid-template-columns:1fr!important;padding:8px!important;border-radius:0 0 10px 10px!important;
+    box-shadow:none!important;animation:none!important;
+  }
+  .nav-group[open]>.nav-menu{display:grid!important}
+  .nav-menu a{min-height:44px!important;border-radius:6px!important}
+}
+@media(prefers-reduced-motion:reduce){.nav-menu,.nav-menu a{animation:none!important;transition:none!important}}
