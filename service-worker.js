@@ -1,4 +1,4 @@
-const CACHE_NAME = "open-play-shell-v62";
+const CACHE_NAME = "open-play-shell-v63";
 const APP_SHELL = [
  "./","./index.html","./soccer.html","./soccer-page.css","./soccer-language.js",
  "./sports-archive.html","./american-football.html","./college-football.html","./basketball.html","./college-basketball.html","./tennis.html","./formula-1.html","./ufc.html","./boxing.html","./baseball.html","./sports-pages.css","./sports-language.js",
