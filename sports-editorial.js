@@ -19,11 +19,11 @@
       ]
     },
     "college-basketball.html": {
-      cls:"sport-college-basketball", title:"March, memory and the campus game", intro:"College basketball is shaped by campus identity, regional rivalries and a tournament where a single performance can become part of sporting folklore.",
+      cls:"sport-college-basketball", title:"March, memory and the campus game", intro:"Some of the NBA’s defining legends first became national stars on college courts. Kareem Abdul-Jabbar at UCLA, Michael Jordan at North Carolina, Magic Johnson at Michigan State, Larry Bird at Indiana State, Tim Duncan at Wake Forest and Stephen Curry at Davidson carried their university stories into professional greatness. Their college years reveal how coaching, competition and a defining tournament run can shape a future icon.",
       cards:[
-        ["The rise of March Madness","Trace the growth of the NCAA tournament and the bracket culture that captures the country each spring.","https://www.ncaa.com/march-madness-live"],
-        ["Dynasties and defining coaches","Explore the programmes and leaders whose teams changed the history of college basketball.","https://www.hoophall.com/"],
-        ["The stories behind the numbers","Compare seasons, tournament runs and player records across generations.","https://www.sports-reference.com/cbb/"]
+        ["Kareem, the UCLA dynasty and the art of dominance","Lew Alcindor’s college years under John Wooden helped define an era and prepared the way for an extraordinary NBA career.","https://www.hoophall.com/"],
+        ["Jordan, Magic and Bird: the college stage","North Carolina, Michigan State and Indiana State became the settings for performances that introduced future NBA legends to the nation.","https://www.ncaa.com/"],
+        ["From campus icons to NBA greatness","Explore the college journeys of Tim Duncan, Stephen Curry, Patrick Ewing, Hakeem Olajuwon and other stars before the professional spotlight.","https://www.sports-reference.com/cbb/"]
       ]
     },
     "baseball.html": {
