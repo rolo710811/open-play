@@ -39,3 +39,8 @@
 .notre-dame-copy .sports-feature-source a{color:#c9d9e6}
 @media(max-width:760px){.sports-detail-page .resource-grid{grid-template-columns:1fr}.notre-dame-heading{grid-template-columns:1fr}.notre-dame-mark{width:145px;margin:0 auto}.notre-dame-columns{grid-template-columns:1fr;gap:8px}}
 @media(prefers-reduced-motion:reduce){.sports-detail-page .resource-grid a{transition:none}}
+
+/* Unified OPEN PLAY blue editorial identity across every sports feature */
+.sport-american-football,.sport-college-football,.sport-basketball,.sport-college-basketball,.sport-baseball,.sport-tennis,.sport-formula-1,.sport-ufc,.sport-boxing{--sport-accent:#8fc5ed;--sport-glow:#8fc5ed22}
+.sports-story-photo img{width:100%;max-height:560px;object-fit:cover;object-position:center 38%;display:block}
+@media(max-width:700px){.sports-story-photo img{max-height:360px}.millonarios-heading h2{font-size:clamp(34px,9vw,48px)}.millonarios-stamp{max-width:165px}}
