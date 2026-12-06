@@ -368,3 +368,75 @@ html.light-mode .editorial-body,html.light-mode .article-body,html.light-mode .e
     padding-bottom:2rem!important;
   }
 }
+
+
+/* Photography research note — editorial panel, not consecutive body copy */
+#fotografia-curaduria{
+  display:block!important;
+  margin:3rem 0 1.6rem!important;
+  padding:1.65rem 2rem!important;
+  border:1px solid #355675!important;
+  border-left:3px solid #8fc5ed!important;
+  border-radius:14px!important;
+  background:linear-gradient(115deg,rgba(28,57,82,.72),rgba(15,31,48,.88))!important;
+}
+#fotografia-curaduria>div{
+  display:grid!important;
+  grid-template-columns:minmax(210px,.72fr) minmax(0,1.6fr)!important;
+  grid-template-rows:auto auto!important;
+  column-gap:2.4rem!important;
+  align-items:start!important;
+}
+#fotografia-curaduria .eyebrow{
+  grid-column:1!important;
+  grid-row:1!important;
+  margin:0 0 .65rem!important;
+  font-size:.68rem!important;
+  letter-spacing:.16em!important;
+}
+#fotografia-curaduria h2{
+  grid-column:1!important;
+  grid-row:2!important;
+  margin:0!important;
+  max-width:15ch!important;
+  font-size:clamp(1.25rem,1.8vw,1.65rem)!important;
+  line-height:1.2!important;
+}
+#fotografia-curaduria .section-sub{
+  grid-column:2!important;
+  grid-row:1 / span 2!important;
+  align-self:center!important;
+  margin:0!important;
+  max-width:68ch!important;
+  font-size:.94rem!important;
+  line-height:1.8!important;
+  color:#c8d7e5!important;
+}
+#fotografos-historia.photography-history-heading{
+  margin:3.6rem 0 1.5rem!important;
+  padding:2.1rem 0 .3rem!important;
+  border-top:1px solid #355675!important;
+}
+#fotografos-historia.photography-history-heading .eyebrow{
+  margin-bottom:.7rem!important;
+  letter-spacing:.17em!important;
+}
+#fotografos-historia.photography-history-heading h2{
+  margin:0 0 .65rem!important;
+  font-size:clamp(1.7rem,2.7vw,2.25rem)!important;
+  line-height:1.15!important;
+}
+#fotografos-historia.photography-history-heading .section-sub{
+  max-width:74ch!important;
+  margin:0!important;
+  font-size:.96rem!important;
+  line-height:1.7!important;
+}
+@media(max-width:760px){
+  #fotografia-curaduria{padding:1.35rem!important;margin:2.2rem 0 1.2rem!important}
+  #fotografia-curaduria>div{grid-template-columns:1fr!important;row-gap:.8rem!important}
+  #fotografia-curaduria .eyebrow,#fotografia-curaduria h2,#fotografia-curaduria .section-sub{grid-column:1!important;grid-row:auto!important}
+  #fotografia-curaduria h2{max-width:none!important}
+  #fotografia-curaduria .section-sub{font-size:.9rem!important;line-height:1.7!important}
+  #fotografos-historia.photography-history-heading{margin-top:2.5rem!important;padding-top:1.6rem!important}
+}
