@@ -104,19 +104,29 @@
   window.addEventListener("pagehide",()=>audio.pause());
 })();
 
-/* OPEN PLAY — desktop navigation opens on hover; keyboard and touch remain supported */
+/* OPEN PLAY — stable desktop mega-menu: close only after leaving the whole header */
 (()=>{
+  const topbar=document.querySelector(".topbar");
+  const nav=document.querySelector(".main-nav");
+  if(!topbar||!nav)return;
+  const groups=[...nav.querySelectorAll(".nav-group")];
   const desktopHover=()=>window.matchMedia("(min-width:701px) and (hover:hover) and (pointer:fine)").matches;
-  document.querySelectorAll(".main-nav .nav-group").forEach(group=>{
+  const closeGroups=()=>groups.forEach(group=>{group.open=false});
+  groups.forEach(group=>{
     group.addEventListener("pointerenter",()=>{
-      if(desktopHover()) group.open=true;
+      if(!desktopHover())return;
+      groups.forEach(other=>{if(other!==group)other.open=false});
+      group.open=true;
     });
-    group.addEventListener("pointerleave",()=>{
-      if(desktopHover() && !group.contains(document.activeElement)) group.open=false;
+    group.addEventListener("focusin",()=>{
+      groups.forEach(other=>{if(other!==group)other.open=false});
+      group.open=true;
     });
-    group.addEventListener("focusin",()=>{group.open=true});
     group.addEventListener("focusout",event=>{
-      if(!group.contains(event.relatedTarget)) group.open=false;
+      if(!topbar.contains(event.relatedTarget))closeGroups();
     });
+  });
+  topbar.addEventListener("pointerleave",()=>{
+    if(desktopHover()&&!topbar.contains(document.activeElement))closeGroups();
   });
 })();
