@@ -349,3 +349,22 @@ html.light-mode .editorial-body,html.light-mode .article-body,html.light-mode .e
   #fotografos-actuales h2{white-space:normal!important;font-size:clamp(1.45rem,5.2vw,1.8rem)!important}
   #fotografos-actuales .section-sub{font-size:.88rem!important}
 }
+
+
+/* Photographers & influential artists — generous vertical breathing room */
+#grandes-fotografos{
+  padding-top:2.6rem!important;
+  padding-bottom:2.6rem!important;
+  margin-top:.65rem!important;
+  margin-bottom:.65rem!important;
+}
+#grandes-fotografos>div{
+  padding-top:.2rem!important;
+  padding-bottom:.2rem!important;
+}
+@media(max-width:760px){
+  #grandes-fotografos{
+    padding-top:2rem!important;
+    padding-bottom:2rem!important;
+  }
+}
