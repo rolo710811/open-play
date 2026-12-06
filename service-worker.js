@@ -1,9 +1,16 @@
-const CACHE_NAME = "open-play-shell-v41";
+const CACHE_NAME = "open-play-shell-v42";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./legal.html",
   "./styles.css",
+  "./culture-experience.css",
+  "./open-play-blue-theme.css",
+  "./culture-experience.js",
+  "./public/music/mixkit-forest-mist-whispers-148.mp3",
+  "./public/music/mixkit-latin-lovers-39.mp3",
+  "./public/music/mixkit-smooth-like-jazz-24.mp3",
+  "./public/music/mixkit-spanish-heart-974.mp3",
   "./app.js",
   "./i18n.js",
   "./discover.js",
