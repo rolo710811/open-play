@@ -457,3 +457,46 @@ html.light-mode .editorial-body,html.light-mode .article-body,html.light-mode .e
  .hero .hero-artwork{right:-27%!important;top:8%!important;width:118vw!important;height:88%!important;opacity:.23!important}
  .hero .hero-shade{background:linear-gradient(90deg,#0b1522 0%,rgba(11,21,34,.9) 58%,rgba(11,21,34,.48) 100%)!important}
 }
+
+
+/* FINAL PALETTE ENFORCEMENT — replace legacy ivory/green surfaces throughout OPEN PLAY */
+:root{
+ --op-paper:#0b1522!important;--op-card:#13263a!important;--op-card-text:#f1f6fc!important;
+ --op-card-muted:#c8d7e5!important;--op-card-line:#355675!important;
+ --op-ink:#f1f6fc!important;--op-copy:#c8d7e5!important;--op-muted:#a9bfd2!important;
+ --op-forest:#13263a!important;--op-sage:#8fc5ed!important;--op-soft:#172c42!important;
+}
+body{background:#0b1522!important;color:#f1f6fc!important}
+.service-grid .service-card,.service-card,.discover-card,.resource-card,.source-card,
+.archive-card,.access-card,.community-form-panel,.accessibility-panel,.nav-menu,
+.search-results,.modal-content,.search-wrap{
+ background:#13263a!important;color:#f1f6fc!important;border-color:#355675!important;
+ box-shadow:0 10px 28px rgba(0,0,0,.22)!important;
+}
+.service-card h2,.service-card h3,.service-card p,.service-card small,
+.discover-card h2,.discover-card h3,.discover-card p,.resource-card h3,
+.resource-card p,.source-card h3,.source-card p,.archive-card h3,.archive-card p,
+.access-card h3,.access-card p,.community-form-panel h3,.community-form-panel p,
+.community-form-panel label,.accessibility-panel label,.nav-menu a,.search-results a,
+.modal-content h2,.modal-content p,.search-wrap input{color:#c8d7e5!important}
+.service-card .service-mark,.discover-tag,.resource-card .tag,.source-card .tag,
+.archive-card .tag,.discover-card .discover-image-label,.article-coming-soon{
+ background:#1d3852!important;color:#a8d2f2!important;border-color:#355675!important;
+}
+.quick-links{background:#13263a!important;border-color:#355675!important}
+.quick-links a,.quick-links b{color:#f1f6fc!important}
+.quick-links small{color:#a9bfd2!important}
+.community-form-panel input,.community-form-panel select,.community-form-panel textarea,
+#community-form input:not([type=checkbox]),#community-form select,#community-form textarea{
+ background:#0b1522!important;color:#f1f6fc!important;border-color:#355675!important;
+}
+.community-form-panel button,.community-submit{background:#8fc5ed!important;color:#0b1522!important}
+.dark-section{background:#0b1522!important;color:#f1f6fc!important}
+.dark-section .service-card{background:#13263a!important;color:#f1f6fc!important}
+footer,.site-footer{background:#081321!important;color:#f1f6fc!important;border-color:#355675!important}
+footer p,footer small{color:#c8d7e5!important}
+footer a:not(.brand),.card-info a,.text-link,#fotografia a:not(.btn),
+#fotoperiodismo a:not(.btn),#grandes-fotografos a:not(.btn){color:#a8d2f2!important}
+.hero{background:#0b1522!important}
+.hero:before,.hero:after{background:none!important}
+.hero .hero-shade{background:linear-gradient(90deg,#0b1522 0%,rgba(11,21,34,.94) 34%,rgba(11,21,34,.58) 70%,rgba(11,21,34,.12) 100%)!important}
