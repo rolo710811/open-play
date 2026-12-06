@@ -8,8 +8,8 @@
     jazz: { label: "Smooth Like Jazz", file: "mixkit-smooth-like-jazz-24.mp3" },
     spanish: { label: "Spanish Heart", file: "mixkit-spanish-heart-974.mp3" }
   };
-  const styles = [["gallery","Gallery","Galería"],["cinematic","Cinematic","Cinemático"],["contemporary","Contemporary","Contemporáneo"],["organic","Organic","Orgánico"],["editorial","Editorial","Editorial"]];
-  const palettes = [["mist","Blue Mist","Bruma azul","#8fc5ed"],["glacier","Glacier","Glaciar","#b7d9ef"],["atlantic","Atlantic","Atlántico","#4f86b8"],["periwinkle","Periwinkle","Azul lavanda","#9aaee0"]];
+  const styles = [["gallery","Gallery / Curatorial","Galería / Curatorial","","Exhibition-like space, generous imagery and quiet framing.","Espacio de exposición, imágenes protagonistas y marcos sutiles."],["cinematic","Cinematic / Film","Cinematográfico / Cine","","Deep shadows, dramatic light and film-inspired contrast.","Sombras profundas, luz dramática y contraste cinematográfico."],["contemporary","Avant-garde / Experimental","Vanguardia / Experimental","","Bold graphic rhythm, asymmetry and expressive typography.","Ritmo gráfico, asimetría y tipografía expresiva."],["organic","Organic / Atelier","Orgánico / Atelier","","Fluid shapes, tactile surfaces and atmospheric softness.","Formas fluidas, superficies táctiles y suavidad atmosférica."],["editorial","Editorial / Art Journal","Editorial / Revista de arte","","A refined art publication with typographic hierarchy.","Una revista de arte con jerarquía tipográfica refinada."]];
+  const palettes = [["mist","Cyanotype","Cianotipo","#8fc5ed"],["glacier","Arctic Light","Luz ártica","#c3e8f7"],["atlantic","Ultramarine","Ultramar","#4169d8"],["periwinkle","Iris","Iris","#9d9be8"]];
   const defaults = {style:"gallery",palette:"mist",mood:"calm",volume:0.35};
   let prefs = {...defaults};
   try { prefs = {...defaults,...JSON.parse(localStorage.getItem("openPlayCultureExperience")||"{}")}; } catch {}
@@ -48,11 +48,11 @@
   const apply=()=>{root.dataset.opStyle=prefs.style;root.dataset.opPalette=prefs.palette};
   const renderChoices=(selector,items,key,isPalette=false)=>{
     const target=$(selector); target.replaceChildren();
-    items.forEach(([value,en,es,swatch])=>{
+    items.forEach(([value,en,es,swatch,descriptionEn,descriptionEs])=>{
       const button=document.createElement("button");button.type="button";button.className=isPalette?"op-palette":"op-chip";
       button.setAttribute("aria-pressed",String(prefs[key]===value));
       if(isPalette){const dot=document.createElement("span");dot.className="op-swatch";dot.style.setProperty("--swatch",swatch);dot.setAttribute("aria-hidden","true");button.append(dot)}
-      const label=document.createElement("span");label.textContent=language()==="en"?en:es;button.append(label);
+      const copyWrap=document.createElement("span");copyWrap.className="op-choice-copy";const label=document.createElement("strong");label.textContent=language()==="en"?en:es;copyWrap.append(label);if(!isPalette){const detail=document.createElement("small");detail.textContent=language()==="en"?descriptionEn:descriptionEs;copyWrap.append(detail)}button.append(copyWrap);
       button.addEventListener("click",()=>{prefs[key]=value;apply();save();renderChoices(selector,items,key,isPalette)});
       target.append(button);
     });
