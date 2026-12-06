@@ -500,3 +500,61 @@ footer a:not(.brand),.card-info a,.text-link,#fotografia a:not(.btn),
 .hero{background:#0b1522!important}
 .hero:before,.hero:after{background:none!important}
 .hero .hero-shade{background:linear-gradient(90deg,#0b1522 0%,rgba(11,21,34,.94) 34%,rgba(11,21,34,.58) 70%,rgba(11,21,34,.12) 100%)!important}
+
+
+/* HOVER CONTRAST FIX — keep every card and its text readable on pointer hover */
+.service-grid .service-card:hover,
+.service-card:hover,
+.discover-card:hover,
+.resource-card:hover,
+.source-card:hover,
+.archive-card:hover,
+.access-card:hover,
+.featured-person-card:hover,
+.catalog-item:hover,
+.media-card:hover,
+.wide-card:hover{
+  background:#172c42!important;
+  background-color:#172c42!important;
+  color:#f1f6fc!important;
+  border-color:#6b9bc2!important;
+}
+.service-card:hover strong,.service-card:hover small,.service-card:hover span,
+.service-card:hover i,
+.discover-card:hover h2,.discover-card:hover h3,.discover-card:hover p,
+.discover-card:hover strong,.discover-card:hover small,
+.resource-card:hover h2,.resource-card:hover h3,.resource-card:hover p,
+.resource-card:hover strong,.resource-card:hover small,
+.source-card:hover h2,.source-card:hover h3,.source-card:hover p,
+.source-card:hover strong,.source-card:hover small,
+.archive-card:hover h2,.archive-card:hover h3,.archive-card:hover p,
+.archive-card:hover strong,.archive-card:hover small,
+.access-card:hover h2,.access-card:hover h3,.access-card:hover p,
+.access-card:hover strong,.access-card:hover small,
+.featured-person-card:hover h2,.featured-person-card:hover h3,
+.featured-person-card:hover p,.catalog-item:hover h2,.catalog-item:hover h3,
+.catalog-item:hover p,.media-card:hover h2,.media-card:hover h3,
+.media-card:hover p,.wide-card:hover strong,.wide-card:hover small,
+.wide-card:hover span{
+  color:#f1f6fc!important;
+}
+.service-card:hover .service-mark,
+.discover-card:hover .discover-tag,
+.discover-card:hover .discover-image-label,
+.resource-card:hover .tag,.source-card:hover .tag,
+.archive-card:hover .tag{
+  background:#244766!important;color:#c6e2fa!important;border-color:#6b9bc2!important;
+}
+.service-card:hover a,.discover-card:hover a,.resource-card:hover a,
+.source-card:hover a,.archive-card:hover a,.access-card:hover a,
+.featured-person-card:hover a,.media-card:hover a{
+  color:#b9dcf7!important;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible,
+.search-results a:hover,.quick-links a:hover{
+  background:#244766!important;color:#f1f6fc!important;
+}
+.main-nav>a:hover,.main-nav summary:hover,.text-link:hover,
+.card-info a:hover,.photographer-link:hover{
+  color:#b9dcf7!important;
+}
