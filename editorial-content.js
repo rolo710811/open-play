@@ -462,31 +462,31 @@ window.OPEN_PLAY_ARTICLES.es.literature = {
   "sections": [
     [
       "Antes del libro: la palabra compartida",
-      "La literatura no comenzó con la imprenta. Durante siglos, relatos, poemas, cantos y genealogías circularon mediante la memoria y la narración oral. En distintas culturas, estas formas transmitieron conocimientos, valores, preguntas y explicaciones sobre el mundo. La escritura permitió fijar algunas de esas voces, aunque nunca reemplazó por completo la tradición oral."
+      "La literatura existía mucho antes de que hubiera libros impresos. Durante siglos, relatos, poemas, cantos y genealogías viajaron de una persona a otra mediante la memoria y la voz. En cada cultura, esas narraciones transmitían conocimientos y valores, pero también preguntas, advertencias y maneras de explicar el mundo. La escritura permitió conservar parte de ese patrimonio y hacerlo circular de otras formas; aun así, la tradición oral nunca desapareció. Ambas siguen conviviendo y recordándonos que contar historias es una de las formas más antiguas de compartir experiencia."
     ],
     [
       "Manuscritos, copistas y bibliotecas",
-      "Antes de la impresión mecánica, los textos se copiaban a mano en soportes como papiro, pergamino y papel. Copistas, traductores, ilustradores y comunidades religiosas o académicas participaron en la conservación y circulación de obras. Los manuscritos muestran que un libro es también un objeto material: su letra, sus márgenes, sus ilustraciones y sus marcas de uso cuentan parte de su historia."
+      "Antes de la impresión mecánica, cada copia exigía tiempo y trabajo. Los textos se transcribían a mano sobre papiro, pergamino o papel, y en su conservación participaron copistas, traductores, ilustradores y comunidades religiosas y académicas. Los manuscritos permiten ver que un libro nunca ha sido solamente palabras: la caligrafía, los márgenes, las imágenes, las anotaciones y hasta las señales de desgaste revelan cómo fue producido, leído y transmitido."
     ],
     [
       "La imprenta transformó la circulación de las ideas",
-      "La impresión con tipos móviles en Europa durante el siglo XV aceleró la producción de libros y amplió las posibilidades de difusión. La Biblia de Gutenberg es uno de los testimonios más conocidos de ese cambio. Sin embargo, la expansión de la lectura dependió también de la alfabetización, los idiomas, el costo de los libros, las redes comerciales y las instituciones educativas."
+      "La imprenta de tipos móviles, desarrollada en Europa durante el siglo XV, modificó la escala y la velocidad con que podían producirse los libros. La Biblia de Gutenberg se convirtió en uno de los símbolos de esa transformación. Sin embargo, imprimir más ejemplares no significó que todos pudieran leerlos: la alfabetización, las lenguas disponibles, el precio, el comercio y el acceso a la educación siguieron determinando quién podía acercarse a esas nuevas formas de circulación del conocimiento."
     ],
     [
       "La literatura dialoga con la sociedad",
-      "Las obras literarias pueden explorar el amor, la memoria, la injusticia, la identidad, el poder, el exilio y la vida cotidiana. Algunas cuestionan las normas de su tiempo; otras preservan formas de hablar y experiencias que podrían quedar fuera de los registros oficiales. Leer desde distintas regiones y épocas permite reconocer tanto diferencias culturales como preocupaciones compartidas."
+      "La literatura conversa con la sociedad incluso cuando parece hablar de una experiencia íntima. En sus páginas aparecen el amor, la memoria, la injusticia, la identidad, el poder, el exilio y los gestos de la vida cotidiana. Algunas obras desafían las normas de su época; otras conservan voces, lenguas y experiencias que difícilmente encontrarían lugar en los documentos oficiales. Leer autores de distintos territorios y generaciones permite reconocer diferencias culturales, pero también descubrir preguntas humanas que siguen atravesando el tiempo."
     ],
     [
       "Los géneros y las formas siguen cambiando",
-      "Poesía, cuento, novela, teatro, ensayo, crónica, literatura infantil y escritura experimental ofrecen modos diferentes de organizar una experiencia. Las fronteras entre géneros no son rígidas: una obra puede mezclar investigación, autobiografía, ficción, imagen y reflexión. Cada forma propone un ritmo y una relación particular con el lector."
+      "Cada género propone una manera distinta de acercarse a la experiencia. La poesía trabaja con ritmo e intensidad; el cuento y la novela construyen mundos y personajes; el teatro convierte el conflicto en acción; el ensayo y la crónica exploran ideas y hechos desde una voz particular. Pero esas fronteras nunca han sido rígidas: muchas obras mezclan autobiografía, investigación, ficción, imagen y reflexión. La forma no es un simple recipiente; también determina cómo una historia se revela y cómo nos relacionamos con ella."
     ],
     [
       "Del papel a las bibliotecas digitales",
-      "Hoy es posible consultar manuscritos digitalizados, libros de dominio público, revistas, audiolibros y publicaciones electrónicas. Las bibliotecas digitales facilitan el acceso, pero la disponibilidad de una obra no significa que todas sus ediciones o traducciones estén libres de derechos. Conviene revisar la ficha bibliográfica, la fecha, la edición y las condiciones de uso."
+      "Las bibliotecas digitales permiten acercarse a manuscritos, libros de dominio público, revistas, audiolibros y publicaciones electrónicas desde lugares muy distintos. Esa facilidad de acceso abre oportunidades para investigar y leer, aunque no significa que cualquier edición o traducción pueda reproducirse libremente. Consultar la ficha bibliográfica, la fecha, la edición y las condiciones de uso ayuda a distinguir entre acceso, propiedad intelectual y permiso de reutilización."
     ],
     [
       "Leer es construir una conversación",
-      "Una lectura profunda no consiste solamente en recordar el argumento. También implica observar la voz narrativa, el lenguaje, la estructura, el contexto y las preguntas que la obra deja abiertas. Compartir interpretaciones, contrastar traducciones y regresar a un texto con el tiempo permite descubrir nuevos sentidos."
+      "Leer con profundidad es algo más que seguir una trama o recordar sus personajes. También supone escuchar la voz que narra, atender al lenguaje y la estructura, reconocer el contexto y pensar en aquello que el texto no resuelve. Una conversación con otros lectores, la comparación entre traducciones o el regreso a una obra años después pueden revelar sentidos que antes no habíamos advertido. Un libro no termina necesariamente cuando llegamos a su última página."
     ]
   ],
   "refs": [
@@ -515,31 +515,31 @@ window.OPEN_PLAY_ARTICLES.en.literature = {
   "sections": [
     [
       "Before the book: the shared word",
-      "Literature did not begin with the printing press. For centuries, stories, poems, songs and genealogies circulated through memory and oral storytelling. In many cultures, these forms transmitted knowledge, values, questions and explanations of the world. Writing made it possible to preserve some of those voices, although it never fully replaced oral tradition."
+      "Literature existed long before printed books. For centuries, stories, poems, songs and genealogies travelled from person to person through memory and spoken performance. Across cultures, these narratives carried knowledge and values, but also questions, warnings and ways of making sense of the world. Writing preserved some of that heritage and allowed it to circulate differently; oral tradition, however, never disappeared. The two continue to coexist, reminding us that storytelling is one of humanity’s oldest ways of sharing experience."
     ],
     [
       "Manuscripts, scribes and libraries",
-      "Before mechanical printing, texts were copied by hand onto materials such as papyrus, parchment and paper. Scribes, translators, illustrators and religious or scholarly communities helped preserve and circulate works. Manuscripts show that a book is also a material object: its script, margins, illustrations and marks of use tell part of its history."
+      "Before mechanical printing, producing a copy required time and skilled labour. Texts were transcribed by hand onto papyrus, parchment or paper, while scribes, translators, illustrators and religious and scholarly communities helped preserve and circulate them. Manuscripts reveal that a book has always been more than words: handwriting, margins, images, annotations and signs of wear tell us how it was made, read and passed on."
     ],
     [
       "Printing transformed the circulation of ideas",
-      "Movable-type printing in fifteenth-century Europe accelerated book production and expanded the possibilities for sharing ideas. The Gutenberg Bible is one of the best-known witnesses to this change. Yet the spread of reading also depended on literacy, language, the cost of books, trade networks and educational institutions."
+      "Movable-type printing in fifteenth-century Europe changed the scale and speed of book production. The Gutenberg Bible became one of the best-known symbols of this transformation. Yet producing more copies did not mean that everyone could read them. Literacy, available languages, prices, trade networks and access to education continued to determine who could benefit from these new ways of circulating knowledge."
     ],
     [
       "Literature is in conversation with society",
-      "Literary works can explore love, memory, injustice, identity, power, exile and everyday life. Some challenge the norms of their time; others preserve ways of speaking and experiences that might be absent from official records. Reading across regions and periods helps us recognize both cultural differences and shared concerns."
+      "Literature remains in conversation with society, even when it appears to describe a private experience. Its pages hold love, memory, injustice, identity, power, exile and the details of everyday life. Some works challenge the conventions of their time; others preserve voices, languages and experiences rarely found in official records. Reading across places and generations helps us recognize cultural differences while discovering questions that continue to connect people across time."
     ],
     [
       "Genres and forms keep changing",
-      "Poetry, short stories, novels, theatre, essays, chronicles, children’s literature and experimental writing offer different ways of organizing experience. Boundaries between genres are not rigid: a work may combine research, autobiography, fiction, image and reflection. Each form proposes a particular rhythm and relationship with the reader."
+      "Each literary form offers a different way of approaching experience. Poetry works through rhythm and intensity; short stories and novels build worlds and characters; theatre turns conflict into action; essays and chronicles explore ideas and events through a particular voice. Yet these boundaries have never been fixed. Many works combine autobiography, research, fiction, image and reflection. Form is not merely a container for a story: it shapes how the story unfolds and how readers encounter it."
     ],
     [
       "From paper to digital libraries",
-      "Today we can consult digitized manuscripts, public-domain books, journals, audiobooks and electronic publications. Digital libraries broaden access, but the availability of a work does not mean that every edition or translation is free of rights. It is useful to check the bibliographic record, date, edition and terms of use."
+      "Digital libraries make manuscripts, public-domain books, journals, audiobooks and electronic publications available to readers in many places. This access creates valuable opportunities for reading and research, but it does not mean that every edition or translation can be freely reproduced. Checking the bibliographic record, date, edition and terms of use helps distinguish availability from copyright permission."
     ],
     [
       "Reading builds a conversation",
-      "Deep reading is more than remembering a plot. It also involves noticing narrative voice, language, structure, context and the questions a work leaves open. Sharing interpretations, comparing translations and returning to a text over time can reveal new meanings."
+      "Reading deeply means more than following a plot or remembering its characters. It involves listening to the narrative voice, attending to language and structure, recognizing context and considering the questions a text leaves unresolved. Conversations with other readers, comparisons between translations and returning to a book years later can reveal meanings we did not notice before. A book does not necessarily end when we reach its final page."
     ]
   ],
   "refs": [
@@ -571,31 +571,31 @@ window.OPEN_PLAY_ARTICLES.es.science = {
   "sections": [
     [
       "La curiosidad es el comienzo",
-      "Muchas investigaciones empiezan con una pregunta: ¿por qué ocurre algo?, ¿cómo funciona?, ¿qué cambiaría si modificamos una condición? La curiosidad permite reconocer patrones y detectar problemas, pero una pregunta debe poder investigarse con métodos y evidencias adecuados."
+      "Toda investigación comienza, de algún modo, cuando algo despierta nuestra curiosidad. ¿Por qué sucede?, ¿cómo funciona?, ¿qué ocurriría si cambiamos una condición? Esas preguntas permiten reconocer patrones y detectar problemas, pero para convertirse en investigación necesitan formularse de manera que puedan examinarse con métodos y evidencias adecuados. La curiosidad abre la puerta; el trabajo sistemático permite avanzar."
     ],
     [
       "Observar, proponer y poner a prueba",
-      "Según la disciplina, los científicos realizan experimentos, miden fenómenos, analizan muestras, construyen modelos o comparan observaciones. Las hipótesis proponen explicaciones que pueden evaluarse. El proceso no siempre es lineal: los resultados pueden generar nuevas preguntas y pruebas."
+      "No existe una única receta para investigar. Según el campo, los equipos científicos pueden experimentar, medir fenómenos, analizar muestras, construir modelos o comparar observaciones. Una hipótesis plantea una explicación que debe ponerse a prueba, no una respuesta que se acepta de antemano. Además, el proceso rara vez avanza en línea recta: un resultado inesperado puede obligar a revisar el método o abrir una pregunta nueva."
     ],
     [
       "La evidencia necesita análisis",
-      "Los datos no se interpretan por sí solos. Es necesario revisar cómo fueron obtenidos, qué instrumentos se utilizaron, qué limitaciones existen y si hay otras explicaciones. Repetir mediciones y permitir que otros equipos revisen los resultados ayuda a detectar errores y fortalecer conclusiones."
+      "Los datos no hablan por sí mismos. Para comprenderlos hay que saber cómo se obtuvieron, qué instrumentos se utilizaron, qué limitaciones tuvo el estudio y qué otras explicaciones podrían ser posibles. Repetir mediciones, comparar resultados y permitir que otros equipos revisen el procedimiento ayuda a identificar errores y a establecer conclusiones más sólidas. La evidencia adquiere sentido mediante un análisis cuidadoso."
     ],
     [
       "La ciencia es colectiva",
-      "Los avances suelen surgir del trabajo de equipos, instituciones y redes internacionales. La revisión por pares, la publicación de métodos y la discusión entre especialistas permiten examinar resultados y acumular conocimiento."
+      "Aunque a veces asociamos un descubrimiento con un solo nombre, la ciencia avanza principalmente mediante el trabajo compartido. Equipos, universidades, laboratorios, instituciones y redes internacionales aportan conocimientos y métodos distintos. La revisión por pares, la publicación de procedimientos y el debate entre especialistas permiten examinar los resultados, corregir errores y construir conocimiento que otras personas puedan continuar."
     ],
     [
       "La incertidumbre no es una debilidad",
-      "Las explicaciones científicas tienen distintos grados de confianza y pueden revisarse cuando aparecen nuevas evidencias. Reconocer límites, márgenes de error y preguntas abiertas es parte de una práctica rigurosa."
+      "En ciencia, reconocer lo que todavía no sabemos no debilita una explicación: muestra sus límites con honestidad. Las conclusiones tienen distintos grados de confianza y pueden revisarse cuando aparecen nuevas evidencias o mejores métodos. Expresar márgenes de error, incertidumbres y preguntas pendientes forma parte del rigor, porque permite distinguir lo que los datos sostienen de aquello que aún necesita investigarse."
     ],
     [
       "Ciencia, tecnología y sociedad",
-      "La investigación amplía el conocimiento y puede producir herramientas, tratamientos y soluciones. Sus aplicaciones también plantean preguntas éticas: quién se beneficia, qué riesgos existen, cómo se protege la información y qué impactos ambientales pueden producirse."
+      "La investigación amplía nuestra comprensión del mundo y puede traducirse en herramientas, tratamientos y soluciones para problemas concretos. Pero el paso del conocimiento a su aplicación también exige decisiones. ¿Quién recibe sus beneficios?, ¿qué riesgos pueden aparecer?, ¿cómo se protegen los datos y qué consecuencias ambientales tendrá una tecnología? La ciencia no ocurre fuera de la sociedad: sus prioridades y sus usos tienen efectos sobre la vida colectiva."
     ],
     [
       "Leer información científica",
-      "Ante una afirmación científica conviene identificar la fuente original, la fecha, los autores, el método y la escala de la evidencia. También hay que distinguir un estudio aislado de un conjunto de investigaciones y evitar titulares que prometen certezas que los datos no respaldan."
+      "Cuando encontramos una afirmación presentada como científica, conviene ir más allá del titular. Hay que identificar la fuente original, quién realizó el estudio, cuándo se publicó, qué método utilizó y a cuántas personas o fenómenos se refiere. Un resultado aislado no equivale necesariamente a un consenso, y una noticia llamativa puede exagerar lo que los datos permiten concluir. Leer ciencia también significa aprender a medir el alcance de una afirmación."
     ]
   ],
   "refs": [
@@ -624,31 +624,31 @@ window.OPEN_PLAY_ARTICLES.en.science = {
   "sections": [
     [
       "Curiosity is the beginning",
-      "Many investigations start with a question: Why does something happen? How does it work? What would change if one condition were altered? Curiosity helps us recognize patterns and identify problems, but a question must be investigated with suitable methods and evidence."
+      "Research often begins when something makes us curious. Why does it happen? How does it work? What might change if one condition were different? Such questions help us notice patterns and identify problems, but they become research only when they can be examined through appropriate methods and evidence. Curiosity opens the door; systematic inquiry makes it possible to move forward."
     ],
     [
       "Observe, propose and test",
-      "Depending on the discipline, scientists conduct experiments, measure phenomena, analyze samples, build models or compare observations. Hypotheses propose explanations that can be evaluated. The process is not always linear: results may generate new questions and tests."
+      "There is no single recipe for scientific investigation. Depending on the field, researchers may run experiments, measure phenomena, analyze samples, build models or compare observations. A hypothesis proposes an explanation to be tested, not an answer to be accepted in advance. The process is rarely linear: an unexpected result may require a change of method or lead to an entirely new question."
     ],
     [
       "Evidence requires analysis",
-      "Data do not interpret themselves. Researchers examine how evidence was collected, which instruments were used, what limitations exist and whether alternatives are possible. Repeating measurements and allowing other teams to review results help identify errors and strengthen conclusions."
+      "Data do not speak for themselves. To understand them, researchers need to know how they were collected, which instruments were used, what limitations affected the study and what alternative explanations may exist. Repeating measurements, comparing findings and allowing other teams to review the process help reveal errors and support stronger conclusions. Evidence becomes meaningful through careful analysis."
     ],
     [
       "Science is collective",
-      "Scientific advances often emerge from teams, institutions and international networks. Peer review, publication of methods and discussion among specialists allow results to be examined and knowledge to accumulate."
+      "Although discoveries are sometimes associated with a single name, science advances largely through shared work. Teams, universities, laboratories, institutions and international networks contribute different knowledge and methods. Peer review, the publication of procedures and discussion among specialists make it possible to examine findings, correct mistakes and build knowledge that others can continue."
     ],
     [
       "Uncertainty is not a weakness",
-      "Scientific explanations have different degrees of confidence and may be revised when new evidence appears. Recognizing limits, margins of error and open questions is part of rigorous practice."
+      "In science, acknowledging what remains unknown does not weaken an explanation; it makes its limits visible. Conclusions carry different degrees of confidence and may change when new evidence or better methods become available. Stating margins of error, uncertainty and unanswered questions is part of rigorous practice because it distinguishes what the evidence supports from what still needs investigation."
     ],
     [
       "Science, technology and society",
-      "Research expands knowledge and can produce tools, treatments and solutions. Its applications also raise ethical questions: who benefits, what risks exist, how information is protected and what environmental impacts may occur."
+      "Research expands our understanding of the world and can lead to tools, treatments and solutions to practical problems. Moving from knowledge to application, however, requires decisions. Who benefits? What risks may emerge? How should data be protected, and what environmental consequences might a technology create? Science does not operate outside society: its priorities and uses affect collective life."
     ],
     [
       "Reading scientific information",
-      "When encountering a scientific claim, identify the original source, date, authors, method and scale of evidence. Distinguish a single study from a body of research and avoid headlines that promise certainty unsupported by data."
+      "When a claim is presented as scientific, it is worth looking beyond the headline. Identify the original source, the researchers, the publication date, the method and the scale of the study. One result does not necessarily represent a consensus, and an attention-grabbing report may overstate what the data can show. Reading science also means learning to judge the reach and limits of a claim."
     ]
   ],
   "refs": [
@@ -680,31 +680,31 @@ window.OPEN_PLAY_ARTICLES.es.design = {
   "sections": [
     [
       "Diseñar comienza con una pregunta",
-      "Un proyecto parte de una necesidad, una oportunidad o un problema. Antes de elegir colores, materiales o formas, conviene observar a las personas, comprender el contexto y definir qué se quiere mejorar. La investigación ayuda a distinguir entre una preferencia personal y una necesidad real."
+      "Todo proyecto de diseño comienza con una pregunta sobre la vida real: qué no está funcionando, qué podría hacerse mejor o qué experiencia hace falta crear. Antes de decidir colores, materiales o formas, es necesario observar a las personas, entender el contexto y definir el propósito. Investigar ayuda a separar una preferencia individual de una necesidad concreta y ofrece un punto de partida más sólido para tomar decisiones."
     ],
     [
       "La forma y la función dialogan",
-      "El diseño busca relaciones entre uso, forma, experiencia y comunicación. Un objeto puede ser cómodo y resistente, pero también expresar una identidad cultural. Un espacio puede facilitar tareas y generar bienestar o pertenencia. La función y la sensibilidad se influyen mutuamente."
+      "En el diseño, la forma no está separada de la experiencia. Un objeto debe responder a su uso, pero también puede expresar una identidad, despertar una emoción o relacionarse con una cultura. Un espacio organiza actividades y, al mismo tiempo, puede producir calma, encuentro o sentido de pertenencia. Función y sensibilidad no son opuestas: cuando dialogan, la solución puede ser útil y significativa."
     ],
     [
       "El contexto cambia las decisiones",
-      "No existe una solución universal para todos los lugares y usuarios. Cultura, clima, economía, tecnología, costumbres y accesibilidad influyen en cada proyecto. Diseñar para una comunidad requiere escucharla y reconocer sus diferencias."
+      "Una solución que funciona en un lugar puede resultar inadecuada en otro. El clima, la cultura, la economía, la tecnología, las costumbres y las condiciones de accesibilidad cambian las necesidades de cada proyecto. Diseñar para una comunidad exige escuchar a quienes la integran y comprender sus diferencias, en vez de imponer una respuesta supuestamente universal."
     ],
     [
       "Materiales y responsabilidad",
-      "Cada elección material tiene consecuencias: extracción de recursos, energía, transporte, mantenimiento, durabilidad y fin de vida. El diseño responsable considera el ciclo de vida, reduce residuos y favorece soluciones reparables, adaptables y duraderas."
+      "Elegir un material implica mucho más que decidir su apariencia o su precio. Detrás de cada opción hay extracción de recursos, consumo de energía, transporte, mantenimiento, duración y formas de descarte. Un diseño responsable considera ese recorrido completo, busca reducir residuos y favorece productos y espacios que puedan repararse, adaptarse y mantenerse en uso durante más tiempo."
     ],
     [
       "Disciplinas conectadas",
-      "La comunicación visual organiza información e identidad; el diseño de producto estudia objetos y su relación con el cuerpo; el diseño de interiores trabaja con circulación, luz, escala, acústica y materiales. Arquitectura y diseño urbano conectan estas decisiones con edificios y ciudades."
+      "Las disciplinas del diseño se especializan, pero rara vez trabajan aisladas. La comunicación visual organiza mensajes e identidades; el diseño de producto estudia los objetos y su relación con el cuerpo; el diseño de interiores coordina circulación, luz, escala, acústica y materiales. La arquitectura y el diseño urbano amplían esa mirada hacia edificios y ciudades. Comprender esas conexiones permite crear soluciones más coherentes y completas."
     ],
     [
       "Accesibilidad desde el inicio",
-      "Un diseño de calidad considera distintas edades, capacidades, idiomas y experiencias sensoriales. La accesibilidad no debería añadirse al final: contraste, legibilidad, circulación, alcance, señalización y opciones de interacción deben estudiarse desde las primeras etapas."
+      "Diseñar para personas reales significa reconocer que no todas se mueven, perciben, leen o interactúan de la misma manera. La accesibilidad debe formar parte del proyecto desde el comienzo, no aparecer como una corrección de última hora. Contraste, legibilidad, circulación, alcance, señalización y distintas formas de interacción influyen en quién puede utilizar un objeto, un espacio o un servicio con autonomía."
     ],
     [
       "Evaluar también es diseñar",
-      "Prototipos, pruebas con usuarios y revisión de resultados permiten descubrir problemas antes de que una solución sea definitiva. El diseño es iterativo: observar, proponer, probar, escuchar y mejorar. Su valor depende de cómo funciona y a quién beneficia."
+      "Una propuesta no demuestra su calidad solamente porque se vea bien en una presentación. Los prototipos, las pruebas con usuarios y la revisión de resultados permiten descubrir dificultades antes de que la solución sea definitiva. Diseñar es un proceso iterativo: observar, proponer, probar, escuchar y ajustar. Al final, el valor de una idea se mide por cómo funciona en la práctica y por las personas a quienes beneficia."
     ]
   ],
   "refs": [
@@ -733,31 +733,31 @@ window.OPEN_PLAY_ARTICLES.en.design = {
   "sections": [
     [
       "Design begins with a question",
-      "A project starts with a need, an opportunity or a problem. Before choosing colours, materials or shapes, it is useful to observe people, understand the context and define what should improve. Research helps distinguish a personal preference from a genuine need."
+      "Every design project begins with a question about real life: what is not working, what could work better or what kind of experience needs to be created. Before choosing colours, materials or shapes, designers need to observe people, understand the context and define the purpose. Research helps distinguish an individual preference from a concrete need and provides a stronger basis for decisions."
     ],
     [
       "Form and function are in dialogue",
-      "Design seeks relationships between use, form, experience and communication. An object can be comfortable and durable while expressing cultural identity. A space can support activities and create well-being or belonging. Function and sensitivity influence one another."
+      "In design, form cannot be separated from experience. An object must serve its purpose, but it may also express identity, evoke emotion or connect with a culture. A space organizes activities while creating a sense of calm, encounter or belonging. Function and sensitivity are not opposites; when they inform one another, a solution can be both useful and meaningful."
     ],
     [
       "Context changes decisions",
-      "There is no universal solution for every place and user. Culture, climate, economics, technology, customs and accessibility influence each project. Designing for a community requires listening and recognizing differences."
+      "A solution that works in one place may be unsuitable in another. Climate, culture, economics, technology, customs and accessibility all shape the needs of a project. Designing for a community means listening to the people who make it up and understanding their differences rather than imposing a supposedly universal answer."
     ],
     [
       "Materials and responsibility",
-      "Every material choice has consequences: resource extraction, energy, transportation, maintenance, durability and end of life. Responsible design considers life cycles, reduces waste and favours repairable, adaptable and long-lasting solutions."
+      "Choosing a material involves much more than its appearance or price. Every option carries consequences for resource extraction, energy use, transportation, maintenance, durability and disposal. Responsible design considers this entire life cycle, aims to reduce waste and favours products and spaces that can be repaired, adapted and kept in use for longer."
     ],
     [
       "Connected disciplines",
-      "Visual communication organizes information and identity; product design studies objects and their relationship with the body; interior design works with circulation, light, scale, acoustics and materials. Architecture and urban design connect these decisions to buildings and cities."
+      "Design disciplines have their own areas of expertise, but they rarely work in isolation. Visual communication organizes messages and identities; product design studies objects and their relationship with the body; interior design coordinates circulation, light, scale, acoustics and materials. Architecture and urban design extend that thinking to buildings and cities. Understanding these connections leads to more coherent and complete solutions."
     ],
     [
       "Accessibility from the beginning",
-      "Quality design considers different ages, abilities, languages and sensory experiences. Accessibility should not be added at the end: contrast, legibility, circulation, reach, signage and interaction options belong in the earliest stages."
+      "Designing for real people means recognizing that not everyone moves, perceives, reads or interacts in the same way. Accessibility belongs in the project from the beginning, not as a last-minute correction. Contrast, legibility, circulation, reach, signage and different ways of interacting all influence who can use an object, space or service independently."
     ],
     [
       "Evaluation is also design",
-      "Prototypes, user testing and reviewing results reveal problems before a solution becomes final. Design is iterative: observe, propose, test, listen and improve. Its value depends on how it works and whom it benefits."
+      "A proposal does not prove its quality simply by looking convincing in a presentation. Prototypes, user testing and evaluation reveal difficulties before a solution becomes final. Design is iterative: observe, propose, test, listen and refine. Ultimately, an idea is measured by how it works in practice and by the people who benefit from it."
     ]
   ],
   "refs": [
