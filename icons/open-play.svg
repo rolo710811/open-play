@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#090909"/>
-  <path d="M0 390 512 220v292H0Z" fill="#ed1c24"/>
-  <text x="256" y="232" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="112" font-weight="800" letter-spacing="-9" fill="#fff">OPEN</text>
-  <text x="256" y="354" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="116" font-weight="800" letter-spacing="-5" fill="#fff">PLAY</text>
-  <circle cx="420" cy="120" r="17" fill="#ed1c24"/>
+  <rect width="512" height="512" rx="112" fill="#0B1522"/>
+  <path d="M154 111a145 145 0 1 0 0 290a145 145 0 0 0 0-290Zm0 49a96 96 0 1 1 0 192a96 96 0 0 1 0-192Z" fill="#F1F6FC" fill-rule="evenodd"/>
+  <path d="m124 202 0 108 92-54-92-54Z" fill="#8FC5ED"/>
+  <path d="M287 116h99c78 0 119 42 119 111s-41 112-119 112h-49v63h-50V116Zm50 48v127h48c46 0 69-22 69-64s-23-63-69-63h-48Z" fill="#F1F6FC" fill-rule="evenodd"/>
+  <path d="M92 438h328" stroke="#8FC5ED" stroke-width="12" stroke-linecap="round"/>
 </svg>
