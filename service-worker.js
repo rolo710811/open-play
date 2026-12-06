@@ -1,7 +1,7 @@
-const CACHE_NAME = "open-play-shell-v65";
+const CACHE_NAME = "open-play-shell-v66";
 const APP_SHELL = [
  "./","./index.html","./soccer.html","./soccer-page.css","./soccer-language.js",
- "./sports-archive.html","./american-football.html","./college-football.html","./basketball.html","./college-basketball.html","./tennis.html","./formula-1.html","./ufc.html","./boxing.html","./baseball.html","./sports-pages.css","./sports-language.js",
+ "./sports-archive.html","./american-football.html","./college-football.html","./basketball.html","./college-basketball.html","./tennis.html","./formula-1.html","./ufc.html","./boxing.html","./baseball.html","./sports-pages.css","./sports-language.js","./sports-editorial.js",
  "./legal.html","./styles.css","./culture-experience.css","./open-play-blue-theme.css","./culture-experience.js","./app.js","./i18n.js","./discover.js","./international-culture.js","./design.js","./personaje-leo-matiz.html","./leo-matiz-language.js","./community.js","./lecturas.html","./lecturas.js","./editorial-content.js","./editorial.css","./manifest.json","./icons/open-play.svg","./images/rolando-camelo.jpg"
 ];
 self.addEventListener("install",event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_SHELL)).then(()=>self.skipWaiting()));});
