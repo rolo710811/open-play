@@ -1,0 +1,27 @@
+/* OPEN PLAY — accessible mobile navigation enhancement */
+(() => {
+ const headers=[...document.querySelectorAll("header.topbar,header.editorial-top")];
+ headers.forEach((header,index)=>{
+  const nav=header.querySelector(".main-nav");
+  if(!nav||header.querySelector(".mobile-nav-toggle"))return;
+  const brand=header.querySelector(".brand");
+  const button=document.createElement("button");
+  button.type="button";button.className="mobile-nav-toggle";
+  button.setAttribute("aria-controls",nav.id||("op-mobile-nav-"+index));
+  if(!nav.id)nav.id="op-mobile-nav-"+index;
+  button.setAttribute("aria-expanded","false");
+  button.innerHTML='<span class="menu-glyph" aria-hidden="true">☰</span><span>Menú</span>';
+  if(brand)brand.insertAdjacentElement("afterend",button);else header.insertBefore(button,nav);
+  const close=()=>{nav.classList.remove("is-mobile-open");button.setAttribute("aria-expanded","false");button.querySelector(".menu-glyph").textContent="☰";};
+  button.addEventListener("click",()=>{
+   const open=button.getAttribute("aria-expanded")!=="true";
+   nav.classList.toggle("is-mobile-open",open);button.setAttribute("aria-expanded",String(open));
+   button.querySelector(".menu-glyph").textContent=open?"×":"☰";
+   if(open)nav.querySelector("a,summary")?.focus();
+  });
+  nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{if(matchMedia("(max-width: 760px)").matches)close();}));
+  document.addEventListener("keydown",event=>{if(event.key==="Escape"&&button.getAttribute("aria-expanded")==="true"){close();button.focus();}});
+  document.addEventListener("click",event=>{if(!header.contains(event.target)&&button.getAttribute("aria-expanded")==="true")close();});
+  window.addEventListener("resize",()=>{if(!matchMedia("(max-width: 760px)").matches)close();},{passive:true});
+ });
+})();
