@@ -1192,7 +1192,7 @@ html[data-op-style] .history-intro-grid>a.history-theme:focus-visible p{color:#f
   .nav-group:hover>.nav-menu,.nav-group:focus-within>.nav-menu{
     display:grid!important;
     position:absolute!important;
-    top:100%!important;
+    top:calc(100% - 1px)!important;
     left:max(24px,calc((100vw - 1160px)/2))!important;
     width:min(1160px,calc(100vw - 48px))!important;
     max-height:min(72vh,680px)!important;
@@ -1389,4 +1389,13 @@ main > section:not(.hero):not(.quick-links):last-of-type {
     background:transparent!important;
     pointer-events:auto!important;
   }
+}
+
+
+/* Keep the header as the hover boundary; the mega panel is positioned from this header */
+@media (min-width:701px) and (hover:hover) and (pointer:fine) {
+  .topbar { overflow:visible!important; }
+  .main-nav { position:static!important; }
+  .main-nav .nav-group { position:static!important; }
+  .main-nav .nav-group > .nav-menu { z-index:10050!important; }
 }
