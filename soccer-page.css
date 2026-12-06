@@ -8,7 +8,7 @@
 .millonarios-stamp{min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px solid #7095b4;border-radius:50%;aspect-ratio:1;background:radial-gradient(circle,#244965,#102338 70%);box-shadow:0 0 55px #5086ad22;color:#b8d8ef;transform:rotate(5deg)}
 .millonarios-stamp span,.millonarios-stamp small{font:600 8px 'Space Grotesk';letter-spacing:.22em}
 .millonarios-stamp strong{font:700 30px/.9 'Space Grotesk';letter-spacing:-.06em;color:#f1f7fc;margin:12px 0}
-.millonarios-article{max-width:1080px;margin-left:auto}
+.millonarios-article{max-width:none;margin:0}
 .millonarios-lead{max-width:890px;padding:24px 0 25px;border-top:1px solid #55758e;border-bottom:1px solid #55758e}
 .millonarios-lead p{margin:0;color:#e1edf7;font:400 clamp(18px,2vw,23px)/1.75 Georgia,serif}
 .millonarios-columns{display:grid;grid-template-columns:1fr 1fr;gap:4vw;margin:34px 0}
