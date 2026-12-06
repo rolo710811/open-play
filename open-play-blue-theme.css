@@ -1245,3 +1245,33 @@ html[data-op-style] .history-intro-grid>a.history-theme:focus-visible p{color:#f
   .nav-menu a{min-height:44px!important;border-radius:6px!important}
 }
 @media(prefers-reduced-motion:reduce){.nav-menu,.nav-menu a{animation:none!important;transition:none!important}}
+
+
+/* Mega menu visual language — one refined icon for every cultural doorway */
+@media(min-width:701px){
+  .nav-menu a{justify-content:flex-start!important;gap:12px!important}
+  .nav-menu a:after{margin-left:auto!important;flex:0 0 auto!important}
+  .nav-menu a .mega-icon{
+    display:grid!important;place-items:center!important;flex:0 0 36px!important;
+    width:36px!important;height:36px!important;border-radius:9px!important;
+    border:1px solid rgba(143,197,237,.24)!important;
+    background:linear-gradient(145deg,rgba(143,197,237,.15),rgba(143,197,237,.035))!important;
+    color:var(--op-accent,#8fc5ed)!important;
+    font:500 20px/1 Georgia,serif!important;
+    transition:transform .2s ease,background .2s ease!important;
+  }
+  .nav-menu a .mega-label{display:block!important;min-width:0!important}
+  .nav-menu a:hover .mega-icon,.nav-menu a:focus-visible .mega-icon{
+    transform:scale(1.08) rotate(-4deg)!important;
+    background:rgba(143,197,237,.2)!important;
+  }
+}
+@media(max-width:700px){
+  .nav-menu a{display:flex!important;align-items:center!important;gap:10px!important}
+  .nav-menu a .mega-icon{
+    display:grid!important;place-items:center!important;flex:0 0 30px!important;
+    width:30px!important;height:30px!important;border-radius:7px!important;
+    background:rgba(143,197,237,.1)!important;color:var(--op-accent,#8fc5ed)!important;
+    font:500 17px/1 Georgia,serif!important;
+  }
+}
