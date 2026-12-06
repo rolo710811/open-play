@@ -558,3 +558,18 @@ footer a:not(.brand),.card-info a,.text-link,#fotografia a:not(.btn),
 .card-info a:hover,.photographer-link:hover{
   color:#b9dcf7!important;
 }
+
+
+/* Editorial photography — show the complete original frame without cropping */
+.editorial-hero-image{
+ width:100%!important;max-width:900px!important;margin:38px auto 42px!important;
+ overflow:visible!important;
+}
+.editorial-hero-image img{
+ display:block!important;width:100%!important;height:auto!important;
+ max-height:none!important;object-fit:contain!important;object-position:center!important;
+ border-radius:12px!important;
+}
+@media(max-width:700px){
+ .editorial-hero-image img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important}
+}
