@@ -1,5 +1,8 @@
 (() => {
   const dictionary = {
+    "Diseño e innovación": "Design & innovation",
+    "Diseño gráfico, interiores y arquitectura": "Graphic, interior & architectural design",
+    "Tecnología como arte": "Technology as art",
     "Explorar": "Explore",
     "Artes y medios": "Arts & media",
     "Historia e ideas": "History & ideas",
