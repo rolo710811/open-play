@@ -1470,3 +1470,30 @@ main > section .eyebrow.red{color:var(--section-accent,#8fc5ed)!important}
     font-size:9px!important;
   }
 }
+
+/* OPEN PLAY — Sports Atlas editorial identity */
+#deportes.sports-atlas{--section-accent:#78b9cf;background:linear-gradient(180deg,#101f31 0%,#0c1928 52%,#101d30 100%)!important;position:relative;isolation:isolate}
+#deportes.sports-atlas:before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(120,185,207,.6),transparent);pointer-events:none}
+#deportes.sports-atlas>.section-head h2{max-width:900px;letter-spacing:-.045em}
+.sports-intro{display:flex;align-items:center;gap:20px;max-width:980px;margin:34px 0 58px;padding:24px 28px;border:1px solid rgba(120,185,207,.24);border-left:3px solid #78b9cf;background:linear-gradient(110deg,rgba(120,185,207,.10),rgba(120,185,207,.025));border-radius:4px}
+.sports-intro p{margin:0;color:#cbd9e7;line-height:1.8;font-size:15px}.sports-intro strong{color:#f1f6fc}.sports-intro-mark{font:42px/1 Georgia,serif;color:#8bc9dc;flex:0 0 auto}
+.sports-category{margin:0 0 62px;padding-top:34px;border-top:1px solid rgba(120,185,207,.18)}
+.sports-category-heading{display:grid;grid-template-columns:58px minmax(0,1fr);gap:18px;align-items:start;margin:0 0 24px}
+.sports-category-heading>span{display:grid;place-items:center;width:48px;height:48px;border:1px solid rgba(120,185,207,.42);border-radius:50%;color:#91cddd;font:600 14px/1 'Space Grotesk',sans-serif;background:rgba(120,185,207,.07)}
+.sports-category-heading .eyebrow{margin:0 0 8px!important;color:#8fc5d5!important;font-size:10px!important;letter-spacing:.19em}
+.sports-category-heading h3{margin:0 0 8px;color:#edf5fb;font:600 clamp(23px,3vw,31px)/1.18 'Space Grotesk',sans-serif;letter-spacing:-.035em}
+.sports-category-heading p:not(.eyebrow){max-width:760px;margin:0;color:#aebfd0;font-size:14px;line-height:1.7}
+#deportes .service-grid{gap:14px}
+#deportes .service-card{background:linear-gradient(145deg,rgba(25,48,69,.92),rgba(15,31,47,.95))!important;border:1px solid rgba(120,185,207,.18)!important;border-radius:5px!important;min-height:126px;transition:transform .22s ease,border-color .22s ease,background .22s ease!important}
+#deportes .service-card:hover{transform:translateY(-3px);border-color:rgba(120,185,207,.58)!important;background:linear-gradient(145deg,rgba(31,62,83,.98),rgba(17,37,55,.98))!important}
+#deportes .service-mark{background:rgba(120,185,207,.11)!important;color:#9bd3df!important;border:1px solid rgba(120,185,207,.22);border-radius:4px!important;font-size:10px!important;letter-spacing:.04em}
+#deportes .service-card strong{color:#edf5fb!important}#deportes .service-card small{color:#b6c7d7!important;line-height:1.65}#deportes .service-card>i{color:#8bc9dc!important}
+.sports-trivia{margin-top:18px;padding:38px 28px 30px;background:linear-gradient(135deg,rgba(120,185,207,.09),rgba(25,45,65,.16));border:1px solid rgba(120,185,207,.27);border-radius:8px}
+.sports-trivia-feature{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:0 0 24px;padding:28px 32px;background:linear-gradient(105deg,#18344b,#13283e 70%,#1a3048);border:1px solid rgba(143,197,237,.23);border-radius:5px}
+.sports-trivia-kicker{color:#91cddd;font:600 10px/1.4 'Space Grotesk',sans-serif;letter-spacing:.2em}
+.sports-trivia-feature h4{margin:10px 0;color:#f2f7fc;font:600 clamp(24px,3vw,34px)/1.15 'Space Grotesk',sans-serif;letter-spacing:-.035em}
+.sports-trivia-feature p{max-width:670px;margin:0;color:#b9cbd9;line-height:1.7;font-size:14px}
+.sports-trivia-symbol{display:grid;place-items:center;flex:0 0 82px;width:82px;height:82px;border:1px solid rgba(143,197,237,.4);border-radius:50%;color:#9bd3df;font:italic 56px/1 Georgia,serif;background:rgba(143,197,237,.06)}
+.sports-disclaimer{margin-top:26px;padding-top:20px;border-top:1px solid rgba(120,185,207,.18);color:#9fb3c6!important}
+@media(max-width:700px){.sports-intro{margin:24px 0 40px;padding:18px;gap:13px}.sports-intro-mark{font-size:32px}.sports-category{margin-bottom:44px;padding-top:26px}.sports-category-heading{grid-template-columns:40px minmax(0,1fr);gap:12px}.sports-category-heading>span{width:38px;height:38px;font-size:12px}.sports-trivia{padding:24px 16px 18px}.sports-trivia-feature{padding:22px 18px}.sports-trivia-symbol{flex-basis:54px;width:54px;height:54px;font-size:38px}}
+@media(prefers-reduced-motion:reduce){#deportes .service-card{transition:none!important}#deportes .service-card:hover{transform:none}}
