@@ -36,3 +36,25 @@
 .millonarios-photo figcaption{padding:12px 16px;color:#aebfd0;font-size:10px;line-height:1.7}
 .millonarios-photo figcaption a{color:#a9d2eb;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:600px){.millonarios-tools{align-items:flex-start}.millonarios-photo img{max-height:330px}}
+
+/* FIFA World Cup editorial history */
+.world-cup-section{background:radial-gradient(ellipse at 90% 0%,#244a6a44,transparent 38%),linear-gradient(120deg,#0e2032,#132b40 62%,#0b1b2b)}
+.world-cup-section .millonarios-tools{margin-top:30px}
+.world-cup-intro{max-width:980px;margin:0 0 32px;padding:0 0 25px;border-bottom:1px solid #45647d}
+.world-cup-intro p{font:400 clamp(17px,1.8vw,21px)/1.85 Georgia,serif;color:#dce9f3;margin:0}
+.world-cup-timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.world-cup-timeline>div{position:relative;min-height:145px;padding:19px 20px 18px;border:1px solid #35536b;background:linear-gradient(145deg,#172f45,#102338)}
+.world-cup-timeline>div:before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:#8fc5ed}
+.world-cup-timeline span{display:block;color:#8fc5ed;font:600 9px 'Space Grotesk';letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.world-cup-timeline b{display:block;color:#f1f6fc;font:600 20px 'Space Grotesk';margin-bottom:8px}
+.world-cup-timeline p{margin:0;color:#b8cad9;font-size:11px;line-height:1.7}
+.world-cup-note{margin:22px 0 0;color:#8fa9bd;font-size:11px;line-height:1.8}
+.world-cup-video{margin-top:55px;padding-top:34px;border-top:1px solid #35536b}
+.world-cup-video h3{font:600 clamp(25px,3vw,34px) 'Space Grotesk';color:#eff6fc;margin:9px 0}
+.world-cup-video>p:not(.soccer-eyebrow){max-width:760px;color:#b9cad8;font-size:13px;line-height:1.8;margin-bottom:22px}
+.world-cup-sources{display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:26px;padding-top:20px;border-top:1px solid #35536b}
+.world-cup-sources span{width:100%;font:600 9px 'Space Grotesk';letter-spacing:.2em;color:#8fc5ed}
+.world-cup-sources a{color:#a9d2eb;text-decoration:none;font-size:10px}
+.world-cup-sources a:hover{color:white;text-decoration:underline}
+@media(max-width:900px){.world-cup-timeline{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.world-cup-timeline{grid-template-columns:1fr}.world-cup-timeline>div{min-height:0}.world-cup-section .millonarios-tools{align-items:flex-start}}
