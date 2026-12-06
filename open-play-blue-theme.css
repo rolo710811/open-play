@@ -1363,3 +1363,15 @@ main > section:not(.hero):not(.quick-links):last-of-type {
     padding-bottom: 62px !important;
   }
 }
+
+
+/* Desktop mega menus remain visible while the pointer moves from the label into the panel */
+@media (min-width:701px) and (hover:hover) and (pointer:fine) {
+  .main-nav .nav-group:hover > .nav-menu,
+  .main-nav .nav-group:focus-within > .nav-menu {
+    display:grid!important;
+    visibility:visible!important;
+    opacity:1!important;
+    pointer-events:auto!important;
+  }
+}
