@@ -2,7 +2,14 @@
 (() => {
   "use strict";
   const config = window.OPEN_PLAY_SUPABASE;
-  if (!config || !window.supabase || !window.supabase.createClient) return;
+  if (!config || !window.supabase || !window.supabase.createClient) {
+    const unavailable = (document.documentElement.lang || "en").toLowerCase().startsWith("es")
+      ? "Los comentarios no están disponibles en este momento. Puedes seguir explorando la página."
+      : "Comments are temporarily unavailable. You can continue exploring this page.";
+    document.querySelectorAll("[data-op-comments],#community-comments").forEach(node => { node.textContent = unavailable; });
+    document.querySelectorAll("[data-op-reviews]").forEach(node => { node.textContent = unavailable; });
+    return;
+  }
   const db = window.supabase.createClient(config.url, config.publishableKey);
   const lang = () => (document.documentElement.lang || "en").toLowerCase().startsWith("es") ? "es" : "en";
   const t = (es,en) => lang()==="es" ? es : en;
