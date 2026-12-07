@@ -54,7 +54,7 @@ Do not announce a full public launch until all mandatory rights, contact, privac
 - [x] GitHub Actions completed successfully for the latest main-branch commit: https://github.com/rolo710811/open-play/actions/runs/47729254239.
 
 ### Still required before a full public launch
-- [x] Documented the lead photographs on the ten sports-related pages (including the Millonarios story) with item-level source records and licence notes in `SPORTS-PHOTO-CREDITS-2026-12-06.md`.
+- [x] Documented the lead photographs on the nine sports-related pages (including the Millonarios story) with item-level source records and licence notes in `SPORTS-PHOTO-CREDITS-2026-12-06.md`.
 - [ ] Complete an item-by-item rights review of every image and media asset across the homepage, Art, Cinema, Literature, Discover and all editorial readings. The rights register and prior audit still contain conditional or unresolved entries; obtain written permission or replace any asset that is not cleared.
 - [x] Corrected the outdated AIGA Design Archives address to the current official archive domain after checking the replacement listing.
 - [x] Checked a sample of key institutional destinations: RIBA Collections, Louvre Collections, National Gallery, People’s Graphic Design Archive, National Film Board of Canada and BFI Player load their expected resource pages.
