@@ -1661,3 +1661,8 @@ footer a:not(.btn):hover{
 #arte-cultura .art-country-entry p:not(.eyebrow){max-width:760px;margin:0;color:#e0eaf3;font-size:14px;line-height:1.85}
 #arte-cultura .art-country-entry .btn{flex:0 0 auto;white-space:normal}
 @media(max-width:680px){#arte-cultura .art-country-entry{align-items:stretch;flex-direction:column;padding:22px 18px}#arte-cultura .art-country-entry .btn{width:100%;justify-content:center}}
+
+/* Consistent exploration buttons beneath feature sections */
+.section-explore-cta{display:flex;justify-content:center;align-items:center;margin:30px auto 12px;padding:0 18px;text-align:center}
+.section-explore-cta .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 24px;text-align:center;line-height:1.45;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+@media(max-width:600px){.section-explore-cta{margin:22px auto 8px}.section-explore-cta .btn{width:100%;max-width:420px;box-sizing:border-box}}
