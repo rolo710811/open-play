@@ -45,7 +45,7 @@
     if (path === "sports.html") {
       main.querySelectorAll(".sports-hub-grid .sports-hub-card,.sports-hub-featured a").forEach(card => {
         const title = clean(card.querySelector("h3")?.textContent || card.textContent);
-        if (title && card.getAttribute("href")) items.push({node: card, title, href: card.getAttribute("href")});
+        if (title && card.getAttribute("href")) { const heading = card.querySelector("h3"); items.push({node: card, title, href: card.getAttribute("href"), es: heading?.dataset.es || title, en: heading?.dataset.en || title}); }
       });
     } else {
       sections.forEach(section => {
@@ -79,7 +79,9 @@
         number.textContent = String(index + 1).padStart(2, "0");
         const label = document.createElement("span");
         label.className = "op-section-index-label";
-        label.textContent = item.title;
+        label.dataset.es = item.es || item.title;
+        label.dataset.en = item.en || item.title;
+        label.textContent = isEnglish() ? label.dataset.en : label.dataset.es;
         a.append(number, label);
         grid.append(a);
       } else grid.append(makeLink(item.node, item.title, index + 1, item.es, item.en));
