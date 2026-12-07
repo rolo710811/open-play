@@ -23,6 +23,7 @@
 @media(max-width:480px){.sports-hub-grid{grid-template-columns:1fr}.sports-hub-card{min-height:155px}}
 html.light-mode .sports-hub{background:#eef4f8;color:#172b3c}html.light-mode .sports-hub-header{background:#fff;border-color:#c5d5e0}html.light-mode .sports-hub-hero h1,html.light-mode .sports-hub-card h3,html.light-mode .sports-hub-featured h3{color:#172b3c}html.light-mode .sports-hub-hero p,html.light-mode .sports-hub-heading p,html.light-mode .sports-hub-card p,html.light-mode .sports-hub-featured p{color:#40596d}html.high-contrast .sports-hub{background:#000;color:#fff}
 </style>
+  <link rel="stylesheet" href="page-section-navigation.css?v=20261207-index1">
 </head>
 <body class="sports-hub">
 <header class="sports-hub-header"><a class="sports-hub-brand" href="index.html">OPEN <b>PLAY</b></a><nav class="sports-hub-nav" aria-label="Sports navigation"><a href="index.html" data-es="Inicio" data-en="Home">Inicio</a><a href="explorar.html" data-es="Explorar" data-en="Explore">Explorar</a><a href="sports-archive.html" data-es="Archivo histórico" data-en="History archive">Archivo histórico</a><a href="sports-challenge.html" data-es="Juegos" data-en="Games">Juegos</a></nav><div class="sports-hub-lang" role="group" aria-label="Language"><button type="button" class="active" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div></header>
@@ -45,4 +46,5 @@ html.light-mode .sports-hub{background:#eef4f8;color:#172b3c}html.light-mode .sp
 <script>
 (()=>{const buttons=[...document.querySelectorAll("[data-lang]")];const trans=[...document.querySelectorAll("[data-es][data-en]")];function setLang(lang){document.documentElement.lang=lang;trans.forEach(el=>{const value=el.dataset[lang];if(value!==undefined)el.innerHTML=value;});buttons.forEach(b=>{const active=b.dataset.lang===lang;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});}buttons.forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));setLang("es");})();
 </script>
-<script src="page-navigation-cards.js?v=20261207-force-refresh2" defer></script></body></html>
+<script src="page-navigation-cards.js?v=20261207-force-refresh2" defer></script>  <script src="page-section-navigation.js?v=20261207-index1"></script>
+</body></html>
