@@ -347,3 +347,18 @@ body.editorial-page,body:has(.article-page),body:has(.editorial-main),body:has(.
 .legal-switch button[aria-pressed=true],.language-option.is-active{
  background:#315f87!important;color:#fff!important;border-color:#527da4!important
 }
+
+/* Editorial note photography: fill the image box at full width without cropping or distortion */
+.editorial-hero-image,.creator-illustration{width:100%!important;max-width:1120px!important}
+.editorial-hero-image img,.creator-illustration img{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+@media(max-width:700px){
+  .editorial-hero-image img,.creator-illustration img{width:100%!important;max-height:none!important}
+}
