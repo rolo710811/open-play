@@ -31,13 +31,53 @@
     ["Fyodor Dostoevsky","1821–1881","Russia","Psychological fiction, crime, faith, freedom and moral responsibility","Crime and Punishment · The Brothers Karamazov","https://www.britannica.com/biography/Fyodor-Dostoyevsky"],
     ["Franz Kafka","1883–1924","Prague / Austro-Hungarian Empire","Modern alienation, bureaucracy, absurdity and existential anxiety","The Trial · The Metamorphosis · The Castle","https://www.britannica.com/biography/Franz-Kafka"]
   ];
+  const translations={
+    "A vast portrait of society, war, family and moral change in Napoleonic Europe.":"Un retrato vasto de la sociedad, la guerra, la familia y el cambio moral en la Europa napoleónica.",
+    "Revolution, sacrifice and social inequality in London and Paris.":"Revolución, sacrificio y desigualdad social en Londres y París.",
+    "A murder mystery and intellectual labyrinth set in a medieval abbey.":"Un misterio de asesinato y laberinto intelectual en una abadía medieval.",
+    "A sharp comedy of manners about love, class, judgement and independence.":"Una aguda comedia de costumbres sobre el amor, la clase social, el juicio y la independencia.",
+    "A woman's search for autonomy, dignity and emotional truth.":"La búsqueda de autonomía, dignidad y verdad emocional de una mujer.",
+    "A dark, unsettling exploration of passion, memory and obsession.":"Una exploración oscura e inquietante de la pasión, la memoria y la obsesión.",
+    "A historically influential, controversial novel for the study of erotic writing and censorship.":"Una novela influyente y polémica para estudiar la escritura erótica y la censura.",
+    "A disturbing literary study of desire, power and consent in a nineteenth-century context.":"Un inquietante estudio literario del deseo, el poder y el consentimiento en el contexto del siglo XIX.",
+    "The detective story as observation, deduction and narrative puzzle.":"El relato detectivesco como observación, deducción y rompecabezas narrativo.",
+    "A psychological investigation of guilt, poverty, justice and responsibility.":"Una investigación psicológica sobre la culpa, la pobreza, la justicia y la responsabilidad.",
+    "A foundational detective novel told through conflicting witnesses.":"Una novela fundacional del género policial narrada mediante testimonios contradictorios.",
+    "Creation, responsibility and the ethics of scientific ambition.":"Creación, responsabilidad y ética de la ambición científica.",
+    "An epistolary novel about contagion, modernity, sexuality and fear.":"Una novela epistolar sobre contagio, modernidad, sexualidad y miedo.",
+    "An ambiguous ghost story about perception, repression and uncertainty.":"Una historia de fantasmas ambigua sobre percepción, represión e incertidumbre.",
+    "A tragedy of thought, power, grief and the difficulty of action.":"Una tragedia sobre el pensamiento, el poder, el duelo y la dificultad de actuar.",
+    "A landmark modern drama about marriage, freedom and social expectations.":"Una obra fundamental del drama moderno sobre matrimonio, libertad y expectativas sociales.",
+    "A comedy that exposes class performance and Victorian respectability.":"Una comedia que revela las actuaciones de clase y la respetabilidad victoriana.",
+    "A journey through time that questions class and human evolution.":"Un viaje en el tiempo que cuestiona la clase social y la evolución humana.",
+    "Invasion fiction that reflects imperial anxiety and technological vulnerability.":"Una ficción de invasión que refleja la ansiedad imperial y la vulnerabilidad tecnológica.",
+    "Scientific imagination, exploration and the limits of progress.":"Imaginación científica, exploración y límites del progreso.",
+    "A playful philosophical journey through language, logic and identity.":"Un viaje filosófico y lúdico por el lenguaje, la lógica y la identidad.",
+    "A modern fairy tale about courage, friendship and belonging.":"Un cuento moderno sobre el valor, la amistad y el sentido de pertenencia.",
+    "An epic of homecoming, memory, hospitality and human endurance.":"Una epopeya sobre el regreso al hogar, la memoria, la hospitalidad y la resistencia humana.",
+    "A radically expansive voice on democracy, body, nature and the self.":"Una voz expansiva y radical sobre democracia, cuerpo, naturaleza y el yo.",
+    "A sequence that transforms love, time, beauty and mortality into form.":"Una secuencia que transforma el amor, el tiempo, la belleza y la mortalidad en forma.",
+    "A personal form of thinking that helped invent the modern essay.":"Una forma personal de pensamiento que contribuyó a inventar el ensayo moderno.",
+    "A foundational work of cultural criticism, history and political thought.":"Una obra fundamental de crítica cultural, historia y pensamiento político.",
+    "England":"Inglaterra",
+    "Chile":"Chile",
+    "Brazil / Ukraine":"Brasil / Ucrania",
+    "United States":"Estados Unidos",
+    "New Spain / Mexico":"Nueva España / México",
+    "Nigeria":"Nigeria",
+    "Egypt":"Egipto",
+    "Russia":"Rusia",
+    "Argentina":"Argentina",
+    "Prague / Austro-Hungarian Empire":"Praga / Imperio austrohúngaro"
+  };
+  const local=s=>lang==="es"?(translations[s]||s):s;
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   let lang="en",activeGenre="all";
   try{lang=localStorage.getItem("openPlayLanguage")==="es"?"es":"en"}catch{}
   const t=(en,es)=>lang==="es"?es:en;
   const render=()=>{
-    const genresHtml=genres.map((g,i)=>'<article class="lit-genre" data-genre-card="'+g.id+'" data-search="'+esc([g.en,g.es,g.descEn,g.descEs].join(" "))+'"><span class="lit-index">0'+(i+1)+' / GENRE</span><h3>'+t(g.en,g.es)+'</h3><p>'+t(g.descEn,g.descEs)+'</p><div class="lit-book-list">'+g.books.map(b=>'<div class="lit-book"><strong>'+esc(b[0])+'</strong><small>'+esc(b[1])+' · '+esc(b[2])+'</small><p>'+t(b[3],b[3])+'</p><a href="'+esc(b[4])+'" target="_blank" rel="noopener noreferrer">'+t("Explore book / edition","Consultar libro / edición")+' ↗</a></div>').join("")+'</div></article>').join("");
-    const authorsHtml=authors.map((a,i)=>'<article class="lit-author" data-search="'+esc(a.join(" "))+'"><span class="lit-author-no">'+String(i+1).padStart(2,"0")+'</span><div><h3>'+esc(a[0])+'</h3><p class="lit-author-meta">'+esc(a[1])+' · '+esc(a[2])+'</p><p>'+esc(a[3])+'</p><small>'+esc(a[4])+'</small><a href="'+esc(a[5])+'" target="_blank" rel="noopener noreferrer">'+t("Biography & research","Biografía e investigación")+' ↗</a></div></article>').join("");
+    const genresHtml=genres.map((g,i)=>'<article class="lit-genre" data-genre-card="'+g.id+'" data-search="'+esc([g.en,g.es,g.descEn,g.descEs].join(" "))+'"><span class="lit-index">0'+(i+1)+' / GENRE</span><h3>'+t(g.en,g.es)+'</h3><p>'+t(g.descEn,g.descEs)+'</p><div class="lit-book-list">'+g.books.map(b=>'<div class="lit-book"><strong>'+esc(b[0])+'</strong><small>'+esc(b[1])+' · '+esc(b[2])+'</small><p>'+local(b[3])+'</p><a href="'+esc(b[4])+'" target="_blank" rel="noopener noreferrer">'+t("Explore book / edition","Consultar libro / edición")+' ↗</a></div>').join("")+'</div></article>').join("");
+    const authorsHtml=authors.map((a,i)=>'<article class="lit-author" data-search="'+esc(a.join(" "))+'"><span class="lit-author-no">'+String(i+1).padStart(2,"0")+'</span><div><h3>'+esc(a[0])+'</h3><p class="lit-author-meta">'+esc(a[1])+' · '+esc(a[2])+'</p><p>'+esc(local(a[3]))+'</p><small>'+esc(a[4])+'</small><a href="'+esc(a[5])+'" target="_blank" rel="noopener noreferrer">'+t("Biography & research","Biografía e investigación")+' ↗</a></div></article>').join("");
     root.innerHTML='<section class="lit-intro" id="lit-intro"><p class="lit-eyebrow">'+t("A WORLD OF BOOKS · VOICES · IDEAS","UN MUNDO DE LIBROS · VOCES · IDEAS")+'</p><h2>'+t("Reading is a way of travelling through other minds.","Leer es viajar por otras formas de pensar.")+'</h2><p>'+t("Literature preserves memory, invents worlds and questions the present. Explore it through genres, authors, historical periods and works that continue to shape our imagination.","La literatura conserva la memoria, inventa mundos y cuestiona el presente. Explórala a través de géneros, autores, épocas y obras que siguen transformando nuestra imaginación.")+'</p></section>'+
     '<section class="lit-tools"><label for="lit-search">'+t("Search the literary guide","Buscar en la guía literaria")+'</label><input id="lit-search" type="search" placeholder="'+t("Search authors, books, genres, themes…","Buscar autores, libros, géneros, temas…")+'"><span id="lit-count" aria-live="polite"></span></section>'+
     '<section class="lit-section" id="genres"><div class="lit-section-head"><div><p class="lit-eyebrow">01 · '+t("READ BY GENRE","LEER POR GÉNERO")+'</p><h2>'+t("Find your way into literature","Encuentra tu puerta de entrada a la literatura")+'</h2><p>'+t("A genre is not a closed box: many works cross boundaries. Use these paths as invitations to read, compare and discover.","Un género no es una caja cerrada: muchas obras cruzan fronteras. Estas rutas son invitaciones a leer, comparar y descubrir.")+'</p></div></div><div class="lit-filters" role="group" aria-label="'+t("Filter by genre","Filtrar por género")+'"><button class="is-active" data-filter="all">'+t("All genres","Todos")+'</button>'+genres.map(g=>'<button data-filter="'+g.id+'">'+t(g.en,g.es)+'</button>').join("")+'</div><div class="lit-genre-grid">'+genresHtml+'</div></section>'+
@@ -83,7 +123,7 @@
     filters.forEach(btn=>btn.addEventListener("click",()=>{activeGenre=btn.dataset.filter;filters.forEach(b=>b.classList.toggle("is-active",b===btn));apply()}));
     apply();
   };
-  const switchLanguage=next=>{lang=next==="es"?"es":"en";document.documentElement.lang=lang;document.querySelectorAll("[data-literature-lang]").forEach(b=>{const active=b.dataset.literatureLang===lang;b.classList.toggle("is-active",active);b.setAttribute("aria-pressed",String(active))});render()};
+  const switchLanguage=next=>{lang=next==="es"?"es":"en";document.documentElement.lang=lang;document.querySelectorAll("[data-lit-en][data-lit-es]").forEach(el=>{el.textContent=lang==="es"?el.dataset.litEs:el.dataset.litEn});document.querySelectorAll("[data-literature-lang]").forEach(b=>{const active=b.dataset.literatureLang===lang;b.classList.toggle("is-active",active);b.setAttribute("aria-pressed",String(active))});render()};
   document.querySelectorAll("[data-literature-lang]").forEach(b=>b.addEventListener("click",()=>switchLanguage(b.dataset.literatureLang)));
   render();
 })();
