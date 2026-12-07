@@ -56,6 +56,12 @@
     else document.body.appendChild(root);
   }
 
+  if(existingForm && !root.querySelector("[data-op-like]")){
+    const actions=document.createElement("div");actions.className="op-community-actions";actions.innerHTML='<button type="button" data-op-like>♡ '+t("Me gusta","Like")+'</button><button type="button" data-op-share>↗ '+t("Compartir","Share")+'</button><span class="op-community-status" data-op-event-status role="status" aria-live="polite"></span>';
+    const intro=root.querySelector(".community-intro");if(intro)root.insertBefore(actions,intro);
+    const review=document.createElement("div");review.className="op-community-panel";review.style.marginTop="22px";review.innerHTML='<h3>'+t("Valora OPEN PLAY","Review OPEN PLAY")+'</h3><form data-op-review><label>'+t("Nombre o seudónimo","Name or nickname")+'<input name="display_name" maxlength="80" required autocomplete="nickname"></label><label>'+t("Valoración","Rating")+'<select name="rating" required><option value="">—</option><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option><option value="2">★★</option><option value="1">★</option></select></label><label>'+t("Reseña (opcional)","Review (optional)")+'<textarea name="review_text" maxlength="2000"></textarea></label><label class="op-community-consent"><input type="checkbox" required><span>'+t("Acepto que la reseña se publique solo después de ser aprobada.","I agree that the review may be published only after approval.")+'</span></label><button type="submit">'+t("Enviar valoración","Submit review")+'</button><p class="op-community-status" data-op-review-status role="status" aria-live="polite"></p></form><div data-op-reviews class="op-community-review-list"></div>';
+    root.appendChild(review);
+  }
   const commentList = root.querySelector("[data-op-comments]") || document.getElementById("community-comments");
   const statusBox = root.querySelector("[data-op-event-status]");
   const escapeText = value => String(value ?? "");
