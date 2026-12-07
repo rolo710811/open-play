@@ -115,7 +115,8 @@ iframe{display:block}
 
 /* Home: keep the navigation bar visually connected to the hero banner */
 @media(min-width:761px){
-  .topbar:has(+ main#inicio > .hero){height:68px!important;min-height:68px!important;padding-top:0!important;padding-bottom:0!important;margin-bottom:0!important}
+  /* Keep the desktop navigation at its original height; only remove the gap below it. */
+  .topbar:has(+ main#inicio > .hero){height:76px!important;min-height:76px!important;padding-top:0!important;padding-bottom:0!important;margin-bottom:0!important}
   .topbar:has(+ main#inicio > .hero)+main#inicio{margin-top:0!important;padding-top:0!important}
   .topbar:has(+ main#inicio > .hero)+main#inicio>.hero{margin-top:0!important}
 }
