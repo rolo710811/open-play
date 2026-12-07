@@ -34,3 +34,44 @@
   .op-community-grid{gap:10px!important}
   .op-community-panel{padding:12px!important}
 }
+
+
+/* Compact editorial community strip — consistent across every note and internal page */
+.op-community{
+  width:calc(100% - 32px)!important;
+  max-width:1120px!important;
+  margin:22px auto 20px!important;
+  padding:15px 18px!important;
+  border-radius:12px!important;
+  background:linear-gradient(110deg,#13263a,#102236)!important;
+}
+.op-community-head{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:18px!important;
+  padding:0 0 12px!important;
+  border-bottom:1px solid #355675!important;
+}
+.op-community-heading-copy{min-width:0}
+.op-community .op-community-kicker{margin:0 0 3px!important;font-size:9px!important;letter-spacing:.16em!important}
+.op-community .op-community-head h2{margin:0!important;font-size:clamp(18px,2vw,23px)!important;line-height:1.15!important;letter-spacing:-.025em!important}
+.op-community .op-community-head p:not(.op-community-kicker){margin:4px 0 0!important;font-size:12px!important;line-height:1.4!important;color:#b9cbdc!important}
+.op-community-head .op-community-actions{flex:0 0 auto;align-items:center;margin:0!important;gap:6px!important}
+.op-community-head .op-community-actions button{padding:7px 10px!important;font-size:11px!important;white-space:nowrap}
+.op-community-head .op-community-status{font-size:10px!important;min-height:0!important}
+.op-community-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:12px!important;margin-top:12px!important}
+.op-community .op-community-panel{padding:12px!important;border-radius:9px!important}
+.op-community .op-community-panel h3{font-size:15px!important;margin:0 0 6px!important}
+.op-community .op-community-item{padding:7px 0!important}
+.op-community .op-community-item p{font-size:12px!important;line-height:1.4!important}
+.op-community .op-community form label{margin:5px 0 3px!important;font-size:11px!important}
+.op-community .op-community form input:not([type="checkbox"]),.op-community form select,.op-community form textarea{padding:6px 8px!important;font-size:12px!important}
+.op-community .op-community form textarea{min-height:52px!important}
+.op-community .op-community form button{padding:6px 9px!important;font-size:11px!important}
+@media(max-width:760px){
+  .op-community{width:calc(100% - 20px)!important;margin:18px auto 16px!important;padding:12px!important}
+  .op-community-head{align-items:flex-start!important;flex-direction:column!important;gap:8px!important}
+  .op-community-head .op-community-actions{flex-wrap:wrap}
+  .op-community-grid{grid-template-columns:1fr!important;gap:9px!important;margin-top:9px!important}
+}
