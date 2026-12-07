@@ -4,7 +4,7 @@
   const esc = value => String(value).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const groups = [
     {heading:"DISEÑO GRÁFICO Y COMUNICACIÓN VISUAL",items:[
-      ["AIGA Design Archives","Archivo de proyectos de diseño, identidad, tipografía, editorial, ilustración y comunicación visual.","https://designarchives.aiga.org/"],
+      ["AIGA Design Archives","Archivo de proyectos de diseño, identidad, tipografía, editorial, ilustración y comunicación visual.","https://designarchives.org/"],
       ["The People’s Graphic Design Archive","Archivo colaborativo que conserva historias, piezas y procesos del diseño gráfico desde perspectivas diversas.","https://peoplesgdarchive.org/"],
       ["Letterform Archive","Colecciones de tipografía, lettering, libros y cultura visual para estudiar la historia de las formas gráficas.","https://letterformarchive.org/"],
       ["Victoria and Albert Museum","Colecciones de diseño gráfico, carteles, objetos y cultura visual del museo.","https://www.vam.ac.uk/collections"]
