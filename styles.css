@@ -1093,3 +1093,16 @@ body.home-page .quick-links a:focus-visible,
     padding:9px 10px!important;
   }
 }
+
+
+/* OPEN PLAY: acercar la navegación rápida al banner principal */
+body.home-page .quick-links,
+.quick-links[aria-label="Categorías"]{
+  transform:translateY(-48px)!important;
+}
+@media(max-width:760px){
+  body.home-page .quick-links,
+  .quick-links[aria-label="Categorías"]{
+    transform:translateY(-30px)!important;
+  }
+}
