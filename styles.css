@@ -1015,3 +1015,81 @@ main>.section{width:100%;max-width:none;margin-inline:auto;padding:clamp(54px,6v
 .quick-links a.quick-link-challenge b{color:#f3f8fc}
 .quick-links a.quick-link-challenge small{color:#c8dcec}
 @media(max-width:760px){.hero-quote{margin-top:15px}.challenge-hub{margin:18px 4% 36px;padding:21px}.challenge-hub-grid{grid-template-columns:1fr}.challenge-hub-card{min-height:190px;padding:20px}.challenge-hub:before{right:-25px;top:-45px;font-size:210px}}
+
+/* Homepage quick links: compact single-row navigation */
+body.home-page .quick-links,
+.quick-links[aria-label="Categorías"]{
+  display:grid!important;
+  grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  align-items:stretch;
+  gap:0!important;
+  padding:0!important;
+  overflow-x:auto;
+  overflow-y:hidden;
+  scrollbar-width:thin;
+  scrollbar-color:#8fc5ed #13263a;
+}
+body.home-page .quick-links a,
+.quick-links[aria-label="Categorías"] a{
+  display:grid!important;
+  grid-template-columns:20px minmax(0,1fr)!important;
+  grid-template-rows:auto auto;
+  align-content:center;
+  column-gap:8px;
+  row-gap:2px;
+  min-width:0;
+  min-height:66px!important;
+  padding:10px 12px!important;
+  border-right:1px solid #355675!important;
+  border-bottom:0!important;
+  background:transparent;
+}
+body.home-page .quick-links a:last-child,
+.quick-links[aria-label="Categorías"] a:last-child{border-right:0!important}
+body.home-page .quick-links a>span,
+.quick-links[aria-label="Categorías"] a>span{
+  grid-column:1;
+  grid-row:1 / span 2;
+  align-self:center;
+  font-size:17px!important;
+  line-height:1;
+  color:#8fc5ed!important;
+}
+body.home-page .quick-links a b,
+.quick-links[aria-label="Categorías"] a b{
+  grid-column:2;
+  font-size:11px!important;
+  line-height:1.2;
+  white-space:nowrap;
+  color:#f1f6fc!important;
+}
+body.home-page .quick-links a small,
+.quick-links[aria-label="Categorías"] a small{
+  grid-column:2;
+  font-size:9px!important;
+  line-height:1.25!important;
+  white-space:normal;
+  color:#c8d7e5!important;
+  margin-top:1px!important;
+}
+body.home-page .quick-links a:hover,
+body.home-page .quick-links a:focus-visible,
+.quick-links[aria-label="Categorías"] a:hover,
+.quick-links[aria-label="Categorías"] a:focus-visible{
+  background:#1b3851!important;
+  outline:2px solid #8fc5ed;
+  outline-offset:-2px;
+}
+@media(max-width:760px){
+  body.home-page .quick-links,
+  .quick-links[aria-label="Categorías"]{
+    grid-template-columns:repeat(5,minmax(148px,1fr))!important;
+    margin-left:16px!important;
+    margin-right:16px!important;
+  }
+  body.home-page .quick-links a,
+  .quick-links[aria-label="Categorías"] a{
+    min-height:62px!important;
+    padding:9px 10px!important;
+  }
+}
