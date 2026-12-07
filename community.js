@@ -38,7 +38,7 @@
       form.reset();status.textContent=msg("Tu comentario fue recibido y está pendiente de revisión. Gracias por participar.","Your comment was received and is awaiting review. Thank you for taking part.");
     }catch(error){
       const reason=error&&typeof error.message==="string"?error.message:"";
-      status.textContent=reason?msg("FormSubmit informa: "+reason,"FormSubmit reports: "+reason):msg("No se pudo conectar con FormSubmit. Comprueba tu conexión e inténtalo de nuevo.","Could not connect to FormSubmit. Check your connection and try again.");
+      status.textContent=reason?msg("Web3Forms informa: "+reason,"Web3Forms reports: "+reason):msg("No se pudo conectar con Web3Forms. Comprueba tu conexión e inténtalo de nuevo.","Could not connect to Web3Forms. Check your connection and try again.");
     }
     finally{submit.disabled=false;}
   });
