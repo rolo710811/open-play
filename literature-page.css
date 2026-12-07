@@ -24,3 +24,41 @@
 .literature-page .lit-genre:before{background:#a8d2f2}
 .literature-page .lit-book-list,.literature-page .lit-book,.literature-page .lit-author,.literature-page .lit-author-subhead{border-color:#496b85}
 @media(max-width:600px){.literature-page .lit-genre>p,.literature-page .lit-book p,.literature-page .lit-author p,.literature-page .lit-author small,.literature-page .lit-period p,.literature-page .lit-resource small{font-size:13px}.literature-page .lit-book a,.literature-page .lit-author a,.literature-page .lit-period a{width:100%;box-sizing:border-box;justify-content:center;margin:6px 0}}
+
+
+/* Literature navigation — centered section menu and unmistakable bilingual control */
+.literature-page .lit-subnav{
+ display:flex!important;justify-content:center!important;align-items:center!important;
+ width:100%!important;gap:clamp(4px,1.3vw,18px)!important;
+ padding:0 clamp(12px,3vw,32px)!important;text-align:center!important;
+}
+.literature-page .lit-subnav a{
+ flex:0 1 auto!important;display:inline-flex!important;align-items:center!important;
+ justify-content:center!important;text-align:center!important;
+ padding:18px clamp(10px,1.7vw,23px)!important;
+ white-space:normal!important;line-height:1.45!important;
+}
+.literature-language-bar{
+ display:flex!important;justify-content:center!important;align-items:center!important;
+ gap:15px!important;flex-wrap:wrap!important;padding:18px 20px!important;
+ background:#102337!important;border-bottom:1px solid #355675!important;
+}
+.literature-language-bar>span{color:#dceaf5!important;font:800 11px 'Space Grotesk',sans-serif!important;letter-spacing:.16em!important}
+.literature-language-switch{display:inline-flex!important;align-items:center!important;gap:5px!important;padding:4px!important;border:1px solid #6287a4!important;border-radius:6px!important;background:#0b1928!important}
+.literature-language-switch button{
+ appearance:none!important;min-height:42px!important;min-width:104px!important;
+ padding:10px 17px!important;border:1px solid transparent!important;border-radius:4px!important;
+ background:transparent!important;color:#e3edf6!important;
+ font:800 13px Manrope,sans-serif!important;cursor:pointer!important;
+}
+.literature-language-switch button.is-active{background:#35688f!important;border-color:#9ac9e8!important;color:#fff!important}
+.literature-language-switch button:hover,.literature-language-switch button:focus-visible{background:#294f6d!important;color:#fff!important;border-color:#b9dcf7!important}
+.literature-language-bar>small{color:#c2d4e2!important;font-size:11px!important}
+@media(max-width:700px){
+ .literature-page .lit-subnav{gap:0!important;padding:5px 8px!important}
+ .literature-page .lit-subnav a{flex:1 1 42%!important;min-height:46px!important;padding:10px 8px!important;font-size:10px!important}
+ .literature-language-bar{gap:9px!important;padding:14px 12px!important}
+ .literature-language-bar>span{flex-basis:100%;text-align:center}
+ .literature-language-switch button{min-width:112px!important;min-height:44px!important}
+ .literature-language-bar>small{flex-basis:100%;text-align:center}
+}
