@@ -9,7 +9,7 @@
   const slug = value => clean(value).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "section";
   const isEnglish = () => (document.documentElement.lang || "es").toLowerCase().startsWith("en");
   const headingFor = section => section.querySelector(":scope > .section-head h2, :scope > .sports-hub-heading h2, :scope > h2, :scope > h3, h2, h3");
-  const excluded = section => section.matches(".op-section-index,.op-community,.community-section,.page-discovery-cards,[data-nav-ignore]") || /(^|\s)(hero|footer|community)(\s|$)/i.test(section.className || "");
+  const excluded = section => section.matches(".op-section-index,.op-community,.community-section,.page-discovery-cards,[data-nav-ignore]") || /(hero|footer|community)/i.test(section.className || "");
   const ensureId = (node, title) => {
     if (node.id) return node.id;
     const base = slug(title);
