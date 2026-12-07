@@ -975,3 +975,14 @@ main>.section{width:100%;max-width:none;margin-inline:auto;padding:clamp(54px,6v
 .op-community form textarea{min-height:64px!important}
 .op-community form button{padding:7px 11px!important;font-size:12px!important}
 .op-community .op-community-consent{font-size:11px!important;line-height:1.4!important}
+
+/* OPEN PLAY · Music discovery atlas */
+.music-band{background:linear-gradient(125deg,#101e2d,#142c40)!important;border-top:1px solid #34536d;border-bottom:1px solid #34536d}
+.music-band>div:first-child p:not(.eyebrow){color:#d2e1ed;max-width:600px;line-height:1.8}
+.music-links{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px!important}
+.music-links a{display:flex;flex-direction:column;gap:7px;min-height:82px;padding:16px!important;background:#1a344b!important;border:1px solid #456783!important;border-radius:6px;color:#f3f8fc!important;transition:.2s}
+.music-links a:hover{background:#254b68!important;border-color:#9bc9e9!important;transform:translateY(-2px)}
+.music-links a b{font:700 12px 'Space Grotesk';letter-spacing:.07em;color:#c4e3fa}
+.music-links a span{font-size:11px;line-height:1.55;color:#e1ebf3}
+@media(max-width:760px){.music-links{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:480px){.music-links{grid-template-columns:1fr!important}.music-links a{min-height:0}}
