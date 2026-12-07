@@ -1,7 +1,10 @@
 (() => {
   const normalize = value => (value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const search = document.getElementById("search");
-  if (search) search.addEventListener("input", () => {
+  const mainContent = document.querySelector("main");
+  const isHomePage = !!document.querySelector(".home-areas");
+  const applySearch = () => {
+    if (!search) return;
     const q = normalize(search.value.trim());
     document.querySelectorAll("[data-search], .catalog-item").forEach(card => {
       const text = normalize((card.dataset.search || "") + " " + (card.innerText || ""));
@@ -12,8 +15,23 @@
       section.hidden = q.length > 0 && (items.length ? items.every(item => item.hidden) : !normalize(section.innerText || "").includes(q));
     });
     document.querySelectorAll(".quick-links > a").forEach(link => link.hidden = q.length > 0 && !normalize(link.innerText).includes(q));
-  });
-
+  };
+  if (search) {
+    search.addEventListener("input", applySearch);
+    search.addEventListener("keydown", event => {
+      if (event.key === "Enter" && isHomePage && search.value.trim()) {
+        location.href = "explorar.html?search=" + encodeURIComponent(search.value.trim());
+      }
+    });
+    const initialQuery = new URLSearchParams(location.search).get("search");
+    if (initialQuery) {
+      search.value = initialQuery;
+      applySearch();
+    }
+    if (mainContent && "MutationObserver" in window) {
+      new MutationObserver(applySearch).observe(mainContent, { childList: true, subtree: true });
+    }
+  }
 
 
   // Menú principal: solo un grupo abierto; cerrar al elegir, tocar fuera o pulsar Escape.
