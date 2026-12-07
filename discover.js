@@ -15,9 +15,14 @@
   const load = async () => {
     const main=document.querySelector("main");
     if(!main || document.getElementById("descubrir")) return;
-    const response=await fetch("content.json");
-    if(!response.ok) throw new Error("No se pudo cargar el catálogo");
-    const data=await response.json();
+    const controller=new AbortController();
+    const fetchTimeout=setTimeout(()=>controller.abort(),10000);
+    let data;
+    try {
+      const response=await fetch("content.json",{signal:controller.signal});
+      if(!response.ok) throw new Error("No se pudo cargar el catálogo");
+      data=await response.json();
+    } finally { clearTimeout(fetchTimeout); }
     const section=make("section","section dark-section discover-section");
     section.id="descubrir";
     section.setAttribute("aria-labelledby","discover-title");
@@ -115,5 +120,13 @@
     const nav=document.querySelector(".main-nav");
     if(nav&&!nav.querySelector('a[href="#descubrir"]')){const a=document.createElement("a");a.href="#descubrir";a.textContent="Descubre por temas";nav.append(a);}
   };
-  load().catch(error=>console.error("OPEN PLAY:",error));
+  load().catch(error=>{
+    console.error("OPEN PLAY:",error);
+    const main=document.querySelector("main");
+    if(!main || document.getElementById("discover-load-status")) return;
+    const notice=document.createElement("p");
+    notice.id="discover-load-status"; notice.className="discover-status"; notice.setAttribute("role","status");
+    notice.textContent=(document.documentElement.lang||"es").toLowerCase().startsWith("en") ? "The topic catalogue could not be loaded right now. The rest of OPEN PLAY remains available; please try again shortly." : "El catálogo por temas no pudo cargarse en este momento. El resto de OPEN PLAY sigue disponible; inténtalo de nuevo en unos minutos.";
+    main.append(notice);
+  });
 })();

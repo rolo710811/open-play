@@ -2,7 +2,14 @@
 (() => {
   "use strict";
   const config = window.OPEN_PLAY_SUPABASE;
-  if (!config || !window.supabase || !window.supabase.createClient) return;
+  if (!config || !window.supabase || !window.supabase.createClient) {
+    const unavailable = (document.documentElement.lang || "en").toLowerCase().startsWith("es")
+      ? "Los comentarios no están disponibles en este momento. Puedes seguir explorando la página."
+      : "Comments are temporarily unavailable. You can continue exploring this page.";
+    document.querySelectorAll("[data-op-comments],#community-comments").forEach(node => { node.textContent = unavailable; });
+    document.querySelectorAll("[data-op-reviews]").forEach(node => { node.textContent = unavailable; });
+    return;
+  }
   const db = window.supabase.createClient(config.url, config.publishableKey);
   const lang = () => (document.documentElement.lang || "en").toLowerCase().startsWith("es") ? "es" : "en";
   const t = (es,en) => lang()==="es" ? es : en;
@@ -69,20 +76,43 @@
   const commentList = root.querySelector("[data-op-comments]") || document.getElementById("community-comments");
   const statusBox = root.querySelector("[data-op-event-status]");
   const escapeText = value => String(value ?? "");
+  const queryWithTimeout = async query => {
+    let timer;
+    try {
+      const timeout = new Promise((_, reject) => { timer = setTimeout(() => reject(new Error("request-timeout")), 9000); });
+      return await Promise.race([query, timeout]);
+    } finally { clearTimeout(timer); }
+  };
   async function loadPublic(){
     if (commentList) {
       commentList.replaceChildren();
-      const {data,error} = await db.from("community_comments").select("display_name,comment_text,created_at").eq("page_path",pagePath).eq("status","approved").order("created_at",{ascending:false}).limit(30);
-      if(error){commentList.textContent=t("No se pudieron cargar los comentarios.","Comments could not be loaded.");}
-      else if(!data.length){commentList.textContent=t("Todavía no hay comentarios aprobados en esta página.","There are no approved comments on this page yet.");}
-      else data.forEach(item=>{const article=document.createElement("article");article.className="op-community-item";const name=document.createElement("strong");name.textContent=escapeText(item.display_name);const time=document.createElement("time");time.dateTime=item.created_at;time.textContent=new Date(item.created_at).toLocaleDateString(lang()==="es"?"es-CA":"en-CA");const body=document.createElement("p");body.textContent=escapeText(item.comment_text);article.append(name,time,body);commentList.appendChild(article);});
+      try {
+        const {data,error} = await queryWithTimeout(db.from("community_comments").select("display_name,comment_text,created_at").eq("page_path",pagePath).eq("status","approved").order("created_at",{ascending:false}).limit(30));
+        if(error) throw error;
+        if(!data.length){commentList.textContent=t("Todavía no hay comentarios aprobados en esta página.","There are no approved comments on this page yet.");}
+        else data.forEach(item=>{const article=document.createElement("article");article.className="op-community-item";const name=document.createElement("strong");name.textContent=escapeText(item.display_name);const time=document.createElement("time");time.dateTime=item.created_at;time.textContent=new Date(item.created_at).toLocaleDateString(lang()==="es"?"es-CA":"en-CA");const body=document.createElement("p");body.textContent=escapeText(item.comment_text);article.append(name,time,body);commentList.appendChild(article);});
+      } catch(error) {
+        commentList.textContent=t("Los comentarios no están disponibles en este momento. Puedes seguir explorando la página.","Comments are temporarily unavailable. You can continue exploring this page.");
+        console.warn("OPEN PLAY community comments:",error);
+      }
     }
     const reviewList=root.querySelector("[data-op-reviews]");
-    if(reviewList){reviewList.replaceChildren();const {data,error}=await db.from("community_reviews").select("display_name,rating,review_text,created_at").eq("page_path",pagePath).eq("status","approved").order("created_at",{ascending:false}).limit(15);if(error){reviewList.textContent=t("No se pudieron cargar las reseñas.","Reviews could not be loaded.");}else if(!data.length){reviewList.textContent=t("Aún no hay reseñas aprobadas.","No approved reviews yet.");}else data.forEach(item=>{const article=document.createElement("article");article.className="op-community-item";const name=document.createElement("strong");name.textContent=escapeText(item.display_name);const stars=document.createElement("span");stars.textContent=" · "+"★".repeat(item.rating);const body=document.createElement("p");body.textContent=escapeText(item.review_text||"");article.append(name,stars,body);reviewList.appendChild(article);});}
+    if(reviewList){
+      reviewList.replaceChildren();
+      try {
+        const {data,error}=await queryWithTimeout(db.from("community_reviews").select("display_name,rating,review_text,created_at").eq("page_path",pagePath).eq("status","approved").order("created_at",{ascending:false}).limit(15));
+        if(error) throw error;
+        if(!data.length){reviewList.textContent=t("Aún no hay reseñas aprobadas.","No approved reviews yet.");}
+        else data.forEach(item=>{const article=document.createElement("article");article.className="op-community-item";const name=document.createElement("strong");name.textContent=escapeText(item.display_name);const stars=document.createElement("span");stars.textContent=" · "+"★".repeat(item.rating);const body=document.createElement("p");body.textContent=escapeText(item.review_text||"");article.append(name,stars,body);reviewList.appendChild(article);});
+      } catch(error) {
+        reviewList.textContent=t("Las valoraciones no están disponibles en este momento.","Reviews are temporarily unavailable.");
+        console.warn("OPEN PLAY community reviews:",error);
+      }
+    }
   }
   async function submitRecord(table,payload,status){
     const button=status.closest("form").querySelector('button[type="submit"]');button.disabled=true;status.textContent=t("Enviando…","Sending…");
-    try{const {error}=await db.from(table).insert(payload);if(error)throw error;status.textContent=t("Recibido. Quedará visible cuando sea aprobado por moderación.","Received. It will appear after moderator approval.");status.closest("form").reset();}
+    try{const {error}=await queryWithTimeout(db.from(table).insert(payload));if(error)throw error;status.textContent=t("Recibido. Quedará visible cuando sea aprobado por moderación.","Received. It will appear after moderator approval.");status.closest("form").reset();}
     catch(error){status.textContent=t("No se pudo guardar. Inténtalo de nuevo. ","Could not save. Please try again. ")+(error.message||"");}
     finally{button.disabled=false;}
   }
