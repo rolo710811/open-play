@@ -176,7 +176,7 @@
 }
 .op-review-card form button{
   grid-column:2;
-  grid-row:4;
+  grid-row:3;
   justify-self:end;
   align-self:center;
   min-height:30px;
@@ -186,6 +186,7 @@
 }
 .op-review-card form .op-community-status{
   grid-column:1 / -1;
+  grid-row:4;
   min-height:0!important;
   margin:0!important;
   font-size:10px!important;
