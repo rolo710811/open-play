@@ -1,5 +1,6 @@
 (() => {
   const dictionary = {
+    "Explore video & cinema, film history, directors and genres": "Explorar video y cine, historia del cine, directores y géneros",
     "Explore literature, women writers, authors and genres": "Explorar literatura, escritoras, autores y géneros",
     "Explore sports, history, statistics and stories": "Explorar deportes, historia, estadísticas e historias",
     "Aprender a mirar: estilos, ideas y lenguajes": "Learning to look: styles, ideas and visual languages",
