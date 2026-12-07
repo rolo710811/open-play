@@ -1640,3 +1640,24 @@ footer a:not(.btn):hover{
 #arte-cultura .art-resource-card:hover{border-color:#a8d2f2;background:linear-gradient(145deg,#254c6b,#17344e);transform:translateY(-2px)}
 #arte-cultura .art-resource-note{padding:18px 22px;margin:8px 0 28px;border:1px solid #456782;background:#102438;color:#dce8f2;font-size:12px;line-height:1.8}
 @media(max-width:650px){#arte-cultura .art-resource-group{padding:21px 17px}#arte-cultura .art-resource-groups{gap:24px}#arte-cultura .art-resource-card{min-height:0}}
+
+
+/* OPEN PLAY — Arte: contraste editorial y enlaces de exploración, alineados con Literatura y Cine */
+#arte-cultura .section-head h2{color:#f4f8fc!important}
+#arte-cultura .section-head .section-sub{color:#e0eaf3!important;font-size:15px!important;line-height:1.9!important}
+#arte-cultura .service-grid{gap:16px!important}
+#arte-cultura .service-card{background:linear-gradient(145deg,#1b3851,#122a40)!important;border:1px solid #52738d!important;min-height:118px!important;padding:22px!important;gap:16px!important}
+#arte-cultura .service-card strong{display:block;color:#fff!important;font-size:15px!important;font-weight:750!important;line-height:1.35!important}
+#arte-cultura .service-card small{display:block;color:#e0eaf3!important;font-size:13px!important;line-height:1.85!important;margin-top:6px!important}
+#arte-cultura .service-card .service-mark{background:#254966!important;color:#d5ebfb!important;border:1px solid #6487a4!important}
+#arte-cultura .service-card>i{color:#c2e4fb!important;font-size:19px!important}
+#arte-cultura .service-card:hover,#arte-cultura .service-card:focus-visible{background:linear-gradient(145deg,#254c6b,#17344e)!important;border-color:#b7dcf5!important;transform:translateY(-2px)!important}
+#arte-cultura .art-resource-heading .eyebrow{color:#b9dcf7!important;font-weight:800!important}
+#arte-cultura .art-resource-heading h3{color:#fff!important}
+#arte-cultura .art-resource-heading>p:last-child{color:#e0eaf3!important}
+#arte-cultura .art-resource-note{color:#e0eaf3!important;background:#142d43!important;border-color:#52738d!important}
+#arte-cultura .art-country-entry{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:34px 0;padding:25px 28px;background:linear-gradient(115deg,#193a54,#10263a);border:1px solid #52738d;border-left:4px solid #8fc5ed}
+#arte-cultura .art-country-entry h3{margin:6px 0 8px;color:#fff;font:650 clamp(21px,2.6vw,29px)/1.2 'Space Grotesk'}
+#arte-cultura .art-country-entry p:not(.eyebrow){max-width:760px;margin:0;color:#e0eaf3;font-size:14px;line-height:1.85}
+#arte-cultura .art-country-entry .btn{flex:0 0 auto;white-space:normal}
+@media(max-width:680px){#arte-cultura .art-country-entry{align-items:stretch;flex-direction:column;padding:22px 18px}#arte-cultura .art-country-entry .btn{width:100%;justify-content:center}}
