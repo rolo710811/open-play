@@ -125,3 +125,108 @@ iframe{display:block}
   .topbar:has(+ main#inicio > .hero)+main#inicio{margin-top:0!important;padding-top:0!important}
   .topbar:has(+ main#inicio > .hero)+main#inicio>.hero{margin-top:0!important}
 }
+
+
+/* Desktop main navigation: keep the category groups in one horizontal row.
+   Older cascade-menu rules forced each group into a vertical block. */
+@media (min-width: 761px) {
+  header.topbar {
+    height: 76px !important;
+    min-height: 76px !important;
+    padding: 0 clamp(18px, 3vw, 48px) !important;
+    gap: clamp(12px, 1.35vw, 22px) !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    overflow: visible !important;
+  }
+  .topbar > .brand { flex: 0 0 auto; }
+  .topbar > .main-nav {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: auto !important;
+    align-items: center !important;
+    justify-content: center;
+    flex-wrap: nowrap !important;
+    gap: clamp(8px, .95vw, 15px) !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    order: initial !important;
+  }
+  .topbar .main-nav > .nav-group {
+    display: block !important;
+    position: relative !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    border: 0 !important;
+    padding: 0 !important;
+  }
+  .topbar .main-nav > .nav-group > summary {
+    display: flex !important;
+    width: auto !important;
+    min-height: 40px;
+    padding: 10px 0 !important;
+    align-items: center !important;
+    white-space: nowrap !important;
+    font-size: clamp(10px, .82vw, 12px) !important;
+  }
+  .topbar .main-nav > a {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    font-size: clamp(10px, .82vw, 12px) !important;
+  }
+  .topbar .main-nav .nav-menu,
+  .topbar .main-nav .nav-group[open] > .nav-menu {
+    position: absolute !important;
+    display: none !important;
+    top: calc(100% + 2px) !important;
+    left: -12px !important;
+    right: auto !important;
+    width: max-content !important;
+    min-width: 220px !important;
+    max-width: min(320px, 88vw) !important;
+    max-height: min(70vh, 520px) !important;
+    overflow-y: auto !important;
+    margin: 0 !important;
+    padding: 8px !important;
+    grid-template-columns: 1fr !important;
+    background: #101d2a !important;
+    border: 1px solid #355675 !important;
+    border-radius: 9px !important;
+    box-shadow: 0 16px 38px #000b !important;
+    z-index: 10030 !important;
+  }
+  .topbar .main-nav .nav-group[open] > .nav-menu {
+    display: grid !important;
+  }
+  .topbar .main-nav .nav-menu a {
+    display: block !important;
+    min-height: 38px !important;
+    padding: 10px 12px !important;
+    white-space: normal !important;
+    color: #eaf3fb !important;
+    font-size: 12px !important;
+  }
+  .topbar > .search-wrap {
+    flex: 0 1 160px !important;
+    min-width: 112px !important;
+    max-width: 170px !important;
+    margin: 0 !important;
+  }
+  .topbar > .search-wrap input {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  .topbar > .install-app-button,
+  .topbar > .language-switch { flex: 0 0 auto !important; }
+}
+@media (min-width: 761px) and (max-width: 1180px) {
+  .topbar > .brand { font-size: 21px !important; }
+  .topbar > .main-nav { gap: 7px !important; }
+  .topbar .main-nav > a,
+  .topbar .main-nav > .nav-group > summary { font-size: 10px !important; }
+  .topbar > .search-wrap { flex-basis: 118px !important; min-width: 96px !important; }
+  .topbar > .install-app-button { padding: 7px 9px !important; font-size: 10px !important; }
+  .topbar > .language-switch { padding: 5px 7px !important; gap: 5px !important; }
+}
