@@ -15,7 +15,10 @@
   const load = async () => {
     const main=document.querySelector("main");
     if(!main || document.getElementById("descubrir")) return;
-    const controller=new AbortController();\n    const fetchTimeout=setTimeout(()=>controller.abort(),10000);\n    let response;\n    try { response=await fetch("content.json",{signal:controller.signal}); } finally { clearTimeout(fetchTimeout); }
+    const controller=new AbortController();
+    const fetchTimeout=setTimeout(()=>controller.abort(),10000);
+    let response;
+    try { response=await fetch("content.json",{signal:controller.signal}); } finally { clearTimeout(fetchTimeout); }
     if(!response.ok) throw new Error("No se pudo cargar el catálogo");
     const data=await response.json();
     const section=make("section","section dark-section discover-section");
@@ -115,5 +118,13 @@
     const nav=document.querySelector(".main-nav");
     if(nav&&!nav.querySelector('a[href="#descubrir"]')){const a=document.createElement("a");a.href="#descubrir";a.textContent="Descubre por temas";nav.append(a);}
   };
-  load().catch(error=>{\n    console.error("OPEN PLAY:",error);\n    const main=document.querySelector("main");\n    if(!main || document.getElementById("discover-load-status")) return;\n    const notice=document.createElement("p");\n    notice.id="discover-load-status"; notice.className="discover-status"; notice.setAttribute("role","status");\n    notice.textContent=(document.documentElement.lang||"es").toLowerCase().startsWith("en") ? "The topic catalogue could not be loaded right now. The rest of OPEN PLAY remains available; please try again shortly." : "El catálogo por temas no pudo cargarse en este momento. El resto de OPEN PLAY sigue disponible; inténtalo de nuevo en unos minutos.";\n    main.append(notice);\n  });
+  load().catch(error=>{
+    console.error("OPEN PLAY:",error);
+    const main=document.querySelector("main");
+    if(!main || document.getElementById("discover-load-status")) return;
+    const notice=document.createElement("p");
+    notice.id="discover-load-status"; notice.className="discover-status"; notice.setAttribute("role","status");
+    notice.textContent=(document.documentElement.lang||"es").toLowerCase().startsWith("en") ? "The topic catalogue could not be loaded right now. The rest of OPEN PLAY remains available; please try again shortly." : "El catálogo por temas no pudo cargarse en este momento. El resto de OPEN PLAY sigue disponible; inténtalo de nuevo en unos minutos.";
+    main.append(notice);
+  });
 })();
