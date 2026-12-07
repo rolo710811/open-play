@@ -1169,12 +1169,12 @@ body.home-page .quick-links,
 /* Small brand favicon aligned with the culture / knowledge / learning eyebrow */
 .hero .eyebrow .eyebrow-brand-icon{
   display:inline-block;
-  width:1.55em!important;
-  height:1.55em!important;
+  width:2em!important;
+  height:2em!important;
   max-width:none!important;
   object-fit:contain;
-  vertical-align:-.42em;
-  margin-left:.35em;
+  vertical-align:-.58em;
+  margin-left:.38em;
   border-radius:.18em;
   box-shadow:0 0 .18em #8fc5ed33;
 }
