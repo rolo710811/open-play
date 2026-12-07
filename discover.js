@@ -118,7 +118,7 @@
     const music=document.getElementById("musica");
     main.append(section);
     const nav=document.querySelector(".main-nav");
-    if(nav&&!nav.querySelector('a[href="#descubrir"]')){const a=document.createElement("a");a.href="#descubrir";a.textContent="Descubre por temas";nav.append(a);}
+    if(nav&&!location.pathname.endsWith("descubrir.html")&&!nav.querySelector('a[href="#descubrir"]')){const a=document.createElement("a");a.href="#descubrir";a.textContent="Descubre por temas";nav.append(a);}
   };
   load().catch(error=>{
     console.error("OPEN PLAY:",error);

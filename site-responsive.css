@@ -112,3 +112,15 @@ iframe{display:block}
  .op-back-to-top{right:12px!important;top:96px!important;bottom:auto!important;min-height:44px;padding:0 14px;font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){.op-back-to-top{transition:none}}
+
+/* Home: keep the navigation bar visually connected to the hero banner */
+@media(min-width:761px){
+  .topbar:has(+ main#inicio > .hero){height:68px!important;min-height:68px!important;padding-top:0!important;padding-bottom:0!important;margin-bottom:0!important}
+  .topbar:has(+ main#inicio > .hero)+main#inicio{margin-top:0!important;padding-top:0!important}
+  .topbar:has(+ main#inicio > .hero)+main#inicio>.hero{margin-top:0!important}
+}
+@media(max-width:760px){
+  .topbar:has(+ main#inicio > .hero){margin-bottom:0!important}
+  .topbar:has(+ main#inicio > .hero)+main#inicio{margin-top:0!important;padding-top:0!important}
+  .topbar:has(+ main#inicio > .hero)+main#inicio>.hero{margin-top:0!important}
+}
