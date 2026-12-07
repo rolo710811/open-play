@@ -90,7 +90,7 @@
         grid.append(a);
       } else grid.append(makeLink(item.node, item.title, index + 1, item.es, item.en));
     });
-    const hero = main.querySelector(":scope > section[class*='hero'], :scope > .sports-hub-hero, :scope > .archive-hero, :scope > .sports-challenge-hero");
+    const hero = main.querySelector(":scope > .thematic-page-intro, :scope > section[class*='hero'], :scope > .sports-hub-hero, :scope > .archive-hero, :scope > .sports-challenge-hero");
     if (hero) hero.insertAdjacentElement("afterend", section);
     else main.insertBefore(section, main.firstChild);
     const applyLanguage = () => {
