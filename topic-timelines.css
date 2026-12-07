@@ -63,3 +63,12 @@ html.high-contrast .timeline-atlas,html.high-contrast .timeline-atlas .timeline-
 @media(max-width:900px){.timeline-atlas .timeline-track{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:620px){.timeline-atlas{margin:-18px 14px 42px;padding:18px}.timeline-atlas .timeline-track{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.timeline-atlas .timeline-detail-meta,.timeline-atlas .timeline-extra{grid-template-columns:1fr}.timeline-atlas .timeline-detail{padding:17px}}
 @media(prefers-reduced-motion:reduce){.timeline-atlas .timeline-point{transition:none}}
+
+
+/* Compact interactive timelines: keep the chronology close to its section heading. */
+.op-topic-timeline{margin-top:18px!important;margin-bottom:34px!important;padding-top:20px!important;padding-bottom:22px!important}
+.timeline-atlas{margin-top:-18px!important;margin-bottom:38px!important;padding-top:22px!important;padding-bottom:24px!important}
+@media(max-width:620px){
+ .op-topic-timeline{margin:16px 14px 30px!important;padding:16px!important}
+ .timeline-atlas{margin:-12px 14px 30px!important;padding:16px!important}
+}
