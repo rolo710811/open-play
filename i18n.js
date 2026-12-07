@@ -1,5 +1,21 @@
 (() => {
   const dictionary = {
+    "Lo importante no es saber, sino saber quién sabe": "The important thing is not to know, but to know who knows",
+    "Atribuida a Les Luthiers": "Attributed to Les Luthiers",
+    "Retos y juegos de conocimiento": "Knowledge challenges and games",
+    "JUEGA · DESCUBRE · APRENDE": "PLAY · DISCOVER · LEARN",
+    "Pon a prueba tu conocimiento": "Test your knowledge",
+    "No hace falta saberlo todo: basta con tener curiosidad y ganas de descubrir. Elige un reto, demuestra lo que sabes y aprende algo nuevo en cada partida.": "You don't need to know everything: curiosity and a desire to discover are enough. Choose a challenge, show what you know and learn something new with every round.",
+    "01 / CULTURA": "01 / CULTURE",
+    "El gran reto del conocimiento": "The great knowledge challenge",
+    "Arte, fotografía, música, cine, literatura, historia, ciencia y diseño. Trivia, verdadero o falso, conexiones y contrarreloj.": "Art, photography, music, cinema, literature, history, science and design. Trivia, true or false, matching and timed challenges.",
+    "Entrar y jugar": "Enter and play",
+    "02 / DEPORTES": "02 / SPORTS",
+    "Sports Challenge · Reto deportivo": "Sports Challenge",
+    "Soccer, fútbol americano, baloncesto, tenis, automovilismo y mucho más. Pon a prueba tus reglas, memoria y cultura deportiva.": "Soccer, American football, basketball, tennis, motorsport and much more. Test your knowledge of rules, sporting history and culture.",
+    "Entrar al reto deportivo": "Enter the sports challenge",
+    "Empieza con un nivel fácil y avanza hasta el desafío experto. Cada respuesta te deja algo nuevo.": "Start at an easy level and work your way up to expert. Every answer teaches you something new."
+
     "Explore video & cinema, film history, directors and genres": "Explorar video y cine, historia del cine, directores y géneros",
     "Explore literature, women writers, authors and genres": "Explorar literatura, escritoras, autores y géneros",
     "Explore sports, history, statistics and stories": "Explorar deportes, historia, estadísticas e historias",
