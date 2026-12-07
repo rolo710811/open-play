@@ -362,3 +362,13 @@ body.editorial-page,body:has(.article-page),body:has(.editorial-main),body:has(.
 @media(max-width:700px){
   .editorial-hero-image img,.creator-illustration img{width:100%!important;max-height:none!important}
 }
+
+
+/* Editorial notes: use the full available content box consistently for text and photography */
+.editorial-article{width:100%!important;max-width:900px!important;margin-left:auto!important;margin-right:auto!important}
+.editorial-hero-image,.creator-illustration{width:100%!important;max-width:100%!important;margin-left:auto!important;margin-right:auto!important}
+.editorial-hero-image img,.creator-illustration img{width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important}
+.editorial-body{width:100%!important;max-width:100%!important}
+.editorial-body p,.editorial-body h2,.editorial-body blockquote,.editorial-body ul,.editorial-body ol{max-width:100%!important}
+.editorial-sources{width:100%!important;max-width:100%!important}
+@media(max-width:700px){.editorial-article{width:100%!important}.editorial-hero-image,.creator-illustration{margin-top:22px!important;margin-bottom:24px!important}}
