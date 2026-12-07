@@ -92,7 +92,7 @@
       const payload={page_path:pagePath,section_key:"home",display_name:String(d.get("name")||"").trim(),topic:String(d.get("topic")||""),comment_text:String(d.get("message")||"").trim(),status:"pending"};
       try{const {error}=await db.from("community_comments").insert(payload);if(error)throw error;
         /* Keep the existing email notification as a secondary channel; database moderation is authoritative. */
-        const emailData=Object.fromEntries(d.entries());const response=await fetch(existingForm.action,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(emailData)});if(!response.ok)console.warn("OPEN PLAY email notification did not complete",response.status);
+        const emailData=Object.fromEntries(d.entries());try{const response=await fetch(existingForm.action,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(emailData)});if(!response.ok)console.warn("OPEN PLAY email notification did not complete",response.status);}catch(emailError){console.warn("OPEN PLAY email notification could not be sent",emailError);}
         existingForm.reset();status.textContent=t("Tu comentario fue recibido y está pendiente de revisión. Gracias por participar.","Your comment was received and is awaiting moderation. Thank you for taking part."); 
       }catch(error){status.textContent=t("No se pudo guardar el comentario: ","Could not save the comment: ")+(error.message||"");}
       finally{submit.disabled=false;}
