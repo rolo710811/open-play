@@ -150,7 +150,7 @@
   const languageMessage = (es,en) => document.documentElement.lang === "en" ? en : es;
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
     window.addEventListener("load", () => {
-      navigator.serviceWorker.register("./service-worker.js").catch(error => {
+      navigator.serviceWorker.register("./service-worker.js", { updateViaCache: "none" }).then(registration => registration.update()).catch(error => {
         console.error("OPEN PLAY: no se pudo registrar el modo de aplicación.", error);
       });
     });
