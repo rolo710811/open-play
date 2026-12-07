@@ -1,0 +1,22 @@
+/* OPEN PLAY — compact section navigation */
+.op-section-index{position:relative;z-index:2;padding:24px clamp(18px,4vw,64px);background:linear-gradient(135deg,#10283b,#17364a);border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff18}
+.op-section-index-inner{max-width:1240px;margin:0 auto}
+.op-section-index-heading{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:13px}
+.op-section-index-kicker{margin:0;color:#9fc9d7;font:800 9px/1.2 "Space Grotesk",sans-serif;letter-spacing:.16em}
+.op-section-index-heading h2{margin:0;color:#f2f7fa;font:700 19px/1.2 "Space Grotesk",sans-serif}
+.op-section-index-heading p{margin:0;color:#b8cbd5;font-size:11px}
+.op-section-index-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.op-section-index-link{display:flex;align-items:center;gap:10px;min-height:42px;padding:8px 11px;border:1px solid #ffffff24;border-radius:5px;background:#ffffff08;color:#f1f6f8;text-decoration:none;transition:background .18s,border-color .18s,transform .18s}
+.op-section-index-link:hover{background:#ffffff16;border-color:#9fc9d7;transform:translateY(-1px)}
+.op-section-index-link:focus-visible{outline:3px solid #ffc0c2;outline-offset:3px}
+.op-section-index-number{flex:0 0 auto;color:#a9d4dc;font:800 9px "Space Grotesk",sans-serif;letter-spacing:.08em}
+.op-section-index-label{font:600 11px/1.35 "Space Grotesk",sans-serif}
+html.light-mode .op-section-index{background:linear-gradient(135deg,#e7f0f4,#dce9ed);border-color:#b9cbd3}
+html.light-mode .op-section-index-heading h2,html.light-mode .op-section-index-link{color:#183044}
+html.light-mode .op-section-index-heading p{color:#496273}
+html.light-mode .op-section-index-link{background:#ffffffa8;border-color:#b9cbd3}
+html.high-contrast .op-section-index,html.high-contrast .op-section-index-link{background:#000;color:#fff;border:2px solid #fff}
+@media(max-width:900px){.op-section-index-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.op-section-index{padding:19px 16px}.op-section-index-heading{gap:7px 12px}.op-section-index-heading h2{font-size:17px}.op-section-index-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.op-section-index-link{min-height:40px;padding:7px 8px}.op-section-index-label{font-size:10px}}
+@media(max-width:360px){.op-section-index-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.op-section-index-link{transition:none}.op-section-index-link:hover{transform:none}}
