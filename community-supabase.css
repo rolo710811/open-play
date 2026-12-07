@@ -4,8 +4,8 @@
 @media(max-width:760px){.op-community{margin:32px 14px;padding:22px 16px}.op-community-grid{grid-template-columns:1fr;gap:16px}.op-community-panel{padding:17px}}
 
 /* Compact community forms consistently on the homepage and every editorial page. */
-.community-section form label{margin:10px 0 5px;font-size:12px}
-.community-section form input:not([type="checkbox"]),.community-section form select,.community-section form textarea{padding:9px 10px;font-size:13px}
-.community-section form textarea{min-height:78px}
-.community-section form button{padding:8px 12px;font-size:12px}
-.community-section form input[type="checkbox"]{width:auto;padding:0}
+.op-community form label,.community-section form label{margin:9px 0 4px!important;font-size:12px!important}
+.op-community form input:not([type="checkbox"]),.op-community form select,.op-community form textarea,.community-section form input:not([type="checkbox"]),.community-section form select,.community-section form textarea{padding:8px 10px!important;font-size:13px!important;min-height:0}
+.op-community form textarea,.community-section form textarea{min-height:72px!important}
+.op-community form button,.community-section form button{padding:7px 11px!important;font-size:12px!important}
+.op-community form input[type="checkbox"],.community-section form input[type="checkbox"]{width:auto!important;padding:0!important}
