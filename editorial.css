@@ -372,3 +372,68 @@ body.editorial-page,body:has(.article-page),body:has(.editorial-main),body:has(.
 .editorial-body p,.editorial-body h2,.editorial-body blockquote,.editorial-body ul,.editorial-body ol{max-width:100%!important}
 .editorial-sources{width:100%!important;max-width:100%!important}
 @media(max-width:700px){.editorial-article{width:100%!important}.editorial-hero-image,.creator-illustration{margin-top:22px!important;margin-bottom:24px!important}}
+
+
+/* Leo Matiz — align the profile page with the shared OPEN PLAY editorial-note template */
+.leo-editorial-page{
+  width:100%!important;max-width:1120px!important;
+  margin:0 auto!important;padding:76px 32px 104px!important;
+}
+.leo-editorial-page>.text-link{display:inline-block;margin:0 0 24px!important}
+.leo-editorial-page .leo-language>article{
+  width:100%!important;max-width:790px!important;margin:0 auto!important;
+}
+.leo-editorial-page .leo-language>article>.eyebrow{
+  margin:0 0 12px!important;font-size:11px!important;
+  line-height:1.5!important;letter-spacing:.18em!important;
+}
+.leo-editorial-page .leo-language>article>h1{
+  max-width:780px!important;margin:0 0 20px!important;
+  font-size:clamp(42px,6.2vw,72px)!important;
+  line-height:1.02!important;letter-spacing:-.045em!important;
+}
+.leo-editorial-page .leo-language>article>p.article-lead{
+  max-width:740px!important;margin:0 0 28px!important;
+  font-size:clamp(19px,2vw,23px)!important;line-height:1.65!important;
+  font-weight:500!important;color:#c8d7e5!important;
+}
+.leo-editorial-page .creator-illustration{
+  display:block!important;width:100%!important;max-width:100%!important;
+  margin:30px 0 38px!important;padding:0!important;overflow:hidden!important;
+  background:transparent!important;border:0!important;border-radius:10px!important;
+}
+.leo-editorial-page .creator-illustration img{
+  display:block!important;width:100%!important;max-width:100%!important;
+  height:auto!important;max-height:none!important;object-fit:contain!important;
+  object-position:center!important;border-radius:10px!important;
+}
+.leo-editorial-page .creator-illustration figcaption{
+  max-width:100%!important;margin:10px 0 0!important;
+  font-size:12px!important;line-height:1.65!important;color:var(--op-muted)!important;
+}
+.leo-editorial-page .article-body{
+  width:100%!important;max-width:740px!important;margin:0 auto!important;
+  font-size:17px!important;line-height:1.9!important;letter-spacing:0!important;
+}
+.leo-editorial-page .article-body>p.article-lead{
+  max-width:100%!important;margin:0 0 1.45em!important;
+  font-size:17px!important;line-height:1.9!important;font-weight:400!important;
+}
+.leo-editorial-page .article-body h2{
+  font-size:clamp(23px,2.7vw,30px)!important;line-height:1.2!important;
+  letter-spacing:-.025em!important;margin:2.1em 0 .7em!important;
+}
+.leo-editorial-page .article-body ul{max-width:100%!important;line-height:1.9!important}
+.leo-editorial-page .article-note{
+  margin:34px 0 0!important;padding:18px 20px!important;
+  background:var(--op-surface)!important;border:1px solid var(--op-border)!important;
+  border-radius:10px!important;color:var(--op-copy)!important;
+  font-size:13px!important;line-height:1.7!important;
+}
+@media(max-width:700px){
+ .leo-editorial-page{padding:38px 20px 64px!important}
+ .leo-editorial-page .leo-language>article>h1{font-size:clamp(36px,10vw,52px)!important}
+ .leo-editorial-page .creator-illustration{margin:22px 0 28px!important}
+ .leo-editorial-page .article-body{font-size:16px!important;line-height:1.85!important}
+ .leo-editorial-page .article-body>p.article-lead{font-size:16px!important;line-height:1.85!important}
+}
