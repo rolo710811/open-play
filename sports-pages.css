@@ -154,3 +154,16 @@
   .millonarios-analysis{grid-template-columns:1fr;gap:26px;margin-top:28px;padding:25px 0}
   .millonarios-analysis p{font-size:14px;line-height:1.9}
 }
+
+/* Story photographs fill their frame width while preserving the complete original proportions */
+.sports-story-photo{width:100%!important;align-items:stretch!important}
+.sports-story-photo img{
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center!important;
+}
+@media(max-width:700px){.sports-story-photo img{width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important}}
