@@ -51,7 +51,7 @@ Do not announce a full public launch until all mandatory rights, contact, privac
 - [x] Added Cinema and Literature pages and their CSS/JavaScript assets to the service-worker shell.
 - [x] Updated cache matching so versioned asset URLs can use the current shell cache.
 - [x] Removed literal escaped newline characters from `legal.html` and `lecturas.html` that could disrupt HTML parsing.
-- [x] GitHub Actions completed successfully for the latest main-branch commit: https://github.com/rolo710811/open-play/actions/runs/47729254239.
+- [x] GitHub Actions completed successfully for the current technical-audit commit. Check the newest workflow run again after any later code change.
 
 ### Still required before a full public launch
 - [x] Documented the lead photographs on the nine sports-related pages (including the Millonarios story) with item-level source records and licence notes in `SPORTS-PHOTO-CREDITS-2026-12-06.md`.
