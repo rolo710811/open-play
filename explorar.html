@@ -74,7 +74,7 @@
     <nav class="main-nav" id="open-play-main-nav" aria-label="Navegación principal">
       <a class="nav-home" href="index.html">Inicio</a>
       <details class="nav-group nav-group-explore"><summary>Explorar</summary><div class="nav-menu">
-        <a href="#personaje-destacado"><span class="mega-icon" aria-hidden="true">✦</span><span class="mega-label">Destacado</span></a>
+        <a href="index.html#personaje-destacado"><span class="mega-icon" aria-hidden="true">✦</span><span class="mega-label">Destacado</span></a>
         <a href="#catalogo"><span class="mega-icon" aria-hidden="true">⌕</span><span class="mega-label">Catálogo cultural</span></a>
         <a href="#descubrir"><span class="mega-icon" aria-hidden="true">◎</span><span class="mega-label">Descubrir por temas</span></a>
         <a href="#arte-cultura"><span class="mega-icon" aria-hidden="true">◇</span><span class="mega-label">Arte y cultura</span></a>
@@ -110,7 +110,7 @@
         <a href="#noticias-tv"><span class="mega-icon" aria-hidden="true">▣</span><span class="mega-label">Periodismo y actualidad</span></a>
       </div></details>
       <a href="#deportes">Deportes</a>
-      <a href="#comunidad">Comunidad</a>
+      <a href="index.html#comunidad">Comunidad</a>
       <a class="nav-donate" href="https://paypal.me/OpenPlayCulture" target="_blank" rel="noopener noreferrer">Apoya a OPEN PLAY ↗</a>
     </nav>
     <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar títulos, historia, deportes..." aria-label="Buscar contenido"></label>
@@ -120,59 +120,21 @@
 
   <main id="inicio" tabindex="-1" aria-label="Contenido principal" aria-describedby="main-content-hint">
     <p id="main-content-hint" class="visually-hidden">Usa los encabezados para recorrer las secciones. Puedes saltar al contenido principal desde el inicio de la página.</p>
-    <section class="hero" id="contenido-principal">
-      <img class="hero-artwork" src="images/openplay/hero-culture-blue.svg" alt="" aria-hidden="true" fetchpriority="high">
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow"><span class="live-dot"></span> CULTURA, CONOCIMIENTO Y APRENDIZAJE <img class="eyebrow-brand-icon" src="icons/open-play.svg" alt="" aria-hidden="true"></p>
-        <h1>La cultura como<br><em>memoria viva</em></h1>
-        <blockquote class="hero-quote"><p>«Lo importante no es saber, sino saber quién sabe».</p><cite>— Atribuida a Les Luthiers</cite></blockquote>
-        <p class="hero-copy">El arte y el pensamiento son formas de encuentro: conservan lo que fuimos, cuestionan lo que somos e imaginan lo que todavía podemos llegar a ser. OPEN PLAY reúne voces, obras y conocimientos para mirar el mundo con curiosidad, sensibilidad y sentido crítico.</p>
-        <div class="hero-actions"><a class="btn btn-red" href="#arte-cultura">Explorar cultura <span>→</span></a><a class="btn btn-ghost" href="#aprende">Aprender y descubrir</a></div>
-        <div class="hero-note">CULTURA · MEMORIA · IMAGINACIÓN</div>
-      </div>
-      <div class="hero-side"><span>OPEN PLAY</span><small>CULTURE · KNOWLEDGE · LEARNING</small></div>
-    </section>
-
-    <section class="quick-links" aria-label="Categorías">
-      <a href="#personaje-destacado"><span>✦</span><b>Destacado</b><small>Una voz que deja huella</small></a>
-      <a href="#arte-cultura"><span>◇</span><b>Arte</b><small>Expresiones de la experiencia humana</small></a>
-      <a href="#diseno"><span>▧</span><b>Diseño</b><small>Ideas que toman forma</small></a>
-      <a href="#ciencia"><span>⌘</span><b>Ciencia</b><small>Preguntar, investigar, comprender</small></a>
-      <a class="quick-link-challenge" href="#retos-conocimiento"><span>✧</span><b>Trivias y juegos</b><small>Pon a prueba tu conocimiento</small></a>
-    </section>
-
-<section class="challenge-hub" id="retos-conocimiento" aria-label="Retos y juegos de conocimiento">
-  <div class="challenge-hub-heading">
-    <p class="eyebrow red">JUEGA · DESCUBRE · APRENDE</p>
-    <h2>Pon a prueba tu conocimiento</h2>
-    <p>No hace falta saberlo todo: basta con tener curiosidad y ganas de descubrir. Elige un reto, demuestra lo que sabes y aprende algo nuevo en cada partida.</p>
+    <section class="explore-directory-intro" aria-labelledby="explore-directory-title">
+  <div class="explore-directory-inner">
+    <a class="explore-back-link" href="index.html">← <span data-i18n="Volver a la portada">Volver a la portada</span></a>
+    <p class="eyebrow red">OPEN PLAY · CULTURE · ART · IDEAS · DISCOVERY</p>
+    <h1 id="explore-directory-title" data-i18n="Un universo para explorar">Un universo para explorar</h1>
+    <p data-i18n="Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.">Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.</p>
   </div>
-  <div class="challenge-hub-grid">
-    <a class="challenge-hub-card culture" href="culture-challenge.html">
-      <span class="challenge-hub-index">01 / CULTURA</span>
-      <h3>El gran reto del conocimiento</h3>
-      <p>Arte, fotografía, música, cine, literatura, historia, ciencia y diseño. Trivia, verdadero o falso, conexiones y contrarreloj.</p>
-      <span class="challenge-hub-action">Entrar y jugar <b aria-hidden="true">→</b></span>
-    </a>
-    <a class="challenge-hub-card sports" href="sports-challenge.html">
-      <span class="challenge-hub-index">02 / DEPORTES</span>
-      <h3>Sports Challenge · Reto deportivo</h3>
-      <p>Soccer, fútbol americano, baloncesto, tenis, automovilismo y mucho más. Pon a prueba tus reglas, memoria y cultura deportiva.</p>
-      <span class="challenge-hub-action">Entrar al reto deportivo <b aria-hidden="true">→</b></span>
-    </a>
-  </div>
-  <p class="challenge-hub-footnote">Empieza con un nivel fácil y avanza hasta el desafío experto. Cada respuesta te deja algo nuevo.</p>
 </section>
+    
 
-<section class="section featured-person-section" id="personaje-destacado">
-<div class="section-head"><div><p class="eyebrow red">PERSONAJE DESTACADO · CULTURA Y FOTOGRAFÍA</p><h2>Una mirada que hizo historia</h2><p class="section-sub">Cada edición destacará a una persona cuya obra, pensamiento o trayectoria haya dejado huella en la cultura.</p></div></div>
-<article class="featured-person-card leo-featured-card">
-<div class="featured-person-image"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vintage%20camera.jpg?width=1400" alt="Colección de cámaras antiguas; imagen editorial sobre la historia de la fotografía." loading="lazy" decoding="async"></div>
-<div class="featured-person-copy"><p class="eyebrow red">PRIMERA EDICIÓN · COLOMBIA · 1917–1998</p><h3>Leo Matiz</h3><p class="featured-role">Fotógrafo, reportero gráfico, pintor y galerista</p>
-<p>Leo Matiz no fue solamente un fotógrafo que estuvo presente en los grandes acontecimientos del siglo XX: fue un observador que supo encontrar historia en la vida cotidiana. Desde Aracataca recorrió Colombia, México y otros países, registrando trabajadores, paisajes, personajes y transformaciones sociales con una mirada que cruzó periodismo, arte y sensibilidad documental.</p>
-<p>Su trayectoria también habla de autoría, de los riesgos del oficio, de la circulación internacional de las imágenes y de su compromiso con la vida cultural. Esta lectura propone acercarse a Matiz no como una lista de fechas, sino como una voz fundamental de la memoria visual latinoamericana.</p>
-<a class="btn btn-red" href="personaje-leo-matiz.html">Conoce su historia completa <span>→</span></a><small class="image-credit">Imagen editorial: colección de cámaras antiguas. Autor: Pr7013. Wikimedia Commons, CC0 1.0. No es un retrato de Leo Matiz. <a href="https://commons.wikimedia.org/wiki/File:Vintage_camera.jpg" target="_blank" rel="noopener noreferrer">Consultar fotografía y licencia</a>.</small></div></article></section>
+    
+
+
+
+
 
 <section class="section dark-section" id="arte-cultura">
       <div class="section-head"><div><p class="eyebrow red">MUSEOS, ARTISTAS Y COLECCIONES</p><h2>Arte y cultura del mundo</h2><p class="section-sub">Explora obras, movimientos artísticos, exposiciones virtuales y colecciones de museos.</p></div></div>
@@ -599,29 +561,9 @@
 
 
 
-<section class="section dark-section community-section" id="comunidad">
-<div class="section-head"><div><p class="eyebrow red">TU VOZ TAMBIÉN CUENTA</p><h2>OPEN PLAY Community</h2><p class="section-sub">Comparte tus opiniones, recomienda recursos culturales y ayúdanos a mejorar esta plataforma.</p></div></div>
-<div class="community-intro"><div class="community-welcome"><h3>Construyamos este espacio entre todos</h3><p>Queremos conocer qué has descubierto, qué temas te gustaría explorar y cómo podemos hacer que OPEN PLAY sea más útil, accesible y enriquecedor.</p><p class="community-moderation">Todos los mensajes se revisan antes de publicarse. Solo mostraremos el nombre o seudónimo y el comentario que hayas autorizado. No compartas datos sensibles, direcciones, teléfonos ni información privada.</p><div class="community-status"><strong>Comentarios aprobados</strong><div id="community-comments" class="community-comments" aria-live="polite"><p>Estamos cargando los comentarios de la comunidad…</p></div></div></div><div class="community-form-panel"><h3>Comparte tu opinión</h3><p>Cuéntanos qué piensas de OPEN PLAY, recomienda un recurso o propón un tema.</p><form id="community-form" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="96c3de95-809a-4906-82bc-09e8ea262a38"><input type="hidden" name="subject" value="Nuevo comentario para OPEN PLAY Community"><input type="hidden" name="from_name" value="OPEN PLAY Community"><input type="checkbox" name="botcheck" class="community-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none"><label for="community-name">Nombre o seudónimo</label><input id="community-name" name="name" type="text" maxlength="60" autocomplete="nickname" placeholder="¿Cómo quieres aparecer?" required><label for="community-email">Correo electrónico (opcional)</label><input id="community-email" name="email" type="email" autocomplete="email" placeholder="Solo para responderte; no se publicará"><label for="community-topic">Tema del comentario</label><select id="community-topic" name="topic" required><option value="">Selecciona un tema</option><option value="Opinión sobre OPEN PLAY">Opinión sobre OPEN PLAY</option><option value="Arte y cultura">Arte y cultura</option><option value="Música, cine y literatura">Música, cine y literatura</option><option value="Historia y ciencia">Historia y ciencia</option><option value="Diseño y tecnología">Diseño y tecnología</option><option value="Accesibilidad">Accesibilidad</option><option value="Sugerencia de contenido">Sugerencia de contenido</option></select><label for="community-message">Tu comentario</label><textarea id="community-message" name="message" rows="5" maxlength="1500" placeholder="Escribe aquí tu opinión o recomendación…" required></textarea><label class="community-consent"><input type="checkbox" name="publication_consent" value="Sí, autorizo la publicación si el comentario es aprobado." required><span>Autorizo que OPEN PLAY publique mi nombre o seudónimo y este comentario únicamente si supera la moderación.</span></label><button class="btn btn-red community-submit" type="submit">Enviar comentario <span>→</span></button><p id="community-form-status" class="community-form-status" role="status" aria-live="polite"></p><small class="community-privacy">El correo es opcional y nunca se mostrará públicamente. Al enviar, tu mensaje se remitirá mediante Web3Forms a OPEN PLAY para revisión. Consulta la <a href="legal.html#privacidad">política de privacidad</a>.</small></form></div></div></section>
 
-<section class="section creator-editorial" id="editorial-creador">
-  <div class="creator-editorial-inner">
-    <div class="creator-editorial-heading">
-      <figure class="creator-portrait"><img src="images/rolando-camelo.jpg" alt="Retrato de Rolando Camelo, creador de OPEN PLAY." loading="lazy" decoding="async"></figure>
-      <p class="eyebrow red">UNA NOTA DEL CREADOR</p>
-      <h2>Una ventana abierta al conocimiento</h2>
-      <p class="section-sub">Por qué nació OPEN PLAY y qué quisiera compartir con quienes llegan hasta aquí.</p>
-      <div class="creator-signature"><span>Rolando Camelo</span><small>Creador de OPEN PLAY</small></div>
-    </div>
-    <div class="creator-editorial-copy">
-      <p>Creé OPEN PLAY con una idea sencilla: la cultura debe ser una puerta abierta. Un lugar desde el que podamos acercarnos al arte, la fotografía, la música, el diseño, la historia, la ciencia y tantas otras expresiones que nos ayudan a comprender mejor el mundo.</p>
-      <p>Mi recorrido por el diseño gráfico, la comunicación, el periodismo y la fotografía me ha enseñado que las imágenes, las palabras y las ideas no existen aisladas: dialogan con su tiempo, conservan memoria y pueden despertar nuevas preguntas. Quise reunir esa curiosidad en un espacio que invite a explorar, aprender y descubrir.</p>
-      <p>OPEN PLAY no pretende ser dueño de la cultura ni reemplazar a sus creadores, instituciones o archivos. Es una plataforma independiente que selecciona y organiza caminos para llegar a fuentes, obras y conocimientos. Por eso damos importancia al contexto, las referencias, los créditos y el respeto por los derechos de autor.</p>
-      <p>Me gustaría que cada visita deje algo: una idea, una imagen, una pregunta, un artista por conocer o un tema que despierte el deseo de investigar más. No hace falta saberlo todo para comenzar; basta con mantener la curiosidad abierta.</p>
-      <p class="creator-thanks">Gracias por explorar OPEN PLAY y por formar parte de este proyecto.</p>
-      <a class="btn btn-red creator-support" href="https://paypal.me/OpenPlayCulture" target="_blank" rel="noopener noreferrer">Apoya a OPEN PLAY <span>→</span></a>
-    </div>
-  </div>
-</section>
+
+
 
 
 
@@ -663,7 +605,7 @@
     
   </main>
 
-  <footer><a class="brand" href="#inicio"><span>OPEN</span><b>PLAY</b><i>●</i></a><p>La cultura no es un destino: es una forma de mirar, preguntar y transformar el mundo.</p><nav aria-label="Enlaces del sitio"><a href="#editorial-creador">Editorial del creador</a> · <a href="legal.html">Privacidad, derechos y políticas / Privacy, rights & policies</a></nav><a class="btn btn-red footer-donate" href="https://paypal.me/OpenPlayCulture" target="_blank" rel="noopener noreferrer">Apoya a OPEN PLAY <span>→</span></a><small>© 2026 OPEN PLAY. Creado y desarrollado por Rolando Camelo. Todos los derechos reservados sobre la identidad, el diseño y la selección editorial original de esta plataforma. OPEN PLAY es un proyecto independiente y no reclama propiedad sobre películas, documentales, fotografías, obras de arte, marcas, logotipos ni materiales de terceros; estos pertenecen a sus respectivos titulares y se enlazan a sus fuentes oficiales. La reproducción, descarga y reutilización de cada contenido se rige por las condiciones y licencias de su propietario.</small></footer>
+  <footer><a class="brand" href="index.html"><span>OPEN</span><b>PLAY</b><i>●</i></a><p>La cultura no es un destino: es una forma de mirar, preguntar y transformar el mundo.</p><nav aria-label="Enlaces del sitio"><a href="index.html#editorial-creador">Editorial del creador</a> · <a href="legal.html">Privacidad, derechos y políticas / Privacy, rights & policies</a></nav><a class="btn btn-red footer-donate" href="https://paypal.me/OpenPlayCulture" target="_blank" rel="noopener noreferrer">Apoya a OPEN PLAY <span>→</span></a><small>© 2026 OPEN PLAY. Creado y desarrollado por Rolando Camelo. Todos los derechos reservados sobre la identidad, el diseño y la selección editorial original de esta plataforma. OPEN PLAY es un proyecto independiente y no reclama propiedad sobre películas, documentales, fotografías, obras de arte, marcas, logotipos ni materiales de terceros; estos pertenecen a sus respectivos titulares y se enlazan a sus fuentes oficiales. La reproducción, descarga y reutilización de cada contenido se rige por las condiciones y licencias de su propietario.</small></footer>
   <script src="app.js?v=20261207-cachefix114"></script>
   <script src="i18n.js?v=20261207-timeline-rich2"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
