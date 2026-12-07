@@ -17,10 +17,12 @@
     if(!main || document.getElementById("descubrir")) return;
     const controller=new AbortController();
     const fetchTimeout=setTimeout(()=>controller.abort(),10000);
-    let response;
-    try { response=await fetch("content.json",{signal:controller.signal}); } finally { clearTimeout(fetchTimeout); }
-    if(!response.ok) throw new Error("No se pudo cargar el catálogo");
-    const data=await response.json();
+    let data;
+    try {
+      const response=await fetch("content.json",{signal:controller.signal});
+      if(!response.ok) throw new Error("No se pudo cargar el catálogo");
+      data=await response.json();
+    } finally { clearTimeout(fetchTimeout); }
     const section=make("section","section dark-section discover-section");
     section.id="descubrir";
     section.setAttribute("aria-labelledby","discover-title");
