@@ -80,7 +80,7 @@
   const t=(en,es)=>lang==="es"?es:en;
   const render=()=>{
     const genresHtml=genres.map((g,i)=>'<article class="lit-genre" data-genre-card="'+g.id+'" data-search="'+esc([g.en,g.es,g.descEn,g.descEs].join(" "))+'"><span class="lit-index">0'+(i+1)+' / GENRE</span><h3>'+t(g.en,g.es)+'</h3><p>'+t(g.descEn,g.descEs)+'</p><div class="lit-book-list">'+g.books.map(b=>'<div class="lit-book"><strong>'+esc(b[0])+'</strong><small>'+esc(b[1])+' · '+esc(b[2])+'</small><p>'+local(b[3])+'</p><a href="'+esc(b[4])+'" target="_blank" rel="noopener noreferrer">'+t("Explore book / edition","Consultar libro / edición")+' ↗</a></div>').join("")+'</div></article>').join("");
-    const authorCard=(a,i)=>'<article class="lit-author" data-search="'+esc(a.join(" "))+'"><span class="lit-author-no">'+String(i+1).padStart(2,"0")+'</span><div><h3>'+esc(a[0])+'</h3><p class="lit-author-meta">'+esc(a[1])+' · '+esc(local(a[2]))+'</p><p>'+esc(local(a[3]))+'</p><small>'+esc(a[4])+'</small><a href="'+esc(a[5])+'" target="_blank" rel="noopener noreferrer">'+t("Biography & research","Biografía e investigación")+' ↗</a></div></article>';
+    const authorCard=(a,i)=>'<article class="lit-author" data-search="'+esc([a[0],a[1],local(a[2]),local(a[3]),a[4]].join(" "))+'"><span class="lit-author-no">'+String(i+1).padStart(2,"0")+'</span><div><h3>'+esc(a[0])+'</h3><p class="lit-author-meta">'+esc(a[1])+' · '+esc(local(a[2]))+'</p><p>'+esc(local(a[3]))+'</p><small>'+esc(a[4])+'</small><a href="'+esc(a[5])+'" target="_blank" rel="noopener noreferrer">'+t("Biography & research","Biografía e investigación")+' ↗</a></div></article>';
     const womenHtml=authors.slice(0,12).map(authorCard).join("");
     const writersHtml=authors.slice(12).map((a,i)=>authorCard(a,i+12)).join("");
     root.innerHTML='<section class="lit-intro" id="lit-intro"><p class="lit-eyebrow">'+t("A WORLD OF BOOKS · VOICES · IDEAS","UN MUNDO DE LIBROS · VOCES · IDEAS")+'</p><h2>'+t("Reading is a way of travelling through other minds.","Leer es viajar por otras formas de pensar.")+'</h2><p>'+t("Literature preserves memory, invents worlds and questions the present. Explore it through genres, authors, historical periods and works that continue to shape our imagination.","La literatura conserva la memoria, inventa mundos y cuestiona el presente. Explórala a través de géneros, autores, épocas y obras que siguen transformando nuestra imaginación.")+'</p></section>'+
@@ -130,5 +130,5 @@
   };
   const switchLanguage=next=>{lang=next==="es"?"es":"en";document.documentElement.lang=lang;document.querySelectorAll("[data-lit-en][data-lit-es]").forEach(el=>{el.textContent=lang==="es"?el.dataset.litEs:el.dataset.litEn});document.querySelectorAll("[data-literature-lang]").forEach(b=>{const active=b.dataset.literatureLang===lang;b.classList.toggle("is-active",active);b.setAttribute("aria-pressed",String(active))});render()};
   document.querySelectorAll("[data-literature-lang]").forEach(b=>b.addEventListener("click",()=>switchLanguage(b.dataset.literatureLang)));
-  render();
+  switchLanguage(lang);
 })();
