@@ -9,3 +9,28 @@
 .op-community form textarea,.community-section form textarea{min-height:72px!important}
 .op-community form button,.community-section form button{padding:7px 11px!important;font-size:12px!important}
 .op-community form input[type="checkbox"],.community-section form input[type="checkbox"]{width:auto!important;padding:0!important}
+
+
+/* Compact community area on editorial pages; article content remains untouched */
+.op-community{
+  max-width:980px!important;
+  margin:28px auto 24px!important;
+  padding:20px!important;
+  border-radius:14px!important;
+}
+.op-community h2{font-size:clamp(22px,2.4vw,29px)!important;margin-bottom:6px!important}
+.op-community>p{margin:6px 0!important;line-height:1.45!important}
+.op-community-grid{gap:14px!important;margin-top:14px!important}
+.op-community-panel{padding:14px!important;border-radius:11px!important}
+.op-community-panel h3{font-size:18px!important;margin:0 0 7px!important}
+.op-community-item{padding:9px 0!important}
+.op-community-item time{margin:2px 0 5px!important}
+.op-community-item p{font-size:13px!important;line-height:1.45!important;margin:3px 0!important}
+.op-community-actions{gap:7px!important;margin:10px 0!important}
+.op-community-status{min-height:18px!important;font-size:12px!important}
+.op-community .op-community-review-list{margin-top:8px!important}
+@media(max-width:760px){
+  .op-community{margin:22px 10px 18px!important;padding:14px!important}
+  .op-community-grid{gap:10px!important}
+  .op-community-panel{padding:12px!important}
+}
