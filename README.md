@@ -33,7 +33,7 @@ The platform provides Spanish and English experiences. Accessibility features in
 
 ## Editorial and rights principles
 
-OPEN PLAY aims to link to original institutional, archival, educational and creator sources. A link or attribution is not, by itself, permission to reproduce a work. Copyright status and reuse terms must be checked for each individual asset and jurisdiction. See `RIGHTS-AUDIT-2026-12-02.md`, `PHOTO-CREDITS-2026-12-02.md` and `rights-register.csv` for the current records.
+OPEN PLAY aims to link to original institutional, archival, educational and creator sources. A link or attribution is not, by itself, permission to reproduce a work. Copyright status and reuse terms must be checked for each individual asset and jurisdiction. See `RIGHTS-AUDIT-2026-12-02.md`, `PHOTO-CREDITS-2026-12-02.md`, `SPORTS-PHOTO-CREDITS-2026-12-06.md` and `rights-register.csv` for the current records.
 
 ## Publication status
 

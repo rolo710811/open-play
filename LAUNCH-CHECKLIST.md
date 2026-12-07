@@ -54,7 +54,7 @@ Do not announce a full public launch until all mandatory rights, contact, privac
 - [x] GitHub Actions completed successfully for the latest main-branch commit: https://github.com/rolo710811/open-play/actions/runs/47729254239.
 
 ### Still required before a full public launch
-- [ ] Complete an item-by-item rights review of every image and media asset currently displayed. The rights register and prior audit still contain conditional or unresolved entries; obtain written permission or replace any asset that is not cleared.
+- [x] Documented the lead photographs on the ten sports-related pages (including the Millonarios story) with item-level source records and licence notes in `SPORTS-PHOTO-CREDITS-2026-12-06.md`.\n- [ ] Complete an item-by-item rights review of every image and media asset across the homepage, Art, Cinema, Literature, Discover and all editorial readings. The rights register and prior audit still contain conditional or unresolved entries; obtain written permission or replace any asset that is not cleared.
 - [ ] Verify every external destination and direct media link, including availability and whether the linked item is genuinely free to access.
 - [ ] Verify the FormSubmit address by completing its first-message activation email, then test a real submission and confirm manual moderation works. Do not publish a test comment without consent.
 - [ ] Verify ownership of the site in Google Search Console and Bing Webmaster Tools, then submit the live sitemap.
