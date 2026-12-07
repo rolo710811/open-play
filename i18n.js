@@ -1,5 +1,34 @@
 (() => {
   const dictionary = {
+    "Ver todas las áreas →": "View all areas →",
+    "Explorar área →": "Explore area →",
+    "Volver a la portada": "Back to the homepage",
+    "Un universo para explorar": "A universe to explore",
+    "Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.": "Explore OPEN PLAY's cultural disciplines, collections, archives and experiences. Each area brings together selected resources for discovery and deeper exploration.",
+    "Explora nuestras áreas": "Explore our areas",
+    "Una portada para descubrir; espacios especializados para profundizar.": "A place to discover; dedicated spaces to explore in depth.",
+    "Ver todas las áreas": "View all areas →",
+    "Arte y cultura": "Art & culture",
+    "Obras, artistas y museos del mundo": "Artworks, artists and museums from around the world",
+    "Fotografía": "Photography",
+    "Autores, archivos y cultura visual": "Photographers, archives and visual culture",
+    "Cine y audiovisual": "Cinema & audiovisual",
+    "Historia, películas y realizadores": "Film history, movies and filmmakers",
+    "Música": "Music",
+    "Géneros, historias y descubrimientos": "Genres, stories and discoveries",
+    "Diseño e innovación": "Design & innovation",
+    "Ideas que transforman la vida cotidiana": "Ideas that shape everyday life",
+    "Historia e ideas": "History & ideas",
+    "Sociedades, acontecimientos y voces": "Societies, events and voices",
+    "Literatura y libros": "Literature & books",
+    "Autores, obras y bibliotecas": "Authors, works and libraries",
+    "Ciencia y conocimiento": "Science & knowledge",
+    "Preguntar, investigar y comprender": "Question, investigate and understand",
+    "Deportes": "Sports",
+    "Historias, disciplinas y cultura deportiva": "Stories, disciplines and sporting culture",
+    "Explorar área": "Explore area →",
+    "¿Buscas algo específico?": "Looking for something specific?",
+    "Abre el directorio completo de temas.": "Open the complete topic directory.",
     "Lo importante no es saber, sino saber quién sabe": "The important thing is not to know, but to know who knows",
     "«Lo importante no es saber, sino saber quién sabe».": "“The important thing is not to know, but to know who knows.”",
     "— Atribuida a Les Luthiers": "— Attributed to Les Luthiers",
@@ -2138,8 +2167,8 @@
     [document.querySelector(".brand"),"aria-label","OPEN PLAY inicio","OPEN PLAY home"]
   ];
   const attrOriginals = attrs.map(([el,attr,es]) => [el,attr,es]);
-  const titleEs = "OPEN PLAY — Cultura, pensamiento y creación";
-  const titleEn = "OPEN PLAY — Culture, thought & creation";
+  const titleEs = document.querySelector(".explore-directory-intro") ? "Explorar OPEN PLAY — Áreas culturales y conocimiento" : "OPEN PLAY — Cultura, arte, ideas y descubrimiento";
+  const titleEn = document.querySelector(".explore-directory-intro") ? "Explore OPEN PLAY — Culture, arts and knowledge" : "OPEN PLAY — Culture, art, ideas & discovery";
   const descEs = "OPEN PLAY: un espacio para explorar el pensamiento, la imaginación y las expresiones culturales que dan sentido a nuestra experiencia humana.";
   const descEn = "OPEN PLAY: a space to explore thought, imagination and cultural expressions that give meaning to the human experience.";
   const setLanguage = lang => {
