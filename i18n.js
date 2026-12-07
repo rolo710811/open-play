@@ -16,7 +16,7 @@
     "Sports Challenge · Reto deportivo": "Sports Challenge",
     "Soccer, fútbol americano, baloncesto, tenis, automovilismo y mucho más. Pon a prueba tus reglas, memoria y cultura deportiva.": "Soccer, American football, basketball, tennis, motorsport and much more. Test your knowledge of rules, sporting history and culture.",
     "Entrar al reto deportivo": "Enter the sports challenge",
-    "Empieza con un nivel fácil y avanza hasta el desafío experto. Cada respuesta te deja algo nuevo.": "Start at an easy level and work your way up to expert. Every answer teaches you something new."
+    "Empieza con un nivel fácil y avanza hasta el desafío experto. Cada respuesta te deja algo nuevo.": "Start at an easy level and work your way up to expert. Every answer teaches you something new.",
 
     "Explore video & cinema, film history, directors and genres": "Explorar video y cine, historia del cine, directores y géneros",
     "Explore literature, women writers, authors and genres": "Explorar literatura, escritoras, autores y géneros",
