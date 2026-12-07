@@ -14,7 +14,10 @@
   const make = (tag, className, text) => { const el=document.createElement(tag); if(className) el.className=className; if(text!==undefined) el.textContent=text; return el; };
   const load = async () => {
     const main=document.querySelector("main");
-    if(!main || document.getElementById("descubrir")) return;
+    const currentPage=location.pathname.split("/").pop() || "index.html";
+    // This catalogue belongs only to the dedicated Discover by Topic page.
+    // Never append the full directory to the homepage or other sections.
+    if(currentPage!=="descubrir.html" || !main || document.getElementById("descubrir")) return;
     const controller=new AbortController();
     const fetchTimeout=setTimeout(()=>controller.abort(),10000);
     let data;
