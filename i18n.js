@@ -2160,7 +2160,7 @@
   };
   collect(document.body);
   const attrs = [
-    [document.getElementById("search"),"placeholder","Buscar títulos, historia, deportes...","Search titles, history, sports..."],
+    [document.getElementById("search"),"placeholder","Buscar en OPEN PLAY...","Search OPEN PLAY..."],
     [document.getElementById("search"),"aria-label","Buscar contenido","Search content"],
     [document.querySelector(".main-nav"),"aria-label","Navegación principal","Main navigation"],
     [document.querySelector(".accessibility-panel"),"aria-label","Preferencias de accesibilidad","Accessibility preferences"],
