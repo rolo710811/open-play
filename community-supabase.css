@@ -65,8 +65,8 @@
 .op-community .op-community-panel h3{font-size:15px!important;margin:0 0 6px!important}
 .op-community .op-community-item{padding:7px 0!important}
 .op-community .op-community-item p{font-size:12px!important;line-height:1.4!important}
-.op-community .op-community form label{margin:5px 0 3px!important;font-size:11px!important}
-.op-community .op-community form input:not([type="checkbox"]),.op-community form select,.op-community form textarea{padding:6px 8px!important;font-size:12px!important}
+.op-community form label{margin:5px 0 3px!important;font-size:11px!important}
+.op-community form input:not([type="checkbox"]),.op-community form select,.op-community form textarea{padding:6px 8px!important;font-size:12px!important}
 .op-community .op-community form textarea{min-height:52px!important}
 .op-community .op-community form button{padding:6px 9px!important;font-size:11px!important}
 @media(max-width:760px){
