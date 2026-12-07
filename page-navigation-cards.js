@@ -7,13 +7,15 @@ if(!cards&&path!=="sports.html"&&path!=="index.html"&&path!=="explorar.html"&&pa
  if(navItems.length){
    cards=navItems.map(a=>[a.textContent.trim(),"Accede directamente a esta sección de la página.",a.getAttribute("href"),image]);
  }else if(main){
-   const sections=[...main.querySelectorAll("section[id]")].filter(section=>{
-     if(section.closest("section")||section.matches(".soccer-hero,.lit-hero,.sports-hub-hero,.archive-hero,.sports-challenge-hero,.op-section-index,.page-discovery-cards"))return false;
+   const sections=[...main.querySelectorAll("section")].filter(section=>{
+     if(section.closest("section")||section.matches(".soccer-hero,.lit-hero,.sports-hub-hero,.archive-hero,.sports-challenge-hero,.op-section-index,.page-discovery-cards,.op-topic-timeline"))return false;
      return Boolean(section.querySelector("h2,h3"));
    });
+   const used=new Set([...document.querySelectorAll("[id]")].map(node=>node.id));
    cards=sections.map(section=>{
      const heading=section.querySelector(".section-head h2,.soccer-section-head h2,h2,h3");
-     const title=(heading?.textContent||section.id).replace(/\\s+/g," ").trim();
+     const title=(heading?.textContent||section.id||"Sección").replace(/\\s+/g," ").trim();
+     if(!section.id){const base=title.normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"seccion";let id=base,n=2;while(used.has(id))id=base+"-"+n++;section.id=id;used.add(id);}
      return [title,"Explora las ideas, recursos y contenidos de esta sección.","#"+section.id,image];
    });
  }
