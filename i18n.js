@@ -1,5 +1,10 @@
 (() => {
   const dictionary = {
+    "Ver todas las áreas →": "View all areas →",
+    "Explorar área →": "Explore area →",
+    "Volver a la portada": "Back to the homepage",
+    "Un universo para explorar": "A universe to explore",
+    "Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.": "Explore OPEN PLAY's cultural disciplines, collections, archives and experiences. Each area brings together selected resources for discovery and deeper exploration.",
     "Explora nuestras áreas": "Explore our areas",
     "Una portada para descubrir; espacios especializados para profundizar.": "A place to discover; dedicated spaces to explore in depth.",
     "Ver todas las áreas": "View all areas →",
