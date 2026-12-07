@@ -52,8 +52,12 @@
         const heading = headingFor(section);
         const title = clean(heading?.textContent);
         if (!title) return;
+        const esHeading = section.querySelector('[data-panel="es"] h2,[data-panel="es"] h3');
+        const enHeading = section.querySelector('[data-panel="en"] h2,[data-panel="en"] h3');
+        const esTitle = clean(esHeading?.textContent || heading.dataset.es || title);
+        const enTitle = clean(enHeading?.textContent || heading.dataset.en || title);
         const id = ensureId(section, title);
-        items.push({node: section, title, es: heading.dataset.es || title, en: heading.dataset.en || title, id});
+        items.push({node: section, title, es: esTitle, en: enTitle, id});
       });
       if (path === "sports-archive.html") {
         main.querySelectorAll(".archive-grid .archive-card").forEach(card => {
