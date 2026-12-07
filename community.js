@@ -31,8 +31,8 @@
       const raw=await response.text();
       let result={};
       try{result=JSON.parse(raw);}catch{}
-      if(!response.ok||!(result.success==="true"||result.success===true)){
-        const reason=typeof result.message==="string"&&result.message.trim()?result.message.trim():"HTTP "+response.status;
+      if(!response.ok||result.success!==true){
+        const reason=[result.message,result.body&&result.body.message].find(value=>typeof value==="string"&&value.trim())||"HTTP "+response.status;
         throw new Error(reason);
       }
       form.reset();status.textContent=msg("Tu comentario fue recibido y está pendiente de revisión. Gracias por participar.","Your comment was received and is awaiting review. Thank you for taking part.");
