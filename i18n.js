@@ -1,6 +1,8 @@
 (() => {
   const dictionary = {
     "Lo importante no es saber, sino saber quién sabe": "The important thing is not to know, but to know who knows",
+    "«Lo importante no es saber, sino saber quién sabe».": "“The important thing is not to know, but to know who knows.”",
+    "— Atribuida a Les Luthiers": "— Attributed to Les Luthiers",
     "Atribuida a Les Luthiers": "Attributed to Les Luthiers",
     "Retos y juegos de conocimiento": "Knowledge challenges and games",
     "JUEGA · DESCUBRE · APRENDE": "PLAY · DISCOVER · LEARN",
