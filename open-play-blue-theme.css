@@ -1625,3 +1625,18 @@ footer a:not(.btn):hover{
  color:#ffffff!important;
  text-decoration-thickness:2px;
 }
+
+/* Arte y cultura: atlas editorial ampliado */
+#arte-cultura .art-resource-groups{display:grid;gap:42px;margin:34px 0 30px}
+#arte-cultura .art-resource-group{padding:26px 28px 30px;background:linear-gradient(135deg,rgba(25,54,78,.82),rgba(12,29,45,.72));border:1px solid #3e607b;border-left:4px solid #8fc5ed;border-radius:5px}
+#arte-cultura .art-resource-heading{margin:0 0 22px}
+#arte-cultura .art-resource-heading h3{margin:9px 0 10px;color:#fff;font:600 clamp(22px,3vw,30px)/1.2 'Space Grotesk';letter-spacing:-.025em}
+#arte-cultura .art-resource-heading>p:last-child{max-width:900px;margin:0;color:#e0eaf3;font-size:14px;line-height:1.85}
+#arte-cultura .art-resource-card{background:linear-gradient(145deg,#1b3851,#122a40);border:1px solid #456782;min-height:112px}
+#arte-cultura .art-resource-card strong{color:#fff;font-size:15px}
+#arte-cultura .art-resource-card small{color:#e0eaf3;font-size:13px;line-height:1.8}
+#arte-cultura .art-resource-card .service-mark{color:#c2e4fb}
+#arte-cultura .art-resource-card>i{color:#c2e4fb;font-size:18px}
+#arte-cultura .art-resource-card:hover{border-color:#a8d2f2;background:linear-gradient(145deg,#254c6b,#17344e);transform:translateY(-2px)}
+#arte-cultura .art-resource-note{padding:18px 22px;margin:8px 0 28px;border:1px solid #456782;background:#102438;color:#dce8f2;font-size:12px;line-height:1.8}
+@media(max-width:650px){#arte-cultura .art-resource-group{padding:21px 17px}#arte-cultura .art-resource-groups{gap:24px}#arte-cultura .art-resource-card{min-height:0}}
