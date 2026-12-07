@@ -12,10 +12,10 @@ Last updated: 2026-12-02
 - [ ] Verify every image, thumbnail, illustration, video embed and third-party media item against its exact source record and licence.
 - [ ] Obtain written permission or replace any item whose licence/permission cannot be confirmed.
 - [ ] Confirm attribution and share-alike obligations for Creative Commons items.
-- [ ] Add a dedicated privacy/copyright contact email or suitable private contact channel.
+- [x] Add a dedicated privacy/copyright contact email or suitable private contact channel: rolocamelo2028@gmail.com.
 - [ ] Have the privacy, terms and copyright wording reviewed for the actual operating model and relevant jurisdictions.
 - [ ] Review all external links and confirm they point to legitimate official or institutional destinations.
-- [ ] Add a public correction and takedown procedure.
+- [x] Add a public correction and takedown procedure in legal.html, with a contact route and review process.
 
 ## Analytics and search tools — not yet connected
 - [ ] Create/confirm Google Search Console property for https://openplayculture.com/ and verify ownership.
@@ -37,3 +37,31 @@ Last updated: 2026-12-02
 
 ## Launch decision
 Do not announce a full public launch until all mandatory rights, contact, privacy, indexing and accessibility checks above are completed. A green checklist is an operational target, not a legal guarantee or certification.
+
+
+## Technical review update — 6 December 2026
+
+### Completed in the repository
+- [x] Confirmed the custom-domain file contains `openplayculture.com`.
+- [x] Confirmed that all 17 published HTML pages have a page title, meta description and canonical URL.
+- [x] Added `cinema.html` to the canonical sitemap and removed query-string variants that shared the same canonical reading page.
+- [x] Checked local file links across the HTML pages; all referenced local files resolve to repository files.
+- [x] Repaired the sports-page footer links to the top of the page by adding a consistent top anchor.
+- [x] Confirmed that homepage anchors created dynamically by `discover.js`, `design.js` and `international-culture.js`, and Literature anchors created by `literature-page.js`, have corresponding script-generated sections.
+- [x] Added Cinema and Literature pages and their CSS/JavaScript assets to the service-worker shell.
+- [x] Updated cache matching so versioned asset URLs can use the current shell cache.
+- [x] Removed literal escaped newline characters from `legal.html` and `lecturas.html` that could disrupt HTML parsing.
+- [x] GitHub Actions completed successfully for the latest main-branch commit: https://github.com/rolo710811/open-play/actions/runs/47729254239.
+
+### Still required before a full public launch
+- [ ] Complete an item-by-item rights review of every image and media asset currently displayed. The rights register and prior audit still contain conditional or unresolved entries; obtain written permission or replace any asset that is not cleared.
+- [ ] Verify every external destination and direct media link, including availability and whether the linked item is genuinely free to access.
+- [ ] Verify the FormSubmit address by completing its first-message activation email, then test a real submission and confirm manual moderation works. Do not publish a test comment without consent.
+- [ ] Verify ownership of the site in Google Search Console and Bing Webmaster Tools, then submit the live sitemap.
+- [ ] If Google Analytics 4 is desired, provide the Measurement ID and choose a consent approach first. Update the privacy disclosure before enabling non-essential tracking.
+- [ ] Test the live custom domain, HTTPS, mobile and desktop layouts, keyboard navigation, screen readers, zoom, contrast, reduced motion, PWA installation and offline behavior in real browsers.
+- [ ] Review English and Spanish indexability, Open Graph metadata and structured data page by page.
+- [ ] Obtain a qualified privacy/terms review for the actual operating model and relevant visitor jurisdictions.
+
+### Launch assessment
+The repository has a successful main-branch deployment workflow and the core technical corrections above are committed. This does not certify that every external link, image right, browser behavior or live-domain configuration has been independently verified. Treat the site as a pre-launch/beta release until the outstanding rights, form activation, indexing, privacy and hands-on accessibility checks are complete.
