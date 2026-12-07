@@ -56,11 +56,10 @@
         items.push({node: section, title, es: heading.dataset.es || title, en: heading.dataset.en || title, id});
       });
       if (path === "sports-archive.html") {
-        main.querySelectorAll(".archive-content article").forEach(article => {
-          const heading = article.querySelector("h2,h3,h4");
-          const title = clean(heading?.textContent);
-          if (!title) return;
-          items.push({node: article, title, es: heading.dataset.es || title, en: heading.dataset.en || title, id: ensureId(article, title)});
+        main.querySelectorAll(".archive-grid .archive-card").forEach(card => {
+          const title = clean(card.querySelector("h2,h3,h4")?.textContent || card.textContent);
+          const href = card.getAttribute("href");
+          if (title && href) items.push({node: card, title, href});
         });
       }
     }
