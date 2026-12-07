@@ -19,13 +19,17 @@
     root.className = "op-community";
     root.id = "open-play-community";
     root.innerHTML = `
-      <p class="op-community-kicker">OPEN PLAY · COMMUNITY</p>
-      <h2>${t("La conversación continúa aquí","Continue the conversation")}</h2>
-      <p>${t("Comparte una idea, recomienda un recurso o deja una valoración. Las aportaciones se revisan antes de publicarse.","Share an idea, recommend a resource or leave a review. Contributions are moderated before publication.")}</p>
-      <div class="op-community-actions">
-        <button type="button" data-op-like>♡ <span>${t("Me gusta","Like")}</span></button>
-        <button type="button" data-op-share>↗ <span>${t("Compartir","Share")}</span></button>
-        <span class="op-community-status" data-op-event-status role="status" aria-live="polite"></span>
+      <div class="op-community-head">
+        <div class="op-community-heading-copy">
+          <p class="op-community-kicker">OPEN PLAY · COMMUNITY</p>
+          <h2>${t("La conversación continúa aquí","Continue the conversation")}</h2>
+          <p>${t("Comparte una idea, recomienda un recurso o deja una valoración. Las aportaciones se revisan antes de publicarse.","Share an idea, recommend a resource or leave a review. Contributions are moderated before publication.")}</p>
+        </div>
+        <div class="op-community-actions">
+          <button type="button" data-op-like>♡ <span>${t("Me gusta","Like")}</span></button>
+          <button type="button" data-op-share>↗ <span>${t("Compartir","Share")}</span></button>
+          <span class="op-community-status" data-op-event-status role="status" aria-live="polite"></span>
+        </div>
       </div>
       <div class="op-community-grid">
         <div class="op-community-panel">
