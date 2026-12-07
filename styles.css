@@ -1231,3 +1231,34 @@ body.home-page .quick-links,
  .curated-design .design-people-grid{grid-template-columns:1fr}
  .curated-design .design-era{grid-template-columns:1fr;gap:5px}
 }
+
+/* OPEN PLAY · Interactive historical timelines */
+.timeline-atlas{margin:46px 0 8px;padding:30px 0 8px;border-top:1px solid #3b5b75;scroll-margin-top:110px}
+.timeline-atlas .timeline-topline{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.timeline-atlas .timeline-topline .eyebrow{margin:0;color:#a8d2f2;font-size:10px;letter-spacing:1.7px}
+.timeline-atlas .timeline-counter{color:#9bc9e9;font:700 11px "Space Grotesk",sans-serif;letter-spacing:1px}
+.timeline-atlas>h3{margin:12px 0 8px;color:#f3f7fb;font:700 clamp(25px,3.2vw,38px)/1.12 "Space Grotesk",sans-serif;letter-spacing:-1px}
+.timeline-atlas .timeline-intro{max-width:850px;margin:0 0 24px;color:#cbdbe8;font-size:13px;line-height:1.8}
+.timeline-atlas .timeline-track{display:flex;gap:0;overflow-x:auto;padding:8px 2px 18px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#6c94b4 #172d42}
+.timeline-atlas .timeline-point{position:relative;display:flex;flex:0 0 170px;flex-direction:column;align-items:flex-start;gap:10px;min-height:88px;padding:0 15px 0 0;border:0;background:transparent;color:#b9cad8;text-align:left;cursor:pointer;scroll-snap-align:start}
+.timeline-atlas .timeline-point:before{content:"";position:absolute;top:13px;left:0;right:0;height:2px;background:#3b5b75}
+.timeline-atlas .timeline-point:after{content:"";position:absolute;top:7px;left:0;width:12px;height:12px;border:2px solid #7799b6;border-radius:50%;background:#142a3e;z-index:1}
+.timeline-atlas .timeline-point>span{position:relative;z-index:2;display:grid;place-items:center;width:27px;height:27px;border:1px solid #456784;border-radius:50%;background:#173249;color:#a8d2f2;font:700 9px "Space Grotesk"}
+.timeline-atlas .timeline-point small{max-width:155px;color:#aebfd0;font-size:9px;font-weight:800;line-height:1.5;letter-spacing:.5px}
+.timeline-atlas .timeline-point.is-active>span{background:#8fc5ed;color:#102337;border-color:#8fc5ed}
+.timeline-atlas .timeline-point.is-active small{color:#f3f7fb}
+.timeline-atlas .timeline-point:focus-visible{outline:2px solid #8fc5ed;outline-offset:3px}
+.timeline-atlas .timeline-detail{padding:24px;border:1px solid #456784;border-radius:9px;background:linear-gradient(145deg,#19364e,#12283b)}
+.timeline-atlas .timeline-detail-period{color:#9bc9e9;font:700 10px "Space Grotesk";letter-spacing:1.4px}
+.timeline-atlas .timeline-detail h4{margin:9px 0;color:#f4f8fc;font:700 clamp(20px,2.4vw,27px)/1.2 "Space Grotesk"}
+.timeline-atlas .timeline-detail>p{max-width:900px;margin:0;color:#d2e0eb;font-size:13px;line-height:1.85}
+.timeline-atlas .timeline-detail-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.timeline-atlas .timeline-detail-meta>div{display:flex;flex-direction:column;gap:7px;padding:13px 15px;border:1px solid #3a5b76;border-radius:6px;background:#142b40}
+.timeline-atlas .timeline-detail-meta b{color:#9bc9e9;font-size:9px;letter-spacing:1.3px}
+.timeline-atlas .timeline-detail-meta span{color:#e0eaf2;font-size:12px;line-height:1.7}
+.timeline-atlas .timeline-controls{display:flex;justify-content:space-between;gap:12px;margin-top:22px}
+.timeline-atlas .timeline-controls button{padding:10px 14px;border:1px solid #6689a6;border-radius:5px;background:#1c3b54;color:#f1f6fc;font:700 11px "Space Grotesk";cursor:pointer}
+.timeline-atlas .timeline-controls button:disabled{opacity:.35;cursor:not-allowed}
+.timeline-atlas .timeline-controls button:focus-visible{outline:2px solid #8fc5ed;outline-offset:3px}
+.timeline-atlas .timeline-footnote{margin:13px 0 0;color:#9fb5c8;font-size:10px;line-height:1.7}
+@media(max-width:650px){.timeline-atlas{margin-top:32px;padding-top:23px}.timeline-atlas .timeline-point{flex-basis:145px;min-height:82px}.timeline-atlas .timeline-point small{max-width:130px;font-size:8px}.timeline-atlas .timeline-detail{padding:18px}.timeline-atlas .timeline-detail-meta{grid-template-columns:1fr}.timeline-atlas .timeline-controls button{padding:10px;font-size:10px}}
