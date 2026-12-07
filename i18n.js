@@ -1,5 +1,6 @@
 (() => {
   const dictionary = {
+    "Aprender a mirar: estilos, ideas y lenguajes": "Learning to look: styles, ideas and visual languages",
     "Una colección digital no siempre significa que la obra sea de dominio público. Antes de descargar, publicar o reutilizar una imagen, consulta la ficha de la pieza y sus condiciones de derechos.": "A digital collection does not automatically mean an artwork is in the public domain. Before downloading, publishing or reusing an image, check the item's record and rights conditions.",
     "Selección de recursos culturales y educativos: cursos, películas, libros, audiolibros y arte.": "A selection of cultural and educational resources: courses, films, books, audiobooks and art.",
     "Obras y artistas vinculados con el arte moderno y contemporáneo y sus distintas corrientes.": "Artworks and artists connected with modern and contemporary art and its movements.",
