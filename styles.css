@@ -1262,3 +1262,10 @@ body.home-page .quick-links,
 .timeline-atlas .timeline-controls button:focus-visible{outline:2px solid #8fc5ed;outline-offset:3px}
 .timeline-atlas .timeline-footnote{margin:13px 0 0;color:#9fb5c8;font-size:10px;line-height:1.7}
 @media(max-width:650px){.timeline-atlas{margin-top:32px;padding-top:23px}.timeline-atlas .timeline-point{flex-basis:145px;min-height:82px}.timeline-atlas .timeline-point small{max-width:130px;font-size:8px}.timeline-atlas .timeline-detail{padding:18px}.timeline-atlas .timeline-detail-meta{grid-template-columns:1fr}.timeline-atlas .timeline-controls button{padding:10px;font-size:10px}}
+
+/* Rich editorial notes inside the interactive timelines */
+.timeline-atlas .timeline-extra{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:13px}
+.timeline-atlas .timeline-extra>div{padding:15px 16px;border:1px solid #385873;border-radius:7px;background:#10263a}
+.timeline-atlas .timeline-extra b{display:block;margin-bottom:8px;color:#9bc9e9;font-size:9px;letter-spacing:1.25px}
+.timeline-atlas .timeline-extra p{margin:0;color:#d2e0eb;font-size:12px;line-height:1.8}
+@media(max-width:650px){.timeline-atlas .timeline-extra{grid-template-columns:1fr}}
