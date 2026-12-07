@@ -2167,8 +2167,8 @@
     [document.querySelector(".brand"),"aria-label","OPEN PLAY inicio","OPEN PLAY home"]
   ];
   const attrOriginals = attrs.map(([el,attr,es]) => [el,attr,es]);
-  const titleEs = "OPEN PLAY — Cultura, pensamiento y creación";
-  const titleEn = "OPEN PLAY — Culture, thought & creation";
+  const titleEs = document.querySelector(".explore-directory-intro") ? "Explorar OPEN PLAY — Áreas culturales y conocimiento" : "OPEN PLAY — Cultura, arte, ideas y descubrimiento";
+  const titleEn = document.querySelector(".explore-directory-intro") ? "Explore OPEN PLAY — Culture, arts and knowledge" : "OPEN PLAY — Culture, art, ideas & discovery";
   const descEs = "OPEN PLAY: un espacio para explorar el pensamiento, la imaginación y las expresiones culturales que dan sentido a nuestra experiencia humana.";
   const descEn = "OPEN PLAY: a space to explore thought, imagination and cultural expressions that give meaning to the human experience.";
   const setLanguage = lang => {
