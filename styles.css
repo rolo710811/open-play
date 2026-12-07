@@ -954,3 +954,24 @@ main>.section{width:100%;max-width:none;margin-inline:auto;padding:clamp(54px,6v
  .nav-group[open]>.nav-menu{display:grid!important}
  .nav-menu a{min-height:44px!important;padding:11px 12px!important;font-size:13px!important;border-bottom:1px solid #e3edf6!important}
 }
+
+
+/* OPEN PLAY COMMUNITY — final compact form sizing across homepage and editorial pages.
+   Editorial copy, headings and article media are intentionally untouched. */
+.community-form-panel{padding:16px!important}
+#community-form{gap:6px!important;margin-top:10px!important}
+#community-form label:not(.community-consent){font-size:12px!important;margin-top:2px!important}
+#community-form input:not([type="checkbox"]),#community-form select,#community-form textarea{min-height:36px!important;padding:7px 9px!important;font-size:13px!important;line-height:1.35!important}
+#community-form textarea{min-height:64px!important}
+.community-consent{gap:7px!important;margin:5px 0!important;font-size:11px!important;line-height:1.4!important}
+.community-consent input{min-width:15px!important;min-height:15px!important}
+.community-submit{padding:7px 11px!important;font-size:12px!important}
+.community-form-status{min-height:1.2em!important;font-size:12px!important}
+.community-privacy{font-size:10px!important;line-height:1.4!important}
+.op-community .op-community-panel{padding:16px!important}
+.op-community form{gap:6px!important}
+.op-community form label{margin:6px 0 3px!important;font-size:11px!important}
+.op-community form input:not([type="checkbox"]),.op-community form select,.op-community form textarea{min-height:36px!important;padding:7px 9px!important;font-size:13px!important;line-height:1.35!important}
+.op-community form textarea{min-height:64px!important}
+.op-community form button{padding:7px 11px!important;font-size:12px!important}
+.op-community .op-community-consent{font-size:11px!important;line-height:1.4!important}
