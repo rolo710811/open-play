@@ -77,7 +77,11 @@
     '<p class="disclaimer" data-es="Selección editorial de instituciones y proyectos culturales. Los enlaces llevan a sus sitios originales; la disponibilidad de imágenes, idiomas y derechos de reutilización depende de cada institución." data-en="An editorial selection of cultural institutions and projects. Links lead to original websites; image availability, languages and reuse rights depend on each institution.">Selección editorial de instituciones y proyectos culturales. Los enlaces llevan a sus sitios originales; la disponibilidad de imágenes, idiomas y derechos de reutilización depende de cada institución.</p>';
   const main = document.querySelector("main");
   const science = document.getElementById("ciencia");
-  if (main && science && !document.getElementById("arte-paises")) main.insertBefore(section, science);
+  const art = document.getElementById("arte-cultura");
+  if (main && !document.getElementById("arte-paises")) {
+    if (science) main.insertBefore(section, science);
+    else if (art) art.insertAdjacentElement("afterend", section);
+  }
   const applyLanguage = lang => {
     section.querySelectorAll("[data-es][data-en]").forEach(el => { el.textContent = el.dataset[lang] || el.dataset.es; });
     const navLink = document.querySelector('.nav-group-arts .nav-menu a[href="#arte-paises"]');
