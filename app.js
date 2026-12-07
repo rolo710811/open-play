@@ -1,5 +1,5 @@
 (() => {
-  const normalize = value => (value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
+  const normalize = value => (value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const search = document.getElementById("search");
   const mainContent = document.querySelector("main");
   const isHomePage = !!document.querySelector(".home-areas");
