@@ -1345,3 +1345,17 @@ html.high-contrast .op-nav-card{border:2px solid #fff}
 @media(max-width:900px){.page-discovery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:620px){.page-discovery-cards{padding:25px 18px 28px}.page-discovery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.op-nav-card{min-height:145px}.op-nav-card span{padding:10px}.op-nav-card strong{font-size:14px}.page-discovery-heading{display:block}}
 @media(max-width:360px){.page-discovery-grid{grid-template-columns:1fr}.op-nav-card{min-height:170px}}
+
+
+/* OPEN PLAY — compact home banner and card-first page rhythm */
+@media (min-width:761px){
+  #inicio > .hero{min-height:530px;padding-top:52px;padding-bottom:58px}
+  #inicio > .quick-links{margin-top:-18px}
+}
+@media (max-width:760px){
+  #inicio > .hero{padding-top:54px!important;padding-bottom:62px!important}
+  #inicio > .quick-links{margin-top:-18px}
+}
+.page-discovery-cards{margin-top:22px}
+.page-discovery-heading{margin-bottom:14px}
+.op-nav-card{min-height:142px}
