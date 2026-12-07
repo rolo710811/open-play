@@ -8,7 +8,7 @@ if(!cards&&path!=="sports.html"&&path!=="index.html"&&path!=="explorar.html"&&pa
    cards=navItems.map(a=>[a.textContent.trim(),"Accede directamente a esta sección de la página.",a.getAttribute("href"),image]);
  }else if(main){
    const sections=[...main.querySelectorAll("section")].filter(section=>{
-     if(section.closest("section")||section.matches(".soccer-hero,.lit-hero,.sports-hub-hero,.archive-hero,.sports-challenge-hero,.op-section-index,.page-discovery-cards,.op-topic-timeline"))return false;
+     if(section.parentElement?.closest("section")||section.matches(".soccer-hero,.lit-hero,.sports-hub-hero,.archive-hero,.sports-challenge-hero,.op-section-index,.page-discovery-cards,.op-topic-timeline"))return false;
      return Boolean(section.querySelector("h2,h3"));
    });
    const used=new Set([...document.querySelectorAll("[id]")].map(node=>node.id));
