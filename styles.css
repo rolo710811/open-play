@@ -1164,3 +1164,17 @@ body.home-page .quick-links,
   #comunidad #community-form{grid-template-columns:1fr!important}
   #comunidad #community-form>*{grid-column:1!important}
 }
+
+
+/* Small brand favicon integrated into the homepage hero title */
+.hero h1 .hero-title-favicon{
+  display:inline-block;
+  width:.48em!important;
+  height:.48em!important;
+  max-width:none!important;
+  object-fit:contain;
+  vertical-align:.02em;
+  margin:0 .06em 0 .02em;
+  border-radius:.12em;
+  box-shadow:0 0 .18em #8fc5ed33;
+}
