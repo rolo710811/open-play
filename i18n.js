@@ -21,6 +21,7 @@
     "Historia contada · Diana Uribe": "History told · Diana Uribe",
     "History in English": "History in English",
     "Literatura y libros": "Literature & books",
+    "Explora literatura, autoras, autores y géneros": "Explore literature, women writers, authors and genres",
     "Aprendizaje y conocimiento": "Learning & knowledge",
     "Ciencia": "Science",
     "Periodismo y actualidad": "Journalism & current affairs",
