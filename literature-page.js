@@ -153,5 +153,6 @@
   };
   const switchLanguage=next=>{lang=next==="es"?"es":"en";document.documentElement.lang=lang;document.querySelectorAll("[data-lit-en][data-lit-es]").forEach(el=>{el.textContent=lang==="es"?el.dataset.litEs:el.dataset.litEn});document.querySelectorAll("[data-literature-lang]").forEach(b=>{const active=b.dataset.literatureLang===lang;b.classList.toggle("is-active",active);b.setAttribute("aria-pressed",String(active))});render()};
   document.querySelectorAll("[data-literature-lang]").forEach(b=>b.addEventListener("click",()=>switchLanguage(b.dataset.literatureLang)));
+  document.querySelectorAll("[data-literature-lang]").forEach(b=>b.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();switchLanguage(b.dataset.literatureLang)}}));
   switchLanguage(lang);
 })();
