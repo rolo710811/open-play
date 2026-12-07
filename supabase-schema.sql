@@ -125,6 +125,9 @@ using (public.open_play_is_admin());
 grant usage on schema public to anon, authenticated;
 grant insert, select on public.community_comments to anon, authenticated;
 grant insert, select on public.community_reviews to anon, authenticated;
+-- Authenticated administrators need these privileges to moderate submissions.
+grant update, delete on public.community_comments to authenticated;
+grant update, delete on public.community_reviews to authenticated;
 grant insert on public.community_events to anon, authenticated;
 grant select, insert, update, delete on public.community_events to authenticated;
 grant select on public.community_admins to authenticated;
