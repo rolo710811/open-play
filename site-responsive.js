@@ -64,9 +64,7 @@
    header.topbar .main-nav .nav-group[open]>.nav-menu>a,header.editorial-top .main-nav .nav-group[open]>.nav-menu>a{display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:145px!important;max-width:240px!important;min-height:44px!important;align-items:center!important;white-space:normal!important}
   }
    @media(min-width:761px){
-    header.topbar .main-nav .nav-menu.op-submenu-panel,
-    header.editorial-top .main-nav .nav-menu.op-submenu-panel,
-    header.op-injected-nav .main-nav .nav-menu.op-submenu-panel{
+    .op-submenu-panel{
      position:fixed!important;top:var(--op-submenu-top,76px)!important;left:0!important;right:auto!important;
      width:100vw!important;max-width:100vw!important;min-width:100vw!important;
      display:flex!important;flex-flow:row nowrap!important;align-items:stretch!important;justify-content:flex-start!important;
@@ -76,9 +74,7 @@
      background:#101d2a!important;border:1px solid #355675!important;border-top:0!important;
      box-shadow:0 16px 30px #0008!important;
     }
-    header.topbar .main-nav .nav-menu.op-submenu-panel>a,
-    header.editorial-top .main-nav .nav-menu.op-submenu-panel>a,
-    header.op-injected-nav .main-nav .nav-menu.op-submenu-panel>a{
+    .op-submenu-panel>a{
      display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:145px!important;max-width:240px!important;
      min-height:44px!important;align-items:center!important;white-space:normal!important;
     }
@@ -123,17 +119,28 @@
     const glyph=button.querySelector(".menu-glyph");if(glyph)glyph.textContent=open?"×":"☰";
    });
    const updateSubmenu=group=>{
-     const panel=group.querySelector(":scope > .nav-menu");
-     if(!panel)return;
-     if(group.open && window.innerWidth>760){
-      const rect=header.getBoundingClientRect();
-      panel.classList.add("op-submenu-panel");
-      panel.style.setProperty("--op-submenu-top",Math.round(rect.bottom)+"px");
-     }else{
-      panel.classList.remove("op-submenu-panel");
-      panel.style.removeProperty("--op-submenu-top");
+    const panel=group.__opMenuPanel || group.querySelector(":scope > .nav-menu");
+    if(!panel)return;
+    group.__opMenuPanel=panel;
+    if(group.open && window.innerWidth>760){
+     if(!panel.__opPlaceholder){
+      panel.__opPlaceholder=document.createComment("OPEN PLAY submenu position");
+      panel.parentNode.insertBefore(panel.__opPlaceholder,panel);
      }
-    };
+     document.body.appendChild(panel);
+     panel.classList.add("op-submenu-panel");
+     const rect=header.getBoundingClientRect();
+     panel.style.setProperty("--op-submenu-top",Math.round(rect.bottom)+"px");
+    }else{
+     panel.classList.remove("op-submenu-panel");
+     panel.style.removeProperty("--op-submenu-top");
+     if(panel.__opPlaceholder && panel.__opPlaceholder.parentNode){
+      panel.__opPlaceholder.parentNode.insertBefore(panel,panel.__opPlaceholder);
+      panel.__opPlaceholder.remove();
+     }
+     panel.__opPlaceholder=null;
+    }
+   };
     nav.querySelectorAll("details.nav-group").forEach(group=>group.addEventListener("toggle",()=>{
      if(group.open)nav.querySelectorAll("details.nav-group").forEach(other=>{if(other!==group)other.open=false;});
      updateSubmenu(group);
@@ -141,7 +148,7 @@
     }));
    nav.addEventListener("click",event=>{if(event.target.closest("a")&&window.matchMedia("(max-width:1000px)").matches)close();});
    document.addEventListener("keydown",event=>{if(event.key==="Escape"){close();nav.querySelectorAll("details[open]").forEach(d=>d.open=false);}});
-   document.addEventListener("click",event=>{if(!header.contains(event.target)){nav.querySelectorAll("details[open]").forEach(d=>d.open=false);}});
+   document.addEventListener("click",event=>{const openPanel=document.querySelector(".op-submenu-panel");if(!header.contains(event.target)&&!(openPanel&&openPanel.contains(event.target))){nav.querySelectorAll("details[open]").forEach(d=>d.open=false);}});
    window.addEventListener("resize",()=>{if(!window.matchMedia("(max-width:1000px)").matches)close();},{passive:true});
   }
  });
