@@ -95,6 +95,8 @@
   let nav=header.querySelector(".main-nav");
   const brand=header.querySelector(".brand,.soccer-brand,.sports-hub-brand,.sports-challenge-brand,.challenge-brand");
   if(brand)brand.classList.add("brand");
+  // On every internal page, the OPEN PLAY wordmark is a reliable route back to the homepage.
+  if(brand && !document.body.hasAttribute("data-op-home")) brand.setAttribute("href","index.html");
   if(!nav){
    nav=header.querySelector("nav");
    if(nav){nav.classList.add("main-nav");nav.classList.add("op-generated-nav");}
