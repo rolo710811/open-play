@@ -596,3 +596,44 @@ header.editorial-top > .search-wrap input{
     border-radius:8px!important;
   }
 }
+
+
+/* Horizontal submenu row on desktop, laptop and tablet.
+   The compact navigation may remain stacked, but each opened submenu
+   lays its links out side-by-side below its category label. */
+@media (min-width:761px){
+  header.topbar .main-nav .nav-group[open]>.nav-menu,
+  header.editorial-top .main-nav .nav-group[open]>.nav-menu{
+    display:flex!important;
+    flex-flow:row nowrap!important;
+    align-items:stretch!important;
+    justify-content:flex-start!important;
+    gap:8px!important;
+    position:static!important;
+    width:100%!important;
+    max-width:100%!important;
+    min-width:0!important;
+    max-height:none!important;
+    overflow-x:auto!important;
+    overflow-y:hidden!important;
+    white-space:nowrap!important;
+    grid-template-columns:none!important;
+    padding:10px!important;
+    margin:6px 0 10px!important;
+    box-sizing:border-box!important;
+  }
+  header.topbar .main-nav .nav-group[open]>.nav-menu>a,
+  header.editorial-top .main-nav .nav-group[open]>.nav-menu>a{
+    display:flex!important;
+    flex:0 0 auto!important;
+    width:auto!important;
+    min-width:145px!important;
+    max-width:240px!important;
+    min-height:44px!important;
+    white-space:normal!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    border-radius:8px!important;
+    padding:10px 13px!important;
+  }
+}
