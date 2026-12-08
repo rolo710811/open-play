@@ -563,3 +563,36 @@ header.editorial-top > .search-wrap input{
   }
 }
 
+
+
+/* Desktop dropdowns: display submenu links horizontally in a single flowing row. */
+@media (min-width:761px){
+  header.topbar .main-nav .nav-menu,
+  header.editorial-top .main-nav .nav-menu{
+    display:none!important;
+    flex-flow:row wrap!important;
+    align-items:stretch!important;
+    justify-content:flex-start!important;
+    gap:8px!important;
+    padding:18px 24px!important;
+  }
+  header.topbar .main-nav .nav-group[open]>.nav-menu,
+  header.editorial-top .main-nav .nav-group[open]>.nav-menu,
+  header.topbar .main-nav .nav-group:hover>.nav-menu,
+  header.editorial-top .main-nav .nav-group:hover>.nav-menu,
+  header.topbar .main-nav .nav-group:focus-within>.nav-menu,
+  header.editorial-top .main-nav .nav-group:focus-within>.nav-menu{
+    display:flex!important;
+  }
+  header.topbar .main-nav .nav-menu>a,
+  header.editorial-top .main-nav .nav-menu>a{
+    flex:0 1 auto!important;
+    width:auto!important;
+    min-width:150px!important;
+    max-width:260px!important;
+    min-height:46px!important;
+    white-space:normal!important;
+    border:1px solid rgba(143,197,237,.22)!important;
+    border-radius:8px!important;
+  }
+}
