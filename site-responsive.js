@@ -87,6 +87,66 @@
   .op-back-to-top{position:fixed!important;left:22px!important;right:auto!important;bottom:22px!important;top:auto!important;z-index:10020!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:46px!important;padding:0 17px!important;border:1px solid #8fc5ed!important;border-radius:999px!important;background:linear-gradient(135deg,#1b4565,#102b43)!important;color:#f4f9ff!important;box-shadow:0 8px 26px #0008!important;font:700 12px/1 Manrope,Arial,sans-serif!important;cursor:pointer!important}
   .op-back-to-top[hidden]{display:none!important}
   @media(max-width:760px){.op-back-to-top{left:12px!important;right:auto!important;bottom:12px!important;min-height:44px!important;padding:0 14px!important;font-size:11px!important}}
+
+  /* Unified editorial banners: bring thematic and discovery pages in line with Literature. */
+  main>.thematic-page-intro,
+  main>.explore-directory-intro{
+   position:relative!important;isolation:isolate!important;display:grid!important;
+   grid-template-columns:minmax(0,1.05fr) minmax(260px,.95fr)!important;
+   align-items:center!important;min-height:570px!important;
+   padding:70px clamp(22px,8vw,130px)!important;overflow:hidden!important;
+   background:radial-gradient(ellipse at 78% 48%,rgba(85,133,169,.34),transparent 43%),linear-gradient(130deg,#0d1b2b,#142c42 70%,#0b1929)!important;
+   border-bottom:1px solid #355675!important;box-sizing:border-box!important;
+  }
+  main>.thematic-page-intro:after,
+  main>.explore-directory-intro:after{
+   content:""!important;position:absolute!important;z-index:0!important;pointer-events:none!important;
+   right:2%!important;top:4%!important;width:min(48%,700px)!important;height:92%!important;
+   opacity:.62!important;
+   background:linear-gradient(90deg,#0d1b2b 0%,rgba(13,27,43,.12) 42%,rgba(13,27,43,0) 100%),url("images/openplay/hero-culture-blue.svg") center right/contain no-repeat!important;
+  }
+  main>.thematic-page-intro>.thematic-page-intro-inner,
+  main>.explore-directory-intro>div{
+   position:relative!important;z-index:2!important;width:100%!important;max-width:760px!important;
+   margin:0!important;min-width:0!important;
+  }
+  main>.thematic-page-intro .explore-back-link,
+  main>.explore-directory-intro .explore-back-link{
+   display:inline-flex!important;margin:0 0 22px!important;color:#cbd8e4!important;
+  }
+  main>.thematic-page-intro .eyebrow,
+  main>.explore-directory-intro .eyebrow{
+   color:#8fc5ed!important;font:600 10px/1.5 "Space Grotesk",sans-serif!important;
+   letter-spacing:.2em!important;
+  }
+  main>.thematic-page-intro h1,
+  main>.explore-directory-intro h1{
+   max-width:850px!important;margin:18px 0 20px!important;
+   color:#f2f7fc!important;font:700 clamp(48px,6.4vw,82px)/.96 "Space Grotesk",sans-serif!important;
+   letter-spacing:-.065em!important;
+  }
+  main>.thematic-page-intro p:last-child,
+  main>.explore-directory-intro>div>p:last-child{
+   max-width:640px!important;color:#c8d8e5!important;font-size:15px!important;line-height:1.9!important;
+  }
+  @media(max-width:760px){
+   main>.thematic-page-intro,main>.explore-directory-intro{
+    grid-template-columns:minmax(0,1fr)!important;min-height:500px!important;
+    padding:48px 22px 190px!important;
+   }
+   main>.thematic-page-intro:after,main>.explore-directory-intro:after{
+    top:auto!important;bottom:-8%!important;right:-9%!important;width:92%!important;height:235px!important;
+    opacity:.34!important;background-position:center right!important;
+   }
+   main>.thematic-page-intro h1,main>.explore-directory-intro h1{
+    font-size:clamp(42px,11vw,62px)!important;letter-spacing:-.055em!important;
+   }
+   main>.thematic-page-intro p:last-child,
+   main>.explore-directory-intro>div>p:last-child{font-size:14px!important;line-height:1.75!important}
+  }
+  @media(prefers-reduced-motion:reduce){
+   main>.thematic-page-intro,main>.explore-directory-intro{scroll-behavior:auto!important}
+  }
  `;
  document.head.appendChild(style);
 
