@@ -751,3 +751,18 @@ header.editorial-top > .search-wrap input{
     backdrop-filter: none !important;
   }
 }
+
+
+/* Remove the legacy decorative OPEN PLAY / EXPLORE CULTURE labels
+   injected above desktop submenu links. They were overlapping the controls. */
+@media (min-width:701px) {
+  header.topbar .main-nav > .nav-group > .nav-menu::before,
+  header.editorial-top .main-nav > .nav-group > .nav-menu::before {
+    content: none !important;
+    display: none !important;
+  }
+  header.topbar .main-nav > .nav-group[open] > .nav-menu,
+  header.editorial-top .main-nav > .nav-group[open] > .nav-menu {
+    padding-top: 12px !important;
+  }
+}
