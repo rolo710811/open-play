@@ -325,3 +325,18 @@
  }
 })();
 /* Homepage brand navigation verified for internal-page headers. */
+
+
+/* OPEN PLAY — shared floating tools on every page using the responsive shell. */
+(()=>{
+ const loadShared=(file,version)=>{
+  const found=[...document.scripts].some(script=>script.src && script.src.includes(file));
+  if(found)return;
+  const script=document.createElement("script");
+  script.src=file+"?v="+version;
+  script.async=false;
+  document.body.appendChild(script);
+ };
+ loadShared("floating-controls.js","20261208-global1");
+ loadShared("culture-experience.js","20261208-global1");
+})();
