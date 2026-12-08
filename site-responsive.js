@@ -112,7 +112,7 @@
   main>.thematic-page-intro>.thematic-page-intro-inner,
   main>.explore-directory-intro>div,
   main>.sports-hub-hero>.sports-hub-hero-inner,
-  main>.challenge-hero>*{
+  main>.challenge-hero>*:not(.op-banner-emblem){
    position:relative!important;z-index:2!important;width:100%!important;max-width:760px!important;
    margin:0!important;min-width:0!important;
   }
@@ -182,6 +182,7 @@
    stroke-width:4!important;stroke-linecap:round!important;stroke-linejoin:round!important;filter:drop-shadow(0 5px 12px rgba(0,0,0,.35))!important}
   .op-banner-emblem .op-emblem-detail{stroke:#79b8df!important;stroke-width:3!important}
   main>.sports-challenge-hero,main>.archive-hero{position:relative!important;isolation:isolate!important;overflow:hidden!important}
+  main>.sports-challenge-hero>*:not(.op-banner-emblem),main>.archive-hero .archive-panel,main>.archive-hero .sports-language-tools{position:relative!important;z-index:2!important}
   @media(max-width:760px){
    .op-banner-emblem{top:auto!important;right:2%!important;bottom:0!important;transform:none!important;width:48%!important;min-width:155px!important;max-width:260px!important;opacity:.58!important}
    .op-banner-emblem-core{width:66%!important}
