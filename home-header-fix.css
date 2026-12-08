@@ -70,8 +70,8 @@ body[data-op-home="true"] > header.topbar > .main-nav .nav-donate{
 body[data-op-home="true"] main#inicio{margin-top:0!important;padding-top:0!important}
 body[data-op-home="true"] main#inicio > .hero{margin-top:0!important}
 
-/* Compact header/tablet and mobile: collapsible main menu, horizontal submenu links. */
-@media(max-width:1250px){
+/* Keep the CSS breakpoint identical to site-responsive.js (1439px). */
+@media(max-width:1439px){
   body[data-op-home="true"] > header.topbar{
     grid-template-columns:minmax(0,1fr) auto auto!important;
     grid-template-rows:auto auto auto auto!important;
