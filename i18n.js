@@ -1401,6 +1401,10 @@
   "Lectura en preparación": "Coming soon"
 });
   Object.assign(dictionary, {"HISTORIA CONTADA EN INGLÉS":"HISTORY TOLD IN ENGLISH","Escuchar un episodio destacado":"Listen to a featured episode"});
+  Object.assign(dictionary, {
+    "Ciencia y aprendizaje": "Science & Learning",
+    "Descubre ciencia, educación, investigación y recursos confiables para aprender durante toda la vida.": "Discover science, education, research and trusted resources for lifelong learning."
+  });
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
