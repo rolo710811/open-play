@@ -25,10 +25,21 @@
 #comunidad .community-welcome>p:not(.community-moderation),
 #comunidad .community-form-panel>p{color:#c8d7e5!important;font-size:14px!important;line-height:1.7!important}
 #comunidad .community-rating{
-  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;
-  margin:20px 0 16px;padding:18px 20px;border:1px solid #456783;border-radius:12px;
-  background:linear-gradient(115deg,#1b3b57,#13283c);
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  align-items:start!important;
+  gap:12px!important;
+  width:100%!important;
+  box-sizing:border-box!important;
+  margin:20px 0 16px!important;
+  padding:20px 22px!important;
+  border:1px solid #456783!important;
+  border-radius:12px!important;
+  background:linear-gradient(115deg,#1b3b57,#13283c)!important;
 }
+#comunidad .community-rating>div:first-child{width:100%;max-width:none}
+#comunidad .community-stars{width:100%;max-width:none!important;justify-content:flex-start!important;align-items:center!important;gap:7px!important}
+#comunidad .community-rating-value{text-align:left!important}
 #comunidad .community-rating-kicker{margin:0 0 5px!important;color:#9cc9e9!important;font-size:9px!important;font-weight:800!important;letter-spacing:.16em!important}
 #comunidad .community-rating h4{margin:0 0 5px;color:#fff;font:700 19px/1.2 "Space Grotesk",sans-serif}
 #comunidad .community-rating>div:first-child>p:last-child{margin:0;color:#c8d7e5;font-size:11px;line-height:1.5}
