@@ -1376,3 +1376,32 @@ body:has(.curated-design) main{width:100%;max-width:100%;min-width:0;overflow-x:
 .curated-design .design-people-grid{width:100%;grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){.curated-design .design-branch-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.curated-design .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.curated-design .design-people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.curated-design{padding-inline:16px!important}.curated-design .design-branch-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.curated-design .design-branch-meta{margin-left:0;grid-template-columns:1fr}.curated-design .service-grid,.curated-design .design-timeline,.curated-design .design-people-grid{grid-template-columns:1fr}.curated-design .design-era{grid-template-columns:1fr}.curated-design .design-title-line{flex-wrap:wrap}}
+
+
+/* OPEN PLAY — larger, more legible Discovery Paths cards across all pages */
+.page-discovery-cards{padding:38px clamp(20px,5vw,76px) 44px}
+.page-discovery-heading{margin-bottom:20px}
+.page-discovery-heading .eyebrow{font-size:11px;letter-spacing:1.7px}
+.page-discovery-heading h2{font-size:clamp(25px,3.2vw,34px)}
+.page-discovery-heading p:last-child{font-size:13px;line-height:1.65;max-width:640px}
+.page-discovery-grid{gap:15px}
+.op-nav-card{min-height:174px;border-radius:10px}
+.op-nav-card span{gap:7px;padding:16px}
+.op-nav-card small{font-size:9px;letter-spacing:1.25px}
+.op-nav-card strong{font-size:18px;line-height:1.2}
+.op-nav-card em{font-size:11px;line-height:1.5}
+.op-nav-card b{font-size:11px}
+@media(max-width:900px){.page-discovery-grid{gap:12px}.op-nav-card{min-height:164px}}
+@media(max-width:620px){
+ .page-discovery-cards{padding:29px 18px 33px}
+ .page-discovery-heading{margin-bottom:16px}
+ .page-discovery-heading h2{font-size:26px}
+ .page-discovery-heading p:last-child{font-size:12px}
+ .page-discovery-grid{gap:10px}
+ .op-nav-card{min-height:156px}
+ .op-nav-card span{padding:12px;gap:6px}
+ .op-nav-card strong{font-size:15px}
+ .op-nav-card em{font-size:10px}
+ .op-nav-card b{font-size:10px}
+}
+@media(max-width:360px){.op-nav-card{min-height:150px}}
