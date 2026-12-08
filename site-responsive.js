@@ -19,10 +19,10 @@
    button.querySelector(".menu-glyph").textContent=open?"×":"☰";
    if(open)nav.querySelector("a,summary")?.focus();
   });
-  nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{if(matchMedia("(max-width: 760px)").matches)close();}));
+  nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{if(matchMedia("(max-width: 1180px)").matches)close();}));
   document.addEventListener("keydown",event=>{if(event.key==="Escape"&&button.getAttribute("aria-expanded")==="true"){close();button.focus();}});
   document.addEventListener("click",event=>{if(!header.contains(event.target)&&button.getAttribute("aria-expanded")==="true")close();});
-  window.addEventListener("resize",()=>{if(!matchMedia("(max-width: 760px)").matches)close();},{passive:true});
+  window.addEventListener("resize",()=>{if(!matchMedia("(max-width: 1180px)").matches)close();},{passive:true});
  });
 
  // Accessible floating return-to-top control for long editorial pages.
