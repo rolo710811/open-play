@@ -637,3 +637,61 @@ header.editorial-top > .search-wrap input{
     padding:10px 13px!important;
   }
 }
+
+
+/* FINAL DESKTOP SUBMENU FIX — anchor the dropdown to the header bottom,
+   not to the individual category summary. Keep the native details state. */
+@media (min-width: 1001px) {
+  header.topbar, header.editorial-top {
+    position: relative !important;
+    overflow: visible !important;
+  }
+  header.topbar .main-nav > .nav-group,
+  header.editorial-top .main-nav > .nav-group {
+    position: static !important;
+  }
+  header.topbar .main-nav > .nav-group[open] > .nav-menu,
+  header.editorial-top .main-nav > .nav-group[open] > .nav-menu {
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    right: auto !important;
+    width: 100% !important;
+    min-width: 100% !important;
+    max-width: 100% !important;
+    display: flex !important;
+    flex-flow: row nowrap !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    margin: 0 !important;
+    padding: 12px clamp(16px, 4vw, 64px) !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    white-space: nowrap !important;
+    box-sizing: border-box !important;
+    z-index: 10040 !important;
+    background: #101d2a !important;
+    border: 1px solid #355675 !important;
+    border-top: 0 !important;
+    border-radius: 0 0 10px 10px !important;
+    box-shadow: 0 16px 30px #0008 !important;
+    grid-template-columns: none !important;
+  }
+  header.topbar .main-nav > .nav-group[open] > .nav-menu > a,
+  header.editorial-top .main-nav > .nav-group[open] > .nav-menu > a {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 145px !important;
+    max-width: 240px !important;
+    min-height: 44px !important;
+    align-items: center !important;
+    padding: 10px 13px !important;
+    white-space: normal !important;
+    color: #eaf3fb !important;
+    background: #13263a !important;
+    border: 1px solid #355675 !important;
+    border-radius: 8px !important;
+  }
+}
