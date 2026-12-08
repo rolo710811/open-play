@@ -177,3 +177,4 @@
   update();
  }
 })();
+/* Homepage brand navigation verified for internal-page headers. */
