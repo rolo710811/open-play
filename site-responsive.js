@@ -25,7 +25,7 @@
  const style=document.createElement("style");
  style.id="op-shared-header-runtime";
  style.textContent=`
-  header.op-injected-nav{display:flex!important;flex-flow:row wrap!important;align-items:center!important;align-content:center!important;gap:10px 16px!important;height:auto!important;min-height:76px!important;padding:12px clamp(16px,4vw,64px)!important;box-sizing:border-box!important;overflow:visible!important;position:sticky!important;top:0!important;z-index:10010!important;background:#0b1522f5!important;border-bottom:1px solid #355675!important;backdrop-filter:blur(14px)}
+  header.op-injected-nav{display:flex!important;flex-flow:row wrap!important;align-items:center!important;align-content:center!important;gap:10px 16px!important;height:auto!important;min-height:76px!important;padding:12px clamp(16px,4vw,64px)!important;box-sizing:border-box!important;overflow:visible!important;position:sticky!important;top:0!important;z-index:10010!important;background:#0b1522f5!important;border-bottom:1px solid #355675!important;backdrop-filter:none!important}
   header.op-injected-nav>.language-switch,header.op-injected-nav>.sports-hub-lang,header.op-injected-nav>.sports-challenge-lang,header.op-injected-nav>.challenge-lang{order:5!important;justify-self:end!important}
   header.op-injected-nav>.brand{order:1!important;display:inline-flex!important;flex:0 0 auto!important;white-space:nowrap!important;margin:0!important;font:700 25px 'Space Grotesk',sans-serif!important}
   header.op-injected-nav>.mobile-nav-toggle{order:2!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-height:44px!important;padding:9px 13px!important;border:1px solid #456987!important;border-radius:7px!important;background:#172c42!important;color:#f1f6fc!important;font:700 12px Manrope,sans-serif!important;cursor:pointer}
@@ -126,22 +126,12 @@
     if(!panel)return;
     group.__opMenuPanel=panel;
     if(group.open && window.innerWidth>760){
-     if(!panel.__opPlaceholder){
-      panel.__opPlaceholder=document.createComment("OPEN PLAY submenu position");
-      panel.parentNode.insertBefore(panel.__opPlaceholder,panel);
-     }
-     document.body.appendChild(panel);
      panel.classList.add("op-submenu-panel");
      const rect=header.getBoundingClientRect();
      panel.style.setProperty("--op-submenu-top",Math.round(rect.bottom)+"px");
     }else{
      panel.classList.remove("op-submenu-panel");
      panel.style.removeProperty("--op-submenu-top");
-     if(panel.__opPlaceholder && panel.__opPlaceholder.parentNode){
-      panel.__opPlaceholder.parentNode.insertBefore(panel,panel.__opPlaceholder);
-      panel.__opPlaceholder.remove();
-     }
-     panel.__opPlaceholder=null;
     }
    };
     nav.querySelectorAll("details.nav-group").forEach(group=>group.addEventListener("toggle",()=>{
