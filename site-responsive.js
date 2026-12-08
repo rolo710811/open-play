@@ -116,6 +116,7 @@
    position:relative!important;z-index:2!important;width:100%!important;max-width:760px!important;
    margin:0!important;min-width:0!important;
   }
+  main>.challenge-hero>*{grid-column:1!important;}
   main>.thematic-page-intro .explore-back-link,
   main>.explore-directory-intro .explore-back-link{
    display:inline-flex!important;margin:0 0 22px!important;color:#cbd8e4!important;
