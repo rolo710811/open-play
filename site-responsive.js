@@ -165,9 +165,72 @@
   @media(prefers-reduced-motion:reduce){
    main>.thematic-page-intro,main>.explore-directory-intro{scroll-behavior:auto!important}
   }
- `;
+   /* Category-specific editorial emblems for banners without their own artwork. */
+  .op-banner-with-emblem{position:relative!important;isolation:isolate!important}
+  .op-banner-emblem{position:absolute!important;z-index:1!important;right:6%!important;top:50%!important;transform:translateY(-50%)!important;
+   width:min(36%,420px)!important;min-width:220px!important;aspect-ratio:1!important;display:grid!important;place-items:center!important;
+   pointer-events:none!important;opacity:.96!important}
+  .op-banner-emblem:before{content:""!important;position:absolute!important;inset:7%!important;border:1px solid rgba(160,205,235,.34)!important;border-radius:50%!important;
+   box-shadow:0 0 0 22px rgba(143,197,237,.035),0 0 70px rgba(143,197,237,.16)!important}
+  .op-banner-emblem:after{content:""!important;position:absolute!important;inset:0!important;border:1px solid rgba(160,205,235,.14)!important;
+   border-radius:50%!important;transform:rotate(-24deg) scale(.82,1.08)!important}
+  .op-banner-emblem-core{position:relative!important;width:70%!important;aspect-ratio:1!important;display:grid!important;place-items:center!important;
+   border:1px solid rgba(178,216,241,.38)!important;border-radius:28%!important;
+   background:radial-gradient(circle at 35% 28%,rgba(113,164,198,.36),rgba(16,39,59,.88) 68%)!important;
+   box-shadow:0 24px 55px rgba(0,0,0,.28),inset 0 0 36px rgba(143,197,237,.12)!important;transform:rotate(-7deg)!important}
+  .op-banner-emblem svg{width:58%!important;height:58%!important;overflow:visible!important;fill:none!important;stroke:#b9d9ee!important;
+   stroke-width:4!important;stroke-linecap:round!important;stroke-linejoin:round!important;filter:drop-shadow(0 5px 12px rgba(0,0,0,.35))!important}
+  .op-banner-emblem .op-emblem-detail{stroke:#79b8df!important;stroke-width:3!important}
+  main>.sports-challenge-hero,main>.archive-hero{position:relative!important;isolation:isolate!important;overflow:hidden!important}
+  @media(max-width:760px){
+   .op-banner-emblem{top:auto!important;right:2%!important;bottom:0!important;transform:none!important;width:48%!important;min-width:155px!important;max-width:260px!important;opacity:.58!important}
+   .op-banner-emblem-core{width:66%!important}
+  }
+`;
  document.head.appendChild(style);
 
+ // Add one distinctive, decorative subject emblem to every editorial banner
+ // that does not already contain its own custom illustration (e.g. Literature).
+ const emblemArt={
+  camera:'<rect x="34" y="62" width="152" height="104" rx="13"/><path d="M68 62l12-20h60l12 20"/><circle cx="110" cy="114" r="31"/><circle class="op-emblem-detail" cx="110" cy="114" r="17"/><path class="op-emblem-detail" d="M158 83h12"/>',
+  palette:'<path d="M110 34c-43 0-77 31-77 70 0 39 31 70 70 70h13c12 0 20-9 20-20 0-7-4-13-9-17-5-4-8-9-8-15 0-10 8-18 18-18h18c24 0 42-18 42-41 0-17-12-32-29-40-19-9-40-13-58-13z"/><circle class="op-emblem-detail" cx="72" cy="91" r="7"/><circle class="op-emblem-detail" cx="98" cy="68" r="7"/><circle class="op-emblem-detail" cx="132" cy="68" r="7"/><circle class="op-emblem-detail" cx="158" cy="91" r="7"/>',
+  film:'<path d="M38 55h144v111H38z"/><path d="M38 55l18-25h144l-18 25M38 55l18 30h144l-18-30"/><path class="op-emblem-detail" d="M72 30l17 25M119 30l17 25M166 30l17 25M72 85v81M148 85v81"/>',
+  music:'<path d="M93 145V54l78-17v91"/><path d="M93 145c0 13-12 23-27 23s-25-7-25-18 11-20 25-23 27-1 27 7z"/><path d="M171 128c0 13-12 23-27 23s-25-7-25-18 11-20 25-23 27-1 27 7z"/><path class="op-emblem-detail" d="M93 72l78-17"/>',
+  design:'<path d="M50 164L147 37l37 37-127 97z"/><path d="M50 164l-8 22 22-8"/><path class="op-emblem-detail" d="M147 37l37 37M67 147l37 17M83 126l37 17M99 105l37 17"/>',
+  atom:'<circle cx="110" cy="110" r="9"/><ellipse cx="110" cy="110" rx="77" ry="29"/><ellipse cx="110" cy="110" rx="77" ry="29" transform="rotate(60 110 110)"/><ellipse cx="110" cy="110" rx="77" ry="29" transform="rotate(120 110 110)"/><circle class="op-emblem-detail" cx="184" cy="110" r="6"/>',
+  history:'<path d="M36 78l74-42 74 42z"/><path d="M46 88h128M52 159h116M42 178h136"/><path d="M60 91v66M93 91v66M127 91v66M160 91v66"/><path class="op-emblem-detail" d="M110 36v-16M99 20h22"/>',
+  ball:'<circle cx="110" cy="110" r="76"/><path d="M110 75l31 22-12 37H91l-12-37z"/><path class="op-emblem-detail" d="M110 34v41M178 82l-37 15M151 174l-22-40M69 174l22-40M42 82l37 15M34 110h45M141 97l37-15M91 134l-22 40"/>',
+  bulb:'<path d="M74 100c0-22 16-40 36-40s36 18 36 40c0 15-8 24-17 35-5 6-7 12-7 19H98c0-7-2-13-7-19-9-11-17-20-17-35z"/><path d="M96 166h28M100 180h20"/><path class="op-emblem-detail" d="M110 22v18M45 49l14 14M175 49l-14 14M28 108h20M172 108h20"/>',
+  speech:'<path d="M38 53h112v77H91l-30 24v-24H38z"/><path d="M101 94h81v56h-19v20l-25-20h-37"/><path class="op-emblem-detail" d="M60 80h67M60 101h49M121 116h42M121 135h25"/>',
+  compass:'<circle cx="110" cy="110" r="76"/><circle class="op-emblem-detail" cx="110" cy="110" r="57"/><path d="M139 79l-18 49-49 18 18-49z"/><path class="op-emblem-detail" d="M110 22v17M110 181v17M22 110h17M181 110h17"/>'
+ };
+ const emblemRules=[
+  [/photograph|camera|foto|c[aá]mara/,"camera"],
+  [/cinema|film|cine|audiovisual/,"film"],
+  [/music|m[uú]sica/,"music"],
+  [/art\.html|arte|art and culture/,"palette"],
+  [/design|dise[nñ]o|arquitectura|interior/,"design"],
+  [/science|ciencia|technology|tecnolog[ií]a/,"atom"],
+  [/history|historia|archive|archivo/,"history"],
+  [/sport|deport|soccer|basket|football|tennis|boxing|formula|ufc/,"ball"],
+  [/challenge|knowledge|conocimiento|reto|trivia/,"bulb"],
+  [/media|comic|c[oó]mic|anime/,"speech"],
+  [/explor|discover|descubr|catalog|cat[aá]logo/,"compass"]
+ ];
+ const bannerSelector="main>.thematic-page-intro,main>.explore-directory-intro,main>.sports-hub-hero,main>.challenge-hero,main>.sports-challenge-hero,main>.archive-hero,main>.soccer-hero:not(.lit-hero)";
+ document.querySelectorAll(bannerSelector).forEach(hero=>{
+  if(hero.querySelector(".op-banner-emblem,.lit-hero-art,.soccer-hero-art,.sports-hero-art,.cinema-hero-art,.archive-hero-art"))return;
+  const heading=hero.querySelector("h1");
+  const context=(location.pathname+" "+(heading?heading.textContent:"")+" "+(hero.querySelector(".eyebrow,.soccer-kicker,.sports-hub-kicker,.challenge-kicker,.sports-challenge-kicker")?.textContent||"")).toLowerCase();
+  const match=emblemRules.find(([pattern])=>pattern.test(context));
+  const icon=match?match[1]:"compass";
+  const emblem=document.createElement("div");
+  emblem.className="op-banner-emblem";
+  emblem.setAttribute("aria-hidden","true");
+  emblem.innerHTML='<div class="op-banner-emblem-core"><svg viewBox="0 0 220 220" focusable="false">'+emblemArt[icon]+'</svg></div>';
+  hero.classList.add("op-banner-with-emblem");
+  hero.appendChild(emblem);
+ });
  const headers=[...document.querySelectorAll("header.topbar,header.editorial-top,header.soccer-header,header.sports-hub-header,header.sports-challenge-header,header.challenge-header")];
  headers.forEach((header,index)=>{
   let nav=header.querySelector(".main-nav");
