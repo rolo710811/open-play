@@ -492,3 +492,20 @@ body:not([data-op-home="true"]) main>section{
   .topbar .nav-menu a{min-height:42px;padding:8px;font-size:12px}
   .topbar .main-nav .nav-donate{width:fit-content;margin-top:6px}
 }
+
+
+/* HOME HEADER — add breathing room above and below the logo and search. */
+@media (min-width:1440px){
+  body[data-op-home="true"]>header.topbar{
+    height:auto!important;
+    min-height:96px!important;
+    padding-top:14px!important;
+    padding-bottom:14px!important;
+  }
+}
+@media (min-width:761px) and (max-width:1439px){
+  body[data-op-home="true"]>header.topbar{
+    padding-top:18px!important;
+    padding-bottom:18px!important;
+  }
+}
