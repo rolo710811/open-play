@@ -757,7 +757,8 @@ header.editorial-top > .search-wrap input{
    injected above desktop submenu links. They were overlapping the controls. */
 @media (min-width:701px) {
   header.topbar .main-nav > .nav-group > .nav-menu::before,
-  header.editorial-top .main-nav > .nav-group > .nav-menu::before {
+  header.editorial-top .main-nav > .nav-group > .nav-menu::before,
+  header.op-injected-nav .main-nav > .nav-group > .nav-menu::before {
     content: none !important;
     display: none !important;
   }
