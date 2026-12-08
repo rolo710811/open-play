@@ -1359,3 +1359,20 @@ html.high-contrast .op-nav-card{border:2px solid #fff}
 .page-discovery-cards{margin-top:22px}
 .page-discovery-heading{margin-bottom:14px}
 .op-nav-card{min-height:142px}
+
+
+/* OPEN PLAY — design page content containment and responsive layout */
+body:has(.curated-design) main{width:100%;max-width:100%;min-width:0;overflow-x:clip}
+.curated-design{width:100%;max-width:100%;min-width:0;overflow:hidden;padding-inline:clamp(18px,5.5vw,76px)!important}
+.curated-design *{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.curated-design .section-head,.curated-design .design-branch,.curated-design .design-history,.curated-design .design-reading,.curated-design .design-journals{width:100%;max-width:100%}
+.curated-design .design-branch-nav{width:100%;grid-template-columns:repeat(5,minmax(0,1fr))}
+.curated-design .design-branch-meta{margin-left:72px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.curated-design .service-grid{width:100%;max-width:100%;grid-template-columns:repeat(3,minmax(0,1fr))}
+.curated-design .design-resource-card{width:100%;max-width:100%;min-width:0}
+.curated-design .design-resource-card>span,.curated-design .design-resource-card small{min-width:0;overflow-wrap:anywhere}
+.curated-design .design-timeline{width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}
+.curated-design .design-era{grid-template-columns:minmax(100px,145px) minmax(0,1fr);min-width:0}
+.curated-design .design-people-grid{width:100%;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.curated-design .design-branch-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.curated-design .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.curated-design .design-people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.curated-design{padding-inline:16px!important}.curated-design .design-branch-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.curated-design .design-branch-meta{margin-left:0;grid-template-columns:1fr}.curated-design .service-grid,.curated-design .design-timeline,.curated-design .design-people-grid{grid-template-columns:1fr}.curated-design .design-era{grid-template-columns:1fr}.curated-design .design-title-line{flex-wrap:wrap}}
