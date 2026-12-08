@@ -7,8 +7,23 @@
     #aprende .education-resource-card{display:flex!important;align-items:flex-start!important;min-width:0!important;min-height:150px!important;width:100%!important;box-sizing:border-box!important;white-space:normal!important;padding:18px!important}
     #aprende .education-resource-card>span{min-width:0!important;flex:1 1 auto!important}
     #aprende .education-resource-card small{display:block!important;white-space:normal!important;overflow-wrap:anywhere!important;line-height:1.5!important}
-    @media(max-width:900px){#aprende .education-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
-    @media(max-width:600px){#aprende .education-resource-grid{grid-template-columns:1fr!important}#aprende .education-resource-card{min-height:0!important}}
+    #science-magazines{margin-top:42px!important;padding-top:30px!important;border-top:1px solid rgba(160,195,220,.25)}
+    #science-magazines .science-magazines-heading h3{font-size:clamp(1.5rem,2.3vw,2.15rem);margin:.25rem 0 .6rem}
+    #science-magazines .science-magazines-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px!important;align-items:stretch!important}
+    #science-magazines .science-mag-card{display:flex!important;flex-direction:column!important;min-width:0!important;overflow:hidden!important;text-decoration:none!important;border:1px solid rgba(130,177,205,.28)!important;border-radius:10px!important;background:#13263a!important;color:#eef5fa!important;box-shadow:0 8px 22px rgba(0,0,0,.18)!important;transition:transform .2s ease,border-color .2s ease!important}
+    #science-magazines .science-mag-card:hover{transform:translateY(-4px);border-color:#80b9c8!important}
+    #science-magazines .science-mag-card img{display:block!important;width:100%!important;height:170px!important;object-fit:cover!important}
+    #science-magazines .science-mag-card-copy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:9px!important;padding:18px!important;height:100%!important}
+    #science-magazines .science-mag-label{font-size:.72rem!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:#9bc8d5!important;font-weight:700!important}
+    #science-magazines .science-mag-card h4{margin:0!important;font-size:1.15rem!important;line-height:1.3!important;color:#f5f8fb!important}
+    #science-magazines .science-mag-card p{margin:0!important;line-height:1.55!important;color:#d2dfeb!important;font-size:.92rem!important}
+    #science-magazines .science-access{display:block!important;margin-top:auto!important;padding-top:8px!important;font-size:.78rem!important;line-height:1.45!important;color:#e4c98c!important}
+    #science-magazines .science-access.free{color:#a8d9b7!important}
+    #science-magazines .science-mag-link{display:inline-block!important;margin-top:5px!important;color:#9bd2e1!important;font-weight:700!important;font-size:.85rem!important}
+    #science-magazines .science-magazines-note{margin-top:20px!important}
+    @media(max-width:900px){#aprende .education-resource-grid,#science-magazines .science-magazines-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+    @media(max-width:600px){#aprende .education-resource-grid,#science-magazines .science-magazines-grid{grid-template-columns:1fr!important}#aprende .education-resource-card{min-height:0!important}#science-magazines .science-mag-card img{height:190px!important}}
+    @media(prefers-reduced-motion:reduce){#science-magazines .science-mag-card{transition:none!important}#science-magazines .science-mag-card:hover{transform:none!important}}
   </style>
 </head><body><div class="accessibility-tools">
     <button id="accessibility-toggle" class="accessibility-toggle" type="button" aria-expanded="false" aria-controls="accessibility-panel"><span aria-hidden="true">◉</span> <span>Accesibilidad</span></button>
@@ -69,6 +84,34 @@
         <a class="service-card education-resource-card" data-search="American Archive Public Broadcasting historic radio television programs archive" href="https://americanarchive.org/" target="_blank" rel="noopener noreferrer"><b class="service-mark">AAPB</b><span><strong>American Archive of Public Broadcasting</strong><small>Archivo digital de programas históricos de radio y televisión pública, con testimonios y documentos audiovisuales.</small></span><i>↗</i></a>
       </div>
       <p class="disclaimer">OPEN PLAY enlaza a las plataformas y sus contenidos originales. La disponibilidad, el idioma, los subtítulos, los requisitos de cuenta y las condiciones de uso pueden variar por título, país o tipo de acceso. El uso educativo o la exhibición pública de obras puede requerir autorización específica.</p>
+          <div class="science-magazines-block" id="science-magazines">
+        <div class="section-head science-magazines-heading">
+          <div><p class="eyebrow red">REVISTAS · DIVULGACIÓN · DOCUMENTALES</p><h3>Science Magazines &amp; Documentaries</h3><p class="section-sub">Explora reportajes, recursos educativos, ciencia y documentales de National Geographic y Discovery. Encontrarás contenidos gratuitos y selecciones cuyo acceso puede variar según el título o el país.</p></div>
+        </div>
+        <div class="science-magazines-grid">
+          <a class="science-mag-card" data-search="national geographic science nature revista ciencia artículos biodiversidad medioambiente salud" href="https://www.nationalgeographic.com/science" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/national-geographic-science.svg" alt="Ilustración editorial de ciencia, naturaleza y biodiversidad" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">National Geographic</span><h4>Science &amp; Nature</h4><p>Artículos y reportajes sobre descubrimientos científicos, biodiversidad, medioambiente y salud.</p><small class="science-access">Artículos seleccionados gratuitos · algunos contenidos requieren suscripción</small><span class="science-mag-link">Explore stories ↗</span></div>
+          </a>
+          <a class="science-mag-card" data-search="national geographic education free resource library artículos videos mapas infografías ciencia geografía conservación" href="https://education.nationalgeographic.org/resource-library/" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/national-geographic-education.svg" alt="Ilustración educativa de mapas, montañas y aprendizaje" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">National Geographic Society</span><h4>Education Resource Library</h4><p>Biblioteca educativa con artículos, videos, mapas e infografías sobre ciencia, geografía y conservación.</p><small class="science-access free">Recursos educativos gratuitos</small><span class="science-mag-link">Explore resources ↗</span></div>
+          </a>
+          <a class="science-mag-card" data-search="national geographic kids niños ciencia animales naturaleza experimentos aprendizaje" href="https://kids.nationalgeographic.com/" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/national-geographic-kids.svg" alt="Ilustración de fauna y naturaleza para jóvenes exploradores" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">National Geographic Kids</span><h4>Kids &amp; Young Explorers</h4><p>Animales, naturaleza, curiosidades y actividades para despertar la curiosidad científica de niños y jóvenes.</p><small class="science-access free">Selección de contenidos gratuitos</small><span class="science-mag-link">Start exploring ↗</span></div>
+          </a>
+          <a class="science-mag-card" data-search="Discovery science artículos noticias descubrimientos espacio tecnología naturaleza" href="https://www.discovery.com/science" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/discovery-science.svg" alt="Ilustración de un planeta y órbitas espaciales" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">Discovery</span><h4>Science</h4><p>Historias, artículos y videos sobre espacio, tecnología, naturaleza y nuevos descubrimientos.</p><small class="science-access">Artículos gratuitos · videos sujetos a disponibilidad</small><span class="science-mag-link">Discover science ↗</span></div>
+          </a>
+          <a class="science-mag-card" data-search="Discovery documentaries official YouTube channel science natural history anthropology geography engineering free videos" href="https://www.youtube.com/@discovery" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/discovery-documentaries.svg" alt="Ilustración de montañas, exploración y documental científico" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">Discovery · Official Channel</span><h4>Documentaries &amp; Videos</h4><p>Videos y fragmentos de documentales sobre ciencia, historia natural, antropología, geografía e ingeniería.</p><small class="science-access free">Videos gratuitos seleccionados</small><span class="science-mag-link">Watch videos ↗</span></div>
+          </a>
+        </div>
+        <p class="disclaimer science-magazines-note">OPEN PLAY enlaza a las fuentes oficiales y no aloja sus publicaciones. El acceso gratuito no incluye necesariamente todos los números de las revistas ni todos los episodios; algunos materiales pueden requerir suscripción, registro o estar sujetos a restricciones geográficas. Las ilustraciones de estas tarjetas son originales de OPEN PLAY y no son portadas oficiales.</p>
+      </div>
     </section>
 <section class="section dark-section" id="ciencia">
       <div class="section-head"><div><p class="eyebrow red">EL UNIVERSO, LA TIERRA Y LA INVESTIGACIÓN</p><h2>Ciencia y descubrimiento</h2><p class="section-sub">Imágenes, videos y recursos educativos para explorar el espacio, nuestro planeta y los avances científicos.</p></div></div>
