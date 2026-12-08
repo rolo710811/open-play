@@ -494,18 +494,25 @@ body:not([data-op-home="true"]) main>section{
 }
 
 
-/* HOME HEADER — add breathing room above and below the logo and search. */
-@media (min-width:1440px){
-  body[data-op-home="true"]>header.topbar{
+/* HOME HEADER — real vertical breathing room, overriding the fixed 76px header. */
+@media (min-width:761px){
+  body[data-op-home="true"] > header.topbar{
+    box-sizing:border-box!important;
     height:auto!important;
-    min-height:96px!important;
-    padding-top:14px!important;
-    padding-bottom:14px!important;
+    min-height:108px!important;
+    padding:20px clamp(18px,3vw,48px)!important;
+    align-items:center!important;
+  }
+  body[data-op-home="true"] > header.topbar > .brand,
+  body[data-op-home="true"] > header.topbar > .search-wrap{
+    align-self:center!important;
+    margin-top:0!important;
+    margin-bottom:0!important;
   }
 }
-@media (min-width:761px) and (max-width:1439px){
-  body[data-op-home="true"]>header.topbar{
-    padding-top:18px!important;
-    padding-bottom:18px!important;
+@media (max-width:760px){
+  body[data-op-home="true"] > header.topbar{
+    padding-top:20px!important;
+    padding-bottom:20px!important;
   }
 }
