@@ -3,7 +3,7 @@
   const supported = new Set(["soccer.html","american-football.html","college-football.html","basketball.html","college-basketball.html","tennis.html","baseball.html","formula-1.html","boxing.html","sports-archive.html"]);
   if (!supported.has(path)) return;
   const header = document.querySelector(".soccer-header");
-  if (header && !header.querySelector(".op-sports-global-language")) {
+  if (header && path !== "sports-archive.html" && !header.querySelector(".op-sports-global-language")) {
     const tools = document.createElement("div");
     tools.className = "op-sports-global-language";
     tools.setAttribute("role", "group");
