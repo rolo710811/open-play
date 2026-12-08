@@ -91,7 +91,12 @@
       } else grid.append(makeLink(item.node, item.title, index + 1, item.es, item.en));
     });
     const hero = main.querySelector(":scope > .thematic-page-intro, :scope > section[class*='hero'], :scope > .sports-hub-hero, :scope > .archive-hero, :scope > .sports-challenge-hero");
-    if (hero) hero.insertAdjacentElement("afterend", section);
+    if (path === "cinema.html") {
+      const discoveryCards = main.querySelector(":scope > .page-discovery-cards");
+      if (discoveryCards) discoveryCards.insertAdjacentElement("afterend", section);
+      else if (hero) hero.insertAdjacentElement("afterend", section);
+      else main.insertBefore(section, main.firstChild);
+    } else if (hero) hero.insertAdjacentElement("afterend", section);
     else main.insertBefore(section, main.firstChild);
     const applyLanguage = () => {
       const en = isEnglish();
@@ -105,7 +110,13 @@
       const link = event.target.closest("a[href^='#']");
       if (!link) return;
       const target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
-      if (target) target.setAttribute("tabindex", "-1");
+      if (target) {
+        event.preventDefault();
+        target.setAttribute("tabindex", "-1");
+        target.scrollIntoView({behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
+        target.focus({preventScroll: true});
+        if (history.replaceState) history.replaceState(null, "", "#" + target.id);
+      }
     });
     window.addEventListener("op-language-changed", applyLanguage);
     if (!window.__opSectionIndexLanguageObserver) {
