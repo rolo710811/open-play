@@ -16,3 +16,15 @@
 .sports-challenge-match-card.mismatch{border-color:#e69b9b;background:#452b36}
 @media(max-width:700px){.sports-challenge-mode-guide{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.sports-challenge-mode-guide{grid-template-columns:1fr}.sports-challenge-match-grid{gap:7px}.sports-challenge-match-card{padding:10px;font-size:11px}}
+
+/* Sports Challenge — full-width editorial hero banner */
+.sports-challenge-main{max-width:none!important;margin:0!important;padding:0 24px 80px!important}
+.sports-challenge-hero{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;min-height:390px;width:calc(100% + 48px);max-width:none;margin:0 -24px 38px!important;padding:70px max(7vw,calc((100vw - 1040px)/2)) 74px!important;overflow:hidden;background:radial-gradient(circle at 82% 48%,#2c6385 0,transparent 28%),linear-gradient(112deg,#0b1a2a 0%,#123653 55%,#174b68 100%);border-bottom:1px solid #527c99}
+.sports-challenge-hero:before{content:"";position:absolute;z-index:-1;width:430px;height:430px;right:8%;top:50%;transform:translateY(-50%);border:1px solid #b9def52b;border-radius:50%;box-shadow:0 0 0 35px #b9def510,0 0 0 75px #b9def509,0 0 0 120px #b9def506}
+.sports-challenge-hero:after{content:"🏆";position:absolute;z-index:-1;right:clamp(28px,13vw,220px);top:50%;transform:translateY(-50%) rotate(8deg);font-size:clamp(100px,15vw,190px);line-height:1;filter:drop-shadow(0 20px 28px #0006);opacity:.9}
+.sports-challenge-kicker{color:#c0e5ff!important;font-size:11px!important;letter-spacing:.22em!important;margin:0 0 12px!important}
+.sports-challenge-hero h1{position:relative;max-width:760px;margin:0 0 18px!important;color:#f5faff;font-size:clamp(42px,6.2vw,76px)!important;line-height:.98!important;letter-spacing:-.055em!important;text-shadow:0 4px 24px #06132166}
+.sports-challenge-hero>p:last-child{position:relative;max-width:650px;margin:0!important;color:#d9eaf6!important;font-size:clamp(14px,1.35vw,17px)!important;line-height:1.8!important}
+.sports-challenge-controls,.sports-challenge-game,.sports-challenge-note{width:min(100%,1040px);margin-left:auto;margin-right:auto}
+.sports-challenge-controls{margin-top:0}
+@media(max-width:700px){.sports-challenge-main{padding:0 16px 60px!important}.sports-challenge-hero{width:calc(100% + 32px);margin:0 -16px 28px!important;min-height:340px;padding:54px 22px 58px!important}.sports-challenge-hero:before{width:270px;height:270px;right:-90px;opacity:.8}.sports-challenge-hero:after{right:10px;top:auto;bottom:20px;font-size:92px;opacity:.32}.sports-challenge-hero h1{max-width:10ch;font-size:clamp(40px,11vw,60px)!important}.sports-challenge-hero>p:last-child{max-width:92%;font-size:14px!important}}
