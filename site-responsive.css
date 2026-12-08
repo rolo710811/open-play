@@ -549,3 +549,54 @@ header.editorial-top > .search-wrap input{
     max-width:min(100%,340px)!important;
   }
 }
+
+/* HEADER CONTROLS — align search, app install and language selector to the right. */
+@media (min-width:1001px){
+  header.topbar>.search-wrap,
+  header.editorial-top>.search-wrap{margin-left:auto!important}
+  header.topbar>.install-app-button,
+  header.editorial-top>.install-app-button{margin-left:0!important}
+  header.topbar>.language-switch,
+  header.editorial-top>.language-switch{margin-left:0!important}
+}
+@media (min-width:761px) and (max-width:1000px){
+  header.topbar{
+    grid-template-columns:minmax(150px,1fr) auto minmax(115px,145px) auto auto!important;
+    grid-template-rows:auto auto!important;
+    align-items:center!important;
+  }
+  header.topbar>.brand{grid-column:1!important;grid-row:1!important}
+  header.topbar>.mobile-nav-toggle{grid-column:2!important;grid-row:1!important}
+  header.topbar>.search-wrap{
+    grid-column:3!important;grid-row:1!important;
+    width:145px!important;max-width:145px!important;
+    justify-self:end!important;margin:0!important;
+  }
+  header.topbar>.install-app-button{
+    grid-column:4!important;grid-row:1!important;
+    justify-self:end!important;margin:0!important;
+  }
+  header.topbar>.language-switch{
+    grid-column:5!important;grid-row:1!important;
+    justify-self:end!important;margin:0!important;
+  }
+  header.topbar>.main-nav{
+    grid-column:1/-1!important;grid-row:2!important;
+  }
+}
+@media (max-width:760px){
+  header.topbar>.install-app-button,
+  header.editorial-top>.install-app-button{
+    margin-left:auto!important;
+  }
+  header.topbar>.language-switch,
+  header.editorial-top>.language-switch{
+    margin-left:0!important;
+  }
+  header.topbar>.search-wrap,
+  header.editorial-top>.search-wrap{
+    margin-left:auto!important;
+    margin-right:0!important;
+    justify-self:end!important;
+  }
+}
