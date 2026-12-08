@@ -67,11 +67,11 @@ body[data-op-home="true"] > header.topbar > .main-nav .nav-donate{
   min-height:36px!important;padding:7px 11px!important;border-radius:6px!important;
   background:#527da4!important;color:#fff!important;white-space:nowrap!important;
 }
-body[data-op-home="true"] + main#inicio{margin-top:0!important;padding-top:0!important}
-body[data-op-home="true"] + main#inicio > .hero{margin-top:0!important}
+body[data-op-home="true"] main#inicio{margin-top:0!important;padding-top:0!important}
+body[data-op-home="true"] main#inicio > .hero{margin-top:0!important}
 
 /* Compact header/tablet and mobile: collapsible main menu, horizontal submenu links. */
-@media(max-width:1100px){
+@media(max-width:1250px){
   body[data-op-home="true"] > header.topbar{
     grid-template-columns:minmax(0,1fr) auto auto!important;
     grid-template-rows:auto auto auto auto!important;
