@@ -79,7 +79,7 @@
    if(nav){nav.classList.add("main-nav");nav.classList.add("op-generated-nav");}
    else{
     nav=document.createElement("nav");nav.className="main-nav op-generated-nav";nav.setAttribute("aria-label","Navegación principal");
-    const back=header.querySelector(".soccer-return,.editorial-back,.sports-challenge-header>a:not(.brand):not(.sports-challenge-brand)");
+    const back=header.querySelector(".soccer-return,.editorial-back,.sports-challenge-header>a:not(.brand):not(.sports-challenge-brand),.challenge-header>a:not(.brand):not(.challenge-brand)");
     if(back){back.classList.add("nav-home");nav.appendChild(back);}
     if(brand)brand.insertAdjacentElement("afterend",nav);else header.appendChild(nav);
    }
