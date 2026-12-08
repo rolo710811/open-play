@@ -2202,7 +2202,7 @@
   const descEn = document.documentElement.dataset.pageDescriptionEn || "OPEN PLAY: a space to explore thought, imagination and cultural expressions that give meaning to the human experience.";
   const setLanguage = lang => {
     const english = lang === "en";
-    document.documentElement.lang = lang;
+    if (document.documentElement.lang !== lang) document.documentElement.lang = lang;
     collect(document.body);
     textNodes.forEach((original,node) => {
       const leading = original.match(/^\s*/)?.[0] || "";
