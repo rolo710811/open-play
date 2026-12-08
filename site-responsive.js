@@ -1,47 +1,123 @@
-/* OPEN PLAY — accessible mobile navigation enhancement */
-(() => {
- const headers=[...document.querySelectorAll("header.topbar,header.editorial-top")];
+/* OPEN PLAY — shared responsive navigation, consistent headers and return-to-top control */
+(()=>{
+ const commonGroups=`
+  <a class="nav-home" href="index.html" data-en="Home">Inicio</a>
+  <details class="nav-group"><summary data-en="Explore">Explorar</summary><div class="nav-menu">
+   <a href="explorar.html" data-en="Explore catalogue">Explorar catálogo</a>
+   <a href="descubrir.html" data-en="Discover by topic">Descubrir por temas</a>
+   <a href="culture-challenge.html" data-en="Knowledge challenge">Pon a prueba tu conocimiento</a>
+  </div></details>
+  <details class="nav-group"><summary data-en="Art & media">Arte y medios</summary><div class="nav-menu">
+   <a href="art.html" data-en="Art & culture">Arte y cultura</a><a href="photography.html" data-en="Photography">Fotografía</a>
+   <a href="cinema.html" data-en="Film & video">Cine y audiovisual</a><a href="music.html" data-en="Music">Música</a>
+   <a href="literature.html" data-en="Literature">Literatura</a><a href="media.html#anime" data-en="Comics & anime">Cómic y anime</a>
+  </div></details>
+  <details class="nav-group"><summary data-en="Design & innovation">Diseño e innovación</summary><div class="nav-menu">
+   <a href="design.html" data-en="Design">Diseño general</a><a href="design.html#diseno-grafico" data-en="Graphic design">Diseño gráfico</a>
+   <a href="design.html#diseno-ambientes" data-en="Interiors">Interiores y ambientes</a><a href="design.html#arquitectura" data-en="Architecture">Arquitectura</a>
+  </div></details>
+  <details class="nav-group"><summary data-en="History & knowledge">Historia y conocimiento</summary><div class="nav-menu">
+   <a href="history.html" data-en="History">Historia universal</a><a href="science.html" data-en="Science & learning">Ciencia y aprendizaje</a>
+   <a href="sports.html" data-en="Sports">Deportes</a><a href="lecturas.html" data-en="Readings">Lecturas</a>
+  </div></details>
+  <a href="index.html#comunidad" data-en="Community">Comunidad</a>
+  <a class="nav-donate" href="https://paypal.me/OpenPlayCulture" target="_blank" rel="noopener noreferrer" data-en="Support OPEN PLAY">Apoya a OPEN PLAY ↗</a>`;
+ const style=document.createElement("style");
+ style.id="op-shared-header-runtime";
+ style.textContent=`
+  header.op-injected-nav{display:flex!important;flex-flow:row wrap!important;align-items:center!important;align-content:center!important;gap:10px 16px!important;height:auto!important;min-height:76px!important;padding:12px clamp(16px,4vw,64px)!important;box-sizing:border-box!important;overflow:visible!important;position:sticky!important;top:0!important;z-index:10010!important;background:#0b1522f5!important;border-bottom:1px solid #355675!important;backdrop-filter:blur(14px)}
+  header.op-injected-nav>.brand{order:1!important;display:inline-flex!important;flex:0 0 auto!important;white-space:nowrap!important;margin:0!important;font:700 25px 'Space Grotesk',sans-serif!important}
+  header.op-injected-nav>.mobile-nav-toggle{order:2!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-height:44px!important;padding:9px 13px!important;border:1px solid #456987!important;border-radius:7px!important;background:#172c42!important;color:#f1f6fc!important;font:700 12px Manrope,sans-serif!important;cursor:pointer}
+  header.op-injected-nav>.main-nav{order:6!important;display:flex!important;flex:1 0 100%!important;flex-flow:row wrap!important;align-items:center!important;gap:5px clamp(12px,1.5vw,22px)!important;width:100%!important;min-width:0!important;margin:0!important;padding:6px 0 0!important;overflow:visible!important}
+  header.op-injected-nav .main-nav>a,header.op-injected-nav .main-nav>.nav-group>summary{display:flex!important;align-items:center!important;min-height:40px!important;padding:8px 0!important;color:#eaf3fb!important;font:600 12px Manrope,sans-serif!important;white-space:nowrap!important;background:transparent!important;border:0!important}
+  header.op-injected-nav .main-nav>.nav-group{position:relative!important;display:block!important;flex:0 0 auto!important;width:auto!important;border:0!important;padding:0!important}
+  header.op-injected-nav .main-nav .nav-group>summary{cursor:pointer!important}
+  header.op-injected-nav .main-nav .nav-menu{display:none!important;position:absolute!important;top:100%!important;left:0!important;z-index:10030!important;flex-flow:row nowrap!important;gap:8px!important;width:max-content!important;max-width:min(90vw,1050px)!important;max-height:60vh!important;overflow-x:auto!important;overflow-y:hidden!important;padding:12px!important;background:#101d2a!important;border:1px solid #355675!important;border-radius:9px!important;box-shadow:0 16px 38px #000b!important}
+  header.op-injected-nav .main-nav .nav-group[open]>.nav-menu{display:flex!important}
+  header.op-injected-nav .main-nav .nav-menu>a{display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:145px!important;max-width:240px!important;min-height:44px!important;align-items:center!important;padding:10px 13px!important;color:#eaf3fb!important;white-space:normal!important;border:1px solid #355675!important;border-radius:8px!important;background:#13263a!important}
+  header.op-injected-nav .main-nav .nav-donate{padding:8px 13px!important;border-radius:5px!important;background:#b8323c!important;color:#fff!important}
+  @media(min-width:1440px){header.op-injected-nav>.mobile-nav-toggle{display:none!important}}
+  @media(min-width:761px) and (max-width:1439px){
+   header.op-injected-nav{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto!important;gap:9px 14px!important}
+   header.op-injected-nav>.brand{grid-column:1!important;grid-row:1!important}
+   header.op-injected-nav>.mobile-nav-toggle{grid-column:2!important;grid-row:1!important}
+   header.op-injected-nav>.main-nav{grid-column:1/-1!important;grid-row:2!important;display:none!important;flex-flow:column nowrap!important;align-items:stretch!important;gap:5px!important;max-height:min(68svh,560px)!important;overflow-y:auto!important;overflow-x:hidden!important;padding:8px!important;border:1px solid #355675!important;border-radius:10px!important;background:#0d1d2e!important}
+   header.op-injected-nav>.main-nav.is-mobile-open{display:flex!important}
+   header.op-injected-nav .main-nav>.nav-group{width:100%!important;border-top:1px solid #355675!important;padding-top:5px!important}
+   header.op-injected-nav .main-nav>.nav-group>summary,header.op-injected-nav .main-nav>a{width:100%!important;min-height:44px!important;padding:11px 12px!important;border-radius:7px!important;background:#172c42!important}
+   header.op-injected-nav .main-nav .nav-menu,header.op-injected-nav .main-nav .nav-group[open]>.nav-menu{position:static!important;display:none!important;flex-flow:row nowrap!important;width:100%!important;max-width:100%!important;min-width:0!important;max-height:none!important;overflow-x:auto!important;overflow-y:hidden!important;margin:6px 0 8px!important;padding:8px!important;grid-template-columns:none!important;box-shadow:none!important}
+   header.op-injected-nav .main-nav .nav-group[open]>.nav-menu{display:flex!important}
+  }
+  @media(max-width:760px){
+   header.op-injected-nav{gap:9px!important;padding:12px 16px!important}
+   header.op-injected-nav>.brand{font-size:22px!important}
+   header.op-injected-nav>.main-nav{display:none!important;flex:0 0 100%!important;flex-flow:column nowrap!important;align-items:stretch!important;max-height:min(68svh,560px)!important;overflow-y:auto!important;padding:8px!important;border:1px solid #355675!important;border-radius:10px!important;background:#0d1d2e!important}
+   header.op-injected-nav>.main-nav.is-mobile-open{display:flex!important}
+   header.op-injected-nav .main-nav>.nav-group{width:100%!important;border-top:1px solid #355675!important;padding-top:5px!important}
+   header.op-injected-nav .main-nav>.nav-group>summary,header.op-injected-nav .main-nav>a{width:100%!important;min-height:44px!important;padding:11px 12px!important;border-radius:7px!important;background:#172c42!important}
+   header.op-injected-nav .main-nav .nav-menu,header.op-injected-nav .main-nav .nav-group[open]>.nav-menu{position:static!important;display:none!important;flex-flow:column nowrap!important;width:100%!important;max-width:100%!important;max-height:44svh!important;overflow:auto!important;margin:5px 0!important;padding:6px!important;grid-template-columns:1fr!important;box-shadow:none!important}
+   header.op-injected-nav .main-nav .nav-group[open]>.nav-menu{display:flex!important}
+   header.op-injected-nav .main-nav .nav-menu>a{width:100%!important;min-width:0!important}
+  }
+  @media(min-width:761px){
+   header.topbar .main-nav .nav-group[open]>.nav-menu,header.editorial-top .main-nav .nav-group[open]>.nav-menu{display:flex!important;flex-flow:row nowrap!important;align-items:stretch!important;gap:8px!important;overflow-x:auto!important;overflow-y:hidden!important;grid-template-columns:none!important}
+   header.topbar .main-nav .nav-group[open]>.nav-menu>a,header.editorial-top .main-nav .nav-group[open]>.nav-menu>a{display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:145px!important;max-width:240px!important;min-height:44px!important;align-items:center!important;white-space:normal!important}
+  }
+  .op-back-to-top{position:fixed!important;right:22px!important;bottom:22px!important;top:auto!important;z-index:10020!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:46px!important;padding:0 17px!important;border:1px solid #8fc5ed!important;border-radius:999px!important;background:linear-gradient(135deg,#1b4565,#102b43)!important;color:#f4f9ff!important;box-shadow:0 8px 26px #0008!important;font:700 12px/1 Manrope,Arial,sans-serif!important;cursor:pointer!important}
+  .op-back-to-top[hidden]{display:none!important}
+  @media(max-width:760px){.op-back-to-top{right:12px!important;bottom:12px!important;min-height:44px!important;padding:0 14px!important;font-size:11px!important}}
+ `;
+ document.head.appendChild(style);
+
+ const headers=[...document.querySelectorAll("header.topbar,header.editorial-top,header.soccer-header,header.sports-hub-header,header.sports-challenge-header")];
  headers.forEach((header,index)=>{
-  const nav=header.querySelector(".main-nav");
-  if(!nav||header.querySelector(".mobile-nav-toggle"))return;
-  const brand=header.querySelector(".brand");
-  const button=document.createElement("button");
-  button.type="button";button.className="mobile-nav-toggle";
-  button.setAttribute("aria-controls",nav.id||("op-mobile-nav-"+index));
-  if(!nav.id)nav.id="op-mobile-nav-"+index;
-  button.setAttribute("aria-expanded","false");
-  button.innerHTML='<span class="menu-glyph" aria-hidden="true">☰</span><span>Menú</span>';
-  if(brand)brand.insertAdjacentElement("afterend",button);else header.insertBefore(button,nav);
-  const close=()=>{nav.classList.remove("is-mobile-open");button.setAttribute("aria-expanded","false");button.querySelector(".menu-glyph").textContent="☰";};
-  button.addEventListener("click",()=>{
-   const open=button.getAttribute("aria-expanded")!=="true";
-   nav.classList.toggle("is-mobile-open",open);button.setAttribute("aria-expanded",String(open));
-   button.querySelector(".menu-glyph").textContent=open?"×":"☰";
-   if(open)nav.querySelector("a,summary")?.focus();
-  });
-  nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{if(matchMedia("(max-width: 1000px)").matches)close();}));
-  document.addEventListener("keydown",event=>{if(event.key==="Escape"&&button.getAttribute("aria-expanded")==="true"){close();button.focus();}});
-  document.addEventListener("click",event=>{if(!header.contains(event.target)&&button.getAttribute("aria-expanded")==="true")close();});
-  window.addEventListener("resize",()=>{if(!matchMedia("(max-width: 1000px)").matches)close();},{passive:true});
+  let nav=header.querySelector(".main-nav");
+  const brand=header.querySelector(".brand,.soccer-brand,.sports-hub-brand,.sports-challenge-brand");
+  if(brand)brand.classList.add("brand");
+  if(!nav){
+   nav=header.querySelector("nav");
+   if(nav){nav.classList.add("main-nav");nav.classList.add("op-generated-nav");}
+   else{
+    nav=document.createElement("nav");nav.className="main-nav op-generated-nav";nav.setAttribute("aria-label","Navegación principal");
+    const back=header.querySelector(".soccer-return,.editorial-back,.sports-challenge-header>a:not(.brand):not(.sports-challenge-brand)");
+    if(back){back.classList.add("nav-home");nav.appendChild(back);}
+    if(brand)brand.insertAdjacentElement("afterend",nav);else header.appendChild(nav);
+   }
+   nav.insertAdjacentHTML("beforeend",commonGroups);
+   header.classList.add("op-injected-nav");
+  }
+  if(!nav.id)nav.id="op-main-nav-"+index;
+  if(!header.querySelector(".mobile-nav-toggle")){
+   const button=document.createElement("button");button.type="button";button.className="mobile-nav-toggle";
+   button.setAttribute("aria-controls",nav.id);button.setAttribute("aria-expanded","false");
+   button.innerHTML='<span class="menu-glyph" aria-hidden="true">☰</span><span>Menú</span>';
+   if(brand)brand.insertAdjacentElement("afterend",button);else header.insertBefore(button,nav);
+  }
+  const button=header.querySelector(".mobile-nav-toggle");
+  const close=()=>{nav.classList.remove("is-mobile-open");button.setAttribute("aria-expanded","false");const glyph=button.querySelector(".menu-glyph");if(glyph)glyph.textContent="☰";};
+  if(!button.dataset.opBound){
+   button.dataset.opBound="true";
+   button.addEventListener("click",()=>{
+    const open=button.getAttribute("aria-expanded")!=="true";
+    nav.classList.toggle("is-mobile-open",open);button.setAttribute("aria-expanded",String(open));
+    const glyph=button.querySelector(".menu-glyph");if(glyph)glyph.textContent=open?"×":"☰";
+   });
+   nav.querySelectorAll("details.nav-group").forEach(group=>group.addEventListener("toggle",()=>{if(group.open)nav.querySelectorAll("details.nav-group").forEach(other=>{if(other!==group)other.open=false;});}));
+   nav.addEventListener("click",event=>{if(event.target.closest("a")&&window.matchMedia("(max-width:1000px)").matches)close();});
+   document.addEventListener("keydown",event=>{if(event.key==="Escape"){close();nav.querySelectorAll("details[open]").forEach(d=>d.open=false);}});
+   document.addEventListener("click",event=>{if(!header.contains(event.target)){nav.querySelectorAll("details[open]").forEach(d=>d.open=false);}});
+   window.addEventListener("resize",()=>{if(!window.matchMedia("(max-width:1000px)").matches)close();},{passive:true});
+  }
  });
 
- // Accessible floating return-to-top control for long editorial pages.
+ // Floating return-to-top button, available on every page that loads this script.
  if(!document.getElementById("op-back-to-top")){
-  const topButton=document.createElement("button");
-  topButton.id="op-back-to-top";
-  topButton.type="button";
-  topButton.className="op-back-to-top";
-  topButton.textContent="↑ Go to top";
-  topButton.setAttribute("aria-label","Go to top of page");
-  topButton.hidden=true;
-  document.body.appendChild(topButton);
-  const updateTopButton=()=>{topButton.hidden=window.scrollY<420;};
-  window.addEventListener("scroll",updateTopButton,{passive:true});
-  topButton.addEventListener("click",()=>{
-   const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-   window.scrollTo({top:0,behavior:reduceMotion?"auto":"smooth"});
-  });
-  updateTopButton();
+  const topButton=document.createElement("button");topButton.id="op-back-to-top";topButton.type="button";
+  topButton.className="op-back-to-top";topButton.textContent="↑ Go to top";
+  topButton.setAttribute("aria-label","Go to top of page");topButton.hidden=true;document.body.appendChild(topButton);
+  const update=()=>{topButton.hidden=window.scrollY<360;};
+  window.addEventListener("scroll",update,{passive:true});
+  topButton.addEventListener("click",()=>{const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});});
+  update();
  }
-
 })();
