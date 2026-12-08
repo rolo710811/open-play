@@ -329,6 +329,35 @@
 
 /* OPEN PLAY — shared floating tools on every page using the responsive shell. */
 (()=>{
+ const floatingStyle=document.createElement("style");
+ floatingStyle.id="op-global-floating-style";
+ floatingStyle.textContent=`
+  #op-experience{position:fixed!important;right:22px!important;left:auto!important;top:auto!important;bottom:22px!important;z-index:10015!important;max-width:calc(100vw - 24px)!important;color:#f1f6fc!important;font-family:Manrope,Arial,sans-serif!important}
+  #op-experience *{box-sizing:border-box}
+  #op-experience .op-launch{display:flex!important;flex-direction:row!important;writing-mode:horizontal-tb!important;transform:none!important;align-items:center!important;justify-content:center!important;gap:9px!important;min-height:46px!important;padding:0 16px!important;border:1px solid #8fc5ed!important;border-radius:999px!important;background:linear-gradient(135deg,#1b4565,#102b43)!important;color:#f4f9ff!important;box-shadow:0 8px 26px #0008!important;font:700 12px Manrope,Arial,sans-serif!important;letter-spacing:.02em!important;cursor:pointer!important}
+  #op-experience .op-launch:hover{background:linear-gradient(135deg,#2b638b,#173b59)!important;border-color:#d1e9fb!important}
+  #op-experience .op-launch-mark{color:#a8d2f2!important;font-size:16px!important}
+  #op-experience .op-panel{position:absolute!important;right:0!important;bottom:calc(100% + 10px)!important;width:min(350px,calc(100vw - 24px))!important;max-height:min(76svh,680px)!important;overflow:auto!important;padding:20px!important;background:#10243a!important;color:#f1f6fc!important;border:1px solid #456987!important;border-radius:14px!important;box-shadow:0 18px 48px #000b!important}
+  #op-experience .op-panel[hidden]{display:none!important}
+  #op-experience .op-panel-head{display:flex!important;justify-content:space-between!important;align-items:flex-start!important;gap:12px!important;margin-bottom:14px!important}
+  #op-experience .op-panel h2{margin:7px 0 0!important;color:#f1f6fc!important;font:700 25px/1.08 'Space Grotesk',Manrope,sans-serif!important}
+  #op-experience .op-panel p{color:#cbdbea!important;font-size:12px!important;line-height:1.65!important}
+  #op-experience .op-kicker{color:#a8d2f2!important;font-size:9px!important;letter-spacing:.14em!important}
+  #op-experience .op-group{padding:14px 0!important;border-top:1px solid #355675!important}
+  #op-experience .op-group h3{margin:0 0 11px!important;color:#a8d2f2!important;font:700 11px Manrope,Arial,sans-serif!important;letter-spacing:.1em!important}
+  #op-experience .op-chip-grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important}
+  #op-experience .op-chip,#op-experience .op-action{min-height:40px!important;padding:9px 11px!important;background:#1b3852!important;color:#eaf4fc!important;border:1px solid #456987!important;border-radius:8px!important;font:600 11px Manrope,Arial,sans-serif!important;cursor:pointer!important}
+  #op-experience .op-chip[aria-pressed=true],#op-experience .op-chip:hover,#op-experience .op-action:not(.secondary){background:#4f86b8!important;color:#fff!important;border-color:#8fc5ed!important}
+  #op-experience .op-action.secondary{background:transparent!important;color:#eaf4fc!important}
+  #op-experience .op-actions{display:flex!important;gap:8px!important;flex-wrap:wrap!important}
+  #op-experience .op-select{width:100%!important;min-height:42px!important;padding:9px 11px!important;background:#172c42!important;color:#fff!important;border:1px solid #456987!important;border-radius:7px!important}
+  #op-experience .op-volume{width:100%!important;accent-color:#8fc5ed!important}
+  #op-experience .op-status{color:#a8d2f2!important;min-height:18px!important}
+  #op-experience .op-close{min-width:36px!important;min-height:36px!important;background:#172c42!important;color:#fff!important;border:1px solid #456987!important;border-radius:8px!important}
+  @media(max-width:760px){#op-experience{right:10px!important;bottom:max(10px,env(safe-area-inset-bottom))!important}#op-experience .op-launch{min-height:44px!important;padding:0 13px!important;font-size:11px!important}#op-experience .op-panel{max-height:min(72svh,620px)!important}}
+  @media(prefers-reduced-motion:reduce){#op-experience *{transition:none!important}}
+ `;
+ document.head.appendChild(floatingStyle);
  const loadShared=(file,version)=>{
   const found=[...document.scripts].some(script=>script.src && script.src.includes(file));
   if(found)return;
