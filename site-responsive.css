@@ -234,7 +234,7 @@ iframe{display:block}
 
 /* Unified responsive navigation: hamburger at tablet and small-laptop widths.
    Prevents category labels, search and utility controls from colliding. */
-@media (max-width:1180px){
+@media (max-width:1439px){
   header.topbar,header.editorial-top{
     display:flex!important;flex-wrap:wrap!important;align-items:center!important;
     height:auto!important;min-height:68px!important;gap:10px!important;
@@ -327,4 +327,28 @@ iframe{display:block}
   header.topbar>.language-switch,header.editorial-top>.language-switch{
     order:5!important;margin-left:auto!important;
   }
+}
+
+
+/* Brand and menu must never share the same visual space. */
+@media(max-width:1439px){
+  header.topbar,header.editorial-top{position:relative!important;isolation:isolate!important}
+  header.topbar>.brand,header.editorial-top>.brand{
+    position:relative!important;z-index:2!important;
+    display:inline-flex!important;align-items:center!important;
+    width:max-content!important;max-width:100%!important;
+    flex-shrink:0!important;white-space:nowrap!important;
+    margin:0!important;line-height:1!important;
+  }
+  header.topbar>.mobile-nav-toggle,header.editorial-top>.mobile-nav-toggle{
+    position:relative!important;z-index:3!important;
+    margin:0!important;white-space:nowrap!important;
+  }
+  header.topbar>.main-nav,header.editorial-top>.main-nav{
+    position:relative!important;z-index:1!important;
+    clear:both!important;box-sizing:border-box!important;
+  }
+}
+@media(min-width:1440px){
+  header.topbar>.mobile-nav-toggle,header.editorial-top>.mobile-nav-toggle{display:none!important}
 }
