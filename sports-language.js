@@ -1,1 +1,37 @@
-(() => {const buttons=[...document.querySelectorAll("[data-language]")];const panels=[...document.querySelectorAll("[data-panel]")];function setLanguage(lang){panels.forEach(p=>p.hidden=p.dataset.panel!==lang);buttons.forEach(b=>{const active=b.dataset.language===lang;b.classList.toggle("is-active",active);b.setAttribute("aria-pressed",String(active));});document.documentElement.lang=lang;}buttons.forEach(b=>b.addEventListener("click",()=>setLanguage(b.dataset.language)));setLanguage("en");})();
+(() => {
+  const path = location.pathname.split("/").pop() || "";
+  const supported = new Set(["soccer.html","american-football.html","college-football.html","basketball.html","college-basketball.html","tennis.html","baseball.html","formula-1.html","boxing.html"]);
+  if (!supported.has(path)) return;
+  const header = document.querySelector(".soccer-header");
+  if (header && !header.querySelector(".op-sports-global-language")) {
+    const tools = document.createElement("div");
+    tools.className = "op-sports-global-language";
+    tools.setAttribute("role", "group");
+    tools.setAttribute("aria-label", "Language / Idioma");
+    tools.innerHTML = '<button type="button" data-op-sport-language="en" aria-pressed="true">EN</button><button type="button" data-op-sport-language="es" aria-pressed="false">ES</button>';
+    header.appendChild(tools);
+  }
+  if (!document.getElementById("op-sports-language-style")) {
+    const style = document.createElement("style");
+    style.id = "op-sports-language-style";
+    style.textContent = `.soccer-header{position:relative}.op-sports-global-language{display:flex;gap:5px;align-items:center;margin-left:auto;padding:4px;border:1px solid #466780;background:#0c1c2b;border-radius:24px;flex-shrink:0}.op-sports-global-language button{border:0;border-radius:20px;padding:8px 12px;background:transparent;color:#a9bfd2;font:700 10px 'Space Grotesk',sans-serif;letter-spacing:.1em;cursor:pointer}.op-sports-global-language button[aria-pressed="true"]{background:#8fc5ed;color:#0b1522}.op-sports-global-language button:focus-visible{outline:2px solid #fff;outline-offset:3px}@media(max-width:640px){.soccer-header{flex-wrap:wrap}.op-sports-global-language{margin-left:0}}`;
+    document.head.appendChild(style);
+  }
+  const panels = [...document.querySelectorAll("[data-panel]")];
+  const setLanguage = language => {
+    if (panels.length) panels.forEach(panel => { panel.hidden = panel.dataset.panel !== language; });
+    document.querySelectorAll("[data-language]").forEach(button => {
+      const active = button.dataset.language === language;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
+    document.querySelectorAll("[data-op-sport-language]").forEach(button => {
+      const active = button.dataset.opSportLanguage === language;
+      button.setAttribute("aria-pressed", String(active));
+    });
+    document.documentElement.lang = language;
+  };
+  document.querySelectorAll("[data-op-sport-language]").forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.opSportLanguage)));
+  document.querySelectorAll("[data-language]").forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.language)));
+  setLanguage(document.documentElement.lang === "es" ? "es" : "en");
+})();
