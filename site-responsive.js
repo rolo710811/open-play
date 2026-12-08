@@ -38,7 +38,7 @@
   header.op-injected-nav .main-nav .nav-menu{display:none!important;position:absolute!important;top:100%!important;left:0!important;z-index:10030!important;flex-flow:row nowrap!important;gap:8px!important;width:max-content!important;max-width:min(90vw,1050px)!important;max-height:60vh!important;overflow-x:auto!important;overflow-y:hidden!important;padding:12px!important;background:#101d2a!important;border:1px solid #355675!important;border-radius:9px!important;box-shadow:0 16px 38px #000b!important}
   header.op-injected-nav .main-nav .nav-group[open]>.nav-menu{display:flex!important}
   header.op-injected-nav .main-nav .nav-menu>a{display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:145px!important;max-width:240px!important;min-height:44px!important;align-items:center!important;padding:10px 13px!important;color:#eaf3fb!important;white-space:normal!important;border:1px solid #355675!important;border-radius:8px!important;background:#13263a!important}
-  header.op-injected-nav .main-nav .nav-donate{padding:8px 13px!important;border-radius:5px!important;background:#b8323c!important;color:#fff!important}
+  header.op-injected-nav .main-nav .nav-donate{padding:8px 13px!important;border-radius:5px!important;background:linear-gradient(135deg,#8fc5ed,#5f9bc7)!important;color:#102235!important;border:1px solid #b9dcf5!important;box-shadow:0 5px 16px #0003!important}
   @media(min-width:1440px){header.op-injected-nav>.mobile-nav-toggle{display:none!important}}
   @media(min-width:761px) and (max-width:1439px){
    header.op-injected-nav{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto!important;gap:9px 14px!important}
@@ -117,6 +117,11 @@
    margin:0!important;min-width:0!important;
   }
   main>.challenge-hero>*{grid-column:1!important;}
+  /* Give the knowledge challenge the same full-width editorial canvas as the other hero banners. */
+  main>.challenge-hero{width:100vw!important;max-width:none!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;margin-bottom:36px!important;}
+  main>.challenge-hero{min-height:570px!important;}
+  main>.challenge-hero:after{right:2%!important;width:min(48%,700px)!important;}
+  @media(max-width:760px){main>.challenge-hero{min-height:500px!important;margin-bottom:30px!important;}}
   main>.thematic-page-intro .explore-back-link,
   main>.explore-directory-intro .explore-back-link{
    display:inline-flex!important;margin:0 0 22px!important;color:#cbd8e4!important;
