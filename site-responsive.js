@@ -151,10 +151,14 @@
 
   const refreshOpenSubmenus=()=>{
    document.querySelectorAll("header.topbar,header.editorial-top,header.op-injected-nav").forEach(header=>{
-    const rect=header.getBoundingClientRect();
+    const headerRect=header.getBoundingClientRect();
     header.querySelectorAll("details.nav-group[open]").forEach(group=>{
      const panel=group.__opMenuPanel;
-     if(panel&&panel.classList.contains("op-submenu-panel"))panel.style.setProperty("--op-submenu-top",Math.round(rect.bottom)+"px");
+     if(panel&&panel.classList.contains("op-submenu-panel")){
+      const groupRect=group.getBoundingClientRect();
+      panel.style.setProperty("--op-submenu-top",Math.max(0,Math.round(headerRect.bottom-groupRect.top))+"px");
+      panel.style.setProperty("--op-submenu-left",Math.round(-groupRect.left)+"px");
+     }
     });
    });
   };
