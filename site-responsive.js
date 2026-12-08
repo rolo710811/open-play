@@ -66,7 +66,7 @@
   }
    @media(min-width:761px){
     .op-submenu-panel{
-     position:fixed!important;top:var(--op-submenu-top,76px)!important;left:0!important;right:auto!important;
+     position:absolute!important;top:var(--op-submenu-top,100%)!important;left:var(--op-submenu-left,0px)!important;right:auto!important;
      width:100vw!important;max-width:100vw!important;min-width:100vw!important;
      display:flex!important;flex-flow:row nowrap!important;align-items:stretch!important;justify-content:flex-start!important;
      gap:10px!important;margin:0!important;padding:12px clamp(16px,4vw,64px)!important;
@@ -127,11 +127,14 @@
     group.__opMenuPanel=panel;
     if(group.open && window.innerWidth>760){
      panel.classList.add("op-submenu-panel");
-     const rect=header.getBoundingClientRect();
-     panel.style.setProperty("--op-submenu-top",Math.round(rect.bottom)+"px");
+     const headerRect=header.getBoundingClientRect();
+     const groupRect=group.getBoundingClientRect();
+     panel.style.setProperty("--op-submenu-top",Math.max(0,Math.round(headerRect.bottom-groupRect.top))+"px");
+     panel.style.setProperty("--op-submenu-left",Math.round(-groupRect.left)+"px");
     }else{
      panel.classList.remove("op-submenu-panel");
      panel.style.removeProperty("--op-submenu-top");
+     panel.style.removeProperty("--op-submenu-left");
     }
    };
     nav.querySelectorAll("details.nav-group").forEach(group=>group.addEventListener("toggle",()=>{
