@@ -53,6 +53,6 @@ html.light-mode .sports-explore-heading h2{color:#172b3c}html.light-mode .sports
 <script>
 (()=>{const buttons=[...document.querySelectorAll("[data-lang]")];const trans=[...document.querySelectorAll("[data-es][data-en]")];function setLang(lang){document.documentElement.lang=lang;trans.forEach(el=>{const value=el.dataset[lang];if(value!==undefined)el.innerHTML=value;});buttons.forEach(b=>{const active=b.dataset.lang===lang;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});}buttons.forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));setLang("es");})();
 </script>
-<script src="page-navigation-cards.js?v=20261207-cards6" defer></script>  <script src="page-section-navigation.js?v=20261208-sports-guide-off"></script>
+<script src="page-navigation-cards.js?v=20261208-sports-discovery-all" defer></script>  <script src="page-section-navigation.js?v=20261208-sports-guide-off"></script>
 <script src="site-responsive.js?v=20261208-banner-fixes3" defer></script>
 </body></html>
