@@ -234,7 +234,7 @@ iframe{display:block}
 
 /* Unified responsive navigation: hamburger at tablet and small-laptop widths.
    Prevents category labels, search and utility controls from colliding. */
-@media (max-width:1439px){
+@media (max-width:1000px){
   header.topbar,header.editorial-top{
     display:flex!important;flex-wrap:wrap!important;align-items:center!important;
     height:auto!important;min-height:68px!important;gap:10px!important;
