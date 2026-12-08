@@ -90,7 +90,9 @@
 
   /* Unified editorial banners: bring thematic and discovery pages in line with Literature. */
   main>.thematic-page-intro,
-  main>.explore-directory-intro{
+  main>.explore-directory-intro,
+  main>.sports-hub-hero,
+  main>.challenge-hero{
    position:relative!important;isolation:isolate!important;display:grid!important;
    grid-template-columns:minmax(0,1.05fr) minmax(260px,.95fr)!important;
    align-items:center!important;min-height:570px!important;
@@ -99,14 +101,18 @@
    border-bottom:1px solid #355675!important;box-sizing:border-box!important;
   }
   main>.thematic-page-intro:after,
-  main>.explore-directory-intro:after{
+  main>.explore-directory-intro:after,
+  main>.sports-hub-hero:after,
+  main>.challenge-hero:after{
    content:""!important;position:absolute!important;z-index:0!important;pointer-events:none!important;
    right:2%!important;top:4%!important;width:min(48%,700px)!important;height:92%!important;
    opacity:.62!important;
    background:linear-gradient(90deg,#0d1b2b 0%,rgba(13,27,43,.12) 42%,rgba(13,27,43,0) 100%),url("images/openplay/hero-culture-blue.svg") center right/contain no-repeat!important;
   }
   main>.thematic-page-intro>.thematic-page-intro-inner,
-  main>.explore-directory-intro>div{
+  main>.explore-directory-intro>div,
+  main>.sports-hub-hero>.sports-hub-hero-inner,
+  main>.challenge-hero>*{
    position:relative!important;z-index:2!important;width:100%!important;max-width:760px!important;
    margin:0!important;min-width:0!important;
   }
@@ -115,34 +121,45 @@
    display:inline-flex!important;margin:0 0 22px!important;color:#cbd8e4!important;
   }
   main>.thematic-page-intro .eyebrow,
-  main>.explore-directory-intro .eyebrow{
+  main>.explore-directory-intro .eyebrow,
+  main>.sports-hub-hero .sports-hub-kicker,
+  main>.challenge-hero .challenge-kicker{
    color:#8fc5ed!important;font:600 10px/1.5 "Space Grotesk",sans-serif!important;
    letter-spacing:.2em!important;
   }
   main>.thematic-page-intro h1,
-  main>.explore-directory-intro h1{
+  main>.explore-directory-intro h1,
+  main>.sports-hub-hero h1,
+  main>.challenge-hero h1{
    max-width:850px!important;margin:18px 0 20px!important;
    color:#f2f7fc!important;font:700 clamp(48px,6.4vw,82px)/.96 "Space Grotesk",sans-serif!important;
    letter-spacing:-.065em!important;
   }
   main>.thematic-page-intro p:last-child,
-  main>.explore-directory-intro>div>p:last-child{
+  main>.explore-directory-intro>div>p:last-child,
+  main>.sports-hub-hero .sports-hub-hero-inner>p:not(.sports-hub-kicker),
+  main>.challenge-hero>p:last-child{
    max-width:640px!important;color:#c8d8e5!important;font-size:15px!important;line-height:1.9!important;
   }
   @media(max-width:760px){
-   main>.thematic-page-intro,main>.explore-directory-intro{
+   main>.thematic-page-intro,main>.explore-directory-intro,
+   main>.sports-hub-hero,main>.challenge-hero{
     grid-template-columns:minmax(0,1fr)!important;min-height:500px!important;
     padding:48px 22px 190px!important;
    }
-   main>.thematic-page-intro:after,main>.explore-directory-intro:after{
+   main>.thematic-page-intro:after,main>.explore-directory-intro:after,
+   main>.sports-hub-hero:after,main>.challenge-hero:after{
     top:auto!important;bottom:-8%!important;right:-9%!important;width:92%!important;height:235px!important;
     opacity:.34!important;background-position:center right!important;
    }
-   main>.thematic-page-intro h1,main>.explore-directory-intro h1{
+   main>.thematic-page-intro h1,main>.explore-directory-intro h1,
+   main>.sports-hub-hero h1,main>.challenge-hero h1{
     font-size:clamp(42px,11vw,62px)!important;letter-spacing:-.055em!important;
    }
    main>.thematic-page-intro p:last-child,
-   main>.explore-directory-intro>div>p:last-child{font-size:14px!important;line-height:1.75!important}
+   main>.explore-directory-intro>div>p:last-child,
+   main>.sports-hub-hero .sports-hub-hero-inner>p:not(.sports-hub-kicker),
+   main>.challenge-hero>p:last-child{font-size:14px!important;line-height:1.75!important}
   }
   @media(prefers-reduced-motion:reduce){
    main>.thematic-page-intro,main>.explore-directory-intro{scroll-behavior:auto!important}
