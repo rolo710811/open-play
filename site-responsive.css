@@ -516,3 +516,36 @@ body:not([data-op-home="true"]) main>section{
     padding-bottom:20px!important;
   }
 }
+
+
+/* Shared compact search field — consistent across every OPEN PLAY page. */
+header.topbar > .search-wrap,
+header.editorial-top > .search-wrap{
+  flex:0 1 150px!important;
+  width:150px!important;
+  min-width:120px!important;
+  max-width:170px!important;
+}
+header.topbar > .search-wrap input,
+header.editorial-top > .search-wrap input{
+  width:100%!important;
+  min-width:0!important;
+}
+@media (max-width:1000px) and (min-width:761px){
+  header.topbar > .search-wrap,
+  header.editorial-top > .search-wrap{
+    flex:0 1 145px!important;
+    width:145px!important;
+    min-width:115px!important;
+    max-width:160px!important;
+  }
+}
+@media (max-width:760px){
+  header.topbar > .search-wrap,
+  header.editorial-top > .search-wrap{
+    flex:0 1 340px!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:min(100%,340px)!important;
+  }
+}
