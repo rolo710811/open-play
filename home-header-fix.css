@@ -70,8 +70,8 @@ body[data-op-home="true"] > header.topbar > .main-nav .nav-donate{
 body[data-op-home="true"] main#inicio{margin-top:0!important;padding-top:0!important}
 body[data-op-home="true"] main#inicio > .hero{margin-top:0!important}
 
-/* Match the responsive layout used across the site on laptop and smaller screens. */
-@media(max-width:1439px){
+/* Use the compact navigation only on tablet and mobile widths. */
+@media(max-width:1000px){
   body[data-op-home="true"] > header.topbar{
     grid-template-columns:minmax(0,1fr) auto auto!important;
     grid-template-rows:auto auto auto auto!important;
