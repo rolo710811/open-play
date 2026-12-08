@@ -2,23 +2,25 @@
 (()=>{
  const commonGroups=`
   <a class="nav-home" href="index.html" data-en="Home">Inicio</a>
-  <details class="nav-group"><summary data-en="Explore">Explorar</summary><div class="nav-menu">
+  <details class="nav-group nav-group-explore"><summary data-en="Explore">Explorar</summary><div class="nav-menu">
    <a href="explorar.html" data-en="Explore catalogue">Explorar catálogo</a>
    <a href="descubrir.html" data-en="Discover by topic">Descubrir por temas</a>
    <a href="culture-challenge.html" data-en="Knowledge challenge">Pon a prueba tu conocimiento</a>
+   <a href="index.html#personaje-destacado" data-en="Featured">Destacado</a>
   </div></details>
-  <details class="nav-group"><summary data-en="Art & media">Arte y medios</summary><div class="nav-menu">
+  <details class="nav-group nav-group-arts"><summary data-en="Art & media">Arte y medios</summary><div class="nav-menu">
    <a href="art.html" data-en="Art & culture">Arte y cultura</a><a href="photography.html" data-en="Photography">Fotografía</a>
    <a href="cinema.html" data-en="Film & video">Cine y audiovisual</a><a href="music.html" data-en="Music">Música</a>
    <a href="literature.html" data-en="Literature">Literatura</a><a href="media.html#anime" data-en="Comics & anime">Cómic y anime</a>
   </div></details>
-  <details class="nav-group"><summary data-en="Design & innovation">Diseño e innovación</summary><div class="nav-menu">
+  <details class="nav-group nav-group-design"><summary data-en="Design & innovation">Diseño e innovación</summary><div class="nav-menu">
    <a href="design.html" data-en="Design">Diseño general</a><a href="design.html#diseno-grafico" data-en="Graphic design">Diseño gráfico</a>
    <a href="design.html#diseno-ambientes" data-en="Interiors">Interiores y ambientes</a><a href="design.html#arquitectura" data-en="Architecture">Arquitectura</a>
+   <a href="science.html" data-en="Technology & science">Tecnología y ciencia</a>
   </div></details>
-  <details class="nav-group"><summary data-en="History & knowledge">Historia y conocimiento</summary><div class="nav-menu">
-   <a href="history.html" data-en="History">Historia universal</a><a href="science.html" data-en="Science & learning">Ciencia y aprendizaje</a>
-   <a href="sports.html" data-en="Sports">Deportes</a><a href="lecturas.html" data-en="Readings">Lecturas</a>
+  <details class="nav-group nav-group-ideas"><summary data-en="History & knowledge">Historia y conocimiento</summary><div class="nav-menu">
+   <a href="history.html" data-en="World history">Historia universal</a><a href="literature.html" data-en="Literature">Literatura</a>
+   <a href="science.html" data-en="Science & learning">Ciencia y aprendizaje</a><a href="sports.html" data-en="Sports">Deportes</a>
   </div></details>
   <a href="index.html#comunidad" data-en="Community">Comunidad</a>
   <a class="nav-donate" href="https://paypal.me/OpenPlayCulture" target="_blank" rel="noopener noreferrer" data-en="Support OPEN PLAY">Apoya a OPEN PLAY ↗</a>`;
@@ -106,6 +108,8 @@
    header.classList.add("op-injected-nav");
   }
   if(!nav.id)nav.id="op-main-nav-"+index;
+  // Keep the exact same primary navigation on every page, including pages with legacy menus.
+  nav.innerHTML=commonGroups;
   if(!header.querySelector(".mobile-nav-toggle")){
    const button=document.createElement("button");button.type="button";button.className="mobile-nav-toggle";
    button.setAttribute("aria-controls",nav.id);button.setAttribute("aria-expanded","false");
