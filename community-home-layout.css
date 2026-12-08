@@ -91,3 +91,43 @@ html.light-mode #comunidad #community-form label:not(.community-consent){color:#
  #comunidad .community-rating-value{text-align:left}
 }
 @media(max-width:480px){#comunidad #community-form{grid-template-columns:1fr!important}#comunidad #community-form>*{grid-column:1/-1!important}}
+
+
+/* Rating bar spans the complete two-column community layout */
+#comunidad .community-intro>.community-rating{
+  grid-column:1 / -1!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(260px,1fr)!important;
+  align-items:center!important;
+  gap:24px!important;
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:22px 28px!important;
+  box-sizing:border-box!important;
+}
+#comunidad .community-intro>.community-rating .community-stars{
+  width:100%!important;
+  max-width:none!important;
+  justify-content:flex-end!important;
+  align-content:center!important;
+  gap:8px!important;
+}
+#comunidad .community-intro>.community-rating .community-rating-value{
+  flex:1 0 100%!important;
+  text-align:right!important;
+}
+@media(max-width:760px){
+  #comunidad .community-intro>.community-rating{
+    grid-column:1!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:12px!important;
+    padding:18px!important;
+  }
+  #comunidad .community-intro>.community-rating .community-stars{
+    justify-content:flex-start!important;
+  }
+  #comunidad .community-intro>.community-rating .community-rating-value{
+    text-align:left!important;
+  }
+}
