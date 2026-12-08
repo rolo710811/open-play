@@ -153,6 +153,17 @@
   }
  });
 
+  const refreshOpenSubmenus=()=>{
+   document.querySelectorAll("header.topbar,header.editorial-top,header.op-injected-nav").forEach(header=>{
+    const rect=header.getBoundingClientRect();
+    header.querySelectorAll("details.nav-group[open]").forEach(group=>{
+     const panel=group.__opMenuPanel;
+     if(panel&&panel.classList.contains("op-submenu-panel"))panel.style.setProperty("--op-submenu-top",Math.round(rect.bottom)+"px");
+    });
+   });
+  };
+  window.addEventListener("scroll",refreshOpenSubmenus,{passive:true});
+  window.addEventListener("resize",refreshOpenSubmenus,{passive:true});
  // Floating return-to-top button, available on every page that loads this script.
  if(!document.getElementById("op-back-to-top")){
   const topButton=document.createElement("button");topButton.id="op-back-to-top";topButton.type="button";
