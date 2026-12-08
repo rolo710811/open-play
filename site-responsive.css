@@ -559,7 +559,7 @@ header.editorial-top > .search-wrap input{
   header.topbar>.language-switch,
   header.editorial-top>.language-switch{margin-left:0!important}
 }
-@media (min-width:761px) and (max-width:1000px){
+@media (min-width:761px) and (max-width:1439px){
   header.topbar{
     grid-template-columns:minmax(150px,1fr) auto minmax(115px,145px) auto auto!important;
     grid-template-rows:auto auto!important;
