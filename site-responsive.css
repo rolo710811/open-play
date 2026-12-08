@@ -695,3 +695,28 @@ header.editorial-top > .search-wrap input{
     border-radius: 8px !important;
   }
 }
+
+
+/* Prevent inactive dropdowns from leaking blue link text behind the active panel.
+   On desktop, only the native [open] details group may reveal its submenu. */
+@media (min-width: 1001px) {
+  header.topbar .main-nav > .nav-group:not([open]) > .nav-menu,
+  header.editorial-top .main-nav > .nav-group:not([open]) > .nav-menu {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  header.topbar .main-nav > .nav-group[open] > .nav-menu,
+  header.editorial-top .main-nav > .nav-group[open] > .nav-menu {
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+  header.topbar .main-nav > .nav-group:hover:not([open]) > .nav-menu,
+  header.editorial-top .main-nav > .nav-group:hover:not([open]) > .nav-menu,
+  header.topbar .main-nav > .nav-group:focus-within:not([open]) > .nav-menu,
+  header.editorial-top .main-nav > .nav-group:focus-within:not([open]) > .nav-menu {
+    display: none !important;
+  }
+}
