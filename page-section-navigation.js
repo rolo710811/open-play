@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   const path = location.pathname.split("/").pop() || "index.html";
-  if (path === "index.html" || path === "admin-community.html") return;
+  if (path === "index.html" || path === "admin-community.html" || path === "sports.html") return;
   const main = document.querySelector("main");
   if (!main) return;
   const clean = value => String(value || "").replace(/\s+/g, " ").trim();
