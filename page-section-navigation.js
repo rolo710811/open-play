@@ -69,7 +69,7 @@
     }
     if (items.length < 2) return;
     const section = document.createElement("nav");
-    section.className = "op-section-index";
+    section.className = "op-section-index" + (path === "soccer.html" ? " op-section-index-soccer" : "");
     section.setAttribute("aria-label", isEnglish() ? "On this page" : "En esta página");
     section.innerHTML = '<div class="op-section-index-inner"><div class="op-section-index-heading"><p class="op-section-index-kicker">OPEN PLAY · GUIDE</p><h2 data-es="Explora esta página" data-en="Explore this page">Explora esta página</h2><p data-es="Accede directamente a sus secciones y contenidos." data-en="Jump directly to its sections and content.">Accede directamente a sus secciones y contenidos.</p></div><div class="op-section-index-grid"></div></div>';
     const grid = section.querySelector(".op-section-index-grid");
