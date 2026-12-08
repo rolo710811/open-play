@@ -6,3 +6,58 @@
 @media(max-width:1050px){.sports-specialist-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.op-section-index-soccer .op-section-index-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.sports-specialist-section{padding:45px 20px}.sports-specialist-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.sports-specialist-art{height:94px;padding:13px}.sports-specialist-art span{font-size:24px}.sports-specialist-art i{font-size:32px}.sports-specialist-copy{padding:13px}.sports-specialist-copy h3{font-size:15px}.sports-specialist-copy p{font-size:11px}.sports-specialist-heading{align-items:flex-start}.sports-specialist-symbol{width:54px;height:54px;flex-basis:54px;font-size:25px}.op-section-index-soccer .op-section-index-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.op-section-index-soccer .op-section-index-link{min-height:30px}}
 @media(max-width:380px){.sports-specialist-grid{grid-template-columns:1fr}}
+
+
+/* Unified compact Explore More navigation and stronger editorial cards on sports pages */
+.soccer-page .page-discovery-cards{margin:0;padding:19px clamp(18px,5vw,76px) 22px;background:linear-gradient(120deg,#10283b,#183b52 58%,#10283b);border-block:1px solid #41647d}
+.soccer-page .page-discovery-inner{max-width:1240px}
+.soccer-page .page-discovery-heading{margin:0 0 11px;align-items:center}
+.soccer-page .page-discovery-heading .eyebrow{margin:0 0 4px;font-size:8px;letter-spacing:.18em;color:#9bcde7}
+.soccer-page .page-discovery-heading h2{font-size:17px;letter-spacing:-.02em}
+.soccer-page .page-discovery-heading p:last-child{margin-top:3px;font-size:10px;line-height:1.4}
+.soccer-page .page-discovery-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.soccer-page .op-nav-card{min-height:43px;justify-content:center;border-radius:4px;border:1px solid #55758c;background:linear-gradient(130deg,#1b3b52,#10283b);box-shadow:inset 0 1px #ffffff12}
+.soccer-page .op-nav-card img,.soccer-page .op-nav-card:after{display:none}
+.soccer-page .op-nav-card span{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:2px 7px;padding:7px 9px}
+.soccer-page .op-nav-card small{grid-row:1 / span 2;color:#83b9d5;font-size:7px;letter-spacing:.08em}
+.soccer-page .op-nav-card strong{font-size:10px;line-height:1.2}
+.soccer-page .op-nav-card em{display:none}
+.soccer-page .op-nav-card b{grid-column:2;color:#a8d9ec;font-size:8px;font-weight:600}
+.soccer-page .op-nav-card:hover{transform:translateY(-2px);border-color:#a6d7ed;background:linear-gradient(130deg,#28536e,#183b52)}
+.soccer-page .soccer-section .resource-grid a,.soccer-page .league-card,.soccer-page .world-cup-timeline>.world-cup-edition{
+ position:relative;overflow:hidden;border:1px solid #3e617a;border-radius:7px;
+ background:linear-gradient(145deg,#1b3a52 0%,#122a3e 70%,#102437 100%);
+ box-shadow:0 10px 28px #020a1240;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+.soccer-page .soccer-section .resource-grid a:before,.soccer-page .league-card:before,.soccer-page .world-cup-timeline>.world-cup-edition:before{
+ width:4px;background:linear-gradient(180deg,#9edcf1,#477fa4);opacity:.95
+}
+.soccer-page .soccer-section .resource-grid a:hover,.soccer-page .league-card:hover,.soccer-page .world-cup-timeline>.world-cup-edition:hover{
+ transform:translateY(-4px);border-color:#a1d6ed;box-shadow:0 17px 38px #020a1270,0 0 0 1px #8fc5ed22;
+ background:linear-gradient(145deg,#234b66,#17364d 72%,#122a3e)
+}
+.soccer-page .soccer-section .resource-grid b{font:700 15px/1.35 'Space Grotesk',sans-serif;color:#f3f8fc}
+.soccer-page .soccer-section .resource-grid span{font-size:12px;line-height:1.75;color:#c7d9e7}
+.soccer-page .soccer-section .resource-grid i{align-self:center;color:#9edcf1;font-size:20px;font-style:normal}
+.soccer-page .league-card{padding:28px 25px 24px}
+.soccer-page .league-card h3{font-size:24px}
+.soccer-page .league-card>p:not(.league-country){color:#c6d6e3;line-height:1.8}
+.soccer-page .league-card .league-links a{display:inline-flex;padding:7px 10px;border:1px solid #52738a;border-radius:3px;background:#ffffff08;color:#b8e0f1}
+.soccer-page .league-card .league-links a:hover{background:#8fc5ed20;border-color:#a6d7ed}
+.soccer-page .world-cup-timeline>.world-cup-edition{border-radius:6px}
+.soccer-page .sports-specialist-card{border-radius:8px;box-shadow:0 12px 30px #020a1240}
+.soccer-page .sports-specialist-card:hover{transform:translateY(-5px) scale(1.01);box-shadow:0 20px 44px #020a1270,0 0 0 1px #8fc5ed30}
+.soccer-page .sports-specialist-art{height:126px}
+.soccer-page .sports-specialist-copy{padding:18px}
+@media(max-width:1000px){.soccer-page .page-discovery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){
+ .soccer-page .page-discovery-cards{padding:16px 16px 18px}
+ .soccer-page .page-discovery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .soccer-page .op-nav-card{min-height:40px}
+ .soccer-page .op-nav-card span{padding:6px 7px}
+ .soccer-page .op-nav-card strong{font-size:9px}
+ .soccer-page .soccer-section .resource-grid a{padding:17px}
+ .soccer-page .sports-specialist-art{height:102px}
+}
+@media(max-width:370px){.soccer-page .page-discovery-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.soccer-page .soccer-section .resource-grid a,.soccer-page .league-card,.soccer-page .world-cup-timeline>.world-cup-edition,.soccer-page .sports-specialist-card{transition:none}}
