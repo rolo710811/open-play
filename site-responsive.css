@@ -691,3 +691,36 @@ header.editorial-top > .search-wrap input{
     margin-top:0!important;
   }
 }
+
+
+/* HOMEPAGE HEADER — extra room for the full navigation row. */
+@media (min-width:1001px){
+  body[data-op-home="true"]>header.topbar{
+    grid-template-rows:minmax(54px,auto) minmax(56px,auto)!important;
+    row-gap:9px!important;
+    padding:14px clamp(22px,3.2vw,52px) 8px!important;
+  }
+  body[data-op-home="true"]>header.topbar>.main-nav{
+    justify-content:space-between!important;
+    flex-flow:row wrap!important;
+    align-content:center!important;
+    gap:6px clamp(12px,1.45vw,24px)!important;
+    min-height:56px!important;
+    padding:5px 4px 8px!important;
+  }
+  body[data-op-home="true"]>header.topbar>.main-nav>a,
+  body[data-op-home="true"]>header.topbar>.main-nav>.nav-group>summary{
+    min-height:42px!important;
+    padding:9px 2px!important;
+    font-size:clamp(11.5px,.92vw,13.5px)!important;
+  }
+  body[data-op-home="true"]>header.topbar>.main-nav>.nav-group{
+    margin:0!important;
+  }
+  body[data-op-home="true"]>header.topbar+.main#inicio{
+    margin-top:0!important;padding-top:0!important;
+  }
+  body[data-op-home="true"]>header.topbar+.main#inicio>.hero{
+    margin-top:0!important;
+  }
+}
