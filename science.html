@@ -9,20 +9,20 @@
     #aprende .education-resource-card small{display:block!important;white-space:normal!important;overflow-wrap:anywhere!important;line-height:1.5!important}
     #science-magazines{margin-top:42px!important;padding-top:30px!important;border-top:1px solid rgba(160,195,220,.25)}
     #science-magazines .science-magazines-heading h3{font-size:clamp(1.5rem,2.3vw,2.15rem);margin:.25rem 0 .6rem}
-    #science-magazines .science-magazines-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px!important;align-items:stretch!important}
+    #science-magazines .science-magazines-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:14px!important;align-items:stretch!important}
     #science-magazines .science-mag-card{display:flex!important;flex-direction:column!important;min-width:0!important;overflow:hidden!important;text-decoration:none!important;border:1px solid rgba(130,177,205,.28)!important;border-radius:10px!important;background:#13263a!important;color:#eef5fa!important;box-shadow:0 8px 22px rgba(0,0,0,.18)!important;transition:transform .2s ease,border-color .2s ease!important}
     #science-magazines .science-mag-card:hover{transform:translateY(-4px);border-color:#80b9c8!important}
-    #science-magazines .science-mag-card img{display:block!important;width:100%!important;height:170px!important;object-fit:cover!important}
-    #science-magazines .science-mag-card-copy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:9px!important;padding:18px!important;height:100%!important}
+    #science-magazines .science-mag-card img{display:block!important;width:100%!important;height:112px!important;object-fit:cover!important}
+    #science-magazines .science-mag-card-copy{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:6px!important;padding:13px!important;height:100%!important}
     #science-magazines .science-mag-label{font-size:.72rem!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:#9bc8d5!important;font-weight:700!important}
-    #science-magazines .science-mag-card h4{margin:0!important;font-size:1.15rem!important;line-height:1.3!important;color:#f5f8fb!important}
-    #science-magazines .science-mag-card p{margin:0!important;line-height:1.55!important;color:#d2dfeb!important;font-size:.92rem!important}
+    #science-magazines .science-mag-card h4{margin:0!important;font-size:1rem!important;line-height:1.3!important;color:#f5f8fb!important}
+    #science-magazines .science-mag-card p{margin:0!important;line-height:1.55!important;color:#d2dfeb!important;font-size:.82rem!important}
     #science-magazines .science-access{display:block!important;margin-top:auto!important;padding-top:8px!important;font-size:.78rem!important;line-height:1.45!important;color:#e4c98c!important}
     #science-magazines .science-access.free{color:#a8d9b7!important}
     #science-magazines .science-mag-link{display:inline-block!important;margin-top:5px!important;color:#9bd2e1!important;font-weight:700!important;font-size:.85rem!important}
     #science-magazines .science-magazines-note{margin-top:20px!important}
-    @media(max-width:900px){#aprende .education-resource-grid,#science-magazines .science-magazines-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
-    @media(max-width:600px){#aprende .education-resource-grid,#science-magazines .science-magazines-grid{grid-template-columns:1fr!important}#aprende .education-resource-card{min-height:0!important}#science-magazines .science-mag-card img{height:190px!important}}
+    @media(max-width:1100px){#science-magazines .science-magazines-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}\n    @media(max-width:900px){#aprende .education-resource-grid,#science-magazines .science-magazines-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+    @media(max-width:600px){#aprende .education-resource-grid,#science-magazines .science-magazines-grid{grid-template-columns:1fr!important}#aprende .education-resource-card{min-height:0!important}#science-magazines .science-mag-card img{height:125px!important}}
     @media(prefers-reduced-motion:reduce){#science-magazines .science-mag-card{transition:none!important}#science-magazines .science-mag-card:hover{transform:none!important}}
   </style>
 </head><body><div class="accessibility-tools">
@@ -108,6 +108,34 @@
           <a class="science-mag-card" data-search="Discovery documentaries official YouTube channel science natural history anthropology geography engineering free videos" href="https://www.youtube.com/@discovery" target="_blank" rel="noopener noreferrer">
             <img src="images/openplay/science-magazines/discovery-documentaries.svg" alt="Ilustración de montañas, exploración y documental científico" loading="lazy" decoding="async">
             <div class="science-mag-card-copy"><span class="science-mag-label">Discovery · Official Channel</span><h4>Documentaries &amp; Videos</h4><p>Videos y fragmentos de documentales sobre ciencia, historia natural, antropología, geografía e ingeniería.</p><small class="science-access free">Videos gratuitos seleccionados</small><span class="science-mag-link">Watch videos ↗</span></div>
+          </a>
+          <a class="science-mag-card" data-search="quanta magazine physics mathematics biology science" href="https://www.quantamagazine.org/" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/quanta-magazine.svg" alt="Ilustración editorial OPEN PLAY para Quanta Magazine" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">Mathematics · Physics · Biology</span><h4>Quanta Magazine</h4><p>Historias profundas y accesibles sobre matemáticas, física, biología y computación.</p><small class="science-access ">Lectura gratuita</small><span class="science-mag-link">Explore ↗</span></div>
+          </a>
+          <a class="science-mag-card" data-search="smithsonian magazine science nature history" href="https://www.smithsonianmag.com/science-nature/" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/smithsonian-science.svg" alt="Ilustración editorial OPEN PLAY para Smithsonian Magazine" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">Science & Nature</span><h4>Smithsonian Magazine</h4><p>Reportajes sobre naturaleza, paleontología, historia natural, innovación y descubrimientos.</p><small class="science-access ">Artículos gratuitos seleccionados</small><span class="science-mag-link">Explore ↗</span></div>
+          </a>
+          <a class="science-mag-card" data-search="science news magazine discoveries journalism" href="https://www.sciencenews.org/" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/science-news.svg" alt="Ilustración editorial OPEN PLAY para Science News" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">Science Journalism</span><h4>Science News</h4><p>Noticias y explicaciones sobre avances científicos, salud, espacio, tecnología y medioambiente.</p><small class="science-access ">Contenido gratuito seleccionado</small><span class="science-mag-link">Explore ↗</span></div>
+          </a>
+          <a class="science-mag-card" data-search="NASA plus documentaries free space missions" href="https://plus.nasa.gov/" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/nasa-plus.svg" alt="Ilustración editorial OPEN PLAY para NASA+" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">Documentaries & Missions</span><h4>NASA+</h4><p>Documentales, transmisiones y videos sobre misiones espaciales, ciencia, astronomía y exploración.</p><small class="science-access free">Servicio gratuito</small><span class="science-mag-link">Explore ↗</span></div>
+          </a>
+          <a class="science-mag-card" data-search="BBC Earth wildlife nature documentaries" href="https://www.youtube.com/@BBCEarth" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/bbc-earth.svg" alt="Ilustración editorial OPEN PLAY para BBC Earth" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">Nature & Wildlife</span><h4>BBC Earth</h4><p>Historias audiovisuales y videos sobre vida silvestre, ecosistemas, océanos y el planeta.</p><small class="science-access ">Videos gratuitos seleccionados</small><span class="science-mag-link">Explore ↗</span></div>
+          </a>
+          <a class="science-mag-card" data-search="ScienceDaily research news discoveries" href="https://www.sciencedaily.com/" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/sciencedaily.svg" alt="Ilustración editorial OPEN PLAY para ScienceDaily" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">Research News</span><h4>ScienceDaily</h4><p>Resumen de investigaciones y descubrimientos recientes de universidades y centros científicos.</p><small class="science-access free">Acceso gratuito</small><span class="science-mag-link">Explore ↗</span></div>
+          </a>
+          <a class="science-mag-card" data-search="Phys.org science technology research" href="https://phys.org/" target="_blank" rel="noopener noreferrer">
+            <img src="images/openplay/science-magazines/phys-org.svg" alt="Ilustración editorial OPEN PLAY para Phys.org" loading="lazy" decoding="async">
+            <div class="science-mag-card-copy"><span class="science-mag-label">Science & Technology</span><h4>Phys.org</h4><p>Noticias de investigación en física, astronomía, tecnología, biología, medicina y ciencias de la Tierra.</p><small class="science-access free">Acceso gratuito</small><span class="science-mag-link">Explore ↗</span></div>
           </a>
         </div>
         <p class="disclaimer science-magazines-note">OPEN PLAY enlaza a las fuentes oficiales y no aloja sus publicaciones. El acceso gratuito no incluye necesariamente todos los números de las revistas ni todos los episodios; algunos materiales pueden requerir suscripción, registro o estar sujetos a restricciones geográficas. Las ilustraciones de estas tarjetas son originales de OPEN PLAY y no son portadas oficiales.</p>
