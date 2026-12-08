@@ -127,10 +127,8 @@
     group.__opMenuPanel=panel;
     if(group.open && window.innerWidth>760){
      panel.classList.add("op-submenu-panel");
-     const headerRect=header.getBoundingClientRect();
-     const groupRect=group.getBoundingClientRect();
-     panel.style.setProperty("--op-submenu-top",Math.max(0,Math.round(headerRect.bottom-groupRect.top))+"px");
-     panel.style.setProperty("--op-submenu-left",Math.round(-groupRect.left)+"px");
+     panel.style.removeProperty("--op-submenu-top");
+     panel.style.removeProperty("--op-submenu-left");
     }else{
      panel.classList.remove("op-submenu-panel");
      panel.style.removeProperty("--op-submenu-top");
@@ -151,13 +149,11 @@
 
   const refreshOpenSubmenus=()=>{
    document.querySelectorAll("header.topbar,header.editorial-top,header.op-injected-nav").forEach(header=>{
-    const headerRect=header.getBoundingClientRect();
     header.querySelectorAll("details.nav-group[open]").forEach(group=>{
      const panel=group.__opMenuPanel;
      if(panel&&panel.classList.contains("op-submenu-panel")){
-      const groupRect=group.getBoundingClientRect();
-      panel.style.setProperty("--op-submenu-top",Math.max(0,Math.round(headerRect.bottom-groupRect.top))+"px");
-      panel.style.setProperty("--op-submenu-left",Math.round(-groupRect.left)+"px");
+      panel.style.removeProperty("--op-submenu-top");
+      panel.style.removeProperty("--op-submenu-left");
      }
     });
    });
