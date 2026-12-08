@@ -76,7 +76,9 @@
     }
     .op-submenu-panel>a{
      display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:145px!important;max-width:240px!important;
-     min-height:44px!important;align-items:center!important;white-space:normal!important;
+     min-height:44px!important;align-items:center!important;white-space:normal!important;padding:10px 13px!important;
+     color:#eaf3fb!important;border:1px solid #355675!important;border-radius:8px!important;background:#13263a!important;
+     text-decoration:none!important;font:600 12px Manrope,Arial,sans-serif!important;
     }
    }
   .op-back-to-top{position:fixed!important;left:22px!important;right:auto!important;bottom:22px!important;top:auto!important;z-index:10020!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:46px!important;padding:0 17px!important;border:1px solid #8fc5ed!important;border-radius:999px!important;background:linear-gradient(135deg,#1b4565,#102b43)!important;color:#f4f9ff!important;box-shadow:0 8px 26px #0008!important;font:700 12px/1 Manrope,Arial,sans-serif!important;cursor:pointer!important}
@@ -149,7 +151,7 @@
    nav.addEventListener("click",event=>{if(event.target.closest("a")&&window.matchMedia("(max-width:1000px)").matches)close();});
    document.addEventListener("keydown",event=>{if(event.key==="Escape"){close();nav.querySelectorAll("details[open]").forEach(d=>d.open=false);}});
    document.addEventListener("click",event=>{const openPanel=document.querySelector(".op-submenu-panel");if(!header.contains(event.target)&&!(openPanel&&openPanel.contains(event.target))){nav.querySelectorAll("details[open]").forEach(d=>d.open=false);}});
-   window.addEventListener("resize",()=>{if(!window.matchMedia("(max-width:1000px)").matches)close();},{passive:true});
+   window.addEventListener("resize",()=>{nav.querySelectorAll("details.nav-group").forEach(updateSubmenu);if(!window.matchMedia("(max-width:1000px)").matches)close();},{passive:true});
   }
  });
 
