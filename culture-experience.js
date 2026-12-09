@@ -102,6 +102,22 @@
       html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .btn,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .btn-red,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .nav-donate{background:var(--op-accent-live)!important;color:#fff!important;border-color:var(--op-accent-live)!important}
       html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) input,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) select,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) textarea{background:var(--op-surface)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
       html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) footer,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .site-footer{background:var(--op-surface-2)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
+      ${prefs.style==="gallery" ? `
+        html[data-op-style="gallery"] body{background:#f3f0e8!important;color:#22231f!important}
+        html[data-op-style="gallery"] body main,html[data-op-style="gallery"] body main>.section,html[data-op-style="gallery"] body main>.dark-section,html[data-op-style="gallery"] body .section,html[data-op-style="gallery"] body .quick-links{background:#f3f0e8!important;color:#22231f!important}
+        html[data-op-style="gallery"] body main>.dark-section,html[data-op-style="gallery"] body .quick-links{background:#e9e5da!important}
+        html[data-op-style="gallery"] body .topbar{background:#fffdf8!important;color:#22231f!important;border-color:#d8d4c9!important}
+        html[data-op-style="gallery"] body .topbar a,html[data-op-style="gallery"] body .topbar summary,html[data-op-style="gallery"] body .topbar .brand{color:#22231f!important}
+        html[data-op-style="gallery"] body .hero{background:linear-gradient(115deg,#292b27 0%,#343a35 58%,#3f86b5 130%)!important;color:#fff!important}
+        html[data-op-style="gallery"] body .hero h1,html[data-op-style="gallery"] body .hero p,html[data-op-style="gallery"] body .hero .eyebrow{color:#fff!important}
+        html[data-op-style="gallery"] body .service-card,html[data-op-style="gallery"] body .discover-card,html[data-op-style="gallery"] body .media-card,html[data-op-style="gallery"] body .sports-home-link,html[data-op-style="gallery"] body .community-form-panel,html[data-op-style="gallery"] body article{background:#fffdf8!important;color:#22231f!important;border-color:#d8d4c9!important;box-shadow:0 10px 28px rgba(30,28,22,.07)!important}
+        html[data-op-style="gallery"] body .service-card strong,html[data-op-style="gallery"] body .discover-card h3,html[data-op-style="gallery"] body .sports-home-link strong{color:#22231f!important}
+        html[data-op-style="gallery"] body .service-card small,html[data-op-style="gallery"] body .discover-description{color:#55584f!important}
+        html[data-op-style="gallery"] body .card-info,html[data-op-style="gallery"] body .card-info h3,html[data-op-style="gallery"] body .card-info p,html[data-op-style="gallery"] body .card-info a,html[data-op-style="gallery"] body .wide-card strong,html[data-op-style="gallery"] body .poster strong{color:#fff!important;text-shadow:0 2px 9px rgba(0,0,0,.72)!important}
+        html[data-op-style="gallery"] body .section-head h2,html[data-op-style="gallery"] body h1,html[data-op-style="gallery"] body h2,html[data-op-style="gallery"] body h3,html[data-op-style="gallery"] body h4{font-family:'Cormorant Garamond',Georgia,serif!important;color:#22231f!important}
+        html[data-op-style="gallery"] body main a:not(.btn):not(.nav-donate){color:#326f8d!important}
+        html[data-op-style="gallery"] body .btn,html[data-op-style="gallery"] body .btn-red,html[data-op-style="gallery"] body .nav-donate{background:#3f86b5!important;border-color:#3f86b5!important;color:#fff!important}
+      ` : ""}
     `;
   };
   const renderChoices=(selector,items,key,isPalette=false)=>{
