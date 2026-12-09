@@ -45,76 +45,7 @@
   const language=()=>root.lang&&root.lang.toLowerCase().startsWith("en")?"en":"es";
   const copy=key=>words[language()][key];
   const save=()=>{try{localStorage.setItem("openPlayCultureExperience",JSON.stringify(prefs))}catch{}};
-  const experienceStyle=document.createElement("style");
-  experienceStyle.id="op-live-experience-theme";
-  document.head.appendChild(experienceStyle);
-  const themes={
-    gallery:{bg:"#f3f0e8",surface:"#fffdf8",surface2:"#e9e5da",ink:"#22231f",copy:"#55584f",muted:"#73766c",line:"#d8d4c9",head:"'Cormorant Garamond',Georgia,serif",body:"'Manrope',Arial,sans-serif",radius:"3px",shadow:"0 12px 34px rgba(30,28,22,.08)"},
-    cinematic:{bg:"#090e16",surface:"#121d2b",surface2:"#18283a",ink:"#f3f6fa",copy:"#c7d2df",muted:"#9eafc1",line:"#34495e",head:"'Space Grotesk',Arial,sans-serif",body:"'DM Sans',Arial,sans-serif",radius:"5px",shadow:"0 16px 42px rgba(0,0,0,.3)"},
-    contemporary:{bg:"#10131d",surface:"#1b2030",surface2:"#272e43",ink:"#f7f5ff",copy:"#d4d4e6",muted:"#a9abc3",line:"#515a78",head:"'Space Grotesk',Arial,sans-serif",body:"'Manrope',Arial,sans-serif",radius:"2px",shadow:"8px 8px 0 rgba(100,115,170,.13)"},
-    organic:{bg:"#edf0e8",surface:"#f9fbf5",surface2:"#e0e8dc",ink:"#24352c",copy:"#4b6051",muted:"#718174",line:"#cbd8ca",head:"'Lora',Georgia,serif",body:"'Nunito Sans',Arial,sans-serif",radius:"16px",shadow:"0 12px 34px rgba(35,65,44,.09)"},
-    editorial:{bg:"#eee9df",surface:"#faf7f0",surface2:"#e4ddd0",ink:"#29251f",copy:"#51483e",muted:"#796e60",line:"#d2c7b8",head:"'Playfair Display',Georgia,serif",body:"'Source Sans 3',Arial,sans-serif",radius:"1px",shadow:"0 10px 30px rgba(48,37,25,.08)"}
-  };
-  const accents={mist:"#3f86b5",glacier:"#327f97",atlantic:"#4169d8",periwinkle:"#665fb5"};
-  const apply=()=>{
-    root.dataset.opStyle=prefs.style;
-    root.dataset.opPalette=prefs.palette;
-    const t=themes[prefs.style]||themes.gallery,accent=accents[prefs.palette]||accents.mist;
-    const dark=prefs.style==="cinematic"||prefs.style==="contemporary";
-    const onAccent=dark?"#081321":"#ffffff";
-    experienceStyle.textContent=`
-      html[data-op-style] {--op-bg:${t.bg};--op-surface:${t.surface};--op-surface-2:${t.surface2};--op-ink:${t.ink};--op-copy:${t.copy};--op-muted:${t.muted};--op-line:${t.line};--op-accent-live:${accent};--op-head-font:${t.head};--op-body-font:${t.body};--op-card-radius:${t.radius};--op-card-shadow:${t.shadow};}
-      html[data-op-style] body,html[data-op-style] body main {font-family:var(--op-body-font)!important;background:var(--op-bg)!important;color:var(--op-ink)!important}
-      html[data-op-style] .topbar,html[data-op-style] header.topbar {background:var(--op-surface)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
-      html[data-op-style] .topbar a,html[data-op-style] .topbar summary,html[data-op-style] .topbar .brand {color:var(--op-ink)!important;font-family:var(--op-body-font)!important}
-      html[data-op-style] .nav-menu,html[data-op-style] .nav-group[open]>.nav-menu {background:var(--op-surface)!important;border-color:var(--op-line)!important}
-      html[data-op-style] .nav-menu a {color:var(--op-ink)!important}
-      html[data-op-style] main,html[data-op-style] main>.section,html[data-op-style] main>.dark-section,html[data-op-style] main>section,html[data-op-style] .section,html[data-op-style] .quick-links {background-color:var(--op-bg)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
-      html[data-op-style] main>.dark-section,html[data-op-style] .quick-links {background:var(--op-surface-2)!important}
-      html[data-op-style] h1,html[data-op-style] h2,html[data-op-style] h3,html[data-op-style] h4,html[data-op-style] h5,html[data-op-style] h6,html[data-op-style] .section-head h2,html[data-op-style] .section-head h3 {font-family:var(--op-head-font)!important;color:var(--op-ink)!important}
-      html[data-op-style] main p:not(.eyebrow):not(.hero-note),html[data-op-style] main li,html[data-op-style] main blockquote,html[data-op-style] .section-sub,html[data-op-style] .service-card small,html[data-op-style] .featured-person-copy p,html[data-op-style] .discover-description {color:var(--op-copy)!important}
-      html[data-op-style] main a:not(.btn):not(.nav-donate),html[data-op-style] footer a {color:var(--op-accent-live)!important}
-      html[data-op-style] main a:hover,html[data-op-style] footer a:hover {color:var(--op-ink)!important}
-      html[data-op-style] .service-card,html[data-op-style] .featured-person-card,html[data-op-style] .community-form-panel,html[data-op-style] .discover-card,html[data-op-style] .media-card,html[data-op-style] .art-resource-group,html[data-op-style] .sports-home-link,html[data-op-style] .sports-trivia,html[data-op-style] .sports-trivia-feature {background:var(--op-surface)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important;border-radius:var(--op-card-radius)!important;box-shadow:var(--op-card-shadow)!important}
-      html[data-op-style] .service-card strong,html[data-op-style] .featured-person-copy h3,html[data-op-style] .discover-card h3,html[data-op-style] .sports-home-link strong {color:var(--op-ink)!important;font-family:var(--op-head-font)!important}
-      html[data-op-style] .service-card:hover,html[data-op-style] .discover-card:hover,html[data-op-style] .sports-home-link:hover {border-color:var(--op-accent-live)!important}
-      html[data-op-style] .eyebrow,html[data-op-style] .section-head .eyebrow,html[data-op-style] .service-mark,html[data-op-style] .op-kicker {color:var(--op-accent-live)!important}
-      html[data-op-style] .btn,html[data-op-style] .btn-red,html[data-op-style] .nav-donate,html[data-op-style] .section-explore-cta .btn {background:var(--op-accent-live)!important;border-color:var(--op-accent-live)!important;color:${onAccent}!important}
-      html[data-op-style] .btn-ghost {background:transparent!important;color:var(--op-ink)!important;border-color:var(--op-accent-live)!important}
-      html[data-op-style] input,html[data-op-style] select,html[data-op-style] textarea,html[data-op-style] .search-wrap {background:var(--op-surface)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
-      html[data-op-style] input::placeholder,html[data-op-style] textarea::placeholder {color:var(--op-muted)!important}
-      html[data-op-style] footer,html[data-op-style] .site-footer {background:var(--op-surface-2)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
-      html[data-op-style] footer p,html[data-op-style] .site-footer p,html[data-op-style] footer small {color:var(--op-copy)!important}
-      html[data-op-style] .hero {font-family:var(--op-body-font)!important}
-      html[data-op-style] .hero h1 {font-family:var(--op-head-font)!important}
-      html[data-op-style] .hero-copy {color:inherit!important}
-      html[data-op-style] #op-experience .op-launch {background:var(--op-surface-2)!important;color:var(--op-ink)!important;border-color:var(--op-accent-live)!important;font-family:var(--op-body-font)!important}
-      html[data-op-style] #op-experience .op-panel {background:var(--op-surface)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
-      html[data-op-style] #op-experience .op-panel h2,html[data-op-style] #op-experience .op-group h3 {color:var(--op-ink)!important;font-family:var(--op-head-font)!important}
-      html[data-op-style] #op-experience .op-panel p,html[data-op-style] #op-experience .op-choice-copy small {color:var(--op-copy)!important}
-      html[data-op-style] #op-experience .op-chip,html[data-op-style] #op-experience .op-action,html[data-op-style] #op-experience .op-select {background:var(--op-surface-2)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important;font-family:var(--op-body-font)!important}
-      html[data-op-style] #op-experience .op-chip[aria-pressed=true],html[data-op-style] #op-experience .op-action:not(.secondary) {background:var(--op-accent-live)!important;color:${onAccent}!important;border-color:var(--op-accent-live)!important}
-      html[data-op-style] #op-experience .op-kicker,html[data-op-style] #op-experience .op-launch-mark {color:var(--op-accent-live)!important}
-      html[data-op-style] #op-experience .op-close {background:var(--op-surface-2)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
-      ${dark?"" : `html[data-op-style] .hero {background:linear-gradient(115deg,${t.ink},color-mix(in srgb,${accent} 38%,${t.ink}))!important;color:#fff!important}html[data-op-style] .hero h1,html[data-op-style] .hero .hero-copy,html[data-op-style] .hero .eyebrow {color:#fff!important}`}
-      /* High-specificity layer wins over legacy page-level ID rules and !important declarations. */
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *){font-family:var(--op-body-font)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) h1,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) h2,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) h3,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) h4,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) h5,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) h6{font-family:var(--op-head-font)!important;color:var(--op-ink)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) p,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) li,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) label,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) small,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) figcaption{color:var(--op-copy)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) a:not(.btn):not(.nav-donate){color:var(--op-accent-live)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .section,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) section:not(.op-panel),html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) main{background-color:var(--op-bg)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .service-card,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .discover-card,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .media-card,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .sports-home-link,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) article,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .community-form-panel{background:var(--op-surface)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important;border-radius:var(--op-card-radius)!important;box-shadow:var(--op-card-shadow)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .service-card strong,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .discover-card h3,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .sports-home-link strong{color:var(--op-ink)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .hero{background:linear-gradient(115deg,#101923,color-mix(in srgb,var(--op-accent-live) 38%,#101923))!important;color:#fff!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .hero h1,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .hero p,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .hero .eyebrow{color:#fff!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .btn,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .btn-red,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .nav-donate{background:var(--op-accent-live)!important;color:#fff!important;border-color:var(--op-accent-live)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) input,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) select,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) textarea{background:var(--op-surface)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) footer,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) .site-footer{background:var(--op-surface-2)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) #op-experience .op-panel{background:var(--op-surface)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) #op-experience .op-panel h2,html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) #op-experience .op-group h3{color:var(--op-ink)!important}
-      html[data-op-style] body > :not(#op-experience) :is(#op-theme-override, *) #op-experience .op-panel p{color:var(--op-copy)!important}
-    `;
-  };
+  const apply=()=>{root.dataset.opStyle=prefs.style;root.dataset.opPalette=prefs.palette};
   const renderChoices=(selector,items,key,isPalette=false)=>{
     const target=$(selector); target.replaceChildren();
     items.forEach(([value,en,es,swatch,descriptionEn,descriptionEs])=>{
