@@ -16,11 +16,11 @@
   <details class="nav-group nav-group-design"><summary data-en="Design & innovation">Diseño e innovación</summary><div class="nav-menu">
    <a href="design.html" data-en="Design">Diseño general</a><a href="design.html#diseno-grafico" data-en="Graphic design">Diseño gráfico</a>
    <a href="design.html#diseno-ambientes" data-en="Interiors">Interiores y ambientes</a><a href="design.html#arquitectura" data-en="Architecture">Arquitectura</a>
-   <a href="science.html" data-en="Technology & science">Tecnología y ciencia</a>
+   <a href="science.html" data-en="Technology & science">Tecnología y ciencia</a><a href="technology.html" data-en="Technology & digital history">Tecnología e historia digital</a>
   </div></details>
   <details class="nav-group nav-group-ideas"><summary data-en="History & knowledge">Historia y conocimiento</summary><div class="nav-menu">
    <a href="history.html" data-en="World history">Historia universal</a><a href="literature.html" data-en="Literature">Literatura</a>
-   <a href="science.html" data-en="Science & learning">Ciencia y aprendizaje</a><a href="sports.html" data-en="Sports">Deportes</a>
+   <a href="science.html" data-en="Science & learning">Ciencia y aprendizaje</a><a href="technology.html" data-en="Digital era & technology history">Era digital e historia tecnológica</a><a href="sports.html" data-en="Sports">Deportes</a>
   </div></details>
   <a href="index.html#comunidad" data-en="Community">Comunidad</a>
   <a class="nav-donate" href="https://paypal.me/OpenPlayCulture" target="_blank" rel="noopener noreferrer" data-en="Support OPEN PLAY">Apoya a OPEN PLAY ↗</a>`;
