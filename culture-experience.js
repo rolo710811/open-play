@@ -55,7 +55,7 @@
     organic:{bg:"#edf0e8",surface:"#f9fbf5",surface2:"#e0e8dc",ink:"#24352c",copy:"#4b6051",muted:"#718174",line:"#cbd8ca",head:"'Lora',Georgia,serif",body:"'Nunito Sans',Arial,sans-serif",radius:"16px",shadow:"0 12px 34px rgba(35,65,44,.09)"},
     editorial:{bg:"#eee9df",surface:"#faf7f0",surface2:"#e4ddd0",ink:"#29251f",copy:"#51483e",muted:"#796e60",line:"#d2c7b8",head:"'Playfair Display',Georgia,serif",body:"'Source Sans 3',Arial,sans-serif",radius:"1px",shadow:"0 10px 30px rgba(48,37,25,.08)"}
   };
-  const accents={mist:"#78bce5",glacier:"#a9d8eb",atlantic:"#4169d8",periwinkle:"#9188d9"};
+  const accents={mist:"#3f86b5",glacier:"#327f97",atlantic:"#4169d8",periwinkle:"#665fb5"};
   const apply=()=>{
     root.dataset.opStyle=prefs.style;
     root.dataset.opPalette=prefs.palette;
@@ -105,7 +105,7 @@
       html[data-op-style] body :is(#op-theme-override, *) .section,html[data-op-style] body :is(#op-theme-override, *) section:not(.op-panel),html[data-op-style] body :is(#op-theme-override, *) main{background-color:var(--op-bg)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
       html[data-op-style] body :is(#op-theme-override, *) .service-card,html[data-op-style] body :is(#op-theme-override, *) .discover-card,html[data-op-style] body :is(#op-theme-override, *) .media-card,html[data-op-style] body :is(#op-theme-override, *) .sports-home-link,html[data-op-style] body :is(#op-theme-override, *) article,html[data-op-style] body :is(#op-theme-override, *) .community-form-panel{background:var(--op-surface)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important;border-radius:var(--op-card-radius)!important;box-shadow:var(--op-card-shadow)!important}
       html[data-op-style] body :is(#op-theme-override, *) .service-card strong,html[data-op-style] body :is(#op-theme-override, *) .discover-card h3,html[data-op-style] body :is(#op-theme-override, *) .sports-home-link strong{color:var(--op-ink)!important}
-      html[data-op-style] body :is(#op-theme-override, *) .hero{background:linear-gradient(115deg,var(--op-ink),color-mix(in srgb,var(--op-accent-live) 38%,var(--op-ink)))!important;color:#fff!important}
+      html[data-op-style] body :is(#op-theme-override, *) .hero{background:linear-gradient(115deg,#101923,color-mix(in srgb,var(--op-accent-live) 38%,#101923))!important;color:#fff!important}
       html[data-op-style] body :is(#op-theme-override, *) .hero h1,html[data-op-style] body :is(#op-theme-override, *) .hero p,html[data-op-style] body :is(#op-theme-override, *) .hero .eyebrow{color:#fff!important}
       html[data-op-style] body :is(#op-theme-override, *) .btn,html[data-op-style] body :is(#op-theme-override, *) .btn-red,html[data-op-style] body :is(#op-theme-override, *) .nav-donate{background:var(--op-accent-live)!important;color:#fff!important;border-color:var(--op-accent-live)!important}
       html[data-op-style] body :is(#op-theme-override, *) input,html[data-op-style] body :is(#op-theme-override, *) select,html[data-op-style] body :is(#op-theme-override, *) textarea{background:var(--op-surface)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important}
