@@ -1007,3 +1007,90 @@ html[data-op-style="sepia"] #op-experience .op-chip,html[data-op-style="sepia"] 
 html[data-op-style="monochrome"] #op-experience .op-chip,html[data-op-style="monochrome"] #op-experience .op-action{background:#fff!important;color:#111!important;border:1px solid #555!important}
 html[data-op-style="antique"] #op-experience .op-chip[aria-pressed="true"],html[data-op-style="sepia"] #op-experience .op-chip[aria-pressed="true"]{background:#6c4a2e!important;color:#fff8e9!important}
 html[data-op-style="monochrome"] #op-experience .op-chip[aria-pressed="true"]{background:#111!important;color:#fff!important}
+
+
+/* CONTRAST AUDIT — unify legacy boxes, nested copy, controls and section surfaces */
+html[data-op-style="antique"]{
+ color-scheme:light;
+ --op-paper:#eee5d1;--op-card:#faf4e7;--op-ink:#292216;--op-muted:#554a38;--op-accent:#684322;--op-line:#aa9878;
+}
+html[data-op-style="sepia"]{
+ color-scheme:light;
+ --op-paper:#ead9bb;--op-card:#f8ecd5;--op-ink:#352416;--op-muted:#5c432d;--op-accent:#70401f;--op-line:#b39165;
+}
+html[data-op-style="monochrome"]{
+ color-scheme:light;
+ --op-paper:#f7f7f5;--op-card:#fff;--op-ink:#080808;--op-muted:#404040;--op-accent:#080808;--op-line:#888;
+}
+/* Page canvas and section bands: remove inherited dark/brand fills in all three modes. */
+html[data-op-style="antique"] body,
+html[data-op-style="sepia"] body,
+html[data-op-style="monochrome"] body{color:var(--op-ink)!important}
+html[data-op-style="antique"] main>.section,
+html[data-op-style="antique"] main>.dark-section,
+html[data-op-style="antique"] main section.section,
+html[data-op-style="sepia"] main>.section,
+html[data-op-style="sepia"] main>.dark-section,
+html[data-op-style="sepia"] main section.section,
+html[data-op-style="monochrome"] main>.section,
+html[data-op-style="monochrome"] main>.dark-section,
+html[data-op-style="monochrome"] main section.section{
+ background:var(--op-paper)!important;color:var(--op-ink)!important;
+}
+/* Catch cards and panels whose original stylesheet used page-specific class names. */
+html[data-op-style="antique"] main :is(article,aside,li,[class*="card"],[class*="panel"],[class*="tile"],[class*="feature"],[class*="resource"],[class*="source"],[class*="challenge"],[class*="question"],[class*="answer"],[class*="option"],[class*="timeline"],[class*="era"],[class*="band"],[class*="item"]),
+html[data-op-style="sepia"] main :is(article,aside,li,[class*="card"],[class*="panel"],[class*="tile"],[class*="feature"],[class*="resource"],[class*="source"],[class*="challenge"],[class*="question"],[class*="answer"],[class*="option"],[class*="timeline"],[class*="era"],[class*="band"],[class*="item"]),
+html[data-op-style="monochrome"] main :is(article,aside,li,[class*="card"],[class*="panel"],[class*="tile"],[class*="feature"],[class*="resource"],[class*="source"],[class*="challenge"],[class*="question"],[class*="answer"],[class*="option"],[class*="timeline"],[class*="era"],[class*="band"],[class*="item"]){
+ background-color:var(--op-card)!important;color:var(--op-ink)!important;border-color:var(--op-line)!important;
+}
+/* Nested typography must never retain white-on-light or dark-on-dark legacy colours. */
+html[data-op-style="antique"] main :is(article,aside,li,[class*="card"],[class*="panel"],[class*="tile"],[class*="feature"],[class*="resource"],[class*="source"],[class*="challenge"],[class*="question"],[class*="answer"],[class*="option"],[class*="timeline"],[class*="era"],[class*="band"],[class*="item"]) :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,small,label,em,blockquote,figcaption),
+html[data-op-style="sepia"] main :is(article,aside,li,[class*="card"],[class*="panel"],[class*="tile"],[class*="feature"],[class*="resource"],[class*="source"],[class*="challenge"],[class*="question"],[class*="answer"],[class*="option"],[class*="timeline"],[class*="era"],[class*="band"],[class*="item"]) :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,small,label,em,blockquote,figcaption),
+html[data-op-style="monochrome"] main :is(article,aside,li,[class*="card"],[class*="panel"],[class*="tile"],[class*="feature"],[class*="resource"],[class*="source"],[class*="challenge"],[class*="question"],[class*="answer"],[class*="option"],[class*="timeline"],[class*="era"],[class*="band"],[class*="item"]) :is(h1,h2,h3,h4,h5,h6,p,li,span,strong,b,small,label,em,blockquote,figcaption){
+ color:var(--op-ink)!important;text-shadow:none!important;opacity:1!important;
+}
+html[data-op-style="antique"] main :is(article,aside,[class*="card"],[class*="panel"],[class*="tile"],[class*="feature"],[class*="resource"],[class*="source"],[class*="challenge"],[class*="question"],[class*="answer"],[class*="option"],[class*="timeline"],[class*="era"],[class*="band"],[class*="item"]) a,
+html[data-op-style="sepia"] main :is(article,aside,[class*="card"],[class*="panel"],[class*="tile"],[class*="feature"],[class*="resource"],[class*="source"],[class*="challenge"],[class*="question"],[class*="answer"],[class*="option"],[class*="timeline"],[class*="era"],[class*="band"],[class*="item"]) a,
+html[data-op-style="monochrome"] main :is(article,aside,[class*="card"],[class*="panel"],[class*="tile"],[class*="feature"],[class*="resource"],[class*="source"],[class*="challenge"],[class*="question"],[class*="answer"],[class*="option"],[class*="timeline"],[class*="era"],[class*="band"],[class*="item"]) a{
+ color:var(--op-accent)!important;text-decoration:underline!important;text-underline-offset:3px!important;
+}
+html[data-op-style="antique"] main :is(input,select,textarea,button),
+html[data-op-style="sepia"] main :is(input,select,textarea,button),
+html[data-op-style="monochrome"] main :is(input,select,textarea,button){
+ opacity:1!important;text-shadow:none!important;
+}
+html[data-op-style="antique"] main :is(input,select,textarea){background:#fffaf0!important;color:#292216!important;border:1px solid #8e7958!important}
+html[data-op-style="sepia"] main :is(input,select,textarea){background:#fff4df!important;color:#352416!important;border:1px solid #96734d!important}
+html[data-op-style="monochrome"] main :is(input,select,textarea){background:#fff!important;color:#080808!important;border:1px solid #555!important}
+html[data-op-style="antique"] main button:not(.op-launch):not(.op-close),
+html[data-op-style="sepia"] main button:not(.op-launch):not(.op-close),
+html[data-op-style="monochrome"] main button:not(.op-launch):not(.op-close){
+ opacity:1!important;text-shadow:none!important;
+}
+html[data-op-style="antique"] main button:not(.op-launch):not(.op-close){background:#684322!important;color:#fffaf0!important;border:1px solid #503319!important}
+html[data-op-style="sepia"] main button:not(.op-launch):not(.op-close){background:#70401f!important;color:#fff5e3!important;border:1px solid #583016!important}
+html[data-op-style="monochrome"] main button:not(.op-launch):not(.op-close){background:#080808!important;color:#fff!important;border:1px solid #080808!important}
+/* Restore clear selected/disabled states without sacrificing readability. */
+html[data-op-style="antique"] main button[aria-pressed="true"],
+html[data-op-style="antique"] main button:checked{background:#292216!important;color:#fffaf0!important}
+html[data-op-style="sepia"] main button[aria-pressed="true"]{background:#352416!important;color:#fff4df!important}
+html[data-op-style="monochrome"] main button[aria-pressed="true"]{background:#fff!important;color:#080808!important;outline:2px solid #080808!important}
+html[data-op-style="antique"] main :disabled,
+html[data-op-style="sepia"] main :disabled,
+html[data-op-style="monochrome"] main :disabled{opacity:.72!important}
+/* Header, menus and floating experience panel also inherit the selected palette. */
+html[data-op-style="antique"] :is(.topbar,.nav-menu,.dropdown-menu,.editorial-top){background:#e4d7bd!important;color:#292216!important;border-color:#aa9878!important}
+html[data-op-style="sepia"] :is(.topbar,.nav-menu,.dropdown-menu,.editorial-top){background:#dfc9a6!important;color:#352416!important;border-color:#b39165!important}
+html[data-op-style="monochrome"] :is(.topbar,.nav-menu,.dropdown-menu,.editorial-top){background:#fff!important;color:#080808!important;border-color:#888!important}
+html[data-op-style="antique"] #op-experience :is(.op-panel,.op-launch){background:#e4d7bd!important;color:#292216!important}
+html[data-op-style="sepia"] #op-experience :is(.op-panel,.op-launch){background:#dfc9a6!important;color:#352416!important}
+html[data-op-style="monochrome"] #op-experience :is(.op-panel,.op-launch){background:#fff!important;color:#080808!important}
+html[data-op-style="antique"] #op-experience :is(h2,h3,p,label,.op-kicker,.op-status,.op-close,.op-chip,.op-action){color:#292216!important}
+html[data-op-style="sepia"] #op-experience :is(h2,h3,p,label,.op-kicker,.op-status,.op-close,.op-chip,.op-action){color:#352416!important}
+html[data-op-style="monochrome"] #op-experience :is(h2,h3,p,label,.op-kicker,.op-status,.op-close,.op-chip,.op-action){color:#080808!important}
+html[data-op-style="antique"] #op-experience :is(.op-chip,.op-action){background:#fffaf0!important;border-color:#aa9878!important}
+html[data-op-style="sepia"] #op-experience :is(.op-chip,.op-action){background:#fff4df!important;border-color:#b39165!important}
+html[data-op-style="monochrome"] #op-experience :is(.op-chip,.op-action){background:#fff!important;border-color:#555!important}
+html[data-op-style="antique"] #op-experience .op-chip[aria-pressed="true"],
+html[data-op-style="sepia"] #op-experience .op-chip[aria-pressed="true"],
+html[data-op-style="monochrome"] #op-experience .op-chip[aria-pressed="true"]{background:#292216!important;color:#fff!important}
