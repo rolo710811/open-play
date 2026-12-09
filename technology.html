@@ -193,7 +193,7 @@
     ["Archivos, museos y recursos confiables para aprender","Archives, museums and trusted learning resources"],
     ["Explora documentos originales, colecciones históricas y explicaciones accesibles más allá de los titulares.","Explore original documents, historical collections and accessible explanations beyond the headlines."]
   ]);
-  const mapped = Array.from(document.querySelectorAll(".tech-section h2,.tech-section h3,.tech-section p,.tech-section time,.tech-section .tech-number"));
+  const mapped = Array.from(document.querySelectorAll(".tech-section h2:not([data-en]),.tech-section h3:not([data-en]),.tech-section p:not([data-en]),.tech-section time,.tech-section .tech-number"));
   const originals = new Map(mapped.map((el) => [el, el.textContent]));
   function applyTechnologyLanguage(lang) {
     const english = lang === "en";
