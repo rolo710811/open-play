@@ -38,3 +38,13 @@
 .cinema-challenge-promo>a{display:inline-flex;align-items:center;justify-content:center;padding:11px 15px;background:#a8d2f2;border:1px solid #c7e5fa;border-radius:4px;color:#0b1b2a;font-size:11px;font-weight:800;text-decoration:none;white-space:nowrap}
 .cinema-challenge-promo>a:hover{background:#d7edfc}
 @media(max-width:720px){.cinema-challenge-promo{grid-template-columns:42px 1fr;margin:20px 18px;padding:17px;gap:12px}.cinema-challenge-mark{width:38px;height:38px;font-size:20px}.cinema-challenge-promo>a{grid-column:1/-1;white-space:normal;text-align:center}}
+
+/* Clear, prominent Cinema Challenge call-to-action */
+.cinema-challenge-promo{max-width:1120px;margin:24px auto;padding:16px 24px;grid-template-columns:48px minmax(0,1fr) auto;gap:18px;border:1px solid #6b96b6;border-left:5px solid #b8def8;background:linear-gradient(105deg,#214b69,#142e45);box-shadow:0 10px 30px rgba(0,0,0,.24)}
+.cinema-challenge-mark{width:42px;height:42px;font-size:23px;background:rgba(168,210,242,.08)}
+.cinema-challenge-copy p{font-size:10px;color:#d0eaff}
+.cinema-challenge-copy h2{font-size:clamp(19px,2vw,25px);letter-spacing:-.02em}
+.cinema-challenge-copy span{font-size:12px;color:#e1edf6}
+.cinema-challenge-promo>a{min-height:44px;padding:12px 20px;background:#c3e5fb;border:1px solid #e0f3ff;color:#10283b;font-size:12px;font-weight:800;letter-spacing:.01em;box-shadow:0 4px 12px rgba(0,0,0,.2);transition:transform .18s,background .18s}
+.cinema-challenge-promo>a:hover{background:#fff;transform:translateY(-2px)}
+@media(max-width:720px){.cinema-challenge-promo{margin:18px 14px;padding:16px;grid-template-columns:38px minmax(0,1fr);gap:12px}.cinema-challenge-promo>a{grid-column:1/-1;min-height:46px}}
