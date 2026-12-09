@@ -162,22 +162,54 @@
 </script>
 
 <script id="technology-page-language-fix">
-/* Translations for this page's data-en content. The shared i18n.js handles
-   the site-wide language control; this page layer applies its local strings. */
 (function () {
   const translated = Array.from(document.querySelectorAll("[data-en]"));
   const spanish = new Map(translated.map((el) => [el, el.textContent]));
+  const pageEnglish = new Map([
+    ["Siglo XIX · 1800s","19th century · 1800s"],
+    ["Internet: de la investigación a la vida cotidiana","The internet: from research to everyday life"],
+    ["Una de las primeras plataformas que organizó perfiles personales y listas de contactos en una red social web.","One of the first platforms to organise personal profiles and contact lists on a web-based social network."],
+    ["Se popularizan las redes de amistades, las identidades profesionales y los perfiles personalizables para música y comunidades.","Friend networks, professional identities and customizable profiles for music and communities become popular."],
+    ["Nace en Harvard y se expande hasta convertirse en una de las plataformas sociales de mayor alcance mundial.","Founded at Harvard, it expands into one of the world's largest social platforms."],
+    ["El video compartido y los mensajes breves transforman el entretenimiento, la conversación pública y la circulación de noticias.","Video sharing and short messages transform entertainment, public conversation and the circulation of news."],
+    ["La imagen, la inspiración visual, las historias efímeras y la comunicación móvil ganan protagonismo.","Images, visual inspiration, ephemeral stories and mobile communication take centre stage."],
+    ["Los sistemas de recomendación y los videos breves aceleran nuevas formas de descubrimiento, creación y consumo cultural.","Recommendation systems and short videos accelerate new ways to discover, create and experience culture."],
+    ["Discord, Reddit, Twitch, Threads y otros servicios muestran distintas formas de organizar comunidades, conversaciones y economías de creadores.","Discord, Reddit, Twitch, Threads and other services show different ways of organising communities, conversations and creator economies."],
+    ["Presente","Present"],
+    ["Su trabajo sobre la máquina analítica de Babbage anticipó ideas fundamentales de la programación.","Her work on Babbage's Analytical Engine anticipated fundamental ideas in programming."],
+    ["Matemático cuyas ideas sobre computabilidad y descifrado de códigos marcaron la historia de la informática.","A mathematician whose ideas on computability and codebreaking shaped the history of computer science."],
+    ["Pionera de la programación, contribuyó al desarrollo de compiladores y lenguajes cercanos al lenguaje humano.","A programming pioneer who contributed to the development of compilers and languages closer to human language."],
+    ["Ingeniero y cocreador de los primeros computadores Apple, clave en la expansión de la computación personal.","An engineer and co-creator of the first Apple computers, instrumental in the spread of personal computing."],
+    ["Cofundador de Apple; su influencia abarcó el diseño de productos, la informática personal, la música digital y los teléfonos inteligentes.","Apple co-founder whose influence spanned product design, personal computing, digital music and smartphones."],
+    ["Cofundador de Microsoft, figura central en la popularización del software para computadores personales y posteriormente en la filantropía global.","Microsoft co-founder who played a central role in popularising personal-computer software and later became a major figure in global philanthropy."],
+    ["Inició el desarrollo del kernel Linux, pieza central de numerosos sistemas, servidores y dispositivos.","He began developing the Linux kernel, now central to many systems, servers and devices."],
+    ["Inventor de la World Wide Web y defensor de una web abierta y accesible.","Inventor of the World Wide Web and an advocate for an open, accessible web."],
+    ["Cofundadores de Google, contribuyeron a transformar la búsqueda y el acceso a la información en línea.","Google co-founders who helped transform search and access to online information."],
+    ["Cofundador de Facebook, cuya expansión cambió la escala y el modelo de las redes sociales.","Facebook co-founder whose platform's expansion changed the scale and model of social networking."],
+    ["Impulsó interfaces interactivas, el ratón y herramientas colaborativas que anticiparon la informática moderna.","He advanced interactive interfaces, the computer mouse and collaborative tools that anticipated modern computing."],
+    ["Cofundador de Intel y autor de la observación conocida como Ley de Moore sobre la evolución de los circuitos integrados.","Intel co-founder who formulated the observation known as Moore's Law on the evolution of integrated circuits."],
+    ["La tecnología también es historia humana","Technology is also human history"],
+    ["Cada invento transforma hábitos, oportunidades y relaciones de poder. Queremos comprender no solo qué se inventó, sino quién lo hizo posible, quién se benefició, quién quedó por fuera y qué preguntas siguen abiertas.","Every invention transforms habits, opportunities and power. We want to understand not only what was invented, but who made it possible, who benefited, who was left out and which questions remain."],
+    ["Archivos, museos y recursos confiables para aprender","Archives, museums and trusted learning resources"],
+    ["Explora documentos originales, colecciones históricas y explicaciones accesibles más allá de los titulares.","Explore original documents, historical collections and accessible explanations beyond the headlines."]
+  ]);
+  const mapped = Array.from(document.querySelectorAll(".tech-section h2,.tech-section h3,.tech-section p,.tech-section time,.tech-section .tech-number"));
+  const originals = new Map(mapped.map((el) => [el, el.textContent]));
   function applyTechnologyLanguage(lang) {
     const english = lang === "en";
     translated.forEach((el) => {
       const value = english ? el.getAttribute("data-en") : spanish.get(el);
       if (value !== null && value !== undefined) el.textContent = value;
     });
+    mapped.forEach((el) => {
+      const original = originals.get(el);
+      if (!original) return;
+      const value = english ? (pageEnglish.get(original.trim()) || original) : original;
+      el.textContent = value;
+    });
   }
   document.querySelectorAll(".language-option").forEach((button) => {
-    button.addEventListener("click", () => {
-      applyTechnologyLanguage(button.dataset.language);
-    });
+    button.addEventListener("click", () => applyTechnologyLanguage(button.dataset.language));
   });
   applyTechnologyLanguage(document.documentElement.lang || "es");
 })();
