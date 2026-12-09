@@ -87,3 +87,13 @@
 .sports-challenge-promo-link:hover{transform:translateY(-2px);box-shadow:0 11px 24px #020a1266}
 @media(max-width:760px){.sports-challenge-promo{grid-template-columns:62px minmax(0,1fr);gap:15px;margin:20px 16px;padding:18px}.sports-challenge-promo-art{width:60px;height:60px}.sports-challenge-promo-art b{font-size:22px}.sports-challenge-promo-link{grid-column:1/-1;width:100%}.soccer-page .page-discovery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.soccer-page .op-nav-card{min-height:54px}.soccer-page .op-nav-card strong{font-size:11px}}
 @media(max-width:370px){.sports-challenge-promo{grid-template-columns:1fr}.sports-challenge-promo-art{display:none}.sports-challenge-promo-link{grid-column:1}}
+
+.sports-hub .page-discovery-cards{padding:25px clamp(18px,5vw,76px) 28px}
+.sports-hub .page-discovery-heading{margin-bottom:15px}
+.sports-hub .page-discovery-heading h2{font-size:20px}
+.sports-hub .page-discovery-heading p:last-child{font-size:12px}
+.sports-hub .page-discovery-grid{gap:10px}
+.sports-hub .op-nav-card{min-height:58px}
+.sports-hub .op-nav-card strong{font-size:12px}
+.sports-hub .op-nav-card em{font-size:10px}
+.sports-hub .op-nav-card b{font-size:9px}
