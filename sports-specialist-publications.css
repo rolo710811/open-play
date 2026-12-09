@@ -97,3 +97,27 @@
 .sports-hub .op-nav-card strong{font-size:12px}
 .sports-hub .op-nav-card em{font-size:10px}
 .sports-hub .op-nav-card b{font-size:9px}
+
+
+/* Sports Challenge — slim, centered horizontal feature strip */
+.sports-challenge-promo{
+ grid-template-columns:minmax(0,1fr);
+ justify-items:center;
+ gap:8px;
+ margin:18px clamp(18px,5vw,76px);
+ padding:15px 24px 16px;
+ border-radius:7px;
+ text-align:center;
+ background:linear-gradient(100deg,#10283b,#1a4964 50%,#10283b);
+ box-shadow:0 8px 22px #020a1238;
+}
+.sports-challenge-promo-art{display:none}
+.sports-challenge-promo-copy{width:100%;max-width:920px;text-align:center}
+.sports-challenge-promo-kicker{margin:0 0 3px;font-size:8px}
+.sports-challenge-promo-copy h2{margin:0 0 4px;font-size:clamp(18px,2vw,24px)}
+.sports-challenge-promo-copy>p:last-child{max-width:850px;margin:0 auto;font-size:11px;line-height:1.5}
+.sports-challenge-promo-link{min-height:34px;margin-top:3px;padding:8px 15px;font-size:10px}
+@media(max-width:760px){
+ .sports-challenge-promo{grid-template-columns:minmax(0,1fr);gap:8px;margin:15px 16px;padding:14px 16px}
+ .sports-challenge-promo-link{grid-column:auto;width:auto;min-height:36px}
+}
