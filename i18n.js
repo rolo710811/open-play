@@ -1539,6 +1539,94 @@
     const clean = value.replace(/\\s+/g, " ").trim();
     return Object.values(reviewedTranslations).some(pack => Object.prototype.hasOwnProperty.call(pack, clean) || Object.prototype.hasOwnProperty.call(pack, reverseDictionary[clean] || ""));
   };
+  Object.assign(reviewedTranslations.it, {
+    "Una selección de rutas, ideas y contenidos para seguir explorando. Entra en cada tarjeta y descubre algo nuevo.":"Una selezione di percorsi, idee e contenuti per continuare a esplorare. Apri una scheda e scopri qualcosa di nuovo.",
+    "Descubre otras áreas, conecta ideas y encuentra nuevas rutas de conocimiento.":"Scopri altre aree, collega le idee e trova nuovi percorsi di conoscenza.",
+    "Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.":"Esplora le discipline, le collezioni, gli archivi e le esperienze culturali di OPEN PLAY. Ogni area raccoglie risorse selezionate per scoprire e approfondire.",
+    "Una portada para descubrir; espacios especializados para profundizar.":"Una pagina iniziale per scoprire, spazi specializzati per approfondire.",
+    "Obras, artistas y museos del mundo":"Opere, artisti e musei del mondo",
+    "Autores, archivos y cultura visual":"Fotografi, archivi e cultura visiva",
+    "Historia, películas y realizadores":"Storia, film e registi",
+    "Géneros, historias y descubrimientos":"Generi, storie e scoperte",
+    "Ideas que transforman la vida cotidiana":"Idee che trasformano la vita quotidiana",
+    "Sociedades, acontecimientos y voces":"Società, eventi e voci",
+    "Autores, obras y bibliotecas":"Autori, opere e biblioteche",
+    "Preguntar, investigar y comprender":"Fare domande, ricercare e comprendere",
+    "Historias, disciplinas y cultura deportiva":"Storie, discipline e cultura sportiva",
+    "Abre el directorio completo de temas.":"Apri l’elenco completo degli argomenti.",
+    "No hace falta saberlo todo: basta con tener curiosidad y ganas de descubrir. Elige un reto, demuestra lo que sabes y aprende algo nuevo en cada partida.":"Non serve sapere tutto: bastano curiosità e voglia di scoprire. Scegli una sfida, metti alla prova le tue conoscenze e impara qualcosa di nuovo a ogni partita.",
+    "El gran reto del conocimiento":"La grande sfida della conoscenza",
+    "Una ventana abierta al conocimiento":"Una finestra aperta sulla conoscenza",
+    "Por qué nació OPEN PLAY y qué quisiera compartir con quienes llegan hasta aquí.":"Perché è nato OPEN PLAY e cosa vorrei condividere con chi arriva fin qui.",
+    "Creador de OPEN PLAY":"Creatore di OPEN PLAY",
+    "Gracias por explorar OPEN PLAY y por formar parte de este proyecto.":"Grazie per esplorare OPEN PLAY e per far parte di questo progetto."
+  });
+  Object.assign(reviewedTranslations.fr, {
+    "Una selección de rutas, ideas y contenidos para seguir explorando. Entra en cada tarjeta y descubre algo nuevo.":"Une sélection de parcours, d’idées et de contenus pour poursuivre l’exploration. Ouvrez une carte et faites une nouvelle découverte.",
+    "Descubre otras áreas, conecta ideas y encuentra nuevas rutas de conocimiento.":"Découvrez d’autres domaines, reliez les idées et trouvez de nouveaux chemins vers la connaissance.",
+    "Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.":"Explorez les disciplines, les collections, les archives et les expériences culturelles d’OPEN PLAY. Chaque domaine rassemble des ressources choisies pour découvrir et approfondir.",
+    "Una portada para descubrir; espacios especializados para profundizar.":"Un accueil pour découvrir, des espaces spécialisés pour approfondir.",
+    "Obras, artistas y museos del mundo":"Œuvres, artistes et musées du monde",
+    "Autores, archivos y cultura visual":"Photographes, archives et culture visuelle",
+    "Historia, películas y realizadores":"Histoire du cinéma, films et cinéastes",
+    "Géneros, historias y descubrimientos":"Genres, récits et découvertes",
+    "Ideas que transforman la vida cotidiana":"Des idées qui transforment le quotidien",
+    "Sociedades, acontecimientos y voces":"Sociétés, événements et voix",
+    "Autores, obras y bibliotecas":"Auteurs, œuvres et bibliothèques",
+    "Preguntar, investigar y comprender":"Questionner, rechercher et comprendre",
+    "Historias, disciplinas y cultura deportiva":"Histoires, disciplines et culture sportive",
+    "Abre el directorio completo de temas.":"Ouvrez le répertoire complet des thèmes.",
+    "No hace falta saberlo todo: basta con tener curiosidad y ganas de descubrir. Elige un reto, demuestra lo que sabes y aprende algo nuevo en cada partida.":"Il n’est pas nécessaire de tout savoir : la curiosité et l’envie de découvrir suffisent. Choisissez un défi, testez vos connaissances et apprenez quelque chose à chaque partie.",
+    "El gran reto del conocimiento":"Le grand défi de la connaissance",
+    "Una ventana abierta al conocimiento":"Une fenêtre ouverte sur la connaissance",
+    "Por qué nació OPEN PLAY y qué quisiera compartir con quienes llegan hasta aquí.":"Pourquoi OPEN PLAY a vu le jour et ce que j’aimerais partager avec celles et ceux qui nous rejoignent.",
+    "Creador de OPEN PLAY":"Créateur d’OPEN PLAY",
+    "Gracias por explorar OPEN PLAY y por formar parte de este proyecto.":"Merci d’explorer OPEN PLAY et de prendre part à ce projet."
+  });
+  Object.assign(reviewedTranslations["pt-BR"], {
+    "Una selección de rutas, ideas y contenidos para seguir explorando. Entra en cada tarjeta y descubre algo nuevo.":"Uma seleção de caminhos, ideias e conteúdos para continuar explorando. Acesse cada cartão e descubra algo novo.",
+    "Descubre otras áreas, conecta ideas y encuentra nuevas rutas de conocimiento.":"Descubra outras áreas, conecte ideias e encontre novos caminhos para o conhecimento.",
+    "Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.":"Explore as disciplinas, coleções, arquivos e experiências culturais da OPEN PLAY. Cada área reúne recursos selecionados para descobrir e aprofundar conhecimentos.",
+    "Una portada para descubrir; espacios especializados para profundizar.":"Uma página inicial para descobrir e espaços especializados para aprofundar seus conhecimentos.",
+    "Obras, artistas y museos del mundo":"Obras, artistas e museus do mundo",
+    "Autores, archivos y cultura visual":"Fotógrafos, arquivos e cultura visual",
+    "Historia, películas y realizadores":"História, filmes e cineastas",
+    "Géneros, historias y descubrimientos":"Gêneros, histórias e descobertas",
+    "Ideas que transforman la vida cotidiana":"Ideias que transformam o dia a dia",
+    "Sociedades, acontecimientos y voces":"Sociedades, acontecimentos e vozes",
+    "Autores, obras y bibliotecas":"Autores, obras e bibliotecas",
+    "Preguntar, investigar y comprender":"Perguntar, pesquisar e compreender",
+    "Historias, disciplinas y cultura deportiva":"Histórias, modalidades e cultura esportiva",
+    "Abre el directorio completo de temas.":"Acesse o diretório completo de temas.",
+    "No hace falta saberlo todo: basta con tener curiosidad y ganas de descubrir. Elige un reto, demuestra lo que sabes y aprende algo nuevo en cada partida.":"Você não precisa saber tudo: curiosidade e vontade de descobrir já são suficientes. Escolha um desafio, teste seus conhecimentos e aprenda algo novo a cada rodada.",
+    "El gran reto del conocimiento":"O grande desafio do conhecimento",
+    "Una ventana abierta al conocimiento":"Uma janela aberta para o conhecimento",
+    "Por qué nació OPEN PLAY y qué quisiera compartir con quienes llegan hasta aquí.":"Por que a OPEN PLAY nasceu e o que gostaria de compartilhar com quem chega até aqui.",
+    "Creador de OPEN PLAY":"Criador da OPEN PLAY",
+    "Gracias por explorar OPEN PLAY y por formar parte de este proyecto.":"Obrigado por explorar a OPEN PLAY e fazer parte deste projeto."
+  });
+  Object.assign(reviewedTranslations.de, {
+    "Una selección de rutas, ideas y contenidos para seguir explorando. Entra en cada tarjeta y descubre algo nuevo.":"Eine Auswahl an Wegen, Ideen und Inhalten zum Weiterentdecken. Öffne eine Karte und entdecke etwas Neues.",
+    "Descubre otras áreas, conecta ideas y encuentra nuevas rutas de conocimiento.":"Entdecke weitere Themenbereiche, verbinde Ideen und finde neue Wege zum Wissen.",
+    "Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.":"Entdecke die Fachgebiete, Sammlungen, Archive und Kulturerlebnisse von OPEN PLAY. Jeder Bereich bündelt ausgewählte Ressourcen zum Entdecken und Vertiefen.",
+    "Una portada para descubrir; espacios especializados para profundizar.":"Eine Startseite zum Entdecken und spezialisierte Bereiche zum Vertiefen.",
+    "Obras, artistas y museos del mundo":"Kunstwerke, Künstler und Museen aus aller Welt",
+    "Autores, archivos y cultura visual":"Fotografen, Archive und visuelle Kultur",
+    "Historia, películas y realizadores":"Filmgeschichte, Filme und Filmschaffende",
+    "Géneros, historias y descubrimientos":"Genres, Geschichten und Entdeckungen",
+    "Ideas que transforman la vida cotidiana":"Ideen, die den Alltag verändern",
+    "Sociedades, acontecimientos y voces":"Gesellschaften, Ereignisse und Stimmen",
+    "Autores, obras y bibliotecas":"Autorinnen und Autoren, Werke und Bibliotheken",
+    "Preguntar, investigar y comprender":"Fragen, forschen und verstehen",
+    "Historias, disciplinas y cultura deportiva":"Geschichten, Sportarten und Sportkultur",
+    "Abre el directorio completo de temas.":"Öffne das vollständige Themenverzeichnis.",
+    "No hace falta saberlo todo: basta con tener curiosidad y ganas de descubrir. Elige un reto, demuestra lo que sabes y aprende algo nuevo en cada partida.":"Du musst nicht alles wissen: Neugier und Entdeckerfreude genügen. Wähle eine Herausforderung, teste dein Wissen und lerne mit jeder Runde etwas Neues.",
+    "El gran reto del conocimiento":"Die große Wissens-Challenge",
+    "Una ventana abierta al conocimiento":"Ein offenes Fenster zum Wissen",
+    "Por qué nació OPEN PLAY y qué quisiera compartir con quienes llegan hasta aquí.":"Warum OPEN PLAY entstanden ist und was ich mit allen teilen möchte, die hierherkommen.",
+    "Creador de OPEN PLAY":"Gründer von OPEN PLAY",
+    "Gracias por explorar OPEN PLAY y por formar parte de este proyecto.":"Danke, dass du OPEN PLAY erkundest und Teil dieses Projekts bist."
+  });
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
