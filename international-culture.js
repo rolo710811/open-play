@@ -100,6 +100,39 @@
     }
   };
 
+
+  Object.assign(locale.it, {
+    "Europeana Collections":"Europeana Collections",
+    "Google Arts & Culture":"Google Arts & Culture",
+    "UNESCO – Memory of the World":"UNESCO – Memoria del mondo",
+    "Digital Public Library of America":"Digital Public Library of America",
+    "Millones de obras, fotografías, libros, música y archivos de instituciones culturales europeas.":"Milioni di opere, fotografie, libri, musica e archivi di istituzioni culturali europee.",
+    "Exposiciones digitales, recorridos virtuales y colecciones de museos de numerosos países.":"Mostre digitali, visite virtuali e collezioni museali di numerosi paesi.",
+    "Documentos y archivos documentales de valor universal preservados por instituciones de todo el mundo.":"Documenti e archivi documentari di valore universale conservati da istituzioni di tutto il mondo.",
+    "Fotografías, manuscritos, mapas, arte y documentos de bibliotecas, archivos y museos de Estados Unidos.":"Fotografie, manoscritti, mappe, opere d'arte e documenti di biblioteche, archivi e musei degli Stati Uniti."
+  });
+  Object.assign(locale.fr, {
+    "UNESCO – Memory of the World":"UNESCO – Mémoire du monde",
+    "Millones de obras, fotografías, libros, música y archivos de instituciones culturales europeas.":"Des millions d'œuvres, de photographies, de livres, de documents musicaux et d'archives d'institutions culturelles européennes.",
+    "Exposiciones digitales, recorridos virtuales y colecciones de museos de numerosos países.":"Expositions numériques, visites virtuelles et collections de musées de nombreux pays.",
+    "Documentos y archivos documentales de valor universal preservados por instituciones de todo el mundo.":"Documents et archives documentaires de valeur universelle préservés par des institutions du monde entier.",
+    "Fotografías, manuscritos, mapas, arte y documentos de bibliotecas, archivos y museos de Estados Unidos.":"Photographies, manuscrits, cartes, œuvres d'art et documents de bibliothèques, d'archives et de musées des États-Unis."
+  });
+  Object.assign(locale["pt-BR"], {
+    "UNESCO – Memory of the World":"UNESCO – Memória do Mundo",
+    "Millones de obras, fotografías, libros, música y archivos de instituciones culturales europeas.":"Milhões de obras, fotografias, livros, música e arquivos de instituições culturais europeias.",
+    "Exposiciones digitales, recorridos virtuales y colecciones de museos de numerosos países.":"Exposições digitais, visitas virtuais e coleções de museus de diversos países.",
+    "Documentos y archivos documentales de valor universal preservados por instituciones de todo el mundo.":"Documentos e arquivos documentais de valor universal preservados por instituições do mundo todo.",
+    "Fotografías, manuscritos, mapas, arte y documentos de bibliotecas, archivos y museos de Estados Unidos.":"Fotografias, manuscritos, mapas, obras de arte e documentos de bibliotecas, arquivos e museus dos Estados Unidos."
+  });
+  Object.assign(locale.de, {
+    "UNESCO – Memory of the World":"UNESCO – Gedächtnis der Welt",
+    "Millones de obras, fotografías, libros, música y archivos de instituciones culturales europeas.":"Millionen Kunstwerke, Fotografien, Bücher, Musikstücke und Archivbestände europäischer Kultureinrichtungen.",
+    "Exposiciones digitales, recorridos virtuales y colecciones de museos de numerosos países.":"Digitale Ausstellungen, virtuelle Rundgänge und Museumssammlungen aus zahlreichen Ländern.",
+    "Documentos y archivos documentales de valor universal preservados por instituciones de todo el mundo.":"Dokumente und Archive von universellem Wert, die von Einrichtungen weltweit bewahrt werden.",
+    "Fotografías, manuscritos, mapas, arte y documentos de bibliotecas, archivos y museos de Estados Unidos.":"Fotografien, Manuskripte, Karten, Kunstwerke und Dokumente aus Bibliotheken, Archiven und Museen der Vereinigten Staaten."
+  });
+
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const card = item => '<a class="service-card" data-search="'+esc(item[0]+" "+item[1]+" "+item[2]+" "+item[3]+" "+item[4])+'" href="'+esc(item[5])+'" target="_blank" rel="noopener noreferrer"><b class="service-mark">'+esc(item[0])+'</b><span><strong data-es="'+esc(item[1])+'" data-en="'+esc(item[2])+'">'+esc(item[1])+'</strong><small data-es="'+esc(item[3])+'" data-en="'+esc(item[4])+'">'+esc(item[3])+'</small></span><i>↗</i></a>';
   section.innerHTML = '<div class="section-head"><div><p class="eyebrow red" data-es="ARTE, PATRIMONIO Y FOTOGRAFÍA POR PAÍSES" data-en="ART, HERITAGE AND PHOTOGRAPHY BY COUNTRY">ARTE, PATRIMONIO Y FOTOGRAFÍA POR PAÍSES</p><h2 data-es="Una mirada al mundo, país por país" data-en="Explore the world, country by country">Una mirada al mundo, país por país</h2><p class="section-sub" data-es="Instituciones, museos, archivos y colecciones de referencia. Enlaces seleccionados para descubrir el arte, la historia y la fotografía de distintas regiones." data-en="Leading institutions, museums, archives and collections. Curated links to discover art, history and photography across regions.">Instituciones, museos, archivos y colecciones de referencia. Enlaces seleccionados para descubrir el arte, la historia y la fotografía de distintas regiones.</p></div></div>' +
