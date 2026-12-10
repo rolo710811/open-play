@@ -2375,6 +2375,28 @@
       const spanish = dictionary[clean] ? clean : (reverseDictionary[clean] || clean);
       const pack = reviewedTranslations[language];
       if (pack && Object.prototype.hasOwnProperty.call(pack, spanish)) return pack[spanish];
+      const labels = {
+        it: {titles:"titoli nell’indice", of50:"su 50 titoli", resources:"risorse disponibili in questa selezione.", accessibility:"Accessibilità: ", visit:"Visita la fonte ufficiale: "},
+        fr: {titles:"titres dans le répertoire", of50:"sur 50 titres", resources:"ressources disponibles dans cette sélection.", accessibility:"Accessibilité : ", visit:"Visiter la source officielle : "},
+        "pt-BR": {titles:"títulos no diretório", of50:"de 50 títulos", resources:"recursos disponíveis nesta seleção.", accessibility:"Acessibilidade: ", visit:"Visitar a fonte oficial: "},
+        de: {titles:"Titel im Verzeichnis", of50:"von 50 Titeln", resources:"Ressourcen in dieser Auswahl verfügbar.", accessibility:"Barrierefreiheit: ", visit:"Offizielle Quelle besuchen: "}
+      }[language];
+      if (labels) {
+        let match = clean.match(/^(\\d+) títulos en el directorio$|^(\\d+) titles in the directory$/);
+        if (match) return (match[1] || match[2]) + " " + labels.titles;
+        match = clean.match(/^(\\d+) de 50 títulos$|^(\\d+) of 50 titles$/);
+        if (match) return (match[1] || match[2]) + " " + labels.of50;
+        match = clean.match(/^(\\d+) recursos disponibles en esta selección\\.$|^(\\d+) resources available in this selection\\.$/);
+        if (match) return (match[1] || match[2]) + " " + labels.resources;
+        if (clean.startsWith("Accesibilidad: ") || clean.startsWith("Accessibility: ")) {
+          const rest = clean.replace(/^(Accesibilidad: |Accessibility: )/, "");
+          return labels.accessibility + (pack?.[rest] || dictionary[rest] || rest);
+        }
+        if (clean.startsWith("Visitar fuente oficial: ") || clean.startsWith("Visit official source: ")) {
+          const rest = clean.replace(/^(Visitar fuente oficial: |Visit official source: )/, "");
+          return labels.visit + rest;
+        }
+      }
       return clean;
     }
     if (reverseDictionary[clean]) return reverseDictionary[clean];
