@@ -1405,6 +1405,140 @@
     "Ciencia y aprendizaje": "Science & Learning",
     "Descubre ciencia, educación, investigación y recursos confiables para aprender durante toda la vida.": "Discover science, education, research and trusted resources for lifelong learning."
   });
+  const reviewedTranslations = {
+    it: {
+      "Recomendados para descubrir":"Consigli per scoprire",
+      "Continúa explorando OPEN PLAY":"Continua a esplorare OPEN PLAY",
+      "Explorar →":"Esplora →",
+      "Arte y cultura":"Arte e cultura",
+      "Fotografía":"Fotografia",
+      "Cine y audiovisual":"Cinema e audiovisivo",
+      "Música":"Musica",
+      "Diseño e innovación":"Design e innovazione",
+      "Historia e ideas":"Storia e idee",
+      "Literatura y libros":"Letteratura e libri",
+      "Ciencia y conocimiento":"Scienza e conoscenza",
+      "Deportes":"Sport",
+      "Comunidad":"Comunità",
+      "Destacado":"In evidenza",
+      "Explora también":"Esplora anche",
+      "Recursos, autores y colecciones":"Risorse, autori e collezioni",
+      "¿Buscas algo específico?":"Cerchi qualcosa di specifico?",
+      "Ver todas las áreas":"Visualizza tutte le aree",
+      "Explorar área":"Esplora l’area",
+      "Volver a la portada":"Torna alla pagina iniziale",
+      "Pon a prueba tu conocimiento":"Metti alla prova le tue conoscenze",
+      "Entrar y jugar":"Entra e gioca",
+      "Entrar al reto deportivo":"Entra nella sfida sportiva",
+      "Apoya a OPEN PLAY":"Sostieni OPEN PLAY",
+      "Selector de idioma":"Selettore della lingua",
+      "Buscar en OPEN PLAY...":"Cerca in OPEN PLAY...",
+      "Buscar contenido":"Cerca contenuti",
+      "Navegación principal":"Navigazione principale",
+      "Preferencias de accesibilidad":"Preferenze di accessibilità",
+      "OPEN PLAY inicio":"Pagina iniziale di OPEN PLAY"
+    },
+    fr: {
+      "Recomendados para descubrir":"À découvrir",
+      "Continúa explorando OPEN PLAY":"Continuez à explorer OPEN PLAY",
+      "Explorar →":"Explorer →",
+      "Arte y cultura":"Art et culture",
+      "Fotografía":"Photographie",
+      "Cine y audiovisual":"Cinéma et audiovisuel",
+      "Música":"Musique",
+      "Diseño e innovación":"Design et innovation",
+      "Historia e ideas":"Histoire et idées",
+      "Literatura y libros":"Littérature et livres",
+      "Ciencia y conocimiento":"Sciences et connaissances",
+      "Deportes":"Sports",
+      "Comunidad":"Communauté",
+      "Destacado":"À la une",
+      "Explora también":"À explorer également",
+      "Recursos, autores y colecciones":"Ressources, auteurs et collections",
+      "¿Buscas algo específico?":"Vous cherchez quelque chose de précis ?",
+      "Ver todas las áreas":"Voir tous les domaines",
+      "Explorar área":"Explorer le domaine",
+      "Volver a la portada":"Retour à l’accueil",
+      "Pon a prueba tu conocimiento":"Testez vos connaissances",
+      "Entrar y jugar":"Entrer et jouer",
+      "Entrar al reto deportivo":"Accéder au défi sportif",
+      "Apoya a OPEN PLAY":"Soutenir OPEN PLAY",
+      "Selector de idioma":"Sélecteur de langue",
+      "Buscar en OPEN PLAY...":"Rechercher dans OPEN PLAY...",
+      "Buscar contenido":"Rechercher du contenu",
+      "Navegación principal":"Navigation principale",
+      "Preferencias de accesibilidad":"Préférences d’accessibilité",
+      "OPEN PLAY inicio":"Accueil OPEN PLAY"
+    },
+    "pt-BR": {
+      "Recomendados para descubrir":"Recomendações para descobrir",
+      "Continúa explorando OPEN PLAY":"Continue explorando a OPEN PLAY",
+      "Explorar →":"Explorar →",
+      "Arte y cultura":"Arte e cultura",
+      "Fotografía":"Fotografia",
+      "Cine y audiovisual":"Cinema e audiovisual",
+      "Música":"Música",
+      "Diseño e innovación":"Design e inovação",
+      "Historia e ideas":"História e ideias",
+      "Literatura y libros":"Literatura e livros",
+      "Ciencia y conocimiento":"Ciência e conhecimento",
+      "Deportes":"Esportes",
+      "Comunidad":"Comunidade",
+      "Destacado":"Em destaque",
+      "Explora también":"Explore também",
+      "Recursos, autores y colecciones":"Recursos, autores e coleções",
+      "¿Buscas algo específico?":"Está procurando algo específico?",
+      "Ver todas las áreas":"Ver todas as áreas",
+      "Explorar área":"Explorar área",
+      "Volver a la portada":"Voltar à página inicial",
+      "Pon a prueba tu conocimiento":"Teste seus conhecimentos",
+      "Entrar y jugar":"Entrar e jogar",
+      "Entrar al reto deportivo":"Acessar o desafio esportivo",
+      "Apoya a OPEN PLAY":"Apoie a OPEN PLAY",
+      "Selector de idioma":"Seletor de idioma",
+      "Buscar en OPEN PLAY...":"Buscar no OPEN PLAY...",
+      "Buscar contenido":"Buscar conteúdo",
+      "Navegación principal":"Navegação principal",
+      "Preferencias de accesibilidad":"Preferências de acessibilidade",
+      "OPEN PLAY inicio":"Página inicial da OPEN PLAY"
+    },
+    de: {
+      "Recomendados para descubrir":"Unsere Entdeckungs­tipps",
+      "Continúa explorando OPEN PLAY":"OPEN PLAY weiter erkunden",
+      "Explorar →":"Entdecken →",
+      "Arte y cultura":"Kunst und Kultur",
+      "Fotografía":"Fotografie",
+      "Cine y audiovisual":"Film und audiovisuelle Medien",
+      "Música":"Musik",
+      "Diseño e innovación":"Design und Innovation",
+      "Historia e ideas":"Geschichte und Ideen",
+      "Literatura y libros":"Literatur und Bücher",
+      "Ciencia y conocimiento":"Wissenschaft und Wissen",
+      "Deportes":"Sport",
+      "Comunidad":"Gemeinschaft",
+      "Destacado":"Im Fokus",
+      "Explora también":"Entdecke auch",
+      "Recursos, autores y colecciones":"Ressourcen, Autorinnen und Autoren, Sammlungen",
+      "¿Buscas algo específico?":"Suchst du etwas Bestimmtes?",
+      "Ver todas las áreas":"Alle Bereiche ansehen",
+      "Explorar área":"Bereich entdecken",
+      "Volver a la portada":"Zur Startseite",
+      "Pon a prueba tu conocimiento":"Teste dein Wissen",
+      "Entrar y jugar":"Starten und spielen",
+      "Entrar al reto deportivo":"Zur Sport-Challenge",
+      "Apoya a OPEN PLAY":"OPEN PLAY unterstützen",
+      "Selector de idioma":"Sprachauswahl",
+      "Buscar en OPEN PLAY...":"OPEN PLAY durchsuchen...",
+      "Buscar contenido":"Inhalte suchen",
+      "Navegación principal":"Hauptnavigation",
+      "Preferencias de accesibilidad":"Einstellungen zur Barrierefreiheit",
+      "OPEN PLAY inicio":"OPEN PLAY Startseite"
+    }
+  };
+  const hasReviewedTranslation = value => {
+    const clean = value.replace(/\\s+/g, " ").trim();
+    return Object.values(reviewedTranslations).some(pack => Object.prototype.hasOwnProperty.call(pack, clean) || Object.prototype.hasOwnProperty.call(pack, reverseDictionary[clean] || ""));
+  };
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
@@ -2134,7 +2268,7 @@
   "An open window to knowledge": "Una ventana abierta al conocimiento"
 });
   Object.assign(reverseDictionary, {"Cinema":"Cine","Science":"Ciencia","Inclusion and learning":"Inclusión y aprendizaje","English":"Inglés","Various languages":"varios"});
-  const translateDynamic = (value, english) => {
+  const translateDynamic = (value, language) => {\n    const english = language === "en";
     const clean = normalize(value);
     if (english) {
       if (dictionary[clean]) return dictionary[clean];
@@ -2148,7 +2282,7 @@
       if (clean.startsWith("Visitar fuente oficial: ")) return "Visit official source: " + clean.slice(24);
       return clean;
     }
-    if (reverseDictionary[clean]) return reverseDictionary[clean];
+    if (language !== "es") {\n      const spanish = dictionary[clean] ? clean : (reverseDictionary[clean] || clean);\n      const pack = reviewedTranslations[language];\n      if (pack && Object.prototype.hasOwnProperty.call(pack, spanish)) return pack[spanish];\n      return clean;\n    }\n    if (reverseDictionary[clean]) return reverseDictionary[clean];
     let match = clean.match(/^(\d+) titles in the directory$/);
     if (match) return match[1] + " títulos en el directorio";
     match = clean.match(/^(\d+) of 50 titles$/);
@@ -2214,7 +2348,7 @@
       node.nodeValue = leading + translateDynamic(original,english) + trailing;
     });
     attributeNodes.forEach((originals,el) => Object.entries(originals).forEach(([attr,original]) => {
-      const value = translateDynamic(original,english);
+      const value = translateDynamic(original,lang);
       if (value) el.setAttribute(attr,value);
     }));
     attrs.forEach(([el,attr,es,en]) => { if (el) el.setAttribute(attr, english ? en : es); });
@@ -2236,7 +2370,7 @@
   controls.forEach(button => button.addEventListener("click",() => applyLanguage(button.dataset.language)));
   let saved = "es";
   try { saved = localStorage.getItem("openPlayLanguage") || "es"; } catch {}
-  applyLanguage(saved === "en" ? "en" : "es");
+  applyLanguage(["en","es","it","fr","pt-BR","de"].includes(saved) ? saved : "es");
   const observer = new MutationObserver(records => {
     let added = false;
     records.forEach(record => record.addedNodes.forEach(node => { collect(node); added = true; }));
