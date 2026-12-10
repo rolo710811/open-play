@@ -507,6 +507,46 @@
   };
   ["it","fr","pt-BR","de"].forEach((locale,index)=>Object.entries(bookBlurbs).forEach(([source,values])=>{literatureLocaleDraft[locale][source]=values[index]}));
 
+
+  const literatureEditorialTranslations={
+    "Access depends on each title's copyright status, country and lending terms. Public-domain works are free to read; newer titles may be available only as previews or library loans.":[
+      "L’accesso dipende dallo stato dei diritti di ciascun titolo, dal paese e dalle condizioni di prestito. Le opere di pubblico dominio sono gratuite; i titoli più recenti possono essere disponibili solo in anteprima o tramite prestito bibliotecario.",
+      "L’accès dépend du statut des droits de chaque titre, du pays et des conditions de prêt. Les œuvres du domaine public sont gratuites ; les titres récents peuvent être accessibles uniquement en aperçu ou par emprunt en bibliothèque.",
+      "O acesso depende da situação dos direitos autorais de cada título, do país e das condições de empréstimo. Obras em domínio público são gratuitas; títulos mais recentes podem estar disponíveis apenas em prévias ou por empréstimo em bibliotecas.",
+      "Der Zugang hängt vom Urheberrechtsstatus des jeweiligen Titels, vom Land und von den Ausleihbedingungen ab. Gemeinfreie Werke sind kostenlos; neuere Titel sind möglicherweise nur als Vorschau oder über die Bibliotheksausleihe verfügbar."
+    ],
+    "Industrial society, class, urban life, psychology and the modern novel.":[
+      "Società industriale, classi sociali, vita urbana, psicologia e romanzo moderno.",
+      "Société industrielle, classes sociales, vie urbaine, psychologie et roman moderne.",
+      "Sociedade industrial, classes sociais, vida urbana, psicologia e romance moderno.",
+      "Industriegesellschaft, soziale Klassen, Stadtleben, Psychologie und der moderne Roman."
+    ],
+    "Fragmented time, interior monologue, experimentation and new forms of consciousness.":[
+      "Tempo frammentato, monologo interiore, sperimentazione e nuove forme di coscienza.",
+      "Temps fragmenté, monologue intérieur, expérimentation et nouvelles formes de conscience.",
+      "Tempo fragmentado, monólogo interior, experimentação e novas formas de consciência.",
+      "Fragmentierte Zeit, innerer Monolog, Experimente und neue Formen des Bewusstseins."
+    ],
+    "Postcolonial writing, migration, memory, gender, climate and multilingual identities.":[
+      "Scritture postcoloniali, migrazione, memoria, genere, clima e identità multilingui.",
+      "Écritures postcoloniales, migration, mémoire, genre, climat et identités multilingues.",
+      "Escritas pós-coloniais, migração, memória, gênero, clima e identidades multilíngues.",
+      "Postkoloniales Schreiben, Migration, Erinnerung, Geschlecht, Klima und mehrsprachige Identitäten."
+    ],
+    "Literary history is always being reread. We will place celebrated works beside overlooked writers, translated voices and traditions that have not always received equal attention. A book can be a work of art, a historical document and a challenge to the ideas of its time.":[
+      "La storia letteraria viene continuamente riletta. Accosteremo opere celebri ad autori poco conosciuti, voci tradotte e tradizioni che non hanno sempre ricevuto la stessa attenzione. Un libro può essere un’opera d’arte, un documento storico e una sfida alle idee del proprio tempo.",
+      "L’histoire littéraire est sans cesse relue. Nous mettrons en regard des œuvres célèbres, des écrivains oubliés, des voix traduites et des traditions qui n’ont pas toujours reçu la même attention. Un livre peut être une œuvre d’art, un document historique et une remise en question des idées de son époque.",
+      "A história literária está sempre sendo relida. Vamos aproximar obras consagradas de autores pouco reconhecidos, vozes traduzidas e tradições que nem sempre receberam a mesma atenção. Um livro pode ser uma obra de arte, um documento histórico e um desafio às ideias de seu tempo.",
+      "Literaturgeschichte wird immer wieder neu gelesen. Wir stellen gefeierte Werke neben übersehene Autorinnen und Autoren, übersetzte Stimmen und Traditionen, die nicht immer die gleiche Aufmerksamkeit erhalten haben. Ein Buch kann Kunstwerk, historisches Dokument und eine Herausforderung an die Ideen seiner Zeit sein."
+    ],
+    "The canon is a conversation, not a monument.":[
+      "Il canone è una conversazione, non un monumento.",
+      "Le canon est une conversation, pas un monument.",
+      "O cânone é uma conversa, não um monumento.",
+      "Der Kanon ist ein Gespräch, kein Denkmal."
+    ]
+  };
+  ["it","fr","pt-BR","de"].forEach((locale,index)=>Object.entries(literatureEditorialTranslations).forEach(([source,values])=>{literatureLocaleDraft[locale][source]=values[index]}));
   const local=s=>lang==="es"?(translations[s]||s):(literatureLocaleDraft[lang]?.[s]||s);
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   let lang="en",activeGenre="all";
