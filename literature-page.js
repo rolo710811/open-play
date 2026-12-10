@@ -375,11 +375,107 @@
     "International literature in translation, introducing writers and voices from around the world.":"Übersetzte internationale Literatur, die Autorinnen, Autoren und Stimmen aus aller Welt vorstellt.",
     "Explore the library ↓":"Bibliothek entdecken ↓","Authors & writers":"Autorinnen und Autoren","Literary history":"Literaturgeschichte","Free reading":"Kostenlos lesen"
   });
+  Object.assign(literatureLocaleDraft.it,{
+    "A living map of writers, books and literary traditions. Explore by genre, encounter women and men who changed the written word, and follow the histories and ideas that continue to shape our world.":"Una mappa viva di autori, libri e tradizioni letterarie. Esplora i generi, incontra chi ha trasformato la parola scritta e segui le storie e le idee che continuano a plasmare il nostro mondo.",
+    "Women writers are part of the literary canon, not a separate footnote. This growing selection places voices from different continents, languages and periods in conversation.":"Le scrittrici fanno parte del canone letterario, non sono una nota a margine. Questa selezione in crescita mette in dialogo voci di continenti, lingue ed epoche diverse.",
+    "A selection of women whose work reshaped literary language, political thought and cultural memory.":"Una selezione di donne che hanno trasformato il linguaggio letterario, il pensiero politico e la memoria culturale.",
+    "Movements, periods and turning points":"Movimenti, periodi e momenti decisivi",
+    "Epic poetry, oral traditions, Greek tragedy, Sanskrit classics and foundational stories.":"Poesia epica, tradizioni orali, tragedia greca, classici sanscriti e racconti fondativi.",
+    "Manuscripts, courtly love, religious writing, humanism and the revival of classical forms.":"Manoscritti, amor cortese, scrittura religiosa, umanesimo e riscoperta delle forme classiche.",
+    "Reason, revolution, the individual, nature and the imagination.":"Ragione, rivoluzione, individuo, natura e immaginazione.",
+    "Industrial society, class, urban life, psychology and the modern novel.":"Società industriale, classi sociali, vita urbana, psicologia e romanzo moderno.",
+    "Fragmented time, interior monologue, experimentation and new forms of consciousness.":"Tempo frammentato, monologo interiore, sperimentazione e nuove forme di coscienza.",
+    "Postcolonial writing, migration, memory, gender, climate and multilingual identities.":"Scrittura postcoloniale, migrazione, memoria, genere, clima e identità multilingui.",
+    "Access depends on each title's copyright status, country and lending terms. Public-domain works are free to read; newer titles may be available only as previews or library loans.":"L’accesso dipende dal diritto d’autore di ogni titolo, dal paese e dalle condizioni di prestito. Le opere di pubblico dominio sono gratuite; i titoli più recenti possono essere disponibili solo in anteprima o tramite prestito bibliotecario.",
+    "79,000+ public-domain ebooks; read online or download.":"Oltre 79.000 ebook di pubblico dominio, da leggere online o scaricare.",
+    "Spanish and Latin American literature, authors and research.":"Letteratura spagnola e latinoamericana, autori e risorse di ricerca.",
+    "Digitized books and magazines; access varies by title and lending status.":"Libri e riviste digitalizzati; l’accesso varia in base al titolo e alle condizioni di prestito.",
+    "A discovery catalogue with digital lending for eligible titles.":"Un catalogo per scoprire libri e prendere in prestito digitalmente i titoli disponibili.",
+    "Volunteer-read public-domain audiobooks.":"Audiolibri di pubblico dominio letti da volontari.",
+    "Carefully formatted public-domain ebooks in English.":"Ebook in inglese di pubblico dominio, curati nella formattazione.",
+    "Research library with millions of digitized books; full access varies.":"Biblioteca di ricerca con milioni di libri digitalizzati; l’accesso completo varia.",
+    "Research guides, manuscripts, archives and literary collections.":"Guide di ricerca, manoscritti, archivi e collezioni letterarie.",
+    "AUTHOR SPOTLIGHT · RUSSIAN LITERATURE":"AUTORE IN EVIDENZA · LETTERATURA RUSSA",
+    "Leo Tolstoy: the human being inside the great story":"Lev Tolstoj: l’essere umano dentro la grande storia",
+    "Leo Tolstoy (1828–1910) transformed the novel into a vast inquiry into human experience. In War and Peace, private lives unfold within the upheaval of the Napoleonic wars; in Anna Karenina, intimate choices expose the pressures of family, class and social convention. His characters are never merely symbols: they hesitate, contradict themselves, seek meaning and struggle with the consequences of their decisions.":"Lev Tolstoj (1828–1910) trasformò il romanzo in una vasta indagine sull’esperienza umana. In Guerra e pace, le vite private si svolgono nel tumulto delle guerre napoleoniche; in Anna Karenina, le scelte intime rivelano le pressioni della famiglia, delle classi sociali e delle convenzioni. I suoi personaggi non sono mai semplici simboli: esitano, si contraddicono, cercano un significato e affrontano le conseguenze delle proprie decisioni.",
+    "Tolstoy’s literary power lies in the way he connects individual conscience with history. He invites readers to look beyond heroic narratives and ask how ordinary people live through events they cannot control. That tension between personal freedom, moral responsibility and social change keeps his work alive across generations.":"La forza letteraria di Tolstoj sta nel modo in cui collega la coscienza individuale alla storia. Invita i lettori a guardare oltre i racconti eroici e a chiedersi come le persone comuni vivano eventi che non possono controllare. Questa tensione tra libertà personale, responsabilità morale e cambiamento sociale mantiene viva la sua opera attraverso le generazioni.",
+    "The canon is a conversation, not a monument.":"Il canone è una conversazione, non un monumento.",
+    "Literary history is always being reread. We will place celebrated works beside overlooked writers, translated voices and traditions that have not always received equal attention. A book can be a work of art, a historical document and a challenge to the ideas of its time.":"La storia letteraria viene continuamente riletta. Affiancheremo opere celebri ad autori trascurati, voci tradotte e tradizioni che non hanno sempre ricevuto la stessa attenzione. Un libro può essere un’opera d’arte, un documento storico e una sfida alle idee del suo tempo."
+  });
+  Object.assign(literatureLocaleDraft.fr,{
+    "A living map of writers, books and literary traditions. Explore by genre, encounter women and men who changed the written word, and follow the histories and ideas that continue to shape our world.":"Une cartographie vivante des auteurs, des livres et des traditions littéraires. Explorez les genres, découvrez celles et ceux qui ont transformé l’écrit et suivez les histoires et les idées qui façonnent encore notre monde.",
+    "Women writers are part of the literary canon, not a separate footnote. This growing selection places voices from different continents, languages and periods in conversation.":"Les écrivaines font partie du canon littéraire ; elles n’en sont pas une note de bas de page. Cette sélection grandissante fait dialoguer des voix de continents, de langues et d’époques différents.",
+    "A selection of women whose work reshaped literary language, political thought and cultural memory.":"Une sélection de femmes dont l’œuvre a renouvelé le langage littéraire, la pensée politique et la mémoire culturelle.",
+    "Epic poetry, oral traditions, Greek tragedy, Sanskrit classics and foundational stories.":"Poésie épique, traditions orales, tragédie grecque, classiques sanskrits et récits fondateurs.",
+    "Manuscripts, courtly love, religious writing, humanism and the revival of classical forms.":"Manuscrits, amour courtois, écrits religieux, humanisme et renouveau des formes classiques.",
+    "Reason, revolution, the individual, nature and the imagination.":"Raison, révolution, individu, nature et imagination.",
+    "Industrial society, class, urban life, psychology and the modern novel.":"Société industrielle, classes sociales, vie urbaine, psychologie et roman moderne.",
+    "Fragmented time, interior monologue, experimentation and new forms of consciousness.":"Temps fragmenté, monologue intérieur, expérimentation et nouvelles formes de conscience.",
+    "Postcolonial writing, migration, memory, gender, climate and multilingual identities.":"Écritures postcoloniales, migration, mémoire, genre, climat et identités multilingues.",
+    "Access depends on each title's copyright status, country and lending terms. Public-domain works are free to read; newer titles may be available only as previews or library loans.":"L’accès dépend du statut des droits d’auteur de chaque titre, du pays et des conditions de prêt. Les œuvres du domaine public sont gratuites ; les titres récents peuvent être proposés uniquement en aperçu ou en prêt de bibliothèque.",
+    "79,000+ public-domain ebooks; read online or download.":"Plus de 79 000 livres numériques du domaine public, à lire en ligne ou à télécharger.",
+    "Spanish and Latin American literature, authors and research.":"Littérature espagnole et latino-américaine, auteurs et ressources de recherche.",
+    "Digitized books and magazines; access varies by title and lending status.":"Livres et revues numérisés ; l’accès varie selon le titre et les conditions de prêt.",
+    "A discovery catalogue with digital lending for eligible titles.":"Un catalogue de découverte proposant le prêt numérique pour les titres disponibles.",
+    "Volunteer-read public-domain audiobooks.":"Livres audio du domaine public lus par des bénévoles.",
+    "Carefully formatted public-domain ebooks in English.":"Livres numériques en anglais du domaine public, soigneusement mis en forme.",
+    "Research library with millions of digitized books; full access varies.":"Bibliothèque de recherche réunissant des millions de livres numérisés ; l’accès intégral varie.",
+    "Research guides, manuscripts, archives and literary collections.":"Guides de recherche, manuscrits, archives et collections littéraires.",
+    "AUTHOR SPOTLIGHT · RUSSIAN LITERATURE":"PORTRAIT D’AUTEUR · LITTÉRATURE RUSSE",
+    "Leo Tolstoy: the human being inside the great story":"Léon Tolstoï : l’être humain au cœur de la grande histoire",
+    "The canon is a conversation, not a monument.":"Le canon est une conversation, pas un monument."
+  });
+  Object.assign(literatureLocaleDraft["pt-BR"],{
+    "A living map of writers, books and literary traditions. Explore by genre, encounter women and men who changed the written word, and follow the histories and ideas that continue to shape our world.":"Um mapa vivo de autores, livros e tradições literárias. Explore os gêneros, conheça quem transformou a palavra escrita e acompanhe histórias e ideias que continuam moldando nosso mundo.",
+    "Women writers are part of the literary canon, not a separate footnote. This growing selection places voices from different continents, languages and periods in conversation.":"As escritoras fazem parte do cânone literário, não são uma nota de rodapé. Esta seleção em expansão coloca em diálogo vozes de diferentes continentes, idiomas e épocas.",
+    "A selection of women whose work reshaped literary language, political thought and cultural memory.":"Uma seleção de mulheres cuja obra transformou a linguagem literária, o pensamento político e a memória cultural.",
+    "Epic poetry, oral traditions, Greek tragedy, Sanskrit classics and foundational stories.":"Poesia épica, tradições orais, tragédia grega, clássicos em sânscrito e narrativas fundamentais.",
+    "Manuscripts, courtly love, religious writing, humanism and the revival of classical forms.":"Manuscritos, amor cortês, escrita religiosa, humanismo e retomada das formas clássicas.",
+    "Reason, revolution, the individual, nature and the imagination.":"Razão, revolução, indivíduo, natureza e imaginação.",
+    "Industrial society, class, urban life, psychology and the modern novel.":"Sociedade industrial, classes sociais, vida urbana, psicologia e romance moderno.",
+    "Fragmented time, interior monologue, experimentation and new forms of consciousness.":"Tempo fragmentado, monólogo interior, experimentação e novas formas de consciência.",
+    "Postcolonial writing, migration, memory, gender, climate and multilingual identities.":"Escrita pós-colonial, migração, memória, gênero, clima e identidades multilíngues.",
+    "Access depends on each title's copyright status, country and lending terms. Public-domain works are free to read; newer titles may be available only as previews or library loans.":"O acesso depende dos direitos autorais de cada título, do país e das condições de empréstimo. Obras em domínio público são gratuitas; títulos recentes podem estar disponíveis apenas em prévias ou por empréstimo em bibliotecas.",
+    "79,000+ public-domain ebooks; read online or download.":"Mais de 79 mil e-books em domínio público para ler on-line ou baixar.",
+    "Spanish and Latin American literature, authors and research.":"Literatura espanhola e latino-americana, autores e materiais de pesquisa.",
+    "Digitized books and magazines; access varies by title and lending status.":"Livros e revistas digitalizados; o acesso varia conforme o título e as condições de empréstimo.",
+    "A discovery catalogue with digital lending for eligible titles.":"Catálogo para descobrir livros, com empréstimo digital para títulos disponíveis.",
+    "Volunteer-read public-domain audiobooks.":"Audiolivros em domínio público narrados por voluntários.",
+    "Carefully formatted public-domain ebooks in English.":"E-books em inglês de domínio público, cuidadosamente formatados.",
+    "Research library with millions of digitized books; full access varies.":"Biblioteca de pesquisa com milhões de livros digitalizados; o acesso integral varia.",
+    "Research guides, manuscripts, archives and literary collections.":"Guias de pesquisa, manuscritos, arquivos e coleções literárias.",
+    "AUTHOR SPOTLIGHT · RUSSIAN LITERATURE":"AUTOR EM DESTAQUE · LITERATURA RUSSA",
+    "Leo Tolstoy: the human being inside the great story":"Liev Tolstói: o ser humano dentro da grande história",
+    "The canon is a conversation, not a monument.":"O cânone é uma conversa, não um monumento."
+  });
+  Object.assign(literatureLocaleDraft.de,{
+    "A living map of writers, books and literary traditions. Explore by genre, encounter women and men who changed the written word, and follow the histories and ideas that continue to shape our world.":"Eine lebendige Übersicht über Autorinnen und Autoren, Bücher und literarische Traditionen. Entdecken Sie Genres, begegnen Sie Menschen, die das geschriebene Wort verändert haben, und verfolgen Sie Geschichten und Ideen, die unsere Welt bis heute prägen.",
+    "Women writers are part of the literary canon, not a separate footnote. This growing selection places voices from different continents, languages and periods in conversation.":"Schriftstellerinnen gehören zum literarischen Kanon und sind keine Randnotiz. Diese wachsende Auswahl bringt Stimmen aus verschiedenen Kontinenten, Sprachen und Epochen miteinander ins Gespräch.",
+    "A selection of women whose work reshaped literary language, political thought and cultural memory.":"Eine Auswahl von Frauen, deren Werke Literatursprache, politisches Denken und kulturelles Gedächtnis geprägt haben.",
+    "Epic poetry, oral traditions, Greek tragedy, Sanskrit classics and foundational stories.":"Epische Dichtung, mündliche Überlieferungen, griechische Tragödien, Sanskrit-Klassiker und grundlegende Erzählungen.",
+    "Manuscripts, courtly love, religious writing, humanism and the revival of classical forms.":"Handschriften, höfische Liebe, religiöse Texte, Humanismus und die Wiederbelebung klassischer Formen.",
+    "Reason, revolution, the individual, nature and the imagination.":"Vernunft, Revolution, das Individuum, Natur und Vorstellungskraft.",
+    "Industrial society, class, urban life, psychology and the modern novel.":"Industriegesellschaft, soziale Klassen, Stadtleben, Psychologie und der moderne Roman.",
+    "Fragmented time, interior monologue, experimentation and new forms of consciousness.":"Fragmentierte Zeit, innerer Monolog, Experimente und neue Bewusstseinsformen.",
+    "Postcolonial writing, migration, memory, gender, climate and multilingual identities.":"Postkoloniales Schreiben, Migration, Erinnerung, Geschlecht, Klima und mehrsprachige Identitäten.",
+    "Access depends on each title's copyright status, country and lending terms. Public-domain works are free to read; newer titles may be available only as previews or library loans.":"Der Zugang hängt vom Urheberrechtsstatus des Titels, vom Land und den Ausleihbedingungen ab. Gemeinfreie Werke sind kostenlos; neuere Titel sind möglicherweise nur als Vorschau oder über Bibliotheksausleihe verfügbar.",
+    "79,000+ public-domain ebooks; read online or download.":"Mehr als 79.000 gemeinfreie E-Books zum Online-Lesen oder Herunterladen.",
+    "Spanish and Latin American literature, authors and research.":"Spanische und lateinamerikanische Literatur, Autorinnen und Autoren sowie Forschung.",
+    "Digitized books and magazines; access varies by title and lending status.":"Digitalisierte Bücher und Zeitschriften; der Zugang hängt vom Titel und den Ausleihbedingungen ab.",
+    "A discovery catalogue with digital lending for eligible titles.":"Ein Suchkatalog mit digitaler Ausleihe für verfügbare Titel.",
+    "Volunteer-read public-domain audiobooks.":"Von Freiwilligen eingelesene Hörbücher gemeinfreier Werke.",
+    "Carefully formatted public-domain ebooks in English.":"Sorgfältig formatierte gemeinfreie E-Books in englischer Sprache.",
+    "Research library with millions of digitized books; full access varies.":"Forschungsbibliothek mit Millionen digitalisierter Bücher; der vollständige Zugang ist unterschiedlich geregelt.",
+    "Research guides, manuscripts, archives and literary collections.":"Forschungsleitfäden, Handschriften, Archive und literarische Sammlungen.",
+    "AUTHOR SPOTLIGHT · RUSSIAN LITERATURE":"AUTOREN-PORTRÄT · RUSSISCHE LITERATUR",
+    "Leo Tolstoy: the human being inside the great story":"Lew Tolstoi: der Mensch im großen Erzählwerk",
+    "The canon is a conversation, not a monument.":"Der Kanon ist ein Gespräch, kein Denkmal."
+  });
   const local=s=>lang==="es"?(translations[s]||s):(literatureLocaleDraft[lang]?.[s]||s);
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   let lang="en",activeGenre="all";
   try{lang=localStorage.getItem("openPlayLanguage")==="es"?"es":"en"}catch{}
-  const t=(en,es)=>lang==="es"?es:en;
+  const t=(en,es)=>lang==="es"?es:(lang==="en"?en:(literatureLocaleDraft[lang]?.[en]||en));
   const render=()=>{
     const genresHtml=genres.map((g,i)=>'<article class="lit-genre" data-genre-card="'+g.id+'" data-search="'+esc([g.en,g.es,g.descEn,g.descEs,...g.books.flat()].join(" "))+'"><span class="lit-index">0'+(i+1)+' / GENRE</span><h3>'+t(g.en,g.es)+'</h3><p>'+t(g.descEn,g.descEs)+'</p><div class="lit-book-list">'+g.books.map(b=>{const host=b[4]||"";const free=host.includes("gutenberg.org")||host.includes("folger.edu");const label=host.includes("gutenberg.org")?t("Free eBook · EPUB / online","Libro gratis · EPUB / lectura"):host.includes("folger.edu")?t("Free text & editions","Texto y ediciones gratuitas"):t("Book / publisher information","Información del libro / editorial");const library="https://openlibrary.org/search?q="+encodeURIComponent(b[0]+" "+b[1]);return '<div class="lit-book"><strong>'+esc(b[0])+'</strong><small>'+esc(b[1])+' · '+esc(b[2])+'</small><p>'+local(b[3])+'</p><a class="lit-book-edition'+(free?' lit-free-edition':'')+'" href="'+esc(b[4])+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a><a class="lit-book-library" href="'+esc(library)+'" target="_blank" rel="noopener noreferrer">'+t("Find library access","Buscar acceso en bibliotecas")+' ↗</a></div>'}).join("")+'</div></article>').join("");
     const authorCard=(a,i)=>'<article class="lit-author" data-search="'+esc([a[0],a[1],local(a[2]),local(a[3]),a[4]].join(" "))+'"><span class="lit-author-no">'+String(i+1).padStart(2,"0")+'</span><div><h3>'+esc(a[0])+'</h3><p class="lit-author-meta">'+esc(a[1])+' · '+esc(local(a[2]))+'</p><p>'+esc(local(a[3]))+'</p><small>'+esc(a[4])+'</small><a href="'+esc(a[5])+'" target="_blank" rel="noopener noreferrer">'+t("Biography & research","Biografía e investigación")+' ↗</a>'+(a[6]?'<a class="lit-free-pdf" href="'+esc(a[6])+'" target="_blank" rel="noopener noreferrer">'+(a[7]==="ebook"?t("Free eBook · EPUB / online","Libro gratis · EPUB / lectura"):t("Free books · PDF","Libros gratis · PDF"))+' ↗</a>':'<a class="lit-library-link" href="https://openlibrary.org/search?q='+encodeURIComponent(a[0])+'" target="_blank" rel="noopener noreferrer">'+t("Find library access","Buscar acceso en bibliotecas")+' ↗</a>')+'</div></article>';
