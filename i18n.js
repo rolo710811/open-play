@@ -2318,7 +2318,7 @@
       if (el.closest("[data-leo-language], #lectura")) return;
       ["placeholder","aria-label","title","alt"].forEach(attr => {
       const value = el.getAttribute(attr);
-      if (value && (dictionary[normalize(value)] || reverseDictionary[normalize(value)] || value.startsWith("Visitar fuente oficial: ") || value.startsWith("Visit official source: "))) {
+      if (value && (dictionary[normalize(value)] || reverseDictionary[normalize(value)] || hasReviewedTranslation(value) || value.startsWith("Visitar fuente oficial: ") || value.startsWith("Visit official source: "))) {
         if (!attributeNodes.has(el)) attributeNodes.set(el,{});
         if (!(attr in attributeNodes.get(el))) attributeNodes.get(el)[attr] = value;
       }
