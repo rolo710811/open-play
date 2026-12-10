@@ -1891,6 +1891,62 @@
   "Cuando la tecnología se convierte en arte": "Wenn Technologie zur Kunst wird",
   "El código, los datos, la inteligencia artificial, la realidad virtual y los medios interactivos también pueden ser lenguajes artísticos. La tecnología puede convertirse en materia, concepto y experiencia.": "Code, Daten, künstliche Intelligenz, virtuelle Realität und interaktive Medien können ebenfalls künstlerische Ausdrucksformen sein. Technologie kann zu Material, Konzept und Erlebnis werden."
 });
+  Object.assign(reviewedTranslations["it"], {
+  "Descubre por temas": "Scopri per argomento",
+  "Explora historias, ideas y conocimientos de distintas partes del mundo.": "Esplora storie, idee e conoscenze provenienti da diverse parti del mondo.",
+  "Buscar en Descubre por temas": "Cerca in Scopri per argomento",
+  "¿Qué te gustaría descubrir?": "Che cosa vorresti scoprire?",
+  "Filtrar por categoría": "Filtra per categoria",
+  "Todos": "Tutti",
+  "Acceso gratuito indicado": "Accesso gratuito indicato",
+  "Consultar acceso": "Verifica le modalità di accesso",
+  "Visitar fuente oficial": "Visita la fonte ufficiale",
+  "No encontramos resultados. Prueba otra palabra o categoría.": "Nessun risultato. Prova un’altra parola o categoria.",
+  "El catálogo por temas no pudo cargarse en este momento. El resto de OPEN PLAY sigue disponible; inténtalo de nuevo en unos minutos.": "Il catalogo per argomenti non è al momento disponibile. Il resto di OPEN PLAY è accessibile; riprova tra qualche minuto.",
+  "Las miniaturas son fotografías de archivos y colecciones con condiciones de reutilización identificadas. Consulta los créditos y licencias en el registro de derechos de OPEN PLAY. La disponibilidad, el idioma y la accesibilidad de cada recurso externo pueden variar.": "Le miniature provengono da archivi e collezioni con condizioni di riutilizzo identificate. Consulta crediti e licenze nel registro dei diritti di OPEN PLAY. Disponibilità, lingua e accessibilità delle risorse esterne possono variare."
+});
+  Object.assign(reviewedTranslations["fr"], {
+  "Descubre por temas": "Découvrir par thème",
+  "Explora historias, ideas y conocimientos de distintas partes del mundo.": "Explorez des récits, des idées et des connaissances provenant du monde entier.",
+  "Buscar en Descubre por temas": "Rechercher dans Découvrir par thème",
+  "¿Qué te gustaría descubrir?": "Que souhaitez-vous découvrir ?",
+  "Filtrar por categoría": "Filtrer par catégorie",
+  "Todos": "Tous",
+  "Acceso gratuito indicado": "Accès gratuit indiqué",
+  "Consultar acceso": "Vérifier les conditions d’accès",
+  "Visitar fuente oficial": "Visiter la source officielle",
+  "No encontramos resultados. Prueba otra palabra o categoría.": "Aucun résultat. Essayez un autre mot ou une autre catégorie.",
+  "El catálogo por temas no pudo cargarse en este momento. El resto de OPEN PLAY sigue disponible; inténtalo de nuevo en unos minutos.": "Le catalogue thématique est momentanément indisponible. Le reste d’OPEN PLAY reste accessible ; veuillez réessayer dans quelques minutes.",
+  "Las miniaturas son fotografías de archivos y colecciones con condiciones de reutilización identificadas. Consulta los créditos y licencias en el registro de derechos de OPEN PLAY. La disponibilidad, el idioma y la accesibilidad de cada recurso externo pueden variar.": "Les vignettes sont des photographies d’archives et de collections dont les conditions de réutilisation ont été identifiées. Consultez les crédits et licences dans le registre des droits d’OPEN PLAY. La disponibilité, la langue et l’accessibilité de chaque ressource externe peuvent varier."
+});
+  Object.assign(reviewedTranslations["pt-BR"], {
+  "Descubre por temas": "Descubra por temas",
+  "Explora historias, ideas y conocimientos de distintas partes del mundo.": "Explore histórias, ideias e conhecimentos de diferentes partes do mundo.",
+  "Buscar en Descubre por temas": "Buscar em Descubra por temas",
+  "¿Qué te gustaría descubrir?": "O que você gostaria de descobrir?",
+  "Filtrar por categoría": "Filtrar por categoria",
+  "Todos": "Todos",
+  "Acceso gratuito indicado": "Acesso gratuito indicado",
+  "Consultar acceso": "Consultar condições de acesso",
+  "Visitar fuente oficial": "Visitar fonte oficial",
+  "No encontramos resultados. Prueba otra palabra o categoría.": "Não encontramos resultados. Tente outra palavra ou categoria.",
+  "El catálogo por temas no pudo cargarse en este momento. El resto de OPEN PLAY sigue disponible; inténtalo de nuevo en unos minutos.": "O catálogo por temas não pôde ser carregado agora. O restante da OPEN PLAY continua disponível; tente novamente em alguns minutos.",
+  "Las miniaturas son fotografías de archivos y colecciones con condiciones de reutilización identificadas. Consulta los créditos y licencias en el registro de derechos de OPEN PLAY. La disponibilidad, el idioma y la accesibilidad de cada recurso externo pueden variar.": "As miniaturas são fotografias de arquivos e coleções cujas condições de reutilização foram identificadas. Consulte os créditos e as licenças no registro de direitos da OPEN PLAY. A disponibilidade, o idioma e a acessibilidade de cada recurso externo podem variar."
+});
+  Object.assign(reviewedTranslations["de"], {
+  "Descubre por temas": "Nach Themen entdecken",
+  "Explora historias, ideas y conocimientos de distintas partes del mundo.": "Entdecke Geschichten, Ideen und Wissen aus verschiedenen Teilen der Welt.",
+  "Buscar en Descubre por temas": "In „Nach Themen entdecken“ suchen",
+  "¿Qué te gustaría descubrir?": "Was möchtest du entdecken?",
+  "Filtrar por categoría": "Nach Kategorie filtern",
+  "Todos": "Alle",
+  "Acceso gratuito indicado": "Kostenloser Zugang angegeben",
+  "Consultar acceso": "Zugang prüfen",
+  "Visitar fuente oficial": "Offizielle Quelle besuchen",
+  "No encontramos resultados. Prueba otra palabra o categoría.": "Keine Ergebnisse gefunden. Versuche ein anderes Wort oder eine andere Kategorie.",
+  "El catálogo por temas no pudo cargarse en este momento. El resto de OPEN PLAY sigue disponible; inténtalo de nuevo en unos minutos.": "Der Themenkatalog konnte gerade nicht geladen werden. Der Rest von OPEN PLAY ist weiterhin verfügbar. Bitte versuche es in einigen Minuten erneut.",
+  "Las miniaturas son fotografías de archivos y colecciones con condiciones de reutilización identificadas. Consulta los créditos y licencias en el registro de derechos de OPEN PLAY. La disponibilidad, el idioma y la accesibilidad de cada recurso externo pueden variar.": "Die Vorschaubilder stammen aus Archiven und Sammlungen mit geklärten Wiederverwendungsbedingungen. Bildnachweise und Lizenzen findest du im Rechteverzeichnis von OPEN PLAY. Verfügbarkeit, Sprache und Barrierefreiheit externer Angebote können variieren."
+});
   const hasReviewedTranslation = value => {
     const clean = value.replace(/\\s+/g, " ").trim();
     return Object.values(reviewedTranslations).some(pack => Object.prototype.hasOwnProperty.call(pack, clean) || Object.prototype.hasOwnProperty.call(pack, reverseDictionary[clean] || ""));
