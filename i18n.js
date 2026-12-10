@@ -1535,6 +1535,86 @@
       "OPEN PLAY inicio":"OPEN PLAY Startseite"
     }
   };
+  Object.assign(reviewedTranslations["it"], {
+  "Explora nuestras áreas": "Esplora le nostre aree",
+  "Una portada para descubrir; espacios especializados para profundizar.": "Una pagina per scoprire, con spazi tematici per approfondire.",
+  "Ver todas las áreas →": "Vedi tutte le aree →",
+  "Obras, artistas y museos del mundo": "Opere, artisti e musei del mondo",
+  "Autores, archivos y cultura visual": "Autori, archivi e cultura visiva",
+  "Historia, películas y realizadores": "Storia, film e registi",
+  "Géneros, historias y descubrimientos": "Generi, storie e scoperte",
+  "Ideas que transforman la vida cotidiana": "Idee che trasformano la vita quotidiana",
+  "Sociedades, acontecimientos y voces": "Società, eventi e voci",
+  "Autores, obras y bibliotecas": "Autori, opere e biblioteche",
+  "Preguntar, investigar y comprender": "Porre domande, ricercare e comprendere",
+  "Historias, disciplinas y cultura deportiva": "Storie, discipline e cultura sportiva",
+  "Abre el directorio completo de temas.": "Apri l’intero catalogo degli argomenti.",
+  "No hace falta saberlo todo: basta con tener curiosidad y ganas de descubrir. Elige un reto, demuestra lo que sabes y aprende algo nuevo en cada partida.": "Non serve sapere tutto: bastano curiosità e voglia di scoprire. Scegli una sfida, metti alla prova le tue conoscenze e impara qualcosa di nuovo a ogni partita.",
+  "Recomendados para descubrir": "Consigli per scoprire",
+  "Una selección de rutas, ideas y contenidos para seguir explorando. Entra en cada tarjeta y descubre algo nuevo.": "Una selezione di percorsi, idee e contenuti per continuare a esplorare. Apri ogni scheda e scopri qualcosa di nuovo.",
+  "Una mirada que hizo historia": "Uno sguardo che ha fatto la storia",
+  "Una ventana abierta al conocimiento": "Una finestra aperta sulla conoscenza"
+});
+  Object.assign(reviewedTranslations["fr"], {
+  "Explora nuestras áreas": "Explorez nos domaines",
+  "Una portada para descubrir; espacios especializados para profundizar.": "Une page d’accueil pour découvrir, des espaces spécialisés pour approfondir.",
+  "Ver todas las áreas →": "Voir tous les domaines →",
+  "Obras, artistas y museos del mundo": "Œuvres, artistes et musées du monde",
+  "Autores, archivos y cultura visual": "Auteurs, archives et culture visuelle",
+  "Historia, películas y realizadores": "Histoire, films et cinéastes",
+  "Géneros, historias y descubrimientos": "Genres, histoires et découvertes",
+  "Ideas que transforman la vida cotidiana": "Des idées qui transforment le quotidien",
+  "Sociedades, acontecimientos y voces": "Sociétés, événements et voix",
+  "Autores, obras y bibliotecas": "Auteurs, œuvres et bibliothèques",
+  "Preguntar, investigar y comprender": "Questionner, rechercher et comprendre",
+  "Historias, disciplinas y cultura deportiva": "Histoires, disciplines et culture sportive",
+  "Abre el directorio completo de temas.": "Ouvrez le répertoire complet des sujets.",
+  "No hace falta saberlo todo: basta con tener curiosidad y ganas de descubrir. Elige un reto, demuestra lo que sabes y aprende algo nuevo en cada partida.": "Il n’est pas nécessaire de tout savoir : la curiosité et l’envie de découvrir suffisent. Choisissez un défi, mettez vos connaissances à l’épreuve et apprenez quelque chose à chaque partie.",
+  "Recomendados para descubrir": "À découvrir",
+  "Una selección de rutas, ideas y contenidos para seguir explorando. Entra en cada tarjeta y descubre algo nuevo.": "Une sélection de parcours, d’idées et de contenus pour poursuivre l’exploration. Ouvrez chaque carte et faites une nouvelle découverte.",
+  "Una mirada que hizo historia": "Un regard qui a marqué l’histoire",
+  "Una ventana abierta al conocimiento": "Une fenêtre ouverte sur la connaissance"
+});
+  Object.assign(reviewedTranslations["pt-BR"], {
+  "Explora nuestras áreas": "Explore nossas áreas",
+  "Una portada para descubrir; espacios especializados para profundizar.": "Uma página inicial para descobrir, com espaços especializados para aprofundar o conhecimento.",
+  "Ver todas las áreas →": "Ver todas as áreas →",
+  "Obras, artistas y museos del mundo": "Obras, artistas e museus do mundo",
+  "Autores, archivos y cultura visual": "Autores, arquivos e cultura visual",
+  "Historia, películas y realizadores": "História, filmes e cineastas",
+  "Géneros, historias y descubrimientos": "Gêneros, histórias e descobertas",
+  "Ideas que transforman la vida cotidiana": "Ideias que transformam o cotidiano",
+  "Sociedades, acontecimientos y voces": "Sociedades, acontecimentos e vozes",
+  "Autores, obras y bibliotecas": "Autores, obras e bibliotecas",
+  "Preguntar, investigar y comprender": "Perguntar, pesquisar e compreender",
+  "Historias, disciplinas y cultura deportiva": "Histórias, modalidades e cultura esportiva",
+  "Abre el directorio completo de temas.": "Abra o diretório completo de temas.",
+  "No hace falta saberlo todo: basta con tener curiosidad y ganas de descubrir. Elige un reto, demuestra lo que sabes y aprende algo nuevo en cada partida.": "Você não precisa saber tudo: basta ter curiosidade e vontade de descobrir. Escolha um desafio, teste seus conhecimentos e aprenda algo novo a cada rodada.",
+  "Recomendados para descubrir": "Recomendações para descobrir",
+  "Una selección de rutas, ideas y contenidos para seguir explorando. Entra en cada tarjeta y descubre algo nuevo.": "Uma seleção de caminhos, ideias e conteúdos para continuar explorando. Acesse cada cartão e descubra algo novo.",
+  "Una mirada que hizo historia": "Um olhar que fez história",
+  "Una ventana abierta al conocimiento": "Uma janela aberta para o conhecimento"
+});
+  Object.assign(reviewedTranslations["de"], {
+  "Explora nuestras áreas": "Entdecke unsere Themenbereiche",
+  "Una portada para descubrir; espacios especializados para profundizar.": "Eine Startseite zum Entdecken und spezialisierte Bereiche zum Vertiefen.",
+  "Ver todas las áreas →": "Alle Bereiche ansehen →",
+  "Obras, artistas y museos del mundo": "Werke, Künstler und Museen aus aller Welt",
+  "Autores, archivos y cultura visual": "Autorinnen und Autoren, Archive und visuelle Kultur",
+  "Historia, películas y realizadores": "Geschichte, Filme und Filmschaffende",
+  "Géneros, historias y descubrimientos": "Genres, Geschichten und Entdeckungen",
+  "Ideas que transforman la vida cotidiana": "Ideen, die den Alltag verändern",
+  "Sociedades, acontecimientos y voces": "Gesellschaften, Ereignisse und Stimmen",
+  "Autores, obras y bibliotecas": "Autorinnen und Autoren, Werke und Bibliotheken",
+  "Preguntar, investigar y comprender": "Fragen, forschen und verstehen",
+  "Historias, disciplinas y cultura deportiva": "Geschichten, Sportarten und Sportkultur",
+  "Abre el directorio completo de temas.": "Öffne das vollständige Themenverzeichnis.",
+  "No hace falta saberlo todo: basta con tener curiosidad y ganas de descubrir. Elige un reto, demuestra lo que sabes y aprende algo nuevo en cada partida.": "Du musst nicht alles wissen: Neugier und Entdeckerlust reichen aus. Wähle eine Herausforderung, stelle dein Wissen unter Beweis und lerne bei jeder Runde etwas Neues.",
+  "Recomendados para descubrir": "Unsere Entdeckungstipps",
+  "Una selección de rutas, ideas y contenidos para seguir explorando. Entra en cada tarjeta y descubre algo nuevo.": "Eine Auswahl an Themenpfaden, Ideen und Inhalten zum Weiterstöbern. Öffne eine Karte und entdecke etwas Neues.",
+  "Una mirada que hizo historia": "Ein Blick, der Geschichte schrieb",
+  "Una ventana abierta al conocimiento": "Ein offenes Fenster zum Wissen"
+});
   const hasReviewedTranslation = value => {
     const clean = value.replace(/\\s+/g, " ").trim();
     return Object.values(reviewedTranslations).some(pack => Object.prototype.hasOwnProperty.call(pack, clean) || Object.prototype.hasOwnProperty.call(pack, reverseDictionary[clean] || ""));
