@@ -6,6 +6,7 @@
   let discoverLang="es";try{const saved=localStorage.getItem("openPlayLanguage");if(["es","en","it","fr","pt-BR","de"].includes(saved))discoverLang=saved}catch{}
   const dText=(key,es,en)=>discoverLang==="es"?es:discoverLang==="en"?en:(discoverLocales[discoverLang]?.[key]||en);
   const dCategory=category=>discoverLang==="es"?category:discoverLang==="en"?({"Cine":"Cinema","Documentales":"Documentaries","Fotografía":"Photography","Historia":"History","Arte y cultura":"Art and culture","Ciencia":"Science","Inclusión y aprendizaje":"Inclusion and learning"}[category]||category):(discoverLocales[discoverLang]?.categories?.[category]||category);
+  const dLanguageName=code=>({es:{es:"Español",en:"Inglés"},en:{es:"Spanish",en:"English"},it:{es:"Spagnolo",en:"Inglese"},fr:{es:"Espagnol",en:"Anglais"},"pt-BR":{es:"Espanhol",en:"Inglês"},de:{es:"Spanisch",en:"Englisch"}}[discoverLang]?.[code]||code);
   const dItemText=value=>{if(discoverLang==="es"||!value)return value;const translated=window.OPEN_PLAY_TRANSLATE?window.OPEN_PLAY_TRANSLATE(String(value),discoverLang):String(value);return translated||String(value)};
   const categoryFor = item => {
     const value=String(item.category||"");
@@ -101,7 +102,7 @@
       const body=make("div","discover-card-body");
       body.append(make("p","discover-provider",item.provider),make("h3","",dItemText(item.title)),make("p","discover-description",dItemText(item.description)));
       const tags=make("div","discover-tags");
-      (item.language||[]).slice(0,3).forEach(lang=>tags.append(make("span","discover-tag",lang==="es"?"Español":lang==="en"?"English":lang)));
+      (item.language||[]).slice(0,3).forEach(language=>tags.append(make("span","discover-tag",dLanguageName(language))));
       const costText=/gratuito|gratuita|free/i.test(dItemText(item.cost))?dText("free","Acceso gratuito indicado","Free access indicated"):dText("check","Consultar acceso","Check access terms");tags.append(make("span","discover-tag",costText));
       body.append(tags);
       const access=make("p","discover-access",dText("access","Accesibilidad: ","Accessibility: ")+dItemText(item.accessibility));
