@@ -2536,13 +2536,16 @@
       const value = translateDynamic(original,lang);
       if (value) el.setAttribute(attr,value);
     }));
-    attrs.forEach(([el,attr,es,en]) => { if (el) el.setAttribute(attr, english ? en : es); });
+    attrs.forEach(([el,attr,es,en]) => { if (el) el.setAttribute(attr, english ? en : translateDynamic(es,lang)); });
     const isArticlePage = !!document.querySelector(".article-page") || document.body.classList.contains("editorial-page");
-    if (!isArticlePage) document.title = english ? titleEn : titleEs;
+    if (!isArticlePage) document.title = english ? titleEn : translateDynamic(titleEs,lang);
     const description = document.querySelector('meta[name="description"]');
-    if (description && !isArticlePage) description.content = english ? descEn : descEs;
+    if (description && !isArticlePage) description.content = english ? descEn : translateDynamic(descEs,lang);
     const languageGroup = document.querySelector(".language-switch");
-    if (languageGroup) languageGroup.setAttribute("aria-label", english ? "Language selector" : "Selector de idioma");
+    if (languageGroup) {
+      const selectorLabels = {it:"Selettore della lingua",fr:"Sélecteur de langue","pt-BR":"Seletor de idioma",de:"Sprachauswahl"};
+      languageGroup.setAttribute("aria-label", english ? "Language selector" : (selectorLabels[lang] || "Selector de idioma"));
+    }
     controls.forEach(button => {
       const active = button.dataset.language === lang;
       button.classList.toggle("is-active",active);
