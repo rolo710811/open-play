@@ -2,6 +2,10 @@
   // Fotografías de Wikimedia Commons y Library of Congress; créditos en el registro PHOTO-CREDITS-2026-12-02.md.
   const imageById = {};
   const labels = {cine:"Cine", cultura:"Arte y cultura", ciencia:"Ciencia", comunidad:"Inclusión y aprendizaje"};
+  const discoverLocales={"it":{"kicker":"OPEN PLAY · NUOVI SGUARDI","title":"Scopri per argomento","intro":"Esplora storie, idee e conoscenze provenienti da diverse parti del mondo.","searchLabel":"Cerca in Scopri per argomento","placeholder":"Che cosa vorresti scoprire?","filter":"Filtra per categoria","all":"Tutti","free":"Accesso gratuito indicato","check":"Verifica le condizioni di accesso","access":"Accessibilità: ","visit":"Visita la fonte ufficiale","visitAria":"Visita la fonte ufficiale: ","disclaimer":"Le miniature provengono da archivi e collezioni con condizioni di riutilizzo identificate. Consulta crediti e licenze nel registro dei diritti di OPEN PLAY. Disponibilità, lingua e accessibilità delle risorse esterne possono variare.","status":"risorse disponibili in questa selezione.","empty":"Nessun risultato. Prova un’altra parola o categoria.","error":"Il catalogo per argomento non è al momento disponibile. Il resto di OPEN PLAY rimane accessibile; riprova tra poco.","nav":"Scopri per argomento","categories":{"Cine":"Cinema","Documentales":"Documentari","Fotografía":"Fotografia","Historia":"Storia","Arte y cultura":"Arte e cultura","Ciencia":"Scienza","Inclusión y aprendizaje":"Inclusione e apprendimento"}},"fr":{"kicker":"OPEN PLAY · NOUVEAUX REGARDS","title":"Découvrir par thème","intro":"Explorez des histoires, des idées et des connaissances venues de différentes régions du monde.","searchLabel":"Rechercher dans Découvrir par thème","placeholder":"Que souhaitez-vous découvrir ?","filter":"Filtrer par catégorie","all":"Tout","free":"Accès gratuit indiqué","check":"Vérifier les conditions d’accès","access":"Accessibilité : ","visit":"Visiter la source officielle","visitAria":"Visiter la source officielle : ","disclaimer":"Les vignettes proviennent d’archives et de collections dont les conditions de réutilisation ont été identifiées. Consultez les crédits et licences dans le registre des droits d’OPEN PLAY. La disponibilité, la langue et l’accessibilité des ressources externes peuvent varier.","status":"ressources disponibles dans cette sélection.","empty":"Aucun résultat. Essayez un autre mot ou une autre catégorie.","error":"Le catalogue thématique est momentanément indisponible. Le reste d’OPEN PLAY demeure accessible ; veuillez réessayer bientôt.","nav":"Découvrir par thème","categories":{"Cine":"Cinéma","Documentales":"Documentaires","Fotografía":"Photographie","Historia":"Histoire","Arte y cultura":"Art et culture","Ciencia":"Sciences","Inclusión y aprendizaje":"Inclusion et apprentissage"}},"pt-BR":{"kicker":"OPEN PLAY · NOVOS OLHARES","title":"Descubra por tema","intro":"Explore histórias, ideias e conhecimentos de diferentes partes do mundo.","searchLabel":"Pesquisar em Descubra por tema","placeholder":"O que você gostaria de descobrir?","filter":"Filtrar por categoria","all":"Todos","free":"Acesso gratuito indicado","check":"Consulte as condições de acesso","access":"Acessibilidade: ","visit":"Visitar fonte oficial","visitAria":"Visitar fonte oficial: ","disclaimer":"As miniaturas são fotografias de arquivos e coleções com condições de reutilização identificadas. Consulte os créditos e as licenças no registro de direitos da OPEN PLAY. A disponibilidade, o idioma e a acessibilidade de cada recurso externo podem variar.","status":"recursos disponíveis nesta seleção.","empty":"Nenhum resultado. Tente outra palavra ou categoria.","error":"O catálogo por temas não está disponível no momento. O restante da OPEN PLAY continua acessível; tente novamente em instantes.","nav":"Descubra por tema","categories":{"Cine":"Cinema","Documentales":"Documentários","Fotografía":"Fotografia","Historia":"História","Arte y cultura":"Arte e cultura","Ciencia":"Ciência","Inclusión y aprendizaje":"Inclusão e aprendizagem"}},"de":{"kicker":"OPEN PLAY · NEUE PERSPEKTIVEN","title":"Nach Themen entdecken","intro":"Entdecke Geschichten, Ideen und Wissen aus verschiedenen Teilen der Welt.","searchLabel":"Themenkatalog durchsuchen","placeholder":"Was möchtest du entdecken?","filter":"Nach Kategorie filtern","all":"Alle","free":"Kostenloser Zugang angegeben","check":"Zugangsbedingungen prüfen","access":"Barrierefreiheit: ","visit":"Offizielle Quelle besuchen","visitAria":"Offizielle Quelle besuchen: ","disclaimer":"Die Vorschaubilder stammen aus Archiven und Sammlungen mit geprüften Wiederverwendungsbedingungen. Bildnachweise und Lizenzen findest du im Rechteverzeichnis von OPEN PLAY. Verfügbarkeit, Sprache und Barrierefreiheit externer Ressourcen können variieren.","status":"Ressourcen in dieser Auswahl verfügbar.","empty":"Keine Ergebnisse. Versuche ein anderes Wort oder eine andere Kategorie.","error":"Der Themenkatalog ist derzeit nicht verfügbar. Der Rest von OPEN PLAY bleibt zugänglich; bitte versuche es später erneut.","nav":"Nach Themen entdecken","categories":{"Cine":"Film","Documentales":"Dokumentationen","Fotografía":"Fotografie","Historia":"Geschichte","Arte y cultura":"Kunst und Kultur","Ciencia":"Wissenschaft","Inclusión y aprendizaje":"Inklusion und Lernen"}}};
+  let discoverLang="es";try{const saved=localStorage.getItem("openPlayLanguage");if(["es","en","it","fr","pt-BR","de"].includes(saved))discoverLang=saved}catch{}
+  const dText=(key,es,en)=>discoverLang==="es"?es:discoverLang==="en"?en:(discoverLocales[discoverLang]?.[key]||en);
+  const dCategory=category=>discoverLang==="es"?category:discoverLang==="en"?({"Cine":"Cinema","Documentales":"Documentaries","Fotografía":"Photography","Historia":"History","Arte y cultura":"Art and culture","Ciencia":"Science","Inclusión y aprendizaje":"Inclusion and learning"}[category]||category):(discoverLocales[discoverLang]?.categories?.[category]||category);
   const categoryFor = item => {
     const value=String(item.category||"");
     if (/cine|cortometrajes|film|cinema/i.test(value)) return "Cine";
@@ -32,20 +36,20 @@
     section.setAttribute("aria-labelledby","discover-title");
     const head=make("div","section-head");
     const intro=make("div");
-    intro.append(make("p","eyebrow red","OPEN PLAY · NUEVAS MIRADAS"),make("h2","","Descubre por temas"),make("p","section-sub","Explora historias, ideas y conocimientos de distintas partes del mundo."));
+    intro.append(make("p","eyebrow red",dText("kicker","OPEN PLAY · NUEVAS MIRADAS","OPEN PLAY · NEW PERSPECTIVES")),make("h2","",dText("title","Descubre por temas","Discover by topic")),make("p","section-sub",dText("intro","Explora historias, ideas y conocimientos de distintas partes del mundo.","Explore stories, ideas and knowledge from different parts of the world.")));
     head.append(intro);
     const tools=make("div","discover-tools");
-    const searchLabel=make("label","visually-hidden","Buscar en Descubre por temas");
+    const searchLabel=make("label","visually-hidden",dText("searchLabel","Buscar en Descubre por temas","Search Discover by Topic"));
     searchLabel.htmlFor="discover-search";
     const search=make("input","discover-search");
-    search.id="discover-search"; search.type="search"; search.placeholder="¿Qué te gustaría descubrir?"; search.setAttribute("aria-label","Buscar en Descubre por temas");
+    search.id="discover-search"; search.type="search"; search.placeholder=dText("placeholder","¿Qué te gustaría descubrir?","What would you like to discover?"); search.setAttribute("aria-label",dText("searchLabel","Buscar en Descubre por temas","Search Discover by Topic"));
     tools.append(searchLabel,search);
     const filters=make("div","discover-filters");
-    filters.setAttribute("role","group"); filters.setAttribute("aria-label","Filtrar por categoría");
+    filters.setAttribute("role","group"); filters.setAttribute("aria-label",dText("filter","Filtrar por categoría","Filter by category"));
     const grid=make("div","discover-grid");
     grid.setAttribute("aria-live","polite");
     const status=make("p","discover-status"); status.setAttribute("aria-live","polite");
-    const disclaimer=make("p","disclaimer","Las miniaturas son fotografías de archivos y colecciones con condiciones de reutilización identificadas. Consulta los créditos y licencias en el registro de derechos de OPEN PLAY. La disponibilidad, el idioma y la accesibilidad de cada recurso externo pueden variar.");
+    const disclaimer=make("p","disclaimer",dText("disclaimer","Las miniaturas son fotografías de archivos y colecciones con condiciones de reutilización identificadas. Consulta los créditos y licencias en el registro de derechos de OPEN PLAY. La disponibilidad, el idioma y la accesibilidad de cada recurso externo pueden variar.","Thumbnails come from archives and collections with identified reuse terms. Check credits and licences in the OPEN PLAY rights register. Availability, language and accessibility of external resources may vary."));
     section.append(head,tools,filters,grid,status,disclaimer);
     const categories=["Todos",...new Set(data.items.map(categoryFor))];
     let active="Todos";
@@ -56,7 +60,7 @@
       update();
     };
     categories.forEach((category,index)=>{
-      const button=make("button","discover-filter",category);
+      const button=make("button","discover-filter",category==="Todos"?dText("all","Todos","All"):dCategory(category));
       button.type="button"; button.setAttribute("aria-pressed",String(index===0));
       button.addEventListener("click",()=>setFilter(category,button));
       filters.append(button);
@@ -90,18 +94,18 @@
       thumbnail.loading="lazy";
       thumbnail.decoding="async";
       thumbnail.setAttribute("aria-hidden","true");
-      const category=make("span","discover-image-label",item.category);
+      const category=make("span","discover-image-label",dCategory(categoryName));
       const imageCredit=make("small","discover-image-credit",creditByCategory[categoryName]||"Fuente y licencia registradas en OPEN PLAY");
       media.append(thumbnail,category,imageCredit);
       const body=make("div","discover-card-body");
       body.append(make("p","discover-provider",item.provider),make("h3","",item.title),make("p","discover-description",item.description));
       const tags=make("div","discover-tags");
       (item.language||[]).slice(0,3).forEach(lang=>tags.append(make("span","discover-tag",lang==="es"?"Español":lang==="en"?"English":lang)));
-      tags.append(make("span","discover-tag",/gratuito|gratuita/i.test(item.cost)?"Acceso gratuito indicado":"Consultar acceso"));
+      tags.append(make("span","discover-tag",/gratuito|gratuita|free/i.test(item.cost)?dText("free","Acceso gratuito indicado","Free access indicated"):dText("check","Consultar acceso","Check access terms")));
       body.append(tags);
-      const access=make("p","discover-access","Accesibilidad: "+item.accessibility);
+      const access=make("p","discover-access",dText("access","Accesibilidad: ","Accessibility: ")+item.accessibility);
       const link=document.createElement("a");
-      link.className="discover-link"; link.href=item.url; link.target="_blank"; link.rel="noopener noreferrer"; link.textContent="Visitar fuente oficial"; link.setAttribute("aria-label","Visitar fuente oficial: "+item.provider);
+      link.className="discover-link"; link.href=item.url; link.target="_blank"; link.rel="noopener noreferrer"; link.textContent=dText("visit","Visitar fuente oficial","Visit official source"); link.setAttribute("aria-label",dText("visitAria","Visitar fuente oficial: ","Visit official source: ")+item.provider);
       body.append(access,link);
       card.append(media,body);
       cards.push({card,category:categoryFor(item)});
@@ -115,14 +119,15 @@
         const show=(active==="Todos"||active===category)&&(!q||text.includes(q));
         card.hidden=!show; if(show)visible++;
       });
-      status.textContent=visible?visible+" recursos disponibles en esta selección.":"No encontramos resultados. Prueba otra palabra o categoría.";
+      status.textContent=visible?visible+" "+dText("status","recursos disponibles en esta selección.","resources available in this selection.") : dText("empty","No encontramos resultados. Prueba otra palabra o categoría.","No results found. Try another word or category.");
     };
     search.addEventListener("input",update);
     update();
+    document.querySelectorAll(".language-option").forEach(button=>button.addEventListener("click",()=>{setTimeout(()=>location.reload(),0)}));
     const music=document.getElementById("musica");
     main.append(section);
     const nav=document.querySelector(".main-nav");
-    if(nav&&!location.pathname.endsWith("descubrir.html")&&!nav.querySelector('a[href="#descubrir"]')){const a=document.createElement("a");a.href="#descubrir";a.textContent="Descubre por temas";nav.append(a);}
+    if(nav&&!location.pathname.endsWith("descubrir.html")&&!nav.querySelector('a[href="#descubrir"]')){const a=document.createElement("a");a.href="#descubrir";a.textContent=dText("nav","Descubre por temas","Discover by topic");nav.append(a);}
   };
   load().catch(error=>{
     console.error("OPEN PLAY:",error);
@@ -130,7 +135,7 @@
     if(!main || document.getElementById("discover-load-status")) return;
     const notice=document.createElement("p");
     notice.id="discover-load-status"; notice.className="discover-status"; notice.setAttribute("role","status");
-    notice.textContent=(document.documentElement.lang||"es").toLowerCase().startsWith("en") ? "The topic catalogue could not be loaded right now. The rest of OPEN PLAY remains available; please try again shortly." : "El catálogo por temas no pudo cargarse en este momento. El resto de OPEN PLAY sigue disponible; inténtalo de nuevo en unos minutos.";
+    const saved=(()=>{try{return localStorage.getItem("openPlayLanguage")||"es"}catch{return "es"}})();notice.textContent=saved==="es"?"El catálogo por temas no pudo cargarse en este momento. El resto de OPEN PLAY sigue disponible; inténtalo de nuevo en unos minutos.":saved==="en"?"The topic catalogue could not be loaded right now. The rest of OPEN PLAY remains available; please try again shortly.":(discoverLocales[saved]?.error||"The topic catalogue could not be loaded right now.");
     main.append(notice);
   });
 })();
