@@ -60,6 +60,46 @@
       ["NUEVA ZELANDA","Museum of New Zealand Te Papa – Collections","Museum of New Zealand Te Papa – Collections","Arte, fotografía, historia natural y patrimonio cultural de Aotearoa Nueva Zelanda.","Art, photography, natural history and cultural heritage of Aotearoa New Zealand.","https://collections.tepapa.govt.nz/"]
     ]}
   ];
+
+  const locale = {
+    "it": {
+      "ARTE, PATRIMONIO Y FOTOGRAFÍA POR PAÍSES":"ARTE, PATRIMONIO E FOTOGRAFIA PER PAESE",
+      "Una mirada al mundo, país por país":"Uno sguardo al mondo, paese per paese",
+      "Instituciones, museos, archivos y colecciones de referencia. Enlaces seleccionados para descubrir el arte, la historia y la fotografía de distintas regiones.":"Istituzioni, musei, archivi e collezioni di riferimento. Link selezionati per scoprire l'arte, la storia e la fotografia di diverse regioni.",
+      "Selección editorial de instituciones y proyectos culturales. Los enlaces llevan a sus sitios originales; la disponibilidad de imágenes, idiomas y derechos de reutilización depende de cada institución.":"Selezione editoriale di istituzioni e progetti culturali. I link rimandano ai siti originali; disponibilità di immagini, lingue e diritti di riutilizzo dipendono da ciascuna istituzione.",
+      "PLATAFORMAS INTERNACIONALES":"PIATTAFORME INTERNAZIONALI","AMÉRICA DEL NORTE":"AMERICA DEL NORD","AMÉRICA LATINA":"AMERICA LATINA","EUROPA":"EUROPA","ASIA":"ASIA","ÁFRICA Y OCEANÍA":"AFRICA E OCEANIA",
+      "Grandes colecciones y patrimonio digital del mundo":"Grandi collezioni e patrimonio digitale del mondo","Canadá y Estados Unidos":"Canada e Stati Uniti","México, Brasil, Colombia, Argentina y Perú":"Messico, Brasile, Colombia, Argentina e Perù","Reino Unido, Francia, España, Italia, Alemania y Países Bajos":"Regno Unito, Francia, Spagna, Italia, Germania e Paesi Bassi","Japón, India, China y Corea del Sur":"Giappone, India, Cina e Corea del Sud","Sudáfrica, Ghana y Australia":"Sudafrica, Ghana e Australia",
+      "MUNDO":"MONDO","CANADÁ":"CANADA","ESTADOS UNIDOS":"STATI UNITI","MÉXICO":"MESSICO","BRASIL":"BRASILE","COLOMBIA":"COLOMBIA","ARGENTINA":"ARGENTINA","PERÚ":"PERÙ","CHILE":"CILE","REINO UNIDO":"REGNO UNITO","FRANCIA":"FRANCIA","ESPAÑA":"SPAGNA","ITALIA":"ITALIA","ALEMANIA":"GERMANIA","PAÍSES BAJOS":"PAESI BASSI","JAPÓN":"GIAPPONE","INDIA":"INDIA","CHINA":"CINA","COREA DEL SUR":"COREA DEL SUD","SINGAPUR":"SINGAPORE","TAIWÁN":"TAIWAN","SUDÁFRICA":"SUDAFRICA","GHANA":"GHANA","AUSTRALIA":"AUSTRALIA","NUEVA ZELANDA":"NUOVA ZELANDA"
+    },
+    "fr": {
+      "ARTE, PATRIMONIO Y FOTOGRAFÍA POR PAÍSES":"ART, PATRIMOINE ET PHOTOGRAPHIE PAR PAYS",
+      "Una mirada al mundo, país por país":"Un regard sur le monde, pays par pays",
+      "Instituciones, museos, archivos y colecciones de referencia. Enlaces seleccionados para descubrir el arte, la historia y la fotografía de distintas regiones.":"Institutions, musées, archives et collections de référence. Une sélection de liens pour découvrir l'art, l'histoire et la photographie de différentes régions.",
+      "Selección editorial de instituciones y proyectos culturales. Los enlaces llevan a sus sitios originales; la disponibilidad de imágenes, idiomas y derechos de reutilización depende de cada institución.":"Sélection éditoriale d'institutions et de projets culturels. Les liens renvoient aux sites d'origine ; la disponibilité des images, des langues et des droits de réutilisation dépend de chaque institution.",
+      "PLATAFORMAS INTERNACIONALES":"PLATEFORMES INTERNATIONALES","AMÉRICA DEL NORTE":"AMÉRIQUE DU NORD","AMÉRICA LATINA":"AMÉRIQUE LATINE","EUROPA":"EUROPE","ASIA":"ASIE","ÁFRICA Y OCEANÍA":"AFRIQUE ET OCÉANIE",
+      "Grandes colecciones y patrimonio digital del mundo":"Grandes collections et patrimoine numérique mondial","Canadá y Estados Unidos":"Canada et États-Unis","México, Brasil, Colombia, Argentina y Perú":"Mexique, Brésil, Colombie, Argentine et Pérou","Reino Unido, Francia, España, Italia, Alemania y Países Bajos":"Royaume-Uni, France, Espagne, Italie, Allemagne et Pays-Bas","Japón, India, China y Corea del Sur":"Japon, Inde, Chine et Corée du Sud","Sudáfrica, Ghana y Australia":"Afrique du Sud, Ghana et Australie",
+      "MUNDO":"MONDE","CANADÁ":"CANADA","ESTADOS UNIDOS":"ÉTATS-UNIS","MÉXICO":"MEXIQUE","BRASIL":"BRÉSIL","COLOMBIA":"COLOMBIE","ARGENTINA":"ARGENTINE","PERÚ":"PÉROU","CHILE":"CHILI","REINO UNIDO":"ROYAUME-UNI","FRANCIA":"FRANCE","ESPAÑA":"ESPAGNE","ITALIA":"ITALIE","ALEMANIA":"ALLEMAGNE","PAÍSES BAJOS":"PAYS-BAS","JAPÓN":"JAPON","INDIA":"INDE","CHINA":"CHINE","COREA DEL SUR":"CORÉE DU SUD","SINGAPUR":"SINGAPOUR","TAIWÁN":"TAÏWAN","SUDÁFRICA":"AFRIQUE DU SUD","GHANA":"GHANA","AUSTRALIA":"AUSTRALIE","NUEVA ZELANDA":"NOUVELLE-ZÉLANDE"
+    },
+    "pt-BR": {
+      "ARTE, PATRIMONIO Y FOTOGRAFÍA POR PAÍSES":"ARTE, PATRIMÔNIO E FOTOGRAFIA POR PAÍS",
+      "Una mirada al mundo, país por país":"Um olhar sobre o mundo, país por país",
+      "Instituciones, museos, archivos y colecciones de referencia. Enlaces seleccionados para descubrir el arte, la historia y la fotografía de distintas regiones.":"Instituições, museus, arquivos e coleções de referência. Links selecionados para descobrir a arte, a história e a fotografia de diferentes regiões.",
+      "Selección editorial de instituciones y proyectos culturales. Los enlaces llevan a sus sitios originales; la disponibilidad de imágenes, idiomas y derechos de reutilización depende de cada institución.":"Seleção editorial de instituições e projetos culturais. Os links levam aos sites originais; a disponibilidade de imagens, idiomas e direitos de reutilização depende de cada instituição.",
+      "PLATAFORMAS INTERNACIONALES":"PLATAFORMAS INTERNACIONAIS","AMÉRICA DEL NORTE":"AMÉRICA DO NORTE","AMÉRICA LATINA":"AMÉRICA LATINA","EUROPA":"EUROPA","ASIA":"ÁSIA","ÁFRICA Y OCEANÍA":"ÁFRICA E OCEANIA",
+      "Grandes colecciones y patrimonio digital del mundo":"Grandes coleções e patrimônio digital do mundo","Canadá y Estados Unidos":"Canadá e Estados Unidos","México, Brasil, Colombia, Argentina y Perú":"México, Brasil, Colômbia, Argentina e Peru","Reino Unido, Francia, España, Italia, Alemania y Países Bajos":"Reino Unido, França, Espanha, Itália, Alemanha e Países Baixos","Japón, India, China y Corea del Sur":"Japão, Índia, China e Coreia do Sul","Sudáfrica, Ghana y Australia":"África do Sul, Gana e Austrália",
+      "MUNDO":"MUNDO","CANADÁ":"CANADÁ","ESTADOS UNIDOS":"ESTADOS UNIDOS","MÉXICO":"MÉXICO","BRASIL":"BRASIL","COLOMBIA":"COLÔMBIA","ARGENTINA":"ARGENTINA","PERÚ":"PERU","CHILE":"CHILE","REINO UNIDO":"REINO UNIDO","FRANCIA":"FRANÇA","ESPAÑA":"ESPANHA","ITALIA":"ITÁLIA","ALEMANIA":"ALEMANHA","PAÍSES BAJOS":"PAÍSES BAIXOS","JAPÓN":"JAPÃO","INDIA":"ÍNDIA","CHINA":"CHINA","COREA DEL SUR":"COREIA DO SUL","SINGAPUR":"CINGAPURA","TAIWÁN":"TAIWAN","SUDÁFRICA":"ÁFRICA DO SUL","GHANA":"GANA","AUSTRALIA":"AUSTRÁLIA","NUEVA ZELANDA":"NOVA ZELÂNDIA"
+    },
+    "de": {
+      "ARTE, PATRIMONIO Y FOTOGRAFÍA POR PAÍSES":"KUNST, KULTURERBE UND FOTOGRAFIE NACH LÄNDERN",
+      "Una mirada al mundo, país por país":"Ein Blick auf die Welt, Land für Land",
+      "Instituciones, museos, archivos y colecciones de referencia. Enlaces seleccionados para descubrir el arte, la historia y la fotografía de distintas regiones.":"Führende Institutionen, Museen, Archive und Sammlungen. Ausgewählte Links zur Entdeckung von Kunst, Geschichte und Fotografie verschiedener Regionen.",
+      "Selección editorial de instituciones y proyectos culturales. Los enlaces llevan a sus sitios originales; la disponibilidad de imágenes, idiomas y derechos de reutilización depende de cada institución.":"Redaktionelle Auswahl kultureller Institutionen und Projekte. Die Links führen zu den Originalseiten; Verfügbarkeit von Bildern, Sprachen und Weiternutzungsrechten hängt von der jeweiligen Institution ab.",
+      "PLATAFORMAS INTERNACIONALES":"INTERNATIONALE PLATTFORMEN","AMÉRICA DEL NORTE":"NORDAMERIKA","AMÉRICA LATINA":"LATEINAMERIKA","EUROPA":"EUROPA","ASIA":"ASIEN","ÁFRICA Y OCEANÍA":"AFRIKA UND OZEANIEN",
+      "Grandes colecciones y patrimonio digital del mundo":"Große Sammlungen und digitales Welterbe","Canadá y Estados Unidos":"Kanada und Vereinigte Staaten","México, Brasil, Colombia, Argentina y Perú":"Mexiko, Brasilien, Kolumbien, Argentinien und Peru","Reino Unido, Francia, España, Italia, Alemania y Países Bajos":"Vereinigtes Königreich, Frankreich, Spanien, Italien, Deutschland und Niederlande","Japón, India, China y Corea del Sur":"Japan, Indien, China und Südkorea","Sudáfrica, Ghana y Australia":"Südafrika, Ghana und Australien",
+      "MUNDO":"WELT","CANADÁ":"KANADA","ESTADOS UNIDOS":"VEREINIGTE STAATEN","MÉXICO":"MEXIKO","BRASIL":"BRASILIEN","COLOMBIA":"KOLUMBIEN","ARGENTINA":"ARGENTINIEN","PERÚ":"PERU","CHILE":"CHILE","REINO UNIDO":"VEREINIGTES KÖNIGREICH","FRANCIA":"FRANKREICH","ESPAÑA":"SPANIEN","ITALIA":"ITALIEN","ALEMANIA":"DEUTSCHLAND","PAÍSES BAJOS":"NIEDERLANDE","JAPÓN":"JAPAN","INDIA":"INDIEN","CHINA":"CHINA","COREA DEL SUR":"SÜDKOREA","SINGAPUR":"SINGAPUR","TAIWÁN":"TAIWAN","SUDÁFRICA":"SÜDAFRIKA","GHANA":"GHANA","AUSTRALIA":"AUSTRALIEN","NUEVA ZELANDA":"NEUSEELAND"
+    }
+  };
+
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const card = item => '<a class="service-card" data-search="'+esc(item[0]+" "+item[1]+" "+item[2]+" "+item[3]+" "+item[4])+'" href="'+esc(item[5])+'" target="_blank" rel="noopener noreferrer"><b class="service-mark">'+esc(item[0])+'</b><span><strong data-es="'+esc(item[1])+'" data-en="'+esc(item[2])+'">'+esc(item[1])+'</strong><small data-es="'+esc(item[3])+'" data-en="'+esc(item[4])+'">'+esc(item[3])+'</small></span><i>↗</i></a>';
   section.innerHTML = '<div class="section-head"><div><p class="eyebrow red" data-es="ARTE, PATRIMONIO Y FOTOGRAFÍA POR PAÍSES" data-en="ART, HERITAGE AND PHOTOGRAPHY BY COUNTRY">ARTE, PATRIMONIO Y FOTOGRAFÍA POR PAÍSES</p><h2 data-es="Una mirada al mundo, país por país" data-en="Explore the world, country by country">Una mirada al mundo, país por país</h2><p class="section-sub" data-es="Instituciones, museos, archivos y colecciones de referencia. Enlaces seleccionados para descubrir el arte, la historia y la fotografía de distintas regiones." data-en="Leading institutions, museums, archives and collections. Curated links to discover art, history and photography across regions.">Instituciones, museos, archivos y colecciones de referencia. Enlaces seleccionados para descubrir el arte, la historia y la fotografía de distintas regiones.</p></div></div>' +
@@ -83,14 +123,25 @@
     else if (art) art.insertAdjacentElement("afterend", section);
   }
   const applyLanguage = lang => {
-    section.querySelectorAll("[data-es][data-en]").forEach(el => { el.textContent = el.dataset[lang] || el.dataset.es; });
+    const pack = locale[lang];
+    section.querySelectorAll("[data-es][data-en]").forEach(el => {
+      const source = el.dataset.es;
+      el.textContent = pack?.[source] || (lang === "en" ? el.dataset.en : source);
+    });
+    section.querySelectorAll("[data-country]").forEach(el => {
+      const source = el.dataset.country;
+      el.textContent = pack?.[source] || source;
+    });
     const navLink = document.querySelector('.nav-group-arts .nav-menu a[href="#arte-paises"]');
-    if (navLink) navLink.textContent = navLink.dataset[lang] || navLink.dataset.es;
+    if (navLink) navLink.textContent = pack?.["Arte y fotografía por países"] || (lang === "en" ? navLink.dataset.en : navLink.dataset.es);
   };
-  const currentLanguage = () => localStorage.getItem("openPlayLanguage") === "en" ? "en" : "es";
+  const currentLanguage = () => {
+    const saved = localStorage.getItem("openPlayLanguage") || "es";
+    return ["es","en","it","fr","pt-BR","de"].includes(saved) ? saved : "es";
+  };
   applyLanguage(currentLanguage());
   document.querySelectorAll(".language-option").forEach(button => button.addEventListener("click", () => {
-    window.setTimeout(() => applyLanguage(button.dataset.language === "en" ? "en" : "es"), 0);
+    window.setTimeout(() => applyLanguage(currentLanguage()), 0);
   }));
   const nav = document.querySelector(".nav-group-arts .nav-menu");
   if (nav && !nav.querySelector('a[href="#arte-paises"]')) {
@@ -98,9 +149,9 @@
     link.href = "#arte-paises";
     link.dataset.es = "Arte y fotografía por países";
     link.dataset.en = "Art and photography by country";
-    link.textContent = currentLanguage() === "en" ? link.dataset.en : link.dataset.es;
+    link.textContent = currentLanguage() === "en" ? link.dataset.en : (locale[currentLanguage()]?.["Arte y fotografía por países"] || link.dataset.es);
     link.addEventListener("click", () => {
-      window.setTimeout(() => { link.textContent = currentLanguage() === "en" ? link.dataset.en : link.dataset.es; }, 0);
+      window.setTimeout(() => { link.textContent = currentLanguage() === "en" ? link.dataset.en : (locale[currentLanguage()]?.["Arte y fotografía por países"] || link.dataset.es); }, 0);
     });
     nav.append(link);
   }
