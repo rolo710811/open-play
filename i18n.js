@@ -3235,7 +3235,7 @@ Object.assign(reviewedTranslations.it,{"Magnum Photos – Photographer A–Z":"M
   };
   const collect = root => {
     if (!root) return;
-    const managedEditorialNode = node => node?.parentElement?.closest("[data-leo-language], #lectura");
+    const managedEditorialNode = node => node?.parentElement?.closest("#lectura");
     if (root.nodeType === Node.TEXT_NODE) {
       if (managedEditorialNode(root)) return;
       const value = normalize(root.nodeValue);
