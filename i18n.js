@@ -1831,6 +1831,66 @@
   "El correo es opcional y nunca se mostrará públicamente. Al enviar, tu mensaje se remitirá mediante Web3Forms a OPEN PLAY para revisión. Consulta la": "Die E-Mail-Adresse ist freiwillig und wird niemals öffentlich angezeigt. Deine Nachricht wird über Web3Forms zur Prüfung an OPEN PLAY gesendet. Lies dazu die",
   "¿Qué te ha parecido este espacio? Tu valoración acompañará tu comentario.": "Wie gefällt dir dieser Bereich? Deine Bewertung wird zusammen mit deinem Kommentar angezeigt."
 });
+  Object.assign(reviewedTranslations["it"], {
+  "Diseño gráfico": "Graphic design",
+  "El lenguaje visual que organiza ideas, construye identidades y comunica mensajes: desde el cartel y el libro hasta los sistemas gráficos y la imagen digital.": "Il linguaggio visivo che organizza le idee, costruisce identità e comunica messaggi: dal manifesto e dal libro ai sistemi grafici e all’immagine digitale.",
+  "Identidad visual, tipografía, diseño editorial, cartel, packaging, señalética, infografía y comunicación visual.": "Identità visiva, tipografia, design editoriale, manifesti, packaging, segnaletica, infografica e comunicazione visiva.",
+  "Diseño de ambientes e interiores": "Design di ambienti e interni",
+  "Cómo la luz, el color, la escala, los materiales y los objetos transforman un espacio y afectan la manera en que lo habitamos.": "Come la luce, il colore, la scala, i materiali e gli oggetti trasformano uno spazio e influenzano il modo in cui lo viviamo.",
+  "Ilustración": "Illustrazione",
+  "La ilustración como lenguaje artístico y herramienta narrativa: interpreta ideas, crea mundos, explica conceptos y construye memoria visual.": "L’illustrazione come linguaggio artistico e strumento narrativo: interpreta idee, crea mondi, spiega concetti e costruisce memoria visiva.",
+  "Diseño UX y UI": "Design UX e UI",
+  "Diseñar productos y servicios digitales que sean comprensibles, útiles, accesibles y agradables. UX estudia la experiencia; UI organiza la interfaz y sus interacciones.": "Progettare prodotti e servizi digitali comprensibili, utili, accessibili e piacevoli. La UX studia l’esperienza; la UI organizza l’interfaccia e le sue interazioni.",
+  "Arquitectura": "Architettura",
+  "La arquitectura expresa cómo las sociedades imaginan y construyen sus espacios. Une arte, técnica, clima, cultura, política, territorio y vida cotidiana.": "L’architettura esprime il modo in cui le società immaginano e costruiscono i propri spazi. Unisce arte, tecnica, clima, cultura, politica, territorio e vita quotidiana.",
+  "Cuando la tecnología se convierte en arte": "Quando la tecnologia diventa arte",
+  "El código, los datos, la inteligencia artificial, la realidad virtual y los medios interactivos también pueden ser lenguajes artísticos. La tecnología puede convertirse en materia, concepto y experiencia.": "Codice, dati, intelligenza artificiale, realtà virtuale e media interattivi possono diventare linguaggi artistici. La tecnologia può trasformarsi in materia, concetto ed esperienza."
+});
+  Object.assign(reviewedTranslations["fr"], {
+  "Diseño gráfico": "Design graphique",
+  "El lenguaje visual que organiza ideas, construye identidades y comunica mensajes: desde el cartel y el libro hasta los sistemas gráficos y la imagen digital.": "Le langage visuel qui organise les idées, construit des identités et transmet des messages : de l’affiche et du livre aux systèmes graphiques et à l’image numérique.",
+  "Identidad visual, tipografía, diseño editorial, cartel, packaging, señalética, infografía y comunicación visual.": "Identité visuelle, typographie, design éditorial, affiche, emballage, signalétique, infographie et communication visuelle.",
+  "Diseño de ambientes e interiores": "Design d’espaces et d’intérieurs",
+  "Cómo la luz, el color, la escala, los materiales y los objetos transforman un espacio y afectan la manera en que lo habitamos.": "Comment la lumière, la couleur, l’échelle, les matériaux et les objets transforment un espace et influencent notre façon de l’habiter.",
+  "Ilustración": "Illustration",
+  "La ilustración como lenguaje artístico y herramienta narrativa: interpreta ideas, crea mundos, explica conceptos y construye memoria visual.": "L’illustration comme langage artistique et outil narratif : elle interprète des idées, crée des univers, explique des concepts et construit une mémoire visuelle.",
+  "Diseño UX y UI": "Design UX et UI",
+  "Diseñar productos y servicios digitales que sean comprensibles, útiles, accesibles y agradables. UX estudia la experiencia; UI organiza la interfaz y sus interacciones.": "Concevoir des produits et services numériques compréhensibles, utiles, accessibles et agréables. L’UX étudie l’expérience ; l’UI organise l’interface et ses interactions.",
+  "Arquitectura": "Architecture",
+  "La arquitectura expresa cómo las sociedades imaginan y construyen sus espacios. Une arte, técnica, clima, cultura, política, territorio y vida cotidiana.": "L’architecture exprime la manière dont les sociétés imaginent et construisent leurs espaces. Elle associe art, technique, climat, culture, politique, territoire et vie quotidienne.",
+  "Cuando la tecnología se convierte en arte": "Quand la technologie devient un art",
+  "El código, los datos, la inteligencia artificial, la realidad virtual y los medios interactivos también pueden ser lenguajes artísticos. La tecnología puede convertirse en materia, concepto y experiencia.": "Le code, les données, l’intelligence artificielle, la réalité virtuelle et les médias interactifs peuvent aussi devenir des langages artistiques. La technologie peut devenir matière, concept et expérience."
+});
+  Object.assign(reviewedTranslations["pt-BR"], {
+  "Diseño gráfico": "Design gráfico",
+  "El lenguaje visual que organiza ideas, construye identidades y comunica mensajes: desde el cartel y el libro hasta los sistemas gráficos y la imagen digital.": "A linguagem visual que organiza ideias, constrói identidades e comunica mensagens: do cartaz e do livro aos sistemas gráficos e à imagem digital.",
+  "Identidad visual, tipografía, diseño editorial, cartel, packaging, señalética, infografía y comunicación visual.": "Identidade visual, tipografia, design editorial, cartaz, embalagem, sinalização, infografia e comunicação visual.",
+  "Diseño de ambientes e interiores": "Design de ambientes e interiores",
+  "Cómo la luz, el color, la escala, los materiales y los objetos transforman un espacio y afectan la manera en que lo habitamos.": "Como a luz, a cor, a escala, os materiais e os objetos transformam um espaço e afetam a maneira como o vivenciamos.",
+  "Ilustración": "Ilustração",
+  "La ilustración como lenguaje artístico y herramienta narrativa: interpreta ideas, crea mundos, explica conceptos y construye memoria visual.": "A ilustração como linguagem artística e ferramenta narrativa: interpreta ideias, cria mundos, explica conceitos e constrói memória visual.",
+  "Diseño UX y UI": "Design UX e UI",
+  "Diseñar productos y servicios digitales que sean comprensibles, útiles, accesibles y agradables. UX estudia la experiencia; UI organiza la interfaz y sus interacciones.": "Projetar produtos e serviços digitais que sejam compreensíveis, úteis, acessíveis e agradáveis. UX estuda a experiência; UI organiza a interface e suas interações.",
+  "Arquitectura": "Arquitetura",
+  "La arquitectura expresa cómo las sociedades imaginan y construyen sus espacios. Une arte, técnica, clima, cultura, política, territorio y vida cotidiana.": "A arquitetura expressa como as sociedades imaginam e constroem seus espaços. Une arte, técnica, clima, cultura, política, território e vida cotidiana.",
+  "Cuando la tecnología se convierte en arte": "Quando a tecnologia se transforma em arte",
+  "El código, los datos, la inteligencia artificial, la realidad virtual y los medios interactivos también pueden ser lenguajes artísticos. La tecnología puede convertirse en materia, concepto y experiencia.": "Código, dados, inteligência artificial, realidade virtual e mídias interativas também podem ser linguagens artísticas. A tecnologia pode se transformar em matéria, conceito e experiência."
+});
+  Object.assign(reviewedTranslations["de"], {
+  "Diseño gráfico": "Grafikdesign",
+  "El lenguaje visual que organiza ideas, construye identidades y comunica mensajes: desde el cartel y el libro hasta los sistemas gráficos y la imagen digital.": "Die visuelle Sprache, die Ideen ordnet, Identitäten gestaltet und Botschaften vermittelt – vom Plakat und Buch bis zu grafischen Systemen und digitalen Bildern.",
+  "Identidad visual, tipografía, diseño editorial, cartel, packaging, señalética, infografía y comunicación visual.": "Visuelle Identität, Typografie, Editorial Design, Plakatgestaltung, Verpackungsdesign, Leitsysteme, Infografik und visuelle Kommunikation.",
+  "Diseño de ambientes e interiores": "Raum- und Innenraumgestaltung",
+  "Cómo la luz, el color, la escala, los materiales y los objetos transforman un espacio y afectan la manera en que lo habitamos.": "Wie Licht, Farbe, Maßstab, Materialien und Objekte einen Raum verändern und beeinflussen, wie wir ihn nutzen.",
+  "Ilustración": "Illustration",
+  "La ilustración como lenguaje artístico y herramienta narrativa: interpreta ideas, crea mundos, explica conceptos y construye memoria visual.": "Illustration als künstlerische Sprache und erzählerisches Werkzeug: Sie interpretiert Ideen, erschafft Welten, erklärt Konzepte und gestaltet visuelle Erinnerung.",
+  "Diseño UX y UI": "UX- und UI-Design",
+  "Diseñar productos y servicios digitales que sean comprensibles, útiles, accesibles y agradables. UX estudia la experiencia; UI organiza la interfaz y sus interacciones.": "Digitale Produkte und Dienste gestalten, die verständlich, nützlich, barrierefrei und angenehm sind. UX untersucht das Nutzungserlebnis; UI gestaltet die Oberfläche und ihre Interaktionen.",
+  "Arquitectura": "Architektur",
+  "La arquitectura expresa cómo las sociedades imaginan y construyen sus espacios. Une arte, técnica, clima, cultura, política, territorio y vida cotidiana.": "Architektur zeigt, wie Gesellschaften ihre Räume vorstellen und gestalten. Sie verbindet Kunst, Technik, Klima, Kultur, Politik, Landschaft und Alltag.",
+  "Cuando la tecnología se convierte en arte": "Wenn Technologie zur Kunst wird",
+  "El código, los datos, la inteligencia artificial, la realidad virtual y los medios interactivos también pueden ser lenguajes artísticos. La tecnología puede convertirse en materia, concepto y experiencia.": "Code, Daten, künstliche Intelligenz, virtuelle Realität und interaktive Medien können ebenfalls künstlerische Ausdrucksformen sein. Technologie kann zu Material, Konzept und Erlebnis werden."
+});
   const hasReviewedTranslation = value => {
     const clean = value.replace(/\\s+/g, " ").trim();
     return Object.values(reviewedTranslations).some(pack => Object.prototype.hasOwnProperty.call(pack, clean) || Object.prototype.hasOwnProperty.call(pack, reverseDictionary[clean] || ""));
