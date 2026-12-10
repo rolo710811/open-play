@@ -43,3 +43,6 @@
 .lit-tolstoy-copy .lit-eyebrow{margin:0 0 14px}.lit-tolstoy-copy h2{max-width:850px;color:#f1f6fc;font:600 clamp(30px,4vw,48px)/1.08 'Space Grotesk';letter-spacing:-.05em;margin:0 0 18px}.lit-tolstoy-copy p:not(.lit-eyebrow){max-width:900px;color:#c8d8e5;font-size:13px;line-height:1.9;margin:0 0 14px}.lit-tolstoy-link{display:inline-flex;margin-top:8px;color:#9cc9e9;font:700 11px 'Space Grotesk';letter-spacing:.04em;text-decoration:none;border-bottom:1px solid #9cc9e966;padding-bottom:5px}.lit-tolstoy-link:hover{color:#fff;border-color:#fff}
 @media(max-width:760px){.lit-tolstoy-feature{grid-template-columns:1fr}.lit-tolstoy-image{min-height:220px}.lit-tolstoy-image img{max-height:260px}}
 html.light-mode .lit-tolstoy-feature{background:linear-gradient(130deg,#e5eef5,#f4f8fb);border-color:#c5d5e0}html.light-mode .lit-tolstoy-copy h2{color:#172b3c}html.light-mode .lit-tolstoy-copy p:not(.lit-eyebrow){color:#40596d}
+
+.literature-language-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.literature-language-switch{display:flex;flex-wrap:wrap;gap:6px}.literature-language-switch button{padding:7px 10px;border-radius:5px}
+@media(max-width:620px){.literature-language-bar{gap:8px}.literature-language-switch{flex-basis:100%;justify-content:flex-end}}
