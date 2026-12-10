@@ -24,7 +24,8 @@
       const translated = window.OPEN_PLAY_TRANSLATE ? window.OPEN_PLAY_TRANSLATE(spanish, lang) : spanish;
       return translated && translated !== spanish ? translated : (english || spanish);
     };
-    const item = lang === "es" ? sourceItem : lang === "en" ? englishItem : {
+    const localeItem = database[lang] && database[lang][key];
+    const item = lang === "es" ? sourceItem : lang === "en" ? englishItem : localeItem || {
       ...sourceItem,
       title: translateField(sourceItem.title, englishItem.title),
       dek: translateField(sourceItem.dek, englishItem.dek),
