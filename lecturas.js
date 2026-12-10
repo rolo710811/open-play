@@ -16,7 +16,22 @@
   try { const saved=localStorage.getItem("openPlayLanguage")||"es"; lang=["es","en","it","fr","pt-BR","de"].includes(saved)?saved:"es"; } catch {}
 
   const render = () => {
-    const item = (database[lang] && database[lang][key]) || database.es[key];
+    const sourceItem = database.es[key];
+    const englishItem = (database.en && database.en[key]) || sourceItem;
+    const translateField = (spanish, english) => {
+      if (lang === "es") return spanish;
+      if (lang === "en") return english || spanish;
+      const translated = window.OPEN_PLAY_TRANSLATE ? window.OPEN_PLAY_TRANSLATE(spanish, lang) : spanish;
+      return translated && translated !== spanish ? translated : (english || spanish);
+    };
+    const item = lang === "es" ? sourceItem : lang === "en" ? englishItem : {
+      ...sourceItem,
+      title: translateField(sourceItem.title, englishItem.title),
+      dek: translateField(sourceItem.dek, englishItem.dek),
+      category: translateField(sourceItem.category, englishItem.category),
+      sections: sourceItem.sections.map((part, index) => [translateField(part[0], englishItem.sections[index]?.[0]), translateField(part[1], englishItem.sections[index]?.[1])]),
+      image: sourceItem.image ? {...sourceItem.image, alt: translateField(sourceItem.image.alt, englishItem.image?.alt), credit: translateField(sourceItem.image.credit, englishItem.image?.credit)} : sourceItem.image
+    };
     if (!item) return;
 
     document.documentElement.lang = lang;
