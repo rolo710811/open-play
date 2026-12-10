@@ -1719,6 +1719,70 @@
     "Explorar OPEN PLAY — Áreas culturales y conocimiento":"OPEN PLAY erkunden — Kultur und Wissen",
     "OPEN PLAY: un espacio para explorar el pensamiento, la imaginación y las expresiones culturales que dan sentido a nuestra experiencia humana.":"OPEN PLAY: ein Ort, um Gedanken, Vorstellungskraft und kulturelle Ausdrucksformen zu entdecken, die unserer menschlichen Erfahrung Bedeutung verleihen."
   });
+  Object.assign(reviewedTranslations["it"], {
+    "Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.": "Esplora le discipline, le collezioni, gli archivi e le esperienze culturali di OPEN PLAY. Ogni area raccoglie risorse selezionate per scoprire e approfondire.",
+    "Explora nuestras áreas": "Esplora le nostre aree",
+    "Explora literatura, autoras, autores y géneros": "Esplora la letteratura, le autrici, gli autori e i generi",
+    "Selección de recursos culturales y educativos: cursos, películas, libros, audiolibros y arte.": "Una selezione di risorse culturali ed educative: corsi, film, libri, audiolibri e arte.",
+    "Una amplia enciclopedia visual para comparar artistas, movimientos, épocas y obras.": "Una vasta enciclopedia visiva per confrontare artisti, movimenti, epoche e opere.",
+    "Fotografías, grabados, mapas, manuscritos y colecciones históricas para explorar la cultura visual.": "Fotografie, stampe, mappe, manoscritti e collezioni storiche per esplorare la cultura visiva.",
+    "Patrimonio digital europeo: arte, libros, fotografía, cine, música y objetos de miles de instituciones culturales.": "Patrimonio digitale europeo: arte, libri, fotografia, cinema, musica e oggetti provenienti da migliaia di istituzioni culturali.",
+    "Catálogo cultural": "Catalogo culturale",
+    "Cine: historia y análisis": "Cinema: storia e analisi",
+    "Series y televisión": "Serie e televisione",
+    "Cómic y anime": "Fumetti e anime",
+    "Tecnología como arte": "La tecnologia come arte",
+    "Arte, fotografía, música, cine, literatura, historia, ciencia y diseño. Trivia, verdadero o falso, conexiones y contrarreloj.": "Arte, fotografia, musica, cinema, letteratura, storia, scienza e design. Quiz, vero o falso, collegamenti e sfide a tempo.",
+    "Empieza con un nivel fácil y avanza hasta el desafío experto. Cada respuesta te deja algo nuevo.": "Inizia da un livello facile e avanza fino alla sfida esperta. Ogni risposta ti lascia qualcosa di nuovo.",
+  });
+  Object.assign(reviewedTranslations["fr"], {
+    "Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.": "Explorez les disciplines, les collections, les archives et les expériences culturelles d’OPEN PLAY. Chaque domaine rassemble des ressources sélectionnées pour découvrir et approfondir.",
+    "Explora nuestras áreas": "Explorez nos domaines",
+    "Explora literatura, autoras, autores y géneros": "Explorez la littérature, les autrices, les auteurs et les genres",
+    "Selección de recursos culturales y educativos: cursos, películas, libros, audiolibros y arte.": "Une sélection de ressources culturelles et éducatives : cours, films, livres, livres audio et art.",
+    "Una amplia enciclopedia visual para comparar artistas, movimientos, épocas y obras.": "Une vaste encyclopédie visuelle pour comparer artistes, mouvements, époques et œuvres.",
+    "Fotografías, grabados, mapas, manuscritos y colecciones históricas para explorar la cultura visual.": "Photographies, gravures, cartes, manuscrits et collections historiques pour explorer la culture visuelle.",
+    "Patrimonio digital europeo: arte, libros, fotografía, cine, música y objetos de miles de instituciones culturales.": "Patrimoine numérique européen : art, livres, photographie, cinéma, musique et objets de milliers d’institutions culturelles.",
+    "Catálogo cultural": "Catalogue culturel",
+    "Cine: historia y análisis": "Cinéma : histoire et analyse",
+    "Series y televisión": "Séries et télévision",
+    "Cómic y anime": "Bande dessinée et anime",
+    "Tecnología como arte": "La technologie comme art",
+    "Arte, fotografía, música, cine, literatura, historia, ciencia y diseño. Trivia, verdadero o falso, conexiones y contrarreloj.": "Art, photographie, musique, cinéma, littérature, histoire, science et design. Quiz, vrai ou faux, associations et défis chronométrés.",
+    "Empieza con un nivel fácil y avanza hasta el desafío experto. Cada respuesta te deja algo nuevo.": "Commencez par un niveau facile et progressez jusqu’au défi expert. Chaque réponse vous apporte quelque chose de nouveau.",
+  });
+  Object.assign(reviewedTranslations["pt-BR"], {
+    "Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.": "Explore as disciplinas, coleções, arquivos e experiências culturais da OPEN PLAY. Cada área reúne recursos selecionados para descobrir e aprofundar.",
+    "Explora nuestras áreas": "Explore nossas áreas",
+    "Explora literatura, autoras, autores y géneros": "Explore a literatura, autoras, autores e gêneros",
+    "Selección de recursos culturales y educativos: cursos, películas, libros, audiolibros y arte.": "Seleção de recursos culturais e educativos: cursos, filmes, livros, audiolivros e arte.",
+    "Una amplia enciclopedia visual para comparar artistas, movimientos, épocas y obras.": "Uma ampla enciclopédia visual para comparar artistas, movimentos, épocas e obras.",
+    "Fotografías, grabados, mapas, manuscritos y colecciones históricas para explorar la cultura visual.": "Fotografias, gravuras, mapas, manuscritos e coleções históricas para explorar a cultura visual.",
+    "Patrimonio digital europeo: arte, libros, fotografía, cine, música y objetos de miles de instituciones culturales.": "Patrimônio digital europeu: arte, livros, fotografia, cinema, música e objetos de milhares de instituições culturais.",
+    "Catálogo cultural": "Catálogo cultural",
+    "Cine: historia y análisis": "Cinema: história e análise",
+    "Series y televisión": "Séries e televisão",
+    "Cómic y anime": "Quadrinhos e anime",
+    "Tecnología como arte": "Tecnologia como arte",
+    "Arte, fotografía, música, cine, literatura, historia, ciencia y diseño. Trivia, verdadero o falso, conexiones y contrarreloj.": "Arte, fotografia, música, cinema, literatura, história, ciência e design. Quiz, verdadeiro ou falso, conexões e desafios contra o tempo.",
+    "Empieza con un nivel fácil y avanza hasta el desafío experto. Cada respuesta te deja algo nuevo.": "Comece em um nível fácil e avance até o desafio especialista. Cada resposta traz algo novo.",
+  });
+  Object.assign(reviewedTranslations["de"], {
+    "Explora las disciplinas, colecciones, archivos y experiencias culturales de OPEN PLAY. Cada área reúne recursos seleccionados para descubrir y profundizar.": "Entdecke die Disziplinen, Sammlungen, Archive und kulturellen Erlebnisse von OPEN PLAY. Jeder Bereich bündelt ausgewählte Ressourcen zum Entdecken und Vertiefen.",
+    "Explora nuestras áreas": "Entdecke unsere Themenbereiche",
+    "Explora literatura, autoras, autores y géneros": "Entdecke Literatur, Autorinnen, Autoren und Genres",
+    "Selección de recursos culturales y educativos: cursos, películas, libros, audiolibros y arte.": "Eine Auswahl kultureller und Bildungsressourcen: Kurse, Filme, Bücher, Hörbücher und Kunst.",
+    "Una amplia enciclopedia visual para comparar artistas, movimientos, épocas y obras.": "Eine umfangreiche visuelle Enzyklopädie zum Vergleich von Künstlern, Bewegungen, Epochen und Werken.",
+    "Fotografías, grabados, mapas, manuscritos y colecciones históricas para explorar la cultura visual.": "Fotografien, Drucke, Karten, Manuskripte und historische Sammlungen zur Erkundung visueller Kultur.",
+    "Patrimonio digital europeo: arte, libros, fotografía, cine, música y objetos de miles de instituciones culturales.": "Europäisches digitales Kulturerbe: Kunst, Bücher, Fotografie, Film, Musik und Objekte aus Tausenden Kultureinrichtungen.",
+    "Catálogo cultural": "Kulturkatalog",
+    "Cine: historia y análisis": "Film: Geschichte und Analyse",
+    "Series y televisión": "Serien und Fernsehen",
+    "Cómic y anime": "Comics und Anime",
+    "Tecnología como arte": "Technologie als Kunst",
+    "Arte, fotografía, música, cine, literatura, historia, ciencia y diseño. Trivia, verdadero o falso, conexiones y contrarreloj.": "Kunst, Fotografie, Musik, Film, Literatur, Geschichte, Wissenschaft und Design. Quizfragen, Richtig oder Falsch, Zusammenhänge und Zeit-Challenges.",
+    "Empieza con un nivel fácil y avanza hasta el desafío experto. Cada respuesta te deja algo nuevo.": "Beginne mit einer leichten Stufe und arbeite dich bis zur Experten-Challenge vor. Jede Antwort vermittelt dir etwas Neues.",
+  });
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
