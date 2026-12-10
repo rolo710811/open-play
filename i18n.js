@@ -3284,6 +3284,7 @@ const hasReviewedTranslation = value => {
     if (clean.startsWith("Visit official source: ")) return "Visitar fuente oficial: " + clean.slice(23);
     return clean;
   };
+  window.OPEN_PLAY_TRANSLATE = (value, language) => translateDynamic(String(value ?? ""), language || currentLanguage);
   const collect = root => {
     if (!root) return;
     const managedEditorialNode = node => node?.parentElement?.closest("#lectura");
