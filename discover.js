@@ -3,12 +3,13 @@
   const imageById = {};
   const labels = {cine:"Cine", cultura:"Arte y cultura", ciencia:"Ciencia", comunidad:"Inclusión y aprendizaje"};
   const categoryFor = item => {
-    if (/cine|cortometrajes/i.test(item.category)) return "Cine";
-    if (/documental/i.test(item.category)) return "Documentales";
-    if (/fotografía|fotografia/i.test(item.category)) return "Fotografía";
-    if (/historia/i.test(item.category)) return "Historia";
-    if (/arte|cultura/i.test(item.category)) return "Arte y cultura";
-    if (/ciencia/i.test(item.category)) return "Ciencia";
+    const value=String(item.category||"");
+    if (/cine|cortometrajes|film|cinema/i.test(value)) return "Cine";
+    if (/documental|documentar/i.test(value)) return "Documentales";
+    if (/fotografía|fotografia|photography/i.test(value)) return "Fotografía";
+    if (/historia|history/i.test(value)) return "Historia";
+    if (/arte|cultura|art\b|culture/i.test(value)) return "Arte y cultura";
+    if (/ciencia|science/i.test(value)) return "Ciencia";
     return "Inclusión y aprendizaje";
   };
   const make = (tag, className, text) => { const el=document.createElement(tag); if(className) el.className=className; if(text!==undefined) el.textContent=text; return el; };
