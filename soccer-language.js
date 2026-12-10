@@ -13,7 +13,7 @@
         button.setAttribute('aria-pressed',active?'true':'false');
       });
       const label=section.querySelector('[data-copy="edition"]');
-      if(label) label.textContent=language==='es'?'EDICIÓN BILINGÜE':'BILINGUAL EDITION';
+      if(label) label.textContent=({es:"EDICIÓN BILINGÜE",en:"BILINGUAL EDITION",it:"EDIZIONE BILINGUE",fr:"ÉDITION BILINGUE","pt-BR":"EDIÇÃO BILÍNGUE",de:"BILINGUALE AUSGABE"})[language];
       if(section.classList.contains('millonarios-feature')) document.documentElement.lang=language;
     }
     buttons.forEach(button=>button.addEventListener('click',()=>{setLanguage(button.dataset.language);try{localStorage.setItem('openPlayLanguage',button.dataset.language)}catch{}}));
