@@ -1627,6 +1627,74 @@
     "Creador de OPEN PLAY":"Gründer von OPEN PLAY",
     "Gracias por explorar OPEN PLAY y por formar parte de este proyecto.":"Danke, dass du OPEN PLAY erkundest und Teil dieses Projekts bist."
   });
+  Object.assign(reviewedTranslations.it, {
+    "Diseño gráfico, interiores y arquitectura":"Graphic design, interior design e architettura",
+    "Tecnología como arte":"La tecnologia come arte",
+    "Historia: comprender el mundo a través del tiempo":"Storia: comprendere il mondo attraverso il tempo",
+    "La historia es la memoria crítica de la humanidad. Nos permite reconocer las raíces de nuestras sociedades, escuchar voces del pasado y comprender cómo las decisiones, las ideas y los culturas han dado forma al presente.":"La storia è la memoria critica dell’umanità. Ci permette di riconoscere le radici delle nostre società, ascoltare le voci del passato e comprendere come decisioni, idee e incontri tra culture abbiano plasmato il presente.",
+    "Archivos y recursos históricos":"Archivi e risorse storiche",
+    "Instituciones y colecciones para aprender, investigar y contrastar distintas perspectivas históricas.":"Istituzioni e collezioni per imparare, fare ricerca e confrontare diverse prospettive storiche.",
+    "Los archivos y colecciones pueden incluir materiales con diferentes condiciones de acceso y reutilización. Consulta siempre la ficha y el crédito de cada documento.":"Gli archivi e le collezioni possono includere materiali con diverse condizioni di accesso e riutilizzo. Consulta sempre la scheda e i crediti di ogni documento.",
+    "DISEÑO MULTIMEDIA, DIGITAL Y DE EXPERIENCIA":"DESIGN MULTIMEDIALE, DIGITALE E DELLE ESPERIENZE",
+    "Sistema de diseño para crear experiencias digitales, interfaces, productos y servicios coherentes y accesibles.":"Sistema di design per creare esperienze digitali, interfacce, prodotti e servizi coerenti e accessibili.",
+    "Principios y recursos para diseñar experiencias de usuario en aplicaciones y entornos digitales.":"Principi e risorse per progettare esperienze utente in applicazioni e ambienti digitali.",
+    "Herramientas y documentación para modelado 3D, animación, composición, efectos visuales y creación multimedia.":"Strumenti e documentazione per modellazione 3D, animazione, compositing, effetti visivi e creazione multimediale.",
+    "CULTURA · MEMORIA · IMAGINACIÓN":"CULTURA · MEMORIA · IMMAGINAZIONE",
+    "El arte y el pensamiento son formas de encuentro: conservan lo que fuimos, cuestionan lo que somos e imaginan lo que todavía podemos llegar a ser. OPEN PLAY reúne voces, obras y conocimientos para mirar el mundo con curiosidad, sensibilidad y sentido crítico.":"L’arte e il pensiero sono forme di incontro: custodiscono ciò che siamo stati, mettono in discussione ciò che siamo e immaginano ciò che potremmo diventare. OPEN PLAY riunisce voci, opere e conoscenze per guardare il mondo con curiosità, sensibilità e senso critico.",
+    "Cine, memoria audiovisual y narrativas que amplían nuestra forma de comprender el mundo.":"Cinema, memoria audiovisiva e narrazioni che ampliano il nostro modo di comprendere il mondo.",
+    "Explora el universo del cómic y el anime: historias, personajes, animación y opciones legales de entretenimiento.":"Esplora l’universo del fumetto e degli anime: storie, personaggi, animazione e opzioni legali di intrattenimento."
+  });
+  Object.assign(reviewedTranslations.fr, {
+    "Diseño gráfico, interiores y arquitectura":"Design graphique, intérieur et architecture",
+    "Tecnología como arte":"La technologie comme art",
+    "Historia: comprender el mundo a través del tiempo":"L’histoire : comprendre le monde à travers le temps",
+    "La historia es la memoria crítica de la humanidad. Nos permite reconocer las raíces de nuestras sociedades, escuchar voces del pasado y comprender cómo las decisiones, las ideas y los encuentros entre culturas han dado forma al presente.":"L’histoire est la mémoire critique de l’humanité. Elle nous aide à reconnaître les racines de nos sociétés, à écouter les voix du passé et à comprendre comment les décisions, les idées et les rencontres entre les cultures ont façonné le présent.",
+    "Archivos y recursos históricos":"Archives et ressources historiques",
+    "Instituciones y colecciones para aprender, investigar y contrastar distintas perspectivas históricas.":"Des institutions et des collections pour apprendre, faire des recherches et confronter différents points de vue historiques.",
+    "Los archivos y colecciones pueden incluir materiales con diferentes condiciones de acceso y reutilización. Consulta siempre la ficha y el crédito de cada documento.":"Les archives et les collections peuvent contenir des documents soumis à différentes conditions d’accès et de réutilisation. Consultez toujours la notice et les crédits de chaque document.",
+    "DISEÑO MULTIMEDIA, DIGITAL Y DE EXPERIENCIA":"DESIGN MULTIMÉDIA, NUMÉRIQUE ET EXPÉRIENTIEL",
+    "Sistema de diseño para crear experiencias digitales, interfaces, productos y servicios coherentes y accesibles.":"Un système de design pour créer des expériences numériques, des interfaces, des produits et des services cohérents et accessibles.",
+    "Principios y recursos para diseñar experiencias de usuario en aplicaciones y entornos digitales.":"Des principes et des ressources pour concevoir des expériences utilisateur dans les applications et les environnements numériques.",
+    "Herramientas y documentación para modelado 3D, animación, composición, efectos visuales y creación multimedia.":"Des outils et de la documentation pour la modélisation 3D, l’animation, le compositing, les effets visuels et la création multimédia.",
+    "CULTURA · MEMORIA · IMAGINACIÓN":"CULTURE · MÉMOIRE · IMAGINATION",
+    "El arte y el pensamiento son formas de encuentro: conservan lo que fuimos, cuestionan lo que somos e imaginan lo que todavía podemos llegar a ser. OPEN PLAY reúne voces, obras y conocimientos para mirar el mundo con curiosidad, sensibilidad y sentido crítico.":"L’art et la pensée sont des formes de rencontre : ils préservent ce que nous avons été, interrogent ce que nous sommes et imaginent ce que nous pourrions devenir. OPEN PLAY rassemble des voix, des œuvres et des savoirs pour regarder le monde avec curiosité, sensibilité et esprit critique.",
+    "Cine, memoria audiovisual y narrativas que amplían nuestra forma de comprender el mundo.":"Cinéma, mémoire audiovisuelle et récits qui élargissent notre manière de comprendre le monde.",
+    "Explora el universo del cómic y el anime: historias, personajes, animación y opciones legales de entretenimiento.":"Explorez l’univers de la bande dessinée et de l’anime : histoires, personnages, animation et options de divertissement légales."
+  });
+  Object.assign(reviewedTranslations["pt-BR"], {
+    "Diseño gráfico, interiores y arquitectura":"Design gráfico, interiores e arquitetura",
+    "Tecnología como arte":"Tecnologia como arte",
+    "Historia: comprender el mundo a través del tiempo":"História: compreender o mundo ao longo do tempo",
+    "La historia es la memoria crítica de la humanidad. Nos permite reconocer las raíces de nuestras sociedades, escuchar voces del pasado y comprender cómo las decisiones, las ideas y los encuentros entre culturas han dado forma al presente.":"A história é a memória crítica da humanidade. Ela nos permite reconhecer as raízes de nossas sociedades, ouvir as vozes do passado e compreender como decisões, ideias e encontros entre culturas moldaram o presente.",
+    "Archivos y recursos históricos":"Arquivos e recursos históricos",
+    "Instituciones y colecciones para aprender, investigar y contrastar distintas perspectivas históricas.":"Instituições e coleções para aprender, pesquisar e comparar diferentes perspectivas históricas.",
+    "Los archivos y colecciones pueden incluir materiales con diferentes condiciones de acceso y reutilización. Consulta siempre la ficha y el crédito de cada documento.":"Os arquivos e coleções podem incluir materiais com diferentes condições de acesso e reutilização. Consulte sempre a ficha e os créditos de cada documento.",
+    "DISEÑO MULTIMEDIA, DIGITAL Y DE EXPERIENCIA":"DESIGN MULTIMÍDIA, DIGITAL E DE EXPERIÊNCIA",
+    "Sistema de diseño para crear experiencias digitales, interfaces, productos y servicios coherentes y accesibles.":"Sistema de design para criar experiências digitais, interfaces, produtos e serviços coerentes e acessíveis.",
+    "Principios y recursos para diseñar experiencias de usuario en aplicaciones y entornos digitales.":"Princípios e recursos para projetar experiências de usuário em aplicativos e ambientes digitais.",
+    "Herramientas y documentación para modelado 3D, animación, composición, efectos visuales y creación multimedia.":"Ferramentas e documentação para modelagem 3D, animação, composição, efeitos visuais e criação multimídia.",
+    "CULTURA · MEMORIA · IMAGINACIÓN":"CULTURA · MEMÓRIA · IMAGINAÇÃO",
+    "El arte y el pensamiento son formas de encuentro: conservan lo que fuimos, cuestionan lo que somos e imaginan lo que todavía podemos llegar a ser. OPEN PLAY reúne voces, obras y conocimientos para mirar el mundo con curiosidad, sensibilidad y sentido crítico.":"A arte e o pensamento são formas de encontro: preservam o que fomos, questionam o que somos e imaginam o que ainda podemos nos tornar. A OPEN PLAY reúne vozes, obras e conhecimentos para olhar o mundo com curiosidade, sensibilidade e senso crítico.",
+    "Cine, memoria audiovisual y narrativas que amplían nuestra forma de comprender el mundo.":"Cinema, memória audiovisual e narrativas que ampliam nossa maneira de compreender o mundo.",
+    "Explora el universo del cómic y el anime: historias, personajes, animación y opciones legales de entretenimiento.":"Explore o universo dos quadrinhos e do anime: histórias, personagens, animação e opções legais de entretenimento."
+  });
+  Object.assign(reviewedTranslations.de, {
+    "Diseño gráfico, interiores y arquitectura":"Grafikdesign, Innenarchitektur und Architektur",
+    "Tecnología como arte":"Technologie als Kunst",
+    "Historia: comprender el mundo a través del tiempo":"Geschichte: Die Welt im Laufe der Zeit verstehen",
+    "La historia es la memoria crítica de la humanidad. Nos permite reconocer las raíces de nuestras sociedades, escuchar voces del pasado y comprender cómo las decisiones, las ideas y los encuentros entre culturas han dado forma al presente.":"Geschichte ist das kritische Gedächtnis der Menschheit. Sie hilft uns, die Wurzeln unserer Gesellschaften zu erkennen, Stimmen aus der Vergangenheit zu hören und zu verstehen, wie Entscheidungen, Ideen und Begegnungen zwischen Kulturen die Gegenwart geprägt haben.",
+    "Archivos y recursos históricos":"Archive und historische Ressourcen",
+    "Instituciones y colecciones para aprender, investigar y contrastar distintas perspectivas históricas.":"Institutionen und Sammlungen, um zu lernen, zu forschen und unterschiedliche historische Perspektiven zu vergleichen.",
+    "Los archivos y colecciones pueden incluir materiales con diferentes condiciones de acceso y reutilización. Consulta siempre la ficha y el crédito de cada documento.":"Archive und Sammlungen können Materialien mit unterschiedlichen Zugangs- und Nutzungsbedingungen enthalten. Prüfe stets den Eintrag und die Quellenangaben jedes Dokuments.",
+    "DISEÑO MULTIMEDIA, DIGITAL Y DE EXPERIENCIA":"MULTIMEDIA-, DIGITAL- UND EXPERIENCE-DESIGN",
+    "Sistema de diseño para crear experiencias digitales, interfaces, productos y servicios coherentes y accesibles.":"Ein Designsystem zur Gestaltung konsistenter und barrierefreier digitaler Erlebnisse, Benutzeroberflächen, Produkte und Dienstleistungen.",
+    "Principios y recursos para diseñar experiencias de usuario en aplicaciones y entornos digitales.":"Grundlagen und Ressourcen für die Gestaltung von Benutzererlebnissen in Apps und digitalen Umgebungen.",
+    "Herramientas y documentación para modelado 3D, animación, composición, efectos visuales y creación multimedia.":"Werkzeuge und Dokumentation für 3D-Modellierung, Animation, Compositing, visuelle Effekte und Multimedia-Produktion.",
+    "CULTURA · MEMORIA · IMAGINACIÓN":"KULTUR · ERINNERUNG · VORSTELLUNGSKRAFT",
+    "El arte y el pensamiento son formas de encuentro: conservan lo que fuimos, cuestionan lo que somos e imaginan lo que todavía podemos llegar a ser. OPEN PLAY reúne voces, obras y conocimientos para mirar el mundo con curiosidad, sensibilidad y sentido crítico.":"Kunst und Denken sind Formen der Begegnung: Sie bewahren, was wir waren, hinterfragen, wer wir sind, und entwerfen, was wir noch werden können. OPEN PLAY vereint Stimmen, Werke und Wissen, um die Welt mit Neugier, Sensibilität und kritischem Denken zu betrachten.",
+    "Cine, memoria audiovisual y narrativas que amplían nuestra forma de comprender el mundo.":"Film, audiovisuelles Gedächtnis und Erzählformen, die unser Verständnis der Welt erweitern.",
+    "Explora el universo del cómic y el anime: historias, personajes, animación y opciones legales de entretenimiento.":"Entdecke die Welt von Comics und Anime: Geschichten, Figuren, Animation und legale Unterhaltungsmöglichkeiten."
+  });
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
