@@ -11,3 +11,5 @@
 .cc-intro,.cc-controls,.cc-game,.cc-categories,.cc-foot{width:min(100%,1040px);margin-left:auto;margin-right:auto}
 .cc-intro{padding-top:0}
 @media(max-width:700px){.cc-main{padding:0 16px 60px!important}.cc-hero{width:calc(100% + 32px);margin:0 -16px 28px!important;min-height:340px;padding:54px 22px 58px!important}.cc-hero:before{width:270px;height:270px;right:-90px;opacity:.8}.cc-hero:after{right:10px;top:auto;bottom:20px;font-size:92px;opacity:.32}.cc-hero h1{max-width:10ch;font-size:clamp(40px,11vw,60px)!important}.cc-hero>p:last-child{max-width:92%;font-size:14px!important}}
+
+@media(max-width:620px){.cc-header{padding:14px 16px;gap:10px;flex-wrap:wrap}.cc-lang{order:3;flex-basis:100%;justify-content:flex-end;flex-wrap:wrap}.cc-lang button{padding:6px 9px}}
