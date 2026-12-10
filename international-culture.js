@@ -165,7 +165,7 @@
     section.querySelectorAll("[data-es][data-en]").forEach(el => {
       const source = el.dataset.es;
       const english = el.dataset.en || source;
-      el.textContent = lang === "es" ? source : lang === "en" ? english : (window.OPEN_PLAY_TRANSLATE ? window.OPEN_PLAY_TRANSLATE(source, lang) : (pack?.[source] || english));
+      const translated = window.OPEN_PLAY_TRANSLATE ? window.OPEN_PLAY_TRANSLATE(source, lang) : (pack?.[source] || english); el.textContent = lang === "es" ? source : lang === "en" ? english : (translated === source && source !== english ? english : translated);
     });
     section.querySelectorAll("[data-country]").forEach(el => {
       const source = el.dataset.country;
