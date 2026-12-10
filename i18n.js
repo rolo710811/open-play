@@ -2348,6 +2348,16 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
     "Arte, fotografía, música, cine, literatura, historia, ciencia y diseño. Trivia, verdadero o falso, conexiones y contrarreloj.": "Kunst, Fotografie, Musik, Film, Literatur, Geschichte, Wissenschaft und Design. Quizfragen, Richtig oder Falsch, Zusammenhänge und Zeit-Challenges.",
     "Empieza con un nivel fácil y avanza hasta el desafío experto. Cada respuesta te deja algo nuevo.": "Beginne mit einer leichten Stufe und arbeite dich bis zur Experten-Challenge vor. Jede Antwort vermittelt dir etwas Neues.",
   });
+  const primaryLanguageGroup = document.querySelector(".language-switch");
+  if (primaryLanguageGroup) {
+    [["it","IT"],["fr","FR"],["pt-BR","PT-BR"],["de","DE"]].forEach(([code,label]) => {
+      if (!primaryLanguageGroup.querySelector('[data-language="'+code+'"]')) {
+        const button=document.createElement("button");
+        button.type="button";button.className="language-option";button.dataset.language=code;button.textContent=label;button.setAttribute("aria-pressed","false");
+        primaryLanguageGroup.append(button);
+      }
+    });
+  }
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
