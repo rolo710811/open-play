@@ -3,6 +3,24 @@
   const supported = new Set(["soccer.html","american-football.html","college-football.html","basketball.html","college-basketball.html","tennis.html","baseball.html","formula-1.html","boxing.html","sports-archive.html"]);
   if (!supported.has(path)) return;
   const header = document.querySelector(".soccer-header");
+  if (header && path === "sports-archive.html") {
+    const existing = header.querySelector(".millonarios-language");
+    if (existing) {
+      existing.classList.add("language-switch");
+      existing.querySelectorAll("[data-language]").forEach(button => button.classList.add("language-option"));
+      ["it","fr","pt-BR","de"].forEach(code => {
+        if (existing.querySelector('[data-language="' + code + '"]')) return;
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "language-option";
+        button.dataset.language = code;
+        button.dataset.opSportLanguage = code;
+        button.setAttribute("aria-pressed", "false");
+        button.textContent = code.toUpperCase();
+        existing.appendChild(button);
+      });
+    }
+  }
   if (header && path !== "sports-archive.html" && !header.querySelector(".op-sports-global-language")) {
     const tools = document.createElement("div");
     tools.className = "op-sports-global-language language-switch";
