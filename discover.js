@@ -6,6 +6,7 @@
   let discoverLang="es";try{const saved=localStorage.getItem("openPlayLanguage");if(["es","en","it","fr","pt-BR","de"].includes(saved))discoverLang=saved}catch{}
   const dText=(key,es,en)=>discoverLang==="es"?es:discoverLang==="en"?en:(discoverLocales[discoverLang]?.[key]||en);
   const dCategory=category=>discoverLang==="es"?category:discoverLang==="en"?({"Cine":"Cinema","Documentales":"Documentaries","Fotografía":"Photography","Historia":"History","Arte y cultura":"Art and culture","Ciencia":"Science","Inclusión y aprendizaje":"Inclusion and learning"}[category]||category):(discoverLocales[discoverLang]?.categories?.[category]||category);
+  const dItemText=value=>{if(discoverLang==="es"||!value)return value;const translated=window.OPEN_PLAY_TRANSLATE?window.OPEN_PLAY_TRANSLATE(String(value),discoverLang):String(value);return translated||String(value)};
   const categoryFor = item => {
     const value=String(item.category||"");
     if (/cine|cortometrajes|film|cinema/i.test(value)) return "Cine";
@@ -98,12 +99,12 @@
       const imageCredit=make("small","discover-image-credit",creditByCategory[categoryName]||"Fuente y licencia registradas en OPEN PLAY");
       media.append(thumbnail,category,imageCredit);
       const body=make("div","discover-card-body");
-      body.append(make("p","discover-provider",item.provider),make("h3","",item.title),make("p","discover-description",item.description));
+      body.append(make("p","discover-provider",item.provider),make("h3","",dItemText(item.title)),make("p","discover-description",dItemText(item.description)));
       const tags=make("div","discover-tags");
       (item.language||[]).slice(0,3).forEach(lang=>tags.append(make("span","discover-tag",lang==="es"?"Español":lang==="en"?"English":lang)));
-      tags.append(make("span","discover-tag",/gratuito|gratuita|free/i.test(item.cost)?dText("free","Acceso gratuito indicado","Free access indicated"):dText("check","Consultar acceso","Check access terms")));
+      const costText=/gratuito|gratuita|free/i.test(dItemText(item.cost))?dText("free","Acceso gratuito indicado","Free access indicated"):dText("check","Consultar acceso","Check access terms");tags.append(make("span","discover-tag",costText));
       body.append(tags);
-      const access=make("p","discover-access",dText("access","Accesibilidad: ","Accessibility: ")+item.accessibility);
+      const access=make("p","discover-access",dText("access","Accesibilidad: ","Accessibility: ")+dItemText(item.accessibility));
       const link=document.createElement("a");
       link.className="discover-link"; link.href=item.url; link.target="_blank"; link.rel="noopener noreferrer"; link.textContent=dText("visit","Visitar fuente oficial","Visit official source"); link.setAttribute("aria-label",dText("visitAria","Visitar fuente oficial: ","Visit official source: ")+item.provider);
       body.append(access,link);
