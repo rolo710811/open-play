@@ -2508,7 +2508,7 @@
     if (root.nodeType === Node.TEXT_NODE) {
       if (managedEditorialNode(root)) return;
       const value = normalize(root.nodeValue);
-      if (value && (dictionary[value] || reverseDictionary[value] || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value) || value.startsWith("Accesibilidad: ") || value.startsWith("Accessibility: "))) {
+      if (value && (dictionary[value] || reverseDictionary[value] || hasReviewedTranslation(value) || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value) || value.startsWith("Accesibilidad: ") || value.startsWith("Accessibility: "))) {
         if (!textNodes.has(root)) textNodes.set(root, root.nodeValue);
       }
       return;
@@ -2518,7 +2518,7 @@
       const node = walker.currentNode;
       if (managedEditorialNode(node)) continue;
       const value = normalize(node.nodeValue);
-      if (value && (dictionary[value] || reverseDictionary[value] || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value) || value.startsWith("Accesibilidad: ") || value.startsWith("Accessibility: "))) {
+      if (value && (dictionary[value] || reverseDictionary[value] || hasReviewedTranslation(value) || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value) || value.startsWith("Accesibilidad: ") || value.startsWith("Accessibility: "))) {
         if (!textNodes.has(node)) textNodes.set(node, node.nodeValue);
       }
     }
