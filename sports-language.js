@@ -5,10 +5,10 @@
   const header = document.querySelector(".soccer-header");
   if (header && path !== "sports-archive.html" && !header.querySelector(".op-sports-global-language")) {
     const tools = document.createElement("div");
-    tools.className = "op-sports-global-language";
+    tools.className = "op-sports-global-language language-switch";
     tools.setAttribute("role", "group");
     tools.setAttribute("aria-label", "Language / Idioma");
-    tools.innerHTML = '<button type="button" data-op-sport-language="en" aria-pressed="true">EN</button><button type="button" data-op-sport-language="es" aria-pressed="false">ES</button>';
+    tools.innerHTML = '<button type="button" class="language-option" data-language="en" data-op-sport-language="en" aria-pressed="true">EN</button><button type="button" class="language-option" data-language="es" data-op-sport-language="es" aria-pressed="false">ES</button><button type="button" class="language-option" data-language="it" data-op-sport-language="it" aria-pressed="false">IT</button><button type="button" class="language-option" data-language="fr" data-op-sport-language="fr" aria-pressed="false">FR</button><button type="button" class="language-option" data-language="pt-BR" data-op-sport-language="pt-BR" aria-pressed="false">PT-BR</button><button type="button" class="language-option" data-language="de" data-op-sport-language="de" aria-pressed="false">DE</button>';
     header.appendChild(tools);
   }
   if (!document.getElementById("op-sports-language-style")) {
@@ -19,9 +19,10 @@
   }
   const panels = [...document.querySelectorAll("[data-panel]")];
   const setLanguage = language => {
-    language = language === "es" ? "es" : "en";
+    language = ["es","en","it","fr","pt-BR","de"].includes(language) ? language : "en";
+    const contentLanguage = language === "es" ? "es" : "en";
     try { localStorage.setItem("openPlayLanguage", language); } catch {}
-    if (panels.length) panels.forEach(panel => { panel.hidden = panel.dataset.panel !== language; });
+    if (panels.length) panels.forEach(panel => { panel.hidden = panel.dataset.panel !== contentLanguage; });
     document.querySelectorAll("[data-language]").forEach(button => {
       const active = button.dataset.language === language;
       button.classList.toggle("is-active", active);
@@ -37,5 +38,5 @@
   document.querySelectorAll("[data-language]").forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.language)));
   let savedLanguage = document.documentElement.lang === "es" ? "es" : "en";
   try { savedLanguage = localStorage.getItem("openPlayLanguage") || savedLanguage; } catch {}
-  setLanguage(savedLanguage);
+  setLanguage(["es","en","it","fr","pt-BR","de"].includes(savedLanguage) ? savedLanguage : "en");
 })();
