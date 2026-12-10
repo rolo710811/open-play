@@ -2694,6 +2694,23 @@
     "Cine, medios y sociedad — OPEN PLAY": "Kino, Medien und Gesellschaft — OPEN PLAY",
     "Explora cine, documentales, televisión, cómic, actualidad y cultura deportiva.": "Entdecke Kino, Dokumentarfilme, Fernsehen, Comics, Zeitgeschehen und Sportkultur."
   });
+  // Metadati della pagina Tecnologia.
+  Object.assign(reviewedTranslations["it"], {
+    "Tecnología e historia digital — OPEN PLAY": "Tecnologia e storia digitale — OPEN PLAY",
+    "Un recorrido por la historia de los computadores, Silicon Valley, Internet, las redes sociales, sus pioneros y los avances tecnológicos.": "Un viaggio nella storia dei computer, della Silicon Valley, di Internet, dei social network, dei loro pionieri e dei progressi tecnologici."
+  });
+  Object.assign(reviewedTranslations["fr"], {
+    "Tecnología e historia digital — OPEN PLAY": "Technologie et histoire numérique — OPEN PLAY",
+    "Un recorrido por la historia de los computadores, Silicon Valley, Internet, las redes sociales, sus pioneros y los avances tecnológicos.": "Un parcours à travers l’histoire des ordinateurs, de la Silicon Valley, d’Internet, des réseaux sociaux, de leurs pionniers et des avancées technologiques."
+  });
+  Object.assign(reviewedTranslations["pt-BR"], {
+    "Tecnología e historia digital — OPEN PLAY": "Tecnologia e história digital — OPEN PLAY",
+    "Un recorrido por la historia de los computadores, Silicon Valley, Internet, las redes sociales, sus pioneros y los avances tecnológicos.": "Uma jornada pela história dos computadores, do Vale do Silício, da internet, das redes sociais, de seus pioneiros e dos avanços tecnológicos."
+  });
+  Object.assign(reviewedTranslations["de"], {
+    "Tecnología e historia digital — OPEN PLAY": "Technologie und digitale Geschichte — OPEN PLAY",
+    "Un recorrido por la historia de los computadores, Silicon Valley, Internet, las redes sociales, sus pioneros y los avances tecnológicos.": "Eine Reise durch die Geschichte der Computer, des Silicon Valley, des Internets, der sozialen Netzwerke, ihrer Pioniere und technologischer Entwicklungen."
+  });
   const translateDynamic = (value, language) => {
     const english = language === "en";
     const clean = normalize(value);
