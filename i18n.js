@@ -2268,7 +2268,8 @@
   "An open window to knowledge": "Una ventana abierta al conocimiento"
 });
   Object.assign(reverseDictionary, {"Cinema":"Cine","Science":"Ciencia","Inclusion and learning":"Inclusión y aprendizaje","English":"Inglés","Various languages":"varios"});
-  const translateDynamic = (value, language) => {\n    const english = language === "en";
+  const translateDynamic = (value, language) => {
+    const english = language === "en";
     const clean = normalize(value);
     if (english) {
       if (dictionary[clean]) return dictionary[clean];
@@ -2282,7 +2283,13 @@
       if (clean.startsWith("Visitar fuente oficial: ")) return "Visit official source: " + clean.slice(24);
       return clean;
     }
-    if (language !== "es") {\n      const spanish = dictionary[clean] ? clean : (reverseDictionary[clean] || clean);\n      const pack = reviewedTranslations[language];\n      if (pack && Object.prototype.hasOwnProperty.call(pack, spanish)) return pack[spanish];\n      return clean;\n    }\n    if (reverseDictionary[clean]) return reverseDictionary[clean];
+    if (language !== "es") {
+      const spanish = dictionary[clean] ? clean : (reverseDictionary[clean] || clean);
+      const pack = reviewedTranslations[language];
+      if (pack && Object.prototype.hasOwnProperty.call(pack, spanish)) return pack[spanish];
+      return clean;
+    }
+    if (reverseDictionary[clean]) return reverseDictionary[clean];
     let match = clean.match(/^(\d+) titles in the directory$/);
     if (match) return match[1] + " títulos en el directorio";
     match = clean.match(/^(\d+) of 50 titles$/);
