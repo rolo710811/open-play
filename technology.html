@@ -205,6 +205,9 @@
   const mapped = Array.from(document.querySelectorAll(".tech-section h2:not([data-en]),.tech-section h3:not([data-en]),.tech-section p:not([data-en]),.tech-section time,.tech-section .tech-number"));
   const originals = new Map(mapped.map((el) => [el, el.textContent]));
   function applyTechnologyLanguage(lang) {
+    lang = lang === "en" ? "en" : "es";
+    document.documentElement.lang = lang;
+    try { localStorage.setItem("openPlayLanguage", lang); } catch {}
     const english = lang === "en";
     translated.forEach((el) => {
       const value = english ? el.getAttribute("data-en") : spanish.get(el);
@@ -220,7 +223,9 @@
   document.querySelectorAll(".language-option").forEach((button) => {
     button.addEventListener("click", () => applyTechnologyLanguage(button.dataset.language));
   });
-  applyTechnologyLanguage(document.documentElement.lang || "es");
+  let savedTechnologyLanguage = document.documentElement.lang || "es";
+  try { savedTechnologyLanguage = localStorage.getItem("openPlayLanguage") || savedTechnologyLanguage; } catch {}
+  applyTechnologyLanguage(savedTechnologyLanguage);
 })();
 </script>
 
