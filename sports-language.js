@@ -19,6 +19,8 @@
   }
   const panels = [...document.querySelectorAll("[data-panel]")];
   const setLanguage = language => {
+    language = language === "es" ? "es" : "en";
+    try { localStorage.setItem("openPlayLanguage", language); } catch {}
     if (panels.length) panels.forEach(panel => { panel.hidden = panel.dataset.panel !== language; });
     document.querySelectorAll("[data-language]").forEach(button => {
       const active = button.dataset.language === language;
@@ -33,5 +35,7 @@
   };
   document.querySelectorAll("[data-op-sport-language]").forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.opSportLanguage)));
   document.querySelectorAll("[data-language]").forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.language)));
-  setLanguage(document.documentElement.lang === "es" ? "es" : "en");
+  let savedLanguage = document.documentElement.lang === "es" ? "es" : "en";
+  try { savedLanguage = localStorage.getItem("openPlayLanguage") || savedLanguage; } catch {}
+  setLanguage(savedLanguage);
 })();
