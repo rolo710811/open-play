@@ -2629,6 +2629,71 @@
     "Explora diseño gráfico, interiores, ilustración, arquitectura, UX y la historia de la comunicación visual.": "Entdecke Grafikdesign, Innenarchitektur, Illustration, Architektur, UX und die Geschichte der visuellen Kommunikation.",
     "Aprende · Explora · Comprende": "Lernen · Entdecken · Verstehen"
   });
+  // Titoli e descrizioni localizzati per i metadati delle pagine principali.
+  Object.assign(reviewedTranslations["it"], {
+    "Arte y cultura — OPEN PLAY": "Arte e cultura — OPEN PLAY",
+    "Explora tradiciones artísticas, colecciones y patrimonio cultural de distintas regiones y épocas.": "Esplora tradizioni artistiche, collezioni e patrimonio culturale di diverse regioni ed epoche.",
+    "Fotografía — OPEN PLAY": "Fotografia — OPEN PLAY",
+    "Descubre la fotografía, los archivos visuales, la creación de imágenes y las figuras que transformaron su historia.": "Scopri la fotografia, gli archivi visivi, la creazione di immagini e le figure che ne hanno trasformato la storia.",
+    "Música — OPEN PLAY": "Musica — OPEN PLAY",
+    "Explora la música, las culturas de escucha, los géneros, artistas e ideas que conectan el sonido con la sociedad.": "Esplora la musica, le culture dell’ascolto, i generi, gli artisti e le idee che collegano il suono alla società.",
+    "Diseño e innovación — OPEN PLAY": "Design e innovazione — OPEN PLAY",
+    "Explora diseño gráfico, interiores, ilustración, arquitectura, UX y la historia de la comunicación visual.": "Esplora la grafica, l’interior design, l’illustrazione, l’architettura, la UX e la storia della comunicazione visiva.",
+    "Historia e ideas — OPEN PLAY": "Storia e idee — OPEN PLAY",
+    "Explora la historia universal, relatos históricos y las ideas que dan forma a nuestra comprensión del pasado.": "Esplora la storia universale, i racconti storici e le idee che plasmano la nostra comprensione del passato.",
+    "Ciencia y aprendizaje — OPEN PLAY": "Scienza e apprendimento — OPEN PLAY",
+    "Descubre ciencia, educación, investigación y recursos confiables para aprender durante toda la vida.": "Scopri la scienza, l’istruzione, la ricerca e risorse affidabili per imparare durante tutta la vita.",
+    "Cine, medios y sociedad — OPEN PLAY": "Cinema, media e società — OPEN PLAY",
+    "Explora cine, documentales, televisión, cómic, actualidad y cultura deportiva.": "Esplora cinema, documentari, televisione, fumetti, attualità e cultura sportiva."
+  });
+  Object.assign(reviewedTranslations["fr"], {
+    "Arte y cultura — OPEN PLAY": "Art et culture — OPEN PLAY",
+    "Explora tradiciones artísticas, colecciones y patrimonio cultural de distintas regiones y épocas.": "Explorez les traditions artistiques, les collections et le patrimoine culturel de différentes régions et époques.",
+    "Fotografía — OPEN PLAY": "Photographie — OPEN PLAY",
+    "Descubre la fotografía, los archivos visuales, la creación de imágenes y las figuras que transformaron su historia.": "Découvrez la photographie, les archives visuelles, la création d’images et les personnalités qui ont marqué son histoire.",
+    "Música — OPEN PLAY": "Musique — OPEN PLAY",
+    "Explora la música, las culturas de escucha, los géneros, artistas e ideas que conectan el sonido con la sociedad.": "Explorez la musique, les cultures de l’écoute, les genres, les artistes et les idées qui relient le son à la société.",
+    "Diseño e innovación — OPEN PLAY": "Design et innovation — OPEN PLAY",
+    "Explora diseño gráfico, interiores, ilustración, arquitectura, UX y la historia de la comunicación visual.": "Explorez le graphisme, le design d’intérieur, l’illustration, l’architecture, l’UX et l’histoire de la communication visuelle.",
+    "Historia e ideas — OPEN PLAY": "Histoire et idées — OPEN PLAY",
+    "Explora la historia universal, relatos históricos y las ideas que dan forma a nuestra comprensión del pasado.": "Explorez l’histoire universelle, les récits historiques et les idées qui façonnent notre compréhension du passé.",
+    "Ciencia y aprendizaje — OPEN PLAY": "Science et apprentissage — OPEN PLAY",
+    "Descubre ciencia, educación, investigación y recursos confiables para aprender durante toda la vida.": "Découvrez les sciences, l’éducation, la recherche et des ressources fiables pour apprendre tout au long de la vie.",
+    "Cine, medios y sociedad — OPEN PLAY": "Cinéma, médias et société — OPEN PLAY",
+    "Explora cine, documentales, televisión, cómic, actualidad y cultura deportiva.": "Explorez le cinéma, les documentaires, la télévision, la bande dessinée, l’actualité et la culture sportive."
+  });
+  Object.assign(reviewedTranslations["pt-BR"], {
+    "Arte y cultura — OPEN PLAY": "Arte e cultura — OPEN PLAY",
+    "Explora tradiciones artísticas, colecciones y patrimonio cultural de distintas regiones y épocas.": "Explore tradições artísticas, coleções e patrimônio cultural de diferentes regiões e épocas.",
+    "Fotografía — OPEN PLAY": "Fotografia — OPEN PLAY",
+    "Descubre la fotografía, los archivos visuales, la creación de imágenes y las figuras que transformaron su historia.": "Descubra a fotografia, os arquivos visuais, a criação de imagens e as figuras que transformaram sua história.",
+    "Música — OPEN PLAY": "Música — OPEN PLAY",
+    "Explora la música, las culturas de escucha, los géneros, artistas e ideas que conectan el sonido con la sociedad.": "Explore a música, as culturas da escuta, os gêneros, artistas e ideias que conectam o som à sociedade.",
+    "Diseño e innovación — OPEN PLAY": "Design e inovação — OPEN PLAY",
+    "Explora diseño gráfico, interiores, ilustración, arquitectura, UX y la historia de la comunicación visual.": "Explore design gráfico, interiores, ilustração, arquitetura, UX e a história da comunicação visual.",
+    "Historia e ideas — OPEN PLAY": "História e ideias — OPEN PLAY",
+    "Explora la historia universal, relatos históricos y las ideas que dan forma a nuestra comprensión del pasado.": "Explore a história mundial, narrativas históricas e as ideias que moldam nossa compreensão do passado.",
+    "Ciencia y aprendizaje — OPEN PLAY": "Ciência e aprendizagem — OPEN PLAY",
+    "Descubre ciencia, educación, investigación y recursos confiables para aprender durante toda la vida.": "Descubra ciência, educação, pesquisa e recursos confiáveis para aprender ao longo da vida.",
+    "Cine, medios y sociedad — OPEN PLAY": "Cinema, mídia e sociedade — OPEN PLAY",
+    "Explora cine, documentales, televisión, cómic, actualidad y cultura deportiva.": "Explore cinema, documentários, televisão, quadrinhos, atualidades e cultura esportiva."
+  });
+  Object.assign(reviewedTranslations["de"], {
+    "Arte y cultura — OPEN PLAY": "Kunst und Kultur — OPEN PLAY",
+    "Explora tradiciones artísticas, colecciones y patrimonio cultural de distintas regiones y épocas.": "Entdecke künstlerische Traditionen, Sammlungen und das Kulturerbe verschiedener Regionen und Epochen.",
+    "Fotografía — OPEN PLAY": "Fotografie — OPEN PLAY",
+    "Descubre la fotografía, los archivos visuales, la creación de imágenes y las figuras que transformaron su historia.": "Entdecke Fotografie, Bildarchive, Bildgestaltung und die Persönlichkeiten, die ihre Geschichte geprägt haben.",
+    "Música — OPEN PLAY": "Musik — OPEN PLAY",
+    "Explora la música, las culturas de escucha, los géneros, artistas e ideas que conectan el sonido con la sociedad.": "Entdecke Musik, Hörkulturen, Genres, Künstler und Ideen, die Klang und Gesellschaft verbinden.",
+    "Diseño e innovación — OPEN PLAY": "Design und Innovation — OPEN PLAY",
+    "Explora diseño gráfico, interiores, ilustración, arquitectura, UX y la historia de la comunicación visual.": "Entdecke Grafikdesign, Innenarchitektur, Illustration, Architektur, UX und die Geschichte der visuellen Kommunikation.",
+    "Historia e ideas — OPEN PLAY": "Geschichte und Ideen — OPEN PLAY",
+    "Explora la historia universal, relatos históricos y las ideas que dan forma a nuestra comprensión del pasado.": "Entdecke Weltgeschichte, historische Erzählungen und Ideen, die unser Verständnis der Vergangenheit prägen.",
+    "Ciencia y aprendizaje — OPEN PLAY": "Wissenschaft und Lernen — OPEN PLAY",
+    "Descubre ciencia, educación, investigación y recursos confiables para aprender durante toda la vida.": "Entdecke Wissenschaft, Bildung, Forschung und verlässliche Ressourcen für lebenslanges Lernen.",
+    "Cine, medios y sociedad — OPEN PLAY": "Kino, Medien und Gesellschaft — OPEN PLAY",
+    "Explora cine, documentales, televisión, cómic, actualidad y cultura deportiva.": "Entdecke Kino, Dokumentarfilme, Fernsehen, Comics, Zeitgeschehen und Sportkultur."
+  });
   const translateDynamic = (value, language) => {
     const english = language === "en";
     const clean = normalize(value);
