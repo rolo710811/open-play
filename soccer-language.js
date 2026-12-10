@@ -14,7 +14,8 @@
       if(label) label.textContent=language==='es'?'EDICIÓN BILINGÜE':'BILINGUAL EDITION';
       if(section.classList.contains('millonarios-feature')) document.documentElement.lang=language;
     }
-    buttons.forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.language)));
-    setLanguage('en');
+    buttons.forEach(button=>button.addEventListener('click',()=>{setLanguage(button.dataset.language);try{localStorage.setItem('openPlayLanguage',button.dataset.language)}catch{}}));
+    let saved='en';try{saved=localStorage.getItem('openPlayLanguage')||'en'}catch{}
+    setLanguage(saved==='es'?'es':'en');
   });
 })();
