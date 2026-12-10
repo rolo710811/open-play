@@ -2554,7 +2554,7 @@
     textNodes.forEach((original,node) => {
       const leading = original.match(/^\s*/)?.[0] || "";
       const trailing = original.match(/\s*$/)?.[0] || "";
-      node.nodeValue = leading + translateDynamic(original,english) + trailing;
+      node.nodeValue = leading + translateDynamic(original,lang) + trailing;
     });
     attributeNodes.forEach((originals,el) => Object.entries(originals).forEach(([attr,original]) => {
       const value = translateDynamic(original,lang);
