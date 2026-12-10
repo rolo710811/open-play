@@ -1695,6 +1695,30 @@
     "Cine, memoria audiovisual y narrativas que amplían nuestra forma de comprender el mundo.":"Film, audiovisuelles Gedächtnis und Erzählformen, die unser Verständnis der Welt erweitern.",
     "Explora el universo del cómic y el anime: historias, personajes, animación y opciones legales de entretenimiento.":"Entdecke die Welt von Comics und Anime: Geschichten, Figuren, Animation und legale Unterhaltungsmöglichkeiten."
   });
+  Object.assign(reviewedTranslations.it, {
+    "OPEN PLAY — Cultura, arte, ideas y descubrimiento":"OPEN PLAY — Cultura, arte, idee e scoperta",
+    "OPEN PLAY — Cultura, arte, ideas y descubrimiento.":"OPEN PLAY — Cultura, arte, idee e scoperta.",
+    "Explorar OPEN PLAY — Áreas culturales y conocimiento":"Esplora OPEN PLAY — Aree culturali e conoscenza",
+    "OPEN PLAY: un espacio para explorar el pensamiento, la imaginación y las expresiones culturales que dan sentido a nuestra experiencia humana.":"OPEN PLAY: uno spazio per esplorare il pensiero, l’immaginazione e le espressioni culturali che danno significato alla nostra esperienza umana."
+  });
+  Object.assign(reviewedTranslations.fr, {
+    "OPEN PLAY — Cultura, arte, ideas y descubrimiento":"OPEN PLAY — Culture, art, idées et découverte",
+    "OPEN PLAY — Cultura, arte, ideas y descubrimiento.":"OPEN PLAY — Culture, art, idées et découverte.",
+    "Explorar OPEN PLAY — Áreas culturales y conocimiento":"Explorer OPEN PLAY — Domaines culturels et connaissances",
+    "OPEN PLAY: un espacio para explorar el pensamiento, la imaginación y las expresiones culturales que dan sentido a nuestra experiencia humana.":"OPEN PLAY : un espace pour explorer la pensée, l’imagination et les expressions culturelles qui donnent sens à notre expérience humaine."
+  });
+  Object.assign(reviewedTranslations["pt-BR"], {
+    "OPEN PLAY — Cultura, arte, ideas y descubrimiento":"OPEN PLAY — Cultura, arte, ideias e descoberta",
+    "OPEN PLAY — Cultura, arte, ideas y descubrimiento.":"OPEN PLAY — Cultura, arte, ideias e descoberta.",
+    "Explorar OPEN PLAY — Áreas culturales y conocimiento":"Explorar a OPEN PLAY — Áreas culturais e conhecimento",
+    "OPEN PLAY: un espacio para explorar el pensamiento, la imaginación y las expresiones culturales que dan sentido a nuestra experiencia humana.":"OPEN PLAY: um espaço para explorar o pensamento, a imaginação e as expressões culturais que dão sentido à nossa experiência humana."
+  });
+  Object.assign(reviewedTranslations.de, {
+    "OPEN PLAY — Cultura, arte, ideas y descubrimiento":"OPEN PLAY — Kultur, Kunst, Ideen und Entdeckungen",
+    "OPEN PLAY — Cultura, arte, ideas y descubrimiento.":"OPEN PLAY — Kultur, Kunst, Ideen und Entdeckungen.",
+    "Explorar OPEN PLAY — Áreas culturales y conocimiento":"OPEN PLAY erkunden — Kultur und Wissen",
+    "OPEN PLAY: un espacio para explorar el pensamiento, la imaginación y las expresiones culturales que dan sentido a nuestra experiencia humana.":"OPEN PLAY: ein Ort, um Gedanken, Vorstellungskraft und kulturelle Ausdrucksformen zu entdecken, die unserer menschlichen Erfahrung Bedeutung verleihen."
+  });
   const controls = [...document.querySelectorAll(".language-option")];
   const normalize = value => value.replace(/\s+/g, " ").trim();
   const textNodes = new Map();
