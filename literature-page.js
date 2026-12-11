@@ -386,6 +386,12 @@
   };
   Object.entries(finishingTranslations).forEach(([key,v])=>{extraTranslations.it[key]=v[0];extraTranslations.fr[key]=v[1];extraTranslations.pt[key]=v[2];extraTranslations.de[key]=v[3];});
 
+
+  Object.assign(extraTranslations.it,{"Literature, Books & Literary Magazines":"Letteratura, libri e riviste letterarie"});
+  Object.assign(extraTranslations.fr,{"Literature, Books & Literary Magazines":"Littérature, livres et revues littéraires"});
+  Object.assign(extraTranslations.pt,{"Literature, Books & Literary Magazines":"Literatura, livros e revistas literárias"});
+  Object.assign(extraTranslations.de,{"Literature, Books & Literary Magazines":"Literatur, Bücher und Literaturzeitschriften"});
+
   const local=s=>lang==="es"?(translations[s]||s):(lang==="en"?s:((extraTranslations[lang]||{})[s]||s));
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   let lang="en",activeGenre="all";
