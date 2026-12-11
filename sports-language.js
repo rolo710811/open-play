@@ -14,7 +14,7 @@
   if (!document.getElementById("op-sports-language-style")) {
     const style = document.createElement("style");
     style.id = "op-sports-language-style";
-    style.textContent = `.soccer-header{position:relative}.op-sports-global-language{display:flex;gap:5px;align-items:center;margin-left:auto;padding:4px;border:1px solid #466780;background:#0c1c2b;border-radius:24px;flex-shrink:0}.op-sports-global-language button{border:0;border-radius:20px;padding:8px 12px;background:transparent;color:#a9bfd2;font:700 10px 'Space Grotesk',sans-serif;letter-spacing:.1em;cursor:pointer}.op-sports-global-language button[aria-pressed="true"]{background:#8fc5ed;color:#0b1522}.op-sports-global-language button:focus-visible{outline:2px solid #fff;outline-offset:3px}@media(max-width:640px){.soccer-header{flex-wrap:wrap}.op-sports-global-language{margin-left:0}}`;
+    style.textContent = `.soccer-header{position:relative}.sports-language-tools .millonarios-language{display:flex;flex-wrap:wrap;gap:4px;max-width:100%}.op-sports-global-language{display:flex;gap:5px;align-items:center;margin-left:auto;padding:4px;border:1px solid #466780;background:#0c1c2b;border-radius:24px;flex-shrink:0}.op-sports-global-language button{border:0;border-radius:20px;padding:8px 12px;background:transparent;color:#a9bfd2;font:700 10px 'Space Grotesk',sans-serif;letter-spacing:.1em;cursor:pointer}.op-sports-global-language button[aria-pressed="true"]{background:#8fc5ed;color:#0b1522}.op-sports-global-language button:focus-visible{outline:2px solid #fff;outline-offset:3px}@media(max-width:640px){.soccer-header{flex-wrap:wrap}.op-sports-global-language{margin-left:0}}`;
     document.head.appendChild(style);
   }
 
@@ -158,6 +158,13 @@
   };
   cloneEnglishPanels();
 
+
+  const staticLabels = {
+    it:{"OPEN PLAY · SPORT · MEMORY · CULTURE":"OPEN PLAY · SPORT · MEMORIA · CULTURA","THE COLLECTION · 10 DISCIPLINES":"LA COLLEZIONE · 10 DISCIPLINE"},
+    fr:{"OPEN PLAY · SPORT · MEMORY · CULTURE":"OPEN PLAY · SPORT · MÉMOIRE · CULTURE","THE COLLECTION · 10 DISCIPLINES":"LA COLLECTION · 10 DISCIPLINES"},
+    pt:{"OPEN PLAY · SPORT · MEMORY · CULTURE":"OPEN PLAY · ESPORTE · MEMÓRIA · CULTURA","THE COLLECTION · 10 DISCIPLINES":"A COLEÇÃO · 10 MODALIDADES"},
+    de:{"OPEN PLAY · SPORT · MEMORY · CULTURE":"OPEN PLAY · SPORT · ERINNERUNG · KULTUR","THE COLLECTION · 10 DISCIPLINES":"DIE SAMMLUNG · 10 SPORTARTEN"}
+  };
   const panels = [...document.querySelectorAll("[data-panel]")];
   const setLanguage = language => {
     if (panels.length) panels.forEach(panel => { panel.hidden = panel.dataset.panel !== language; });
@@ -171,6 +178,8 @@
       button.setAttribute("aria-pressed", String(active));
     });
     document.documentElement.lang = language === "pt" ? "pt-BR" : language;
+    document.querySelectorAll(".soccer-kicker,.archive-intro .soccer-eyebrow").forEach(el=>{if(!el.dataset.originalText)el.dataset.originalText=el.textContent.trim();const base=el.dataset.originalText;el.textContent=(staticLabels[language]&&staticLabels[language][base])||base;});
+    const langGroup=document.querySelector(".millonarios-language");if(langGroup)langGroup.setAttribute("aria-label",({en:"Choose archive language",es:"Elige el idioma del archivo",it:"Scegli la lingua dell’archivio",fr:"Choisir la langue des archives",pt:"Escolha o idioma do arquivo",de:"Sprache des Archivs auswählen"})[language]);
     try { localStorage.setItem("openPlayLanguage", language); } catch {}
   };
   document.querySelectorAll("[data-op-sport-language]").forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.opSportLanguage)));
