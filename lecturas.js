@@ -5,7 +5,7 @@
   const database = window.OPEN_PLAY_ARTICLES || {};
   const supported = ["es","en","it","fr","pt","de"];
   const languageButtons = [...document.querySelectorAll("button[data-lang]")];
-  const preferred = (() => { try { return localStorage.getItem("openPlayLanguage"); } catch { return null; } })();
+  const preferred = (() => { try { const value=localStorage.getItem("openPlayLanguage"); return value==="pt-BR"?"pt":value; } catch { return null; } })();
 
   if (!root || !database.es || !database.es[key]) {
     if (root) root.innerHTML = '<h1>Lectura no encontrada</h1><a href="index.html">Volver a OPEN PLAY</a>';
@@ -66,7 +66,8 @@
     if (main) main.setAttribute("aria-label", ({es:"Contenido principal de la lectura",en:"Main reading content",it:"Contenuto principale della lettura",fr:"Contenu principal de la lecture",pt:"Conteúdo principal da leitura",de:"Hauptinhalt des Beitrags"})[lang]);
 
     languageButtons.forEach(button => {
-      const requested = button.getAttribute("data-lang");
+      const requestedRaw = button.getAttribute("data-lang");
+      const requested = requestedRaw === "pt-BR" ? "pt" : requestedRaw;
       const available = Boolean(database[requested] && database[requested][key]);
       button.disabled = !available;
       button.setAttribute("aria-disabled",String(!available));
@@ -79,7 +80,8 @@
 
   languageButtons.forEach(button => button.addEventListener("click", event => {
     event.preventDefault();
-    const requested = button.getAttribute("data-lang");
+    const requestedRaw = button.getAttribute("data-lang");
+    const requested = requestedRaw === "pt-BR" ? "pt" : requestedRaw;
     if (!supported.includes(requested) || !database[requested] || !database[requested][key]) return;
     lang = requested;
     try { localStorage.setItem("openPlayLanguage",lang); } catch {}
