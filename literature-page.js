@@ -96,11 +96,80 @@
     "Argentina":"Argentina",
     "Prague / Austro-Hungarian Empire":"Praga / Imperio austrohúngaro"
   };
-  const local=s=>lang==="es"?(translations[s]||s):s;
+
+  const languageNames={en:"English",es:"Español",it:"Italiano",fr:"Français",pt:"Português (Brasil)",de:"Deutsch"};
+  const extraTranslations={
+    it:{
+      "READ IN":"LEGGI IN","Choose your language":"Scegli la lingua","A WORLD OF BOOKS · VOICES · IDEAS":"UN MONDO DI LIBRI · VOCI · IDEE",
+      "Reading is a way of travelling through other minds.":"Leggere è un viaggio attraverso le menti degli altri.",
+      "Literature preserves memory, invents worlds and questions the present. Explore it through genres, authors, historical periods and works that continue to shape our imagination.":"La letteratura custodisce la memoria, inventa mondi e interroga il presente. Esplorala attraverso generi, autori, periodi storici e opere che continuano a plasmare la nostra immaginazione.",
+      "Search the literary guide":"Cerca nella guida letteraria","Search authors, books, genres, themes…":"Cerca autori, libri, generi, temi…","READ BY GENRE":"LEGGI PER GENERE",
+      "Find your way into literature":"Trova la tua strada nella letteratura","All genres":"Tutti i generi","Filter by genre":"Filtra per genere",
+      "WRITERS & THINKERS":"SCRITTORI E PENSATORI","The people behind the pages":"Le persone dietro le pagine",
+      "Women writers & intellectuals":"Scrittrici e intellettuali","Writers & thinkers across the world":"Scrittori e pensatori nel mondo",
+      "LITERATURE THROUGH TIME":"LA LETTERATURA NEL TEMPO","Movements, periods and turning points":"Movimenti, periodi e svolte",
+      "READ, LISTEN & RESEARCH":"LEGGI, ASCOLTA E APPROFONDISCI","Digital libraries & free reading":"Biblioteche digitali e lettura gratuita",
+      "AUTHOR SPOTLIGHT · RUSSIAN LITERATURE":"AUTORE IN EVIDENZA · LETTERATURA RUSSA",
+      "Leo Tolstoy: the human being inside the great story":"Lev Tolstoj: l'essere umano dentro la grande storia",
+      "A NOTE ON READING":"UNA NOTA SULLA LETTURA","The canon is a conversation, not a monument.":"Il canone è una conversazione, non un monumento.",
+      "Explore the period":"Esplora il periodo","Find library access":"Cerca nelle biblioteche","Biography & research":"Biografia e ricerca",
+      "Free eBook · EPUB / online":"eBook gratuito · EPUB / online","Free text & editions":"Testi ed edizioni gratuiti","Book / publisher information":"Informazioni sul libro / editore"
+    },
+    fr:{
+      "READ IN":"LIRE EN","Choose your language":"Choisissez votre langue","A WORLD OF BOOKS · VOICES · IDEAS":"UN MONDE DE LIVRES · DE VOIX · D’IDÉES",
+      "Reading is a way of travelling through other minds.":"Lire, c’est voyager à travers l’esprit des autres.",
+      "Literature preserves memory, invents worlds and questions the present. Explore it through genres, authors, historical periods and works that continue to shape our imagination.":"La littérature préserve la mémoire, invente des mondes et interroge le présent. Explorez-la à travers les genres, les auteurs, les périodes historiques et les œuvres qui continuent de façonner notre imaginaire.",
+      "Search the literary guide":"Rechercher dans le guide littéraire","Search authors, books, genres, themes…":"Rechercher des auteurs, des livres, des genres, des thèmes…","READ BY GENRE":"LIRE PAR GENRE",
+      "Find your way into literature":"Trouvez votre chemin dans la littérature","All genres":"Tous les genres","Filter by genre":"Filtrer par genre",
+      "WRITERS & THINKERS":"ÉCRIVAINS ET PENSEURS","The people behind the pages":"Les personnes derrière les pages",
+      "Women writers & intellectuals":"Écrivaines et intellectuelles","Writers & thinkers across the world":"Écrivains et penseurs du monde entier",
+      "LITERATURE THROUGH TIME":"LA LITTÉRATURE À TRAVERS LE TEMPS","Movements, periods and turning points":"Mouvements, périodes et tournants",
+      "READ, LISTEN & RESEARCH":"LIRE, ÉCOUTER ET EXPLORER","Digital libraries & free reading":"Bibliothèques numériques et lecture gratuite",
+      "AUTHOR SPOTLIGHT · RUSSIAN LITERATURE":"À L’HONNEUR · LITTÉRATURE RUSSE",
+      "Leo Tolstoy: the human being inside the great story":"Léon Tolstoï : l’être humain au cœur de la grande histoire",
+      "A NOTE ON READING":"UNE NOTE SUR LA LECTURE","The canon is a conversation, not a monument.":"Le canon est une conversation, pas un monument.",
+      "Explore the period":"Explorer la période","Find library access":"Rechercher dans les bibliothèques","Biography & research":"Biographie et recherche",
+      "Free eBook · EPUB / online":"Livre numérique gratuit · EPUB / en ligne","Free text & editions":"Textes et éditions gratuits","Book / publisher information":"Informations sur le livre / l’éditeur"
+    },
+    pt:{
+      "READ IN":"LEIA EM","Choose your language":"Escolha seu idioma","A WORLD OF BOOKS · VOICES · IDEAS":"UM MUNDO DE LIVROS · VOZES · IDEIAS",
+      "Reading is a way of travelling through other minds.":"Ler é viajar por outras formas de pensar.",
+      "Literature preserves memory, invents worlds and questions the present. Explore it through genres, authors, historical periods and works that continue to shape our imagination.":"A literatura preserva a memória, inventa mundos e questiona o presente. Explore-a por meio de gêneros, autores, períodos históricos e obras que continuam a moldar nossa imaginação.",
+      "Search the literary guide":"Buscar no guia literário","Search authors, books, genres, themes…":"Buscar autores, livros, gêneros e temas…","READ BY GENRE":"LEIA POR GÊNERO",
+      "Find your way into literature":"Encontre seu caminho na literatura","All genres":"Todos os gêneros","Filter by genre":"Filtrar por gênero",
+      "WRITERS & THINKERS":"ESCRITORES E PENSADORES","The people behind the pages":"As pessoas por trás das páginas",
+      "Women writers & intellectuals":"Escritoras e intelectuais","Writers & thinkers across the world":"Escritores e pensadores do mundo",
+      "LITERATURE THROUGH TIME":"A LITERATURA AO LONGO DO TEMPO","Movements, periods and turning points":"Movimentos, períodos e momentos decisivos",
+      "READ, LISTEN & RESEARCH":"LEIA, OUÇA E PESQUISE","Digital libraries & free reading":"Bibliotecas digitais e leitura gratuita",
+      "AUTHOR SPOTLIGHT · RUSSIAN LITERATURE":"AUTOR EM DESTAQUE · LITERATURA RUSSA",
+      "Leo Tolstoy: the human being inside the great story":"Liev Tolstói: o ser humano dentro da grande história",
+      "A NOTE ON READING":"UMA NOTA SOBRE A LEITURA","The canon is a conversation, not a monument.":"O cânone é uma conversa, não um monumento.",
+      "Explore the period":"Explore o período","Find library access":"Buscar acesso em bibliotecas","Biography & research":"Biografia e pesquisa",
+      "Free eBook · EPUB / online":"eBook gratuito · EPUB / online","Free text & editions":"Textos e edições gratuitas","Book / publisher information":"Informações do livro / editora"
+    },
+    de:{
+      "READ IN":"LESEN AUF","Choose your language":"Sprache auswählen","A WORLD OF BOOKS · VOICES · IDEAS":"EINE WELT AUS BÜCHERN · STIMMEN · IDEEN",
+      "Reading is a way of travelling through other minds.":"Lesen ist eine Reise durch die Gedanken anderer Menschen.",
+      "Literature preserves memory, invents worlds and questions the present. Explore it through genres, authors, historical periods and works that continue to shape our imagination.":"Literatur bewahrt Erinnerungen, erschafft Welten und hinterfragt die Gegenwart. Entdecken Sie sie anhand von Genres, Autorinnen und Autoren, Epochen und Werken, die unsere Vorstellungskraft bis heute prägen.",
+      "Search the literary guide":"Literaturführer durchsuchen","Search authors, books, genres, themes…":"Autorinnen und Autoren, Bücher, Genres und Themen suchen …","READ BY GENRE":"NACH GENRE LESEN",
+      "Find your way into literature":"Finden Sie Ihren Zugang zur Literatur","All genres":"Alle Genres","Filter by genre":"Nach Genre filtern",
+      "WRITERS & THINKERS":"SCHRIFTSTELLER UND DENKER","The people behind the pages":"Die Menschen hinter den Seiten",
+      "Women writers & intellectuals":"Schriftstellerinnen und Intellektuelle","Writers & thinkers across the world":"Schriftsteller und Denker aus aller Welt",
+      "LITERATURE THROUGH TIME":"LITERATUR IM WANDEL DER ZEIT","Movements, periods and turning points":"Strömungen, Epochen und Wendepunkte",
+      "READ, LISTEN & RESEARCH":"LESEN, HÖREN UND FORSCHEN","Digital libraries & free reading":"Digitale Bibliotheken und kostenloses Lesen",
+      "AUTHOR SPOTLIGHT · RUSSIAN LITERATURE":"AUTORENPORTRÄT · RUSSISCHE LITERATUR",
+      "Leo Tolstoy: the human being inside the great story":"Lew Tolstoi: der Mensch hinter der großen Erzählung",
+      "A NOTE ON READING":"EINE ANMERKUNG ZUM LESEN","The canon is a conversation, not a monument.":"Der Kanon ist ein Gespräch, kein Denkmal.",
+      "Explore the period":"Epoche entdecken","Find library access":"Bibliothekszugang finden","Biography & research":"Biografie und Forschung",
+      "Free eBook · EPUB / online":"Kostenloses E-Book · EPUB / online","Free text & editions":"Kostenlose Texte und Ausgaben","Book / publisher information":"Buch- und Verlagsinformationen"
+    }
+  };
+
+  const local=s=>lang==="es"?(translations[s]||s):(lang==="en"?s:((extraTranslations[lang]||{})[s]||s));
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   let lang="en",activeGenre="all";
-  try{lang=localStorage.getItem("openPlayLanguage")==="es"?"es":"en"}catch{}
-  const t=(en,es)=>lang==="es"?es:en;
+  try{const saved=localStorage.getItem("openPlayLanguage");lang=["en","es","it","fr","pt","de"].includes(saved)?saved:"en"}catch{}
+  const t=(en,es)=>lang==="es"?es:(lang==="en"?en:((extraTranslations[lang]||{})[en]||en));
   const render=()=>{
     const genresHtml=genres.map((g,i)=>'<article class="lit-genre" data-genre-card="'+g.id+'" data-search="'+esc([g.en,g.es,g.descEn,g.descEs,...g.books.flat()].join(" "))+'"><span class="lit-index">0'+(i+1)+' / GENRE</span><h3>'+t(g.en,g.es)+'</h3><p>'+t(g.descEn,g.descEs)+'</p><div class="lit-book-list">'+g.books.map(b=>{const host=b[4]||"";const free=host.includes("gutenberg.org")||host.includes("folger.edu");const label=host.includes("gutenberg.org")?t("Free eBook · EPUB / online","Libro gratis · EPUB / lectura"):host.includes("folger.edu")?t("Free text & editions","Texto y ediciones gratuitas"):t("Book / publisher information","Información del libro / editorial");const library="https://openlibrary.org/search?q="+encodeURIComponent(b[0]+" "+b[1]);return '<div class="lit-book"><strong>'+esc(b[0])+'</strong><small>'+esc(b[1])+' · '+esc(b[2])+'</small><p>'+local(b[3])+'</p><a class="lit-book-edition'+(free?' lit-free-edition':'')+'" href="'+esc(b[4])+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a><a class="lit-book-library" href="'+esc(library)+'" target="_blank" rel="noopener noreferrer">'+t("Find library access","Buscar acceso en bibliotecas")+' ↗</a></div>'}).join("")+'</div></article>').join("");
     const authorCard=(a,i)=>'<article class="lit-author" data-search="'+esc([a[0],a[1],local(a[2]),local(a[3]),a[4]].join(" "))+'"><span class="lit-author-no">'+String(i+1).padStart(2,"0")+'</span><div><h3>'+esc(a[0])+'</h3><p class="lit-author-meta">'+esc(a[1])+' · '+esc(local(a[2]))+'</p><p>'+esc(local(a[3]))+'</p><small>'+esc(a[4])+'</small><a href="'+esc(a[5])+'" target="_blank" rel="noopener noreferrer">'+t("Biography & research","Biografía e investigación")+' ↗</a>'+(a[6]?'<a class="lit-free-pdf" href="'+esc(a[6])+'" target="_blank" rel="noopener noreferrer">'+(a[7]==="ebook"?t("Free eBook · EPUB / online","Libro gratis · EPUB / lectura"):t("Free books · PDF","Libros gratis · PDF"))+' ↗</a>':'<a class="lit-library-link" href="https://openlibrary.org/search?q='+encodeURIComponent(a[0])+'" target="_blank" rel="noopener noreferrer">'+t("Find library access","Buscar acceso en bibliotecas")+' ↗</a>')+'</div></article>';
@@ -152,9 +221,9 @@
     filters.forEach(btn=>btn.addEventListener("click",()=>{activeGenre=btn.dataset.filter;filters.forEach(b=>b.classList.toggle("is-active",b===btn));apply()}));
     apply();
   };
-  const switchLanguage=next=>{lang=next==="es"?"es":"en";document.documentElement.lang=lang;document.querySelectorAll("[data-lit-en][data-lit-es]").forEach(el=>{el.textContent=lang==="es"?el.dataset.litEs:el.dataset.litEn});document.querySelectorAll("[data-literature-lang]").forEach(b=>{const active=b.dataset.literatureLang===lang;b.classList.toggle("is-active",active);b.setAttribute("aria-pressed",String(active))});render()};
+  const switchLanguage=next=>{lang=["en","es","it","fr","pt","de"].includes(next)?next:"en";document.documentElement.lang=lang;document.querySelectorAll("[data-lit-en][data-lit-es]").forEach(el=>{const en=el.dataset.litEn;el.textContent=lang==="es"?el.dataset.litEs:(lang==="en"?en:((extraTranslations[lang]||{})[en]||en))});document.querySelectorAll("[data-literature-lang]").forEach(b=>{const active=b.dataset.literatureLang===lang;b.classList.toggle("is-active",active);b.setAttribute("aria-pressed",String(active))});render()};
   document.querySelectorAll("[data-literature-lang]").forEach(b=>b.addEventListener("click",()=>switchLanguage(b.dataset.literatureLang)));
   document.querySelectorAll("[data-literature-lang]").forEach(b=>b.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();switchLanguage(b.dataset.literatureLang)}}));
-  const edition=document.querySelector("[data-literature-edition]");if(edition)edition.textContent=lang==="es"?"OPEN PLAY · EDICIÓN BILINGÜE":"OPEN PLAY · BILINGUAL EDITION";
+  const edition=document.querySelector("[data-literature-edition]");if(edition)edition.textContent=lang==="es"?"OPEN PLAY · EDICIÓN BILINGÜE":(lang==="en"?"OPEN PLAY · BILINGUAL EDITION":"OPEN PLAY · "+languageNames[lang]);
   switchLanguage(lang);
 })();
