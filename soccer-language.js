@@ -5,6 +5,7 @@
     const panels=section.querySelectorAll('[data-panel]');
     if(!buttons.length||!panels.length) return;
     function setLanguage(language){
+      if(language==="pt-BR")language="pt";
       panels.forEach(panel=>{panel.hidden=panel.dataset.panel!==language;});
       buttons.forEach(button=>{
         const active=button.dataset.language===language;
