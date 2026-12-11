@@ -879,6 +879,207 @@ Object.assign(literatureLocaleDraft["de"],{"Literary history is always being rer
   ]
 };
   for(const [source,values] of Object.entries(genreDescriptionLocales)){["it","fr","pt-BR","de"].forEach((code,index)=>{literatureLocaleDraft[code][source]=values[index]})}
+  const authorAndPlaceLocales={
+  "Romance, social satire and women's agency": [
+    "Romanzo, satira sociale e autonomia femminile",
+    "Roman, satire sociale et autonomie des femmes",
+    "Romance, sátira social e autonomia feminina",
+    "Gesellschaftsroman, Satire und weibliche Selbstbestimmung"
+  ],
+  "Gothic fiction, science, ethics and the birth of science fiction": [
+    "Narrativa gotica, scienza, etica e nascita della fantascienza",
+    "Roman gothique, science, éthique et naissance de la science-fiction",
+    "Ficção gótica, ciência, ética e nascimento da ficção científica",
+    "Schauerliteratur, Wissenschaft, Ethik und die Entstehung der Science-Fiction"
+  ],
+  "Modernism, interior life, feminism and experimental narrative": [
+    "Modernismo, interiorità, femminismo e narrazione sperimentale",
+    "Modernisme, vie intérieure, féminisme et narration expérimentale",
+    "Modernismo, vida interior, feminismo e narrativa experimental",
+    "Modernismus, Innenleben, Feminismus und experimentelles Erzählen"
+  ],
+  "Poetry, education, childhood, grief and Latin American identity": [
+    "Poesia, educazione, infanzia, lutto e identità latinoamericana",
+    "Poésie, éducation, enfance, deuil et identité latino-américaine",
+    "Poesia, educação, infância, luto e identidade latino-americana",
+    "Lyrik, Bildung, Kindheit, Trauer und lateinamerikanische Identität"
+  ],
+  "Psychological fiction, consciousness and existential questions": [
+    "Narrativa psicologica, coscienza e interrogativi esistenziali",
+    "Fiction psychologique, conscience et questions existentielles",
+    "Ficção psicológica, consciência e questões existenciais",
+    "Psychologische Literatur, Bewusstsein und existenzielle Fragen"
+  ],
+  "Historical memory, race, community and the afterlives of slavery": [
+    "Memoria storica, razza, comunità e le eredità della schiavitù",
+    "Mémoire historique, race, communauté et héritages de l’esclavage",
+    "Memória histórica, raça, comunidade e as heranças da escravidão",
+    "Historisches Gedächtnis, Herkunft, Gemeinschaft und die Nachwirkungen der Sklaverei"
+  ],
+  "Historical fiction, family sagas, memory and magical realism": [
+    "Romanzo storico, saghe familiari, memoria e realismo magico",
+    "Roman historique, sagas familiales, mémoire et réalisme magique",
+    "Romance histórico, sagas familiares, memória e realismo mágico",
+    "Historische Romane, Familiensagas, Erinnerung und magischer Realismus"
+  ],
+  "Baroque poetry, theatre, knowledge and women's intellectual rights": [
+    "Poesia barocca, teatro, conoscenza e diritti intellettuali delle donne",
+    "Poésie baroque, théâtre, savoir et droits intellectuels des femmes",
+    "Poesia barroca, teatro, conhecimento e direitos intelectuais das mulheres",
+    "Barocklyrik, Theater, Wissen und die geistigen Rechte von Frauen"
+  ],
+  "Contemporary fiction, migration, feminism and postcolonial identity": [
+    "Narrativa contemporanea, migrazione, femminismo e identità postcoloniale",
+    "Fiction contemporaine, migration, féminisme et identité postcoloniale",
+    "Ficção contemporânea, migração, feminismo e identidade pós-colonial",
+    "Gegenwartsliteratur, Migration, Feminismus und postkoloniale Identität"
+  ],
+  "Feminist writing, medicine, social power and political critique": [
+    "Scrittura femminista, medicina, potere sociale e critica politica",
+    "Écriture féministe, médecine, pouvoir social et critique politique",
+    "Escrita feminista, medicina, poder social e crítica política",
+    "Feministisches Schreiben, Medizin, gesellschaftliche Macht und politische Kritik"
+  ],
+  "Political fiction, environmental justice, inequality and the afterlives of empire": [
+    "Narrativa politica, giustizia ambientale, disuguaglianza ed eredità dell’impero",
+    "Fiction politique, justice environnementale, inégalités et héritages de l’empire",
+    "Ficção política, justiça ambiental, desigualdade e heranças do império",
+    "Politische Literatur, Umweltgerechtigkeit, Ungleichheit und die Nachwirkungen des Imperiums"
+  ],
+  "Embodiment, violence, memory, trauma and the limits of language": [
+    "Corpo, violenza, memoria, trauma e limiti del linguaggio",
+    "Corps, violence, mémoire, traumatisme et limites du langage",
+    "Corpo, violência, memória, trauma e os limites da linguagem",
+    "Körperlichkeit, Gewalt, Erinnerung, Trauma und die Grenzen der Sprache"
+  ],
+  "Tragedy, comedy, history plays and the complexity of human motives": [
+    "Tragedia, commedia, drammi storici e complessità delle motivazioni umane",
+    "Tragédie, comédie, pièces historiques et complexité des motivations humaines",
+    "Tragédia, comédia, peças históricas e a complexidade das motivações humanas",
+    "Tragödie, Komödie, Historienstücke und die Vielschichtigkeit menschlicher Motive"
+  ],
+  "Metaphysical fiction, labyrinths, memory and fantastic literature": [
+    "Narrativa metafisica, labirinti, memoria e letteratura fantastica",
+    "Fiction métaphysique, labyrinthes, mémoire et littérature fantastique",
+    "Ficção metafísica, labirintos, memória e literatura fantástica",
+    "Metaphysische Literatur, Labyrinthe, Erinnerung und fantastische Literatur"
+  ],
+  "Magical realism, political history, memory and the Caribbean": [
+    "Realismo magico, storia politica, memoria e Caraibi",
+    "Réalisme magique, histoire politique, mémoire et Caraïbes",
+    "Realismo mágico, história política, memória e Caribe",
+    "Magischer Realismus, politische Geschichte, Erinnerung und die Karibik"
+  ],
+  "Colonial encounter, oral tradition and African modernity": [
+    "Incontro coloniale, tradizione orale e modernità africana",
+    "Rencontre coloniale, tradition orale et modernité africaine",
+    "Encontro colonial, tradição oral e modernidade africana",
+    "Koloniale Begegnung, mündliche Überlieferung und afrikanische Moderne"
+  ],
+  "Psychological fiction, crime, faith, freedom and moral responsibility": [
+    "Narrativa psicologica, crimine, fede, libertà e responsabilità morale",
+    "Fiction psychologique, crime, foi, liberté et responsabilité morale",
+    "Ficção psicológica, crime, fé, liberdade e responsabilidade moral",
+    "Psychologische Literatur, Verbrechen, Glaube, Freiheit und moralische Verantwortung"
+  ],
+  "Modern alienation, bureaucracy, absurdity and existential anxiety": [
+    "Alienazione moderna, burocrazia, assurdo e angoscia esistenziale",
+    "Aliénation moderne, bureaucratie, absurdité et angoisse existentielle",
+    "Alienação moderna, burocracia, absurdo e angústia existencial",
+    "Moderne Entfremdung, Bürokratie, Absurdität und existenzielle Angst"
+  ],
+  "Dreamlike fiction, urban solitude, music and contemporary Japanese life": [
+    "Narrativa onirica, solitudine urbana, musica e vita giapponese contemporanea",
+    "Fiction onirique, solitude urbaine, musique et vie japonaise contemporaine",
+    "Ficção onírica, solidão urbana, música e vida japonesa contemporânea",
+    "Traumartige Literatur, urbane Einsamkeit, Musik und das heutige Japan"
+  ],
+  "England": [
+    "Inghilterra",
+    "Angleterre",
+    "Inglaterra",
+    "England"
+  ],
+  "Chile": [
+    "Cile",
+    "Chili",
+    "Chile",
+    "Chile"
+  ],
+  "Brazil / Ukraine": [
+    "Brasile / Ucraina",
+    "Brésil / Ukraine",
+    "Brasil / Ucrânia",
+    "Brasilien / Ukraine"
+  ],
+  "United States": [
+    "Stati Uniti",
+    "États-Unis",
+    "Estados Unidos",
+    "Vereinigte Staaten"
+  ],
+  "New Spain / Mexico": [
+    "Nuova Spagna / Messico",
+    "Nouvelle-Espagne / Mexique",
+    "Nova Espanha / México",
+    "Neuspanien / Mexiko"
+  ],
+  "Nigeria": [
+    "Nigeria",
+    "Nigeria",
+    "Nigéria",
+    "Nigeria"
+  ],
+  "Egypt": [
+    "Egitto",
+    "Égypte",
+    "Egito",
+    "Ägypten"
+  ],
+  "Russia": [
+    "Russia",
+    "Russie",
+    "Rússia",
+    "Russland"
+  ],
+  "Argentina": [
+    "Argentina",
+    "Argentine",
+    "Argentina",
+    "Argentinien"
+  ],
+  "Prague / Austro-Hungarian Empire": [
+    "Praga / Impero austro-ungarico",
+    "Prague / Empire austro-hongrois",
+    "Praga / Império Austro-Húngaro",
+    "Prag / Österreichisch-Ungarische Monarchie"
+  ],
+  "Japan": [
+    "Giappone",
+    "Japon",
+    "Japão",
+    "Japan"
+  ],
+  "India": [
+    "India",
+    "Inde",
+    "Índia",
+    "Indien"
+  ],
+  "Colombia": [
+    "Colombia",
+    "Colombie",
+    "Colômbia",
+    "Kolumbien"
+  ],
+  "South Korea": [
+    "Corea del Sud",
+    "Corée du Sud",
+    "Coreia do Sul",
+    "Südkorea"
+  ]
+};
+  for(const [source,values] of Object.entries(authorAndPlaceLocales)){["it","fr","pt-BR","de"].forEach((code,index)=>{literatureLocaleDraft[code][source]=values[index]})}
   const t=(en,es)=>lang==="es"?es:(lang==="en"?en:(literatureLocaleDraft[lang]?.[en]||en));
   const render=()=>{
     const genresHtml=genres.map((g,i)=>'<article class="lit-genre" data-genre-card="'+g.id+'" data-search="'+esc([g.en,g.es,g.descEn,g.descEs,...g.books.flat()].join(" "))+'"><span class="lit-index">0'+(i+1)+' / '+t("GENRE","GÉNERO")+'</span><h3>'+t(g.en,g.es)+'</h3><p>'+t(g.descEn,g.descEs)+'</p><div class="lit-book-list">'+g.books.map(b=>{const host=b[4]||"";const free=host.includes("gutenberg.org")||host.includes("folger.edu");const label=host.includes("gutenberg.org")?t("Free eBook · EPUB / online","Libro gratis · EPUB / lectura"):host.includes("folger.edu")?t("Free text & editions","Texto y ediciones gratuitas"):t("Book / publisher information","Información del libro / editorial");const library="https://openlibrary.org/search?q="+encodeURIComponent(b[0]+" "+b[1]);return '<div class="lit-book"><strong>'+esc(b[0])+'</strong><small>'+esc(b[1])+' · '+esc(b[2])+'</small><p>'+local(b[3])+'</p><a class="lit-book-edition'+(free?' lit-free-edition':'')+'" href="'+esc(b[4])+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a><a class="lit-book-library" href="'+esc(library)+'" target="_blank" rel="noopener noreferrer">'+t("Find library access","Buscar acceso en bibliotecas")+' ↗</a></div>'}).join("")+'</div></article>').join("");
