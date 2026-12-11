@@ -2994,7 +2994,7 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
   };
   const collect = root => {
     if (!root) return;
-    const managedEditorialNode = node => node?.parentElement?.closest("[data-leo-language], #lectura");
+    const managedEditorialNode = node => node?.parentElement?.closest("#lectura");
     if (root.nodeType === Node.TEXT_NODE) {
       if (managedEditorialNode(root)) return;
       const value = normalize(root.nodeValue);
@@ -3014,7 +3014,7 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
     }
     const elements = root.nodeType === Node.ELEMENT_NODE ? [root, ...root.querySelectorAll("*")] : [...root.querySelectorAll("*")];
     elements.forEach(el => {
-      if (el.closest("[data-leo-language], #lectura")) return;
+      if (el.closest("#lectura")) return;
       ["placeholder","aria-label","title","alt"].forEach(attr => {
       const value = el.getAttribute(attr);
       if (value && isKnownTranslation(normalize(value))) {
