@@ -153,6 +153,12 @@
   for (const language of ["it","fr","pt","de"]) Object.assign(translations[language], commonSportsCopy[language]);
 
 
+
+  Object.assign(translations.it,{"BILINGUAL EDITION":"EDIZIONE MULTILINGUE","The artwork on this page is an original editorial graphic, not an archival photograph. / La imagen de esta página es una composición editorial original, no una fotografía de archivo.":"L’immagine di questa pagina è una grafica editoriale originale, non una fotografia d’archivio."});
+  Object.assign(translations.fr,{"BILINGUAL EDITION":"ÉDITION MULTILINGUE","The artwork on this page is an original editorial graphic, not an archival photograph. / La imagen de esta página es una composición editorial original, no una fotografía de archivo.":"L’image de cette page est une création graphique éditoriale originale, et non une photographie d’archive."});
+  Object.assign(translations.pt,{"BILINGUAL EDITION":"EDIÇÃO MULTILÍNGUE","The artwork on this page is an original editorial graphic, not an archival photograph. / La imagen de esta página es una composición editorial original, no una fotografía de archivo.":"A imagem desta página é uma arte editorial original, não uma fotografia de arquivo."});
+  Object.assign(translations.de,{"BILINGUAL EDITION":"MEHRSPRACHIGE AUSGABE","The artwork on this page is an original editorial graphic, not an archival photograph. / La imagen de esta página es una composición editorial original, no una fotografía de archivo.":"Die Abbildung auf dieser Seite ist eine originale redaktionelle Grafik und kein Archivfoto."});
+
   const sportStories = {
     it:{
       "SPORT · CIVIL RIGHTS · CHANGE":"SPORT · DIRITTI CIVILI · CAMBIAMENTO","A game that challenged the old order":"Una partita che mise in discussione il vecchio ordine","1970 · USC VS. ALABAMA":"1970 · USC CONTRO ALABAMA",
@@ -274,7 +280,7 @@
             const key = node.nodeValue.trim();
             if (dict[key]) node.nodeValue = node.nodeValue.replace(key, dict[key]);
           } else if (node.nodeType === 1) {
-            for (const attr of ["placeholder","aria-label","title"]) {
+            for (const attr of ["placeholder","aria-label","title","alt"]) {
               const key = node.getAttribute(attr);
               if (key && dict[key]) node.setAttribute(attr, dict[key]);
             }
@@ -314,6 +320,7 @@
       button.setAttribute("aria-pressed", String(active));
     });
     document.documentElement.lang = language === "pt" ? "pt-BR" : language;
+    document.querySelectorAll("[data-copy=edition]").forEach(el=>{const key="BILINGUAL EDITION";el.textContent=(translations[language]&&translations[language][key])||key;});
     document.querySelectorAll(".soccer-kicker,.archive-intro .soccer-eyebrow,.sports-language-tools .soccer-eyebrow,.soccer-footer span,.soccer-footer a").forEach(el=>{if(!el.dataset.originalText)el.dataset.originalText=el.textContent.trim();const base=el.dataset.originalText;el.textContent=(translations[language]&&translations[language][base])||base;});
     const langGroup=document.querySelector(".millonarios-language");if(langGroup)langGroup.setAttribute("aria-label",({en:"Choose archive language",es:"Elige el idioma del archivo",it:"Scegli la lingua dell’archivio",fr:"Choisir la langue des archives",pt:"Escolha o idioma do arquivo",de:"Sprache des Archivs auswählen"})[language]);
     try { localStorage.setItem("openPlayLanguage", language); } catch {}
