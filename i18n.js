@@ -3587,7 +3587,7 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
     }
     const elements = root.nodeType === Node.ELEMENT_NODE ? [root, ...root.querySelectorAll("*")] : [...root.querySelectorAll("*")];
     elements.forEach(el => {
-      if (el.closest("[data-leo-language], #lectura")) return;
+      if (el.closest("#lectura")) return;
       ["placeholder","aria-label","title","alt"].forEach(attr => {
       const value = el.getAttribute(attr);
       if (value && (dictionary[normalize(value)] || reverseDictionary[normalize(value)] || hasReviewedTranslation(value) || value.startsWith("Visitar fuente oficial: ") || value.startsWith("Visit official source: "))) {
