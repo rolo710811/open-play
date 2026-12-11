@@ -366,6 +366,64 @@
   };
   for (const language of ["it","fr","pt","de"]) Object.assign(translations[language],worldCupCopy[language]);
 
+
+  Object.assign(translations.it,{
+    "USC Today · The game that changed college football ↗":"USC Today · La partita che cambiò il football universitario ↗",
+    "NBA · The pioneers of integration ↗":"NBA · I pionieri dell’integrazione ↗",
+    "NCAA · The history of the association ↗":"NCAA · La storia dell’associazione ↗",
+    "WTA · The story of women's professional tennis ↗":"WTA · La storia del tennis professionistico femminile ↗",
+    "MLB · Jackie Robinson and civil rights ↗":"MLB · Jackie Robinson e i diritti civili ↗",
+    "Formula 1 · The origins of the championship ↗":"Formula 1 · Le origini del campionato ↗",
+    "HISTORY · The Rumble in the Jungle ↗":"HISTORY · The Rumble in the Jungle ↗",
+    "UFC · History of the organisation ↗":"UFC · Storia dell’organizzazione ↗",
+    "Millonarios FC · 1951: The Ballet Azul is born ↗":"Millonarios FC · 1951: nasce il Ballet Azul ↗",
+    "FIFA · Pedernera and the Ballet Azul ↗":"FIFA · Pedernera e il Ballet Azul ↗",
+    "Banco de la República · Cultural and Bibliographic Bulletin ↗":"Banco de la República · Bollettino culturale e bibliografico ↗",
+    "El Espectador · The memories of the Ballet Azul ↗":"El Espectador · I ricordi del Ballet Azul ↗"
+  });
+  Object.assign(translations.fr,{
+    "USC Today · The game that changed college football ↗":"USC Today · Le match qui a changé le football universitaire ↗",
+    "NBA · The pioneers of integration ↗":"NBA · Les pionniers de l’intégration ↗",
+    "NCAA · The history of the association ↗":"NCAA · Histoire de l’association ↗",
+    "WTA · The story of women's professional tennis ↗":"WTA · L’histoire du tennis professionnel féminin ↗",
+    "MLB · Jackie Robinson and civil rights ↗":"MLB · Jackie Robinson et les droits civiques ↗",
+    "Formula 1 · The origins of the championship ↗":"Formula 1 · Les origines du championnat ↗",
+    "HISTORY · The Rumble in the Jungle ↗":"HISTORY · Le Rumble in the Jungle ↗",
+    "UFC · History of the organisation ↗":"UFC · Histoire de l’organisation ↗",
+    "Millonarios FC · 1951: The Ballet Azul is born ↗":"Millonarios FC · 1951 : naissance du Ballet Azul ↗",
+    "FIFA · Pedernera and the Ballet Azul ↗":"FIFA · Pedernera et le Ballet Azul ↗",
+    "Banco de la República · Cultural and Bibliographic Bulletin ↗":"Banco de la República · Bulletin culturel et bibliographique ↗",
+    "El Espectador · The memories of the Ballet Azul ↗":"El Espectador · Les souvenirs du Ballet Azul ↗"
+  });
+  Object.assign(translations.pt,{
+    "USC Today · The game that changed college football ↗":"USC Today · O jogo que mudou o futebol universitário ↗",
+    "NBA · The pioneers of integration ↗":"NBA · Os pioneiros da integração ↗",
+    "NCAA · The history of the association ↗":"NCAA · A história da associação ↗",
+    "WTA · The story of women's professional tennis ↗":"WTA · A história do tênis profissional feminino ↗",
+    "MLB · Jackie Robinson and civil rights ↗":"MLB · Jackie Robinson e os direitos civis ↗",
+    "Formula 1 · The origins of the championship ↗":"Formula 1 · As origens do campeonato ↗",
+    "HISTORY · The Rumble in the Jungle ↗":"HISTORY · O Rumble in the Jungle ↗",
+    "UFC · History of the organisation ↗":"UFC · História da organização ↗",
+    "Millonarios FC · 1951: The Ballet Azul is born ↗":"Millonarios FC · 1951: nasce o Ballet Azul ↗",
+    "FIFA · Pedernera and the Ballet Azul ↗":"FIFA · Pedernera e o Ballet Azul ↗",
+    "Banco de la República · Cultural and Bibliographic Bulletin ↗":"Banco de la República · Boletim Cultural e Bibliográfico ↗",
+    "El Espectador · The memories of the Ballet Azul ↗":"El Espectador · As memórias do Ballet Azul ↗"
+  });
+  Object.assign(translations.de,{
+    "USC Today · The game that changed college football ↗":"USC Today · Das Spiel, das den College Football veränderte ↗",
+    "NBA · The pioneers of integration ↗":"NBA · Die Pioniere der Integration ↗",
+    "NCAA · The history of the association ↗":"NCAA · Die Geschichte des Verbandes ↗",
+    "WTA · The story of women's professional tennis ↗":"WTA · Die Geschichte des professionellen Damentennis ↗",
+    "MLB · Jackie Robinson and civil rights ↗":"MLB · Jackie Robinson und die Bürgerrechte ↗",
+    "Formula 1 · The origins of the championship ↗":"Formula 1 · Die Ursprünge der Weltmeisterschaft ↗",
+    "HISTORY · The Rumble in the Jungle ↗":"HISTORY · Der Rumble in the Jungle ↗",
+    "UFC · History of the organisation ↗":"UFC · Die Geschichte der Organisation ↗",
+    "Millonarios FC · 1951: The Ballet Azul is born ↗":"Millonarios FC · 1951: Das Ballet Azul entsteht ↗",
+    "FIFA · Pedernera and the Ballet Azul ↗":"FIFA · Pedernera und das Ballet Azul ↗",
+    "Banco de la República · Cultural and Bibliographic Bulletin ↗":"Banco de la República · Kultur- und Bibliografie-Bulletin ↗",
+    "El Espectador · The memories of the Ballet Azul ↗":"El Espectador · Erinnerungen an das Ballet Azul ↗"
+  });
+
   const originalStaticText = new WeakMap();
   const originalStaticAttributes = new WeakMap();
   const translateStaticSportsText = language => {
