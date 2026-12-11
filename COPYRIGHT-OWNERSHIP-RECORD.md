@@ -4,7 +4,7 @@
 **Project:** OPEN PLAY / OPEN PLAY CULTURE  
 **Public website:** https://openplayculture.com/  
 **Source repository:** https://github.com/rolo710811/open-play  
-**Project owner / intended rights claimant:** Rolando Camelo  
+**Project owner / intended rights claimant:** Rolando Camelo Rodriguez  
 **Status:** Public project record summarizing the intended ownership claim and evidence practices; not a government registration, a complete chain-of-title opinion, or legal advice.
 
 ## 1. Purpose
@@ -53,7 +53,7 @@ It reserves the rights in OPEN PLAY's original materials while expressly excludi
 
 ## 6. Recommended legal steps
 
-- Confirm the claimant's exact legal name and whether any company or co-owner should be named.
+- Claimant's full legal name confirmed by the project owner: Rolando Camelo Rodriguez. Confirm whether any company or co-owner should also be named before filing.
 - Prepare a work-by-work inventory before filing with CIPO; do not assume one registration automatically covers every separate work or every third-party asset.
 - Consider a Canadian trademark clearance search and legal advice before applying to register OPEN PLAY or its logo.
 - Have a Canadian intellectual-property lawyer review the ownership chain, the website terms, and any AI-assisted or collaborative work.
@@ -69,4 +69,4 @@ It reserves the rights in OPEN PLAY's original materials while expressly excludi
 
 ---
 
-**Important:** This is an evidence-organizing document, not proof that every component is owned by the named claimant. Confirm the exact legal identity and review contributor/third-party rights before submitting any registration or making a legal claim.
+**Important:** This is an evidence-organizing document, not proof that every component is owned by the named claimant. Review contributor/third-party rights and verify the claimant details before submitting any registration or making a legal claim.
