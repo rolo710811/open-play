@@ -1080,6 +1080,129 @@ Object.assign(literatureLocaleDraft["de"],{"Literary history is always being rer
   ]
 };
   for(const [source,values] of Object.entries(authorAndPlaceLocales)){["it","fr","pt-BR","de"].forEach((code,index)=>{literatureLocaleDraft[code][source]=values[index]})}
+  const historyAndResourceLocales={
+  "Ancient worlds": [
+    "Mondi antichi",
+    "Mondes anciens",
+    "Mundos antigos",
+    "Antike Welten"
+  ],
+  "Medieval & Renaissance": [
+    "Medioevo e Rinascimento",
+    "Moyen Âge et Renaissance",
+    "Idade Média e Renascimento",
+    "Mittelalter und Renaissance"
+  ],
+  "Enlightenment & Romanticism": [
+    "Illuminismo e Romanticismo",
+    "Lumières et romantisme",
+    "Iluminismo e Romantismo",
+    "Aufklärung und Romantik"
+  ],
+  "Realism & modernity": [
+    "Realismo e modernità",
+    "Réalisme et modernité",
+    "Realismo e modernidade",
+    "Realismus und Moderne"
+  ],
+  "Modernism & the avant-garde": [
+    "Modernismo e avanguardie",
+    "Modernisme et avant-garde",
+    "Modernismo e vanguardas",
+    "Modernismus und Avantgarde"
+  ],
+  "Contemporary & global voices": [
+    "Voci contemporanee e globali",
+    "Voix contemporaines et mondiales",
+    "Vozes contemporâneas e globais",
+    "Zeitgenössische und globale Stimmen"
+  ],
+  "Epic poetry, oral traditions, Greek tragedy, Sanskrit classics and foundational stories.": [
+    "Poesia epica, tradizioni orali, tragedia greca, classici sanscriti e racconti fondativi.",
+    "Poésie épique, traditions orales, tragédie grecque, classiques sanskrits et récits fondateurs.",
+    "Poesia épica, tradições orais, tragédia grega, clássicos sânscritos e narrativas fundadoras.",
+    "Epische Dichtung, mündliche Überlieferungen, griechische Tragödie, Sanskrit-Klassiker und grundlegende Erzählungen."
+  ],
+  "Manuscripts, courtly love, religious writing, humanism and the revival of classical forms.": [
+    "Manoscritti, amor cortese, scrittura religiosa, umanesimo e rinascita delle forme classiche.",
+    "Manuscrits, amour courtois, écrits religieux, humanisme et renouveau des formes classiques.",
+    "Manuscritos, amor cortês, escrita religiosa, humanismo e retomada das formas clássicas.",
+    "Handschriften, höfische Liebe, religiöse Texte, Humanismus und die Wiederbelebung klassischer Formen."
+  ],
+  "Reason, revolution, the individual, nature and the imagination.": [
+    "Ragione, rivoluzione, individuo, natura e immaginazione.",
+    "Raison, révolution, individu, nature et imagination.",
+    "Razão, revolução, indivíduo, natureza e imaginação.",
+    "Vernunft, Revolution, Individuum, Natur und Vorstellungskraft."
+  ],
+  "Industrial society, class, urban life, psychology and the modern novel.": [
+    "Società industriale, classi sociali, vita urbana, psicologia e romanzo moderno.",
+    "Société industrielle, classes sociales, vie urbaine, psychologie et roman moderne.",
+    "Sociedade industrial, classes sociais, vida urbana, psicologia e romance moderno.",
+    "Industriegesellschaft, soziale Klassen, Stadtleben, Psychologie und moderner Roman."
+  ],
+  "Fragmented time, interior monologue, experimentation and new forms of consciousness.": [
+    "Tempo frammentato, monologo interiore, sperimentazione e nuove forme di coscienza.",
+    "Temps fragmenté, monologue intérieur, expérimentation et nouvelles formes de conscience.",
+    "Tempo fragmentado, monólogo interior, experimentação e novas formas de consciência.",
+    "Fragmentierte Zeit, innerer Monolog, Experimente und neue Bewusstseinsformen."
+  ],
+  "Postcolonial writing, migration, memory, gender, climate and multilingual identities.": [
+    "Scrittura postcoloniale, migrazione, memoria, genere, clima e identità multilingui.",
+    "Écritures postcoloniales, migration, mémoire, genre, climat et identités multilingues.",
+    "Escrita pós-colonial, migração, memória, gênero, clima e identidades multilíngues.",
+    "Postkoloniales Schreiben, Migration, Erinnerung, Geschlecht, Klima und mehrsprachige Identitäten."
+  ],
+  "79,000+ public-domain ebooks; read online or download.": [
+    "Oltre 79.000 ebook di pubblico dominio, da leggere online o scaricare.",
+    "Plus de 79 000 livres numériques du domaine public, à lire en ligne ou à télécharger.",
+    "Mais de 79 mil e-books em domínio público para ler online ou baixar.",
+    "Über 79.000 gemeinfreie E-Books zum Online-Lesen oder Herunterladen."
+  ],
+  "Spanish and Latin American literature, authors and research.": [
+    "Letteratura spagnola e latinoamericana, autori e ricerca.",
+    "Littérature espagnole et latino-américaine, auteurs et recherche.",
+    "Literatura espanhola e latino-americana, autores e pesquisa.",
+    "Spanische und lateinamerikanische Literatur, Autorinnen und Autoren sowie Forschung."
+  ],
+  "Digitized books and magazines; access varies by title and lending status.": [
+    "Libri e riviste digitalizzati; l’accesso varia in base al titolo e alle condizioni di prestito.",
+    "Livres et revues numérisés ; l’accès dépend du titre et des conditions de prêt.",
+    "Livros e revistas digitalizados; o acesso varia conforme o título e as condições de empréstimo.",
+    "Digitalisierte Bücher und Zeitschriften; der Zugang hängt vom Titel und den Ausleihbedingungen ab."
+  ],
+  "A discovery catalogue with digital lending for eligible titles.": [
+    "Catalogo per scoprire libri con prestito digitale per i titoli disponibili.",
+    "Catalogue de découverte proposant le prêt numérique pour les titres admissibles.",
+    "Catálogo para descobrir livros, com empréstimo digital para títulos elegíveis.",
+    "Entdeckungskatalog mit digitaler Ausleihe für verfügbare Titel."
+  ],
+  "Volunteer-read public-domain audiobooks.": [
+    "Audiolibri di pubblico dominio letti da volontari.",
+    "Livres audio du domaine public lus par des bénévoles.",
+    "Audiolivros em domínio público narrados por voluntários.",
+    "Von Freiwilligen gelesene Hörbücher gemeinfreier Werke."
+  ],
+  "Carefully formatted public-domain ebooks in English.": [
+    "Ebook in inglese di pubblico dominio, curati nella formattazione.",
+    "Livres numériques en anglais du domaine public, soigneusement mis en forme.",
+    "E-books em inglês de domínio público, com edição e formatação cuidadosas.",
+    "Sorgfältig formatierte englischsprachige E-Books gemeinfreier Werke."
+  ],
+  "Research library with millions of digitized books; full access varies.": [
+    "Biblioteca di ricerca con milioni di libri digitalizzati; l’accesso completo varia.",
+    "Bibliothèque de recherche comptant des millions de livres numérisés ; l’accès intégral varie.",
+    "Biblioteca de pesquisa com milhões de livros digitalizados; o acesso integral varia.",
+    "Forschungsbibliothek mit Millionen digitalisierter Bücher; der vollständige Zugang ist unterschiedlich geregelt."
+  ],
+  "Research guides, manuscripts, archives and literary collections.": [
+    "Guide di ricerca, manoscritti, archivi e collezioni letterarie.",
+    "Guides de recherche, manuscrits, archives et collections littéraires.",
+    "Guias de pesquisa, manuscritos, arquivos e coleções literárias.",
+    "Forschungsführer, Handschriften, Archive und literarische Sammlungen."
+  ]
+};
+  for(const [source,values] of Object.entries(historyAndResourceLocales)){["it","fr","pt-BR","de"].forEach((code,index)=>{literatureLocaleDraft[code][source]=values[index]})}
   const t=(en,es)=>lang==="es"?es:(lang==="en"?en:(literatureLocaleDraft[lang]?.[en]||en));
   const render=()=>{
     const genresHtml=genres.map((g,i)=>'<article class="lit-genre" data-genre-card="'+g.id+'" data-search="'+esc([g.en,g.es,g.descEn,g.descEs,...g.books.flat()].join(" "))+'"><span class="lit-index">0'+(i+1)+' / '+t("GENRE","GÉNERO")+'</span><h3>'+t(g.en,g.es)+'</h3><p>'+t(g.descEn,g.descEs)+'</p><div class="lit-book-list">'+g.books.map(b=>{const host=b[4]||"";const free=host.includes("gutenberg.org")||host.includes("folger.edu");const label=host.includes("gutenberg.org")?t("Free eBook · EPUB / online","Libro gratis · EPUB / lectura"):host.includes("folger.edu")?t("Free text & editions","Texto y ediciones gratuitas"):t("Book / publisher information","Información del libro / editorial");const library="https://openlibrary.org/search?q="+encodeURIComponent(b[0]+" "+b[1]);return '<div class="lit-book"><strong>'+esc(b[0])+'</strong><small>'+esc(b[1])+' · '+esc(b[2])+'</small><p>'+local(b[3])+'</p><a class="lit-book-edition'+(free?' lit-free-edition':'')+'" href="'+esc(b[4])+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a><a class="lit-book-library" href="'+esc(library)+'" target="_blank" rel="noopener noreferrer">'+t("Find library access","Buscar acceso en bibliotecas")+' ↗</a></div>'}).join("")+'</div></article>').join("");
