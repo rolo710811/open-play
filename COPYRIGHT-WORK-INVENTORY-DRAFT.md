@@ -11,7 +11,13 @@
 
 This inventory separates potentially protectable original expression from third-party materials, facts, ideas, tools and functionality. It is deliberately conservative. Repository history records development activity under the GitHub account `rolo710811`, but a commit author field alone does not prove who created every underlying work or establish a complete chain of title.
 
-OPEN PLAY was developed with AI assistance during planning, drafting, coding, translation, review and iterative changes. The project owner should identify the human creative contributions made to each work and retain evidence of selection, arrangement, substantial editing, original writing, design decisions and testing. Do not claim sole human authorship of material produced entirely by an AI system from prompts alone. Canadian copyright guidance emphasizes human skill and judgment; CIPO also states it does not verify the accuracy of ownership/authorship claims in applications.
+### Project-owner statement: sole human contributor and AI assistance
+
+The project owner has stated that **Rolando Camelo Rodriguez was the only human contributor** to the creation of OPEN PLAY. He describes his professional background as graphic design, advertising/publicity and photography, and confirms that he used information technologies, including artificial intelligence, as support in building code, writing texts and design.
+
+He further states that he provided the creative direction and guidance, reviewed the results, and made the necessary corrections. The precise human contribution must still be documented separately for each candidate work. This statement does not claim human authorship over portions generated entirely by AI and accepted without sufficient original human creative contribution. It also does not establish ownership of third-party materials included, linked, embedded or referenced by the project.
+
+For each work, record the actual human choices and contributions—such as original writing, visual composition, selection and arrangement, substantive editing, translation, code authorship or transformation—rather than relying on the use of prompts or general project supervision alone.
 
 ## A. Candidate works to assess for registration
 
@@ -22,7 +28,7 @@ OPEN PLAY was developed with AI assistance during planning, drafting, coding, tr
 | OP-03 | Cinema Challenge question bank | `cinema-challenge.js` | Literary compilation / individual question text | Candidate compilation. Verify original question wording, human selection/arrangement and factual sourcing. Facts and short phrases alone are not protected. |
 | OP-04 | Culture Challenge question bank | `culture-challenge.js` | Literary compilation / individual question text | Candidate compilation. Same review as OP-03. |
 | OP-05 | Sports Challenge question bank | `sports-challenge.js` | Literary compilation / individual question text | Candidate compilation. Same review as OP-03. |
-| OP-06 | Six-language translation/localization collection | `i18n.js`, plus language-specific page and challenge files | Translations / literary works | Candidate only to the extent human translators exercised sufficient skill and judgment. Record source language, translator/editor, language, review date and AI assistance for each language. |
+| OP-06 | Six-language translation/localization collection | `i18n.js`, plus language-specific page and challenge files | Translations / literary works | Candidate only to the extent human translators exercised sufficient skill and judgment. Record source language, human editing/review, language, review date and AI assistance for each language. |
 | OP-07 | OPEN PLAY logo and original visual identity | `icons/open-play.svg`, `images/openplay/` and related styles | Artistic works | Candidate, subject to identifying the human designer's creative contribution and separating any AI-generated components or stock/library assets. |
 | OP-08 | Original page illustrations and vector compositions | `images/openplay/subjects/`, `images/openplay/editorial/`, `hero-culture-blue.svg` | Artistic works | Candidate by asset. Confirm which were manually designed/edited by a human and which were generated substantially or entirely by AI. |
 | OP-09 | Editorial selection and resource catalogue | `content.json`, `catalogo.js`, `discover.js`, page-specific resource lists | Compilation | Candidate for original selection/arrangement, not ownership of linked resources, facts or the underlying works. |
@@ -35,7 +41,7 @@ OPEN PLAY was developed with AI assistance during planning, drafting, coding, tr
 - Open-licensed works, which remain subject to their individual licence conditions.
 - Facts, historical dates, sports results, rules, general ideas, concepts, methods, systems and functionality.
 - Third-party libraries, frameworks, fonts, embedded services and externally hosted software.
-- Any material created by a contractor, collaborator, translator, designer or photographer unless the relevant ownership/assignment/licence is documented.
+- Any material created by a contractor, collaborator, translator, designer or photographer unless the relevant ownership/assignment/licence is documented. The owner has stated that there were no other human collaborators in creating OPEN PLAY; this exclusion remains relevant to third-party materials and any rights not owned by him.
 - AI-only outputs for which there is no sufficient human creative contribution to claim copyright in the output.
 
 Refer to `rights-register.csv`, `RIGHTS-AUDIT-2026-12-02.md`, `PHOTO-CREDITS-2026-12-02.md` and `SPORTS-PHOTO-CREDITS-2026-12-06.md` for the existing third-party asset review.
@@ -54,8 +60,8 @@ These are useful development records but do not, by themselves, prove that every
 
 1. Original drafts, notes, sketches, source documents and editable design files.
 2. A human-contribution statement for each candidate work: what Rolando Camelo Rodriguez personally wrote, designed, selected, arranged, edited, translated, programmed or substantially transformed.
-3. AI-use record: which tools assisted, which parts were generated, and what human creative changes were made afterward.
-4. Contributor agreements, written copyright assignments, permissions and licences for any work made by another person.
+3. AI-use record: which tools assisted, which parts were generated, and what human creative changes were made afterward. Avoid treating general creative direction or prompting alone as proof of authorship of every generated output.
+4. Contributor agreements, written copyright assignments, permissions and licences for any third-party work included in the project.
 5. First publication date and place for each published work.
 6. A stable dated release archive and screenshots of the corresponding published version.
 7. A final title and category for each separate CIPO application; do not assume the whole website is one registrable work.
@@ -65,16 +71,15 @@ These are useful development records but do not, by themselves, prove that every
 1. **Website software compilation** — prepare a source-code inventory and separate original human-authored material from generated, licensed and standard components.
 2. **Challenge question-bank compilations** — consider one compilation per distinct bank only after reviewing human authorship, originality and the factual-source record.
 3. **Editorial collection** — select specific completed articles or a genuinely original compilation; do not register unfinished shells or claim third-party source material.
-4. **Translation collection** — document the human translator/editor and rights for each language before deciding whether to file separately or as a collection.
+4. **Translation collection** — document the human creative contribution to each language before deciding whether to file separately or as a collection.
 5. **Logo and original illustrations** — file only the artistic works with a defensible human authorship and ownership record.
 
-A Canadian intellectual-property lawyer should review uncertain AI-assisted or collaborative works and the proposed scope of any application.
+A Canadian intellectual-property lawyer should review uncertain AI-assisted works and the proposed scope of any application.
 
 ## F. Details still to be confirmed by the project owner
 
-- Confirm whether any other person contributed original code, writing, questions, translations, design, illustration, photography or editing.
-- Identify which source files and question sets were personally created or substantially edited by Rolando, and which were drafted by AI and accepted with little or no creative revision.
-- Confirm whether any company, collaborator or other person owns or shares rights in any candidate work.
+- Identify which source files, question sets, texts, translations and visual assets were personally created or substantially edited by Rolando, and which were generated by AI and accepted with little or no creative revision.
+- Confirm whether any company or other legal entity owns or shares rights in any candidate work.
 - Confirm the first publication date for each work proposed for registration.
 - Confirm the correct legal mailing address privately when completing the official CIPO application. Do not put a private home address in this public repository document.
 
