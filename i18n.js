@@ -2188,6 +2188,8 @@
     }
     const map = languageDictionaries[lang] || {};
     const spanishKey = reverseDictionary[clean] || clean;
+    let countMatch = clean.match(/^(\\d+) títulos en el directorio$/); if(countMatch) return countMatch[1] + " " + ({it:"titoli nel catalogo",fr:"titres dans le répertoire",pt:"títulos no diretório",de:"Titel im Verzeichnis"})[lang];
+    countMatch = clean.match(/^(\\d+) titles in the directory$/); if(countMatch) return countMatch[1] + " " + ({it:"titoli nel catalogo",fr:"titres dans le répertoire",pt:"títulos no diretório",de:"Titel im Verzeichnis"})[lang];
     if (map[clean]) return map[clean];
     if (map[spanishKey]) return map[spanishKey];
     if (dictionary[clean]) return dictionary[clean];
@@ -2212,7 +2214,7 @@
       const node = walker.currentNode;
       if (managedEditorialNode(node)) continue;
       const value = normalize(node.nodeValue);
-      if (value && (dictionary[value] || reverseDictionary[value] || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value) || value.startsWith("Accesibilidad: ") || value.startsWith("Accessibility: "))) {
+      if (value && (isKnownTranslation(value) || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value))) {
         if (!textNodes.has(node)) textNodes.set(node, node.nodeValue);
       }
     }
@@ -2221,7 +2223,7 @@
       if (el.closest("[data-leo-language], #lectura")) return;
       ["placeholder","aria-label","title","alt"].forEach(attr => {
       const value = el.getAttribute(attr);
-      if (value && (dictionary[normalize(value)] || reverseDictionary[normalize(value)] || value.startsWith("Visitar fuente oficial: ") || value.startsWith("Visit official source: "))) {
+      if (value && isKnownTranslation(normalize(value))) {
         if (!attributeNodes.has(el)) attributeNodes.set(el,{});
         if (!(attr in attributeNodes.get(el))) attributeNodes.get(el)[attr] = value;
       }
