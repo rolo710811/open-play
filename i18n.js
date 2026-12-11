@@ -3527,7 +3527,8 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
           return labels.visit + rest;
         }
       }
-      return clean;
+      // If a reviewed translation is not yet available, prefer the English source over mixed Spanish text.
+      return dictionary[spanish] || clean;
     }
     if (reverseDictionary[clean]) return reverseDictionary[clean];
     let match = clean.match(/^(\d+) titles in the directory$/);
