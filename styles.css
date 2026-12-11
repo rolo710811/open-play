@@ -1405,3 +1405,18 @@ body:has(.curated-design) main{width:100%;max-width:100%;min-width:0;overflow-x:
  .op-nav-card b{font-size:10px}
 }
 @media(max-width:360px){.op-nav-card{min-height:150px}}
+
+
+/* OPEN PLAY Culture — descriptor integrado en todas las versiones del logotipo */
+.brand::after{
+  content:"CULTURE";
+  display:block;
+  margin-top:-2px;
+  padding-left:2px;
+  font:700 8px/1.15 "Manrope",sans-serif;
+  letter-spacing:2.6px;
+  color:#527da4;
+}
+.topbar .brand::after{color:#527da4}
+footer .brand::after{color:#a9c5df}
+@media(max-width:700px){.brand::after{font-size:7px;letter-spacing:2.3px}}
