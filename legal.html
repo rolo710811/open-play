@@ -301,6 +301,21 @@
   if(note){note.hidden=true;note.textContent="";}
   const group=document.querySelector(".legal-switch");
   if(group)group.setAttribute("aria-label",({es:"Selector de idioma",en:"Language selector",it:"Selettore della lingua",fr:"Sélecteur de langue","pt-BR":"Seletor de idioma",de:"Sprachauswahl"})[lang]);
+  const chrome={
+   es:{title:"Políticas y transparencia | OPEN PLAY",description:"Políticas de privacidad, derechos de autor, uso del sitio, fuentes editoriales y accesibilidad de OPEN PLAY.",skip:"Saltar al contenido",home:"Inicio",photo:"Fotografía",community:"Comunidad",main:"← Menú principal",footer:"OPEN PLAY · Cultura, pensamiento y creación",return:"Volver al inicio"},
+   en:{title:"Policies and transparency | OPEN PLAY",description:"OPEN PLAY privacy, copyright, site use, editorial sources and accessibility policies.",skip:"Skip to content",home:"Home",photo:"Photography",community:"Community",main:"← Main menu",footer:"OPEN PLAY · Culture, thought and creation",return:"Back to home"},
+   it:{title:"Politiche e trasparenza | OPEN PLAY",description:"Informativa sulla privacy, diritto d'autore, uso del sito, fonti editoriali e accessibilità di OPEN PLAY.",skip:"Vai al contenuto",home:"Home",photo:"Fotografia",community:"Community",main:"← Menu principale",footer:"OPEN PLAY · Cultura, pensiero e creazione",return:"Torna alla home"},
+   fr:{title:"Politiques et transparence | OPEN PLAY",description:"Politiques d'OPEN PLAY sur la confidentialité, le droit d'auteur, l'utilisation du site, les sources éditoriales et l'accessibilité.",skip:"Aller au contenu",home:"Accueil",photo:"Photographie",community:"Communauté",main:"← Menu principal",footer:"OPEN PLAY · Culture, pensée et création",return:"Retour à l'accueil"},
+   "pt-BR":{title:"Políticas e transparência | OPEN PLAY",description:"Políticas do OPEN PLAY sobre privacidade, direitos autorais, uso do site, fontes editoriais e acessibilidade.",skip:"Pular para o conteúdo",home:"Início",photo:"Fotografia",community:"Comunidade",main:"← Menu principal",footer:"OPEN PLAY · Cultura, pensamento e criação",return:"Voltar ao início"},
+   de:{title:"Richtlinien und Transparenz | OPEN PLAY",description:"Datenschutz, Urheberrecht, Websitenutzung, redaktionelle Quellen und Barrierefreiheit bei OPEN PLAY.",skip:"Zum Inhalt springen",home:"Startseite",photo:"Fotografie",community:"Community",main:"← Hauptmenü",footer:"OPEN PLAY · Kultur, Denken und Kreativität",return:"Zur Startseite"}
+  }[lang];
+  document.title=chrome.title;
+  const description=document.querySelector('meta[name="description"]');if(description)description.content=chrome.description;
+  const skip=document.querySelector(".skip-link");if(skip)skip.textContent=chrome.skip;
+  const nav=document.querySelector(".main-nav");if(nav){const links=nav.querySelectorAll("a");if(links[0])links[0].textContent=chrome.home;if(links[1])links[1].textContent=chrome.photo;if(links[2])links[2].textContent=chrome.community;}
+  const mainLink=document.querySelector(".article-main-menu");if(mainLink)mainLink.textContent=chrome.main;
+  const footerText=document.querySelector(".editorial-footer p");if(footerText)footerText.textContent=chrome.footer;
+  const footerLink=document.querySelector(".editorial-footer small a");if(footerLink)footerLink.textContent=chrome.return;
   try{localStorage.setItem("openPlayLanguage",lang)}catch{}
  }
  buttons.forEach(button=>button.addEventListener("click",()=>setLanguage(button.dataset.legalLanguage)));
