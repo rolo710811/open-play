@@ -437,3 +437,8 @@ body.editorial-page,body:has(.article-page),body:has(.editorial-main),body:has(.
  .leo-editorial-page .article-body{font-size:16px!important;line-height:1.85!important}
  .leo-editorial-page .article-body>p.article-lead{font-size:16px!important;line-height:1.85!important}
 }
+
+/* Six-language editorial selector: keep controls readable on narrow screens. */
+.editorial-top .language-switch{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:5px;max-width:100%;}
+.editorial-top .language-option{white-space:nowrap;padding:6px 8px;}
+@media(max-width:560px){.editorial-top{flex-wrap:wrap;gap:10px}.editorial-top .language-switch{margin-left:0;justify-content:flex-start}}
