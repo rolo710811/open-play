@@ -2953,6 +2953,11 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
   Object.assign(languageDictionaries.fr, reviewedTranslations.fr || {});
   Object.assign(languageDictionaries.pt, reviewedTranslations["pt-BR"] || {});
   Object.assign(languageDictionaries.de, reviewedTranslations.de || {});
+  Object.assign(languageDictionaries.it, {"Video y cine — OPEN PLAY":"Video e cinema — OPEN PLAY","Explora la historia del cine, sus autores, películas y lenguajes audiovisuales.":"Esplora la storia del cinema, i suoi autori, i film e i linguaggi audiovisivi."});
+  Object.assign(languageDictionaries.fr, {"Video y cine — OPEN PLAY":"Vidéo et cinéma — OPEN PLAY","Explora la historia del cine, sus autores, películas y lenguajes audiovisuales.":"Explorez l’histoire du cinéma, ses auteurs, ses films et ses langages audiovisuels."});
+  Object.assign(languageDictionaries.pt, {"Video y cine — OPEN PLAY":"Vídeo e cinema — OPEN PLAY","Explora la historia del cine, sus autores, películas y lenguajes audiovisuales.":"Explore a história do cinema, seus autores, filmes e linguagens audiovisuais."});
+  Object.assign(languageDictionaries.de, {"Video y cine — OPEN PLAY":"Video und Kino — OPEN PLAY","Explora la historia del cine, sus autores, películas y lenguajes audiovisuales.":"Entdecke die Geschichte des Kinos, seine Filmschaffenden, Filme und audiovisuellen Ausdrucksformen."});
+
   const isKnownTranslation = clean => Boolean(dictionary[clean] || reverseDictionary[clean] || Object.values(languageDictionaries).some(map => map[clean] || map[reverseDictionary[clean]]) || clean.startsWith("Accesibilidad: ") || clean.startsWith("Accessibility: ") || clean.startsWith("Visitar fuente oficial: ") || clean.startsWith("Visit official source: "));
   const translateDynamic = (value, lang) => {
     const clean = normalize(value);
@@ -3054,7 +3059,7 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
     const isArticlePage = !!document.querySelector(".article-page") || document.body.classList.contains("editorial-page");
     if (!isArticlePage) document.title = translateDynamic(english ? titleEn : titleEs, lang);
     const description = document.querySelector('meta[name="description"]');
-    if (description && !isArticlePage) description.content = lang==="es" ? descEs : (lang==="en" ? descEn : ({it:"OPEN PLAY: uno spazio per esplorare il pensiero, l’immaginazione e le espressioni culturali.",fr:"OPEN PLAY : un espace pour explorer la pensée, l’imagination et les expressions culturelles.",pt:"OPEN PLAY: um espaço para explorar o pensamento, a imaginação e as expressões culturais.",de:"OPEN PLAY: ein Ort, um Denken, Vorstellungskraft und kulturelle Ausdrucksformen zu entdecken."})[lang]);
+    if (description && !isArticlePage) description.content = translateDynamic(english ? descEn : descEs, lang);
     const languageGroup = document.querySelector(".language-switch");
     if (languageGroup) languageGroup.setAttribute("aria-label", ({es:"Selector de idioma",en:"Language selector",it:"Selettore della lingua",fr:"Sélecteur de langue",pt:"Seletor de idioma",de:"Sprachauswahl"})[lang]);
     controls.forEach(button => {
