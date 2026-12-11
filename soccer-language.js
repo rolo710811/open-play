@@ -14,6 +14,7 @@
       const label=section.querySelector('[data-copy="edition"]');
       if(label) label.textContent=languageNames[language]||languageNames.en;
       document.querySelectorAll('[data-op-sport-language]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.opSportLanguage===language)));
+      if(window.openPlaySportsTranslateStatic)window.openPlaySportsTranslateStatic(language);
       const group=section.querySelector('.millonarios-language');
       if(group)group.setAttribute('aria-label',({en:"Choose article language",es:"Elige el idioma del artículo",it:"Scegli la lingua dell’articolo",fr:"Choisir la langue de l’article",pt:"Escolha o idioma do artigo",de:"Artikelsprache auswählen"})[language]);
       if(section.classList.contains('millonarios-feature')) document.documentElement.lang=language==="pt"?"pt-BR":language;
