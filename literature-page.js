@@ -392,6 +392,12 @@
   Object.assign(extraTranslations.pt,{"Literature, Books & Literary Magazines":"Literatura, livros e revistas literárias"});
   Object.assign(extraTranslations.de,{"Literature, Books & Literary Magazines":"Literatur, Bücher und Literaturzeitschriften"});
 
+
+  Object.assign(extraTranslations.it,{"Colombia":"Colombia","Japan":"Giappone"});
+  Object.assign(extraTranslations.fr,{"Colombia":"Colombie","Japan":"Japon"});
+  Object.assign(extraTranslations.pt,{"Colombia":"Colômbia","Japan":"Japão"});
+  Object.assign(extraTranslations.de,{"Colombia":"Kolumbien","Japan":"Japan"});
+
   const local=s=>lang==="es"?(translations[s]||s):(lang==="en"?s:((extraTranslations[lang]||{})[s]||s));
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   let lang="en",activeGenre="all";
