@@ -5,7 +5,7 @@
 **Public website:** https://openplayculture.com/  
 **Source repository:** https://github.com/rolo710811/open-play  
 **Project owner / intended rights claimant:** Rolando Camelo  
-**Status:** Internal documentation for evidence and legal review; not a government registration or legal opinion.
+**Status:** Public project record summarizing the intended ownership claim and evidence practices; not a government registration, a complete chain-of-title opinion, or legal advice.
 
 ## 1. Purpose
 
