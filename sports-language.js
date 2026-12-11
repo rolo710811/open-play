@@ -156,6 +156,12 @@
       }
     }
   };
+
+  Object.assign(translations.it,{"OPEN PLAY · SPORT · MEMORY · CULTURE":"OPEN PLAY · SPORT · MEMORIA · CULTURA","OPEN PLAY · SPORT & CULTURE":"OPEN PLAY · SPORT E CULTURA","OPEN PLAY · CULTURE, ART, IDEAS & DISCOVERY":"OPEN PLAY · CULTURA, ARTE, IDEE E SCOPERTA","Back to top ↑":"Torna all’inizio ↑"});
+  Object.assign(translations.fr,{"OPEN PLAY · SPORT · MEMORY · CULTURE":"OPEN PLAY · SPORT · MÉMOIRE · CULTURE","OPEN PLAY · SPORT & CULTURE":"OPEN PLAY · SPORT ET CULTURE","OPEN PLAY · CULTURE, ART, IDEAS & DISCOVERY":"OPEN PLAY · CULTURE, ART, IDÉES ET DÉCOUVERTE","Back to top ↑":"Retour en haut ↑"});
+  Object.assign(translations.pt,{"OPEN PLAY · SPORT · MEMORY · CULTURE":"OPEN PLAY · ESPORTE · MEMÓRIA · CULTURA","OPEN PLAY · SPORT & CULTURE":"OPEN PLAY · ESPORTE E CULTURA","OPEN PLAY · CULTURE, ART, IDEAS & DISCOVERY":"OPEN PLAY · CULTURA, ARTE, IDEIAS E DESCOBERTA","Back to top ↑":"Voltar ao topo ↑"});
+  Object.assign(translations.de,{"OPEN PLAY · SPORT · MEMORY · CULTURE":"OPEN PLAY · SPORT · ERINNERUNG · KULTUR","OPEN PLAY · SPORT & CULTURE":"OPEN PLAY · SPORT UND KULTUR","OPEN PLAY · CULTURE, ART, IDEAS & DISCOVERY":"OPEN PLAY · KULTUR, KUNST, IDEEN UND ENTDECKUNGEN","Back to top ↑":"Nach oben ↑"});
+
   cloneEnglishPanels();
 
 
@@ -178,7 +184,7 @@
       button.setAttribute("aria-pressed", String(active));
     });
     document.documentElement.lang = language === "pt" ? "pt-BR" : language;
-    document.querySelectorAll(".soccer-kicker,.archive-intro .soccer-eyebrow").forEach(el=>{if(!el.dataset.originalText)el.dataset.originalText=el.textContent.trim();const base=el.dataset.originalText;el.textContent=(staticLabels[language]&&staticLabels[language][base])||base;});
+    document.querySelectorAll(".soccer-kicker,.archive-intro .soccer-eyebrow,.sports-language-tools .soccer-eyebrow,.soccer-footer span,.soccer-footer a").forEach(el=>{if(!el.dataset.originalText)el.dataset.originalText=el.textContent.trim();const base=el.dataset.originalText;el.textContent=(translations[language]&&translations[language][base])||base;});
     const langGroup=document.querySelector(".millonarios-language");if(langGroup)langGroup.setAttribute("aria-label",({en:"Choose archive language",es:"Elige el idioma del archivo",it:"Scegli la lingua dell’archivio",fr:"Choisir la langue des archives",pt:"Escolha o idioma do arquivo",de:"Sprache des Archivs auswählen"})[language]);
     try { localStorage.setItem("openPlayLanguage", language); } catch {}
   };
