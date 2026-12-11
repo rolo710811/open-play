@@ -813,3 +813,77 @@ button:not(.btn):not(.op-launch):not(.op-chip):not(.op-action){
  #arte-paises .region-index{font-size:22px!important}
 }
 @media(prefers-reduced-motion:reduce){#arte-paises .region-heading .region-icon{transition:none!important}}
+
+
+/* OPEN PLAY — Gallery / Curatorial: mobile banner typography and spacing
+   Scoped to this visual style so the other experiences remain unchanged. */
+@media (max-width:700px){
+  html[data-op-style="gallery"] .hero{
+    display:flex!important;
+    align-items:center!important;
+    min-height:0!important;
+    padding:58px 24px 64px!important;
+  }
+  html[data-op-style="gallery"] .hero-content{
+    width:100%!important;
+    max-width:100%!important;
+    padding:0!important;
+    margin:0!important;
+  }
+  html[data-op-style="gallery"] .hero .eyebrow{
+    font-size:9px!important;
+    line-height:1.6!important;
+    letter-spacing:.12em!important;
+    max-width:100%!important;
+  }
+  html[data-op-style="gallery"] .hero h1{
+    max-width:11ch!important;
+    font-size:clamp(36px,9.2vw,50px)!important;
+    line-height:1.08!important;
+    letter-spacing:-.045em!important;
+    margin:18px 0 20px!important;
+    overflow-wrap:normal!important;
+  }
+  html[data-op-style="gallery"] .hero-quote{
+    max-width:100%!important;
+    margin:16px 0 0!important;
+  }
+  html[data-op-style="gallery"] .hero-quote p{
+    font-size:clamp(15px,4vw,18px)!important;
+    line-height:1.5!important;
+  }
+  html[data-op-style="gallery"] .hero-quote cite{
+    line-height:1.5!important;
+  }
+  html[data-op-style="gallery"] .hero-copy{
+    max-width:100%!important;
+    margin:18px 0 0!important;
+    font-size:15px!important;
+    line-height:1.72!important;
+  }
+  html[data-op-style="gallery"] .hero-actions{
+    display:flex!important;
+    flex-wrap:wrap!important;
+    gap:10px!important;
+    margin-top:22px!important;
+  }
+  html[data-op-style="gallery"] .hero-actions .btn{
+    max-width:100%!important;
+    white-space:normal!important;
+    line-height:1.35!important;
+    text-align:center!important;
+  }
+  html[data-op-style="gallery"] .hero-note{
+    margin-top:22px!important;
+    line-height:1.6!important;
+    letter-spacing:.16em!important;
+  }
+  html[data-op-style="gallery"] .hero-side{
+    display:none!important;
+  }
+  html[data-op-style="gallery"] .hero:after{
+    right:12px!important;
+    bottom:12px!important;
+    font-size:10px!important;
+  }
+}
