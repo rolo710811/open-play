@@ -39,9 +39,14 @@
 <a class="article-main-menu" href="index.html#inicio">← Menú principal</a><div class="legal-switch" role="group" aria-label="Language / Idioma">
 <button type="button" data-legal-language="es" aria-pressed="true">ES</button>
 <button type="button" data-legal-language="en" aria-pressed="false">EN</button>
+<button type="button" data-legal-language="it" aria-pressed="false">IT</button>
+<button type="button" data-legal-language="fr" aria-pressed="false">FR</button>
+<button type="button" data-legal-language="pt-BR" aria-pressed="false">PT-BR</button>
+<button type="button" data-legal-language="de" aria-pressed="false">DE</button>
 </div>
 </header>
 <main id="legal-content" class="legal-main" tabindex="-1">
+<p id="legal-language-note" class="legal-note" hidden></p>
 <div class="legal-language" data-legal-panel="es">
 <p class="eyebrow red">OPEN PLAY · TRANSPARENCIA</p>
 <h1>Políticas, derechos y transparencia</h1>
@@ -152,14 +157,26 @@
 (() => {
  const buttons=[...document.querySelectorAll("[data-legal-language]")];
  const panels=[...document.querySelectorAll("[data-legal-panel]")];
+ const note=document.getElementById("legal-language-note");
+ const labels={
+  it:"Questa pagina legale è attualmente disponibile in spagnolo e inglese. Per questa selezione viene mostrata la versione inglese.",
+  fr:"Cette page juridique est actuellement disponible en espagnol et en anglais. La version anglaise est affichée pour cette langue.",
+  "pt-BR":"Esta página jurídica está disponível atualmente em espanhol e inglês. Para este idioma, a versão em inglês será exibida.",
+  de:"Diese rechtlichen Informationen sind derzeit auf Spanisch und Englisch verfügbar. Für diese Sprachauswahl wird die englische Fassung angezeigt."
+ };
  function setLanguage(lang){
+  lang=["es","en","it","fr","pt-BR","de"].includes(lang)?lang:"es";
   document.documentElement.lang=lang;
-  panels.forEach(panel=>panel.hidden=panel.dataset.legalPanel!==lang);
+  const contentLang=lang==="es"?"es":"en";
+  panels.forEach(panel=>panel.hidden=panel.dataset.legalPanel!==contentLang);
   buttons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.legalLanguage===lang)));
-  try{localStorage.setItem("openPlayLegalLanguage",lang)}catch{}
+  if(note){note.hidden=lang==="es"||lang==="en";note.textContent=labels[lang]||"";}
+  const group=document.querySelector(".legal-switch");
+  if(group)group.setAttribute("aria-label",({es:"Selector de idioma",en:"Language selector",it:"Selettore della lingua",fr:"Sélecteur de langue","pt-BR":"Seletor de idioma",de:"Sprachauswahl"})[lang]);
+  try{localStorage.setItem("openPlayLanguage",lang)}catch{}
  }
  buttons.forEach(button=>button.addEventListener("click",()=>setLanguage(button.dataset.legalLanguage)));
- let initial="es";try{const saved=localStorage.getItem("openPlayLegalLanguage");if(saved==="en"||saved==="es")initial=saved}catch{}
+ let initial="es";try{initial=localStorage.getItem("openPlayLanguage")||"es"}catch{}
  setLanguage(initial);
 })();
 </script>
