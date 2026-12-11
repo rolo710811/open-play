@@ -810,6 +810,75 @@ Object.assign(literatureLocaleDraft["de"],{"Literary history is always being rer
   ]
 };
   for(const [source,values] of Object.entries(bookDescriptionLocales)){["it","fr","pt-BR","de"].forEach((code,index)=>{literatureLocaleDraft[code][source]=values[index]})}
+  const genreDescriptionLocales={
+  "Novels that revisit real periods, political upheavals and the lives behind history.": [
+    "Romanzi che attraversano epoche storiche, sconvolgimenti politici e le vite dietro gli eventi.",
+    "Des romans qui revisitent des périodes historiques, des bouleversements politiques et les vies derrière l’Histoire.",
+    "Romances que revisitam períodos históricos, transformações políticas e as vidas por trás da história.",
+    "Romane, die historische Epochen, politische Umbrüche und die Lebensgeschichten hinter der Geschichte neu beleuchten."
+  ],
+  "Historical testimony, life writing and documentary accounts that help us read the past through human experience.": [
+    "Testimonianze storiche, scritture autobiografiche e resoconti documentari che raccontano il passato attraverso l’esperienza umana.",
+    "Témoignages historiques, récits de vie et documents qui permettent de lire le passé à travers l’expérience humaine.",
+    "Testemunhos históricos, narrativas de vida e relatos documentais que ajudam a compreender o passado pela experiência humana.",
+    "Historische Zeugnisse, Lebensberichte und dokumentarische Darstellungen, die Vergangenheit durch menschliche Erfahrungen erschließen."
+  ],
+  "Desire, intimacy, marriage, longing, heartbreak and the social codes that shape love.": [
+    "Desiderio, intimità, matrimonio, nostalgia, sofferenza amorosa e codici sociali che plasmano l’amore.",
+    "Désir, intimité, mariage, aspiration, chagrin d’amour et codes sociaux qui façonnent les relations.",
+    "Desejo, intimidade, casamento, saudade, desilusão amorosa e os códigos sociais que moldam o amor.",
+    "Begehren, Intimität, Ehe, Sehnsucht, Liebeskummer und gesellschaftliche Normen, die Liebe prägen."
+  ],
+  "Adult literature exploring the body, desire, power, censorship and changing moral codes. Mature themes.": [
+    "Letteratura per adulti che esplora corpo, desiderio, potere, censura e trasformazioni dei codici morali. Temi maturi.",
+    "Littérature pour adultes explorant le corps, le désir, le pouvoir, la censure et l’évolution des normes morales. Thèmes adultes.",
+    "Literatura adulta que explora corpo, desejo, poder, censura e mudanças nos códigos morais. Temas maduros.",
+    "Literatur für Erwachsene über Körper, Begehren, Macht, Zensur und den Wandel moralischer Normen. Themen für ein erwachsenes Publikum."
+  ],
+  "Detectives, forensic clues, moral ambiguity, social violence and the architecture of suspense.": [
+    "Investigatori, indizi forensi, ambiguità morale, violenza sociale e costruzione della suspense.",
+    "Détectives, indices médico-légaux, ambiguïté morale, violence sociale et construction du suspense.",
+    "Detetives, pistas forenses, ambiguidade moral, violência social e construção do suspense.",
+    "Ermittler, forensische Spuren, moralische Mehrdeutigkeit, soziale Gewalt und die Dramaturgie der Spannung."
+  ],
+  "Fear as a mirror of the unconscious, social anxieties, science and the unknown.": [
+    "La paura come specchio dell’inconscio, delle ansie sociali, della scienza e dell’ignoto.",
+    "La peur comme miroir de l’inconscient, des inquiétudes sociales, de la science et de l’inconnu.",
+    "O medo como espelho do inconsciente, das ansiedades sociais, da ciência e do desconhecido.",
+    "Angst als Spiegel des Unbewussten, gesellschaftlicher Sorgen, der Wissenschaft und des Unbekannten."
+  ],
+  "Conflict written for the stage: tragedy, comedy, political theatre and modern identity.": [
+    "Conflitti scritti per il palcoscenico: tragedia, commedia, teatro politico e identità moderna.",
+    "Des conflits écrits pour la scène : tragédie, comédie, théâtre politique et identité moderne.",
+    "Conflitos escritos para o palco: tragédia, comédia, teatro político e identidade moderna.",
+    "Konflikte für die Bühne: Tragödie, Komödie, politisches Theater und moderne Identität."
+  ],
+  "Speculative worlds that test technology, power, ecology, identity and possible futures.": [
+    "Mondi immaginari che mettono alla prova tecnologia, potere, ecologia, identità e futuri possibili.",
+    "Des mondes spéculatifs qui interrogent la technologie, le pouvoir, l’écologie, l’identité et les futurs possibles.",
+    "Mundos especulativos que questionam tecnologia, poder, ecologia, identidade e futuros possíveis.",
+    "Spekulative Welten, die Technologie, Macht, Ökologie, Identität und mögliche Zukünfte hinterfragen."
+  ],
+  "Mythic structures, imagined worlds, folklore and the symbolic language of the marvellous.": [
+    "Strutture mitiche, mondi immaginari, folclore e linguaggio simbolico del meraviglioso.",
+    "Structures mythiques, mondes imaginaires, folklore et langage symbolique du merveilleux.",
+    "Estruturas míticas, mundos imaginários, folclore e a linguagem simbólica do maravilhoso.",
+    "Mythische Strukturen, imaginäre Welten, Folklore und die Symbolsprache des Wunderbaren."
+  ],
+  "Lyric, epic, spoken word and experimental forms: language at its most concentrated.": [
+    "Lirica, epica, poesia orale e forme sperimentali: il linguaggio nella sua massima intensità.",
+    "Poésie lyrique, épique, orale et formes expérimentales : le langage à son plus haut degré de concentration.",
+    "Lírica, épica, poesia falada e formas experimentais: a linguagem em sua forma mais concentrada.",
+    "Lyrik, Epos, Spoken Word und experimentelle Formen: Sprache in ihrer verdichteten Gestalt."
+  ],
+  "Literature as inquiry: politics, identity, ethics, memory and the meaning of being human.": [
+    "La letteratura come indagine su politica, identità, etica, memoria e significato dell’essere umano.",
+    "La littérature comme réflexion sur la politique, l’identité, l’éthique, la mémoire et le sens de l’existence humaine.",
+    "A literatura como investigação sobre política, identidade, ética, memória e o significado de ser humano.",
+    "Literatur als Auseinandersetzung mit Politik, Identität, Ethik, Erinnerung und der Bedeutung des Menschseins."
+  ]
+};
+  for(const [source,values] of Object.entries(genreDescriptionLocales)){["it","fr","pt-BR","de"].forEach((code,index)=>{literatureLocaleDraft[code][source]=values[index]})}
   const t=(en,es)=>lang==="es"?es:(lang==="en"?en:(literatureLocaleDraft[lang]?.[en]||en));
   const render=()=>{
     const genresHtml=genres.map((g,i)=>'<article class="lit-genre" data-genre-card="'+g.id+'" data-search="'+esc([g.en,g.es,g.descEn,g.descEs,...g.books.flat()].join(" "))+'"><span class="lit-index">0'+(i+1)+' / '+t("GENRE","GÉNERO")+'</span><h3>'+t(g.en,g.es)+'</h3><p>'+t(g.descEn,g.descEs)+'</p><div class="lit-book-list">'+g.books.map(b=>{const host=b[4]||"";const free=host.includes("gutenberg.org")||host.includes("folger.edu");const label=host.includes("gutenberg.org")?t("Free eBook · EPUB / online","Libro gratis · EPUB / lectura"):host.includes("folger.edu")?t("Free text & editions","Texto y ediciones gratuitas"):t("Book / publisher information","Información del libro / editorial");const library="https://openlibrary.org/search?q="+encodeURIComponent(b[0]+" "+b[1]);return '<div class="lit-book"><strong>'+esc(b[0])+'</strong><small>'+esc(b[1])+' · '+esc(b[2])+'</small><p>'+local(b[3])+'</p><a class="lit-book-edition'+(free?' lit-free-edition':'')+'" href="'+esc(b[4])+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a><a class="lit-book-library" href="'+esc(library)+'" target="_blank" rel="noopener noreferrer">'+t("Find library access","Buscar acceso en bibliotecas")+' ↗</a></div>'}).join("")+'</div></article>').join("");
