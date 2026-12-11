@@ -627,6 +627,189 @@ Object.assign(literatureLocaleDraft["de"],{"Literary history is always being rer
   Object.assign(literatureLocaleDraft["fr"],{"← Literature & books":"← Littérature et livres","WORDS · MEMORY · IMAGINATION · IDEAS":"MOTS · MÉMOIRE · IMAGINATION · IDÉES","Literature.":"Littérature.","Worlds within words.":"Des mondes au cœur des mots.","A living map of writers, books and literary traditions. Explore by genre, encounter women and men who changed the written word, and follow the histories and ideas that continue to shape our world.":"Une cartographie vivante des auteurs, des livres et des traditions littéraires. Explorez les genres, découvrez les femmes et les hommes qui ont transformé l’écrit et suivez les histoires et les idées qui façonnent encore notre monde.","Explore the library ↓":"Explorez la bibliothèque ↓","READ · QUESTION · IMAGINE · REMEMBER":"LIRE · QUESTIONNER · IMAGINER · SE SOUVENIR","Genres":"Genres","Authors & writers":"Auteurs et autrices","Literary history":"Histoire littéraire","Free reading":"Lecture gratuite","READ IN":"LIRE EN","Choose your language":"Choisissez votre langue","READ · LISTEN · DISCOVER":"LIRE · ÉCOUTER · DÉCOUVRIR","Literature, Books & Literary Magazines":"Littérature, livres et revues littéraires","A curated reading room for classic literature, poetry, digital collections and literary discovery.":"Un espace de lecture sélectionné consacré à la littérature classique, à la poésie, aux collections numériques et à la découverte littéraire.","LITERARY JOURNAL":"REVUE LITTÉRAIRE","The Paris Review":"The Paris Review","Interviews, fiction, poetry and essays from an influential literary quarterly and its online archive.":"Entretiens, fiction, poésie et essais issus d’une revue littéraire trimestrielle influente et de ses archives en ligne.","LITERATURE · REPORTAGE":"LITTÉRATURE · REPORTAGE","Granta":"Granta","International literary magazine publishing new fiction, memoir, reportage and photography.":"Revue littéraire internationale publiant de nouvelles fictions, des mémoires, des reportages et de la photographie.","LITERARY JOURNALISM":"JOURNALISME LITTÉRAIRE","Literary Hub":"Literary Hub","Daily literary news, criticism, author interviews, essays and reading recommendations.":"Actualités littéraires quotidiennes, critiques, entretiens avec des auteurs, essais et recommandations de lecture.","WORLD LITERATURE":"LITTÉRATURE MONDIALE","Words Without Borders":"Words Without Borders","International literature in translation, introducing writers and voices from around the world.":"Littérature internationale en traduction, faisant découvrir des auteurs et des voix du monde entier.","CONTEMPORARY FICTION":"FICTION CONTEMPORAINE","Electric Literature":"Electric Literature","Contemporary fiction, essays, criticism and conversations about reading and writing.":"Fiction contemporaine, essais, critiques et échanges autour de la lecture et de l’écriture.","BOOKS · CULTURE":"LIVRES · CULTURE","The Millions":"The Millions","Literary culture, book criticism, essays and thoughtful conversations about contemporary reading.":"Culture littéraire, critique de livres, essais et échanges approfondis sur la lecture contemporaine.","Access is free for many public-domain works. Borrowing, modern titles and some archive materials may require a library account or depend on copyright and territory.":"De nombreuses œuvres du domaine public sont accessibles gratuitement. L’emprunt, les titres récents et certains documents d’archives peuvent nécessiter un compte de bibliothèque ou dépendre du droit d’auteur et du territoire.","OPEN PLAY · Culture, thought and creation":"OPEN PLAY · Culture, pensée et création","Editorial guide. Links lead to original publishers, archives and cultural institutions. Copyright and availability depend on each work, edition and territory.":"Guide éditorial. Les liens mènent aux éditeurs d’origine, aux archives et aux institutions culturelles. Les droits d’auteur et la disponibilité dépendent de chaque œuvre, édition et territoire.","Privacy, rights & policies":"Confidentialité, droits et politiques","Explore resource ↗":"Explorer la ressource ↗"});
   Object.assign(literatureLocaleDraft["pt-BR"],{"← Literature & books":"← Literatura e livros","WORDS · MEMORY · IMAGINATION · IDEAS":"PALAVRAS · MEMÓRIA · IMAGINAÇÃO · IDEIAS","Literature.":"Literatura.","Worlds within words.":"Mundos dentro das palavras.","A living map of writers, books and literary traditions. Explore by genre, encounter women and men who changed the written word, and follow the histories and ideas that continue to shape our world.":"Um mapa vivo de autores, livros e tradições literárias. Explore os gêneros, conheça mulheres e homens que transformaram a palavra escrita e acompanhe histórias e ideias que continuam moldando nosso mundo.","Explore the library ↓":"Explore a biblioteca ↓","READ · QUESTION · IMAGINE · REMEMBER":"LER · QUESTIONAR · IMAGINAR · LEMBRAR","Genres":"Gêneros","Authors & writers":"Autores e escritoras/es","Literary history":"História da literatura","Free reading":"Leitura gratuita","READ IN":"LEIA EM","Choose your language":"Escolha seu idioma","READ · LISTEN · DISCOVER":"LER · OUVIR · DESCOBRIR","Literature, Books & Literary Magazines":"Literatura, livros e revistas literárias","A curated reading room for classic literature, poetry, digital collections and literary discovery.":"Um espaço de leitura selecionado para literatura clássica, poesia, coleções digitais e descobertas literárias.","LITERARY JOURNAL":"REVISTA LITERÁRIA","The Paris Review":"The Paris Review","Interviews, fiction, poetry and essays from an influential literary quarterly and its online archive.":"Entrevistas, ficção, poesia e ensaios de uma influente revista literária trimestral e de seu arquivo digital.","LITERATURE · REPORTAGE":"LITERATURA · REPORTAGEM","Granta":"Granta","International literary magazine publishing new fiction, memoir, reportage and photography.":"Revista literária internacional que publica ficção inédita, memórias, reportagens e fotografia.","LITERARY JOURNALISM":"JORNALISMO LITERÁRIO","Literary Hub":"Literary Hub","Daily literary news, criticism, author interviews, essays and reading recommendations.":"Notícias literárias diárias, crítica, entrevistas com autores, ensaios e recomendações de leitura.","WORLD LITERATURE":"LITERATURA MUNDIAL","Words Without Borders":"Words Without Borders","International literature in translation, introducing writers and voices from around the world.":"Literatura internacional em tradução, apresentando autores e vozes de todo o mundo.","CONTEMPORARY FICTION":"FICÇÃO CONTEMPORÂNEA","Electric Literature":"Electric Literature","Contemporary fiction, essays, criticism and conversations about reading and writing.":"Ficção contemporânea, ensaios, crítica e conversas sobre leitura e escrita.","BOOKS · CULTURE":"LIVROS · CULTURA","The Millions":"The Millions","Literary culture, book criticism, essays and thoughtful conversations about contemporary reading.":"Cultura literária, crítica de livros, ensaios e conversas reflexivas sobre a leitura contemporânea.","Access is free for many public-domain works. Borrowing, modern titles and some archive materials may require a library account or depend on copyright and territory.":"Muitas obras em domínio público são gratuitas. Empréstimos, títulos recentes e alguns materiais de arquivo podem exigir uma conta de biblioteca ou depender dos direitos autorais e do território.","OPEN PLAY · Culture, thought and creation":"OPEN PLAY · Cultura, pensamento e criação","Editorial guide. Links lead to original publishers, archives and cultural institutions. Copyright and availability depend on each work, edition and territory.":"Guia editorial. Os links levam às editoras originais, aos arquivos e às instituições culturais. Os direitos autorais e a disponibilidade dependem de cada obra, edição e território.","Privacy, rights & policies":"Privacidade, direitos e políticas","Explore resource ↗":"Explorar recurso ↗"});
   Object.assign(literatureLocaleDraft["de"],{"← Literature & books":"← Literatur und Bücher","WORDS · MEMORY · IMAGINATION · IDEAS":"WORTE · ERINNERUNG · VORSTELLUNGSKRAFT · IDEEN","Literature.":"Literatur.","Worlds within words.":"Welten in Worten.","A living map of writers, books and literary traditions. Explore by genre, encounter women and men who changed the written word, and follow the histories and ideas that continue to shape our world.":"Eine lebendige Karte von Autorinnen und Autoren, Büchern und literarischen Traditionen. Entdecke Genres, begegne Menschen, die das geschriebene Wort verändert haben, und folge Geschichten und Ideen, die unsere Welt weiterhin prägen.","Explore the library ↓":"Bibliothek entdecken ↓","READ · QUESTION · IMAGINE · REMEMBER":"LESEN · FRAGEN · FANTASIEREN · ERINNERN","Genres":"Genres","Authors & writers":"Autorinnen und Autoren","Literary history":"Literaturgeschichte","Free reading":"Kostenlos lesen","READ IN":"LESEN AUF","Choose your language":"Sprache auswählen","READ · LISTEN · DISCOVER":"LESEN · HÖREN · ENTDECKEN","Literature, Books & Literary Magazines":"Literatur, Bücher und Literaturzeitschriften","A curated reading room for classic literature, poetry, digital collections and literary discovery.":"Ein kuratierter Leseraum für klassische Literatur, Lyrik, digitale Sammlungen und literarische Entdeckungen.","LITERARY JOURNAL":"LITERATURZEITSCHRIFT","The Paris Review":"The Paris Review","Interviews, fiction, poetry and essays from an influential literary quarterly and its online archive.":"Interviews, Belletristik, Lyrik und Essays aus einer einflussreichen Literaturzeitschrift und ihrem Online-Archiv.","LITERATURE · REPORTAGE":"LITERATUR · REPORTAGE","Granta":"Granta","International literary magazine publishing new fiction, memoir, reportage and photography.":"Internationale Literaturzeitschrift mit neuer Belletristik, Memoiren, Reportagen und Fotografie.","LITERARY JOURNALISM":"LITERARISCHER JOURNALISMUS","Literary Hub":"Literary Hub","Daily literary news, criticism, author interviews, essays and reading recommendations.":"Tägliche Literaturmeldungen, Rezensionen, Autorengespräche, Essays und Leseempfehlungen.","WORLD LITERATURE":"WELTLITERATUR","Words Without Borders":"Words Without Borders","International literature in translation, introducing writers and voices from around the world.":"Internationale Literatur in Übersetzung, die Autorinnen, Autoren und Stimmen aus aller Welt vorstellt.","CONTEMPORARY FICTION":"GEGENWARTSLITERATUR","Electric Literature":"Electric Literature","Contemporary fiction, essays, criticism and conversations about reading and writing.":"Gegenwartsliteratur, Essays, Kritik und Gespräche über Lesen und Schreiben.","BOOKS · CULTURE":"BÜCHER · KULTUR","The Millions":"The Millions","Literary culture, book criticism, essays and thoughtful conversations about contemporary reading.":"Literaturkultur, Buchkritik, Essays und fundierte Gespräche über das zeitgenössische Lesen.","Access is free for many public-domain works. Borrowing, modern titles and some archive materials may require a library account or depend on copyright and territory.":"Viele gemeinfreie Werke sind kostenlos zugänglich. Ausleihen, moderne Titel und manche Archivmaterialien können ein Bibliothekskonto erfordern oder von Urheberrecht und Gebiet abhängen.","OPEN PLAY · Culture, thought and creation":"OPEN PLAY · Kultur, Denken und Kreativität","Editorial guide. Links lead to original publishers, archives and cultural institutions. Copyright and availability depend on each work, edition and territory.":"Redaktioneller Leitfaden. Die Links führen zu Originalverlagen, Archiven und Kultureinrichtungen. Urheberrecht und Verfügbarkeit hängen vom jeweiligen Werk, der Ausgabe und dem Gebiet ab.","Privacy, rights & policies":"Datenschutz, Rechte und Richtlinien","Explore resource ↗":"Ressource entdecken ↗"});
+  const bookDescriptionLocales={
+  "A vast portrait of society, war, family and moral change in Napoleonic Europe.": [
+    "Un ampio ritratto della società, della guerra, della famiglia e del cambiamento morale nell’Europa napoleonica.",
+    "Un vaste portrait de la société, de la guerre, de la famille et des transformations morales dans l’Europe napoléonienne.",
+    "Um amplo retrato da sociedade, da guerra, da família e das mudanças morais na Europa napoleônica.",
+    "Ein weitreichendes Porträt von Gesellschaft, Krieg, Familie und moralischem Wandel im napoleonischen Europa."
+  ],
+  "Revolution, sacrifice and social inequality in London and Paris.": [
+    "Rivoluzione, sacrificio e disuguaglianza sociale a Londra e Parigi.",
+    "Révolution, sacrifice et inégalités sociales à Londres et à Paris.",
+    "Revolução, sacrifício e desigualdade social em Londres e Paris.",
+    "Revolution, Opfer und soziale Ungleichheit in London und Paris."
+  ],
+  "A murder mystery and intellectual labyrinth set in a medieval abbey.": [
+    "Un giallo e un labirinto intellettuale ambientati in un’abbazia medievale.",
+    "Une enquête criminelle et un labyrinthe intellectuel dans une abbaye médiévale.",
+    "Um mistério de assassinato e um labirinto intelectual ambientados em uma abadia medieval.",
+    "Ein Kriminalrätsel und intellektuelles Labyrinth in einer mittelalterlichen Abtei."
+  ],
+  "A foundational work of historical inquiry, travel and cultural encounter.": [
+    "Un’opera fondamentale di ricerca storica, viaggio e incontro tra culture.",
+    "Une œuvre fondatrice de l’enquête historique, du voyage et de la rencontre des cultures.",
+    "Uma obra fundamental de investigação histórica, viagem e encontro entre culturas.",
+    "Ein grundlegendes Werk historischer Forschung, des Reisens und der kulturellen Begegnung."
+  ],
+  "A rigorous account of conflict, power and political decision-making in ancient Greece.": [
+    "Un’analisi rigorosa del conflitto, del potere e delle decisioni politiche nell’antica Grecia.",
+    "Un récit rigoureux des conflits, du pouvoir et des décisions politiques dans la Grèce antique.",
+    "Um relato rigoroso sobre conflitos, poder e decisões políticas na Grécia Antiga.",
+    "Eine fundierte Darstellung von Konflikten, Macht und politischen Entscheidungen im antiken Griechenland."
+  ],
+  "A first-person account of slavery, literacy, resistance and the struggle for freedom.": [
+    "Una testimonianza in prima persona sulla schiavitù, l’alfabetizzazione, la resistenza e la lotta per la libertà.",
+    "Un témoignage à la première personne sur l’esclavage, l’alphabétisation, la résistance et la lutte pour la liberté.",
+    "Um relato em primeira pessoa sobre escravidão, alfabetização, resistência e luta pela liberdade.",
+    "Ein Bericht aus erster Hand über Sklaverei, Bildung, Widerstand und den Kampf um Freiheit."
+  ],
+  "A sharp comedy of manners about love, class, judgement and independence.": [
+    "Una brillante commedia di costume su amore, classe sociale, giudizio e indipendenza.",
+    "Une fine comédie de mœurs sur l’amour, les classes sociales, le jugement et l’indépendance.",
+    "Uma perspicaz comédia de costumes sobre amor, classe social, julgamento e independência.",
+    "Eine scharfzüngige Gesellschaftskomödie über Liebe, Klasse, Urteile und Unabhängigkeit."
+  ],
+  "A woman's search for autonomy, dignity and emotional truth.": [
+    "La ricerca di una donna dell’autonomia, della dignità e della verità emotiva.",
+    "La quête d’une femme pour l’autonomie, la dignité et la vérité des sentiments.",
+    "A busca de uma mulher por autonomia, dignidade e verdade emocional.",
+    "Die Suche einer Frau nach Selbstbestimmung, Würde und emotionaler Wahrheit."
+  ],
+  "A dark, unsettling exploration of passion, memory and obsession.": [
+    "Un’esplorazione cupa e inquietante della passione, della memoria e dell’ossessione.",
+    "Une exploration sombre et troublante de la passion, de la mémoire et de l’obsession.",
+    "Uma exploração sombria e perturbadora da paixão, da memória e da obsessão.",
+    "Eine düstere, verstörende Erkundung von Leidenschaft, Erinnerung und Besessenheit."
+  ],
+  "A historically influential, controversial novel for the study of erotic writing and censorship.": [
+    "Un romanzo storico e controverso, importante per lo studio della scrittura erotica e della censura.",
+    "Un roman historique et controversé, important pour l’étude de l’écriture érotique et de la censure.",
+    "Um romance historicamente influente e controverso para o estudo da escrita erótica e da censura.",
+    "Ein historisch einflussreicher, umstrittener Roman zur Erforschung erotischer Literatur und Zensur."
+  ],
+  "A disturbing literary study of desire, power and consent in a nineteenth-century context.": [
+    "Un inquietante studio letterario sul desiderio, il potere e il consenso nel contesto del XIX secolo.",
+    "Une étude littéraire troublante du désir, du pouvoir et du consentement au XIXe siècle.",
+    "Um estudo literário inquietante sobre desejo, poder e consentimento no contexto do século XIX.",
+    "Eine verstörende literarische Untersuchung von Begehren, Macht und Einvernehmen im 19. Jahrhundert."
+  ],
+  "The detective story as observation, deduction and narrative puzzle.": [
+    "Il racconto poliziesco come osservazione, deduzione e enigma narrativo.",
+    "Le récit policier comme exercice d’observation, de déduction et d’énigme narrative.",
+    "A narrativa policial como exercício de observação, dedução e enigma narrativo.",
+    "Die Detektivgeschichte als Spiel aus Beobachtung, Schlussfolgerung und erzählerischem Rätsel."
+  ],
+  "A psychological investigation of guilt, poverty, justice and responsibility.": [
+    "Un’indagine psicologica sulla colpa, la povertà, la giustizia e la responsabilità.",
+    "Une exploration psychologique de la culpabilité, de la pauvreté, de la justice et de la responsabilité.",
+    "Uma investigação psicológica sobre culpa, pobreza, justiça e responsabilidade.",
+    "Eine psychologische Untersuchung von Schuld, Armut, Gerechtigkeit und Verantwortung."
+  ],
+  "A foundational detective novel told through conflicting witnesses.": [
+    "Un romanzo poliziesco fondamentale, narrato attraverso testimonianze contraddittorie.",
+    "Un roman policier fondateur raconté à travers des témoignages contradictoires.",
+    "Um romance policial fundamental, narrado por meio de depoimentos conflitantes.",
+    "Ein wegweisender Kriminalroman, erzählt durch widersprüchliche Zeugenaussagen."
+  ],
+  "Creation, responsibility and the ethics of scientific ambition.": [
+    "Creazione, responsabilità ed etica dell’ambizione scientifica.",
+    "Création, responsabilité et éthique de l’ambition scientifique.",
+    "Criação, responsabilidade e ética da ambição científica.",
+    "Schöpfung, Verantwortung und die Ethik wissenschaftlichen Ehrgeizes."
+  ],
+  "An epistolary novel about contagion, modernity, sexuality and fear.": [
+    "Un romanzo epistolare su contagio, modernità, sessualità e paura.",
+    "Un roman épistolaire sur la contagion, la modernité, la sexualité et la peur.",
+    "Um romance epistolar sobre contágio, modernidade, sexualidade e medo.",
+    "Ein Briefroman über Ansteckung, Moderne, Sexualität und Angst."
+  ],
+  "An ambiguous ghost story about perception, repression and uncertainty.": [
+    "Una storia di fantasmi ambigua su percezione, rimozione e incertezza.",
+    "Une histoire de fantômes ambiguë sur la perception, le refoulement et l’incertitude.",
+    "Uma história de fantasmas ambígua sobre percepção, repressão e incerteza.",
+    "Eine vieldeutige Geistergeschichte über Wahrnehmung, Verdrängung und Ungewissheit."
+  ],
+  "A tragedy of thought, power, grief and the difficulty of action.": [
+    "Una tragedia sul pensiero, il potere, il lutto e la difficoltà di agire.",
+    "Une tragédie de la pensée, du pouvoir, du deuil et de la difficulté d’agir.",
+    "Uma tragédia sobre pensamento, poder, luto e a dificuldade de agir.",
+    "Eine Tragödie über Denken, Macht, Trauer und die Schwierigkeit zu handeln."
+  ],
+  "A landmark modern drama about marriage, freedom and social expectations.": [
+    "Un dramma moderno fondamentale sul matrimonio, la libertà e le aspettative sociali.",
+    "Une œuvre majeure du théâtre moderne sur le mariage, la liberté et les attentes sociales.",
+    "Uma obra marcante do drama moderno sobre casamento, liberdade e expectativas sociais.",
+    "Ein Schlüsselwerk des modernen Dramas über Ehe, Freiheit und gesellschaftliche Erwartungen."
+  ],
+  "A comedy that exposes class performance and Victorian respectability.": [
+    "Una commedia che smaschera le convenzioni di classe e il decoro vittoriano.",
+    "Une comédie qui dévoile les jeux de classe et les codes de respectabilité victoriens.",
+    "Uma comédia que expõe as encenações de classe e a respeitabilidade vitoriana.",
+    "Eine Komödie, die Klassendarstellung und viktorianische Wohlanständigkeit entlarvt."
+  ],
+  "A journey through time that questions class and human evolution.": [
+    "Un viaggio nel tempo che mette in discussione le classi sociali e l’evoluzione umana.",
+    "Un voyage dans le temps qui interroge les classes sociales et l’évolution humaine.",
+    "Uma viagem no tempo que questiona as classes sociais e a evolução humana.",
+    "Eine Zeitreise, die Klassenverhältnisse und die menschliche Evolution hinterfragt."
+  ],
+  "Invasion fiction that reflects imperial anxiety and technological vulnerability.": [
+    "Un racconto d’invasione che riflette l’ansia imperiale e la vulnerabilità tecnologica.",
+    "Un récit d’invasion qui reflète l’angoisse impériale et la vulnérabilité technologique.",
+    "Uma ficção de invasão que reflete a ansiedade imperial e a vulnerabilidade tecnológica.",
+    "Eine Invasionsgeschichte, die imperiale Ängste und technologische Verwundbarkeit widerspiegelt."
+  ],
+  "Scientific imagination, exploration and the limits of progress.": [
+    "Immaginazione scientifica, esplorazione e limiti del progresso.",
+    "Imagination scientifique, exploration et limites du progrès.",
+    "Imaginação científica, exploração e limites do progresso.",
+    "Wissenschaftliche Vorstellungskraft, Entdeckungsreisen und die Grenzen des Fortschritts."
+  ],
+  "A playful philosophical journey through language, logic and identity.": [
+    "Un viaggio filosofico e giocoso attraverso il linguaggio, la logica e l’identità.",
+    "Un voyage philosophique et ludique à travers le langage, la logique et l’identité.",
+    "Uma jornada filosófica e lúdica pela linguagem, pela lógica e pela identidade.",
+    "Eine spielerisch-philosophische Reise durch Sprache, Logik und Identität."
+  ],
+  "A modern fairy tale about courage, friendship and belonging.": [
+    "Una fiaba moderna sul coraggio, l’amicizia e il senso di appartenenza.",
+    "Un conte moderne sur le courage, l’amitié et le sentiment d’appartenance.",
+    "Um conto de fadas moderno sobre coragem, amizade e pertencimento.",
+    "Ein modernes Märchen über Mut, Freundschaft und Zugehörigkeit."
+  ],
+  "An epic of homecoming, memory, hospitality and human endurance.": [
+    "Un’epopea sul ritorno a casa, la memoria, l’ospitalità e la resistenza umana.",
+    "Une épopée du retour au foyer, de la mémoire, de l’hospitalité et de l’endurance humaine.",
+    "Uma epopeia sobre o retorno ao lar, a memória, a hospitalidade e a resistência humana.",
+    "Ein Epos über Heimkehr, Erinnerung, Gastfreundschaft und menschliche Ausdauer."
+  ],
+  "A radically expansive voice on democracy, body, nature and the self.": [
+    "Una voce radicalmente ampia su democrazia, corpo, natura e identità personale.",
+    "Une voix d’une ampleur radicale sur la démocratie, le corps, la nature et le moi.",
+    "Uma voz de alcance radical sobre democracia, corpo, natureza e o eu.",
+    "Eine radikal weit gespannte Stimme über Demokratie, Körper, Natur und das Selbst."
+  ],
+  "A sequence that transforms love, time, beauty and mortality into form.": [
+    "Una sequenza che trasforma amore, tempo, bellezza e mortalità in forma poetica.",
+    "Une suite qui donne forme à l’amour, au temps, à la beauté et à la mortalité.",
+    "Uma sequência que transforma amor, tempo, beleza e mortalidade em forma poética.",
+    "Eine Folge von Gedichten, die Liebe, Zeit, Schönheit und Sterblichkeit in Form verwandelt."
+  ],
+  "A personal form of thinking that helped invent the modern essay.": [
+    "Una forma personale di pensiero che contribuì alla nascita del saggio moderno.",
+    "Une forme personnelle de réflexion qui a contribué à inventer l’essai moderne.",
+    "Uma forma pessoal de pensamento que ajudou a criar o ensaio moderno.",
+    "Eine persönliche Denkform, die zur Entstehung des modernen Essays beitrug."
+  ],
+  "A foundational work of cultural criticism, history and political thought.": [
+    "Un’opera fondamentale di critica culturale, storia e pensiero politico.",
+    "Une œuvre fondatrice de critique culturelle, d’histoire et de pensée politique.",
+    "Uma obra fundamental de crítica cultural, história e pensamento político.",
+    "Ein grundlegendes Werk der Kulturkritik, Geschichtsschreibung und politischen Theorie."
+  ]
+};
+  for(const [source,values] of Object.entries(bookDescriptionLocales)){["it","fr","pt-BR","de"].forEach((code,index)=>{literatureLocaleDraft[code][source]=values[index]})}
   const t=(en,es)=>lang==="es"?es:(lang==="en"?en:(literatureLocaleDraft[lang]?.[en]||en));
   const render=()=>{
     const genresHtml=genres.map((g,i)=>'<article class="lit-genre" data-genre-card="'+g.id+'" data-search="'+esc([g.en,g.es,g.descEn,g.descEs,...g.books.flat()].join(" "))+'"><span class="lit-index">0'+(i+1)+' / '+t("GENRE","GÉNERO")+'</span><h3>'+t(g.en,g.es)+'</h3><p>'+t(g.descEn,g.descEs)+'</p><div class="lit-book-list">'+g.books.map(b=>{const host=b[4]||"";const free=host.includes("gutenberg.org")||host.includes("folger.edu");const label=host.includes("gutenberg.org")?t("Free eBook · EPUB / online","Libro gratis · EPUB / lectura"):host.includes("folger.edu")?t("Free text & editions","Texto y ediciones gratuitas"):t("Book / publisher information","Información del libro / editorial");const library="https://openlibrary.org/search?q="+encodeURIComponent(b[0]+" "+b[1]);return '<div class="lit-book"><strong>'+esc(b[0])+'</strong><small>'+esc(b[1])+' · '+esc(b[2])+'</small><p>'+local(b[3])+'</p><a class="lit-book-edition'+(free?' lit-free-edition':'')+'" href="'+esc(b[4])+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a><a class="lit-book-library" href="'+esc(library)+'" target="_blank" rel="noopener noreferrer">'+t("Find library access","Buscar acceso en bibliotecas")+' ↗</a></div>'}).join("")+'</div></article>').join("");
