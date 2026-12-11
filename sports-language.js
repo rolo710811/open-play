@@ -340,6 +340,36 @@
     "FIXTURES · TOURNAMENTS · CALENDARS":"SPIELE · TURNIERE · KALENDER","Upcoming events":"Kommende Veranstaltungen","Consult official calendars and fixture lists. Schedules change; always verify dates and kick-off times with the organiser.":"Nutzen Sie offizielle Kalender und Spielpläne. Termine können sich ändern; prüfen Sie Datum und Anstoßzeit stets beim Veranstalter.","Upcoming matches and official calendar.":"Kommende Spiele und offizieller Kalender.","Italian league match calendar and results.":"Spielplan und Ergebnisse der italienischen Liga.","Spanish league schedule and match information.":"Spielplan und Informationen zur spanischen Liga.","German league fixtures and matchday information.":"Spielplan und Informationen zu den Spieltagen der deutschen Liga.","French league fixtures and competition information.":"Spielplan und Wettbewerbsinformationen aus Frankreich.","Colombian professional football tournaments and notices.":"Turniere und Mitteilungen des kolumbianischen Profifußballs."
   });
 
+
+  const originalStaticText = new WeakMap();
+  const originalStaticAttributes = new WeakMap();
+  const translateStaticSportsText = language => {
+    const dictionary = translations[language] || {};
+    const visit = node => {
+      if (node.nodeType === 3) {
+        if (!originalStaticText.has(node)) originalStaticText.set(node,node.nodeValue);
+        const original = originalStaticText.get(node), key = original.trim();
+        if (key && dictionary[key]) node.nodeValue = original.replace(key,dictionary[key]);
+        else if (key) node.nodeValue = original;
+      } else if (node.nodeType === 1) {
+        if (node.closest && node.closest("[data-panel]")) return;
+        if (!originalStaticAttributes.has(node)) originalStaticAttributes.set(node,{});
+        const saved = originalStaticAttributes.get(node);
+        for (const attr of ["alt","title","aria-label","placeholder"]) {
+          if (node.hasAttribute(attr)) {
+            if (!(attr in saved)) saved[attr] = node.getAttribute(attr);
+            const key = saved[attr];
+            if (dictionary[key]) node.setAttribute(attr,dictionary[key]);
+            else node.setAttribute(attr,key);
+          }
+        }
+        [...node.childNodes].forEach(visit);
+      }
+    };
+    visit(document.body);
+  };
+  window.openPlaySportsTranslateStatic = translateStaticSportsText;
+
   const cloneEnglishPanels = () => {
     const originals = [...document.querySelectorAll('[data-panel="en"]')];
     for (const language of ["it","fr","pt","de"]) {
@@ -397,6 +427,7 @@
       button.setAttribute("aria-pressed", String(active));
     });
     document.documentElement.lang = language === "pt" ? "pt-BR" : language;
+    translateStaticSportsText(language);
     document.querySelectorAll("[data-copy=edition]").forEach(el=>{const key="BILINGUAL EDITION";el.textContent=(translations[language]&&translations[language][key])||key;});
     document.querySelectorAll(".soccer-kicker,.archive-intro .soccer-eyebrow,.sports-language-tools .soccer-eyebrow,.soccer-footer span,.soccer-footer a").forEach(el=>{if(!el.dataset.originalText)el.dataset.originalText=el.textContent.trim();const base=el.dataset.originalText;el.textContent=(translations[language]&&translations[language][base])||base;});
     const langGroup=document.querySelector(".millonarios-language");if(langGroup)langGroup.setAttribute("aria-label",({en:"Choose archive language",es:"Elige el idioma del archivo",it:"Scegli la lingua dell’archivio",fr:"Choisir la langue des archives",pt:"Escolha o idioma do arquivo",de:"Sprache des Archivs auswählen"})[language]);
