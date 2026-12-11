@@ -518,6 +518,7 @@
   };
   document.querySelectorAll("[data-op-sport-language]").forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.opSportLanguage)));
   document.querySelectorAll("[data-language]").forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.language)));
-  const savedLanguage = (() => { try { return localStorage.getItem("openPlayLanguage"); } catch { return null; } })();
+  let savedLanguage = (() => { try { return localStorage.getItem("openPlayLanguage"); } catch { return null; } })();
+  if (savedLanguage === "pt-BR") savedLanguage = "pt";
   setLanguage(["en","es","it","fr","pt","de"].includes(savedLanguage) ? savedLanguage : (document.documentElement.lang === "es" ? "es" : "en"));
 })();
