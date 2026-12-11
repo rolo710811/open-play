@@ -165,6 +165,72 @@
     }
   };
 
+
+  Object.assign(extraTranslations.it,{
+    "Historical fiction":"Narrativa storica","History, biography & memoir":"Storia, biografia e memorie","Love & relationships":"Amore e relazioni","Erotic literature · 18+":"Letteratura erotica · 18+","Crime, mystery & noir":"Giallo, mistero e noir","Horror & the gothic":"Horror e gotico","Drama & theatre":"Dramma e teatro","Science fiction":"Fantascienza","Fantasy & myth":"Fantasy e mito","Poetry":"Poesia","Essays, ideas & philosophy":"Saggi, idee e filosofia",
+    "Novels that revisit real periods, political upheavals and the lives behind history.":"Romanzi che attraversano epoche reali, sconvolgimenti politici e vite dietro la storia.",
+    "Historical testimony, life writing and documentary accounts that help us read the past through human experience.":"Testimonianze storiche, scritture autobiografiche e resoconti documentari che raccontano il passato attraverso l’esperienza umana.",
+    "Desire, intimacy, marriage, longing, heartbreak and the social codes that shape love.":"Desiderio, intimità, matrimonio, nostalgia, sofferenza amorosa e codici sociali che plasmano l’amore.",
+    "Adult literature exploring the body, desire, power, censorship and changing moral codes. Mature themes.":"Letteratura per adulti che esplora il corpo, il desiderio, il potere, la censura e i cambiamenti morali. Temi per adulti.",
+    "Detectives, forensic clues, moral ambiguity, social violence and the architecture of suspense.":"Investigatori, indizi, ambiguità morale, violenza sociale e costruzione della suspense.",
+    "Fear as a mirror of the unconscious, social anxieties, science and the unknown.":"La paura come specchio dell’inconscio, delle ansie sociali, della scienza e dell’ignoto.",
+    "Conflict written for the stage: tragedy, comedy, political theatre and modern identity.":"Conflitti scritti per il palcoscenico: tragedia, commedia, teatro politico e identità moderna.",
+    "Speculative worlds that test technology, power, ecology, identity and possible futures.":"Mondi immaginari che mettono alla prova tecnologia, potere, ecologia, identità e futuri possibili.",
+    "Mythic structures, imagined worlds, folklore and the symbolic language of the marvellous.":"Strutture mitiche, mondi immaginari, folklore e linguaggio simbolico del meraviglioso.",
+    "Lyric, epic, spoken word and experimental forms: language at its most concentrated.":"Lirica, epica, poesia orale e forme sperimentali: il linguaggio nella sua massima concentrazione.",
+    "Literature as inquiry: politics, identity, ethics, memory and the meaning of being human.":"La letteratura come indagine: politica, identità, etica, memoria e significato dell’essere umano.",
+    "Ancient worlds":"Mondi antichi","Medieval & Renaissance":"Medioevo e Rinascimento","Enlightenment & Romanticism":"Illuminismo e Romanticismo","Realism & modernity":"Realismo e modernità","Modernism & the avant-garde":"Modernismo e avanguardie","Contemporary & global voices":"Voci contemporanee e globali",
+    "England":"Inghilterra","United States":"Stati Uniti","New Spain / Mexico":"Nuova Spagna / Messico","Egypt":"Egitto","Russia":"Russia","Argentina":"Argentina","Prague / Austro-Hungarian Empire":"Praga / Impero austro-ungarico"
+  });
+  Object.assign(extraTranslations.fr,{
+    "Historical fiction":"Roman historique","History, biography & memoir":"Histoire, biographie et mémoires","Love & relationships":"Amour et relations","Erotic literature · 18+":"Littérature érotique · 18+","Crime, mystery & noir":"Crime, mystère et roman noir","Horror & the gothic":"Horreur et gothique","Drama & theatre":"Drame et théâtre","Science fiction":"Science-fiction","Fantasy & myth":"Fantastique et mythes","Poetry":"Poésie","Essays, ideas & philosophy":"Essais, idées et philosophie",
+    "Novels that revisit real periods, political upheavals and the lives behind history.":"Des romans qui revisitent des périodes historiques, des bouleversements politiques et les vies qui se cachent derrière l’Histoire.",
+    "Historical testimony, life writing and documentary accounts that help us read the past through human experience.":"Témoignages historiques, récits de vie et documents qui éclairent le passé à travers l’expérience humaine.",
+    "Desire, intimacy, marriage, longing, heartbreak and the social codes that shape love.":"Désir, intimité, mariage, nostalgie, chagrin et codes sociaux qui façonnent l’amour.",
+    "Adult literature exploring the body, desire, power, censorship and changing moral codes. Mature themes.":"Littérature pour adultes explorant le corps, le désir, le pouvoir, la censure et l’évolution des normes morales. Thèmes adultes.",
+    "Detectives, forensic clues, moral ambiguity, social violence and the architecture of suspense.":"Enquêteurs, indices, ambiguïté morale, violence sociale et construction du suspense.",
+    "Fear as a mirror of the unconscious, social anxieties, science and the unknown.":"La peur comme miroir de l’inconscient, des angoisses sociales, de la science et de l’inconnu.",
+    "Conflict written for the stage: tragedy, comedy, political theatre and modern identity.":"Conflits écrits pour la scène : tragédie, comédie, théâtre politique et identité moderne.",
+    "Speculative worlds that test technology, power, ecology, identity and possible futures.":"Des mondes imaginaires qui interrogent la technologie, le pouvoir, l’écologie, l’identité et les futurs possibles.",
+    "Mythic structures, imagined worlds, folklore and the symbolic language of the marvellous.":"Structures mythiques, mondes imaginaires, folklore et langage symbolique du merveilleux.",
+    "Lyric, epic, spoken word and experimental forms: language at its most concentrated.":"Poésie lyrique, épique, orale et formes expérimentales : le langage dans sa forme la plus dense.",
+    "Literature as inquiry: politics, identity, ethics, memory and the meaning of being human.":"La littérature comme réflexion : politique, identité, éthique, mémoire et sens de l’expérience humaine.",
+    "Ancient worlds":"Mondes anciens","Medieval & Renaissance":"Moyen Âge et Renaissance","Enlightenment & Romanticism":"Lumières et romantisme","Realism & modernity":"Réalisme et modernité","Modernism & the avant-garde":"Modernisme et avant-gardes","Contemporary & global voices":"Voix contemporaines et mondiales",
+    "England":"Angleterre","United States":"États-Unis","New Spain / Mexico":"Nouvelle-Espagne / Mexique","Egypt":"Égypte","Russia":"Russie","Argentina":"Argentine","Prague / Austro-Hungarian Empire":"Prague / Empire austro-hongrois"
+  });
+  Object.assign(extraTranslations.pt,{
+    "Historical fiction":"Ficção histórica","History, biography & memoir":"História, biografia e memórias","Love & relationships":"Amor e relacionamentos","Erotic literature · 18+":"Literatura erótica · 18+","Crime, mystery & noir":"Crime, mistério e noir","Horror & the gothic":"Terror e literatura gótica","Drama & theatre":"Drama e teatro","Science fiction":"Ficção científica","Fantasy & myth":"Fantasia e mito","Poetry":"Poesia","Essays, ideas & philosophy":"Ensaios, ideias e filosofia",
+    "Novels that revisit real periods, political upheavals and the lives behind history.":"Romances que revisitam períodos históricos, transformações políticas e as vidas por trás da história.",
+    "Historical testimony, life writing and documentary accounts that help us read the past through human experience.":"Testemunhos históricos, relatos de vida e registros documentais que nos ajudam a compreender o passado pela experiência humana.",
+    "Desire, intimacy, marriage, longing, heartbreak and the social codes that shape love.":"Desejo, intimidade, casamento, saudade, desilusão e os códigos sociais que moldam o amor.",
+    "Adult literature exploring the body, desire, power, censorship and changing moral codes. Mature themes.":"Literatura adulta que explora o corpo, o desejo, o poder, a censura e as mudanças nos códigos morais. Temas adultos.",
+    "Detectives, forensic clues, moral ambiguity, social violence and the architecture of suspense.":"Detetives, pistas, ambiguidades morais, violência social e a construção do suspense.",
+    "Fear as a mirror of the unconscious, social anxieties, science and the unknown.":"O medo como espelho do inconsciente, das ansiedades sociais, da ciência e do desconhecido.",
+    "Conflict written for the stage: tragedy, comedy, political theatre and modern identity.":"Conflitos escritos para o palco: tragédia, comédia, teatro político e identidade moderna.",
+    "Speculative worlds that test technology, power, ecology, identity and possible futures.":"Mundos especulativos que questionam tecnologia, poder, ecologia, identidade e futuros possíveis.",
+    "Mythic structures, imagined worlds, folklore and the symbolic language of the marvellous.":"Estruturas míticas, mundos imaginários, folclore e a linguagem simbólica do maravilhoso.",
+    "Lyric, epic, spoken word and experimental forms: language at its most concentrated.":"Lírica, épica, poesia falada e formas experimentais: a linguagem em sua expressão mais concentrada.",
+    "Literature as inquiry: politics, identity, ethics, memory and the meaning of being human.":"A literatura como investigação: política, identidade, ética, memória e o significado de ser humano.",
+    "Ancient worlds":"Mundos antigos","Medieval & Renaissance":"Idade Média e Renascimento","Enlightenment & Romanticism":"Iluminismo e Romantismo","Realism & modernity":"Realismo e modernidade","Modernism & the avant-garde":"Modernismo e vanguardas","Contemporary & global voices":"Vozes contemporâneas e globais",
+    "England":"Inglaterra","United States":"Estados Unidos","New Spain / Mexico":"Nova Espanha / México","Egypt":"Egito","Russia":"Rússia","Argentina":"Argentina","Prague / Austro-Hungarian Empire":"Praga / Império Austro-Húngaro"
+  });
+  Object.assign(extraTranslations.de,{
+    "Historical fiction":"Historische Romane","History, biography & memoir":"Geschichte, Biografie und Memoiren","Love & relationships":"Liebe und Beziehungen","Erotic literature · 18+":"Erotische Literatur · ab 18","Crime, mystery & noir":"Krimi, Mystery und Noir","Horror & the gothic":"Horror und Schauerliteratur","Drama & theatre":"Drama und Theater","Science fiction":"Science-Fiction","Fantasy & myth":"Fantasy und Mythos","Poetry":"Lyrik","Essays, ideas & philosophy":"Essays, Ideen und Philosophie",
+    "Novels that revisit real periods, political upheavals and the lives behind history.":"Romane, die historische Epochen, politische Umbrüche und die Lebensgeschichten hinter der Geschichte neu beleuchten.",
+    "Historical testimony, life writing and documentary accounts that help us read the past through human experience.":"Historische Zeugnisse, Lebensberichte und Dokumentationen, die Vergangenheit durch menschliche Erfahrungen erschließen.",
+    "Desire, intimacy, marriage, longing, heartbreak and the social codes that shape love.":"Begehren, Nähe, Ehe, Sehnsucht, Liebeskummer und die gesellschaftlichen Regeln, die Liebe prägen.",
+    "Adult literature exploring the body, desire, power, censorship and changing moral codes. Mature themes.":"Literatur für Erwachsene über Körper, Begehren, Macht, Zensur und den Wandel moralischer Normen. Themen für Erwachsene.",
+    "Detectives, forensic clues, moral ambiguity, social violence and the architecture of suspense.":"Ermittler, Spuren, moralische Mehrdeutigkeit, gesellschaftliche Gewalt und die Dramaturgie der Spannung.",
+    "Fear as a mirror of the unconscious, social anxieties, science and the unknown.":"Angst als Spiegel des Unbewussten, gesellschaftlicher Sorgen, der Wissenschaft und des Unbekannten.",
+    "Conflict written for the stage: tragedy, comedy, political theatre and modern identity.":"Bühnenkonflikte: Tragödie, Komödie, politisches Theater und moderne Identität.",
+    "Speculative worlds that test technology, power, ecology, identity and possible futures.":"Gedankenwelten, die Technologie, Macht, Ökologie, Identität und mögliche Zukünfte hinterfragen.",
+    "Mythic structures, imagined worlds, folklore and the symbolic language of the marvellous.":"Mythische Strukturen, erfundene Welten, Folklore und die Symbolsprache des Wunderbaren.",
+    "Lyric, epic, spoken word and experimental forms: language at its most concentrated.":"Lyrik, Epos, Spoken Word und experimentelle Formen: Sprache in ihrer verdichteten Gestalt.",
+    "Literature as inquiry: politics, identity, ethics, memory and the meaning of being human.":"Literatur als Erkenntnissuche: Politik, Identität, Ethik, Erinnerung und die Bedeutung des Menschseins.",
+    "Ancient worlds":"Antike Welten","Medieval & Renaissance":"Mittelalter und Renaissance","Enlightenment & Romanticism":"Aufklärung und Romantik","Realism & modernity":"Realismus und Moderne","Modernism & the avant-garde":"Modernismus und Avantgarde","Contemporary & global voices":"Zeitgenössische und globale Stimmen",
+    "England":"England","United States":"Vereinigte Staaten","New Spain / Mexico":"Neuspanien / Mexiko","Egypt":"Ägypten","Russia":"Russland","Argentina":"Argentinien","Prague / Austro-Hungarian Empire":"Prag / Österreich-Ungarische Monarchie"
+  });
+
   const local=s=>lang==="es"?(translations[s]||s):(lang==="en"?s:((extraTranslations[lang]||{})[s]||s));
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   let lang="en",activeGenre="all";
