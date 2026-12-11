@@ -374,6 +374,18 @@
     "results":"Ergebnisse","England":"England","Chile":"Chile","Brazil / Ukraine":"Brasilien / Ukraine","United States":"Vereinigte Staaten","New Spain / Mexico":"Neuspanien / Mexiko","Nigeria":"Nigeria","Egypt":"Ägypten","India":"Indien","South Korea":"Südkorea","Russia":"Russland","Argentina":"Argentinien","Prague / Austro-Hungarian Empire":"Prag / Österreichisch-Ungarische Monarchie"
   });
 
+
+  const finishingTranslations={
+    "A genre is not a closed box: many works cross boundaries. Use these paths as invitations to read, compare and discover.":["Un genere non è una categoria chiusa: molte opere superano i confini. Questi percorsi sono inviti a leggere, confrontare e scoprire.","Un genre n’est pas une catégorie fermée : de nombreuses œuvres en franchissent les limites. Ces parcours invitent à lire, comparer et découvrir.","Um gênero não é uma categoria fechada: muitas obras atravessam fronteiras. Estes caminhos são convites para ler, comparar e descobrir.","Ein Genre ist keine geschlossene Kategorie: Viele Werke überschreiten Grenzen. Diese Wege laden zum Lesen, Vergleichen und Entdecken ein."],
+    "Women writers are part of the literary canon, not a separate footnote. This growing selection places voices from different continents, languages and periods in conversation.":["Le scrittrici fanno parte del canone letterario, non sono una nota a margine. Questa selezione in crescita mette in dialogo voci di continenti, lingue ed epoche diverse.","Les femmes écrivaines font partie du canon littéraire ; elles n’en sont pas une simple note de bas de page. Cette sélection grandissante fait dialoguer des voix de continents, de langues et d’époques différents.","As escritoras fazem parte do cânone literário; não são uma nota de rodapé à parte. Esta seleção em expansão coloca em diálogo vozes de diferentes continentes, idiomas e épocas.","Schriftstellerinnen gehören zum literarischen Kanon und sind keine Randnotiz. Diese wachsende Auswahl bringt Stimmen aus verschiedenen Kontinenten, Sprachen und Epochen miteinander ins Gespräch."],
+    "A selection of women whose work reshaped literary language, political thought and cultural memory.":["Una selezione di donne che hanno trasformato il linguaggio letterario, il pensiero politico e la memoria culturale.","Une sélection de femmes dont l’œuvre a transformé le langage littéraire, la pensée politique et la mémoire culturelle.","Uma seleção de mulheres cujo trabalho transformou a linguagem literária, o pensamento político e a memória cultural.","Eine Auswahl von Frauen, deren Werk Literatursprache, politisches Denken und kulturelles Gedächtnis geprägt hat."],
+    "Access depends on each title's copyright status, country and lending terms. Public-domain works are free to read; newer titles may be available only as previews or library loans.":["L’accesso dipende dai diritti di ciascun titolo, dal paese e dalle condizioni di prestito. Le opere di pubblico dominio sono gratuite; i titoli più recenti possono essere disponibili solo in anteprima o tramite prestito bibliotecario.","L’accès dépend du statut des droits d’auteur de chaque titre, du pays et des conditions de prêt. Les œuvres du domaine public sont gratuites ; les titres récents peuvent être proposés uniquement en aperçu ou en prêt en bibliothèque.","O acesso depende da situação dos direitos autorais de cada título, do país e das condições de empréstimo. Obras em domínio público são gratuitas; títulos mais recentes podem estar disponíveis apenas em prévias ou empréstimos de bibliotecas.","Der Zugang hängt vom Urheberrechtsstatus des jeweiligen Titels, vom Land und von den Ausleihbedingungen ab. Gemeinfreie Werke sind kostenlos; neuere Titel sind möglicherweise nur als Vorschau oder über Bibliotheksausleihe verfügbar."],
+    "Editorial portrait illustration of Leo Tolstoy":["Illustrazione editoriale di Lev Tolstoj","Illustration éditoriale de Léon Tolstoï","Ilustração editorial de Liev Tolstói","Redaktionelle Porträtillustration von Lew Tolstoi"],
+    "Read War and Peace · Project Gutenberg ↗":["Leggi Guerra e pace · Project Gutenberg ↗","Lire Guerre et Paix · Project Gutenberg ↗","Leia Guerra e Paz · Project Gutenberg ↗","Krieg und Frieden lesen · Project Gutenberg ↗"],
+    "Free books · PDF":["Libri gratuiti · PDF","Livres gratuits · PDF","Livros gratuitos · PDF","Kostenlose Bücher · PDF"]
+  };
+  Object.entries(finishingTranslations).forEach(([key,v])=>{extraTranslations.it[key]=v[0];extraTranslations.fr[key]=v[1];extraTranslations.pt[key]=v[2];extraTranslations.de[key]=v[3];});
+
   const local=s=>lang==="es"?(translations[s]||s):(lang==="en"?s:((extraTranslations[lang]||{})[s]||s));
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   let lang="en",activeGenre="all";
@@ -424,7 +436,7 @@
         const visible=genreOk&&searchOk;
         card.hidden=!visible;if(visible)shown++;
       });
-      root.querySelector("#lit-count").textContent=t(shown+" results","Resultados: "+shown);
+      root.querySelector("#lit-count").textContent=lang==="es"?"Resultados: "+shown:(lang==="en"?shown+" results":shown+" "+((extraTranslations[lang]||{}).results||"results"));
     };
     search.addEventListener("input",apply);
     filters.forEach(btn=>btn.addEventListener("click",()=>{activeGenre=btn.dataset.filter;filters.forEach(b=>b.classList.toggle("is-active",b===btn));apply()}));
