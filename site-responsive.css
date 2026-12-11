@@ -767,3 +767,8 @@ header.editorial-top > .search-wrap input{
     padding-top: 12px !important;
   }
 }
+
+/* Six-language selector: retain the existing visual language while allowing compact wrapping. */
+.language-switch{display:flex;flex-wrap:wrap;align-items:center;gap:5px;max-width:100%;}
+.language-switch .language-option{white-space:nowrap;min-height:36px;padding:5px 8px;}
+@media(max-width:760px){.topbar .language-switch{justify-content:flex-start;flex-wrap:wrap;max-width:100%;}}
