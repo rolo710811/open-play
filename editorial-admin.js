@@ -81,7 +81,7 @@ async function persistPost(status){
  msg("Saving article…");
  let result;
  if(currentPostId)result=await db.from("editorial_posts").update(payload).eq("id",currentPostId).select().single();
- else result=await db.from("editorial_posts").insert(payload).select().single();
+ else result=await db.from("editorial_posts").insert({...payload,author_id:user.id}).select().single();
  if(result.error){msg("Save failed: "+result.error.message);return;}
  currentPostId=result.data.id;$("post-id").value=currentPostId;$("editor-heading").textContent="Edit article";$("post-form").dataset.published=String(status==="published");
  const sourceTranslation={post_id:currentPostId,language:source,title,excerpt:payload.excerpt,body,status:status==="published"?"approved":"draft",updated_at:new Date().toISOString(),approved_at:status==="published"?new Date().toISOString():null};
