@@ -140,3 +140,72 @@ body.hilo-rojo-page main .op-blog-hero .op-blog-subtitle{color:#34566d!important
 @media(max-width:650px){
  body.hilo-rojo-page main .op-blog-article{padding:24px 20px!important}
 }
+
+/* Hilo Rojo: isolate editorial colors from OPEN PLAY's global style presets */
+html[data-op-style] body.hilo-rojo-page,
+body.hilo-rojo-page{
+  background:#0b1522!important;
+  color:#173b56!important;
+  color-scheme:dark!important;
+}
+html[data-op-style] body.hilo-rojo-page .op-blog-main{
+  background:transparent!important;
+}
+html[data-op-style] body.hilo-rojo-page .op-blog-hero{
+  background:linear-gradient(145deg,#c5dce9 0%,#d8e8f0 55%,#b9d3e2 100%)!important;
+}
+html[data-op-style] body.hilo-rojo-page .op-blog-hero .op-blog-tagline,
+html[data-op-style] body.hilo-rojo-page .op-blog-hero .op-blog-subtitle{
+  color:#173b56!important;
+  -webkit-text-fill-color:#173b56!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
+html[data-op-style] body.hilo-rojo-page .op-blog-article{
+  background:#d8e7ef!important;
+  border:1px solid #91b4c9!important;
+  border-radius:16px!important;
+  padding:clamp(28px,4vw,42px)!important;
+  max-width:790px!important;
+  min-height:0!important;
+  height:auto!important;
+}
+html[data-op-style] body.hilo-rojo-page .op-blog-article p,
+html[data-op-style] body.hilo-rojo-page .op-blog-article p#intro-opening,
+html[data-op-style] body.hilo-rojo-page .op-blog-article p#intro-p2,
+html[data-op-style] body.hilo-rojo-page .op-blog-article p#intro-p3{
+  display:block!important;
+  visibility:visible!important;
+  opacity:1!important;
+  color:#173b56!important;
+  -webkit-text-fill-color:#173b56!important;
+  font-family:Georgia,"Times New Roman",serif!important;
+  font-size:18px!important;
+  line-height:1.85!important;
+  max-width:68ch!important;
+  margin:0 0 20px!important;
+}
+html[data-op-style] body.hilo-rojo-page .op-blog-article .op-blog-opening:first-letter{
+  float:none!important;
+  font:inherit!important;
+  color:inherit!important;
+  padding:0!important;
+}
+html[data-op-style] body.hilo-rojo-page .op-blog-article h2,
+html[data-op-style] body.hilo-rojo-page .op-blog-posts>h2,
+html[data-op-style] body.hilo-rojo-page .op-published-post h3{
+  color:#102b45!important;
+  -webkit-text-fill-color:#102b45!important;
+}
+html[data-op-style] body.hilo-rojo-page .op-blog-eyebrow{
+  color:#315e7a!important;
+  -webkit-text-fill-color:#315e7a!important;
+}
+html[data-op-style] body.hilo-rojo-page .op-blog-byline p,
+html[data-op-style] body.hilo-rojo-page .op-published-post p{
+  color:#173b56!important;
+  -webkit-text-fill-color:#173b56!important;
+}
+@media(max-width:650px){
+ html[data-op-style] body.hilo-rojo-page .op-blog-article{padding:24px 20px!important}
+}
