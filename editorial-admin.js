@@ -6,6 +6,12 @@ const db=window.supabase.createClient(cfg.url,cfg.publishableKey);
 const $=id=>document.getElementById(id);
 const languages=[["es","Español"],["en","English"],["it","Italiano"],["fr","Français"],["pt-BR","Português (Brasil)"],["de","Deutsch"]];
 const currentBlog="el-hilo-rojo";
+const sections=[["el-hilo-rojo","El Hilo Rojo"],["featured","Featured"],["art","Art"],["photography","Photography"],["cinema","Cinema"],["music","Music"],["design","Design"],["history","History"],["literature","Literature"],["science","Science"],["technology","Technology"],["sports","Sports"],["culture","Culture"]];
+const sectionLabel=()=>sections.find(x=>x[0]===val("post-section"))?.[1]||"OPEN PLAY";
+const editor=()=>$("post-body-editor");
+function syncEditor(){ $("post-body").value=editor().innerHTML.trim(); }
+function safeEditorHtml(html){const doc=new DOMParser().parseFromString(html||"","text/html");const allowed=new Set(["P","BR","H2","H3","STRONG","B","EM","I","UL","OL","LI","BLOCKQUOTE","A"]);const walk=node=>{[...node.childNodes].forEach(child=>{if(child.nodeType===1){if(!allowed.has(child.tagName)){child.replaceWith(...child.childNodes);return;}[...child.attributes].forEach(a=>{if(child.tagName!=="A"||a.name!=="href"||!/^https?:\\/\\//i.test(a.value))child.removeAttribute(a.name);});walk(child);}else if(child.nodeType!==3)child.remove();});};walk(doc.body);return doc.body.innerHTML;}
+
 let user=null,currentPostId=null,postRows=[];
 const msg=(s)=>$("studio-message").textContent=s||"";
 const slugify=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,180);
@@ -45,7 +51,7 @@ function fillSourceTranslation(){
 }
 async function loadPosts(){
  msg("Loading articles…");$("post-list").replaceChildren();
- const {data,error}=await db.from("editorial_posts").select("*").eq("blog_slug",currentBlog).order("updated_at",{ascending:false}).limit(100);
+ const {data,error}=await db.from("editorial_posts").select("*").eq("section_slug",val("post-section")||"el-hilo-rojo").order("updated_at",{ascending:false}).limit(100);
  if(error){msg("Could not load articles: "+error.message);return;}
  postRows=data||[];msg("");
  if(!postRows.length){const p=document.createElement("p");p.className="muted";p.textContent="No articles yet. Create the first one."; $("post-list").append(p);return;}
@@ -58,7 +64,7 @@ async function loadPosts(){
 }
 function resetEditor(){
  currentPostId=null;$("post-id").value="";$("post-form").dataset.published="false";
- ["post-title","post-slug","post-excerpt","post-body","post-category","post-image","post-image-alt"].forEach(id=>$(id).value="");
+ ["post-title","post-slug","post-excerpt","post-body","post-category","post-image","post-image-alt"].forEach(id=>$(id).value="");editor().innerHTML="";$("post-section").value="el-hilo-rojo";
  $("source-language").value="es";$("editor-heading").textContent="New article";
  renderTranslationFields();msg("New draft. Choose Spanish or English as the source language.");
 }
@@ -66,7 +72,7 @@ async function openPost(id){
  const post=postRows.find(x=>x.id===id);if(!post)return;
  currentPostId=id;$("post-id").value=id;$("editor-heading").textContent="Edit article";$("post-form").dataset.published=String(post.status==="published");
  $("source-language").value=post.source_language;$("post-title").value=post.title;$("post-slug").value=post.slug;$("post-excerpt").value=post.excerpt||"";
- $("post-body").value=post.body||"";$("post-category").value=post.category||"";$("post-image").value=post.cover_image_url||"";$("post-image-alt").value=post.cover_image_alt||"";
+ $("post-body").value=post.body||"";editor().innerHTML=post.body_format==="html"?safeEditorHtml(post.body):("<p>"+String(post.body||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/\\n\\n/g,"</p><p>").replace(/\\n/g,"<br>")+"</p>");$("post-section").value=post.section_slug||"el-hilo-rojo";$("post-category").value=post.category||"";$("post-image").value=post.cover_image_url||"";$("post-image-alt").value=post.cover_image_alt||"";
  const {data,error}=await db.from("editorial_translations").select("*").eq("post_id",id);
  if(error){msg("Article opened, but translations could not load: "+error.message);renderTranslationFields();return;}
  renderTranslationFields(data||[]);
@@ -74,10 +80,10 @@ async function openPost(id){
  await loadPosts();
 }
 async function persistPost(status){
- const title=val("post-title"),body=val("post-body"),source=val("source-language");
+ syncEditor();const title=val("post-title"),body=safeEditorHtml(val("post-body")),source=val("source-language");
  if(!title||!body){msg("Add an article title and text before saving.");return;}
  const slug=val("post-slug")||slugify(title);$("post-slug").value=slug;
- const payload={blog_slug:currentBlog,author_id:user.id,source_language:source,slug,title,excerpt:val("post-excerpt"),body,category:val("post-category"),cover_image_url:val("post-image")||null,cover_image_alt:val("post-image-alt")||null,status,updated_at:new Date().toISOString(),published_at:status==="published"?new Date().toISOString():null};
+ const section=val("post-section");const payload={blog_slug:section==="el-hilo-rojo"?currentBlog:"open-play",section_slug:section,body_format:"html",author_id:user.id,source_language:source,slug,title,excerpt:val("post-excerpt"),body,category:val("post-category"),cover_image_url:val("post-image")||null,cover_image_alt:val("post-image-alt")||null,status,updated_at:new Date().toISOString(),published_at:status==="published"?new Date().toISOString():null};
  msg("Saving article…");
  let result;
  if(currentPostId)result=await db.from("editorial_posts").update(payload).eq("id",currentPostId).select().single();
@@ -102,9 +108,9 @@ async function startStudio(){
  const {data:{user:u}}=await db.auth.getUser();if(!u)return;
  user=u;
  const {data:m,error}=await db.from("editorial_members").select("role").eq("user_id",u.id).maybeSingle();
- if(error||!m||m.role!=="owner"){$("login-panel").hidden=false;$("studio").hidden=true;$("login-message").textContent=error?error.message:"This account is not registered as the El Hilo Rojo administrator.";return;}
+ if(error||!m||m.role!=="owner"){$("login-panel").hidden=false;$("studio").hidden=true;$("login-message").textContent=error?error.message:"This account is not registered as an OPEN PLAY editorial owner.";return;}
  $("login-panel").hidden=true;$("studio").hidden=false;
- $("access-label").textContent="Owner · El Hilo Rojo";
+ $("access-label").textContent="Owner · All editorial sections";
  await loadPosts();resetEditor();
 }
 $("login-form").addEventListener("submit",async e=>{
@@ -115,6 +121,9 @@ $("login-form").addEventListener("submit",async e=>{
 $("logout").addEventListener("click",async()=>{await db.auth.signOut();user=null;$("studio").hidden=true;$("login-panel").hidden=false;$("login-message").textContent="You have signed out.";});
 
 $("new-post").addEventListener("click",resetEditor);
+$("post-section").addEventListener("change",async()=>{await loadPosts();resetEditor();});
+$("post-body-editor").addEventListener("input",syncEditor);
+document.querySelectorAll(".rich-toolbar button").forEach(button=>button.addEventListener("click",()=>{editor().focus();const command=button.dataset.command;if(command==="createLink"){const url=prompt("Enter the link URL (https://…)");if(url&&/^https?:\\/\\//i.test(url))document.execCommand(command,false,url);}else document.execCommand(command,false,button.dataset.value||null);syncEditor();}));
 $("post-title").addEventListener("input",()=>{if(!currentPostId&&!val("post-slug"))$("post-slug").value=slugify(val("post-title"));});
 $("source-language").addEventListener("change",fillSourceTranslation);
 $("save-draft").addEventListener("click",()=>persistPost("draft"));
