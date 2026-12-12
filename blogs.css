@@ -99,3 +99,18 @@
 .hilo-rojo-page .op-blog-posts .muted{color:#496a80!important}
 @media(max-width:650px){.hilo-rojo-page .op-blog-article{padding:22px 18px!important}}
 @media(prefers-reduced-motion:reduce){.hilo-rojo-page *{scroll-behavior:auto!important}}
+
+/* Hilo Rojo: explicit contrast and layout protection from global theme rules */
+body.hilo-rojo-page{background:#c8dce9!important;color:#18364e!important}
+body.hilo-rojo-page .op-blog-main{max-width:1080px!important;margin:0 auto!important;background:transparent!important}
+body.hilo-rojo-page .op-blog-hero{background:linear-gradient(145deg,#b8d2e2 0%,#c9deea 55%,#b2cddd 100%)!important}
+body.hilo-rojo-page .op-blog-hero .op-blog-tagline{color:#294f68!important}
+body.hilo-rojo-page .op-blog-hero .op-blog-subtitle{color:#29485f!important}
+body.hilo-rojo-page .op-blog-hero p{ text-shadow:none!important; opacity:1!important}
+body.hilo-rojo-page .op-blog-article{background:#d8e7ef!important;color:#304e63!important}
+body.hilo-rojo-page .op-blog-article p,
+body.hilo-rojo-page .op-blog-posts .op-published-post p{color:#304e63!important}
+body.hilo-rojo-page .op-blog-posts{background:transparent!important}
+body.hilo-rojo-page .op-blog-posts>h2,
+body.hilo-rojo-page .op-blog-posts .op-published-post h3{color:#173b56!important}
+body.hilo-rojo-page .op-blog-byline{background:#b8d1e0!important}
