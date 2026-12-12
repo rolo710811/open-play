@@ -1,21 +1,17 @@
--- OPEN PLAY Editorial CMS — two blogs, six languages, two access levels.
--- Run once in the OPEN PLAY Supabase SQL Editor.
--- Never put a Supabase service_role key in browser code.
+-- OPEN PLAY · EL HILO ROJO editorial workspace
+-- Run this script in the OPEN PLAY Supabase SQL Editor.
+-- This version provisions one owner only. Pepe's blog is not included.
+-- Never place a service_role key in browser code.
 
 create table if not exists public.editorial_members (
   user_id uuid primary key references auth.users(id) on delete cascade,
-  role text not null check (role in ('owner','author')),
-  blog_slug text,
-  created_at timestamptz not null default now(),
-  constraint editorial_member_blog_check check (
-    (role = 'owner' and blog_slug is null) or
-    (role = 'author' and blog_slug in ('rincon-de-pepe-buenahora'))
-  )
+  role text not null default 'owner' check (role = 'owner'),
+  created_at timestamptz not null default now()
 );
 
 create table if not exists public.editorial_posts (
   id uuid primary key default gen_random_uuid(),
-  blog_slug text not null check (blog_slug in ('el-hilo-rojo','rincon-de-pepe-buenahora')),
+  blog_slug text not null default 'el-hilo-rojo' check (blog_slug = 'el-hilo-rojo'),
   author_id uuid not null references auth.users(id),
   source_language text not null check (source_language in ('es','en')),
   slug text not null,
@@ -45,8 +41,8 @@ create table if not exists public.editorial_translations (
   unique (post_id, language)
 );
 
-create index if not exists editorial_posts_blog_status_idx
-  on public.editorial_posts(blog_slug, status, published_at desc);
+create index if not exists editorial_posts_status_idx
+  on public.editorial_posts(status, published_at desc);
 create index if not exists editorial_translations_post_language_idx
   on public.editorial_translations(post_id, language, status);
 
@@ -61,63 +57,34 @@ as $$
   );
 $$;
 
-create or replace function public.editorial_can_manage_blog(target_blog text)
-returns boolean
-language sql stable security definer
-set search_path = ''
-as $$
-  select exists (
-    select 1 from public.editorial_members m
-    where m.user_id = (select auth.uid())
-      and (m.role = 'owner' or (m.role = 'author' and m.blog_slug = target_blog))
-  );
-$$;
-
 revoke all on function public.editorial_is_owner() from public;
-revoke all on function public.editorial_can_manage_blog(text) from public;
 grant execute on function public.editorial_is_owner() to authenticated;
-grant execute on function public.editorial_can_manage_blog(text) to authenticated;
 
 alter table public.editorial_members enable row level security;
 alter table public.editorial_posts enable row level security;
 alter table public.editorial_translations enable row level security;
 
 drop policy if exists "Editorial owners read members" on public.editorial_members;
-create policy "Editorial owners read members"
+create policy "Editorial owner reads own membership"
 on public.editorial_members for select to authenticated
-using (public.editorial_is_owner() or user_id = (select auth.uid()));
+using (user_id = (select auth.uid()) and public.editorial_is_owner());
 
 drop policy if exists "Public read published editorial posts" on public.editorial_posts;
-create policy "Public read published editorial posts"
+create policy "Public read published El Hilo Rojo posts"
 on public.editorial_posts for select to anon, authenticated
 using (status = 'published');
 
 drop policy if exists "Editorial members read their blog posts" on public.editorial_posts;
-create policy "Editorial members read their blog posts"
-on public.editorial_posts for select to authenticated
-using (public.editorial_can_manage_blog(blog_slug));
-
 drop policy if exists "Editorial members create posts in assigned blog" on public.editorial_posts;
-create policy "Editorial members create posts in assigned blog"
-on public.editorial_posts for insert to authenticated
-with check (
-  author_id = (select auth.uid())
-  and public.editorial_can_manage_blog(blog_slug)
-);
-
 drop policy if exists "Editorial members update posts in assigned blog" on public.editorial_posts;
-create policy "Editorial members update posts in assigned blog"
-on public.editorial_posts for update to authenticated
-using (public.editorial_can_manage_blog(blog_slug))
-with check (public.editorial_can_manage_blog(blog_slug));
-
 drop policy if exists "Editorial members delete posts in assigned blog" on public.editorial_posts;
-create policy "Editorial members delete posts in assigned blog"
-on public.editorial_posts for delete to authenticated
-using (public.editorial_can_manage_blog(blog_slug));
+create policy "Owner manages El Hilo Rojo posts"
+on public.editorial_posts for all to authenticated
+using (public.editorial_is_owner())
+with check (public.editorial_is_owner() and author_id = (select auth.uid()));
 
 drop policy if exists "Public read approved translations of published posts" on public.editorial_translations;
-create policy "Public read approved translations of published posts"
+create policy "Public read approved El Hilo Rojo translations"
 on public.editorial_translations for select to anon, authenticated
 using (
   status = 'approved'
@@ -128,49 +95,16 @@ using (
 );
 
 drop policy if exists "Editorial members read translations" on public.editorial_translations;
-create policy "Editorial members read translations"
-on public.editorial_translations for select to authenticated
-using (
-  exists (
-    select 1 from public.editorial_posts p
-    where p.id = post_id and public.editorial_can_manage_blog(p.blog_slug)
-  )
-);
-
 drop policy if exists "Editorial members create translations" on public.editorial_translations;
-create policy "Editorial members create translations"
-on public.editorial_translations for insert to authenticated
-with check (
-  exists (
-    select 1 from public.editorial_posts p
-    where p.id = post_id and public.editorial_can_manage_blog(p.blog_slug)
-  )
-);
-
 drop policy if exists "Editorial members update translations" on public.editorial_translations;
-create policy "Editorial members update translations"
-on public.editorial_translations for update to authenticated
+drop policy if exists "Editorial members delete translations" on public.editorial_translations;
+create policy "Owner manages El Hilo Rojo translations"
+on public.editorial_translations for all to authenticated
 using (
-  exists (
-    select 1 from public.editorial_posts p
-    where p.id = post_id and public.editorial_can_manage_blog(p.blog_slug)
-  )
+  exists (select 1 from public.editorial_posts p where p.id = post_id and public.editorial_is_owner())
 )
 with check (
-  exists (
-    select 1 from public.editorial_posts p
-    where p.id = post_id and public.editorial_can_manage_blog(p.blog_slug)
-  )
-);
-
-drop policy if exists "Editorial members delete translations" on public.editorial_translations;
-create policy "Editorial members delete translations"
-on public.editorial_translations for delete to authenticated
-using (
-  exists (
-    select 1 from public.editorial_posts p
-    where p.id = post_id and public.editorial_can_manage_blog(p.blog_slug)
-  )
+  exists (select 1 from public.editorial_posts p where p.id = post_id and public.editorial_is_owner())
 );
 
 grant usage on schema public to anon, authenticated;
@@ -178,10 +112,7 @@ grant select on public.editorial_posts, public.editorial_translations to anon, a
 grant insert, update, delete on public.editorial_posts, public.editorial_translations to authenticated;
 grant select on public.editorial_members to authenticated;
 
--- After both Auth users exist, replace the UUID placeholders and run:
--- insert into public.editorial_members (user_id, role, blog_slug)
--- values ('YOUR_AUTH_USER_UUID', 'owner', null);
--- insert into public.editorial_members (user_id, role, blog_slug)
--- values ('PEPE_AUTH_USER_UUID', 'author', 'rincon-de-pepe-buenahora');
---
--- Only the owner can read the member roster. Pepe can manage only his assigned blog.
+-- After creating/confirming your account under Supabase Authentication > Users,
+-- copy its UUID and run this INSERT separately:
+-- insert into public.editorial_members (user_id, role)
+-- values ('YOUR_AUTH_USER_UUID', 'owner');
