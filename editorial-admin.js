@@ -5,8 +5,8 @@ if(!cfg||!window.supabase?.createClient){document.getElementById("login-message"
 const db=window.supabase.createClient(cfg.url,cfg.publishableKey);
 const $=id=>document.getElementById(id);
 const languages=[["es","Español"],["en","English"],["it","Italiano"],["fr","Français"],["pt-BR","Português (Brasil)"],["de","Deutsch"]];
-const blogs=[["el-hilo-rojo","El Hilo Rojo"],["rincon-de-pepe-buenahora","El Rincón de Pepe Buenahora"]];
-let user=null,member=null,currentBlog="el-hilo-rojo",currentPostId=null,postRows=[];
+const currentBlog="el-hilo-rojo";
+let user=null,currentPostId=null,postRows=[];
 const msg=(s)=>$("studio-message").textContent=s||"";
 const slugify=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,180);
 const val=id=>$(id).value.trim();
@@ -101,13 +101,10 @@ async function saveTranslations(){
 async function startStudio(){
  const {data:{user:u}}=await db.auth.getUser();if(!u)return;
  user=u;
- const {data:m,error}=await db.from("editorial_members").select("role,blog_slug").eq("user_id",u.id).maybeSingle();
- if(error||!m){$("login-panel").hidden=false;$("studio").hidden=true;$("login-message").textContent=error?error.message:"This account has not been assigned editorial access.";return;}
- member=m;$("login-panel").hidden=true;$("studio").hidden=false;
- $("access-label").textContent=m.role==="owner"?"Owner · Full access":"Author · Pepe's blog only";
- const select=$("blog-select");
- if(m.role==="author"){select.value=m.blog_slug;select.disabled=true;currentBlog=m.blog_slug;}
- else{select.disabled=false;currentBlog=select.value;}
+ const {data:m,error}=await db.from("editorial_members").select("role").eq("user_id",u.id).maybeSingle();
+ if(error||!m||m.role!=="owner"){$("login-panel").hidden=false;$("studio").hidden=true;$("login-message").textContent=error?error.message:"This account is not registered as the El Hilo Rojo administrator.";return;}
+ $("login-panel").hidden=true;$("studio").hidden=false;
+ $("access-label").textContent="Owner · El Hilo Rojo";
  await loadPosts();resetEditor();
 }
 $("login-form").addEventListener("submit",async e=>{
@@ -115,8 +112,8 @@ $("login-form").addEventListener("submit",async e=>{
  const {error}=await db.auth.signInWithPassword({email:f.get("email"),password:f.get("password")});
  if(error){$("login-message").textContent=error.message;return;}await startStudio();
 });
-$("logout").addEventListener("click",async()=>{await db.auth.signOut();user=null;member=null;$("studio").hidden=true;$("login-panel").hidden=false;$("login-message").textContent="You have signed out.";});
-$("blog-select").addEventListener("change",async()=>{currentBlog=$("blog-select").value;resetEditor();await loadPosts();});
+$("logout").addEventListener("click",async()=>{await db.auth.signOut();user=null;$("studio").hidden=true;$("login-panel").hidden=false;$("login-message").textContent="You have signed out.";});
+
 $("new-post").addEventListener("click",resetEditor);
 $("post-title").addEventListener("input",()=>{if(!currentPostId&&!val("post-slug"))$("post-slug").value=slugify(val("post-title"));});
 $("source-language").addEventListener("change",fillSourceTranslation);
