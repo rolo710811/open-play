@@ -17,21 +17,21 @@
 <body class="op-blog-page pepe-page">
 <header class="op-blog-header">
 <a class="op-blog-brand" href="index.html" aria-label="OPEN PLAY, inicio">OPEN <b>PLAY</b></a>
-<a class="op-blog-back" href="index.html#blogs">← Volver a OPEN PLAY</a>
+<div class="blog-header-tools"><label class="language-label" for="blog-language">Language<select id="blog-language"><option value="es">Español</option><option value="en">English</option><option value="it">Italiano</option><option value="fr">Français</option><option value="pt-BR">Português (Brasil)</option><option value="de">Deutsch</option></select></label><a class="op-blog-back" id="blog-back" href="index.html#blogs">← Volver a OPEN PLAY</a></div>
 </header>
 <main class="op-blog-main">
 <section class="op-blog-hero pepe-hero">
-<p class="op-blog-eyebrow">OPEN PLAY · ESPACIO DE AUTOR</p>
-<h1>El Rincón de <span>Pepe Buenahora</span></h1>
-<p class="op-blog-tagline">Un espacio para la escritura y las ideas.</p>
-<p class="op-blog-subtitle">Un blog de Pepe Buenahora, escritor y editor colombiano. Muy pronto compartiremos aquí su presentación y los textos que darán vida a este espacio.</p>
-<div class="op-blog-coming">PRÓXIMAMENTE</div>
+<p class="op-blog-eyebrow" id="blog-eyebrow">OPEN PLAY · ESPACIO DE AUTOR</p>
+<h1 id="blog-title">El Rincón de <span>Pepe Buenahora</span></h1>
+<p class="op-blog-tagline" id="blog-tagline">Un espacio para la escritura y las ideas.</p>
+<p class="op-blog-subtitle" id="blog-subtitle">Un blog de Pepe Buenahora, escritor y editor colombiano. Muy pronto compartiremos aquí su presentación y los textos que darán vida a este espacio.</p>
+<div class="op-blog-coming" id="coming-label">PRÓXIMAMENTE</div>
 </section>
-<section class="op-blog-byline pepe-byline">
-<div><span>Autor</span><strong>Pepe Buenahora</strong><small>Escritor y editor colombiano</small></div>
-<p>La presentación editorial y los primeros contenidos se incorporarán cuando estén disponibles.</p>
+<section class="op-blog-posts" id="published-posts" aria-live="polite"><h2 id="posts-heading">Últimos artículos</h2><p class="muted">Cargando artículos…</p></section>\n<section class="op-blog-byline pepe-byline">
+<div><span id="author-label">Autor</span><strong>Pepe Buenahora</strong><small id="author-role">Escritor y editor colombiano</small></div>
+<p id="byline-note">La presentación editorial y los primeros contenidos se incorporarán cuando estén disponibles.</p>
 </section>
 </main>
 <footer class="op-blog-footer"><a href="index.html">OPEN PLAY</a><span>El Rincón de Pepe Buenahora</span></footer>
-</body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="editorial-public.js"></script></body>
 </html>
