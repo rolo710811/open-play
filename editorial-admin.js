@@ -137,6 +137,7 @@ async function importLegacyLibrary(){
   imported++;seen.add(section+"::"+slug);
  }
  const sportsResult=await importSportsLibrary(seen);imported+=sportsResult.imported;skipped+=sportsResult.skipped;failed+=sportsResult.failed;
+ const pageResult=await importStaticPageArticles(seen);imported+=pageResult.imported;skipped+=pageResult.skipped;failed+=pageResult.failed;
  await loadPosts();
  if(!failed)msg("Import complete: "+imported+" articles added as drafts; "+skipped+" existing articles skipped. No articles were published.");
 }
@@ -165,6 +166,57 @@ async function importSportsLibrary(seen){
   const {error:trError}=await db.from("editorial_translations").upsert(editions,{onConflict:"post_id,language"});
   if(trError){failed++;msg("Sports article "+slug+" imported, but translations need attention: "+trError.message);break;}
   imported++;seen.add(section+"::"+slug);
+ }
+ return {imported,skipped,failed};
+}
+
+
+async function importStaticPageArticles(seen){
+ const pages=[
+  {url:"personaje-leo-matiz.html",slug:"leo-matiz",section:"photography",category:"Photography · Profile",kind:"leo"},
+  {url:"soccer.html",slug:"millonarios-ballet-azul",section:"sports",category:"Sports history",kind:"soccer"},
+  {url:"basketball.html",slug:"pioneers-nba",section:"sports",category:"Basketball history",kind:"sports"},
+  {url:"tennis.html",slug:"billie-jean-king",section:"sports",category:"Tennis history",kind:"sports"}
+ ];
+ let imported=0,skipped=0,failed=0;
+ const extract=(doc,entry,lang)=>{
+  let panel,content,title,excerpt,image=null,alt="",credit="";
+  if(entry.kind==="leo"){
+   panel=doc.querySelector('[data-leo-language="'+lang+'"]');content=panel?.querySelector("article");
+   title=content?.querySelector("h1")?.textContent?.trim();excerpt=content?.querySelector(".article-lead")?.textContent?.trim();
+   const img=content?.querySelector("figure img");if(img){image=img.getAttribute("src");alt=img.getAttribute("alt")||"";}
+   credit=content?.querySelector("figure figcaption")?.textContent?.trim()||"";
+  }else if(entry.kind==="soccer"){
+   panel=doc.querySelector('.millonarios-language-panel[data-panel="'+lang+'"]');content=panel?.querySelector(".millonarios-article");
+   title=panel?.querySelector(".millonarios-heading h2")?.textContent?.trim();excerpt=content?.querySelector(".millonarios-lead")?.textContent?.trim();
+   const img=panel?.querySelector(".millonarios-photo img");if(img){image=img.getAttribute("src");alt=img.getAttribute("alt")||"";}
+   credit=panel?.querySelector(".millonarios-photo figcaption")?.textContent?.trim()||"";
+  }else{
+   panel=doc.querySelector('.sports-feature-panel[data-panel="'+lang+'"]');content=panel?.querySelector(".sports-history-copy");
+   title=panel?.querySelector(".sports-feature-heading h2")?.textContent?.trim();excerpt=content?.querySelector("p")?.textContent?.trim();
+  }
+  if(!content||!title)return null;
+  const clone=content.cloneNode(true);
+  clone.querySelectorAll("h1,.eyebrow,.article-lead,.millonarios-lead,figure,img,figcaption,button,nav").forEach(n=>n.remove());
+  let body=safeEditorHtml(clone.innerHTML);
+  if(credit)body+="<p><em>"+escapeHtml(credit)+"</em></p>";
+  return {title,excerpt:excerpt||"",body,image,alt,credit};
+ };
+ for(const entry of pages){
+  if(seen.has(entry.section+"::"+entry.slug)){skipped++;continue;}
+  try{
+   const response=await fetch(entry.url);if(!response.ok)throw new Error("Could not read "+entry.url);
+   const doc=new DOMParser().parseFromString(await response.text(),"text/html");
+   const en=extract(doc,entry,"en"),es=extract(doc,entry,"es"),source=en||es;
+   if(!source){skipped++;continue;}
+   const payload={blog_slug:"open-play",section_slug:entry.section,author_id:user.id,source_language:en?"en":"es",slug:entry.slug,title:source.title,excerpt:source.excerpt,body:source.body,body_format:"html",category:entry.category,cover_image_url:source.image||null,cover_image_alt:source.alt||"",status:"draft",updated_at:new Date().toISOString(),published_at:null};
+   const {data:post,error}=await db.from("editorial_posts").insert(payload).select("id").single();
+   if(error)throw error;
+   const editions=[["en",en],["es",es]].filter(x=>x[1]).map(([language,item])=>({post_id:post.id,language,title:item.title,excerpt:item.excerpt,body:item.body,body_format:"html",status:"draft",updated_at:new Date().toISOString(),approved_at:null}));
+   const {error:trError}=await db.from("editorial_translations").upsert(editions,{onConflict:"post_id,language"});
+   if(trError)throw trError;
+   imported++;seen.add(entry.section+"::"+entry.slug);
+  }catch(error){failed++;msg("Page article import stopped at "+entry.url+": "+error.message);break;}
  }
  return {imported,skipped,failed};
 }
