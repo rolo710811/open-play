@@ -63,8 +63,9 @@ async function loadPosts(){
  });
 }
 function resetEditor(){
+ const selectedSection=$("post-section").value||"el-hilo-rojo";
  currentPostId=null;$("post-id").value="";$("post-form").dataset.published="false";
- ["post-title","post-slug","post-excerpt","post-body","post-category","post-image","post-image-alt"].forEach(id=>$(id).value="");editor().innerHTML="";$("post-section").value="el-hilo-rojo";
+ ["post-title","post-slug","post-excerpt","post-body","post-category","post-image","post-image-alt"].forEach(id=>$(id).value="");editor().innerHTML="";$("post-section").value=selectedSection;
  $("source-language").value="es";$("editor-heading").textContent="New article";
  renderTranslationFields();msg("New draft. Choose Spanish or English as the source language.");
 }
