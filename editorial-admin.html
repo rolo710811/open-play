@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#102b45">
+<title>Editorial Studio · OPEN PLAY</title>
+<link rel="icon" href="icons/open-play.svg" type="image/svg+xml">
+<link rel="stylesheet" href="editorial-admin.css">
+</head>
+<body>
+<main class="studio-wrap">
+<header class="studio-header">
+  <div><p class="eyebrow">OPEN PLAY · PRIVATE EDITORIAL AREA</p><h1>Editorial Studio</h1><p>Manage El Hilo Rojo.</p></div>
+  <a href="index.html">← Website</a>
+</header>
+<section id="login-panel" class="studio-panel">
+  <h2>Sign in</h2>
+  <form id="login-form">
+    <label>Email<input type="email" name="email" autocomplete="username" required></label>
+    <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+    <button type="submit">Sign in</button><p id="login-message" class="message" role="status"></p>
+  </form>
+</section>
+<section id="studio" hidden>
+  <div class="studio-toolbar">
+    <div class="current-blog"><strong>EL HILO ROJO</strong><span>Editorial workspace</span></div>
+    <div><span id="access-label" class="access-pill"></span><button id="logout" class="secondary" type="button">Sign out</button></div>
+  </div>
+  <p id="studio-message" class="message" role="status"></p>
+  <div class="studio-columns">
+    <aside class="studio-panel post-list-panel">
+      <div class="panel-heading"><h2>Articles</h2><button id="new-post" type="button">+ New article</button></div>
+      <div id="post-list"><p class="muted">Loading articles…</p></div>
+    </aside>
+    <section class="studio-panel editor-panel">
+      <form id="post-form">
+        <input type="hidden" id="post-id">
+        <div class="form-heading"><div><p class="eyebrow">ARTICLE EDITOR</p><h2 id="editor-heading">New article</h2></div></div>
+        <div class="form-grid">
+          <label>Original language<select id="source-language"><option value="es">Español</option><option value="en">English</option></select></label>
+          <label>Category<input id="post-category" maxlength="100" placeholder="Culture, art, science…"></label>
+        </div>
+        <label>Article title<input id="post-title" maxlength="220" required></label>
+        <label>URL slug<input id="post-slug" maxlength="180" required></label>
+        <label>Short introduction<textarea id="post-excerpt" rows="3"></textarea></label>
+        <label>Article text<textarea id="post-body" rows="12" required></textarea></label>
+        <div class="form-grid">
+          <label>Cover image URL<input id="post-image" type="url" placeholder="https://…"></label>
+          <label>Image description<input id="post-image-alt" maxlength="220" placeholder="Describe the image"></label>
+        </div>
+        <div class="button-row">
+          <button type="button" id="save-draft" class="secondary">Save draft</button>
+          <button type="button" id="send-review" class="secondary">Send for review</button>
+          <button type="button" id="publish-post">Publish article</button>
+        </div>
+      </form>
+      <section class="translations">
+        <div class="panel-heading"><div><p class="eyebrow">SIX-LANGUAGE EDITION</p><h2>Translations</h2></div></div>
+        <p class="muted">Write the original in Spanish or English. Add the other language versions below, review them, and save them as drafts or approved editions. Translation text is not generated automatically by this panel.</p>
+        <div id="translation-fields"></div>
+        <button id="save-translations" type="button" class="secondary">Save translation drafts</button>
+      </section>
+    </section>
+  </div>
+</section>
+<footer>OPEN PLAY · Editorial access is controlled by Supabase authentication and database policies.</footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="editorial-admin.js"></script>
+</body></html>
