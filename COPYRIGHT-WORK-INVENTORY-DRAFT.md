@@ -98,6 +98,25 @@ These are useful development records but do not, by themselves, prove that every
 6. A stable dated release archive and screenshots of the corresponding published version.
 7. A final title and category for each separate CIPO application; do not assume the whole website is one registrable work.
 
+## D.1. CIPO application requirements checked for the preparation stage
+
+CIPO's current application guidance and section 55 of the Canadian Copyright Act were checked on 11 December 2026. For each application, prepare one clearly identified work with:
+
+- A title identifying a single work.
+- One category: literary, artistic, musical or dramatic. CIPO's guidance places computer programs in the literary category and recognizes compilations based on original selection or arrangement.
+- The copyright owner's full name and mailing address (enter any private residential address only in CIPO's official filing system, not in this public repository).
+- The author's name.
+- A declaration identifying the applicant's legal basis (author, owner, assignee or licensee).
+- If published, the date and place of first publication. Confirm these separately for each work; do not automatically use the website launch date for every item.
+
+CIPO says not to submit a copy of the work with the application and explains that it does not examine or verify the claimed authorship, originality or ownership. The application information is entered in the public Copyrights Database; review the privacy implications before filing. Online filing requires a My Canada Business Account. The fee must be checked on CIPO's current Tariff of Fees immediately before filing because amounts can change.
+
+Official sources checked:
+- CIPO application guidance: https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/application-registration-copyright-work
+- CIPO online filing: https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/copyright/registration-copyright-filing-online
+- Copyright Act, section 55: https://laws-lois.justice.gc.ca/eng/acts/C-42/section-55.html
+- CIPO copyright guide: https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/guide-copyright
+
 ## E. Proposed registration sequence (subject to verification)
 
 1. **Website software compilation** — prepare a source-code inventory and separate original human-authored material from generated, licensed and standard components.
