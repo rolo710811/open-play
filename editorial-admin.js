@@ -122,7 +122,8 @@ async function importLegacyLibrary(){
  const seen=new Set((existing||[]).map(p=>p.section_slug+"::"+p.slug));
  const entries=Object.entries(library.es).filter(([id])=>legacySectionById[id]);
  if(!entries.length){msg("No eligible legacy articles were found.");return;}
- if(!confirm("Import "+entries.length+" existing articles as drafts? Existing articles will be skipped. Nothing will be published."))return;
+ const totalCount=entries.length+Object.keys(window.OPEN_PLAY_SPORTS_ARTICLES||{}).length+4;
+ if(!confirm("Import up to "+totalCount+" existing articles as drafts? Existing articles will be skipped. Nothing will be published."))return;
  const langMap=[["es","es"],["en","en"],["it","it"],["fr","fr"],["pt","pt-BR"],["de","de"]];
  let imported=0,skipped=0,failed=0;
  for(const [id,source] of entries){
