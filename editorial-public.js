@@ -28,7 +28,18 @@ function addPost(post,translation){
  const kicker=document.createElement("p");kicker.className="op-blog-eyebrow";kicker.textContent=post.category||"OPEN PLAY";article.append(kicker);
  const h=document.createElement("h3");h.textContent=title;article.append(h);
  if(excerpt){const ex=document.createElement("p");ex.className="post-excerpt";ex.textContent=excerpt;article.append(ex);}
- const text=document.createElement("div");text.className="post-body";body.split(/\n{2,}/).filter(Boolean).forEach(part=>{const p=document.createElement("p");p.textContent=part;text.append(p);});article.append(text);
+ const text=document.createElement("div");text.className="post-body";
+ const sectionHeadings=[
+  "Lucía Fernández: Oasis, cuando la realidad se convierte en espejismo",
+  "Estey Ducuara: Train to Timbali, la memoria que viaja sobre el carbón",
+  "Dos instalaciones, una conversación sobre nuestra existencia"
+ ];
+ body.split(/\n{2,}/).filter(Boolean).forEach(part=>{
+  const clean=part.trim().replace(/[.!?]+$/,"");
+  const heading=sectionHeadings.find(item=>item===clean);
+  const el=document.createElement(heading?"h2":"p");
+  el.textContent=part.trim();text.append(el);
+ });article.append(text);
  if(!translation||translation.language!==current){const note=document.createElement("small");note.className="post-language-note";note.textContent=t.fallback+": "+(post.source_language==="es"?"Español":"English");article.append(note);}
  document.getElementById("published-posts").append(article);
 }
