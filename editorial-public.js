@@ -21,25 +21,43 @@ function applyLanguage(lang){
  const posts=document.getElementById("published-posts");if(posts){const p=posts.querySelector(".muted");if(p)p.textContent=t.loading;}
  loadPosts();
 }
+function cleanRichHtml(value){
+ const parsed=new DOMParser().parseFromString(String(value||""),"text/html");
+ const allowed=new Set(["P","BR","H2","H3","STRONG","B","EM","I","UL","OL","LI","BLOCKQUOTE","A"]);
+ const cleanNode=node=>{
+  if(node.nodeType===Node.TEXT_NODE)return document.createTextNode(node.textContent||"");
+  if(node.nodeType!==Node.ELEMENT_NODE)return document.createDocumentFragment();
+  if(!allowed.has(node.tagName)){const fragment=document.createDocumentFragment();[...node.childNodes].forEach(child=>fragment.append(cleanNode(child)));return fragment;}
+  const el=document.createElement(node.tagName.toLowerCase());
+  if(node.tagName==="A"){const href=node.getAttribute("href")||"";if(/^https?:\/\//i.test(href)){el.href=href;el.rel="noopener noreferrer";el.target="_blank";}}
+  [...node.childNodes].forEach(child=>el.append(cleanNode(child)));
+  return el;
+ };
+ const fragment=document.createDocumentFragment();[...parsed.body.childNodes].forEach(node=>fragment.append(cleanNode(node)));return fragment;
+}
 function addPost(post,translation){
  const t=copy[current],title=translation?.title||post.title,excerpt=translation?.excerpt||post.excerpt,body=translation?.body||post.body;
+ const format=translation?.body_format||post.body_format||"plain";
  const article=document.createElement("article");article.className="op-published-post";
  if(post.cover_image_url){const img=document.createElement("img");img.src=post.cover_image_url;img.alt=post.cover_image_alt||"";img.loading="lazy";article.append(img);}
  const kicker=document.createElement("p");kicker.className="op-blog-eyebrow";kicker.textContent=post.category||"OPEN PLAY";article.append(kicker);
  const h=document.createElement("h3");h.textContent=title;article.append(h);
  if(excerpt){const ex=document.createElement("p");ex.className="post-excerpt";ex.textContent=excerpt;article.append(ex);}
  const text=document.createElement("div");text.className="post-body";
- const sectionHeadings=[
-  "Lucía Fernández: Oasis, cuando la realidad se convierte en espejismo",
-  "Estey Ducuara: Train to Timbali, la memoria que viaja sobre el carbón",
-  "Dos instalaciones, una conversación sobre nuestra existencia"
- ];
- body.split(/\n{2,}/).filter(Boolean).forEach(part=>{
-  const clean=part.trim().replace(/[.!?]+$/,"");
-  const heading=sectionHeadings.find(item=>item===clean);
-  const el=document.createElement(heading?"h2":"p");
-  el.textContent=part.trim();text.append(el);
- });article.append(text);
+ if(format==="html"){text.append(cleanRichHtml(body));}
+ else{
+  const sectionHeadings=[
+   "Lucía Fernández: Oasis, cuando la realidad se convierte en espejismo",
+   "Estey Ducuara: Train to Timbali, la memoria que viaja sobre el carbón",
+   "Dos instalaciones, una conversación sobre nuestra existencia"
+  ];
+  String(body||"").split(/\n{2,}/).filter(Boolean).forEach(part=>{
+   const clean=part.trim().replace(/[.!?]+$/,"");
+   const heading=sectionHeadings.find(item=>item===clean);
+   const el=document.createElement(heading?"h2":"p");el.textContent=part.trim();text.append(el);
+  });
+ }
+ article.append(text);
  if(!translation||translation.language!==current){const note=document.createElement("small");note.className="post-language-note";note.textContent=t.fallback+": "+(post.source_language==="es"?"Español":"English");article.append(note);}
  document.getElementById("published-posts").append(article);
 }
@@ -47,11 +65,11 @@ async function loadPosts(){
  const host=document.getElementById("published-posts");if(!host||!config||!window.supabase?.createClient)return;
  const t=copy[current];host.querySelectorAll(".op-published-post,.muted").forEach(x=>x.remove());
  const db=window.supabase.createClient(config.url,config.publishableKey);
- const {data:posts,error}=await db.from("editorial_posts").select("id,slug,title,excerpt,body,category,cover_image_url,cover_image_alt,published_at,source_language").eq("blog_slug",blog).eq("status","published").order("published_at",{ascending:false}).limit(30);
+ const {data:posts,error}=await db.from("editorial_posts").select("id,slug,title,excerpt,body,body_format,category,cover_image_url,cover_image_alt,published_at,source_language").eq("blog_slug",blog).eq("status","published").order("published_at",{ascending:false}).limit(30);
  if(error){const p=document.createElement("p");p.className="muted";p.textContent=t.empty;host.append(p);return;}
  if(!posts?.length){const p=document.createElement("p");p.className="muted";p.textContent=t.empty;host.append(p);return;}
  const ids=posts.map(x=>x.id);
- const {data:translations}=await db.from("editorial_translations").select("post_id,language,title,excerpt,body").in("post_id",ids).eq("language",current).eq("status","approved");
+ const {data:translations}=await db.from("editorial_translations").select("post_id,language,title,excerpt,body,body_format").in("post_id",ids).eq("language",current).eq("status","approved");
  const map=new Map((translations||[]).map(x=>[x.post_id,x]));
  posts.forEach(post=>addPost(post,map.get(post.id)||null));
 }
