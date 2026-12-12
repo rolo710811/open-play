@@ -100,3 +100,43 @@
 @media(max-width:650px){.hilo-rojo-page .op-blog-article{padding:22px 18px!important}}
 @media(prefers-reduced-motion:reduce){.hilo-rojo-page *{scroll-behavior:auto!important}}
 
+/* El Hilo Rojo: override OPEN PLAY's global dark-surface paragraph rule */
+body.hilo-rojo-page main p:not(.op-blog-eyebrow),
+body.hilo-rojo-page main .op-blog-article p,
+body.hilo-rojo-page main .op-blog-subtitle,
+body.hilo-rojo-page main .op-blog-tagline,
+body.hilo-rojo-page main .op-published-post p,
+body.hilo-rojo-page main .op-blog-byline p{
+  color:#304e63!important;
+  opacity:1!important;
+  text-shadow:none!important;
+}
+body.hilo-rojo-page main .op-blog-eyebrow{color:#315e7a!important}
+body.hilo-rojo-page main .op-blog-article{
+  padding:clamp(28px,4vw,44px)!important;
+  margin:clamp(34px,5vw,54px) auto 0!important;
+  background:#d8e7ef!important;
+  border:1px solid #afc9d8!important;
+  border-radius:16px!important;
+}
+body.hilo-rojo-page main .op-blog-article .op-blog-opening:first-letter{
+  float:none!important;
+  font:inherit!important;
+  color:inherit!important;
+  padding:0!important;
+}
+body.hilo-rojo-page main .op-blog-article h2{
+  margin:0 0 22px!important;
+  color:#173b56!important;
+}
+body.hilo-rojo-page main .op-blog-article p{
+  font-family:Georgia,"Times New Roman",serif!important;
+  font-size:18px!important;
+  line-height:1.85!important;
+  margin:0 0 20px!important;
+}
+body.hilo-rojo-page main .op-blog-hero .op-blog-tagline{color:#294f68!important}
+body.hilo-rojo-page main .op-blog-hero .op-blog-subtitle{color:#34566d!important}
+@media(max-width:650px){
+ body.hilo-rojo-page main .op-blog-article{padding:24px 20px!important}
+}
