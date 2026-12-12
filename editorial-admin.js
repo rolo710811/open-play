@@ -136,8 +136,37 @@ async function importLegacyLibrary(){
   if(translationError){failed++;msg("Article "+id+" imported, but translations need attention: "+translationError.message);break;}
   imported++;seen.add(section+"::"+slug);
  }
+ const sportsResult=await importSportsLibrary(seen);imported+=sportsResult.imported;skipped+=sportsResult.skipped;failed+=sportsResult.failed;
  await loadPosts();
  if(!failed)msg("Import complete: "+imported+" articles added as drafts; "+skipped+" existing articles skipped. No articles were published.");
+}
+
+
+function sportsLegacyBody(d,item){
+ const parts=[["",d.lead],[d.aTitle,d.a],[d.bTitle,d.b],[d.cTitle,d.c],[d.dTitle,d.d]];
+ const content=parts.map(([h,p])=>(h?"<h2>"+escapeHtml(h)+"</h2>":"")+"<p>"+escapeHtml(p||"")+"</p>").join("");
+ const quote=d.quote?"<blockquote>"+escapeHtml(d.quote)+"</blockquote>":"";
+ const coda=d.coda?"<p>"+escapeHtml(d.coda)+"</p>":"";
+ const credit=item.credit?"<p><em>"+escapeHtml(item.credit.replace(/<[^>]*>/g,""))+"</em></p>":"";
+ const refs=(item.source||[]).length?"<h2>References and further reading</h2><ul>"+item.source.map(([label,url])=>"<li><a href=\""+escapeHtml(url)+"\">"+escapeHtml(label)+"</a></li>").join("")+"</ul>":"";
+ return content+quote+coda+credit+refs;
+}
+async function importSportsLibrary(seen){
+ const library=window.OPEN_PLAY_SPORTS_ARTICLES;if(!library)return {imported:0,skipped:0,failed:0};
+ let imported=0,skipped=0,failed=0;
+ for(const [file,item] of Object.entries(library)){
+  const slug=file.replace(/\.html?$/i,""),section="sports";
+  if(seen.has(section+"::"+slug)){skipped++;continue;}
+  const d=item.en||item.es;if(!d){skipped++;continue;}
+  const payload={blog_slug:"open-play",section_slug:section,author_id:user.id,source_language:item.en?"en":"es",slug,title:d.title,excerpt:d.deck||d.eyebrow||"",body:sportsLegacyBody(d,item),body_format:"html",category:"Sports history",cover_image_url:item.image||null,cover_image_alt:item.alt||"",status:"draft",updated_at:new Date().toISOString(),published_at:null};
+  const {data:post,error}=await db.from("editorial_posts").insert(payload).select("id").single();
+  if(error){failed++;msg("Sports import stopped at "+slug+": "+error.message);break;}
+  const editions=["en","es"].filter(code=>item[code]).map(code=>({post_id:post.id,language:code,title:item[code].title||d.title,excerpt:item[code].deck||"",body:sportsLegacyBody(item[code],item),body_format:"html",status:"draft",updated_at:new Date().toISOString(),approved_at:null}));
+  const {error:trError}=await db.from("editorial_translations").upsert(editions,{onConflict:"post_id,language"});
+  if(trError){failed++;msg("Sports article "+slug+" imported, but translations need attention: "+trError.message);break;}
+  imported++;seen.add(section+"::"+slug);
+ }
+ return {imported,skipped,failed};
 }
 
 async function startStudio(){
