@@ -209,3 +209,15 @@ html[data-op-style] body.hilo-rojo-page .op-published-post p{
 @media(max-width:650px){
  html[data-op-style] body.hilo-rojo-page .op-blog-article{padding:24px 20px!important}
 }
+
+
+/* El Hilo Rojo: mismo banner temático que las páginas de OPEN PLAY */
+.hilo-rojo-page .hilo-history-banner{background:linear-gradient(115deg,#101b29,#111 68%)!important;border-bottom:1px solid #ffffff16!important;padding:52px 5.5% 42px!important;border-radius:0!important;box-shadow:none!important}
+.hilo-rojo-page .hilo-history-banner .thematic-page-intro-inner{max-width:1120px;margin:0 auto}
+.hilo-rojo-page .hilo-history-banner .explore-back-link{display:inline-block;margin-bottom:18px;color:#c6d7e5!important}
+.hilo-rojo-page .hilo-history-banner .op-blog-eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:#d45b65!important;margin:0 0 10px}
+.hilo-rojo-page .hilo-history-banner h1{max-width:900px;margin:10px 0 12px;font:700 clamp(38px,6vw,66px)/.98 "Space Grotesk",sans-serif;letter-spacing:-2.5px;color:#f2f6fa!important}
+.hilo-rojo-page .hilo-history-banner h1 span{color:#d45b65!important}
+.hilo-rojo-page .hilo-history-banner .hilo-banner-tagline{max-width:760px;margin:0 0 8px;color:#e3edf5!important;font:600 clamp(18px,2.5vw,23px)/1.4 "Space Grotesk",sans-serif}
+.hilo-rojo-page .hilo-history-banner p:last-child{max-width:760px;margin:0;color:#b6c5d3!important;font-size:14px;line-height:1.75}
+@media(max-width:700px){.hilo-rojo-page .hilo-history-banner{padding:38px 5% 32px!important}.hilo-rojo-page .hilo-history-banner h1{letter-spacing:-1.4px}}
