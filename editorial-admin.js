@@ -10,7 +10,7 @@ const sections=[["el-hilo-rojo","El Hilo Rojo"],["featured","Featured"],["art","
 const sectionLabel=()=>sections.find(x=>x[0]===val("post-section"))?.[1]||"OPEN PLAY";
 const editor=()=>$("post-body-editor");
 function syncEditor(){ $("post-body").value=editor().innerHTML.trim(); }
-function safeEditorHtml(html){const doc=new DOMParser().parseFromString(html||"","text/html");const allowed=new Set(["P","BR","H2","H3","STRONG","B","EM","I","UL","OL","LI","BLOCKQUOTE","A"]);const walk=node=>{[...node.childNodes].forEach(child=>{if(child.nodeType===1){if(!allowed.has(child.tagName)){child.replaceWith(...child.childNodes);return;}[...child.attributes].forEach(a=>{if(child.tagName!=="A"||a.name!=="href"||!/^https?:\\/\\//i.test(a.value))child.removeAttribute(a.name);});walk(child);}else if(child.nodeType!==3)child.remove();});};walk(doc.body);return doc.body.innerHTML;}
+function safeEditorHtml(html){const doc=new DOMParser().parseFromString(html||"","text/html");const allowed=new Set(["P","BR","H2","H3","STRONG","B","EM","I","UL","OL","LI","BLOCKQUOTE","A"]);const walk=node=>{[...node.childNodes].forEach(child=>{if(child.nodeType===1){if(!allowed.has(child.tagName)){child.replaceWith(...child.childNodes);return;}[...child.attributes].forEach(a=>{if(child.tagName!=="A"||a.name!=="href"||!/^https?:\/\//i.test(a.value))child.removeAttribute(a.name);});walk(child);}else if(child.nodeType!==3)child.remove();});};walk(doc.body);return doc.body.innerHTML;}
 
 let user=null,currentPostId=null,postRows=[];
 const msg=(s)=>$("studio-message").textContent=s||"";
@@ -124,7 +124,7 @@ $("logout").addEventListener("click",async()=>{await db.auth.signOut();user=null
 $("new-post").addEventListener("click",resetEditor);
 $("post-section").addEventListener("change",async()=>{await loadPosts();resetEditor();});
 $("post-body-editor").addEventListener("input",syncEditor);
-document.querySelectorAll(".rich-toolbar button").forEach(button=>button.addEventListener("click",()=>{editor().focus();const command=button.dataset.command;if(command==="createLink"){const url=prompt("Enter the link URL (https://…)");if(url&&/^https?:\\/\\//i.test(url))document.execCommand(command,false,url);}else document.execCommand(command,false,button.dataset.value||null);syncEditor();}));
+document.querySelectorAll(".rich-toolbar button").forEach(button=>button.addEventListener("click",()=>{editor().focus();const command=button.dataset.command;if(command==="createLink"){const url=prompt("Enter the link URL (https://…)");if(url&&/^https?:\/\//i.test(url))document.execCommand(command,false,url);}else document.execCommand(command,false,button.dataset.value||null);syncEditor();}));
 $("post-title").addEventListener("input",()=>{if(!currentPostId&&!val("post-slug"))$("post-slug").value=slugify(val("post-title"));});
 $("source-language").addEventListener("change",fillSourceTranslation);
 $("save-draft").addEventListener("click",()=>persistPost("draft"));
