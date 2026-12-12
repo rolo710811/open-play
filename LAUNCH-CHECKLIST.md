@@ -90,3 +90,16 @@ The repository has a successful main-branch deployment workflow and the core tec
 
 ### Release control
 These changes are staged for review and have not been merged or deployed. A beta invitation should wait until the database permissions, moderation flow, form delivery, content rights and live-domain checks above are verified.
+
+## Follow-up verification — 12 December 2026
+
+### Prepared in the review branch
+- [x] Corrected the community moderation handler to submit the explicit `approved` / `rejected` state value instead of the HTML element reference. The correction is staged in `community-admin.js`; it has not been deployed to the live site.
+- [x] Added a clearly labelled RTVC Play documentary link, “El mejor equipo del mundo · Video”, within the Millonarios: Ballet Azul feature in Spanish and English. The link opens the supplied RTVC Play page in a new tab.
+- [x] Confirmed the Supabase `community_reviews_status_check` constraint permits `pending`, `approved` and `rejected`; no constraint change is required.
+- [x] User reports that the Supabase SQL Editor accepted the table/function grants and moderation policy update.
+- [ ] After the corrected dashboard script is deployed, sign out/in and repeat approve/reject tests for both a review and a comment. Confirm approved content appears publicly and rejected content remains hidden.
+- [ ] If moderation still fails, inspect the exact current browser error and confirm the signed-in account's UUID is present in `public.community_admins`. Never place credentials or UUIDs in this checklist.
+
+### Release control
+All follow-up changes remain in this review branch and PR #42. They are not live until the pull request is merged and the site deployment completes.
