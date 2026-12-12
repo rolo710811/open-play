@@ -36,24 +36,69 @@ function appendBody(host,body,format){
 function render(posts,translations){
  const host=document.querySelector(`[data-editorial-host="${section}"]`);
  if(!host||!posts.length)return;
- const current=lang(),t=labels[current]||labels.es,feed=document.createElement("section");
- feed.className="op-editorial-feed";feed.setAttribute("aria-label",current==="es"?"Lecturas editoriales de OPEN PLAY":"OPEN PLAY editorial readings");
+ const current=lang(),t=labels[current]||labels.es;
+ const feed=document.createElement("section");
+ const makeBody=(parent,post,translated)=>{
+  const body=document.createElement("div");body.className="op-editorial-body";
+  const content=translated?.body||post.body,format=translated?.body_format||post.body_format;
+  if(format==="html")body.append(safeRich(content));
+  else String(content||"").split(/\n{2,}/).filter(Boolean).forEach(p=>{const el=document.createElement("p");el.textContent=p.trim();body.append(el);});
+  parent.append(body);
+ };
+ const makeImage=(parent,post)=>{
+  if(post.cover_image_url&&/^https?:\/\//i.test(post.cover_image_url)){
+   const img=document.createElement("img");img.src=post.cover_image_url;img.alt=post.cover_image_alt||"";img.loading="lazy";img.decoding="async";parent.append(img);
+  }
+ };
  posts.forEach(post=>{
   const translated=translations.get(post.id),titleText=translated?.title||post.title,excerptText=translated?.excerpt||post.excerpt;
-  const article=document.createElement("article");article.className="featured-person-card editorial-feature-card op-editorial-entry";
-  if(!post.cover_image_url)article.classList.add("op-editorial-no-image");
-  if(post.cover_image_url&&/^https?:\/\//i.test(post.cover_image_url)){
-   const media=document.createElement("div");media.className="featured-person-image";
-   const img=document.createElement("img");img.src=post.cover_image_url;img.alt=post.cover_image_alt||"";img.loading="lazy";img.decoding="async";media.append(img);article.append(media);
+  let article;
+  if(section==="cinema"){
+   article=document.createElement("article");article.className="cinema-card op-editorial-cinema-card";
+   const no=document.createElement("span");no.className="cinema-card-no";no.textContent=post.category||"OPEN PLAY · CINEMA";article.append(no);
+   const h=document.createElement("h3");h.textContent=titleText||"";article.append(h);
+   if(excerptText){const p=document.createElement("p");p.className="op-editorial-deck";p.textContent=excerptText;article.append(p);}
+   if(post.cover_image_url){const media=document.createElement("div");media.className="op-editorial-cinema-image";makeImage(media,post);article.append(media);}
+   makeBody(article,post,translated);
+  }else if(section==="technology"){
+   article=document.createElement("article");article.className="tech-era op-editorial-tech-entry";
+   const time=document.createElement("time");time.textContent=post.category||"OPEN PLAY · TECHNOLOGY";article.append(time);
+   const h=document.createElement("h3");h.textContent=titleText||"";article.append(h);
+   if(excerptText){const p=document.createElement("p");p.className="op-editorial-deck";p.textContent=excerptText;article.append(p);}
+   if(post.cover_image_url){const media=document.createElement("div");media.className="op-editorial-tech-image";makeImage(media,post);article.append(media);}
+   makeBody(article,post,translated);
+  }else if(section==="sports"){
+   article=document.createElement("article");article.className="sports-hub-card op-editorial-sports-entry";
+   const label=document.createElement("small");label.textContent=post.category||"OPEN PLAY · SPORTS";article.append(label);
+   const h=document.createElement("h3");h.textContent=titleText||"";article.append(h);
+   if(excerptText){const p=document.createElement("p");p.className="op-editorial-deck";p.textContent=excerptText;article.append(p);}
+   if(post.cover_image_url){const media=document.createElement("div");media.className="op-editorial-sports-image";makeImage(media,post);article.append(media);}
+   makeBody(article,post,translated);
+  }else{
+   article=document.createElement("article");article.className="featured-person-card editorial-feature-card op-editorial-entry";
+   if(!post.cover_image_url)article.classList.add("op-editorial-no-image");
+   if(post.cover_image_url&&/^https?:\/\//i.test(post.cover_image_url)){
+    const media=document.createElement("div");media.className="featured-person-image";makeImage(media,post);article.append(media);
+   }
+   const copy=document.createElement("div");copy.className="featured-person-copy";
+   if(post.category){const eyebrow=document.createElement("p");eyebrow.className="eyebrow red";eyebrow.textContent=post.category.toUpperCase();copy.append(eyebrow);}
+   const title=document.createElement("h3");title.textContent=titleText||"";copy.append(title);
+   if(excerptText){const lead=document.createElement("p");lead.className="featured-role";lead.textContent=excerptText;copy.append(lead);}
+   makeBody(copy,post,translated);
+   if(!translated){const note=document.createElement("small");note.className="image-credit op-editorial-original";note.textContent=t.read+": "+(post.source_language==="es"?t.es:t.en);copy.append(note);}
+   article.append(copy);
   }
-  const copy=document.createElement("div");copy.className="featured-person-copy";
-  if(post.category){const eyebrow=document.createElement("p");eyebrow.className="eyebrow red";eyebrow.textContent=post.category.toUpperCase();copy.append(eyebrow);}
-  const title=document.createElement("h3");title.textContent=titleText||"";copy.append(title);
-  if(excerptText){const lead=document.createElement("p");lead.className="featured-role";lead.textContent=excerptText;copy.append(lead);}
-  appendBody(copy,translated?.body||post.body,translated?.body_format||post.body_format);
-  if(!translated){const note=document.createElement("small");note.className="image-credit op-editorial-original";note.textContent=t.read+": "+(post.source_language==="es"?t.es:t.en);copy.append(note);}
-  article.append(copy);feed.append(article);
+  if(!translated&&!["cinema","technology","sports"].includes(section)){
+   // The original-language note remains inside the native copy block.
+  }else if(!translated){
+   const note=document.createElement("small");note.className="op-editorial-original";note.textContent=t.read+": "+(post.source_language==="es"?t.es:t.en);article.append(note);
+  }
+  feed.append(article);
  });
+ if(section==="cinema"){feed.className="cinema-section op-editorial-feed";const head=document.createElement("div");head.className="soccer-section-head";head.innerHTML="<div><p class='soccer-eyebrow'>OPEN PLAY · EDITORIAL STORIES</p><h2>"+(current==="es"?"Lecturas editoriales":"Editorial stories")+"</h2></div>";const grid=document.createElement("div");grid.className="cinema-card-grid";[...feed.children].forEach(n=>grid.append(n));feed.append(head,grid);}
+ else if(section==="technology"){feed.className="tech-section op-editorial-feed";const head=document.createElement("div");head.className="tech-section-head";head.innerHTML="<p class='eyebrow'>OPEN PLAY · EDITORIAL</p><h2>"+(current==="es"?"Lecturas y perspectivas":"Editorial readings")+"</h2>";const grid=document.createElement("div");grid.className="tech-timeline";[...feed.children].forEach(n=>grid.append(n));feed.append(head,grid);}
+ else if(section==="sports"){feed.className="sports-hub-content op-editorial-feed";const head=document.createElement("div");head.className="sports-hub-heading";head.innerHTML="<small>OPEN PLAY · EDITORIAL</small><h2>"+(current==="es"?"Historias y análisis":"Stories & analysis")+"</h2>";const grid=document.createElement("div");grid.className="sports-hub-grid";[...feed.children].forEach(n=>grid.append(n));feed.append(head,grid);}
+ else feed.className="op-editorial-feed";
  host.replaceChildren(feed);
 }
 async function init(){
