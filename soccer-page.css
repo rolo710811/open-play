@@ -68,3 +68,5 @@
 .world-cup-timeline>.world-cup-edition:after{content:"WATCH VIDEOS ↗";display:block;margin-top:14px;color:#8fc5ed;font:700 8px 'Space Grotesk';letter-spacing:.14em}
 .world-cup-timeline>.world-cup-edition:hover:after{color:#fff}
 @media(max-width:600px){.world-cup-timeline>.world-cup-edition{min-height:0}}
+
+.millonarios-video-cta{margin:24px 0 8px}.millonarios-video-cta a{display:inline-flex;align-items:center;gap:18px;padding:15px 22px;border:1px solid #8fc5ed;background:linear-gradient(110deg,#244d69,#18354d);color:#f2f7fc;text-decoration:none;font:700 11px 'Space Grotesk';letter-spacing:.12em;transition:background .2s,border-color .2s}.millonarios-video-cta a span{color:#a9d9ef;font-size:16px}.millonarios-video-cta a:hover{background:#315d7a;border-color:#d4efff}.millonarios-video-cta a:focus-visible{outline:2px solid #f1f6fc;outline-offset:4px}
