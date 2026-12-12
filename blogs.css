@@ -221,3 +221,23 @@ html[data-op-style] body.hilo-rojo-page .op-published-post p{
 .hilo-rojo-page .hilo-history-banner .hilo-banner-tagline{max-width:760px;margin:0 0 8px;color:#e3edf5!important;font:600 clamp(18px,2.5vw,23px)/1.4 "Space Grotesk",sans-serif}
 .hilo-rojo-page .hilo-history-banner p:last-child{max-width:760px;margin:0;color:#b6c5d3!important;font-size:14px;line-height:1.75}
 @media(max-width:700px){.hilo-rojo-page .hilo-history-banner{padding:38px 5% 32px!important}.hilo-rojo-page .hilo-history-banner h1{letter-spacing:-1.4px}}
+
+
+/* Identificador horizontal de El Hilo Rojo */
+.hilo-rojo-page .hilo-banner-mark{
+  display:flex;align-items:center;gap:13px;width:max-content;max-width:100%;
+  min-height:58px;margin:0 0 23px;padding:7px 19px 7px 11px;
+  border:1px solid #a9c9d9;border-radius:999px;
+  background:linear-gradient(100deg,#d9eaf2 0%,#bfd9e7 100%);
+  box-shadow:0 8px 22px #06111d35;
+}
+.hilo-rojo-page .hilo-banner-mark svg{display:block;width:118px;height:36px;flex:0 0 auto}
+.hilo-rojo-page .hilo-banner-mark span{
+  color:#173b56;font:800 9px/1.4 Manrope,Arial,sans-serif;
+  letter-spacing:1.15px;white-space:nowrap
+}
+@media(max-width:560px){
+ .hilo-rojo-page .hilo-banner-mark{gap:8px;padding:7px 12px 7px 8px;min-height:50px;margin-bottom:20px}
+ .hilo-rojo-page .hilo-banner-mark svg{width:82px;height:30px}
+ .hilo-rojo-page .hilo-banner-mark span{font-size:7px;letter-spacing:.65px}
+}
