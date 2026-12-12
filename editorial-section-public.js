@@ -114,4 +114,5 @@ async function init(){
  }catch(error){console.warn("OPEN PLAY editorial feed:",error);}
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
+document.addEventListener("click",event=>{if(event.target.closest("[data-language],[data-lang]"))init();});
 })();
