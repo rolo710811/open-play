@@ -109,7 +109,7 @@ CIPO's current application guidance and section 55 of the Canadian Copyright Act
 - A declaration identifying the applicant's legal basis (author, owner, assignee or licensee).
 - If published, the date and place of first publication. Confirm these separately for each work; do not automatically use the website launch date for every item.
 
-CIPO says not to submit a copy of the work with the application and explains that it does not examine or verify the claimed authorship, originality or ownership. The application information is entered in the public Copyrights Database; review the privacy implications before filing. Online filing requires a My Canada Business Account. The fee must be checked on CIPO's current Tariff of Fees immediately before filing because amounts can change.
+CIPO says not to submit a copy of the work with the application and explains that it does not examine or verify the claimed authorship, originality or ownership. The application information is entered in the public Copyrights Database; review the privacy implications before filing. Online filing requires a My Canada Business Account. The current CIPO fee page lists **CAD $63 for an online copyright application** and **CAD $81 for applications submitted by other means**. Recheck the official tariff immediately before filing because fees can change.
 
 Official sources checked:
 - CIPO application guidance: https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/application-registration-copyright-work
