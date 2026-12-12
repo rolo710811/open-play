@@ -39,7 +39,7 @@ function renderTranslationFields(rows=[]){
 function translationPayload(){
  return [...$("translation-fields").querySelectorAll(".translation-card")].map(card=>{
   const get=k=>card.querySelector('[data-field="'+k+'"]').value.trim();
-  return {language:card.dataset.language,title:get("title"),excerpt:get("excerpt"),body:get("body"),status:get("status"),post_id:currentPostId,updated_at:new Date().toISOString(),approved_at:get("status")==="approved"?new Date().toISOString():null};
+  return {language:card.dataset.language,title:get("title"),excerpt:get("excerpt"),body:get("body"),body_format:"html",status:get("status"),post_id:currentPostId,updated_at:new Date().toISOString(),approved_at:get("status")==="approved"?new Date().toISOString():null};
  });
 }
 function sourceValues(){return {language:val("source-language"),title:val("post-title"),excerpt:val("post-excerpt"),body:val("post-body")};}
@@ -91,7 +91,7 @@ async function persistPost(status){
  else result=await db.from("editorial_posts").insert({...payload,author_id:user.id}).select().single();
  if(result.error){msg("Save failed: "+result.error.message);return;}
  currentPostId=result.data.id;$("post-id").value=currentPostId;$("editor-heading").textContent="Edit article";$("post-form").dataset.published=String(status==="published");
- const sourceTranslation={post_id:currentPostId,language:source,title,excerpt:payload.excerpt,body,status:status==="published"?"approved":"draft",updated_at:new Date().toISOString(),approved_at:status==="published"?new Date().toISOString():null};
+ const sourceTranslation={post_id:currentPostId,language:source,title,excerpt:payload.excerpt,body,body_format:"html",status:status==="published"?"approved":"draft",updated_at:new Date().toISOString(),approved_at:status==="published"?new Date().toISOString():null};
  const tr=await db.from("editorial_translations").upsert(sourceTranslation,{onConflict:"post_id,language"});
  if(tr.error){msg("Article saved, but source-language edition could not be saved: "+tr.error.message);await loadPosts();return;}
  msg(status==="published"?"Article published. Only approved language editions are visible to readers.":status==="review"?"Article sent for editorial review.":"Draft saved.");
