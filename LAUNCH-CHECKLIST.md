@@ -68,3 +68,25 @@ Do not announce a full public launch until all mandatory rights, contact, privac
 
 ### Launch assessment
 The repository has a successful main-branch deployment workflow and the core technical corrections above are committed. This does not certify that every external link, image right, browser behavior or live-domain configuration has been independently verified. Treat the site as a pre-launch/beta release until the outstanding rights, form activation, indexing, privacy and hands-on accessibility checks are complete.
+
+
+## Launch preparation — 11 December 2026
+
+### Changes prepared for review in pull request
+- [x] Align the Spanish and English privacy disclosures with the current community implementation: Supabase database and private admin authentication, with Web3Forms used as an additional homepage email-notification channel.
+- [x] Explain that comments and reviews remain pending until approved, what approved contributions may display, and how likes/shares use a random browser identifier.
+- [x] Update the homepage community form's short privacy notice to describe both Supabase storage and Web3Forms notification.
+- [x] Add the public Culture Challenge and Cinema Challenge pages to the XML sitemap.
+
+### Still required — cannot be confirmed from repository code alone
+- [ ] Confirm the Supabase project settings, database region, retention/backups, email authentication settings, and the actual administrator UUID/role. Do not publish credentials or UUIDs in this checklist.
+- [ ] Test a real public comment and review submission, pending moderation, approval, rejection and public display using a non-sensitive test entry.
+- [ ] Confirm Web3Forms delivery and inbox handling with a test submission; ensure the optional email field is handled as disclosed.
+- [ ] Confirm the public-facing privacy contact mailbox is monitored and establish a practical process for access/deletion requests.
+- [ ] Independently verify the live domain, HTTPS, sitemap response, all listed URLs and search indexing.
+- [ ] Complete the outstanding image/media rights audit and replace or remove every item whose reuse rights cannot be established.
+- [ ] Complete real-browser mobile/desktop, keyboard, screen-reader, contrast, reduced-motion and PWA/offline testing.
+- [ ] Review every external link and editorial citation before broad promotion.
+
+### Release control
+These changes are staged for review and have not been merged or deployed. A beta invitation should wait until the database permissions, moderation flow, form delivery, content rights and live-domain checks above are verified.
