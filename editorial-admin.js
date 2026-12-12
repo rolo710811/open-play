@@ -39,7 +39,7 @@ function renderTranslationFields(rows=[]){
 function translationPayload(){
  return [...$("translation-fields").querySelectorAll(".translation-card")].map(card=>{
   const get=k=>card.querySelector('[data-field="'+k+'"]').value.trim();
-  return {language:card.dataset.language,title:get("title"),excerpt:get("excerpt"),body:get("body"),body_format:"html",status:get("status"),post_id:currentPostId,updated_at:new Date().toISOString(),approved_at:get("status")==="approved"?new Date().toISOString():null};
+  return {language:card.dataset.language,title:get("title"),excerpt:get("excerpt"),body:get("body"),body_format:card.dataset.language===val("source-language")?"html":"plain",status:get("status"),post_id:currentPostId,updated_at:new Date().toISOString(),approved_at:get("status")==="approved"?new Date().toISOString():null};
  });
 }
 function sourceValues(){return {language:val("source-language"),title:val("post-title"),excerpt:val("post-excerpt"),body:val("post-body")};}
