@@ -10,7 +10,7 @@
 <body>
 <main class="studio-wrap">
 <header class="studio-header">
-  <div><p class="eyebrow">OPEN PLAY · PRIVATE EDITORIAL AREA</p><h1>Editorial Studio</h1><p>Manage El Hilo Rojo.</p></div>
+  <div><p class="eyebrow">OPEN PLAY · PRIVATE EDITORIAL AREA</p><h1>Editorial Studio</h1><p>Create, edit and organize articles across OPEN PLAY editorial sections.</p></div>
   <a href="index.html">← Website</a>
 </header>
 <section id="login-panel" class="studio-panel">
@@ -23,7 +23,7 @@
 </section>
 <section id="studio" hidden>
   <div class="studio-toolbar">
-    <div class="current-blog"><strong>EL HILO ROJO</strong><span>Editorial workspace</span></div>
+    <div class="current-blog"><strong>OPEN PLAY · EDITORIAL STUDIO</strong><span>All editorial sections</span></div>
     <div><span id="access-label" class="access-pill"></span><button id="logout" class="secondary" type="button">Sign out</button></div>
   </div>
   <p id="studio-message" class="message" role="status"></p>
@@ -37,13 +37,14 @@
         <input type="hidden" id="post-id">
         <div class="form-heading"><div><p class="eyebrow">ARTICLE EDITOR</p><h2 id="editor-heading">New article</h2></div></div>
         <div class="form-grid">
+          <label>Section<select id="post-section"><option value="el-hilo-rojo">El Hilo Rojo</option><option value="featured">Featured</option><option value="art">Art</option><option value="photography">Photography</option><option value="cinema">Cinema</option><option value="music">Music</option><option value="design">Design</option><option value="history">History</option><option value="literature">Literature</option><option value="science">Science</option><option value="technology">Technology</option><option value="sports">Sports</option><option value="culture">Culture</option></select></label>
           <label>Original language<select id="source-language"><option value="es">Español</option><option value="en">English</option></select></label>
           <label>Category<input id="post-category" maxlength="100" placeholder="Culture, art, science…"></label>
         </div>
         <label>Article title<input id="post-title" maxlength="220" required></label>
         <label>URL slug<input id="post-slug" maxlength="180" required></label>
         <label>Short introduction<textarea id="post-excerpt" rows="3"></textarea></label>
-        <label>Article text<textarea id="post-body" rows="12" required></textarea></label>
+        <label>Article text<div class="rich-toolbar" role="toolbar" aria-label="Text formatting"><button type="button" data-command="bold"><b>B</b></button><button type="button" data-command="italic"><i>I</i></button><button type="button" data-command="formatBlock" data-value="h2">H2</button><button type="button" data-command="formatBlock" data-value="h3">H3</button><button type="button" data-command="insertUnorderedList">• List</button><button type="button" data-command="formatBlock" data-value="blockquote">Quote</button><button type="button" data-command="createLink">Link</button><button type="button" data-command="removeFormat">Clear</button></div><div id="post-body-editor" class="rich-editor" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Article text"></div><textarea id="post-body" rows="12" required hidden></textarea></label>
         <div class="form-grid">
           <label>Cover image URL<input id="post-image" type="url" placeholder="https://…"></label>
           <label>Image description<input id="post-image-alt" maxlength="220" placeholder="Describe the image"></label>
