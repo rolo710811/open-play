@@ -105,6 +105,41 @@ async function saveTranslations(){
  const {error}=await db.from("editorial_translations").upsert(rows.filter(x=>x.title&&x.body),{onConflict:"post_id,language"});
  msg(error?"Translation save failed: "+error.message:"Language editions saved. Approved versions will appear when the article is published.");
 }
+
+const legacySectionById={blues:"music",photography:"photography",cinema:"cinema",history:"history",literature:"literature",science:"science",design:"design",digitalart:"art",comicanime:"art",proportion:"art",bauhaus:"design",marvel:"culture"};
+const escapeHtml=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function legacyBody(article){
+ const blocks=(article.sections||[]).map(([heading,paragraph])=>"<h2>"+escapeHtml(heading)+"</h2><p>"+escapeHtml(paragraph)+"</p>").join("");
+ const credit=article.image?.credit?"<p><em>Image credit: "+escapeHtml(article.image.credit)+"</em></p>":"";
+ const refs=(article.refs||[]).length?"<h2>References and further reading</h2><ul>"+article.refs.map(([label,url])=>"<li><a href=\""+escapeHtml(url)+"\">"+escapeHtml(label)+"</a></li>").join("")+"</ul>":"";
+ return "<p>"+escapeHtml(article.dek||"")+"</p>"+blocks+credit+refs;
+}
+async function importLegacyLibrary(){
+ const library=window.OPEN_PLAY_ARTICLES;
+ if(!library?.es){msg("The existing editorial library could not be loaded.");return;}
+ const {data:existing,error}=await db.from("editorial_posts").select("slug,section_slug").eq("blog_slug","open-play");
+ if(error){msg("Could not check existing articles: "+error.message);return;}
+ const seen=new Set((existing||[]).map(p=>p.section_slug+"::"+p.slug));
+ const entries=Object.entries(library.es).filter(([id])=>legacySectionById[id]);
+ if(!entries.length){msg("No eligible legacy articles were found.");return;}
+ if(!confirm("Import "+entries.length+" existing articles as drafts? Existing articles will be skipped. Nothing will be published."))return;
+ const langMap=[["es","es"],["en","en"],["it","it"],["fr","fr"],["pt","pt-BR"],["de","de"]];
+ let imported=0,skipped=0,failed=0;
+ for(const [id,source] of entries){
+  const section=legacySectionById[id],slug=slugify(id);
+  if(seen.has(section+"::"+slug)){skipped++;continue;}
+  const postPayload={blog_slug:"open-play",section_slug:section,author_id:user.id,source_language:"es",slug,title:source.title,excerpt:source.dek||"",body:legacyBody(source),body_format:"html",category:source.category||"",cover_image_url:source.image?.url||null,cover_image_alt:source.image?.alt||"",status:"draft",updated_at:new Date().toISOString(),published_at:null};
+  const {data:post,error:postError}=await db.from("editorial_posts").insert(postPayload).select("id").single();
+  if(postError){failed++;msg("Import stopped at "+id+": "+postError.message);break;}
+  const editions=langMap.map(([legacyCode,dbCode])=>{const article=library[legacyCode]?.[id];if(!article)return null;return {post_id:post.id,language:dbCode,title:article.title||source.title,excerpt:article.dek||"",body:legacyBody(article),body_format:"html",status:"draft",updated_at:new Date().toISOString(),approved_at:null};}).filter(Boolean);
+  const {error:translationError}=await db.from("editorial_translations").upsert(editions,{onConflict:"post_id,language"});
+  if(translationError){failed++;msg("Article "+id+" imported, but translations need attention: "+translationError.message);break;}
+  imported++;seen.add(section+"::"+slug);
+ }
+ await loadPosts();
+ if(!failed)msg("Import complete: "+imported+" articles added as drafts; "+skipped+" existing articles skipped. No articles were published.");
+}
+
 async function startStudio(){
  const {data:{user:u}}=await db.auth.getUser();if(!u)return;
  user=u;
@@ -122,6 +157,7 @@ $("login-form").addEventListener("submit",async e=>{
 $("logout").addEventListener("click",async()=>{await db.auth.signOut();user=null;$("studio").hidden=true;$("login-panel").hidden=false;$("login-message").textContent="You have signed out.";});
 
 $("new-post").addEventListener("click",resetEditor);
+$("import-legacy").addEventListener("click",importLegacyLibrary);
 $("post-section").addEventListener("change",async()=>{await loadPosts();resetEditor();});
 $("post-body-editor").addEventListener("input",syncEditor);
 document.querySelectorAll(".rich-toolbar button").forEach(button=>button.addEventListener("click",()=>{editor().focus();const command=button.dataset.command;if(command==="createLink"){const url=prompt("Enter the link URL (https://…)");if(url&&/^https?:\/\//i.test(url))document.execCommand(command,false,url);}else document.execCommand(command,false,button.dataset.value||null);syncEditor();}));
