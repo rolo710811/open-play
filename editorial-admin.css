@@ -4,3 +4,5 @@
 @media(max-width:600px){.form-grid,.translation-card .translation-meta{grid-template-columns:1fr}.post-list-panel #post-list{grid-template-columns:1fr}.studio-wrap{padding-top:22px}.button-row button{flex:1 1 100%}.studio-toolbar{align-items:stretch}.studio-toolbar>div{justify-content:space-between}}
 
 .rich-toolbar{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 8px}.rich-toolbar button{padding:7px 11px!important;min-width:38px}.rich-editor{min-height:320px;padding:16px;border:1px solid #45677f;border-radius:8px;background:#0d2031;color:var(--ink);line-height:1.75;outline:none}.rich-editor:focus{border-color:var(--accent);box-shadow:0 0 0 2px #8fc6df33}.rich-editor h2,.rich-editor h3{color:#d9edf8}.rich-editor blockquote{border-left:3px solid var(--accent);padding-left:14px;color:#c4d9e6}.rich-editor a{color:#9bd8f2}
+
+.panel-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.panel-actions button{font-size:12px;padding:9px 11px}
