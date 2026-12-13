@@ -268,6 +268,7 @@ $("login-form").addEventListener("submit",async e=>{
 });
 $("logout").addEventListener("click",async()=>{await db.auth.signOut();user=null;$("studio").hidden=true;$("login-panel").hidden=false;$("login-message").textContent="You have signed out.";});
 
+$("refresh-comments")?.addEventListener("click",loadPendingComments);
 $("new-post").addEventListener("click",resetEditor);
 $("import-legacy").addEventListener("click",importLegacyLibrary);
 $("post-section").addEventListener("change",async()=>{await loadPosts();resetEditor();});
