@@ -60,7 +60,48 @@ function addPost(post,translation){
  article.append(text);
  if(!translation||translation.language!==current){const note=document.createElement("small");note.className="post-language-note";note.textContent=t.fallback+": "+(post.source_language==="es"?"Español":"English");article.append(note);}
  document.getElementById("published-posts").append(article);
+ addPostComments(post,article);
 }
+
+const commentCopy={
+es:{heading:"Conversación",intro:"¿Qué te ha parecido este artículo? Comparte tu reflexión.",name:"Tu nombre",comment:"Tu comentario",send:"Enviar comentario",privacy:"Tu comentario quedará pendiente de revisión y solo será visible después de su aprobación.",success:"Gracias por participar. Tu comentario fue enviado y está pendiente de aprobación.",error:"No se pudo enviar el comentario. Inténtalo de nuevo.",empty:"Todavía no hay comentarios aprobados. ¡Puedes iniciar la conversación!",required:"Completa tu nombre y escribe un comentario."},
+en:{heading:"Join the conversation",intro:"What did you think of this article? Share your thoughts.",name:"Your name",comment:"Your comment",send:"Submit comment",privacy:"Your comment will appear only after approval.",success:"Thank you. Your comment was submitted for review.",error:"Your comment could not be submitted. Please try again.",empty:"No approved comments yet. You can start the conversation!",required:"Please enter your name and a comment."},
+it:{heading:"La conversazione",intro:"Cosa ne pensi di questo articolo? Condividi la tua riflessione.",name:"Il tuo nome",comment:"Il tuo commento",send:"Invia commento",privacy:"Il commento sarà visibile solo dopo l'approvazione.",success:"Grazie. Il commento è stato inviato per la revisione.",error:"Impossibile inviare il commento. Riprova.",empty:"Nessun commento approvato. Puoi iniziare tu!",required:"Inserisci il tuo nome e un commento."},
+fr:{heading:"La conversation",intro:"Que pensez-vous de cet article ? Partagez votre réflexion.",name:"Votre nom",comment:"Votre commentaire",send:"Envoyer le commentaire",privacy:"Votre commentaire sera publié uniquement après approbation.",success:"Merci. Votre commentaire a été envoyé pour modération.",error:"Impossible d'envoyer le commentaire. Réessayez.",empty:"Aucun commentaire approuvé pour le moment. Lancez la conversation !",required:"Veuillez saisir votre nom et un commentaire."},
+"pt-BR":{heading:"Vamos conversar",intro:"O que você achou deste artigo? Compartilhe sua reflexão.",name:"Seu nome",comment:"Seu comentário",send:"Enviar comentário",privacy:"Seu comentário ficará visível somente após aprovação.",success:"Obrigado. Seu comentário foi enviado para moderação.",error:"Não foi possível enviar o comentário. Tente novamente.",empty:"Ainda não há comentários aprovados. Você pode começar!",required:"Informe seu nome e escreva um comentário."},
+de:{heading:"Im Gespräch",intro:"Was halten Sie von diesem Artikel? Teilen Sie Ihre Gedanken.",name:"Ihr Name",comment:"Ihr Kommentar",send:"Kommentar senden",privacy:"Ihr Kommentar erscheint erst nach der Freigabe.",success:"Vielen Dank. Ihr Kommentar wurde zur Prüfung eingereicht.",error:"Der Kommentar konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",empty:"Noch keine freigegebenen Kommentare. Beginnen Sie das Gespräch!",required:"Bitte geben Sie Ihren Namen und einen Kommentar ein."}
+};
+async function addPostComments(post,article){
+ const t=commentCopy[current]||commentCopy.es,box=document.createElement("section");box.className="op-post-comments";
+ const heading=document.createElement("h4");heading.textContent=t.heading;box.append(heading);
+ const intro=document.createElement("p");intro.className="op-comments-intro";intro.textContent=t.intro;box.append(intro);
+ const list=document.createElement("div");list.className="op-comments-list";list.setAttribute("aria-live","polite");box.append(list);
+ const form=document.createElement("form");form.className="op-comment-form";
+ const name=document.createElement("input");name.type="text";name.name="display_name";name.maxLength=80;name.required=true;name.autocomplete="name";name.placeholder=t.name;name.setAttribute("aria-label",t.name);
+ const comment=document.createElement("textarea");comment.name="comment_text";comment.maxLength=3000;comment.minLength=5;comment.required=true;comment.rows=4;comment.placeholder=t.comment;comment.setAttribute("aria-label",t.comment);
+ const trap=document.createElement("input");trap.type="text";trap.name="website";trap.tabIndex=-1;trap.autocomplete="off";trap.setAttribute("aria-hidden","true");trap.className="op-comment-honeypot";
+ const submit=document.createElement("button");submit.type="submit";submit.textContent=t.send;
+ const note=document.createElement("small");note.className="op-comment-privacy";note.textContent=t.privacy;
+ const status=document.createElement("p");status.className="op-comment-status";status.setAttribute("role","status");
+ form.append(name,comment,trap,submit,note,status);box.append(form);article.append(box);
+ const db=window.supabase.createClient(config.url,config.publishableKey);
+ const {data,error}=await db.from("editorial_post_comments").select("display_name,comment_text,created_at").eq("post_id",post.id).eq("status","approved").order("created_at",{ascending:true}).limit(100);
+ if(error){list.textContent="";return;}
+ if(!data?.length){const empty=document.createElement("p");empty.className="op-comments-empty";empty.textContent=t.empty;list.append(empty);}
+ else data.forEach(row=>{const item=document.createElement("article");item.className="op-comment";const author=document.createElement("strong");author.textContent=row.display_name;const body=document.createElement("p");body.textContent=row.comment_text;const date=document.createElement("time");date.dateTime=row.created_at;date.textContent=new Date(row.created_at).toLocaleDateString(current==="pt-BR"?"pt-BR":current);item.append(author,date,body);list.append(item);});
+ form.addEventListener("submit",async event=>{
+  event.preventDefault();status.textContent="";
+  if(trap.value)return;
+  const display_name=name.value.trim(),comment_text=comment.value.trim();
+  if(display_name.length<2||comment_text.length<5){status.textContent=t.required;return;}
+  submit.disabled=true;
+  const result=await db.from("editorial_post_comments").insert({post_id:post.id,display_name,comment_text,status:"pending"});
+  submit.disabled=false;
+  if(result.error){status.textContent=t.error;return;}
+  form.reset();status.textContent=t.success;
+ });
+}
+
 async function loadPosts(){
  const host=document.getElementById("published-posts");if(!host||!config||!window.supabase?.createClient)return;
  const t=copy[current];host.querySelectorAll(".op-published-post,.muted").forEach(x=>x.remove());

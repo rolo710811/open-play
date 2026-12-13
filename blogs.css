@@ -255,3 +255,22 @@ html[data-op-style] body.hilo-rojo-page .op-published-post p{
 @media(max-width:650px){
  .hilo-rojo-page .op-published-post .post-body h2{margin-top:28px;font-size:21px}
 }
+
+/* Reader comments on El Hilo Rojo posts */
+.hilo-rojo-page .op-post-comments{margin:42px 0 10px;padding:25px 0 0;border-top:1px solid #9dbbcd;color:#173b56}
+.hilo-rojo-page .op-post-comments h4{margin:0 0 8px;color:#173b56;font:700 22px/1.25 "Space Grotesk",sans-serif}
+.hilo-rojo-page .op-post-comments .op-comments-intro{margin:0 0 18px;color:#496477;font:14px/1.7 Manrope,Arial,sans-serif}
+.hilo-rojo-page .op-comments-list{display:grid;gap:12px;margin:0 0 22px}
+.hilo-rojo-page .op-comment{padding:15px 17px;border:1px solid #aac5d5;border-radius:11px;background:#e4eff5}
+.hilo-rojo-page .op-comment strong{color:#173b56;font:700 14px Manrope,Arial,sans-serif}
+.hilo-rojo-page .op-comment time{float:right;color:#668296;font-size:11px}
+.hilo-rojo-page .op-comment p{margin:8px 0 0;color:#304e63;font:15px/1.7 Georgia,serif}
+.hilo-rojo-page .op-comments-empty{margin:0 0 18px;color:#55768b;font-size:13px}
+.hilo-rojo-page .op-comment-form{display:grid;gap:11px;padding:19px;border:1px solid #aac5d5;border-radius:12px;background:#c5dce9}
+.hilo-rojo-page .op-comment-form input:not(.op-comment-honeypot),.hilo-rojo-page .op-comment-form textarea{width:100%;box-sizing:border-box;padding:12px 14px;border:1px solid #91b4c9;border-radius:8px;background:#f5f9fc;color:#173b56;font:14px Manrope,Arial,sans-serif}
+.hilo-rojo-page .op-comment-form textarea{resize:vertical;min-height:105px}
+.hilo-rojo-page .op-comment-form button{justify-self:start;padding:11px 18px;border:0;border-radius:7px;background:#173b56;color:#fff;font:700 13px Manrope,Arial,sans-serif;cursor:pointer}
+.hilo-rojo-page .op-comment-form button:disabled{opacity:.6;cursor:wait}
+.hilo-rojo-page .op-comment-privacy{color:#496a80;font-size:11px;line-height:1.5}
+.hilo-rojo-page .op-comment-status{min-height:1em;margin:0;color:#173b56;font:600 13px Manrope,Arial,sans-serif}
+.op-comment-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;opacity:0!important}
