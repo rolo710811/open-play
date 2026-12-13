@@ -6,6 +6,8 @@
   const status = document.getElementById("newswire-status");
   const updated = document.querySelector("[data-newswire-updated]");
   const refresh = document.getElementById("newswire-refresh");
+  const previous = document.getElementById("newswire-prev");
+  const next = document.getElementById("newswire-next");
   const filters = [...document.querySelectorAll("[data-news-filter]")];
   const icons = {art:"✦",cinema:"▶",design:"▧",books:"Aa",science:"⚛",technology:"⌘",history:"◷",sports:"↗",other:"●"};
   const locale = () => ({es:"es-CA",en:"en-CA",it:"it-IT",fr:"fr-CA",pt:"pt-BR","pt-BR":"pt-BR",de:"de-DE"})[document.documentElement.lang] || "es-CA";
@@ -49,6 +51,9 @@
     render();
   }));
   if(refresh)refresh.addEventListener("click",()=>load(true));
+  const scrollCarousel = direction => grid.scrollBy({left:direction*Math.max(260,grid.clientWidth*0.82),behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+  if(previous) previous.addEventListener("click",()=>scrollCarousel(-1));
+  if(next) next.addEventListener("click",()=>scrollCarousel(1));
   load();
   document.addEventListener("visibilitychange",()=>{if(!document.hidden&&Date.now()-lastLoaded>600000)load(true);});
 })();
