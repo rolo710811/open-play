@@ -15,7 +15,7 @@ const setText=(id,text)=>{const el=document.getElementById(id);if(el)el.textCont
 function applyLanguage(lang){
  current=languages.includes(lang)?lang:"es";const t=copy[current];document.documentElement.lang=current;
  const sel=document.getElementById("blog-language");if(sel)sel.value=current;
- setText("blog-back",t.back);setText("posts-heading",t.posts);
+ setText("blog-back",t.back);setText("blog-back-banner",t.back);setText("blog-language-label",({es:"Leer en otro idioma",en:"Read in another language",it:"Leggi in un\u2019altra lingua",fr:"Lire dans une autre langue","pt-BR":"Ler em outro idioma",de:"In einer anderen Sprache lesen"})[current]);setText("posts-heading",t.posts);
  if(blog==="el-hilo-rojo"){setText("blog-eyebrow",t.hiloEyebrow);setText("blog-title",t.hiloTitle);setText("blog-tagline",t.hiloTag);setText("blog-subtitle",t.hiloSub);setText("intro-kicker",t.intro);setText("intro-title",t.introTitle);setText("intro-opening",t.opening);setText("intro-p2",t.p2);setText("intro-p3",t.p3);}
  else{setText("blog-eyebrow",t.pepeEyebrow);setText("blog-title",t.pepeTitle);setText("blog-tagline",t.pepeTag);setText("blog-subtitle",t.pepeSub);setText("coming-label",t.coming);setText("author-label",t.author);setText("author-role",t.role);setText("byline-note",t.byline);}
  const posts=document.getElementById("published-posts");if(posts){const p=posts.querySelector(".muted");if(p)p.textContent=t.loading;}
