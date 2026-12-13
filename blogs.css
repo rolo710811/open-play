@@ -364,3 +364,65 @@ body.hilo-rojo-page main .op-published-post .post-excerpt{
  body.hilo-rojo-page main .op-published-post .post-body p,
  body.hilo-rojo-page main .op-published-post .post-body li{font-size:17px!important;line-height:1.8!important}
 }
+
+
+/* El Hilo Rojo — editorial reading cards: generous inner margins and strong contrast */
+body.hilo-rojo-page main .op-blog-article,
+body.hilo-rojo-page main .op-published-post{
+  box-sizing:border-box!important;
+  width:min(100% - 32px, 900px)!important;
+  max-width:900px!important;
+  margin:42px auto 54px!important;
+  padding:clamp(28px,5vw,58px)!important;
+  background:#edf5fa!important;
+  color:#102b45!important;
+  border:1px solid #9dbbcd!important;
+  border-radius:18px!important;
+  box-shadow:0 12px 34px rgba(16,43,69,.12)!important;
+}
+body.hilo-rojo-page main .op-blog-article p,
+body.hilo-rojo-page main .op-blog-article p#intro-opening,
+body.hilo-rojo-page main .op-blog-article p#intro-p2,
+body.hilo-rojo-page main .op-blog-article p#intro-p3,
+body.hilo-rojo-page main .op-published-post .post-body,
+body.hilo-rojo-page main .op-published-post .post-body p,
+body.hilo-rojo-page main .op-published-post .post-body li,
+body.hilo-rojo-page main .op-published-post .post-body blockquote,
+body.hilo-rojo-page main .op-published-post .post-excerpt{
+  color:#102b45!important;
+  -webkit-text-fill-color:#102b45!important;
+  opacity:1!important;
+  text-shadow:none!important;
+  font-family:Georgia,"Times New Roman",serif!important;
+  font-size:18px!important;
+  line-height:1.9!important;
+}
+body.hilo-rojo-page main .op-blog-article h2,
+body.hilo-rojo-page main .op-published-post h3,
+body.hilo-rojo-page main .op-published-post .post-body h2,
+body.hilo-rojo-page main .op-published-post .post-body h3{
+  color:#0b2238!important;
+  -webkit-text-fill-color:#0b2238!important;
+}
+body.hilo-rojo-page main .op-blog-article .op-blog-eyebrow,
+body.hilo-rojo-page main .op-published-post .op-blog-eyebrow{
+  color:#8f3440!important;
+  -webkit-text-fill-color:#8f3440!important;
+}
+body.hilo-rojo-page main .op-published-post .post-body p{
+  margin:0 0 22px!important;
+}
+@media(max-width:650px){
+  body.hilo-rojo-page main .op-blog-article,
+  body.hilo-rojo-page main .op-published-post{
+    width:calc(100% - 24px)!important;
+    margin:28px auto 38px!important;
+    padding:25px 21px!important;
+    border-radius:14px!important;
+  }
+  body.hilo-rojo-page main .op-blog-article p,
+  body.hilo-rojo-page main .op-published-post .post-body p{
+    font-size:17px!important;
+    line-height:1.85!important;
+  }
+}
