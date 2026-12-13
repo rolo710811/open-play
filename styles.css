@@ -1466,8 +1466,12 @@ html.high-contrast .op-editorial-entry .op-editorial-body blockquote{background:
 .newswire-filters button,.newswire-footer button{border:1px solid #8eabc44d;background:#ffffff0b;color:#dce9f5;border-radius:999px;padding:9px 14px;font:600 11px/1.2 Manrope,sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
 .newswire-filters button:hover,.newswire-filters button.is-active{background:#ed1c24;border-color:#ed1c24;color:#fff}
 .newswire-status{color:#c4d4e3;font-size:12px;line-height:1.6;margin:12px 0 16px}
-.newswire-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.newswire-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #9bb8d12b;border-radius:11px;background:#f4f8fc;color:#14283b;box-shadow:0 12px 28px #020b1452;transition:transform .2s,border-color .2s}
+.newswire-heading-tools{display:flex;align-items:center;gap:18px;flex-shrink:0}
+.newswire-carousel-controls{display:flex;gap:8px}
+.newswire-carousel-controls button{width:36px;height:36px;border:1px solid #8eabc477;border-radius:50%;background:#ffffff0b;color:#f4f8fc;font-size:24px;line-height:1;cursor:pointer}
+.newswire-carousel-controls button:hover,.newswire-carousel-controls button:focus-visible{background:#ed1c24;border-color:#ed1c24;outline:2px solid #fff;outline-offset:2px}
+.newswire-grid{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 32px)/3);gap:16px;overflow-x:auto;overscroll-behavior-inline:contain;padding:4px 3px 18px;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#7898b4 #172a3b}
+.newswire-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #9bb8d12b;border-radius:11px;background:#f4f8fc;color:#14283b;box-shadow:0 12px 28px #020b1452;scroll-snap-align:start;transition:transform .2s,border-color .2s}
 .newswire-card:hover{transform:translateY(-3px);border-color:#ed1c24}
 .newswire-card-image{height:150px;background:linear-gradient(135deg,#1c3b55,#315f7b);display:flex;align-items:center;justify-content:center;color:#e9f2fa;font:700 30px 'Space Grotesk',sans-serif;overflow:hidden}
 .newswire-card-image img{width:100%;height:100%;object-fit:cover}
@@ -1481,12 +1485,14 @@ html.high-contrast .op-editorial-entry .op-editorial-body blockquote{background:
 .newswire-footer button{color:#fff;border-color:#e5f1ff55}
 .newswire-footer button:hover{background:#ed1c24;border-color:#ed1c24}
 .newswire-empty{grid-column:1/-1;padding:24px;border:1px dashed #a6bfd333;border-radius:10px;color:#d4e1ed;text-align:center;font-size:12px}
-@media(max-width:900px){.newswire-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.newswire-grid{grid-template-columns:1fr}.newswire-meta{padding:0}.newswire-section .section-head{align-items:flex-start;flex-direction:column}.newswire-card-image{height:170px}.newswire-footer{align-items:flex-start;flex-direction:column}.newswire-filters{gap:6px}.newswire-filters button{padding:8px 11px;font-size:10px}}
+@media(max-width:900px){.newswire-grid{grid-auto-columns:calc((100% - 16px)/2)}}
+@media(max-width:600px){.newswire-grid{grid-auto-columns:minmax(0,88%)}.newswire-heading-tools{width:100%;justify-content:space-between}.newswire-meta{padding:0}.newswire-section .section-head{align-items:flex-start;flex-direction:column}.newswire-card-image{height:145px}.newswire-card-copy{padding:13px}.newswire-card h3{font-size:15px}.newswire-footer{align-items:flex-start;flex-direction:column}.newswire-filters{gap:6px;margin:17px 0 14px}.newswire-filters button{padding:8px 11px;font-size:10px}}
 html.light-mode .newswire-section{background:linear-gradient(145deg,#e8f2fb,#dcebf7);border-color:#9ab7d2}
-html.light-mode .newswire-meta,html.light-mode .newswire-status,html.light-mode .newswire-footer{color:#24445f}
+html.light-mode .newswire-meta,html.light-mode .newswire-status,html.light-mode .newswire-footer{color:#24445f}html.light-mode .newswire-carousel-controls button{color:#18334a;background:#ffffffa8;border-color:#8aaac5}
 html.light-mode .newswire-filters button{color:#18334a;background:#ffffffa8;border-color:#8aaac5}
 html.light-mode .newswire-filters button.is-active{color:#fff;background:#c91f2b}
 html.high-contrast .newswire-section{background:#000;border:2px solid #fff}
 html.high-contrast .newswire-card{background:#000;color:#fff;border:2px solid #fff}
 html.high-contrast .newswire-card h3,html.high-contrast .newswire-card p,html.high-contrast .newswire-card-meta,html.high-contrast .newswire-card-source{color:#fff}
+
+@media(prefers-reduced-motion:reduce){.newswire-grid{scroll-behavior:auto}}
