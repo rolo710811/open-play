@@ -470,3 +470,14 @@ body.hilo-rojo-page main .op-published-post .post-excerpt{
 .op-blog-home-card.hilo-home-card>small{grid-column:1;grid-row:5;color:#a9bfcc;font-size:11px;margin-top:14px}
 @media(max-width:700px){.op-blog-home-card.hilo-home-card{grid-template-columns:minmax(0,1fr);padding:25px 22px;gap:0}.op-blog-home-card.hilo-home-card>strong,.op-blog-home-card.hilo-home-card .op-blog-card-tagline,.op-blog-home-card.hilo-home-card p,.op-blog-home-card.hilo-home-card>b,.op-blog-home-card.hilo-home-card>small{grid-column:1;grid-row:auto}.op-blog-home-card.hilo-home-card>b{justify-self:start;margin-top:20px}.op-blog-home-card.hilo-home-card>small{margin-top:14px}}
 @media(prefers-reduced-motion:reduce){.op-blog-home-card.hilo-home-card{transition:none}.op-blog-home-card.hilo-home-card:hover{transform:none}}
+
+
+/* Center the El Hilo Rojo feature card content on the homepage */
+.op-blog-home-card.hilo-home-card{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:0}
+.op-blog-home-card.hilo-home-card .op-blog-card-kicker,.op-blog-home-card.hilo-home-card>strong,.op-blog-home-card.hilo-home-card .op-blog-card-tagline,.op-blog-home-card.hilo-home-card p,.op-blog-home-card.hilo-home-card>b,.op-blog-home-card.hilo-home-card>small{grid-column:auto;grid-row:auto;justify-self:center;align-self:center;text-align:center}
+.op-blog-home-card.hilo-home-card>strong{margin:13px 0 5px}
+.op-blog-home-card.hilo-home-card p{margin:14px auto 0;max-width:720px}
+.op-blog-home-card.hilo-home-card>b{margin:22px auto 0}
+.op-blog-home-card.hilo-home-card>small{margin:14px auto 0}
+.op-blog-home-card.hilo-home-card:before{right:50%;transform:translateX(50%)}
+@media(max-width:700px){.op-blog-home-card.hilo-home-card{align-items:center;text-align:center}.op-blog-home-card.hilo-home-card>b{justify-self:center;margin:20px auto 0}}
