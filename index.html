@@ -158,6 +158,26 @@
     </div>
     <div class="op-editorial-host" data-editorial-host="featured" aria-live="polite"></div>
   </section>
+  <section class="section newswire-section" id="open-play-newswire" aria-labelledby="newswire-title">
+    <div class="section-head newswire-heading">
+      <div><p class="eyebrow red">OPEN PLAY · ACTUALIDAD CULTURAL</p><h2 id="newswire-title">Newswire · Noticias para descubrir</h2><p class="section-sub">Una ventana a las ideas, los hallazgos y las historias que mueven el mundo. Selección de fuentes editoriales y científicas.</p></div>
+      <div class="newswire-meta"><span class="newswire-live-dot" aria-hidden="true"></span><span data-newswire-updated>Actualización automática</span></div>
+    </div>
+    <div class="newswire-filters" role="group" aria-label="Filtrar noticias por tema">
+      <button type="button" class="is-active" data-news-filter="all" aria-pressed="true">Todas</button>
+      <button type="button" data-news-filter="art" aria-pressed="false">Arte y cultura</button>
+      <button type="button" data-news-filter="cinema" aria-pressed="false">Cine y música</button>
+      <button type="button" data-news-filter="design" aria-pressed="false">Diseño</button>
+      <button type="button" data-news-filter="books" aria-pressed="false">Literatura</button>
+      <button type="button" data-news-filter="science" aria-pressed="false">Ciencia</button>
+      <button type="button" data-news-filter="technology" aria-pressed="false">Tecnología</button>
+      <button type="button" data-news-filter="history" aria-pressed="false">Historia</button>
+      <button type="button" data-news-filter="sports" aria-pressed="false">Deportes</button>
+    </div>
+    <div class="newswire-status" id="newswire-status" role="status" aria-live="polite">Cargando noticias de fuentes seleccionadas…</div>
+    <div class="newswire-grid" id="newswire-grid" aria-live="polite"></div>
+    <div class="newswire-footer"><span data-newswire-source-note>Noticias enlazadas a sus publicaciones originales. El contenido pertenece a cada medio.</span><button type="button" id="newswire-refresh">Actualizar noticias ↻</button></div>
+  </section>
   <section class="section featured-person-section" id="personaje-destacado">
 <div class="section-head"><div><p class="eyebrow red">NOTA DE LA SEMANA · CULTURA Y FOTOGRAFÍA</p><h2>Una mirada que hizo historia</h2><p class="section-sub">Cada edición destacará a una persona cuya obra, pensamiento o trayectoria haya dejado huella en la cultura.</p></div></div>
 <article class="featured-person-card leo-featured-card">
@@ -212,5 +232,6 @@
   
 <script src="site-responsive.js?v=20261209-theme-specificityfix1" defer></script>
 <script src="editorial-section-public.js?v=20261212-3"></script>
+<script src="newswire.js?v=20261213-1" defer></script>
 </body>
 </html>
