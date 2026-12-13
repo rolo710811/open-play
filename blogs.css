@@ -304,3 +304,25 @@ html[data-op-style] body.hilo-rojo-page .op-published-post p{
   .hilo-rojo-page .hilo-history-banner .hilo-banner-mark svg{width:78px;height:28px}
   .hilo-rojo-page .hilo-history-banner .hilo-banner-mark span{font-size:7px;letter-spacing:.55px;white-space:normal}
 }
+
+
+/* El Hilo Rojo: composición del banner igual a las páginas temáticas */
+.hilo-rojo-page .op-blog-main{max-width:none;padding:0 24px 76px}
+.hilo-rojo-page .hilo-history-banner.hilo-banner-art-match{
+  display:block;width:100vw;max-width:none;margin:0 0 42px calc(50% - 50vw);
+  padding:52px 5.5% 42px!important;border:0;border-bottom:1px solid #ffffff16!important;
+  border-radius:0!important;box-shadow:none!important;
+  background:linear-gradient(115deg,#101b29,#111 68%)!important;
+}
+.hilo-rojo-page .hilo-banner-art-match .thematic-page-intro-inner{max-width:1120px;margin:0 auto}
+.hilo-rojo-page .hilo-banner-art-match .explore-back-link{display:inline-block;margin:0 0 18px;color:#c6d7e5!important;font-size:13px}
+.hilo-rojo-page .hilo-banner-art-match .op-blog-eyebrow{margin:0 0 10px!important;color:#d45b65!important;font-size:10px;font-weight:800;letter-spacing:2.4px}
+.hilo-rojo-page .hilo-banner-art-match h1{max-width:850px;margin:12px 0;font:700 clamp(38px,5vw,66px)/1.08 "Space Grotesk",sans-serif;letter-spacing:-2px;color:#f2f6fa!important}
+.hilo-rojo-page .hilo-banner-art-match #blog-subtitle{max-width:760px;margin:0;color:#c4d0da!important;font-size:15px;line-height:1.75}
+.hilo-rojo-page .hilo-banner-art-match .hilo-banner-thread{display:block;width:92px;height:16px;margin:18px 0 0}
+@media(max-width:700px){
+ .hilo-rojo-page .op-blog-main{padding:0 16px 55px}
+ .hilo-rojo-page .hilo-history-banner.hilo-banner-art-match{padding:38px 5% 32px!important;margin-bottom:30px}
+ .hilo-rojo-page .hilo-banner-art-match h1{font-size:36px;letter-spacing:-1.2px}
+ .hilo-rojo-page .hilo-banner-art-match #blog-subtitle{font-size:14px;line-height:1.7}
+}
