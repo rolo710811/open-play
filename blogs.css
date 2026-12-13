@@ -481,3 +481,21 @@ body.hilo-rojo-page main .op-published-post .post-excerpt{
 .op-blog-home-card.hilo-home-card>small{margin:14px auto 0}
 .op-blog-home-card.hilo-home-card:before{right:50%;transform:translateX(50%)}
 @media(max-width:700px){.op-blog-home-card.hilo-home-card{align-items:center;text-align:center}.op-blog-home-card.hilo-home-card>b{justify-self:center;margin:20px auto 0}}
+
+
+/* El Hilo Rojo — selector visible de idioma para cada artículo */
+body.hilo-rojo-page .op-blog-language-picker{
+  display:flex;align-items:center;justify-content:flex-end;gap:12px;
+  margin:0 0 22px;color:#173b56;font-size:14px;font-weight:700;
+}
+body.hilo-rojo-page .op-blog-language-picker select{
+  min-width:190px;padding:10px 38px 10px 13px;border:1px solid #789db3;
+  border-radius:7px;background:#edf5fa;color:#173b56;font:600 14px Manrope,sans-serif;
+}
+body.hilo-rojo-page .op-blog-language-picker select:focus-visible{
+  outline:3px solid #bd5660;outline-offset:3px;
+}
+@media(max-width:600px){
+  body.hilo-rojo-page .op-blog-language-picker{justify-content:flex-start;flex-wrap:wrap}
+  body.hilo-rojo-page .op-blog-language-picker select{width:100%;max-width:100%}
+}
