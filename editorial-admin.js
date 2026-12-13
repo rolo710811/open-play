@@ -73,7 +73,7 @@ async function openPost(id){
  const post=postRows.find(x=>x.id===id);if(!post)return;
  currentPostId=id;$("post-id").value=id;$("editor-heading").textContent="Edit article";$("post-form").dataset.published=String(post.status==="published");
  $("source-language").value=post.source_language;$("post-title").value=post.title;$("post-slug").value=post.slug;$("post-excerpt").value=post.excerpt||"";
- $("post-body").value=post.body||"";editor().innerHTML=post.body_format==="html"?safeEditorHtml(post.body):("<p>"+String(post.body||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/\\n\\n/g,"</p><p>").replace(/\\n/g,"<br>")+"</p>");$("post-section").value=post.section_slug||"el-hilo-rojo";$("post-category").value=post.category||"";$("post-image").value=post.cover_image_url||"";$("post-image-alt").value=post.cover_image_alt||"";
+ $("post-body").value=post.body||"";editor().innerHTML=post.body_format==="html"?safeEditorHtml(post.body):("<p>"+String(post.body||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/\r?\n\r?\n/g,"</p><p>").replace(/\r?\n/g,"<br>")+"</p>");$("post-section").value=post.section_slug||"el-hilo-rojo";$("post-category").value=post.category||"";$("post-image").value=post.cover_image_url||"";$("post-image-alt").value=post.cover_image_alt||"";
  const {data,error}=await db.from("editorial_translations").select("*").eq("post_id",id);
  if(error){msg("Article opened, but translations could not load: "+error.message);renderTranslationFields();return;}
  renderTranslationFields(data||[]);
