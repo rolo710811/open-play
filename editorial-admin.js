@@ -222,6 +222,36 @@ async function importStaticPageArticles(seen){
  return {imported,skipped,failed};
 }
 
+
+async function loadPendingComments(){
+ const host=$("pending-comments");if(!host||!db)return;
+ host.innerHTML='<p class="muted">Loading reader comments…</p>';
+ const {data,error}=await db.from("editorial_post_comments").select("id,display_name,comment_text,created_at,post_id").eq("status","pending").order("created_at",{ascending:true}).limit(100);
+ host.innerHTML="";
+ if(error){host.textContent="Could not load comments: "+error.message;return;}
+ if(!data?.length){host.innerHTML='<p class="muted">There are no comments waiting for approval.</p>';return;}
+ const ids=[...new Set(data.map(x=>x.post_id))];
+ const posts=await db.from("editorial_posts").select("id,title").in("id",ids);
+ const titles=new Map((posts.data||[]).map(p=>[p.id,p.title]));
+ data.forEach(row=>{
+  const card=document.createElement("article");card.className="pending-comment";
+  const meta=document.createElement("p");meta.className="eyebrow";meta.textContent=(titles.get(row.post_id)||"Article")+" · "+row.display_name+" · "+new Date(row.created_at).toLocaleString();
+  const body=document.createElement("p");body.textContent=row.comment_text;
+  const actions=document.createElement("div");actions.className="button-row";
+  [["Approve","approved"],["Reject","rejected"]].forEach(([label,status])=>{
+   const button=document.createElement("button");button.type="button";button.textContent=label;if(status==="rejected")button.className="secondary";
+   button.addEventListener("click",async()=>{
+    button.disabled=true;
+    const {error:updateError}=await db.from("editorial_post_comments").update({status,moderated_at:new Date().toISOString(),moderated_by:user.id}).eq("id",row.id);
+    if(updateError){button.disabled=false;msg("Comment moderation failed: "+updateError.message);return;}
+    card.remove();if(!host.children.length)host.innerHTML='<p class="muted">There are no comments waiting for approval.</p>';
+    msg(status==="approved"?"Comment approved and visible to readers.":"Comment rejected.");
+   });actions.append(button);
+  });
+  card.append(meta,body,actions);host.append(card);
+ });
+}
+
 async function startStudio(){
  const {data:{user:u}}=await db.auth.getUser();if(!u)return;
  user=u;
@@ -229,7 +259,7 @@ async function startStudio(){
  if(error||!m||m.role!=="owner"){$("login-panel").hidden=false;$("studio").hidden=true;$("login-message").textContent=error?error.message:"This account is not registered as an OPEN PLAY editorial owner.";return;}
  $("login-panel").hidden=true;$("studio").hidden=false;
  $("access-label").textContent="Owner · All editorial sections";
- await loadPosts();resetEditor();
+ await loadPosts();await loadPendingComments();resetEditor();
 }
 $("login-form").addEventListener("submit",async e=>{
  e.preventDefault();const f=new FormData(e.currentTarget);$("login-message").textContent="Signing in…";
