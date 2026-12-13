@@ -1,0 +1,18 @@
+/* OPEN PLAY NEWSWIRE — compact but readable carousel */
+.newswire-section{padding-top:30px!important;padding-bottom:30px!important}
+.newswire-section .section-head{margin-bottom:16px!important}
+.newswire-filters{gap:6px!important;margin:14px 0 12px!important}
+.newswire-filters button{padding:7px 11px!important;font-size:10px!important}
+.newswire-status{margin:8px 0 12px!important;font-size:11px!important}
+.newswire-grid{gap:12px!important;padding:3px 2px 13px!important}
+.newswire-card{flex-basis:calc((100% - 36px)/4)!important;border-radius:9px!important}
+.newswire-card-image{height:92px!important;flex:0 0 92px!important}
+.newswire-card-copy{gap:6px!important;padding:10px!important}
+.newswire-card-meta{font-size:8px!important;letter-spacing:.7px!important}
+.newswire-card h3{font-size:14px!important;line-height:1.32!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.newswire-card p{font-size:11px!important;line-height:1.5!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.newswire-card-source{font-size:9px!important;padding-top:4px!important}
+.newswire-card-link{font-size:10px!important}
+.newswire-footer{margin-top:12px!important}
+@media(max-width:900px){.newswire-card{flex-basis:calc((100% - 12px)/2)!important}.newswire-card-image{height:100px!important;flex-basis:100px!important}}
+@media(max-width:600px){.newswire-section{padding-top:25px!important;padding-bottom:25px!important}.newswire-card{flex-basis:84%!important}.newswire-card-image{height:112px!important;flex-basis:112px!important}.newswire-card-copy{padding:11px!important}.newswire-card h3{font-size:14px!important}.newswire-card p{font-size:11px!important}.newswire-filters{margin:12px 0!important}}
