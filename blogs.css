@@ -426,3 +426,29 @@ body.hilo-rojo-page main .op-published-post .post-body p{
     line-height:1.85!important;
   }
 }
+
+
+/* El Hilo Rojo: cajas de presentación y artículos con mayor amplitud */
+body.hilo-rojo-page main .op-blog-article,
+body.hilo-rojo-page main .op-published-post{
+  width:min(100% - 40px, 1120px)!important;
+  max-width:1120px!important;
+}
+body.hilo-rojo-page main .op-blog-posts{
+  width:min(100% - 40px, 1200px)!important;
+  max-width:1200px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+body.hilo-rojo-page main .op-blog-article p,
+body.hilo-rojo-page main .op-published-post .post-body p,
+body.hilo-rojo-page main .op-published-post .post-excerpt{
+  max-width:82ch;
+}
+@media(max-width:650px){
+  body.hilo-rojo-page main .op-blog-article,
+  body.hilo-rojo-page main .op-published-post,
+  body.hilo-rojo-page main .op-blog-posts{
+    width:calc(100% - 24px)!important;
+  }
+}
