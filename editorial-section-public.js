@@ -77,9 +77,9 @@ function render(posts,translations){
    if(!translated){const note=document.createElement("small");note.className="op-editorial-original";note.textContent=t.read+": "+(post.source_language==="es"?t.es:t.en);article.append(note);}
   }else if(section==="literature"){
    article=document.createElement("article");article.className="lit-author op-editorial-literature-entry";
-   if(post.cover_image_url){const media=document.createElement("div");media.className="op-editorial-literature-image";makeImage(media,post);article.append(media);}
    const label=document.createElement("span");label.className="lit-author-no";label.textContent=post.category||"OPEN PLAY";article.append(label);
    const copy=document.createElement("div");
+   if(post.cover_image_url){const media=document.createElement("div");media.className="op-editorial-literature-image";makeImage(media,post);copy.append(media);}
    const h=document.createElement("h3");h.textContent=titleText||"";copy.append(h);
    if(excerptText){const p=document.createElement("p");p.className="lit-author-meta";p.textContent=excerptText;copy.append(p);}
    makeBody(copy,post,translated);
