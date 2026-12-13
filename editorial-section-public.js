@@ -13,7 +13,7 @@ fr:{read:"Version originale",es:"Espagnol",en:"Anglais"},
 "pt-BR":{read:"Versão original",es:"Espanhol",en:"Inglês"},
 de:{read:"Originalfassung",es:"Spanisch",en:"Englisch"}
 };
-const lang=()=>{let value="es";try{value=localStorage.getItem("openPlayLanguage")||"es"}catch{}if(value==="pt")value="pt-BR";return langs.includes(value)?value:"es";};
+const lang=()=>{let value=(path==="cinema"||path==="literature")?"en":"es";try{value=localStorage.getItem("openPlayLanguage")||value}catch{}if(value==="pt")value="pt-BR";return langs.includes(value)?value:"es";};
 function safeRich(value){
  const parsed=new DOMParser().parseFromString(String(value||""),"text/html");
  const allowed=new Set(["P","BR","H2","H3","STRONG","B","EM","I","UL","OL","LI","BLOCKQUOTE","A"]);
@@ -134,5 +134,5 @@ async function init(){
  }catch(error){console.warn("OPEN PLAY editorial feed:",error);}
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
-document.addEventListener("click",event=>{if(event.target.closest("[data-language],[data-lang]"))init();});
+document.addEventListener("click",event=>{if(event.target.closest("[data-language],[data-lang],[data-literature-lang]"))init();});
 })();
