@@ -1,5 +1,5 @@
 #op-privacy-consent{position:relative;z-index:10050;font-family:inherit}
-.op-privacy-manage{position:fixed;left:14px;bottom:14px;z-index:10049;border:1px solid rgba(155,190,225,.55);border-radius:999px;background:#10243a;color:#fff;padding:9px 14px;font:600 12px/1.2 inherit;box-shadow:0 5px 20px rgba(0,0,0,.2);cursor:pointer}
+.op-privacy-manage{position:fixed;left:14px;bottom:14px;z-index:10049;border:1px solid rgba(155,190,225,.55);border-radius:999px;background:#10243a;color:#fff;padding:9px 14px;font-family:inherit;font-size:12px;font-weight:600;line-height:1.2;box-shadow:0 5px 20px rgba(0,0,0,.2);cursor:pointer}
 .op-privacy-panel{position:fixed;left:16px;bottom:62px;z-index:10050;width:min(520px,calc(100vw - 32px));max-height:min(78vh,620px);overflow:auto;padding:22px 24px;border:1px solid rgba(130,170,210,.35);border-radius:18px;background:#f7faff;color:#14283d;box-shadow:0 18px 60px rgba(0,0,0,.32);box-sizing:border-box}
 .op-privacy-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .op-privacy-kicker{margin:0;color:#315f8b;font-size:10px;font-weight:800;letter-spacing:.16em}
@@ -13,7 +13,7 @@
 .op-privacy-option strong{display:block;font-size:13px;color:#17334e}
 .op-privacy-option small{display:block;margin-top:4px;color:#455a70;font-size:12px;line-height:1.5}
 .op-privacy-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.op-privacy-actions button{min-height:39px;padding:9px 13px;border-radius:999px;border:1px solid #9fb4c8;background:#fff;color:#18344f;font:700 12px inherit;cursor:pointer}
+.op-privacy-actions button{min-height:39px;padding:9px 13px;border-radius:999px;border:1px solid #9fb4c8;background:#fff;color:#18344f;font-family:inherit;font-size:12px;font-weight:700;cursor:pointer}
 .op-privacy-actions .op-privacy-accept{background:#174f7e;border-color:#174f7e;color:#fff}
 .op-privacy-actions button:hover,.op-privacy-manage:hover{filter:brightness(1.08)}
 @media(max-width:600px){.op-privacy-panel{left:10px;bottom:60px;width:calc(100vw - 20px);padding:18px}.op-privacy-actions{display:grid;grid-template-columns:1fr 1fr}.op-privacy-actions button{width:100%}.op-privacy-actions .op-privacy-settings{grid-column:1/-1}.op-privacy-manage{left:10px;bottom:10px}}
