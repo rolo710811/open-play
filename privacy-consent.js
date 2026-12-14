@@ -129,7 +129,6 @@
       method: "POST",
       headers: {
         apikey: config.publishableKey,
-        Authorization: "Bearer " + config.publishableKey,
         "Content-Type": "application/json",
         Prefer: "return=minimal"
       },
