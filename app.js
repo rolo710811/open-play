@@ -3,6 +3,42 @@
   const search = document.getElementById("search");
   const mainContent = document.querySelector("main");
   const isHomePage = !!document.querySelector(".home-areas");
+  const trackSearchInterest = queryText => {
+    try {
+      const consent = JSON.parse(localStorage.getItem("op_privacy_consent_v1") || "null");
+      if (consent?.analytics !== true || !queryText) return;
+      const query = normalize(queryText);
+      const groups = {
+        art: /arte|artista|pintura|escultura|museo|galeria/,
+        photography: /foto|fotografia|fotografo|camara|imagen/,
+        cinema: /cine|pelicula|director|actor|film|serie/,
+        music: /musica|cancion|album|banda|compositor|genero musical/,
+        design: /diseno|arquitectura|interior|grafico|ilustracion|ux|ui/,
+        history: /historia|historico|civilizacion|guerra|imperio/,
+        literature: /literatura|libro|novela|poesia|escritor|autor/,
+        science: /ciencia|biologia|fisica|quimica|astronomia|investigacion/,
+        technology: /tecnologia|computador|internet|inteligencia artificial|software/,
+        sports: /deporte|futbol|baloncesto|tenis|olimpiada|formula 1/
+      };
+      const topic = Object.entries(groups).find(([, pattern]) => pattern.test(query))?.[0] || "general";
+      const config = window.OPEN_PLAY_SUPABASE || {
+        url: "https://esjupxwmlfybezyeocnr.supabase.co",
+        publishableKey: "sb_publishable_yTlxopFbN_Ti9vtC4WsWnA_kCeSYm7g"
+      };
+      fetch(config.url + "/rest/v1/search_topic_events", {
+        method: "POST",
+        headers: {
+          apikey: config.publishableKey,
+          "Content-Type": "application/json",
+          Prefer: "return=minimal"
+        },
+        body: JSON.stringify({ topic_key: topic }),
+        keepalive: true
+      }).catch(error => console.warn("OPEN PLAY search analytics could not be sent:", error));
+    } catch (error) {
+      console.warn("OPEN PLAY search analytics skipped:", error);
+    }
+  };
   const applySearch = () => {
     if (!search) return;
     const q = normalize(search.value.trim());
@@ -20,7 +56,7 @@
     search.addEventListener("input", applySearch);
     search.addEventListener("keydown", event => {
       if (event.key !== "Enter" || !search.value.trim()) return;
-      window.OPENPLAY_ANALYTICS?.trackSearch?.({ query: search.value.trim() });
+      trackSearchInterest(search.value.trim());
       if (isHomePage) location.href = "explorar.html?search=" + encodeURIComponent(search.value.trim());
     });
     const initialQuery = new URLSearchParams(location.search).get("search");
