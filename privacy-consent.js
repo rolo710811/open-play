@@ -1,0 +1,166 @@
+/* OPEN PLAY privacy-first analytics consent. Google tags load only after analytics consent. */
+(() => {
+  "use strict";
+  const GTM_ID = "GTM-5L73W97Z";
+  const GA4_ID = "G-Q4X6SD9MKG";
+  const STORAGE_KEY = "op_privacy_consent_v1";
+  const lang = () => ((document.documentElement.lang || "es").toLowerCase().startsWith("en") ? "en" : "es");
+  const copy = {
+    es: {
+      title: "Tu privacidad importa",
+      body: "OPEN PLAY utiliza medición opcional para comprender cómo se utiliza el sitio y mejorar sus contenidos. Google Analytics y Google Tag Manager solo se activarán si lo autorizas. Puedes rechazar o cambiar tu decisión cuando quieras.",
+      accept: "Aceptar medición",
+      reject: "Rechazar",
+      settings: "Configurar",
+      save: "Guardar preferencias",
+      back: "Volver",
+      analytics: "Medición y analítica",
+      analyticsHelp: "Permite recopilar estadísticas de uso, como páginas visitadas e interacciones generales. No utilizamos el campo de búsqueda, nombres ni correos electrónicos como datos analíticos.",
+      privacy: "Política de privacidad",
+      manage: "Privacidad",
+      saved: "Preferencias guardadas."
+    },
+    en: {
+      title: "Your privacy matters",
+      body: "OPEN PLAY uses optional measurement to understand how the site is used and improve its content. Google Analytics and Google Tag Manager will only be enabled if you allow them. You can reject or change your choice at any time.",
+      accept: "Accept analytics",
+      reject: "Reject",
+      settings: "Settings",
+      save: "Save preferences",
+      back: "Back",
+      analytics: "Measurement and analytics",
+      analyticsHelp: "Allows collection of usage statistics such as visited pages and general interactions. We do not use search-box contents, names or email addresses as analytics data.",
+      privacy: "Privacy policy",
+      manage: "Privacy",
+      saved: "Preferences saved."
+    }
+  };
+  const strings = () => copy[lang()];
+  const readChoice = () => {
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "null"); } catch (_) { return null; }
+  };
+  const ensureDataLayer = () => {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+    window.gtag("consent", "default", {
+      analytics_storage: "denied",
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      functionality_storage: "granted",
+      security_storage: "granted"
+    });
+  };
+  const loadGoogleTags = () => {
+    if (window.__opGoogleTagsLoaded) return;
+    window.__opGoogleTagsLoaded = true;
+    ensureDataLayer();
+    window.gtag("consent", "update", {
+      analytics_storage: "granted",
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied"
+    });
+    window.gtag("js", new Date());
+    window.gtag("config", GA4_ID, { send_page_view: true });
+    const ga = document.createElement("script");
+    ga.async = true;
+    ga.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA4_ID);
+    ga.id = "op-ga4-script";
+    document.head.appendChild(ga);
+    window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+    const gtm = document.createElement("script");
+    gtm.async = true;
+    gtm.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(GTM_ID);
+    gtm.id = "op-gtm-script";
+    document.head.appendChild(gtm);
+  };
+  const updateGoogleConsent = (granted) => {
+    ensureDataLayer();
+    window.gtag("consent", "update", {
+      analytics_storage: granted ? "granted" : "denied",
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied"
+    });
+  };
+  const saveChoice = (analytics) => {
+    const choice = { analytics: !!analytics, updatedAt: new Date().toISOString(), version: 1 };
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(choice)); } catch (_) {}
+    updateGoogleConsent(!!analytics);
+    if (analytics) loadGoogleTags();
+    render();
+  };
+  const render = () => {
+    const t = strings();
+    let root = document.getElementById("op-privacy-consent");
+    if (!root) {
+      root = document.createElement("div");
+      root.id = "op-privacy-consent";
+      document.body.appendChild(root);
+    }
+    const existing = readChoice();
+    root.innerHTML = "";
+    const manage = document.createElement("button");
+    manage.type = "button";
+    manage.className = "op-privacy-manage";
+    manage.textContent = t.manage;
+    manage.setAttribute("aria-label", lang() === "en" ? "Change privacy preferences" : "Cambiar preferencias de privacidad");
+    manage.addEventListener("click", () => showPanel(true));
+    root.appendChild(manage);
+    if (!existing || root.dataset.forceOpen === "true") showPanel(false);
+  };
+  const showPanel = (settingsMode) => {
+    const t = strings();
+    const root = document.getElementById("op-privacy-consent");
+    if (!root) return;
+    root.dataset.forceOpen = "true";
+    const panel = document.createElement("section");
+    panel.className = "op-privacy-panel";
+    panel.setAttribute("role", "dialog");
+    panel.setAttribute("aria-modal", "false");
+    panel.setAttribute("aria-labelledby", "op-privacy-title");
+    panel.innerHTML = `
+      <div class="op-privacy-top"><p class="op-privacy-kicker">OPEN PLAY · PRIVACIDAD</p><button type="button" class="op-privacy-close" aria-label="${lang()==="en"?"Close":"Cerrar"}">×</button></div>
+      <h2 id="op-privacy-title">${t.title}</h2>
+      <p class="op-privacy-description">${t.body}</p>
+      <p class="op-privacy-link"><a href="legal.html#privacidad">${t.privacy}</a></p>
+      <div class="op-privacy-options" ${settingsMode ? "" : "hidden"}>
+        <label class="op-privacy-option"><input id="op-analytics-choice" type="checkbox" ${readChoice()?.analytics ? "checked" : ""}><span><strong>${t.analytics}</strong><small>${t.analyticsHelp}</small></span></label>
+      </div>
+      <div class="op-privacy-actions">
+        <button type="button" class="op-privacy-accept">${t.accept}</button>
+        <button type="button" class="op-privacy-reject">${t.reject}</button>
+        <button type="button" class="op-privacy-settings">${settingsMode ? t.save : t.settings}</button>
+      </div>`;
+    root.querySelector(".op-privacy-panel")?.remove();
+    root.appendChild(panel);
+    panel.querySelector(".op-privacy-close").addEventListener("click", () => { root.dataset.forceOpen = "false"; panel.remove(); });
+    panel.querySelector(".op-privacy-accept").addEventListener("click", () => { root.dataset.forceOpen = "false"; saveChoice(true); });
+    panel.querySelector(".op-privacy-reject").addEventListener("click", () => { root.dataset.forceOpen = "false"; saveChoice(false); });
+    panel.querySelector(".op-privacy-settings").addEventListener("click", () => {
+      if (!settingsMode) { showPanel(true); return; }
+      const enabled = !!panel.querySelector("#op-analytics-choice")?.checked;
+      root.dataset.forceOpen = "false";
+      saveChoice(enabled);
+    });
+  };
+  const start = () => {
+    ensureDataLayer();
+    const choice = readChoice();
+    if (choice?.analytics === true) {
+      updateGoogleConsent(true);
+      loadGoogleTags();
+    } else if (choice?.analytics === false) {
+      updateGoogleConsent(false);
+    }
+    render();
+    const observer = new MutationObserver(() => {
+      const root = document.getElementById("op-privacy-consent");
+      if (root && root.dataset.forceOpen === "true" && !root.querySelector(".op-privacy-panel")) showPanel(true);
+    });
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, { once: true });
+  else start();
+})();
