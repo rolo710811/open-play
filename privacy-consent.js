@@ -91,6 +91,53 @@
     if (analytics) loadGoogleTags();
     render();
   };
+  const trackChallenge = (payload) => {
+    if (!readChoice()?.analytics || !payload || !payload.session_id) return;
+    const allowed = {
+      session_id: payload.session_id,
+      challenge_name: payload.challenge_name,
+      event_type: payload.event_type,
+      mode: payload.mode || null,
+      level: payload.level || null,
+      category: payload.category || null,
+      question_index: Number.isInteger(payload.question_index) ? payload.question_index : null,
+      is_correct: typeof payload.is_correct === "boolean" ? payload.is_correct : null,
+      score: Number.isInteger(payload.score) ? payload.score : null,
+      total_questions: Number.isInteger(payload.total_questions) ? payload.total_questions : null,
+      correct_answers: Number.isInteger(payload.correct_answers) ? payload.correct_answers : null,
+      passed: typeof payload.passed === "boolean" ? payload.passed : null
+    };
+    const eventName = "op_" + allowed.challenge_name + "_" + allowed.event_type;
+    ensureDataLayer();
+    window.gtag("event", eventName, {
+      challenge_name: allowed.challenge_name,
+      challenge_action: allowed.event_type,
+      challenge_mode: allowed.mode || "unknown",
+      challenge_level: allowed.level || "unknown",
+      challenge_category: allowed.category || "all",
+      ...(allowed.is_correct === null ? {} : { is_correct: allowed.is_correct ? 1 : 0 }),
+      ...(allowed.score === null ? {} : { score: allowed.score }),
+      ...(allowed.total_questions === null ? {} : { total_questions: allowed.total_questions }),
+      ...(allowed.correct_answers === null ? {} : { correct_answers: allowed.correct_answers }),
+      ...(allowed.passed === null ? {} : { passed: allowed.passed ? 1 : 0 })
+    });
+    const config = window.OPEN_PLAY_SUPABASE || {
+      url: "https://esjupxwmlfybezyeocnr.supabase.co",
+      publishableKey: "sb_publishable_yTlxopFbN_Ti9vtC4WsWnA_kCeSYm7g"
+    };
+    fetch(config.url + "/rest/v1/challenge_events", {
+      method: "POST",
+      headers: {
+        apikey: config.publishableKey,
+        Authorization: "Bearer " + config.publishableKey,
+        "Content-Type": "application/json",
+        Prefer: "return=minimal"
+      },
+      body: JSON.stringify(allowed),
+      keepalive: true
+    }).catch(() => {});
+  };
+  window.OPENPLAY_ANALYTICS = Object.freeze({ trackChallenge });
   const render = () => {
     const t = strings();
     let root = document.getElementById("op-privacy-consent");
