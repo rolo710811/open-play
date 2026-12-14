@@ -138,7 +138,7 @@
   };
   const trackSearch = (payload) => {
     if (!readChoice()?.analytics || !payload || typeof payload.query !== "string") return;
-    const query = payload.query.toLocaleLowerCase("es").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
+    const query = payload.query.toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
     const groups = {
       art: /arte|artista|pintura|escultura|museo|galeria/,
       photography: /foto|fotografia|fotografo|camara|imagen/,
