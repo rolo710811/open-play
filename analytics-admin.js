@@ -11,7 +11,8 @@ $("login-form").addEventListener("submit",async e=>{
  if(error){status.textContent=error.message;return;}await authorize();
 });
 $("logout-button").addEventListener("click",async()=>{await db.auth.signOut();dashboard.hidden=true;login.hidden=false;$("logout-button").hidden=true;});
-$("refresh-button").addEventListener("click",loadStats);\n$("ga-refresh").addEventListener("click",loadGaReports);
+$("refresh-button").addEventListener("click",loadStats);
+$("ga-refresh").addEventListener("click",loadGaReports);
 async function authorize(){
  const {data:{user},error}=await db.auth.getUser();
  if(error||!user){login.hidden=false;dashboard.hidden=true;return;}
