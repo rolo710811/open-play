@@ -61,18 +61,29 @@ async function loadGaReports(){
 }
 async function loadStats(){
  $("access-status").textContent="Loading statistics…";
- const [events,commentCount,reviewCount,pending,rows,likesCount,sharesCount]=await Promise.all([
+ const [events,commentCount,reviewCount,pending,rows,likesCount,sharesCount,publishedPosts,draftPosts,reviewPosts,translations,editorialComments,postComments,newsItems,pendingComments,pendingEditorialComments]=await Promise.all([
   count("community_events"),count("community_comments"),count("community_reviews"),
   count("community_reviews",q=>q.eq("status","pending")),
   db.from("community_events").select("page_path,event_type,created_at").order("created_at",{ascending:false}).limit(500),
   count("community_events",q=>q.eq("event_type","like")),
-  count("community_events",q=>q.eq("event_type","share"))
+  count("community_events",q=>q.eq("event_type","share")),
+  count("editorial_posts",q=>q.eq("status","published")),
+  count("editorial_posts",q=>q.eq("status","draft")),
+  count("editorial_posts",q=>q.eq("status","review")),
+  count("editorial_translations"),count("editorial_comments"),count("editorial_post_comments"),
+  count("open_play_news_items"),
+  count("community_comments",q=>q.eq("status","pending")),
+  count("editorial_comments",q=>q.eq("status","pending"))
  ]);
  if(rows.error){$("access-status").textContent="Could not load community statistics. Check administrator access and database permissions.";return;}
  const data=rows.data||[];
  $("total-events").textContent=events??"—";$("total-likes").textContent=likesCount??"—";$("total-shares").textContent=sharesCount??"—";
  $("total-feedback").textContent=(commentCount??0)+(reviewCount??0);
  $("comments-count").textContent=commentCount??"—";$("reviews-count").textContent=reviewCount??"—";$("pending-reviews").textContent=pending??"—";
+ $("published-posts").textContent=publishedPosts??"—";$("draft-posts").textContent=draftPosts??"—";$("review-posts").textContent=reviewPosts??"—";
+ $("translation-count").textContent=translations??"—";$("blog-comments").textContent=(editorialComments??0)+(postComments??0);
+ $("news-items").textContent=newsItems??"—";$("pending-comments").textContent=(pendingComments??0)+(pendingEditorialComments??0);
+ $("pending-reviews-all").textContent=pending??"—";
  const grouped={};data.forEach(x=>{const key=x.page_path||"/";grouped[key]=(grouped[key]||0)+1;});
  const pairs=Object.entries(grouped).sort((a,b)=>b[1]-a[1]);const max=Math.max(1,...pairs.map(x=>x[1]));
  $("activity-list").replaceChildren();
