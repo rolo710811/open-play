@@ -13,6 +13,7 @@ $("login-form").addEventListener("submit",async e=>{
 $("logout-button").addEventListener("click",async()=>{await db.auth.signOut();dashboard.hidden=true;login.hidden=false;$("logout-button").hidden=true;});
 $("refresh-button").addEventListener("click",async()=>{await loadStats();await loadChallengeStats();});
 $("ga-refresh").addEventListener("click",loadGaReports);
+$("ga-range").addEventListener("change",async()=>{await loadGaReports();await loadChallengeStats();});
 async function authorize(){
  const {data:{user},error}=await db.auth.getUser();
  if(error||!user){login.hidden=false;dashboard.hidden=true;return;}
@@ -61,7 +62,9 @@ async function loadGaReports(){
 }
 async function loadChallengeStats(){
  const status=$("challenge-status");status.textContent="Loading challenge analytics…";
- const {data,error}=await db.from("challenge_events").select("challenge_name,event_type,mode,level,score,total_questions,correct_answers,passed,created_at").order("created_at",{ascending:false}).limit(10000);
+ const rangeDays={"7daysAgo":7,"30daysAgo":30,"90daysAgo":90}[$("ga-range").value]||30;
+ const since=new Date(Date.now()-rangeDays*24*60*60*1000).toISOString();
+ const {data,error}=await db.from("challenge_events").select("challenge_name,event_type,mode,level,score,total_questions,correct_answers,passed,created_at").gte("created_at",since).order("created_at",{ascending:false}).limit(10000);
  if(error){status.textContent="Challenge statistics unavailable: "+error.message;return;}
  const events=data||[],starts=events.filter(x=>x.event_type==="start"),answers=events.filter(x=>x.event_type==="answer"),completions=events.filter(x=>x.event_type==="complete");
  const fmt=n=>Number(n||0).toLocaleString();
@@ -79,7 +82,7 @@ async function loadChallengeStats(){
   return [k,s?(c.length/s*100).toFixed(1)+"%":"—",c.length?(passed/c.length*100).toFixed(1)+"%":"—"];
  }));
  renderGaTable("challenge-modes",["Mode","Completions"],group(completions,"mode").map(([k,n])=>[k,fmt(n)]));
- status.textContent="Challenge statistics updated · "+events.length+" event records. "+(events.length===10000?"Showing latest 10,000 records.":"");
+ status.textContent="Challenge statistics · last "+rangeDays+" days · "+events.length+" event records. "+(events.length===10000?"Showing latest 10,000 records.":"");
 }
 async function loadStats(){
  $("access-status").textContent="Loading statistics…";
