@@ -17,7 +17,7 @@ async function authorize(){
  if(error||!user){login.hidden=false;dashboard.hidden=true;return;}
  const {data:admin,error:adminError}=await db.from("community_admins").select("user_id").eq("user_id",user.id).maybeSingle();
  if(adminError||!admin){status.textContent="This account is not authorized for OPEN PLAY administration.";await db.auth.signOut();return;}
- login.hidden=true;dashboard.hidden=false;$("logout-button").hidden=false;await loadStats();
+ login.hidden=true;dashboard.hidden=false;$("logout-button").hidden=false;await loadStats();await loadGaReports();
 }
 async function count(table,filter){
  let q=db.from(table).select("id",{count:"exact",head:true});if(filter)q=filter(q);const r=await q;return r.error?null:r.count;
