@@ -11,14 +11,14 @@ $("login-form").addEventListener("submit",async e=>{
  if(error){status.textContent=error.message;return;}await authorize();
 });
 $("logout-button").addEventListener("click",async()=>{await db.auth.signOut();dashboard.hidden=true;login.hidden=false;$("logout-button").hidden=true;});
-$("refresh-button").addEventListener("click",loadStats);
+$("refresh-button").addEventListener("click",async()=>{await loadStats();await loadChallengeStats();});
 $("ga-refresh").addEventListener("click",loadGaReports);
 async function authorize(){
  const {data:{user},error}=await db.auth.getUser();
  if(error||!user){login.hidden=false;dashboard.hidden=true;return;}
  const {data:admin,error:adminError}=await db.from("community_admins").select("user_id").eq("user_id",user.id).maybeSingle();
  if(adminError||!admin){status.textContent="This account is not authorized for OPEN PLAY administration.";await db.auth.signOut();return;}
- login.hidden=true;dashboard.hidden=false;$("logout-button").hidden=false;await loadStats();await loadGaReports();
+ login.hidden=true;dashboard.hidden=false;$("logout-button").hidden=false;await loadStats();await loadGaReports();await loadChallengeStats();
 }
 async function count(table,filter){
  let q=db.from(table).select("id",{count:"exact",head:true});if(filter)q=filter(q);const r=await q;return r.error?null:r.count;
@@ -58,6 +58,28 @@ async function loadGaReports(){
  }catch(error){
   out.textContent=error?.message||"Unable to load Google Analytics reports.";
  }finally{$("ga-refresh").disabled=false;}
+}
+async function loadChallengeStats(){
+ const status=$("challenge-status");status.textContent="Loading challenge analytics…";
+ const {data,error}=await db.from("challenge_events").select("challenge_name,event_type,mode,level,score,total_questions,correct_answers,passed,created_at").order("created_at",{ascending:false}).limit(10000);
+ if(error){status.textContent="Challenge statistics unavailable: "+error.message;return;}
+ const events=data||[],starts=events.filter(x=>x.event_type==="start"),answers=events.filter(x=>x.event_type==="answer"),completions=events.filter(x=>x.event_type==="complete");
+ const fmt=n=>Number(n||0).toLocaleString();
+ $("challenge-starts").textContent=fmt(starts.length);
+ $("challenge-completions").textContent=fmt(completions.length);
+ $("challenge-answers").textContent=fmt(answers.length);
+ const avg=completions.length?completions.reduce((s,x)=>s+Number(x.score||0),0)/completions.length:null;
+ $("challenge-average-score").textContent=avg===null?"—":avg.toFixed(1);
+ const group=(items,key)=>{const out={};items.forEach(x=>{const k=x[key]||"Unknown";out[k]=(out[k]||0)+1;});return Object.entries(out).sort((a,b)=>b[1]-a[1]);};
+ renderGaTable("challenge-by-type",["Challenge","Starts","Completions","Answers"],["culture","sports","cinema"].map(k=>[k,fmt(starts.filter(x=>x.challenge_name===k).length),fmt(completions.filter(x=>x.challenge_name===k).length),fmt(answers.filter(x=>x.challenge_name===k).length)]));
+ renderGaTable("challenge-by-level",["Level","Completions"],group(completions,"level").map(([k,n])=>[k,fmt(n)]));
+ const types=["culture","sports","cinema"];
+ renderGaTable("challenge-rates",["Challenge","Completion rate","Pass rate"],types.map(k=>{
+  const s=starts.filter(x=>x.challenge_name===k).length,c=completions.filter(x=>x.challenge_name===k),passed=c.filter(x=>x.passed===true).length;
+  return [k,s?(c.length/s*100).toFixed(1)+"%":"—",c.length?(passed/c.length*100).toFixed(1)+"%":"—"];
+ }));
+ renderGaTable("challenge-modes",["Mode","Completions"],group(completions,"mode").map(([k,n])=>[k,fmt(n)]));
+ status.textContent="Challenge statistics updated · "+events.length+" event records. "+(events.length===10000?"Showing latest 10,000 records.":"");
 }
 async function loadStats(){
  $("access-status").textContent="Loading statistics…";
