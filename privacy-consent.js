@@ -136,7 +136,34 @@
       keepalive: true
     }).catch(() => {});
   };
-  window.OPENPLAY_ANALYTICS = Object.freeze({ trackChallenge });
+  const trackSearch = (payload) => {
+    if (!readChoice()?.analytics || !payload || typeof payload.query !== "string") return;
+    const query = payload.query.toLocaleLowerCase("es").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "");
+    const groups = {
+      art: /arte|artista|pintura|escultura|museo|galeria/,
+      photography: /foto|fotografia|fotografo|camara|imagen/,
+      cinema: /cine|pelicula|director|actor|film|serie/,
+      music: /musica|cancion|album|banda|compositor|genero musical/,
+      design: /diseno|arquitectura|interior|grafico|ilustracion|ux|ui/,
+      history: /historia|historico|civilizacion|guerra|imperio/,
+      literature: /literatura|libro|novela|poesia|escritor|autor/,
+      science: /ciencia|biologia|fisica|quimica|astronomia|investigacion/,
+      technology: /tecnologia|computador|internet|inteligencia artificial|software/,
+      sports: /deporte|futbol|baloncesto|tenis|olimpiada|formula 1/
+    };
+    const topic = Object.entries(groups).find(([,pattern]) => pattern.test(query))?.[0] || "general";
+    const config = window.OPEN_PLAY_SUPABASE || {
+      url: "https://esjupxwmlfybezyeocnr.supabase.co",
+      publishableKey: "sb_publishable_yTlxopFbN_Ti9vtC4WsWnA_kCeSYm7g"
+    };
+    fetch(config.url + "/rest/v1/search_topic_events", {
+      method: "POST",
+      headers: { apikey: config.publishableKey, "Content-Type": "application/json", Prefer: "return=minimal" },
+      body: JSON.stringify({ topic_key: topic }),
+      keepalive: true
+    }).catch(() => {});
+  };
+  window.OPENPLAY_ANALYTICS = Object.freeze({ trackChallenge, trackSearch });
   const render = () => {
     const t = strings();
     let root = document.getElementById("op-privacy-consent");
