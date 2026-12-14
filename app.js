@@ -19,9 +19,9 @@
   if (search) {
     search.addEventListener("input", applySearch);
     search.addEventListener("keydown", event => {
-      if (event.key === "Enter" && isHomePage && search.value.trim()) {
-        location.href = "explorar.html?search=" + encodeURIComponent(search.value.trim());
-      }
+      if (event.key !== "Enter" || !search.value.trim()) return;
+      window.OPENPLAY_ANALYTICS?.trackSearch?.({ query: search.value.trim() });
+      if (isHomePage) location.href = "explorar.html?search=" + encodeURIComponent(search.value.trim());
     });
     const initialQuery = new URLSearchParams(location.search).get("search");
     if (initialQuery) {
