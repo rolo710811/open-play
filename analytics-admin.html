@@ -71,9 +71,26 @@
     </div>
     <p class="muted">These figures come directly from OPEN PLAY's Supabase database. They are separate from Google Analytics traffic measurements.</p>
   </section>
+  <section class="analytics-card" id="challenge-analytics">
+    <p class="eyebrow">LEARNING & ENGAGEMENT</p><h2>Challenge performance</h2>
+    <p id="challenge-status" class="muted">Loading challenge statistics…</p>
+    <div class="stats-grid">
+      <article class="stat-card"><span>Attempts started</span><strong id="challenge-starts">—</strong><small>All three challenges</small></article>
+      <article class="stat-card"><span>Completed</span><strong id="challenge-completions">—</strong><small>Finished sessions</small></article>
+      <article class="stat-card"><span>Answers submitted</span><strong id="challenge-answers">—</strong><small>Trivia answers and correct matches</small></article>
+      <article class="stat-card"><span>Average score</span><strong id="challenge-average-score">—</strong><small>Points per completed session</small></article>
+    </div>
+    <div class="ga-report-grid">
+      <div><h3>By challenge</h3><div id="challenge-by-type" class="ga-table"><p class="muted">No report loaded.</p></div></div>
+      <div><h3>By level</h3><div id="challenge-by-level" class="ga-table"><p class="muted">No report loaded.</p></div></div>
+      <div><h3>Completion and pass rate</h3><div id="challenge-rates" class="ga-table"><p class="muted">No report loaded.</p></div></div>
+      <div><h3>Modes</h3><div id="challenge-modes" class="ga-table"><p class="muted">No report loaded.</p></div></div>
+    </div>
+    <p class="muted">Anonymous challenge activity recorded after analytics consent. No question text, answers, names or email addresses are stored.</p>
+  </section>
   <section class="analytics-card"><p class="eyebrow">TRACKING COVERAGE</p><h2>Metrics not yet recorded</h2>
-    <p>Challenge attempts and scores, internal search terms, newsletter subscriptions, outbound clicks and technical errors need dedicated event tracking before they can appear as reliable statistics. They are not estimated or fabricated here.</p>
-    <div class="feedback-grid"><div><span>Challenge analytics</span><strong>Setup needed</strong></div><div><span>Internal search</span><strong>Setup needed</strong></div><div><span>Newsletter conversions</span><strong>Setup needed</strong></div></div>
+    <p>Challenge attempts, answers and scores are now recorded after analytics consent. Internal search terms, newsletter subscriptions, outbound clicks and technical errors still need dedicated event tracking.</p>
+    <div class="feedback-grid"><div><span>Challenge analytics</span><strong>Active · consent required</strong></div><div><span>Internal search</span><strong>Setup needed</strong></div><div><span>Newsletter conversions</span><strong>Setup needed</strong></div></div>
   </section>
 </section>
 </main>
