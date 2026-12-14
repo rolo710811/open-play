@@ -57,6 +57,24 @@
     <section class="analytics-card"><p class="eyebrow">RECENT EVENTS</p><h2>Latest interactions</h2><div id="recent-events" class="recent-list"><p class="muted">Loading…</p></div></section>
   </div>
   <section class="analytics-card"><p class="eyebrow">EDITORIAL COMMUNITY</p><h2>Reader feedback</h2><div class="feedback-grid"><div><span>Comments</span><strong id="comments-count">—</strong></div><div><span>Reviews</span><strong id="reviews-count">—</strong></div><div><span>Pending reviews</span><strong id="pending-reviews">—</strong></div></div><a href="admin-community.html">Open community moderation ↗</a></section>
+
+  <section class="analytics-card"><p class="eyebrow">EDITORIAL & CONTENT</p><h2>Publishing and reader activity</h2>
+    <div class="stats-grid">
+      <article class="stat-card"><span>Published articles</span><strong id="published-posts">—</strong><small>Editorial posts published</small></article>
+      <article class="stat-card"><span>Drafts</span><strong id="draft-posts">—</strong><small>Editorial posts in draft</small></article>
+      <article class="stat-card"><span>In review</span><strong id="review-posts">—</strong><small>Editorial posts awaiting review</small></article>
+      <article class="stat-card"><span>Translations</span><strong id="translation-count">—</strong><small>Saved language versions</small></article>
+      <article class="stat-card"><span>Blog comments</span><strong id="blog-comments">—</strong><small>Editorial and post comments combined</small></article>
+      <article class="stat-card"><span>News items</span><strong id="news-items">—</strong><small>RSS/news items stored</small></article>
+      <article class="stat-card"><span>Pending comments</span><strong id="pending-comments">—</strong><small>Community and blog comments</small></article>
+      <article class="stat-card"><span>Pending reviews</span><strong id="pending-reviews-all">—</strong><small>Community reviews awaiting moderation</small></article>
+    </div>
+    <p class="muted">These figures come directly from OPEN PLAY's Supabase database. They are separate from Google Analytics traffic measurements.</p>
+  </section>
+  <section class="analytics-card"><p class="eyebrow">TRACKING COVERAGE</p><h2>Metrics not yet recorded</h2>
+    <p>Challenge attempts and scores, internal search terms, newsletter subscriptions, outbound clicks and technical errors need dedicated event tracking before they can appear as reliable statistics. They are not estimated or fabricated here.</p>
+    <div class="feedback-grid"><div><span>Challenge analytics</span><strong>Setup needed</strong></div><div><span>Internal search</span><strong>Setup needed</strong></div><div><span>Newsletter conversions</span><strong>Setup needed</strong></div></div>
+  </section>
 </section>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
