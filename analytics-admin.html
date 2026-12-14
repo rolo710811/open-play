@@ -28,8 +28,30 @@
     <article class="stat-card"><span>Shares</span><strong id="total-shares">—</strong><small>Recorded community actions</small></article>
     <article class="stat-card"><span>Comments and reviews</span><strong id="total-feedback">—</strong><small>All submitted, including pending</small></article>
   </section>
-  <section class="analytics-card">
-    <div class="card-heading"><div><p class="eyebrow">GOOGLE ANALYTICS 4</p><h2>Website traffic</h2></div><span class="status-pill">Measurement ID configured</span></div>
+  <section class="analytics-card ga-live-card">
+    <div class="card-heading"><div><p class="eyebrow">GOOGLE ANALYTICS 4</p><h2>Website traffic</h2></div><span class="status-pill">Property 569489418</span></div>
+    <div class="ga-toolbar"><label for="ga-range">Date range</label><select id="ga-range"><option value="7daysAgo">Last 7 days</option><option value="30daysAgo" selected>Last 30 days</option><option value="90daysAgo">Last 90 days</option></select><button id="ga-refresh" type="button">Load GA4 reports</button></div>
+    <p id="ga-status" class="status" role="status">Waiting for Google Analytics connection.</p>
+    <div class="ga-kpis">
+      <article><span>Active users</span><strong id="ga-users">—</strong></article>
+      <article><span>New users</span><strong id="ga-new-users">—</strong></article>
+      <article><span>Sessions</span><strong id="ga-sessions">—</strong></article>
+      <article><span>Page views</span><strong id="ga-pageviews">—</strong></article>
+      <article><span>Engagement rate</span><strong id="ga-engagement">—</strong></article>
+      <article><span>Avg. session duration</span><strong id="ga-duration">—</strong></article>
+      <article><span>Realtime users</span><strong id="ga-realtime">—</strong></article>
+    </div>
+    <div class="ga-report-grid">
+      <div><h3>Top pages</h3><div id="ga-pages" class="ga-table"><p class="muted">No report loaded.</p></div></div>
+      <div><h3>Top countries</h3><div id="ga-countries" class="ga-table"><p class="muted">No report loaded.</p></div></div>
+      <div><h3>Devices</h3><div id="ga-devices" class="ga-table"><p class="muted">No report loaded.</p></div></div>
+      <div><h3>Traffic channels</h3><div id="ga-channels" class="ga-table"><p class="muted">No report loaded.</p></div></div>
+    </div>
+    <div><h3>Daily trend</h3><div id="ga-daily" class="ga-table"><p class="muted">No report loaded.</p></div></div>
+    <div class="ga-info"><div><small>GA4 Measurement ID</small><strong>G-Q4X6SD9MKG</strong></div><div><small>Tag Manager container</small><strong>GTM-5L73W97Z</strong></div></div>
+    <div class="link-row"><a href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer">Open Google Analytics ↗</a><a href="https://tagmanager.google.com/" target="_blank" rel="noopener noreferrer">Open Tag Manager ↗</a><a href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer">Search Console ↗</a></div>
+    <p class="setup-note"><strong>Secure connection:</strong> Google credentials are stored in Supabase Edge Function secrets and never in this public page. The Google service account must be granted Viewer access to GA4 property 569489418.</p>
+  </section>
     <p>GA4 is configured to start collecting data only after a visitor accepts analytics. Detailed visitor, session, traffic-source and page-view reports are not yet connected to this private dashboard.</p>
     <div class="ga-info"><div><small>GA4 Measurement ID</small><strong>G-Q4X6SD9MKG</strong></div><div><small>Tag Manager container</small><strong>GTM-5L73W97Z</strong></div></div>
     <div class="link-row"><a href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer">Open Google Analytics ↗</a><a href="https://tagmanager.google.com/" target="_blank" rel="noopener noreferrer">Open Tag Manager ↗</a><a href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer">Search Console ↗</a></div>
