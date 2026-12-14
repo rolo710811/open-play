@@ -39,3 +39,24 @@ Never send search-box contents, names, email addresses, comments or other person
 ## Other tools
 - Bing Webmaster Tools: verify the site and submit the sitemap.
 - PageSpeed Insights and Lighthouse: review performance, accessibility, SEO and best practices.
+
+## Private GA4 reporting dashboard
+- Private dashboard: `https://openplayculture.com/analytics-admin.html`
+- Dashboard access: existing Supabase Auth account must be listed in `community_admins`.
+- Supabase Edge Function: `open-play-analytics` (JWT verification enabled).
+- GA4 Property ID: `569489418`.
+- Google service account credentials are required to activate reporting. Never commit the service-account JSON or private key to GitHub.
+
+### One-time Google Cloud service account setup
+1. In Google Cloud Console, select or create a project and enable **Google Analytics Data API**.
+2. Create a service account dedicated to OPEN PLAY reporting.
+3. Create a JSON key for that service account and keep the file private.
+4. In Google Analytics Admin → Property access management for property `569489418`, add the service-account email with **Viewer** role.
+5. In Supabase Dashboard → Project `esjupxwmlfybezyeocnr` → Edge Functions → Secrets, add:
+   - `GOOGLE_SERVICE_ACCOUNT_EMAIL`: the service-account email from the JSON file.
+   - `GOOGLE_SERVICE_ACCOUNT_PRIVATE_KEY`: the complete `private_key` value from the JSON file, including BEGIN/END PRIVATE KEY lines.
+   - `GA4_PROPERTY_ID`: `569489418` (optional; this is also the function default).
+6. Do not paste the JSON key or private key into ChatGPT, GitHub, or the public website.
+7. Open the private dashboard, sign in, and press **Load GA4 reports**. Confirm the reports load for the selected date range.
+
+The dashboard uses the GA4 Data API `properties.runReport` and `runRealtimeReport` methods from the Supabase Edge Function. Service-account credentials remain in Edge Function secrets, and the function validates the Supabase administrator session before returning reports.
