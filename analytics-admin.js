@@ -11,15 +11,15 @@ $("login-form").addEventListener("submit",async e=>{
  if(error){status.textContent=error.message;return;}await authorize();
 });
 $("logout-button").addEventListener("click",async()=>{await db.auth.signOut();dashboard.hidden=true;login.hidden=false;$("logout-button").hidden=true;});
-$("refresh-button").addEventListener("click",async()=>{await loadStats();await loadChallengeStats();});
+$("refresh-button").addEventListener("click",async()=>{await loadStats();await loadChallengeStats();await loadSearchStats();});
 $("ga-refresh").addEventListener("click",loadGaReports);
-$("ga-range").addEventListener("change",async()=>{await loadGaReports();await loadChallengeStats();});
+$("ga-range").addEventListener("change",async()=>{await loadGaReports();await loadChallengeStats();await loadSearchStats();});
 async function authorize(){
  const {data:{user},error}=await db.auth.getUser();
  if(error||!user){login.hidden=false;dashboard.hidden=true;return;}
  const {data:admin,error:adminError}=await db.from("community_admins").select("user_id").eq("user_id",user.id).maybeSingle();
  if(adminError||!admin){status.textContent="This account is not authorized for OPEN PLAY administration.";await db.auth.signOut();return;}
- login.hidden=true;dashboard.hidden=false;$("logout-button").hidden=false;await loadStats();await loadGaReports();await loadChallengeStats();
+ login.hidden=true;dashboard.hidden=false;$("logout-button").hidden=false;await loadStats();await loadGaReports();await loadChallengeStats();await loadSearchStats();
 }
 async function count(table,filter){
  let q=db.from(table).select("id",{count:"exact",head:true});if(filter)q=filter(q);const r=await q;return r.error?null:r.count;
@@ -59,6 +59,18 @@ async function loadGaReports(){
  }catch(error){
   out.textContent=error?.message||"Unable to load Google Analytics reports.";
  }finally{$("ga-refresh").disabled=false;}
+}
+async function loadSearchStats(){
+ const status=$("search-status");status.textContent="Loading search analytics…";
+ const rangeDays={"7daysAgo":7,"30daysAgo":30,"90daysAgo":90}[$("ga-range").value]||30;
+ const since=new Date(Date.now()-rangeDays*24*60*60*1000).toISOString();
+ const {data,error}=await db.from("search_topic_events").select("topic_key,created_at").gte("created_at",since).order("created_at",{ascending:false}).limit(10000);
+ if(error){status.textContent="Search analytics unavailable: "+error.message;return;}
+ const events=data||[],counts={};events.forEach(x=>counts[x.topic_key]=(counts[x.topic_key]||0)+1);
+ $("search-total").textContent=events.length.toLocaleString();
+ $("search-topics").textContent=Object.keys(counts).length.toLocaleString();
+ renderGaTable("search-by-topic",["Topic","Searches"],Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,n])=>[k,Number(n).toLocaleString()]));
+ status.textContent="Search-topic statistics · last "+rangeDays+" days · "+events.length+" records.";
 }
 async function loadChallengeStats(){
  const status=$("challenge-status");status.textContent="Loading challenge analytics…";
