@@ -24,16 +24,16 @@ async function count(table,filter){
 }
 async function loadStats(){
  $("access-status").textContent="Loading statistics…";
- const [events,comments,reviews,pending,rows,commentCount,reviewCount]=await Promise.all([
+ const [events,commentCount,reviewCount,pending,rows,likesCount,sharesCount]=await Promise.all([
   count("community_events"),count("community_comments"),count("community_reviews"),
   count("community_reviews",q=>q.eq("status","pending")),
   db.from("community_events").select("page_path,event_type,created_at").order("created_at",{ascending:false}).limit(500),
-  count("community_comments"),count("community_reviews")
+  count("community_events",q=>q.eq("event_type","like")),
+  count("community_events",q=>q.eq("event_type","share"))
  ]);
  if(rows.error){$("access-status").textContent="Could not load community statistics. Check administrator access and database permissions.";return;}
  const data=rows.data||[];
- const likes=data.filter(x=>x.event_type==="like").length,shares=data.filter(x=>x.event_type==="share").length;
- $("total-events").textContent=events??"—";$("total-likes").textContent=likes;$("total-shares").textContent=shares;
+ $("total-events").textContent=events??"—";$("total-likes").textContent=likesCount??"—";$("total-shares").textContent=sharesCount??"—";
  $("total-feedback").textContent=(commentCount??0)+(reviewCount??0);
  $("comments-count").textContent=commentCount??"—";$("reviews-count").textContent=reviewCount??"—";$("pending-reviews").textContent=pending??"—";
  const grouped={};data.forEach(x=>{const key=x.page_path||"/";grouped[key]=(grouped[key]||0)+1;});
