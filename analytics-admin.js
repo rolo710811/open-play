@@ -11,7 +11,7 @@ $("login-form").addEventListener("submit",async e=>{
  if(error){status.textContent=error.message;return;}await authorize();
 });
 $("logout-button").addEventListener("click",async()=>{await db.auth.signOut();dashboard.hidden=true;login.hidden=false;$("logout-button").hidden=true;});
-$("refresh-button").addEventListener("click",loadStats);
+$("refresh-button").addEventListener("click",loadStats);\n$("ga-refresh").addEventListener("click",loadGaReports);
 async function authorize(){
  const {data:{user},error}=await db.auth.getUser();
  if(error||!user){login.hidden=false;dashboard.hidden=true;return;}
@@ -21,6 +21,42 @@ async function authorize(){
 }
 async function count(table,filter){
  let q=db.from(table).select("id",{count:"exact",head:true});if(filter)q=filter(q);const r=await q;return r.error?null:r.count;
+}
+
+function fmtDuration(value){const n=Math.max(0,Math.round(Number(value)||0));return Math.floor(n/60)+"m "+(n%60)+"s";}
+function renderGaTable(id,headers,data){
+ const host=$(id);host.replaceChildren();
+ if(!data||!data.length){const p=document.createElement("p");p.textContent="No data for this period.";host.append(p);return;}
+ const table=document.createElement("table"),thead=document.createElement("thead"),tr=document.createElement("tr");
+ headers.forEach(x=>{const th=document.createElement("th");th.textContent=x;tr.append(th);});thead.append(tr);table.append(thead);
+ const tbody=document.createElement("tbody");data.forEach(row=>{const r=document.createElement("tr");row.forEach((value,i)=>{const td=document.createElement("td");td.textContent=String(value);r.append(td);});tbody.append(r);});table.append(tbody);host.append(table);
+}
+async function loadGaReports(){
+ const out=$("ga-status");out.textContent="Connecting securely to Google Analytics…";
+ $("ga-refresh").disabled=true;
+ try{
+  const {data,error}=await db.functions.invoke("open-play-analytics",{body:{range:$("ga-range").value}});
+  if(error)throw error;
+  if(data?.setupRequired)throw new Error(data.error||"Google credentials have not been configured in Supabase.");
+  if(data?.error)throw new Error(data.error);
+  const m=data.summary||[];
+  const n=(i)=>Number(m[i]||0);
+  $("ga-users").textContent=n(0).toLocaleString();
+  $("ga-new-users").textContent=n(1).toLocaleString();
+  $("ga-sessions").textContent=n(2).toLocaleString();
+  $("ga-pageviews").textContent=n(3).toLocaleString();
+  $("ga-engagement").textContent=(n(4)*100).toFixed(1)+"%";
+  $("ga-duration").textContent=fmtDuration(n(5));
+  $("ga-realtime").textContent=Number(data.realtime||0).toLocaleString();
+  renderGaTable("ga-pages",["Page","Views","Users"],(data.pages||[]).map(x=>[x.dimensions[1]||x.dimensions[0],Number(x.metrics[0]||0).toLocaleString(),Number(x.metrics[1]||0).toLocaleString()]));
+  renderGaTable("ga-countries",["Country","Users"],(data.countries||[]).map(x=>[x.dimensions[0],Number(x.metrics[0]||0).toLocaleString()]));
+  renderGaTable("ga-devices",["Device","Users"],(data.devices||[]).map(x=>[x.dimensions[0],Number(x.metrics[0]||0).toLocaleString()]));
+  renderGaTable("ga-channels",["Channel","Sessions","Users"],(data.channels||[]).map(x=>[x.dimensions[0],Number(x.metrics[0]||0).toLocaleString(),Number(x.metrics[1]||0).toLocaleString()]));
+  renderGaTable("ga-daily",["Date","Users","Sessions","Views"],(data.daily||[]).map(x=>[x.dimensions[0],...x.metrics.map(v=>Number(v||0).toLocaleString())]));
+  out.textContent="Google Analytics reports updated · "+new Date(data.generatedAt).toLocaleString();
+ }catch(error){
+  out.textContent=error?.message||"Unable to load Google Analytics reports.";
+ }finally{$("ga-refresh").disabled=false;}
 }
 async function loadStats(){
  $("access-status").textContent="Loading statistics…";
