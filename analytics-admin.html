@@ -6,7 +6,7 @@
 <title>OPEN PLAY · Private Analytics</title>
 <link rel="icon" href="icons/open-play.svg" type="image/svg+xml">
 <link rel="stylesheet" href="open-play-blue-theme.css">
-<link rel="stylesheet" href="analytics-admin.css?v=20261213-1">
+<link rel="stylesheet" href="analytics-admin.css?v=20261214-search1">
 </head>
 <body>
 <main class="analytics-wrap">
@@ -71,6 +71,16 @@
     </div>
     <p class="muted">These figures come directly from OPEN PLAY's Supabase database. They are separate from Google Analytics traffic measurements.</p>
   </section>
+  <section class="analytics-card" id="search-analytics">
+    <p class="eyebrow">CONTENT DISCOVERY</p><h2>Internal search interests</h2>
+    <p id="search-status" class="muted">Loading search analytics…</p>
+    <div class="stats-grid">
+      <article class="stat-card"><span>Search actions</span><strong id="search-total">—</strong><small>Searches recorded with analytics consent</small></article>
+      <article class="stat-card"><span>Topics identified</span><strong id="search-topics">—</strong><small>Categories represented in searches</small></article>
+    </div>
+    <h3>Most searched topics</h3><div id="search-by-topic" class="ga-table"><p class="muted">No report loaded.</p></div>
+    <p class="muted">Only broad topic categories are stored. The exact search text is never sent to analytics or saved in the database.</p>
+  </section>
   <section class="analytics-card" id="challenge-analytics">
     <p class="eyebrow">LEARNING & ENGAGEMENT</p><h2>Challenge performance</h2>
     <p id="challenge-status" class="muted">Loading challenge statistics…</p>
@@ -89,12 +99,12 @@
     <p class="muted">Anonymous challenge activity recorded after analytics consent. No question text, answers, names or email addresses are stored.</p>
   </section>
   <section class="analytics-card"><p class="eyebrow">TRACKING COVERAGE</p><h2>Metrics not yet recorded</h2>
-    <p>Challenge attempts, answers and scores are now recorded after analytics consent. Internal search terms, newsletter subscriptions, outbound clicks and technical errors still need dedicated event tracking.</p>
-    <div class="feedback-grid"><div><span>Challenge analytics</span><strong>Active · consent required</strong></div><div><span>Internal search</span><strong>Setup needed</strong></div><div><span>Newsletter conversions</span><strong>Setup needed</strong></div></div>
+    <p>Challenge activity and anonymous search-topic categories are recorded after analytics consent. Newsletter subscriptions, outbound clicks and technical errors still need dedicated event tracking.</p>
+    <div class="feedback-grid"><div><span>Challenge analytics</span><strong>Active · consent required</strong></div><div><span>Internal search</span><strong>Active · consent required</strong></div><div><span>Newsletter conversions</span><strong>Setup needed</strong></div></div>
   </section>
 </section>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="supabase-config.js"></script>
-<script src="analytics-admin.js?v=20261213-1"></script>
+<script src="analytics-admin.js?v=20261214-search1"></script>
 </body></html>
