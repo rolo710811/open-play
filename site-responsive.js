@@ -199,6 +199,55 @@
 `;
  document.head.appendChild(style);
 
+ /* OPEN PLAY navigation correction: dropdowns follow the Sports reference consistently. */
+ const navFix=document.createElement("style");
+ navFix.id="op-navigation-dropdown-fix";
+ navFix.textContent=`
+  header.op-injected-nav,header.op-injected-nav .main-nav{overflow:visible!important}
+  header.op-injected-nav .main-nav>.nav-group{position:relative!important;overflow:visible!important}
+  header.op-injected-nav .main-nav>.nav-group>summary{list-style:none!important;cursor:pointer!important}
+  header.op-injected-nav .main-nav>.nav-group>summary::-webkit-details-marker{display:none!important}
+  header.op-injected-nav .main-nav>.nav-group>summary:after{content:"⌄";margin-left:7px;font-size:11px;opacity:.8}
+  @media(min-width:1440px){
+   header.op-injected-nav .main-nav>.nav-group>.nav-menu{
+    position:absolute!important;top:100%!important;left:0!important;right:auto!important;
+    display:none!important;flex-direction:column!important;align-items:stretch!important;
+    width:max-content!important;min-width:245px!important;max-width:min(340px,90vw)!important;
+    max-height:min(65vh,520px)!important;overflow-x:hidden!important;overflow-y:auto!important;
+    gap:4px!important;margin:0!important;padding:9px!important;box-sizing:border-box!important;
+    background:#101d2a!important;border:1px solid #456987!important;border-radius:0 0 10px 10px!important;
+    box-shadow:0 16px 34px #000b!important;z-index:10050!important
+   }
+   header.op-injected-nav .main-nav>.nav-group[open]>.nav-menu{display:flex!important}
+   header.op-injected-nav .main-nav>.nav-group>.nav-menu>a{
+    display:flex!important;flex:0 0 auto!important;width:100%!important;min-width:0!important;max-width:none!important;
+    min-height:42px!important;padding:10px 13px!important;box-sizing:border-box!important;
+    white-space:normal!important;overflow-wrap:anywhere!important;background:#13263a!important;
+    border:1px solid #355675!important;border-radius:7px!important;color:#eaf3fb!important
+   }
+  }
+  @media(max-width:1439px){
+   header.op-injected-nav .main-nav>.nav-group>.nav-menu,
+   header.op-injected-nav .main-nav>.nav-group[open]>.nav-menu{
+    position:static!important;display:none!important;flex-direction:column!important;align-items:stretch!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;max-height:min(44svh,360px)!important;
+    overflow-x:hidden!important;overflow-y:auto!important;box-sizing:border-box!important;
+    margin:5px 0 8px!important;padding:7px!important;gap:4px!important;
+    background:#10243a!important;border:1px solid #456987!important;border-radius:8px!important;
+    box-shadow:none!important
+   }
+   header.op-injected-nav .main-nav>.nav-group[open]>.nav-menu{display:flex!important}
+   header.op-injected-nav .main-nav>.nav-group>.nav-menu>a{
+    display:flex!important;flex:0 0 auto!important;width:100%!important;min-width:0!important;max-width:100%!important;
+    min-height:42px!important;padding:10px 12px!important;box-sizing:border-box!important;
+    white-space:normal!important;overflow-wrap:anywhere!important;background:#13263a!important;
+    border:1px solid #355675!important;border-radius:7px!important;color:#eaf3fb!important
+   }
+  }
+ `;
+ document.head.appendChild(navFix);
+
+
  // Add one distinctive, decorative subject emblem to every editorial banner
  // that does not already contain its own custom illustration (e.g. Literature).
  const emblemArt={
