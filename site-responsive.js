@@ -256,8 +256,11 @@
     if(brand)brand.insertAdjacentElement("afterend",nav);else header.appendChild(nav);
    }
    nav.insertAdjacentHTML("beforeend",commonGroups);
-   header.classList.add("op-injected-nav");
   }
+  // Mark every shared header, including pages that already contained a nav element.
+  // The mobile submenu layout depends on this class being present on all pages.
+  header.classList.add("op-injected-nav");
+  nav.classList.add("main-nav","op-generated-nav");
   if(!nav.id)nav.id="op-main-nav-"+index;
   // Keep the exact same primary navigation on every page, including pages with legacy menus.
   nav.innerHTML=commonGroups;
