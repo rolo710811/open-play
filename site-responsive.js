@@ -69,18 +69,20 @@
    header.topbar .main-nav .nav-group[open]>.nav-menu>a,header.editorial-top .main-nav .nav-group[open]>.nav-menu>a{display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:145px!important;max-width:240px!important;min-height:44px!important;align-items:center!important;white-space:normal!important}
   }
    @media(min-width:1001px){
-    .op-submenu-panel{
-     position:fixed!important;top:var(--op-submenu-top,76px)!important;left:0!important;right:auto!important;
-     width:100vw!important;max-width:100vw!important;min-width:100vw!important;
-     display:flex!important;flex-flow:row nowrap!important;align-items:stretch!important;justify-content:flex-start!important;
-     gap:10px!important;margin:0!important;padding:12px clamp(16px,4vw,64px)!important;
-     overflow-x:auto!important;overflow-y:hidden!important;white-space:nowrap!important;
+    header.op-injected-nav .main-nav>.nav-group{position:relative!important;overflow:visible!important}
+    header.op-injected-nav .main-nav .nav-group>.nav-menu{
+     position:absolute!important;top:calc(100% + 2px)!important;left:0!important;right:auto!important;
+     display:none!important;flex-flow:column nowrap!important;align-items:stretch!important;
+     width:max-content!important;min-width:230px!important;max-width:min(90vw,1050px)!important;
+     max-height:70vh!important;overflow-x:hidden!important;overflow-y:auto!important;
+     margin:0!important;padding:8px!important;gap:3px!important;white-space:normal!important;
      box-sizing:border-box!important;z-index:10040!important;border-radius:0 0 10px 10px!important;
-     background:#101d2a!important;border:1px solid #355675!important;border-top:0!important;
+     background:#101d2a!important;border:1px solid #355675!important;
      box-shadow:0 16px 30px #0008!important;
     }
-    .op-submenu-panel>a{
-     display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:145px!important;max-width:240px!important;
+    header.op-injected-nav .main-nav .nav-group[open]>.nav-menu{display:flex!important}
+    header.op-injected-nav .main-nav .nav-group>.nav-menu>a{
+     display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:210px!important;max-width:100%!important;
      min-height:44px!important;align-items:center!important;white-space:normal!important;padding:10px 13px!important;
      color:#eaf3fb!important;border:1px solid #355675!important;border-radius:8px!important;background:#13263a!important;
      text-decoration:none!important;font:600 12px Manrope,Arial,sans-serif!important;
@@ -283,21 +285,11 @@
     const panel=group.__opMenuPanel || group.querySelector(":scope > .nav-menu");
     if(!panel)return;
     group.__opMenuPanel=panel;
-    if(group.open && window.innerWidth>1000){
-     // Move the desktop panel out of the navigation/header so ancestor
-     // overflow and stacking contexts cannot crop the full-width submenu.
-     if(panel.parentElement!==document.body)document.body.appendChild(panel);
-     panel.classList.add("op-submenu-panel");
-     const header=group.closest("header");
-     const headerBottom=header?header.getBoundingClientRect().bottom:76;
-     panel.style.setProperty("--op-submenu-top",Math.max(0,headerBottom)+"px");
-     panel.style.setProperty("--op-submenu-left","0px");
-    }else{
-     panel.classList.remove("op-submenu-panel");
-     panel.style.removeProperty("--op-submenu-top");
-     panel.style.removeProperty("--op-submenu-left");
-     if(panel.parentElement===document.body)group.appendChild(panel);
-    }
+    // Keep each submenu inside its own details group. Desktop CSS positions
+    // it directly below the corresponding navigation label.
+    panel.classList.remove("op-submenu-panel");
+    panel.style.removeProperty("--op-submenu-top");
+    panel.style.removeProperty("--op-submenu-left");
    };
     nav.querySelectorAll("details.nav-group").forEach(group=>group.addEventListener("toggle",()=>{
      if(group.open)nav.querySelectorAll("details.nav-group").forEach(other=>{if(other!==group)other.open=false;});
@@ -311,20 +303,7 @@
   }
  });
 
-  const refreshOpenSubmenus=()=>{
-   document.querySelectorAll("header.topbar,header.editorial-top,header.op-injected-nav").forEach(header=>{
-    header.querySelectorAll("details.nav-group[open]").forEach(group=>{
-     const panel=group.__opMenuPanel;
-     if(panel&&panel.classList.contains("op-submenu-panel")){
-      const headerBottom=header.getBoundingClientRect().bottom;
-      panel.style.setProperty("--op-submenu-top",Math.max(0,headerBottom)+"px");
-      panel.style.setProperty("--op-submenu-left","0px");
-     }
-    });
-   });
-  };
-  window.addEventListener("scroll",refreshOpenSubmenus,{passive:true});
-  window.addEventListener("resize",refreshOpenSubmenus,{passive:true});
+
  // Floating return-to-top button, available on every page that loads this script.
  if(!document.getElementById("op-back-to-top")){
   const topButton=document.createElement("button");topButton.id="op-back-to-top";topButton.type="button";
