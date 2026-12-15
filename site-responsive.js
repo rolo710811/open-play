@@ -48,8 +48,9 @@
    header.op-injected-nav>.main-nav.is-mobile-open{display:flex!important}
    header.op-injected-nav .main-nav>.nav-group{width:100%!important;border-top:1px solid #355675!important;padding-top:5px!important}
    header.op-injected-nav .main-nav>.nav-group>summary,header.op-injected-nav .main-nav>a{width:100%!important;min-height:44px!important;padding:11px 12px!important;border-radius:7px!important;background:#172c42!important}
-   header.op-injected-nav .main-nav .nav-menu,header.op-injected-nav .main-nav .nav-group[open]>.nav-menu{position:static!important;display:none!important;flex-flow:row nowrap!important;width:100%!important;max-width:100%!important;min-width:0!important;max-height:none!important;overflow-x:auto!important;overflow-y:hidden!important;margin:6px 0 8px!important;padding:8px!important;grid-template-columns:none!important;box-shadow:none!important}
+   header.op-injected-nav .main-nav .nav-menu,header.op-injected-nav .main-nav .nav-group[open]>.nav-menu{position:static!important;display:none!important;flex-flow:column nowrap!important;align-items:stretch!important;width:100%!important;max-width:100%!important;min-width:0!important;max-height:42svh!important;overflow-x:hidden!important;overflow-y:auto!important;margin:6px 0 8px!important;padding:8px!important;grid-template-columns:1fr!important;box-shadow:none!important}
    header.op-injected-nav .main-nav .nav-group[open]>.nav-menu{display:flex!important}
+   header.op-injected-nav .main-nav .nav-menu>a{flex:1 1 auto!important;width:100%!important;min-width:0!important;max-width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important}
   }
   @media(max-width:760px){
    header.op-injected-nav{gap:9px!important;padding:12px 16px!important}
