@@ -39,3 +39,7 @@
 .op-editorial-design-feed .op-editorial-design-entry .image-credit a{color:#9bc9e2;text-decoration:underline}
 .op-editorial-design-feed .op-editorial-design-entry .op-editorial-further-reading{margin-top:16px}
 @media(max-width:760px){.op-editorial-design-feed .op-editorial-design-entry{grid-template-columns:1fr;gap:18px;padding:14px}.op-editorial-design-feed .op-editorial-design-entry .featured-person-image,.op-editorial-design-feed .op-editorial-design-entry .featured-person-image img{min-height:230px;max-height:340px}.op-editorial-design-feed .op-editorial-design-entry .featured-person-copy{padding:8px 4px}}
+/* OPEN PLAY · Design editorial heading contrast */
+.op-editorial-design-feed>.section-head{display:block;margin:0 0 26px!important;padding:0 0 18px;border-bottom:1px solid #c5d8e5}
+.op-editorial-design-feed>.section-head .eyebrow.red{color:#b4232c!important;margin:0 0 9px!important;font-weight:800}
+.op-editorial-design-feed>.section-head h3{display:block!important;margin:0!important;color:#173e59!important;font:700 clamp(27px,3.4vw,39px)/1.12 "Space Grotesk",sans-serif!important;letter-spacing:-.035em}
