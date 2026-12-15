@@ -34,7 +34,8 @@
       fr:"Image éditoriale d’un appareil photo ancien ; il ne s’agit ni d’un portrait ni d’un appareil attribué à Leo Matiz. Pr7013, Vintage camera.jpg, Wikimedia Commons, CC0 1.0. Consulter le fichier et la licence.",
       "pt-BR":"Imagem editorial de uma câmera antiga; não é um retrato nem um equipamento atribuído a Leo Matiz. Pr7013, Vintage camera.jpg, Wikimedia Commons, CC0 1.0. Consulte o arquivo e a licença.",
       de:"Redaktionelle Abbildung einer alten Kamera; weder ein Porträt noch ein Leo Matiz zugeschriebenes Gerät. Pr7013, Vintage camera.jpg, Wikimedia Commons, CC0 1.0. Datei und Lizenz ansehen."
-    }[lang];caption.firstChild.textContent=cap+" ";}
+    }[lang];caption.firstChild.textContent=cap+" ";const captionLink=caption.querySelector("a");if(captionLink)captionLink.textContent=({it:"Consultare il file e la licenza",fr:"Consulter le fichier et la licence","pt-BR":"Consulte o arquivo e a licença",de:"Datei und Lizenz ansehen"})[lang];}
+    const image=section.querySelector("figure img");if(image)image.alt=({it:"Macchina fotografica d’epoca, immagine editoriale sulla pratica fotografica di Leo Matiz.",fr:"Appareil photo ancien, image éditoriale sur la pratique photographique de Leo Matiz.","pt-BR":"Câmera antiga, imagem editorial sobre a prática fotográfica de Leo Matiz.",de:"Alte Kamera, redaktionelle Abbildung zur fotografischen Arbeit von Leo Matiz."})[lang];
     english.parentElement.insertBefore(section,english.nextSibling);translated[lang]=section;return section;
   };
   const applyLanguage=lang=>{
