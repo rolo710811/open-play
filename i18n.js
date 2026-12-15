@@ -1423,7 +1423,7 @@
     "Descubre ciencia, educación, investigación y recursos confiables para aprender durante toda la vida.": "Discover science, education, research and trusted resources for lifelong learning."
   });
   document.querySelectorAll(".language-switch").forEach(group => {
-    const existing = new Set([...group.querySelectorAll(".language-option")].map(button=>button.dataset.language));
+    const existing = new Set([...group.querySelectorAll(".language-option")].map(button=>(button.dataset.language||"").toLowerCase()==="pt-br"?"pt":(button.dataset.language||"").toLowerCase()));
     [["it","IT"],["fr","FR"],["pt","PT-BR"],["de","DE"]].forEach(([language,label])=>{
       if(existing.has(language))return;
       const button=document.createElement("button");
