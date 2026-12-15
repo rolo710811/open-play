@@ -16,3 +16,10 @@
 .op-editorial-body a{color:#12658b;text-decoration:underline}
 .op-editorial-original{display:block;margin:0 20px 18px;color:#718796;font-size:12px}
 @media(max-width:600px){.op-editorial-feed{width:calc(100% - 24px);padding:20px 14px;margin:34px auto}.op-editorial-feed-card>img{height:165px}.op-editorial-feed-card>h3,.op-editorial-feed-excerpt{margin-left:15px;margin-right:15px}.op-editorial-details{margin-left:15px;margin-right:15px}.op-editorial-original{margin-left:15px;margin-right:15px}}
+
+/* OPEN PLAY · Design editorial card credits and further reading */
+.op-editorial-design-entry .op-editorial-image-credit{display:block;margin:8px 0 14px;color:#60798a;font-size:12px;line-height:1.5}
+.op-editorial-design-entry .op-editorial-further-reading{display:inline-flex;align-items:center;gap:7px;margin:18px 0 8px;padding:10px 16px;border:1px solid #2b6d91;border-radius:999px;color:#155578;font-weight:800;text-decoration:none;transition:background .2s ease,color .2s ease}
+.op-editorial-design-entry .op-editorial-further-reading:hover{background:#155578;color:#fff}
+.op-editorial-design-image img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;border-radius:12px}
+@media(max-width:600px){.op-editorial-design-entry .op-editorial-further-reading{max-width:100%;white-space:normal}}
