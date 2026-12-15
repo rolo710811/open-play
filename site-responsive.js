@@ -70,7 +70,7 @@
   }
    @media(min-width:1001px){
     .op-submenu-panel{
-     position:absolute!important;top:var(--op-submenu-top,100%)!important;left:var(--op-submenu-left,0px)!important;right:auto!important;
+     position:fixed!important;top:var(--op-submenu-top,76px)!important;left:0!important;right:auto!important;
      width:100vw!important;max-width:100vw!important;min-width:100vw!important;
      display:flex!important;flex-flow:row nowrap!important;align-items:stretch!important;justify-content:flex-start!important;
      gap:10px!important;margin:0!important;padding:12px clamp(16px,4vw,64px)!important;
@@ -285,8 +285,10 @@
     group.__opMenuPanel=panel;
     if(group.open && window.innerWidth>1000){
      panel.classList.add("op-submenu-panel");
-     panel.style.removeProperty("--op-submenu-top");
-     panel.style.removeProperty("--op-submenu-left");
+     const header=group.closest("header");
+     const headerBottom=header?header.getBoundingClientRect().bottom:76;
+     panel.style.setProperty("--op-submenu-top",Math.max(0,headerBottom)+"px");
+     panel.style.setProperty("--op-submenu-left","0px");
     }else{
      panel.classList.remove("op-submenu-panel");
      panel.style.removeProperty("--op-submenu-top");
@@ -310,8 +312,9 @@
     header.querySelectorAll("details.nav-group[open]").forEach(group=>{
      const panel=group.__opMenuPanel;
      if(panel&&panel.classList.contains("op-submenu-panel")){
-      panel.style.removeProperty("--op-submenu-top");
-      panel.style.removeProperty("--op-submenu-left");
+      const headerBottom=header.getBoundingClientRect().bottom;
+      panel.style.setProperty("--op-submenu-top",Math.max(0,headerBottom)+"px");
+      panel.style.setProperty("--op-submenu-left","0px");
      }
     });
    });
