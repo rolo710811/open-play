@@ -322,6 +322,19 @@
    if(brand)brand.insertAdjacentElement("afterend",button);else header.insertBefore(button,nav);
   }
   const button=header.querySelector(".mobile-nav-toggle");
+  // Reliable delegated dropdown control: independent of the mobile toggle setup.
+  if(!nav.dataset.opDropdownBound){
+   nav.dataset.opDropdownBound="true";
+   nav.addEventListener("click",event=>{
+    const summary=event.target.closest("details.nav-group > summary");
+    if(!summary || !nav.contains(summary))return;
+    event.preventDefault();
+    const group=summary.parentElement;
+    const shouldOpen=!group.open;
+    nav.querySelectorAll("details.nav-group").forEach(item=>{item.open=false;});
+    group.open=shouldOpen;
+   });
+  }
   const close=()=>{nav.classList.remove("is-mobile-open");button.setAttribute("aria-expanded","false");const glyph=button.querySelector(".menu-glyph");if(glyph)glyph.textContent="☰";};
   if(!button.dataset.opBound){
    button.dataset.opBound="true";
