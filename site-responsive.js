@@ -39,8 +39,8 @@
   header.op-injected-nav .main-nav .nav-group[open]>.nav-menu{display:flex!important}
   header.op-injected-nav .main-nav .nav-menu>a{display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:145px!important;max-width:240px!important;min-height:44px!important;align-items:center!important;padding:10px 13px!important;color:#eaf3fb!important;white-space:normal!important;border:1px solid #355675!important;border-radius:8px!important;background:#13263a!important}
   header.op-injected-nav .main-nav .nav-donate{padding:8px 13px!important;border-radius:5px!important;background:linear-gradient(135deg,#8fc5ed,#5f9bc7)!important;color:#102235!important;border:1px solid #b9dcf5!important;box-shadow:0 5px 16px #0003!important}
-  @media(min-width:1440px){header.op-injected-nav>.mobile-nav-toggle{display:none!important}}
-  @media(min-width:761px) and (max-width:1439px){
+  @media(min-width:1001px){header.op-injected-nav>.mobile-nav-toggle{display:none!important}}
+  @media(min-width:761px) and (max-width:1000px){
    header.op-injected-nav{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto!important;gap:9px 14px!important}
    header.op-injected-nav>.brand{grid-column:1!important;grid-row:1!important}
    header.op-injected-nav>.mobile-nav-toggle{grid-column:2!important;grid-row:1!important}
@@ -208,7 +208,7 @@
   header.op-injected-nav .main-nav>.nav-group>summary{list-style:none!important;cursor:pointer!important}
   header.op-injected-nav .main-nav>.nav-group>summary::-webkit-details-marker{display:none!important}
   header.op-injected-nav .main-nav>.nav-group>summary:after{content:"⌄";margin-left:7px;font-size:11px;opacity:.8}
-  @media(min-width:1440px){
+  @media(min-width:1001px){
    header.op-injected-nav .main-nav>.nav-group>.nav-menu{
     position:absolute!important;top:100%!important;left:0!important;right:auto!important;
     display:none!important;flex-direction:column!important;align-items:stretch!important;
@@ -226,7 +226,7 @@
     border:1px solid #355675!important;border-radius:7px!important;color:#eaf3fb!important
    }
   }
-  @media(max-width:1439px){
+  @media(max-width:1000px){
    header.op-injected-nav .main-nav>.nav-group>.nav-menu,
    header.op-injected-nav .main-nav>.nav-group[open]>.nav-menu{
     position:static!important;display:none!important;flex-direction:column!important;align-items:stretch!important;
