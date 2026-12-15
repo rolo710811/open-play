@@ -1488,6 +1488,50 @@
     "OPEN PLAY · CULTURE, KNOWLEDGE & DISCOVERY":"OPEN PLAY · KULTUR, WISSEN UND ENTDECKUNG","MIRA · APRENDE · EXPLORA":"SIEH HIN · LERNE · ENTDECKE","Art Magazines, Museums & Digital Collections":"Kunstzeitschriften, Museen und digitale Sammlungen","Descubre periodismo artístico, colecciones de museos, exposiciones virtuales y patrimonio cultural de acceso abierto.":"Entdecke Kunstjournalismus, Museumssammlungen, virtuelle Ausstellungen und frei zugängliches Kulturerbe.","OPEN PLAY · DISCOVERY":"OPEN PLAY · ENTDECKEN","Download and reuse public-domain artwork images and collection data under CC0.":"Lade gemeinfreie Kunstbilder und Sammlungsdaten unter CC0 herunter und verwende sie weiter.","Explore resource ↗":"Ressource entdecken ↗","MUSEUM COLLECTION":"MUSEUMSSAMMLUNG","Explore artworks, artists and collection stories from antiquity to modern art.":"Entdecke Kunstwerke, Künstler und Sammlungsgeschichten von der Antike bis zur modernen Kunst.","UK ART COLLECTION":"KUNSTSAMMLUNG DES VEREINIGTEN KÖNIGREICHS","Discover artworks in public collections across the United Kingdom, with stories about artists and places.":"Entdecke Kunstwerke aus öffentlichen Sammlungen des Vereinigten Königreichs mit Geschichten über Künstler und Orte.","DESIGN COLLECTION":"DESIGNSAMMLUNG","Explore design objects, material culture, innovation and decorative arts across centuries.":"Entdecke Designobjekte, materielle Kultur, Innovation und angewandte Kunst aus mehreren Jahrhunderten.","DIGITAL COLLECTION":"DIGITALE SAMMLUNG","Discover paintings, sculpture, manuscripts and decorative arts from cultures around the world.":"Entdecke Gemälde, Skulpturen, Manuskripte und angewandte Kunst aus Kulturen der ganzen Welt.","Muchas colecciones de museos se pueden explorar gratuitamente. Los derechos de reutilización varían según la obra; busca las indicaciones CC0, dominio público u otras licencias explícitas.":"Viele Museumssammlungen können kostenlos erkundet werden. Die Wiederverwendungsrechte unterscheiden sich je nach Werk; achte auf CC0-, Gemeinfreiheits- oder andere ausdrückliche Lizenzhinweise.","Camilo Rozo. Explora sus ensayos, libros y proyectos en sus plataformas oficiales.":"Camilo Rozo. Entdecke seine Essays, Bücher und Projekte auf seinen offiziellen Plattformen.","La fotografía cambió mucho más que la manera de registrar el mundo: transformó quién podía dejar memoria, qué acontecimientos podían documentarse y cómo las imágenes participan en nuestra historia. Desde las primeras placas hasta la creación digital, cada avance abrió posibilidades y preguntas sobre verdad, autoría y representación.":"Die Fotografie veränderte weit mehr als die Art, die Welt festzuhalten: Sie veränderte, wer Erinnerungen hinterlassen konnte, welche Ereignisse dokumentiert wurden und wie Bilder Teil unserer Geschichte sind. Von den ersten Platten bis zur digitalen Gestaltung eröffnete jeder Fortschritt neue Möglichkeiten und Fragen zu Wahrheit, Urheberschaft und Darstellung.","Esta lectura invita a recorrer esa evolución y a mirar cada fotografía con atención a su contexto.":"Dieser Beitrag lädt dazu ein, diese Entwicklung nachzuverfolgen und jedes Foto im Kontext zu betrachten.","© 2026 OPEN PLAY. Creado y desarrollado por Rolando Camelo. Los contenidos y derechos de terceros pertenecen a sus respectivos titulares.":"© 2026 OPEN PLAY. Erstellt und entwickelt von Rolando Camelo. Inhalte und Rechte Dritter verbleiben bei den jeweiligen Rechteinhabern."
   });
 
+
+  // Traducciones compartidas para los desplegables de navegación y enlaces del sitio.
+  Object.assign(dictionary, {
+    "Artes y medios":"Arts & Media","Diseño e ideas":"Design & Ideas","Ciencia y sociedad":"Science & Society",
+    "Catálogo cultural":"Cultural catalogue","Destacado":"Featured","Documentales":"Documentaries",
+    "Cómic y anime":"Comics & Anime","Diana Uribe":"Diana Uribe","Ciencia y aprendizaje":"Science & Learning",
+    "Periodismo y actualidad":"Journalism & Current Affairs","Apoya a OPEN PLAY ↗":"Support OPEN PLAY ↗",
+    "Editorial del creador":"Creator's editorial","Enlaces del sitio":"Site links",
+    "La cultura no es un destino: es una forma de mirar, preguntar y transformar el mundo.":"Culture is not a destination: it is a way of seeing, questioning and transforming the world.",
+    "© 2026 OPEN PLAY. Creado y desarrollado por Rolando Camelo. Los contenidos y derechos de terceros pertenecen a sus respectivos titulares.":"© 2026 OPEN PLAY. Created and developed by Rolando Camelo. Third-party content and rights belong to their respective owners."
+  });
+  Object.assign(languageDictionaries.it, {
+    "Artes y medios":"Arti e media","Diseño e ideas":"Design e idee","Ciencia y sociedad":"Scienza e società",
+    "Catálogo cultural":"Catalogo culturale","Destacado":"In evidenza","Documentales":"Documentari",
+    "Cómic y anime":"Fumetti e anime","Ciencia y aprendizaje":"Scienza e apprendimento",
+    "Periodismo y actualidad":"Giornalismo e attualità","Apoya a OPEN PLAY ↗":"Sostieni OPEN PLAY ↗",
+    "Editorial del creador":"Editoriale del creatore","Enlaces del sitio":"Collegamenti del sito",
+    "La cultura no es un destino: es una forma de mirar, preguntar y transformar el mundo.":"La cultura non è una destinazione: è un modo di guardare, interrogarsi e trasformare il mondo."
+  });
+  Object.assign(languageDictionaries.fr, {
+    "Artes y medios":"Arts et médias","Diseño e ideas":"Design et idées","Ciencia y sociedad":"Sciences et société",
+    "Catálogo cultural":"Catalogue culturel","Destacado":"À la une","Documentales":"Documentaires",
+    "Cómic y anime":"Bandes dessinées et anime","Ciencia y aprendizaje":"Sciences et apprentissage",
+    "Periodismo y actualidad":"Journalisme et actualité","Apoya a OPEN PLAY ↗":"Soutenir OPEN PLAY ↗",
+    "Editorial del creador":"Éditorial du créateur","Enlaces del sitio":"Liens du site",
+    "La cultura no es un destino: es una forma de mirar, preguntar y transformar el mundo.":"La culture n’est pas une destination : c’est une façon de regarder, de questionner et de transformer le monde."
+  });
+  Object.assign(languageDictionaries.pt, {
+    "Artes y medios":"Artes e mídia","Diseño e ideas":"Design e ideias","Ciencia y sociedad":"Ciência e sociedade",
+    "Catálogo cultural":"Catálogo cultural","Destacado":"Destaque","Documentales":"Documentários",
+    "Cómic y anime":"Quadrinhos e anime","Ciencia y aprendizaje":"Ciência e aprendizagem",
+    "Periodismo y actualidad":"Jornalismo e atualidades","Apoya a OPEN PLAY ↗":"Apoie a OPEN PLAY ↗",
+    "Editorial del creador":"Editorial do criador","Enlaces del sitio":"Links do site",
+    "La cultura no es un destino: es una forma de mirar, preguntar y transformar el mundo.":"A cultura não é um destino: é uma forma de olhar, questionar e transformar o mundo."
+  });
+  Object.assign(languageDictionaries.de, {
+    "Artes y medios":"Kunst und Medien","Diseño e ideas":"Design und Ideen","Ciencia y sociedad":"Wissenschaft und Gesellschaft",
+    "Catálogo cultural":"Kulturkatalog","Destacado":"Im Fokus","Documentales":"Dokumentarfilme",
+    "Cómic y anime":"Comics und Anime","Ciencia y aprendizaje":"Wissenschaft und Lernen",
+    "Periodismo y actualidad":"Journalismus und aktuelle Themen","Apoya a OPEN PLAY ↗":"OPEN PLAY unterstützen ↗",
+    "Editorial del creador":"Redaktion des Gründers","Enlaces del sitio":"Seitenlinks",
+    "La cultura no es un destino: es una forma de mirar, preguntar y transformar el mundo.":"Kultur ist kein Ziel, sondern eine Art, die Welt zu betrachten, Fragen zu stellen und sie zu verändern."
+  });
+
   const reverseDictionary = {};
   Object.entries(dictionary).forEach(([es,en]) => { if (!reverseDictionary[en]) reverseDictionary[en] = es; });
   Object.assign(reverseDictionary, {
