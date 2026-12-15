@@ -455,4 +455,33 @@
  };
  loadShared("floating-controls.js","20261208-global1");
  loadShared("culture-experience.js","20261209-backup-themeengine1");
+
+ const sharedNavTranslations={
+  en:{"Inicio":"Home","Explorar":"Explore","Explorar catálogo":"Explore catalogue","Descubrir por temas":"Discover by topic","Pon a prueba tu conocimiento":"Knowledge challenge","Destacado":"Featured","Arte y medios":"Art & media","Arte y cultura":"Art & culture","Fotografía":"Photography","Cine y audiovisual":"Film & video","Música":"Music","Literatura":"Literature","Cómic y anime":"Comics & anime","Diseño e innovación":"Design & innovation","Diseño general":"Design","Diseño gráfico":"Graphic design","Interiores y ambientes":"Interiors","Arquitectura":"Architecture","Tecnología y ciencia":"Technology & science","Tecnología e historia digital":"Technology & digital history","Historia y conocimiento":"History & knowledge","Historia universal":"World history","Ciencia y aprendizaje":"Science & learning","Era digital e historia tecnológica":"Digital era & technology history","Deportes":"Sports","Comunidad":"Community","Apoya a OPEN PLAY ↗":"Support OPEN PLAY ↗","Menú":"Menu"},
+  it:{"Inicio":"Home","Explorar":"Esplora","Explorar catálogo":"Catalogo culturale","Descubrir por temas":"Scopri per argomento","Pon a prueba tu conocimiento":"Metti alla prova le tue conoscenze","Destacado":"In evidenza","Arte y medios":"Arte e media","Arte y cultura":"Arte e cultura","Fotografía":"Fotografia","Cine y audiovisual":"Cinema e audiovisivo","Música":"Musica","Literatura":"Letteratura","Cómic y anime":"Fumetti e anime","Diseño e innovación":"Design e innovazione","Diseño general":"Design generale","Diseño gráfico":"Graphic design","Interiores y ambientes":"Interni e ambienti","Arquitectura":"Architettura","Tecnología y ciencia":"Tecnologia e scienza","Tecnología e historia digital":"Tecnologia e storia digitale","Historia y conocimiento":"Storia e conoscenza","Historia universal":"Storia mondiale","Ciencia y aprendizaje":"Scienza e apprendimento","Era digital e historia tecnológica":"Era digitale e storia della tecnologia","Deportes":"Sport","Comunidad":"Comunità","Apoya a OPEN PLAY ↗":"Sostieni OPEN PLAY ↗","Menú":"Menu"},
+  fr:{"Inicio":"Accueil","Explorar":"Explorer","Explorar catálogo":"Catalogue culturel","Descubrir por temas":"Découvrir par thème","Pon a prueba tu conocimiento":"Testez vos connaissances","Destacado":"À la une","Arte y medios":"Arts et médias","Arte y cultura":"Art et culture","Fotografía":"Photographie","Cine y audiovisual":"Cinéma et audiovisuel","Música":"Musique","Literatura":"Littérature","Cómic y anime":"Bandes dessinées et anime","Diseño e innovación":"Design et innovation","Diseño general":"Design général","Diseño gráfico":"Design graphique","Interiores y ambientes":"Intérieurs et espaces","Arquitectura":"Architecture","Tecnología y ciencia":"Technologie et sciences","Tecnología e historia digital":"Technologie et histoire numérique","Historia y conocimiento":"Histoire et savoir","Historia universal":"Histoire mondiale","Ciencia y aprendizaje":"Sciences et apprentissage","Era digital e historia tecnológica":"Ère numérique et histoire des technologies","Deportes":"Sports","Comunidad":"Communauté","Apoya a OPEN PLAY ↗":"Soutenir OPEN PLAY ↗","Menú":"Menu"},
+  pt:{"Inicio":"Início","Explorar":"Explorar","Explorar catálogo":"Catálogo cultural","Descubrir por temas":"Descobrir por tema","Pon a prueba tu conocimiento":"Teste seus conhecimentos","Destacado":"Destaque","Arte y medios":"Arte e mídia","Arte y cultura":"Arte e cultura","Fotografía":"Fotografia","Cine y audiovisual":"Cinema e audiovisual","Música":"Música","Literatura":"Literatura","Cómic y anime":"Quadrinhos e anime","Diseño e innovación":"Design e inovação","Diseño general":"Design geral","Diseño gráfico":"Design gráfico","Interiores y ambientes":"Interiores e ambientes","Arquitectura":"Arquitetura","Tecnología y ciencia":"Tecnologia e ciência","Tecnología e historia digital":"Tecnologia e história digital","Historia y conocimiento":"História e conhecimento","Historia universal":"História mundial","Ciencia y aprendizaje":"Ciência e aprendizagem","Era digital e historia tecnológica":"Era digital e história da tecnologia","Deportes":"Esportes","Comunidad":"Comunidade","Apoya a OPEN PLAY ↗":"Apoie a OPEN PLAY ↗","Menú":"Menu"},
+  de:{"Inicio":"Startseite","Explorar":"Entdecken","Explorar catálogo":"Kulturkatalog","Descubrir por temas":"Nach Themen entdecken","Pon a prueba tu conocimiento":"Teste dein Wissen","Destacado":"Im Fokus","Arte y medios":"Kunst und Medien","Arte y cultura":"Kunst und Kultur","Fotografía":"Fotografie","Cine y audiovisual":"Film und audiovisuelle Medien","Música":"Musik","Literatura":"Literatur","Cómic y anime":"Comics und Anime","Diseño e innovación":"Design und Innovation","Diseño general":"Allgemeines Design","Diseño gráfico":"Grafikdesign","Interiores y ambientes":"Innenräume und Umgebungen","Arquitectura":"Architektur","Tecnología y ciencia":"Technologie und Wissenschaft","Tecnología e historia digital":"Technologie und digitale Geschichte","Historia y conocimiento":"Geschichte und Wissen","Historia universal":"Weltgeschichte","Ciencia y aprendizaje":"Wissenschaft und Lernen","Era digital e historia tecnológica":"Digitales Zeitalter und Technikgeschichte","Deportes":"Sport","Comunidad":"Gemeinschaft","Apoya a OPEN PLAY ↗":"OPEN PLAY unterstützen ↗","Menú":"Menü"}
+ };
+ const applySharedNavLanguage=()=>{
+  let lang=(document.documentElement.lang||"es").toLowerCase();
+  if(lang==="pt-br")lang="pt";
+  const map=sharedNavTranslations[lang]||{};
+  document.querySelectorAll("header.op-injected-nav .main-nav .nav-home,header.op-injected-nav .main-nav .nav-group>summary,header.op-injected-nav .main-nav .nav-menu>a").forEach(el=>{
+   if(!el.dataset.opNavEs)el.dataset.opNavEs=el.textContent.trim();
+   const original=el.dataset.opNavEs;
+   const value=lang==="es"?original:lang==="en"?(el.dataset.en||map[original]||original):(map[original]||original);
+   el.textContent=value;
+  });
+  document.querySelectorAll("header.op-injected-nav .mobile-nav-toggle").forEach(button=>{
+   const label=button.querySelector("span:not(.menu-glyph)");
+   if(!label)return;
+   if(!label.dataset.opMenuEs)label.dataset.opMenuEs=label.textContent.trim();
+   label.textContent=lang==="es"?label.dataset.opMenuEs:(map[label.dataset.opMenuEs]||label.dataset.opMenuEs);
+  });
+ };
+ applySharedNavLanguage();
+ new MutationObserver(records=>{
+  if(records.some(record=>record.attributeName==="lang"))applySharedNavLanguage();
+ }).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
 })();
