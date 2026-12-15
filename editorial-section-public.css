@@ -48,3 +48,6 @@
 .op-editorial-design-feed>.section-head .eyebrow.red{color:#a9d6f2!important;margin:0 0 9px!important;font-weight:800}
 .op-editorial-design-feed>.section-head h3{display:block!important;margin:0!important;color:#f2f7fb!important;font:700 clamp(27px,3.4vw,39px)/1.12 "Space Grotesk",sans-serif!important;letter-spacing:-.035em}
 @media(max-width:600px){.op-editorial-design-feed>.section-head{padding:20px 18px!important;margin-bottom:20px!important}}
+
+/* OPEN PLAY · Remove the pale outer panel behind the Design editorial heading */
+.op-editorial-design-feed{background:transparent!important;border:0!important;box-shadow:none!important}
