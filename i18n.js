@@ -3052,6 +3052,43 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
     }
   };
   Object.entries(designAndMenuTranslations).forEach(([lang,map]) => Object.assign(languageDictionaries[lang],map));
+  const designEnglishTranslations = {
+    "Catálogo cultural":"Cultural catalogue","Ciencia y sociedad":"Science & society","Diseño e ideas":"Design & ideas","Historia e ideas":"History & ideas",
+    "Ramas del diseño":"Design disciplines","Diseño: dar forma a las ideas y al espacio":"Design: shaping ideas and spaces",
+    "El diseño conecta pensamiento, función y sensibilidad. Explora sus distintas disciplinas, conoce a quienes transformaron su historia y descubre archivos, escuelas, museos y publicaciones especializadas.":"Design connects thought, function and sensitivity. Explore its disciplines, meet the people who shaped its history, and discover archives, schools, museums and specialist publications.",
+    "Una disciplina, muchos lenguajes":"One discipline, many languages",
+    "Del cartel a la ciudad, de un libro a una aplicación: el diseño no es solo apariencia. Es una manera de resolver problemas, comunicar ideas y mejorar la relación entre las personas y su entorno.":"From posters to cities, from books to apps: design is more than appearance. It is a way to solve problems, communicate ideas and improve how people relate to their surroundings.",
+    "ÁREAS DE EXPLORACIÓN":"AREAS OF EXPLORATION","FIGURAS FUNDAMENTALES":"KEY FIGURES",
+    "IDENTIDAD · TIPOGRAFÍA · EDITORIAL":"IDENTITY · TYPOGRAPHY · EDITORIAL","ESPACIO · MOBILIARIO · MATERIALES":"SPACE · FURNITURE · MATERIALS","DIBUJO · NARRACIÓN · IMAGEN":"DRAWING · STORYTELLING · IMAGE","EXPERIENCIA · INTERFAZ · ACCESIBILIDAD":"EXPERIENCE · INTERFACE · ACCESSIBILITY","HISTORIA · CIUDAD · CONSTRUCCIÓN":"HISTORY · CITY · CONSTRUCTION",
+    "El lenguaje visual que organiza ideas, construye identidades y comunica mensajes: desde el cartel y el libro hasta los sistemas gráficos y la imagen digital.":"The visual language that organizes ideas, builds identities and communicates messages—from posters and books to graphic systems and digital imagery.",
+    "Identidad visual, tipografía, diseño editorial, cartel, packaging, señalética, infografía y comunicación visual.":"Visual identity, typography, editorial design, posters, packaging, signage, infographics and visual communication.",
+    "Cómo la luz, el color, la escala, los materiales y los objetos transforman un espacio y afectan la manera en que lo habitamos.":"How light, colour, scale, materials and objects transform a space and shape the way we inhabit it.",
+    "La ilustración como lenguaje artístico y herramienta narrativa: interpreta ideas, crea mundos, explica conceptos y construye memoria visual.":"Illustration as an artistic language and storytelling tool: it interprets ideas, creates worlds, explains concepts and builds visual memory.",
+    "Diseñar productos y servicios digitales que sean comprensibles, útiles, accesibles y agradables. UX estudia la experiencia; UI organiza la interfaz y sus interacciones.":"Design digital products and services that are understandable, useful, accessible and enjoyable. UX studies the experience; UI organizes the interface and its interactions.",
+    "La arquitectura expresa cómo las sociedades imaginan y construyen sus espacios. Une arte, técnica, clima, cultura, política, territorio y vida cotidiana.":"Architecture expresses how societies imagine and build their spaces. It brings together art, technology, climate, culture, politics, place and everyday life.",
+    "Archivo de proyectos, identidades, carteles, tipografía y comunicación visual.":"An archive of projects, identities, posters, typography and visual communication.",
+    "Archivo colaborativo que conserva historias, piezas y procesos del diseño gráfico.":"A collaborative archive preserving stories, works and processes from graphic design.",
+    "Libros, lettering, tipografía y cultura visual para estudiar la historia de las formas gráficas.":"Books, lettering, typography and visual culture for studying the history of graphic forms.",
+    "Referente editorial para explorar diseño de packaging, marcas y sistemas de presentación de productos.":"An editorial reference for exploring packaging design, brands and product presentation systems.",
+    "Revista internacional de comunicación visual, ilustración, fotografía, publicidad y diseño.":"An international magazine covering visual communication, illustration, photography, advertising and design.",
+    "Colecciones y exposiciones sobre mobiliario, objetos, diseño industrial y cultura del habitar.":"Collections and exhibitions on furniture, objects, industrial design and the culture of living.",
+    "Colección del Smithsonian dedicada al diseño, sus objetos, procesos y transformaciones cotidianas.":"A Smithsonian collection devoted to design, its objects, processes and everyday transformations.",
+    "Historia, autores, movimientos y contextos de la ilustración, impulsada por la Society of Illustrators.":"History, creators, movements and contexts of illustration, presented by the Society of Illustrators.",
+    "Exposiciones, archivo y comunidad profesional dedicada a la ilustración.":"Exhibitions, an archive and a professional community dedicated to illustration.",
+    "Colecciones y exposiciones que exploran la ilustración como forma de arte y comunicación.":"Collections and exhibitions exploring illustration as an art and communication form.",
+    "Plataforma editorial que descubre ilustradores, artistas emergentes y prácticas visuales contemporáneas.":"An editorial platform showcasing illustrators, emerging artists and contemporary visual practices.",
+    "Investigación, artículos y guías sobre experiencia de usuario, usabilidad y diseño centrado en las personas.":"Research, articles and guides on user experience, usability and human-centred design.",
+    "Biblioteca educativa sobre UX, interacción, investigación, diseño inclusivo y pensamiento de diseño.":"An educational library on UX, interaction, research, inclusive design and design thinking.",
+    "Principios y patrones oficiales para diseñar experiencias en plataformas Apple.":"Official principles and patterns for designing experiences on Apple platforms.",
+    "Sistema de diseño de Google: fundamentos, componentes, accesibilidad y patrones para interfaces.":"Google's design system: foundations, components, accessibility and interface patterns.",
+    "Estándares y recursos para hacer que la web y las interfaces digitales sean accesibles.":"Standards and resources for making the web and digital interfaces accessible.",
+    "Archivos, dibujos, fotografías y exposiciones para investigar la cultura arquitectónica.":"Archives, drawings, photographs and exhibitions for researching architectural culture.",
+    "Colecciones y archivos del Royal Institute of British Architects, con dibujos, planos y documentos.":"Collections and archives of the Royal Institute of British Architects, with drawings, plans and documents.",
+    "Proyectos, obras construidas, entrevistas y análisis de arquitectura de todo el mundo.":"Projects, built works, interviews and architecture analysis from around the world.",
+    "Noticias, proyectos y análisis de arquitectura contemporánea, diseño y ciudades.":"News, projects and analysis of contemporary architecture, design and cities.",
+    "Archivo de laureados, obras y trayectorias de uno de los principales premios internacionales de arquitectura.":"An archive of laureates, works and careers from one of the leading international architecture prizes."
+  };
+  Object.assign(dictionary,designEnglishTranslations);
   const isKnownTranslation = clean => Boolean(dictionary[clean] || reverseDictionary[clean] || Object.values(languageDictionaries).some(map => map[clean] || map[reverseDictionary[clean]]) || clean.startsWith("Accesibilidad: ") || clean.startsWith("Accessibility: ") || clean.startsWith("Visitar fuente oficial: ") || clean.startsWith("Visit official source: "));
   const translateDynamic = (value, lang) => {
     const clean = normalize(value);
