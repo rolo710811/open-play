@@ -284,6 +284,9 @@
     if(!panel)return;
     group.__opMenuPanel=panel;
     if(group.open && window.innerWidth>1000){
+     // Move the desktop panel out of the navigation/header so ancestor
+     // overflow and stacking contexts cannot crop the full-width submenu.
+     if(panel.parentElement!==document.body)document.body.appendChild(panel);
      panel.classList.add("op-submenu-panel");
      const header=group.closest("header");
      const headerBottom=header?header.getBoundingClientRect().bottom:76;
@@ -293,6 +296,7 @@
      panel.classList.remove("op-submenu-panel");
      panel.style.removeProperty("--op-submenu-top");
      panel.style.removeProperty("--op-submenu-left");
+     if(panel.parentElement===document.body)group.appendChild(panel);
     }
    };
     nav.querySelectorAll("details.nav-group").forEach(group=>group.addEventListener("toggle",()=>{
