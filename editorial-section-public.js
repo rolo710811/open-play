@@ -68,15 +68,17 @@ function render(posts,translations){
    if(post.cover_image_url){const media=document.createElement("div");media.className="op-editorial-tech-image";makeImage(media,post);article.append(media);}
    makeBody(article,post,translated);
   }else if(section==="design"){
-   article=document.createElement("article");article.className="op-editorial-design-entry";
-   if(post.cover_image_url){const media=document.createElement("div");media.className="op-editorial-design-image";makeImage(media,post);article.append(media);}
-   if(post.cover_image_credit){const credit=document.createElement("small");credit.className="op-editorial-image-credit";credit.textContent=post.cover_image_credit;article.append(credit);}
-   const label=document.createElement("p");label.className="eyebrow red";label.textContent=post.category||"OPEN PLAY · DESIGN";article.append(label);
-   const h=document.createElement("h4");h.textContent=titleText||"";article.append(h);
-   if(excerptText){const p=document.createElement("p");p.className="op-editorial-deck";p.textContent=excerptText;article.append(p);}
-   makeBody(article,post,translated);
-   if(post.further_reading_url){const more=document.createElement("a");more.className="op-editorial-further-reading";more.href=post.further_reading_url;more.target="_blank";more.rel="noopener noreferrer";more.textContent=post.further_reading_label||"Profundiza en el tema ↗";article.append(more);}
-   if(!translated){const note=document.createElement("small");note.className="op-editorial-original";note.textContent=t.read+": "+(post.source_language==="es"?t.es:t.en);article.append(note);}
+   article=document.createElement("article");article.className="featured-person-card leo-featured-card op-editorial-design-entry";
+   if(post.cover_image_url){const media=document.createElement("div");media.className="featured-person-image";makeImage(media,post);article.append(media);}
+   const copy=document.createElement("div");copy.className="featured-person-copy";
+   const label=document.createElement("p");label.className="eyebrow red";label.textContent=post.category||"OPEN PLAY · DESIGN";copy.append(label);
+   const h=document.createElement("h3");h.textContent=titleText||"";copy.append(h);
+   if(excerptText){const p=document.createElement("p");p.className="featured-role";p.textContent=excerptText;copy.append(p);}
+   makeBody(copy,post,translated);
+   if(post.cover_image_credit){const credit=document.createElement("small");credit.className="image-credit op-editorial-image-credit";credit.append(document.createTextNode(post.cover_image_credit+" "));if(post.cover_image_credit_url){const source=document.createElement("a");source.href=post.cover_image_credit_url;source.target="_blank";source.rel="noopener noreferrer";source.textContent=current==="es"?"Consultar fotografía y licencia":"View photo and licence";credit.append(source);}copy.append(credit);}
+   if(post.further_reading_url){const more=document.createElement("a");more.className="btn btn-red op-editorial-further-reading";more.href=post.further_reading_url;more.target="_blank";more.rel="noopener noreferrer";more.textContent=post.further_reading_label||"Profundiza en el tema ↗";copy.append(more);}
+   if(!translated){const note=document.createElement("small");note.className="op-editorial-original";note.textContent=t.read+": "+(post.source_language==="es"?t.es:t.en);copy.append(note);}
+   article.append(copy);
   }else if(section==="literature"){
    article=document.createElement("article");article.className="lit-author op-editorial-literature-entry";
    const label=document.createElement("span");label.className="lit-author-no";label.textContent=post.category||"OPEN PLAY";article.append(label);
@@ -117,7 +119,7 @@ function render(posts,translations){
  });
  if(section==="cinema"){feed.className="cinema-section op-editorial-feed";const head=document.createElement("div");head.className="soccer-section-head";head.innerHTML="<div><p class='soccer-eyebrow'>OPEN PLAY · EDITORIAL STORIES</p><h2>"+(current==="es"?"Lecturas editoriales":"Editorial stories")+"</h2></div>";const grid=document.createElement("div");grid.className="cinema-card-grid";[...feed.children].forEach(n=>grid.append(n));feed.append(head,grid);}
  else if(section==="technology"){feed.className="tech-section op-editorial-feed";const head=document.createElement("div");head.className="tech-section-head";head.innerHTML="<p class='eyebrow'>OPEN PLAY · EDITORIAL</p><h2>"+(current==="es"?"Lecturas y perspectivas":"Editorial readings")+"</h2>";const grid=document.createElement("div");grid.className="tech-timeline";[...feed.children].forEach(n=>grid.append(n));feed.append(head,grid);}
- else if(section==="design"){feed.className="design-reading op-editorial-feed";const head=document.createElement("div");head.className="section-head";head.innerHTML="<div><p class=\"eyebrow red\">OPEN PLAY · EDITORIAL</p><h3>"+(current==="es"?"Notas y perspectivas de diseño":"Design stories & perspectives")+"</h3></div>";const grid=document.createElement("div");grid.className="design-people-grid";[...feed.children].forEach(n=>grid.append(n));feed.append(head,grid);}
+ else if(section==="design"){feed.className="design-reading op-editorial-feed op-editorial-design-feed";const head=document.createElement("div");head.className="section-head";head.innerHTML="<div><p class=\"eyebrow red\">OPEN PLAY · EDITORIAL</p><h3>"+(current==="es"?"Notas y perspectivas de diseño":"Design stories & perspectives")+"</h3></div>";const grid=document.createElement("div");grid.className="op-editorial-design-list";[...feed.children].forEach(n=>grid.append(n));feed.append(head,grid);}
  else if(section==="literature"){feed.className="lit-section op-editorial-feed op-editorial-literature";const head=document.createElement("div");head.className="lit-section-head";head.innerHTML="<div><p class=\"lit-eyebrow\">OPEN PLAY · EDITORIAL</p><h2>"+(current==="es"?"Lecturas y ensayos":"Editorial readings & essays")+"</h2></div>";const grid=document.createElement("div");grid.className="lit-author-grid";[...feed.children].forEach(n=>grid.append(n));feed.append(head,grid);}
  else if(section==="sports"){feed.className="sports-hub-content op-editorial-feed";const head=document.createElement("div");head.className="sports-hub-heading";head.innerHTML="<small>OPEN PLAY · EDITORIAL</small><h2>"+(current==="es"?"Historias y análisis":"Stories & analysis")+"</h2>";const grid=document.createElement("div");grid.className="sports-hub-grid";[...feed.children].forEach(n=>grid.append(n));feed.append(head,grid);}
  else feed.className="op-editorial-feed";
@@ -127,7 +129,7 @@ async function init(){
  if(!section||!config||!window.supabase?.createClient)return;
  try{
   const db=window.supabase.createClient(config.url,config.publishableKey);
-  const {data:posts,error}=await db.from("editorial_posts").select("id,slug,title,excerpt,body,body_format,category,cover_image_url,cover_image_alt,cover_image_credit,further_reading_url,further_reading_label,published_at,source_language").eq("blog_slug","open-play").eq("section_slug",section).eq("status","published").order("published_at",{ascending:false}).limit(20);
+  const {data:posts,error}=await db.from("editorial_posts").select("id,slug,title,excerpt,body,body_format,category,cover_image_url,cover_image_alt,cover_image_credit,cover_image_credit_url,further_reading_url,further_reading_label,published_at,source_language").eq("blog_slug","open-play").eq("section_slug",section).eq("status","published").order("published_at",{ascending:false}).limit(20);
   if(error)throw error;if(!posts?.length)return;
   const ids=posts.map(p=>p.id);
   const {data:translations,error:translationError}=await db.from("editorial_translations").select("post_id,language,title,excerpt,body,body_format").in("post_id",ids).eq("language",lang()).eq("status","approved");
