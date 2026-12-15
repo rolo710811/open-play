@@ -2966,6 +2966,44 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
   Object.assign(reviewedTranslations["pt-BR"],{"Camilo Rozo. Explora sus ensayos, libros y proyectos en sus plataformas oficiales.":"Camilo Rozo. Explore seus ensaios, livros e projetos em suas plataformas oficiais.","La fotografía cambió mucho más que la manera de registrar el mundo: transformó quién podía dejar memoria, qué acontecimientos podían documentarse y cómo las imágenes participan en nuestra historia. Desde las primeras placas hasta la creación digital, cada avance abrió posibilidades y preguntas sobre verdad, autoría y representación.":"A fotografia mudou muito mais do que a maneira de registrar o mundo: transformou quem podia deixar memória, quais acontecimentos podiam ser documentados e como as imagens participam de nossa história. Das primeiras chapas à criação digital, cada avanço abriu possibilidades e questões sobre verdade, autoria e representação.","Esta lectura invita a recorrer esa evolución y a mirar cada fotografía con atención a su contexto.":"Esta leitura convida a percorrer essa evolução e a observar cada fotografia com atenção ao seu contexto."});
   Object.assign(reviewedTranslations["de"],{"Camilo Rozo. Explora sus ensayos, libros y proyectos en sus plataformas oficiales.":"Camilo Rozo. Entdecke seine Essays, Bücher und Projekte auf seinen offiziellen Plattformen.","La fotografía cambió mucho más que la manera de registrar el mundo: transformó quién podía dejar memoria, qué acontecimientos podían documentarse y cómo las imágenes participan en nuestra historia. Desde las primeras placas hasta la creación digital, cada avance abrió posibilidades y preguntas sobre verdad, autoría y representación.":"Fotografie veränderte weit mehr als die Art, die Welt festzuhalten: Sie veränderte, wer Erinnerungen hinterlassen konnte, welche Ereignisse dokumentiert wurden und wie Bilder an unserer Geschichte teilhaben. Von den ersten Platten bis zur digitalen Gestaltung eröffnete jeder Fortschritt neue Möglichkeiten und Fragen zu Wahrheit, Urheberschaft und Darstellung.","Esta lectura invita a recorrer esa evolución y a mirar cada fotografía con atención a su contexto.":"Dieser Beitrag lädt dazu ein, diese Entwicklung nachzuvollziehen und jedes Foto im Zusammenhang seines Kontexts zu betrachten."});
 
+  // Navigation labels used by the shared dropdown menus across legacy page headers.
+  // Keep every spelling variant here so all six language selections translate consistently.
+  Object.assign(languageDictionaries.it, {
+    "Arte y medios":"Arti e media","Artes y medios":"Arti e media","Diseño e ideas":"Design e idee",
+    "Historia y conocimiento":"Storia e conoscenza","Ciencia y sociedad":"Scienza e società",
+    "Descubrir por temas":"Scopri per argomenti","Destacado":"In evidenza","Cómic y anime":"Fumetti e anime",
+    "Diseño general":"Design generale","Diseño gráfico":"Design grafico","Interiores y ambientes":"Interni e ambienti",
+    "Arquitectura":"Architettura","Tecnología y ciencia":"Tecnologia e scienza","Historia universal":"Storia universale",
+    "Ciencia y aprendizaje":"Scienza e apprendimento","Catálogo cultural":"Catalogo culturale","Documentales":"Documentari",
+    "Periodismo y actualidad":"Giornalismo e attualità","Literatura":"Letteratura"
+  });
+  Object.assign(languageDictionaries.fr, {
+    "Arte y medios":"Arts et médias","Artes y medios":"Arts et médias","Diseño e ideas":"Design et idées",
+    "Historia y conocimiento":"Histoire et savoir","Ciencia y sociedad":"Sciences et société",
+    "Descubrir por temas":"Découvrir par thèmes","Destacado":"À la une","Cómic y anime":"Bandes dessinées et anime",
+    "Diseño general":"Design général","Diseño gráfico":"Design graphique","Interiores y ambientes":"Intérieurs et espaces",
+    "Arquitectura":"Architecture","Tecnología y ciencia":"Technologie et sciences","Historia universal":"Histoire universelle",
+    "Ciencia y aprendizaje":"Sciences et apprentissage","Catálogo cultural":"Catalogue culturel","Documentales":"Documentaires",
+    "Periodismo y actualidad":"Journalisme et actualités","Literatura":"Littérature"
+  });
+  Object.assign(languageDictionaries.pt, {
+    "Arte y medios":"Artes e mídia","Artes y medios":"Artes e mídia","Diseño e ideas":"Design e ideias",
+    "Historia y conocimiento":"História e conhecimento","Ciencia y sociedad":"Ciência e sociedade",
+    "Descubrir por temas":"Descobrir por temas","Destacado":"Em destaque","Cómic y anime":"Quadrinhos e anime",
+    "Diseño general":"Design geral","Diseño gráfico":"Design gráfico","Interiores y ambientes":"Interiores e ambientes",
+    "Arquitectura":"Arquitetura","Tecnología y ciencia":"Tecnologia e ciência","Historia universal":"História universal",
+    "Ciencia y aprendizaje":"Ciência e aprendizagem","Catálogo cultural":"Catálogo cultural","Documentales":"Documentários",
+    "Periodismo y actualidad":"Jornalismo e atualidades","Literatura":"Literatura"
+  });
+  Object.assign(languageDictionaries.de, {
+    "Arte y medios":"Kunst und Medien","Artes y medios":"Kunst und Medien","Diseño e ideas":"Design und Ideen",
+    "Historia y conocimiento":"Geschichte und Wissen","Ciencia y sociedad":"Wissenschaft und Gesellschaft",
+    "Descubrir por temas":"Themen entdecken","Destacado":"Im Fokus","Cómic y anime":"Comics und Anime",
+    "Diseño general":"Allgemeines Design","Diseño gráfico":"Grafikdesign","Interiores y ambientes":"Innenräume und Umgebungen",
+    "Arquitectura":"Architektur","Tecnología y ciencia":"Technologie und Wissenschaft","Historia universal":"Weltgeschichte",
+    "Ciencia y aprendizaje":"Wissenschaft und Lernen","Catálogo cultural":"Kulturkatalog","Documentales":"Dokumentationen",
+    "Periodismo y actualidad":"Journalismus und aktuelle Themen","Literatura":"Literatur"
+  });
   Object.assign(languageDictionaries.it, reviewedTranslations.it || {});
   Object.assign(languageDictionaries.fr, reviewedTranslations.fr || {});
   Object.assign(languageDictionaries.pt, reviewedTranslations["pt-BR"] || {});
