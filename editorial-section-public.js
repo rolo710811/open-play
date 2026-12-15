@@ -70,10 +70,12 @@ function render(posts,translations){
   }else if(section==="design"){
    article=document.createElement("article");article.className="op-editorial-design-entry";
    if(post.cover_image_url){const media=document.createElement("div");media.className="op-editorial-design-image";makeImage(media,post);article.append(media);}
+   if(post.cover_image_credit){const credit=document.createElement("small");credit.className="op-editorial-image-credit";credit.textContent=post.cover_image_credit;article.append(credit);}
    const label=document.createElement("p");label.className="eyebrow red";label.textContent=post.category||"OPEN PLAY · DESIGN";article.append(label);
    const h=document.createElement("h4");h.textContent=titleText||"";article.append(h);
    if(excerptText){const p=document.createElement("p");p.className="op-editorial-deck";p.textContent=excerptText;article.append(p);}
    makeBody(article,post,translated);
+   if(post.further_reading_url){const more=document.createElement("a");more.className="op-editorial-further-reading";more.href=post.further_reading_url;more.target="_blank";more.rel="noopener noreferrer";more.textContent=post.further_reading_label||"Profundiza en el tema ↗";article.append(more);}
    if(!translated){const note=document.createElement("small");note.className="op-editorial-original";note.textContent=t.read+": "+(post.source_language==="es"?t.es:t.en);article.append(note);}
   }else if(section==="literature"){
    article=document.createElement("article");article.className="lit-author op-editorial-literature-entry";
@@ -125,7 +127,7 @@ async function init(){
  if(!section||!config||!window.supabase?.createClient)return;
  try{
   const db=window.supabase.createClient(config.url,config.publishableKey);
-  const {data:posts,error}=await db.from("editorial_posts").select("id,slug,title,excerpt,body,body_format,category,cover_image_url,cover_image_alt,published_at,source_language").eq("blog_slug","open-play").eq("section_slug",section).eq("status","published").order("published_at",{ascending:false}).limit(20);
+  const {data:posts,error}=await db.from("editorial_posts").select("id,slug,title,excerpt,body,body_format,category,cover_image_url,cover_image_alt,cover_image_credit,further_reading_url,further_reading_label,published_at,source_language").eq("blog_slug","open-play").eq("section_slug",section).eq("status","published").order("published_at",{ascending:false}).limit(20);
   if(error)throw error;if(!posts?.length)return;
   const ids=posts.map(p=>p.id);
   const {data:translations,error:translationError}=await db.from("editorial_translations").select("post_id,language,title,excerpt,body,body_format").in("post_id",ids).eq("language",lang()).eq("status","approved");
