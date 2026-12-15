@@ -63,11 +63,11 @@
    header.op-injected-nav .main-nav .nav-menu{box-sizing:border-box!important;width:100%!important;min-width:0!important;max-width:100%!important;align-items:stretch!important;overflow-x:hidden!important;overflow-y:auto!important}
    header.op-injected-nav .main-nav .nav-menu>a{box-sizing:border-box!important;display:flex!important;flex:1 1 auto!important;width:100%!important;min-width:0!important;max-width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;justify-content:flex-start!important}
   }
-  @media(min-width:761px){
+  @media(min-width:1001px){
    header.topbar .main-nav .nav-group[open]>.nav-menu,header.editorial-top .main-nav .nav-group[open]>.nav-menu{display:flex!important;flex-flow:row nowrap!important;align-items:stretch!important;gap:8px!important;overflow-x:auto!important;overflow-y:hidden!important;grid-template-columns:none!important}
    header.topbar .main-nav .nav-group[open]>.nav-menu>a,header.editorial-top .main-nav .nav-group[open]>.nav-menu>a{display:flex!important;flex:0 0 auto!important;width:auto!important;min-width:145px!important;max-width:240px!important;min-height:44px!important;align-items:center!important;white-space:normal!important}
   }
-   @media(min-width:761px){
+   @media(min-width:1001px){
     .op-submenu-panel{
      position:absolute!important;top:var(--op-submenu-top,100%)!important;left:var(--op-submenu-left,0px)!important;right:auto!important;
      width:100vw!important;max-width:100vw!important;min-width:100vw!important;
@@ -279,7 +279,7 @@
     const panel=group.__opMenuPanel || group.querySelector(":scope > .nav-menu");
     if(!panel)return;
     group.__opMenuPanel=panel;
-    if(group.open && window.innerWidth>760){
+    if(group.open && window.innerWidth>1000){
      panel.classList.add("op-submenu-panel");
      panel.style.removeProperty("--op-submenu-top");
      panel.style.removeProperty("--op-submenu-left");
