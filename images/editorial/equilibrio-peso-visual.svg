@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Equilibrio y peso visual en el diseño</title>
+<desc id="desc">Composición geométrica editorial en dos paneles: formas de distintos tamaños, colores y densidades distribuidas para mostrar cómo elementos diferentes pueden alcanzar equilibrio visual.</desc>
+<defs><pattern id="grain" width="160" height="160" patternUnits="userSpaceOnUse"><circle cx="17" cy="23" r="1.2" fill="#17344d" opacity=".08"/><circle cx="93" cy="71" r="1" fill="#17344d" opacity=".07"/><circle cx="131" cy="133" r="1.4" fill="#17344d" opacity=".06"/></pattern></defs>
+<rect width="1600" height="900" fill="#f4f0e7"/><rect width="1600" height="900" fill="url(#grain)"/>
+<g fill="none" stroke="#17344d" stroke-width="3"><path d="M800 58V842M80 450H1520"/></g>
+<g>
+<circle cx="270" cy="190" r="96" fill="#e85c43"/><circle cx="180" cy="340" r="54" fill="#78b5d8"/>
+<path d="M270 448A190 190 0 0 1 650 448Z" fill="#2e6f9e"/><rect x="570" y="104" width="118" height="344" fill="#102d49"/>
+<circle cx="1090" cy="255" r="204" fill="#102d49"/><circle cx="1370" cy="410" r="68" fill="#e85c43"/>
+<path d="M900 448A112 112 0 0 1 1124 448Z" fill="#78b5d8"/>
+</g>
+<g>
+<path d="M115 830V520L440 830Z" fill="#102d49"/><circle cx="430" cy="610" r="108" fill="#e85c43"/>
+<path d="M490 830A145 145 0 0 1 780 830Z" fill="#78b5d8"/>
+<path d="M920 830A145 145 0 0 1 1210 830Z" fill="#102d49"/><circle cx="1060" cy="610" r="58" fill="#78b5d8"/>
+<path d="M1150 830L1460 520V830Z" fill="#78b5d8"/><circle cx="1400" cy="660" r="76" fill="#e85c43"/>
+</g>
+</svg>
