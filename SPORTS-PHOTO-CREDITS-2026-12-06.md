@@ -16,6 +16,9 @@ These are the lead photographs currently used on the dedicated sports editorial 
 | Boxing | Muhammad Ali, photographed circa 1975 — Bernard Gotfryd | [Wikimedia Commons file record](https://commons.wikimedia.org/wiki/File:Muhammad_Ali_1975.jpg) · [Library of Congress record](https://www.loc.gov/pictures/item/2020729681/) | Library of Congress / Commons record says no known copyright restrictions. The Commons page cautions that privacy and publicity rights may apply. |
 | Soccer | Millonarios–Atlético Nacional match — Moraleleo | [Wikimedia Commons file record](https://commons.wikimedia.org/wiki/File:Partido_Millos-Nacional.jpg) | CC BY-SA 4.0. Attribution and share-alike terms apply. The soccer page credits Moraleleo and links the licence. |
 
+
+| Homepage sports area card | Athletes. Running (1881) — Eadweard Muybridge | [Wikimedia Commons file record](https://commons.wikimedia.org/wiki/File:Athletes._Running_LCCN2009630519.jpg) · [Library of Congress record](https://www.loc.gov/pictures/item/2009630519/) | Library of Congress rights advisory: no known restrictions on publication. Original 1881 photograph; retain source and creator credit. The Library notes it generally does not own rights and cannot grant or deny permission; review applicable territorial rights for publication in Canada and elsewhere. |
+
 ## Publication checks
 
 - Credits and source-record links are present in the corresponding sports pages or the shared sports editorial renderer.
