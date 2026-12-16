@@ -112,7 +112,12 @@
   }
   async function submitRecord(table,payload,status){
     const button=status.closest("form").querySelector('button[type="submit"]');button.disabled=true;status.textContent=t("Enviando…","Sending…");
-    try{const {error}=await queryWithTimeout(db.from(table).insert(payload));if(error)throw error;status.textContent=t("Recibido. Quedará visible cuando sea aprobado por moderación.","Received. It will appear after moderator approval.");status.closest("form").reset();}
+    try{
+      const {error}=await queryWithTimeout(db.from(table).insert(payload));if(error)throw error;
+      if(table==="community_comments")window.OPENPLAY_ANALYTICS?.trackCommunity("community_comment_submit",sectionKey);
+      if(table==="community_reviews")window.OPENPLAY_ANALYTICS?.trackCommunity("community_review_submit",sectionKey);
+      status.textContent=t("Recibido. Quedará visible cuando sea aprobado por moderación.","Received. It will appear after moderator approval.");status.closest("form").reset();
+    }
     catch(error){status.textContent=t("No se pudo guardar. Inténtalo de nuevo. ","Could not save. Please try again. ")+(error.message||"");}
     finally{button.disabled=false;}
   }
@@ -125,6 +130,7 @@
       e.preventDefault();const d=new FormData(existingForm);const status=document.getElementById("community-form-status");const submit=existingForm.querySelector('button[type="submit"]');submit.disabled=true;status.textContent=t("Enviando…","Sending…");
       const payload={page_path:pagePath,section_key:"home",display_name:String(d.get("name")||"").trim(),topic:String(d.get("topic")||""),comment_text:String(d.get("message")||"").trim(),status:"pending"};
       try{const {error}=await db.from("community_comments").insert(payload);if(error)throw error;
+        window.OPENPLAY_ANALYTICS?.trackCommunity("community_comment_submit","home");
         /* Keep the existing email notification as a secondary channel; database moderation is authoritative. */
         const emailData=Object.fromEntries(d.entries());try{const response=await fetch(existingForm.action,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(emailData)});if(!response.ok)console.warn("OPEN PLAY email notification did not complete",response.status);}catch(emailError){console.warn("OPEN PLAY email notification could not be sent",emailError);}
         existingForm.reset();status.textContent=t("Tu comentario fue recibido y está pendiente de revisión. Gracias por participar.","Your comment was received and is awaiting moderation. Thank you for taking part."); 
@@ -132,7 +138,7 @@
       finally{submit.disabled=false;}
     });
   }
-  const like=root.querySelector("[data-op-like]");if(like)like.addEventListener("click",async()=>{like.disabled=true;const {error}=await db.from("community_events").insert({page_path:pagePath,section_key:sectionKey,event_type:"like",visitor_token:visitor});if(error&&error.code!=="23505"){if(statusBox)statusBox.textContent=t("No se pudo registrar el me gusta.","Could not record the like.");}else{like.textContent="♥ "+t("Te gusta","Liked");if(statusBox)statusBox.textContent=t("Gracias por participar.","Thanks for taking part.");}});
-  const share=root.querySelector("[data-op-share]");if(share)share.addEventListener("click",async()=>{const {error}=await db.from("community_events").insert({page_path:pagePath,section_key:sectionKey,event_type:"share",visitor_token:visitor});if(error&&error.code!=="23505"){if(statusBox)statusBox.textContent=t("No se pudo registrar la acción de compartir.","Could not record the share action.");return;}try{if(navigator.share)await navigator.share({title:document.title,url:location.href});else if(navigator.clipboard){await navigator.clipboard.writeText(location.href);if(statusBox)statusBox.textContent=t("Enlace copiado.","Link copied.");}}catch{}});
+  const like=root.querySelector("[data-op-like]");if(like)like.addEventListener("click",async()=>{like.disabled=true;const {error}=await db.from("community_events").insert({page_path:pagePath,section_key:sectionKey,event_type:"like",visitor_token:visitor});if(error&&error.code!=="23505"){if(statusBox)statusBox.textContent=t("No se pudo registrar el me gusta.","Could not record the like.");}else{window.OPENPLAY_ANALYTICS?.trackCommunity("community_like",sectionKey);like.textContent="♥ "+t("Te gusta","Liked");if(statusBox)statusBox.textContent=t("Gracias por participar.","Thanks for taking part.");}});
+  const share=root.querySelector("[data-op-share]");if(share)share.addEventListener("click",async()=>{const {error}=await db.from("community_events").insert({page_path:pagePath,section_key:sectionKey,event_type:"share",visitor_token:visitor});if(error&&error.code!=="23505"){if(statusBox)statusBox.textContent=t("No se pudo registrar la acción de compartir.","Could not record the share action.");return;}window.OPENPLAY_ANALYTICS?.trackCommunity("community_share",sectionKey);try{if(navigator.share)await navigator.share({title:document.title,url:location.href});else if(navigator.clipboard){await navigator.clipboard.writeText(location.href);if(statusBox)statusBox.textContent=t("Enlace copiado.","Link copied.");}}catch{}});
   loadPublic();
 })();
