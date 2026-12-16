@@ -163,7 +163,25 @@
       keepalive: true
     }).catch(() => {});
   };
-  window.OPENPLAY_ANALYTICS = Object.freeze({ trackChallenge, trackSearch });
+    const trackCommunity = (eventName, sectionKey) => {
+    if (!readChoice()?.analytics) return;
+    const allowedEvents = new Set([
+      "community_comment_submit",
+      "community_review_submit",
+      "community_like",
+      "community_share"
+    ]);
+    if (!allowedEvents.has(eventName)) return;
+    ensureDataLayer();
+    const safeSection = typeof sectionKey === "string" && /^[a-z0-9_-]{1,40}$/i.test(sectionKey)
+      ? sectionKey
+      : "general";
+    window.gtag("event", eventName, {
+      community_section: safeSection,
+      event_category: "community"
+    });
+  };
+  window.OPENPLAY_ANALYTICS = Object.freeze({ trackChallenge, trackSearch, trackCommunity });
   const render = () => {
     const t = strings();
     let root = document.getElementById("op-privacy-consent");
