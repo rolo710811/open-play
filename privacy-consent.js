@@ -42,6 +42,8 @@
   const ensureDataLayer = () => {
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+    if (window.__opConsentDefaultsSet) return;
+    window.__opConsentDefaultsSet = true;
     window.gtag("consent", "default", {
       analytics_storage: "denied",
       ad_storage: "denied",
