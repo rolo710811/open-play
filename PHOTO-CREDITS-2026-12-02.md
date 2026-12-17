@@ -90,3 +90,8 @@ The homepage Music card, recommended Blues card, Music page feature, Explore pag
 - The Explore page's photography, early-cinema, comics, Capitol militia and science feature cards now include direct source links in their visible image credits. The Media page's projector and comics feature credits also link to the exact Wikimedia Commons file pages.
 - The Explore page still uses the Capitol militia photograph *The Capitol a barrack. May 1861. “National Guard” D.C. Militia, Capt. Tate* (Library of Congress item 2009631455). The LOC item does not identify an individual photographer; the credit therefore names the work and institution without inventing an author. Rights Advisory: “No known restrictions on publication.” See the [LOC item](https://www.loc.gov/pictures/item/2009631455/) and [Commons file record](https://commons.wikimedia.org/wiki/File:Civil_war_troops_LCCN2009631455.jpg).
 - The Spanish, English, Italian, French, Portuguese and German Marvel reading variants now use the same active image credit: Mitch Rosen, *Classic Comics*, Wikimedia Commons, CC0 1.0. The obsolete printing-workshop image assignment and the stale multilingual credits referring to it have been removed from the active editorial data.
+
+
+## Design article — visual balance photograph
+
+The article *Equilibrio y peso visual* uses *Balancing Stone* by Prytomb (27 June 2015), Wikimedia Commons, licensed CC BY-SA 4.0. The page displays the creator, file title, and a direct link to the Commons source/licence. Any adaptation must comply with the share-alike condition. Source: https://commons.wikimedia.org/wiki/File:Balancing_Stone.jpg
