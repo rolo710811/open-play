@@ -157,7 +157,7 @@ The static inventory covers all 34 sitemap pages, all root-level CSS/JavaScript/
 ### Remaining launch gates (verified 17 December 2026)
 
 - [x] Completed the post-deployment OpenSEO crawl: 42 URLs crawled, all HTTP responses successful, no missing image alt text, no missing titles/descriptions and no thin-content warnings. Four multiple-H1 warnings are caused by the two language-specific headings in inactive hidden panels on Cinema, Legal, Leo Matiz and Sports Archive; only one panel is visible at a time. Eight editorial topic URLs are in the sitemap, but Google Search Console still reports them as unknown pending discovery. The crawler's non-JavaScript canonical check sees the static hub URL; the page script sets a topic-specific canonical after rendering, which still needs a JavaScript-rendered verification.
-- [ ] Enable Supabase leaked-password protection in Auth settings.
+- [ ] Secure the owner/admin Supabase account with a unique long password and authenticator-app MFA. Supabase's leaked-password protection is Pro-plan-only; the current Free plan cannot enable it, so this is a documented plan limitation rather than a failed configuration.
 - [ ] Export a full off-site Supabase database backup and separately back up Storage objects; verify restore procedure. The current Supabase organization is Free tier and does not have automatic daily database backups.
 - [ ] Review authenticated access to SECURITY DEFINER RPCs and consolidate permissive RLS policies only after regression-testing community comment approval/rejection, editorial owner access and admin moderation.
 - [ ] Complete real-browser keyboard/screen-reader/mobile checks, consent behavior, install/PWA checks, and external-link regional availability before declaring public launch.
