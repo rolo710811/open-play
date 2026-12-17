@@ -1,0 +1,53 @@
+# OPEN PLAY — Photo credits and licence register
+
+Date: 2 December 2026
+
+The following photographs are embedded from their source collections; OPEN PLAY does not claim ownership. The visible page credits and licence conditions are retained below. Image URLs use Wikimedia Commons' Special:FilePath redirect or the Library of Congress image server.
+
+| Use | Photograph / creator | Source record | Reuse status |
+|---|---|---|---|
+| Cinema thumbnail and cinema-history feature | *Old film projector* — Shyamal | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Old_film_projector.jpg) | CC0 1.0 |
+| Documentary and photography thumbnails; photography-history feature | *Collection of old cameras* — Wilfredor | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Collection_of_old_cameras.jpg) | CC0 1.0. Replaces the previous vintage-camera photograph; original file is not modified. |
+| Family learning thumbnail | *A Sideview of an Empty Classroom* — Paul The Writer | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Sideview_of_an_Empty_Classroom.jpg) | CC0 1.0 |
+| Art/culture thumbnail and art-history feature | *Art Gallery* — DDDmark | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg) | Public domain, released by copyright holder |
+| Science thumbnail and science feature | *Laboratory* — Bill Branson / National Cancer Institute | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laboratory.jpg) | U.S. federal government work; public domain |
+| Inclusion and learning thumbnail | *Rampa de acceso para personas con movilidad reducida* — Manucorera / Mikel Muruzabal | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rampa_de_acceso_para_personas_con_movilidad_reducida.jpg) | CC BY-SA 4.0. Attribution is displayed in the card; adaptations must follow share-alike terms. |
+| History thumbnail | Capitol militia photograph — John Wood | [Library of Congress item 2009631455](https://www.loc.gov/item/2009631455/) | Rights Advisory: “No known restrictions on publication”; source and photographer credited. |
+| Comics-history feature and Marvel editorial reading | *Classic Comics (Unsplash).jpg* — Mitch Rosen | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Classic_Comics_(Unsplash).jpg) | CC0 1.0 Universal Public Domain Dedication; contextual photograph of comic books, not Marvel characters or a Marvel publication. |
+| Tolstoy feature | *Leo Tolstoy 1908 Portrait* — Sergei Prokudin-Gorsky | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg) | Marked public domain by Wikimedia Commons. Copyright terms vary by jurisdiction; this record is not a universal legal guarantee. |
+| Design / Bauhaus feature | *Bauhaus-Dessau main building* — Cethegus | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_main_building.jpg) | Copyright holder's public-domain dedication; Commons also lists GFDL and CC BY-SA tags. |
+| Digital art feature | *Computer monitor* — Zzubnik | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Computer_monitor.jpg) | Public domain, released by copyright holder |
+
+## Notes
+
+- A source page is not itself a licence; always inspect the exact file record and its current terms before reuse.
+- Creative Commons BY-SA material requires attribution and share-alike compliance. Credits are shown in the relevant visible thumbnail or feature caption.
+- Public-domain status can vary by country, especially for historical works. This register documents the status shown by the source; it is not legal advice or a guarantee for every territory.
+- The image assets remain hosted by Wikimedia Commons or the Library of Congress. OPEN PLAY embeds them remotely and does not copy the original binary files into this GitHub repository.
+
+
+| Homepage featured person and Leo Matiz biography | *Vintage camera.jpg* — Pr7013 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vintage_camera.jpg) | CC0 1.0. Public-domain dedication by the photographer; image is used as an editorial symbol of photography, not as a portrait of Leo Matiz. |
+
+
+## New editorial reading photographs — 2 December 2026
+
+- **Classicviolin.jpg** — Sarahginny, Wikimedia Commons. Public-domain dedication by the photographer. Used for the Vivaldi editorial reading. Source: https://commons.wikimedia.org/wiki/File:Classicviolin.jpg
+- **Antique book page turning.jpg** — Pics_Pd, Wikimedia Commons. CC0 1.0. Used as a generic book photograph for the James Joyce / *Ulysses* reading, not as a reproduction of a specific edition. Source: https://commons.wikimedia.org/wiki/File:Antique_book_page_turning.jpg
+- **Art Gallery.jpg** — DDDmark, Wikimedia Commons. Public domain. Used as a contextual gallery photograph for the art and proportion reading. Source: https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg
+- **Vintage camera.jpg** — Pr7013, Wikimedia Commons. CC0 1.0. Used as a generic camera image on the Leo Matiz editorial profile; it is explicitly not a portrait or equipment attributed to Matiz. Source: https://commons.wikimedia.org/wiki/File:Vintage_camera.jpg
+
+
+## New editorial images — 2 December 2026
+
+- **Modular Data Center.jpg** — Tsgrayson, Wikimedia Commons. CC0 1.0 Universal Public Domain Dedication. Used as a contemporary contextual photograph for the digital art and technology feature. Source: https://commons.wikimedia.org/wiki/File:Modular_Data_Center.jpg
+- **L.N.Tolstoy Prokudin-Gorsky Portrait.jpg** — Sergei Prokudin-Gorsky, 1908. Wikimedia Commons, Public Domain Mark 1.0. Portrait used for the Leo Tolstoy editorial feature and article. Source: https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky_Portrait.jpg
+
+
+## Editorial image updates — 2 December 2026
+
+- **Boland Mills Map.jpg** — FrankFlanagan, Wikimedia Commons. CC0 1.0 Universal Public Domain Dedication. Used as a conceptual map of Dublin connected to James Joyce’s literary geography. Source: https://commons.wikimedia.org/wiki/File:Boland_Mills_Map.jpg
+- **Classic Comics (Unsplash).jpg** — Mitch Rosen, Wikimedia Commons. CC0 1.0 Universal Public Domain Dedication; originally published on Unsplash on 6 February 2017 under the former CC0 terms. Used as a contextual photograph of classic comic books; it does not depict Marvel characters or a Marvel publication. Source: https://commons.wikimedia.org/wiki/File:Classic_Comics_(Unsplash).jpg
+- **Vivaldi reading** — deferred at the editor’s request; removed from the homepage and public sitemap for now. The article draft is archived separately in `drafts/vivaldi-article-draft.js` and is not loaded by the public site.
+
+
+- **James Joyce / Ulysses editorial feature** — withdrawn from the homepage and public article bundle at the editor’s request on 2 December 2026. Its article draft is archived in `drafts/james-joyce-ulysses-draft.js`; its former Dublin map image is no longer displayed.
