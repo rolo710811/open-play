@@ -1618,3 +1618,14 @@ html.light-mode #comunidad #community-comments > .op-community-item p{color:#263
 /* OPEN PLAY · enlaces directos a la fuente de cada miniatura en Descubre */
 .discover-image-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px;font-weight:600;pointer-events:auto}
 .discover-image-credit a:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
+
+
+/* OPEN PLAY · small source credits beneath internal navigation cards */
+.op-nav-card-wrap{display:flex;flex-direction:column;gap:4px;min-width:0;height:100%}
+.op-nav-card-wrap .op-nav-card{flex:1}
+.op-nav-card-credit{display:block;padding:0 4px;color:#c4d8e8;font-size:8px;font-weight:400;line-height:1.3;letter-spacing:0;overflow-wrap:anywhere}
+.op-nav-card-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px;font-weight:400}
+.op-nav-card-credit a:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
+html.light-mode .op-nav-card-credit{color:#43586b}
+html.high-contrast .op-nav-card-credit{color:#fff}
+@media(max-width:620px){.op-nav-card-credit{font-size:7px;line-height:1.25}}
