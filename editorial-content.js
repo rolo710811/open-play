@@ -342,10 +342,10 @@ window.OPEN_PLAY_ARTICLES.es.history = {
   "title": "La historia: aprender a leer las huellas del pasado",
   "dek": "La historia no es una lista de fechas ni un relato cerrado. Es una forma de investigar cómo vivieron las personas, qué decisiones transformaron las sociedades y por qué el presente tiene las características que conocemos. Para comprenderla necesitamos preguntas, fuentes y distintas perspectivas.",
   "image": {
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/87800/87880v.jpg",
-    "alt": "Fotografía histórica de 1861: una milicia de Washington se forma frente al Capitolio de Estados Unidos, cuyo edificio aparece parcialmente ocupado como cuartel.",
-    "credit": "The Capitol a barrack, National Guard D.C. Militia, Captain Tate, mayo de 1861. Library of Congress.",
-    "sourceUrl": "https://www.loc.gov/pictures/item/2009631455/"
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Emanuel_Leutze_Washington_Crossing_the_Delaware_The_Metropolitan_Museum_of_Art.jpg",
+    "alt": "Washington cruzando el Delaware, pintura histórica de Emanuel Leutze, 1851.",
+    "credit": "Emanuel Leutze, Washington Crossing the Delaware, 1851. The Metropolitan Museum of Art; Public Domain Mark 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/11417"
   },
   "sections": [
     [
@@ -401,10 +401,10 @@ window.OPEN_PLAY_ARTICLES.en.history = {
   "title": "History: learning to read the traces of the past",
   "dek": "History is not a list of dates or a closed narrative. It is a way of investigating how people lived, which decisions transformed societies and why the present has the features we recognize. Understanding it requires questions, sources and multiple perspectives.",
   "image": {
-    "url": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/87800/87880v.jpg",
-    "alt": "Historical photograph from 1861: a Washington militia forms ranks in front of the United States Capitol, whose building is partly occupied as a barracks.",
-    "credit": "The Capitol a barrack, National Guard D.C. Militia, Captain Tate, May 1861. Library of Congress.",
-    "sourceUrl": "https://www.loc.gov/pictures/item/2009631455/"
+    "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Emanuel_Leutze_Washington_Crossing_the_Delaware_The_Metropolitan_Museum_of_Art.jpg",
+    "alt": "Washington Crossing the Delaware, historical painting by Emanuel Leutze, 1851.",
+    "credit": "Emanuel Leutze, Washington Crossing the Delaware, 1851. The Metropolitan Museum of Art; Public Domain Mark 1.0.",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/11417"
   },
   "sections": [
     [
