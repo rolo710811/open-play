@@ -1613,3 +1613,8 @@ html.light-mode #comunidad #community-comments > .op-community-item p{color:#263
   .home-area-copy .image-credit,
   .recommended-card .image-credit{font-size:8px!important}
 }
+
+
+/* OPEN PLAY · enlaces directos a la fuente de cada miniatura en Descubre */
+.discover-image-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px;font-weight:600;pointer-events:auto}
+.discover-image-credit a:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:2px}
