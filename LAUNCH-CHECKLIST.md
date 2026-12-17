@@ -127,6 +127,7 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 
 - [x] Added small, separate source/licence credits and source links to internal page-navigation cards; registered ENIAC, Intel 4004 and fourteen Unsplash images, and replaced four technology logo/portrait thumbnails with original OPEN PLAY artwork.
 - [x] Registered the original OPEN PLAY editorial, subject and publication-reference SVG collections as IMG-114, noting that third-party brand names remain the property of their owners and the artwork is not presented as official logos.
+- [x] Updated the preliminary copyright/ownership evidence record with a 17 December addendum distinguishing original OPEN PLAY SVG artwork from third-party photographs and brand-reference materials.
 ### Still open before declaring every asset rights-cleared
 - [ ] Complete a repository-wide inventory of every active image, thumbnail, video embed, audio/media item and externally hosted resource, then match each one to its exact source record and current licence/permission.
 - [ ] Recheck every CC BY / CC BY-SA attribution and share-alike requirement after any crop, adaptation or change of use.
