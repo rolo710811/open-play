@@ -9,7 +9,7 @@ Last updated: 2026-12-17
 - [x] Add canonical and social metadata to key pages.
 - [x] Standardize canonical URLs, Open Graph URLs, robots.txt and sitemap.xml on https://openplayculture.com/.
 - [x] Maintain an asset-rights register with 111 records, including active assets, archived replacements and grouped original OPEN PLAY artwork; status and source notes are recorded per entry.
-- [x] Complete the static inventory of all 33 sitemap pages, root-level CSS/JavaScript/JSON files and local image assets; current external image references are matched to visible credits and rights-register records.
+- [x] Complete the static inventory of all 34 sitemap pages, root-level CSS/JavaScript/JSON files and local image assets; current external image references are matched to visible credits and rights-register records.
 - [x] Replace all 14 Unsplash navigation-card thumbnails with original OPEN PLAY SVG artwork; archive the former image records IMG-099–IMG-112 while retaining their provenance. No current navigation-card image depends on the Unsplash licence or depicted third-party rights.
 - [x] Review current CC BY / CC BY-SA attribution, source and share-alike obligations; recheck before any future crop, derivative or change of use.
 - [x] Search current repository URLs for `wikipedia.org` and `disney.com`; no such references were found.
@@ -115,6 +115,7 @@ PR #42 is merged into `main`; the moderation and community changes are confirmed
 ## Final rights, privacy and community verification — 17 December 2026
 
 ### Completed and checked
+- [x] Added Open Graph and Twitter summary metadata to every one of the 34 sitemap pages after the page-by-page metadata review; each page retains its canonical URL and meta description.
 - [x] Replaced one Documania TV card with RTVE Play Documentales, removed a second duplicate Documania directory card, and replaced RT en Español with DW Español; regional-availability caveats are displayed.
 - [x] Replaced the generic AIGA homepage destination with the AIGA Design Archives destination.- [x] Backed up the legal page, rights register, photo-credit register, rights audit, homepage, Discover script, shared stylesheet, bilingual editorial content and launch checklist before this review.
 - [x] Updated the Spanish and English legal-page revision date to 17 December 2026.
@@ -137,7 +138,7 @@ PR #42 is merged into `main`; the moderation and community changes are confirmed
 - [x] Registered the original OPEN PLAY editorial, subject and publication-reference SVG collections as IMG-114, noting that third-party brand names remain the property of their owners and the artwork is not presented as official logos.
 - [x] Updated the preliminary copyright/ownership evidence record with a 17 December addendum distinguishing original OPEN PLAY SVG artwork from third-party photographs and brand-reference materials.
 ### Still open before declaring every asset rights-cleared
-- [x] Completed a static inventory of all 33 sitemap pages, all root-level CSS/JavaScript/JSON files and all local image assets; matched current external image references to the rights register and visible credits. The sitemap pages contain no embedded iframe/video/audio players; video and audio are linked to external providers.
+- [x] Completed a static inventory of all 34 sitemap pages, all root-level CSS/JavaScript/JSON files and all local image assets; matched current external image references to the rights register and visible credits. The sitemap pages contain no embedded iframe/video/audio players; video and audio are linked to external providers.
 - [x] Reviewed current CC BY / CC BY-SA uses: active credits identify creators, sources and licence versions; CC BY no-changes notes and CC BY-SA share-alike terms are present in the relevant records/pages. No source image files were edited; recheck before any future crop, derivative or change of use.
 - [x] Documented a conditional 1904 marathon photo term analysis: Canada (former s.6 life+50 if Beals was author, or former s.10 corporate-photo term; both expired before 2012/2023 and are not revived), U.S. (pre-1931 publication) and EU (general life+70 for original photos); retained the MHS “UND” caveat and no-worldwide-clearance limitation.
 - [ ] Review the 14 Unsplash thumbnails for recognizable people, logos, trademarks or artworks; the Unsplash copyright licence does not grant rights to those depicted elements.
@@ -148,4 +149,4 @@ PR #42 is merged into `main`; the moderation and community changes are confirmed
 
 ### Release assessment
 
-The static inventory covers all 33 sitemap pages, all root-level CSS/JavaScript/JSON files and all local image assets; it does not independently clear every external destination, dynamic third-party resource or depicted-rights issue. Keep the rights gate open until the remaining Unsplash depicted-rights review, live-browser link checks and qualified legal review are complete. A GitHub commit is not proof that GitHub Pages has finished deploying or that the live site has been visually verified.
+The static inventory covers all 34 sitemap pages, all root-level CSS/JavaScript/JSON files and all local image assets; it does not independently clear every external destination, dynamic third-party resource or depicted-rights issue. Keep the rights gate open until the remaining Unsplash depicted-rights review, live-browser link checks and qualified legal review are complete. A GitHub commit is not proof that GitHub Pages has finished deploying or that the live site has been visually verified.
