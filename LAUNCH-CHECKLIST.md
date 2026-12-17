@@ -152,3 +152,12 @@ PR #42 is merged into `main`; the moderation and community changes are confirmed
 ### Release assessment
 
 The static inventory covers all 34 sitemap pages, all root-level CSS/JavaScript/JSON files and all local image assets; it does not independently clear every external destination, dynamic third-party resource or depicted-rights issue. Keep the rights gate open until the remaining Unsplash depicted-rights review, live-browser link checks and qualified legal review are complete. A GitHub commit is not proof that GitHub Pages has finished deploying or that the live site has been visually verified.
+
+
+### Remaining launch gates (verified 17 December 2026)
+
+- [ ] Finish the second OpenSEO crawl after the latest internal-link, noindex and editorial-reading fallback changes; review remaining title/H1/duplicate/JavaScript-rendering issues and inspect important pages in Google Search Console.
+- [ ] Enable Supabase leaked-password protection in Auth settings.
+- [ ] Export a full off-site Supabase database backup and separately back up Storage objects; verify restore procedure. The current Supabase organization is Free tier and does not have automatic daily database backups.
+- [ ] Review authenticated access to SECURITY DEFINER RPCs and consolidate permissive RLS policies only after regression-testing community comment approval/rejection, editorial owner access and admin moderation.
+- [ ] Complete real-browser keyboard/screen-reader/mobile checks, consent behavior, install/PWA checks, and external-link regional availability before declaring public launch.
