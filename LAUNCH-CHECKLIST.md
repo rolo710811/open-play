@@ -116,6 +116,7 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 - [x] Corrected John Hurt source links on the Music and Explore pages to the matching LOC item 2020731153.
 - [x] Added direct source links to the visible image credits for the Explore and Media page photographs.
 - [x] Removed the obsolete printing-workshop image assignment from the editorial data and corrected Italian, French, Portuguese and German Marvel-reading credits to match Mitch Rosen's current CC0 comics photograph.
+- [x] Corrected the Italian, French, Portuguese and German History-reading image descriptions/credits to match the Leutze painting, and populated the inherited Bauhaus image alt text and credit in all four translations.
 - [x] Kept the Capitol militia photograph recorded as active on `explorar.html`; consolidated duplicate register entry IMG-070 under IMG-007.
 - [x] Archived obsolete classroom thumbnail IMG-066 and consolidated duplicate record IMG-070 under IMG-007; the Capitol militia image remains in use on `explorar.html` and is documented there.
 - [x] Added current homepage History and Sports photographs to the main rights register as IMG-094 (Leutze / The Met) and IMG-095 (1904 Olympic marathon / Missouri History Museum), matching the visible photo-credit records.
