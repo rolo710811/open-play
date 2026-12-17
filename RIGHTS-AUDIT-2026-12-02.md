@@ -152,6 +152,7 @@ This addendum records a targeted review of the current homepage feature cards, t
 - **Multilingual Marvel reading:** obsolete printing-workshop image assignments were removed; the Italian, French, Portuguese and German reading variants now carry Mitch Rosen's matching *Classic Comics* CC0 1.0 credit, consistent with the image actually displayed.
 - **Legal disclosure date:** the Spanish and English policy page now records 17 December 2026 as its update date, matching the current consent and rights documentation review.
 
+- **Design article image record:** the *Balancing Stone* photograph by Prytomb on `design-equilibrio-peso-visual.html` is now recorded as IMG-096. The page displays attribution and a direct CC BY-SA 4.0 source/licence link; any adaptation remains subject to share-alike.
 - **Main photography and science pages:** their visible image credits now link directly to the exact Commons source files. The sitemap last-modified dates were aligned with the 17 December content updates for the affected public pages.
 
 ### Remaining rights limitations
