@@ -152,6 +152,8 @@ This addendum records a targeted review of the current homepage feature cards, t
 - **Multilingual Marvel reading:** obsolete printing-workshop image assignments were removed; the Italian, French, Portuguese and German reading variants now carry Mitch Rosen's matching *Classic Comics* CC0 1.0 credit, consistent with the image actually displayed.
 - **Legal disclosure date:** the Spanish and English policy page now records 17 December 2026 as its update date, matching the current consent and rights documentation review.
 
+- **Main photography and science pages:** their visible image credits now link directly to the exact Commons source files. The sitemap last-modified dates were aligned with the 17 December content updates for the affected public pages.
+
 ### Remaining rights limitations
 
 The current photo-credit register and item-level source links document the assets reviewed, but this does not establish universal reuse rights in every territory or for every purpose. CC BY and CC BY-SA assets require ongoing attribution/licence compliance; public-domain findings based on U.S. publication history or a particular country's term must not be generalized worldwide. The Library of Congress “no known restrictions” notices are advisories, not guarantees against privacy, publicity, donor or other rights. A full repository-wide crawl and qualified legal review remain outstanding before claiming that every media item is cleared. The homepage marathon photograph IMG-095 also carries a qualified source-page permission note (“UND — Copyright undetermined”) alongside its Public Domain Mark and Missouri History Museum Open Access reference; resolve the intended territorial/use context or replace it before claiming full clearance.
