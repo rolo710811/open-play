@@ -83,3 +83,10 @@ The History feature card on `explorar.html` uses *The Capitol a barrack. May 186
 ## John Hurt source-link reconciliation — expanded page check
 
 The homepage Music card, recommended Blues card, Music page feature, Explore page feature and Spanish/English Blues reading all use the same Commons photograph of Mississippi John Hurt by Bernard Gotfryd (1965). All source links now point to the matching Library of Congress item **2020731153** (digital ID **gtfy.01612**). Item 2020731157 is a different slide and is not the source for this Commons file.
+
+
+## Explore and Media page source-link reconciliation — 17 December 2026
+
+- The Explore page's photography, early-cinema, comics, Capitol militia and science feature cards now include direct source links in their visible image credits. The Media page's projector and comics feature credits also link to the exact Wikimedia Commons file pages.
+- The Explore page still uses the Capitol militia photograph *The Capitol a barrack. May 1861. “National Guard” D.C. Militia, Capt. Tate* (Library of Congress item 2009631455). The LOC item does not identify an individual photographer; the credit therefore names the work and institution without inventing an author. Rights Advisory: “No known restrictions on publication.” See the [LOC item](https://www.loc.gov/pictures/item/2009631455/) and [Commons file record](https://commons.wikimedia.org/wiki/File:Civil_war_troops_LCCN2009631455.jpg).
+- The Spanish, English, Italian, French, Portuguese and German Marvel reading variants now use the same active image credit: Mitch Rosen, *Classic Comics*, Wikimedia Commons, CC0 1.0. The obsolete printing-workshop image assignment and the stale multilingual credits referring to it have been removed from the active editorial data.
