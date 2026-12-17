@@ -113,6 +113,10 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 - [x] Reconciled the Mississippi John Hurt image against the exact Wikimedia Commons file record and Library of Congress source. Corrected the Spanish and English Blues reading links from the wrong LOC slide (2020731157 / gtfy.01616) to the matching item (2020731153 / gtfy.01612); aligned IMG-006 and documented the correction.
 - [x] Added direct image-source links to each Discover-by-topic category thumbnail credit.
 - [x] Corrected the homepage John Hurt image alternative text to describe the actual portrait.
+- [x] Corrected John Hurt source links on the Music and Explore pages to the matching LOC item 2020731153.
+- [x] Added direct source links to the visible image credits for the Explore and Media page photographs.
+- [x] Removed the obsolete printing-workshop image assignment from the editorial data and corrected Italian, French, Portuguese and German Marvel-reading credits to match Mitch Rosen's current CC0 comics photograph.
+- [x] Kept the Capitol militia photograph recorded as active on `explorar.html`; consolidated duplicate register entry IMG-070 under IMG-007.
 - [x] Archived obsolete classroom thumbnail IMG-066 and consolidated duplicate record IMG-070 under IMG-007; the Capitol militia image remains in use on `explorar.html` and is documented there.
 - [x] Added current homepage History and Sports photographs to the main rights register as IMG-094 (Leutze / The Met) and IMG-095 (1904 Olympic marathon / Missouri History Museum), matching the visible photo-credit records.
 - [x] Verified the optional analytics consent behavior in fresh private-browsing sessions: after acceptance, search-topic and challenge events were recorded; after rejection, the corresponding optional analytics event tables had no new rows during the test window.
