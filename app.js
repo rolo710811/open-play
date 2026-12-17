@@ -65,7 +65,7 @@
       applySearch();
     }
     if (mainContent && "MutationObserver" in window) {
-      new MutationObserver(applySearch).observe(mainContent, { childList: true, subtree: true });
+      new MutationObserver(() => { if (search.value.trim()) applySearch(); }).observe(mainContent, { childList: true, subtree: true });
     }
   }
 
