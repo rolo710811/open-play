@@ -113,7 +113,7 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 - [x] Reconciled the Mississippi John Hurt image against the exact Wikimedia Commons file record and Library of Congress source. Corrected the Spanish and English Blues reading links from the wrong LOC slide (2020731157 / gtfy.01616) to the matching item (2020731153 / gtfy.01612); aligned IMG-006 and documented the correction.
 - [x] Added direct image-source links to each Discover-by-topic category thumbnail credit.
 - [x] Corrected the homepage John Hurt image alternative text to describe the actual portrait.
-- [x] Marked obsolete classroom and Capitol-militia thumbnail records IMG-066 and IMG-070 as archived/not currently used; retained their history in the register.
+- [x] Archived obsolete classroom thumbnail IMG-066 and consolidated duplicate record IMG-070 under IMG-007; the Capitol militia image remains in use on `explorar.html` and is documented there.
 - [x] Added current homepage History and Sports photographs to the main rights register as IMG-094 (Leutze / The Met) and IMG-095 (1904 Olympic marathon / Missouri History Museum), matching the visible photo-credit records.
 - [x] Verified the optional analytics consent behavior in fresh private-browsing sessions: after acceptance, search-topic and challenge events were recorded; after rejection, the corresponding optional analytics event tables had no new rows during the test window.
 - [x] User confirmed that community moderation and its approval/rejection workflow work. Operational community records remain distinct from optional analytics consent.
