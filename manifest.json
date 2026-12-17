@@ -2,7 +2,7 @@
   "id": "./",
   "name": "OPEN PLAY",
   "short_name": "OPEN PLAY",
-  "description": "Culture, art, ideas and discovery.",
+  "description": "Cultura, conocimiento y aprendizaje.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
@@ -11,7 +11,6 @@
   "background_color": "#0B1522",
   "theme_color": "#0B1522",
   "categories": [
-    "entertainment",
     "education",
     "lifestyle"
   ],
