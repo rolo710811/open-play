@@ -261,3 +261,8 @@ This is a verified findings log, not a security certification or legal opinion.
 ## PWA cache refresh — 17 December 2026
 
 - Increased the service-worker shell cache from `open-play-shell-v125` to `open-play-shell-v126` after the final editorial index and sitemap updates. The previous worker is backed up. All 73 shell references resolve to repository files, and the service-worker script parses successfully.
+
+
+## Legacy rights-register flags — repository-wide exact-string check — 17 December 2026
+
+- The six remaining `REVIEW REQUIRED` entries in `rights-register.csv` (IMG-001–IMG-005 and IMG-009) all identify legacy, replaced or not-found image references. Exact-string GitHub code searches for each old source/file identifier returned zero matches in the current repository. IMG-005 is replaced by the current CC0 Marvel image record IMG-083; the other five are documented as absent from the current reviewed pages/assets. Keep these records for provenance and do not reuse the old files. This check does not grant rights to any unrelated current third-party asset.
