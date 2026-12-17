@@ -83,6 +83,15 @@
         "Ciencia":"Bill Branson / NCI · dominio público",
         "Inclusión y aprendizaje":"Manucorera · CC BY-SA 4.0"
       };
+      const sourceByCategory={
+        "Cine":"https://commons.wikimedia.org/wiki/File:Old_film_projector.jpg",
+        "Documentales":"https://commons.wikimedia.org/wiki/File:Collection_of_old_cameras.jpg",
+        "Fotografía":"https://commons.wikimedia.org/wiki/File:Collection_of_old_cameras.jpg",
+        "Historia":"https://www.metmuseum.org/art/collection/search/11417",
+        "Arte y cultura":"https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg",
+        "Ciencia":"https://commons.wikimedia.org/wiki/File:Laboratory.jpg",
+        "Inclusión y aprendizaje":"https://commons.wikimedia.org/wiki/File:Rampa_de_acceso_para_personas_con_movilidad_reducida.jpg"
+      };
       const thumbnail=make("img","discover-thumbnail");
       thumbnail.src=imageByCategory[categoryName]||"https://commons.wikimedia.org/wiki/Special:FilePath/Art_Gallery.jpg?width=1400";
       thumbnail.alt="";
@@ -91,6 +100,13 @@
       thumbnail.setAttribute("aria-hidden","true");
       const category=make("span","discover-image-label",item.category);
       const imageCredit=make("small","discover-image-credit",creditByCategory[categoryName]||"Fuente y licencia registradas en OPEN PLAY");
+      const imageSource=document.createElement("a");
+      imageSource.href=sourceByCategory[categoryName]||"https://commons.wikimedia.org/";
+      imageSource.target="_blank";
+      imageSource.rel="noopener noreferrer";
+      imageSource.textContent="Fuente de imagen";
+      imageSource.setAttribute("aria-label","Consultar fuente y licencia de la imagen: "+categoryName);
+      imageCredit.append(document.createTextNode(" · "),imageSource);
       media.append(thumbnail,category,imageCredit);
       const body=make("div","discover-card-body");
       body.append(make("p","discover-provider",item.provider),make("h3","",item.title),make("p","discover-description",item.description));
