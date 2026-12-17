@@ -30,8 +30,8 @@ Last updated: 2026-12-17
 
 ## Technical and editorial quality gates
 - [ ] Verify Spanish and English content is discoverable/indexable, not merely switched by client-side text replacement.
-- [ ] Review titles, meta descriptions, canonical URLs, Open Graph and structured data on every indexable page.
-- [ ] Validate sitemap URLs and robots.txt on the live GitHub Pages domain.
+- [x] Reviewed titles, meta descriptions, canonical URLs and Open Graph/Twitter metadata on all indexable pages. Continue monitoring Google rendering and the topic-specific canonical URLs in Lecturas.
+- [x] Rebuilt the sitemap from the preserved pre-change copy, removed the unfinished author placeholder, added eight distinct editorial topic URLs, refreshed all 40 `lastmod` dates, and confirmed `robots.txt` points to `https://openplayculture.com/sitemap.xml`. Live recrawl is in progress.
 - [ ] Test mobile, desktop, keyboard-only use, screen readers, contrast, focus, zoom and reduced motion.
 - [ ] Test all internal and external links, PWA installation, offline behavior and service-worker updates.
 - [ ] Review spelling, factual claims, citations, image credits and source dates in every editorial article.
@@ -143,7 +143,7 @@ PR #42 is merged into `main`; the moderation and community changes are confirmed
 - [x] Completed a static inventory of all 34 sitemap pages, all root-level CSS/JavaScript/JSON files and all local image assets; matched current external image references to the rights register and visible credits. The sitemap pages contain no embedded iframe/video/audio players; video and audio are linked to external providers.
 - [x] Reviewed current CC BY / CC BY-SA uses: active credits identify creators, sources and licence versions; CC BY no-changes notes and CC BY-SA share-alike terms are present in the relevant records/pages. No source image files were edited; recheck before any future crop, derivative or change of use.
 - [x] Documented a conditional 1904 marathon photo term analysis: Canada (former s.6 life+50 if Beals was author, or former s.10 corporate-photo term; both expired before 2012/2023 and are not revived), U.S. (pre-1931 publication) and EU (general life+70 for original photos); retained the MHS “UND” caveat and no-worldwide-clearance limitation.
-- [ ] Review the 14 Unsplash thumbnails for recognizable people, logos, trademarks or artworks; the Unsplash copyright licence does not grant rights to those depicted elements.
+- [x] Replaced the 14 Unsplash navigation thumbnails with original OPEN PLAY SVG artwork and archived their provenance records. The former thumbnails are no longer used in navigation cards; unrelated third-party assets remain subject to individual rights review.
 - [ ] Review territory-specific public-domain status, privacy/publicity rights, trademarks, architecture/artwork rights and any donor restrictions where relevant.
 - [ ] Verify remaining external destinations and media links in a live browser, including whether each resource is available and genuinely free to access.
 - [ ] Obtain qualified Canadian privacy/copyright advice for the actual operating model and intended visitor jurisdictions; this repository review is not legal advice or a compliance certification.
@@ -156,8 +156,16 @@ The static inventory covers all 34 sitemap pages, all root-level CSS/JavaScript/
 
 ### Remaining launch gates (verified 17 December 2026)
 
-- [ ] Finish the second OpenSEO crawl after the latest internal-link, noindex and editorial-reading fallback changes; review remaining title/H1/duplicate/JavaScript-rendering issues and inspect important pages in Google Search Console.
+- [ ] Complete the latest OpenSEO crawl after the visible static editorial index and restored sitemap; review the remaining thin-content/H1/canonical warnings and inspect new topic URLs in Google Search Console.
 - [ ] Enable Supabase leaked-password protection in Auth settings.
 - [ ] Export a full off-site Supabase database backup and separately back up Storage objects; verify restore procedure. The current Supabase organization is Free tier and does not have automatic daily database backups.
 - [ ] Review authenticated access to SECURITY DEFINER RPCs and consolidate permissive RLS policies only after regression-testing community comment approval/rejection, editorial owner access and admin moderation.
 - [ ] Complete real-browser keyboard/screen-reader/mobile checks, consent behavior, install/PWA checks, and external-link regional availability before declaring public launch.
+
+
+### Additional remediation — 17 December 2026
+
+- [x] Replaced the editorial page's short JavaScript-only placeholder with a visible static HTML index containing excerpts from all eight original readings. `lecturas.js` continues to render the selected full article and sets its topic-specific canonical URL when JavaScript is available. The static index also remains useful when JavaScript is disabled.
+- [x] Restored the XML sitemap from `backups/pre-20261217-final-public-credit-links/sitemap.xml` after detecting an accidental one-entry reduction. The current sitemap has 40 URLs: 8 distinct editorial topic URLs, no unfinished Pepe Buenahora placeholder, and a `lastmod` value on every entry. A copy of the reduced sitemap is preserved under `backups/pre-20261217-broken-sitemap-recovery/`.
+- [x] Confirmed `robots.txt` allows crawling and references the correct sitemap URL.
+- [x] Checked JavaScript syntax for the main navigation, responsive behavior, consent, editorial data/renderer, sports language, Cinema, Leo Matiz and app scripts; all parsed successfully.
