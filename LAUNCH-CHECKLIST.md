@@ -44,6 +44,7 @@ Do not announce a full public launch until all mandatory rights, contact, privac
 ## Technical review update — 6 December 2026
 
 ### Completed in the repository
+- [x] Corrected the Technology page to link directly to the current AIGA Design Archives at `https://designarchives.org/`, replacing the generic AIGA homepage destination.
 - [x] Confirmed the custom-domain file contains `openplayculture.com`.
 - [x] Confirmed that all 17 published HTML pages have a page title, meta description and canonical URL.
 - [x] Added `cinema.html` to the canonical sitemap and removed query-string variants that shared the same canonical reading page.
