@@ -256,3 +256,8 @@ This is a verified findings log, not a security certification or legal opinion.
 ## Supabase plan limitation confirmation — 17 December 2026
 
 - Current Supabase password-security documentation explicitly limits leaked-password protection to the Pro plan and above. The One Play Culture organization is on Free. The prior checklist item to enable this toggle was therefore not actionable on the current plan and has been corrected. The site owner/admin account should use a unique long password and authenticator-app MFA. No plan upgrade or recurring cost was initiated.
+
+
+## PWA cache refresh — 17 December 2026
+
+- Increased the service-worker shell cache from `open-play-shell-v125` to `open-play-shell-v126` after the final editorial index and sitemap updates. The previous worker is backed up. All 73 shell references resolve to repository files, and the service-worker script parses successfully.
