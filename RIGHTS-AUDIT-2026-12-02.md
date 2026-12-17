@@ -266,3 +266,9 @@ This is a verified findings log, not a security certification or legal opinion.
 ## Legacy rights-register flags — repository-wide exact-string check — 17 December 2026
 
 - The six remaining `REVIEW REQUIRED` entries in `rights-register.csv` (IMG-001–IMG-005 and IMG-009) all identify legacy, replaced or not-found image references. Exact-string GitHub code searches for each old source/file identifier returned zero matches in the current repository. IMG-005 is replaced by the current CC0 Marvel image record IMG-083; the other five are documented as absent from the current reviewed pages/assets. Keep these records for provenance and do not reuse the old files. This check does not grant rights to any unrelated current third-party asset.
+
+
+## Deployment verification boundary — 17 December 2026
+
+- GitHub Pages workflow run #3270 completed successfully: build and deploy jobs both passed for commit `8a88a378367e`.
+- The repository sitemap has 40 valid-looking URL entries, each with a current `lastmod`, and `robots.txt` references it. The deployment succeeded, but the available external browser fetch did not return the live sitemap/page response, so direct public-URL retrieval was not independently confirmed by this review. Check `https://openplayculture.com/sitemap.xml` in a normal browser after deployment and confirm it returns the 40-entry XML file.
