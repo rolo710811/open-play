@@ -48,6 +48,17 @@
   };
   const language=()=>{const value=(root.lang||"es").toLowerCase();return value.startsWith("en")?"en":value.startsWith("it")?"it":value.startsWith("fr")?"fr":value.startsWith("pt")?"pt":value.startsWith("de")?"de":"es";};
   const copy=key=>words[language()][key];
+  const choiceWords={
+    gallery:{it:["Galleria / Curatoriale","Spazio espositivo, immagini protagoniste e cornici discrete."],fr:["Galerie / Curatorial","Espace d’exposition, images généreuses et encadrement discret."],pt:["Galeria / Curatorial","Espaço de exposição, imagens em destaque e molduras sutis."],de:["Galerie / Kuratorisch","Ausstellungsraum mit großzügigen Bildern und zurückhaltender Rahmung."]},
+    cinematic:{it:["Cinematografico / Cinema","Ombre profonde, luce drammatica e contrasto ispirato al cinema."],fr:["Cinématographique / Cinéma","Ombres profondes, lumière dramatique et contraste inspiré du cinéma."],pt:["Cinematográfico / Cinema","Sombras profundas, luz dramática e contraste inspirado no cinema."],de:["Filmisch / Kino","Tiefe Schatten, dramatisches Licht und filmischer Kontrast."]},
+    contemporary:{it:["Avanguardia / Sperimentale","Ritmo grafico deciso, asimmetria e tipografia espressiva."],fr:["Avant-garde / Expérimental","Rythme graphique affirmé, asymétrie et typographie expressive."],pt:["Vanguarda / Experimental","Ritmo gráfico marcante, assimetria e tipografia expressiva."],de:["Avantgarde / Experimentell","Markanter grafischer Rhythmus, Asymmetrie und ausdrucksstarke Typografie."]},
+    organic:{it:["Organico / Atelier","Forme fluide, superfici tattili e morbidezza atmosferica."],fr:["Organique / Atelier","Formes fluides, surfaces tactiles et douceur atmosphérique."],pt:["Orgânico / Atelier","Formas fluidas, superfícies táteis e suavidade atmosférica."],de:["Organisch / Atelier","Fließende Formen, fühlbare Oberflächen und sanfte Atmosphäre."]},
+    editorial:{it:["Editoriale / Rivista d’arte","Una pubblicazione d’arte raffinata con gerarchia tipografica."],fr:["Éditorial / Revue d’art","Une publication artistique raffinée avec une hiérarchie typographique."],pt:["Editorial / Revista de arte","Uma publicação de arte refinada com hierarquia tipográfica."],de:["Editorial / Kunstjournal","Eine anspruchsvolle Kunstpublikation mit typografischer Hierarchie."]},
+    mist:{it:["Cianotipia"],fr:["Cyanotype"],pt:["Cianotipia"],de:["Cyanotypie"]},
+    glacier:{it:["Luce artica"],fr:["Lumière arctique"],pt:["Luz ártica"],de:["Polarlicht"]},
+    atlantic:{it:["Ultramarino"],fr:["Outremer"],pt:["Ultramar"],de:["Ultramarin"]},
+    periwinkle:{it:["Iris"],fr:["Iris"],pt:["Íris"],de:["Iris"]}
+  };
   const save=()=>{try{localStorage.setItem("openPlayCultureExperience",JSON.stringify(prefs))}catch{}};
   const apply=()=>{root.dataset.opStyle=prefs.style;root.dataset.opPalette=prefs.palette};
   const renderChoices=(selector,items,key,isPalette=false)=>{
@@ -56,7 +67,7 @@
       const button=document.createElement("button");button.type="button";button.className=isPalette?"op-palette":"op-chip";
       button.setAttribute("aria-pressed",String(prefs[key]===value));
       if(isPalette){const dot=document.createElement("span");dot.className="op-swatch";dot.style.setProperty("--swatch",swatch);dot.setAttribute("aria-hidden","true");button.append(dot)}
-      const copyWrap=document.createElement("span");copyWrap.className="op-choice-copy";const label=document.createElement("strong");label.textContent=language()==="en"?en:es;copyWrap.append(label);if(!isPalette){const detail=document.createElement("small");detail.textContent=language()==="en"?descriptionEn:descriptionEs;copyWrap.append(detail)}button.append(copyWrap);
+      const copyWrap=document.createElement("span");copyWrap.className="op-choice-copy";const label=document.createElement("strong");const locale=language(),localized=choiceWords[value]?.[locale];label.textContent=locale==="en"?en:locale==="es"?es:(localized?.[0]||es);copyWrap.append(label);if(!isPalette){const detail=document.createElement("small");detail.textContent=locale==="en"?descriptionEn:locale==="es"?descriptionEs:(localized?.[1]||descriptionEs);copyWrap.append(detail)}button.append(copyWrap);
       button.addEventListener("click",()=>{prefs[key]=value;apply();save();renderChoices(selector,items,key,isPalette)});
       target.append(button);
     });
