@@ -138,3 +138,18 @@ Removed the Museo Nacional de Colombia biographical portrait from the homepage a
 - Restored a historical portrait of Leo Tolstoy by Sergei Prokudin-Gorsky (1908), marked Public Domain Mark 1.0 on Wikimedia Commons. Added it to the homepage feature and the Spanish/English editorial article.
 - Replaced the “coming soon” Community placeholder with a bilingual comment-submission form, explicit publication consent, spam honeypot, and a public list that renders only moderator-approved comments from community-approved.json.
 - Community submissions are sent to OPEN PLAY through FormSubmit for manual review. No submission is automatically published. The privacy policy now explains the external processor, the optional email field, and the publication approval process.
+
+
+## Targeted rights and attribution review — 17 December 2026
+
+This addendum records a targeted review of the current homepage feature cards, the Discover-by-topic thumbnail map in `discover.js`, the bilingual Blues reading image record, and the current sports photo-credit register. It is not a complete crawl of every page, embed, remote image request or third-party media item in the repository.
+
+- **Mississippi John Hurt source reconciliation:** the Commons file used by OPEN PLAY identifies Library of Congress item 2020731153 (digital ID gtfy.01612), photographed by Bernard Gotfryd in 1965. The exact LOC record reports “No known restrictions on publication.” The former article URL to item 2020731157 pointed to a different slide (gtfy.01616). Both Spanish and English Blues reading source links and register entry IMG-006 now point to 2020731153. The homepage and recommended-card source links already pointed to the correct record. The LOC advisory is not a blanket public-domain statement; privacy and publicity rights may still apply.
+- **Discover image provenance:** each category thumbnail now includes a direct link to its matching Commons file page or institutional object record. The source link is separate from the card's external resource link and opens in a new tab.
+- **Retired historical register entries:** IMG-066 (old classroom thumbnail) and IMG-070 (old Library of Congress history thumbnail) are marked archived/not currently used. The current Discover category map uses the accessibility-ramp image for Inclusion and Learning and the Emanuel Leutze / The Met image for History. The old entries remain in the register for provenance and are not deleted.
+- **Homepage accessibility text:** the two homepage John Hurt image alt attributes now describe the actual 1965 portrait rather than implying that the subject is performing.
+- **Legal disclosure date:** the Spanish and English policy page now records 17 December 2026 as its update date, matching the current consent and rights documentation review.
+
+### Remaining rights limitations
+
+The current photo-credit register and item-level source links document the assets reviewed, but this does not establish universal reuse rights in every territory or for every purpose. CC BY and CC BY-SA assets require ongoing attribution/licence compliance; public-domain findings based on U.S. publication history or a particular country's term must not be generalized worldwide. The Library of Congress “no known restrictions” notices are advisories, not guarantees against privacy, publicity, donor or other rights. A full repository-wide crawl and qualified legal review remain outstanding before claiming that every media item is cleared.
