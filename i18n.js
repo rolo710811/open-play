@@ -3424,35 +3424,60 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
     return clean;
   };
   const collect = root => {
-    if (!root) return;
+    if (!root) return { text: [], attrs: [] };
+    const collectedText = [];
+    const collectedAttrs = [];
     const managedEditorialNode = node => node?.parentElement?.closest("#lectura");
-    if (root.nodeType === Node.TEXT_NODE) {
-      if (managedEditorialNode(root)) return;
-      const value = normalize(root.nodeValue);
-      if (value && (isKnownTranslation(value) || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value))) {
-        if (!textNodes.has(root)) textNodes.set(root, root.nodeValue);
+    const addText = node => {
+      if (managedEditorialNode(node)) return;
+      const value = normalize(node.nodeValue);
+      if (value && (isKnownTranslation(value) || /^\\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\\.|resources available in this selection\\.)$/.test(value))) {
+        if (!textNodes.has(node)) {
+          textNodes.set(node, node.nodeValue);
+          collectedText.push(node);
+        }
       }
-      return;
+    };
+    if (root.nodeType === Node.TEXT_NODE) {
+      addText(root);
+      return { text: collectedText, attrs: collectedAttrs };
     }
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
-    while (walker.nextNode()) {
-      const node = walker.currentNode;
-      if (managedEditorialNode(node)) continue;
-      const value = normalize(node.nodeValue);
-      if (value && (isKnownTranslation(value) || /^\d+ (títulos en el directorio|titles in the directory|de 50 títulos|of 50 titles|recursos disponibles en esta selección\.|resources available in this selection\.)$/.test(value))) {
-        if (!textNodes.has(node)) textNodes.set(node, node.nodeValue);
-      }
-    }
+    while (walker.nextNode()) addText(walker.currentNode);
     const elements = root.nodeType === Node.ELEMENT_NODE ? [root, ...root.querySelectorAll("*")] : [...root.querySelectorAll("*")];
     elements.forEach(el => {
       if (el.closest("#lectura")) return;
+      let addedAttribute = false;
       ["placeholder","aria-label","title","alt"].forEach(attr => {
-      const value = el.getAttribute(attr);
-      if (value && isKnownTranslation(normalize(value))) {
-        if (!attributeNodes.has(el)) attributeNodes.set(el,{});
-        if (!(attr in attributeNodes.get(el))) attributeNodes.get(el)[attr] = value;
-      }
+        const value = el.getAttribute(attr);
+        if (value && isKnownTranslation(normalize(value))) {
+          if (!attributeNodes.has(el)) attributeNodes.set(el,{});
+          const originals = attributeNodes.get(el);
+          if (!(attr in originals)) {
+            originals[attr] = value;
+            addedAttribute = true;
+          }
+        }
+      });
+      if (addedAttribute) collectedAttrs.push(el);
     });
+    return { text: collectedText, attrs: collectedAttrs };
+  };
+  const translateCollected = (collected, lang) => {
+    collected.text.forEach(node => {
+      const original = textNodes.get(node);
+      if (original === undefined || !node.isConnected) return;
+      const leading = original.match(/^\\s*/)?.[0] || "";
+      const trailing = original.match(/\\s*$/)?.[0] || "";
+      node.nodeValue = leading + translateDynamic(original,lang) + trailing;
+    });
+    collected.attrs.forEach(el => {
+      const originals = attributeNodes.get(el);
+      if (!originals || !el.isConnected) return;
+      Object.entries(originals).forEach(([attr,original]) => {
+        const value = translateDynamic(original,lang);
+        if (value) el.setAttribute(attr,value);
+      });
     });
   };
   collect(document.body);
@@ -3471,7 +3496,6 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
   const setLanguage = lang => {
     const english = lang === "en";
     const htmlLang = lang === "pt" ? "pt-BR" : lang; if (document.documentElement.lang !== htmlLang) document.documentElement.lang = htmlLang;
-    collect(document.body);
     textNodes.forEach((original,node) => {
       const leading = original.match(/^\s*/)?.[0] || "";
       const trailing = original.match(/\s*$/)?.[0] || "";
@@ -3502,9 +3526,16 @@ Object.assign(reviewedTranslations["it"],{"Exposiciones, historias y recursos so
   try { saved = localStorage.getItem("openPlayLanguage") || "es"; } catch {}
   applyLanguage(["es","en","it","fr","pt","pt-BR","de"].includes(saved) ? saved : "es");
   const observer = new MutationObserver(records => {
-    let added = false;
-    records.forEach(record => record.addedNodes.forEach(node => { collect(node); added = true; }));
-    if (added) setLanguage(currentLanguage);
+    const addedText = [];
+    const addedAttrs = new Set();
+    records.forEach(record => record.addedNodes.forEach(node => {
+      const collected = collect(node);
+      addedText.push(...collected.text);
+      collected.attrs.forEach(el => addedAttrs.add(el));
+    }));
+    if (addedText.length || addedAttrs.size) {
+      translateCollected({ text: addedText, attrs: [...addedAttrs] }, currentLanguage);
+    }
   });
   observer.observe(document.body,{childList:true,subtree:true});
 })();
