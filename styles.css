@@ -1592,3 +1592,24 @@ html.light-mode #comunidad #community-comments > .op-community-item p{color:#263
 .recommended-card .image-credit a{position:relative;z-index:2;pointer-events:auto}
 .recommended-card:focus-within{outline:3px solid #ff777c;outline-offset:3px}
 
+
+
+/* OPEN PLAY — créditos fotográficos más discretos y sin negrita */
+.home-area-copy .image-credit,
+.recommended-card .image-credit{
+  font-size:9px!important;
+  font-weight:400!important;
+  line-height:1.35!important;
+  letter-spacing:0!important;
+}
+.home-area-copy .image-credit a,
+.recommended-card .image-credit a{
+  font-size:inherit!important;
+  font-weight:400!important;
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+@media(max-width:700px){
+  .home-area-copy .image-credit,
+  .recommended-card .image-credit{font-size:8px!important}
+}
