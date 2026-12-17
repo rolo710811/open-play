@@ -121,6 +121,7 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 ### Still open before declaring every asset rights-cleared
 - [ ] Complete a repository-wide inventory of every active image, thumbnail, video embed, audio/media item and externally hosted resource, then match each one to its exact source record and current licence/permission.
 - [ ] Recheck every CC BY / CC BY-SA attribution and share-alike requirement after any crop, adaptation or change of use.
+- [ ] Resolve the qualified permission metadata for homepage Sports image IMG-095 (1904 Olympic marathon) for the intended publication territories/use, or replace it if a sufficiently clear basis cannot be established.
 - [ ] Review territory-specific public-domain status, privacy/publicity rights, trademarks, architecture/artwork rights and any donor restrictions where relevant.
 - [ ] Verify remaining external destinations and media links in a live browser, including whether each resource is available and genuinely free to access.
 - [ ] Obtain qualified Canadian privacy/copyright advice for the actual operating model and intended visitor jurisdictions; this repository review is not legal advice or a compliance certification.
