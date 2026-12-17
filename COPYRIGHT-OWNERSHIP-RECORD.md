@@ -70,3 +70,12 @@ It reserves the rights in OPEN PLAY's original materials while expressly excludi
 ---
 
 **Important:** This is an evidence-organizing document, not proof that every component is owned by the named claimant. Review contributor/third-party rights and verify the claimant details before submitting any registration or making a legal claim.
+
+
+## 8. Addendum — 17 December 2026
+
+The repository now includes a documented set of original OPEN PLAY vector illustrations and editorial graphics, recorded as IMG-114 in `rights-register.csv`. These include original artwork in the editorial, subject, science-publication and sports-publication collections, the OPEN PLAY hero illustration and the OPEN PLAY icon. The science and sports publication-reference illustrations use third-party publication names only to identify the referenced sources; they are custom OPEN PLAY graphics, not official reproductions of those organizations' logos. The underlying brand names and trademarks remain the property of their respective owners, and no affiliation or endorsement is implied.
+
+The rights register also records third-party images separately from original project artwork, including their source, licence or public-domain rationale, visible attribution and outstanding territorial or depicted-rights qualifications. These third-party items are **not** included in the project's ownership claim. The current register and photo-credit records are working evidence inventories, not a complete chain-of-title opinion or certification that every item across the repository is cleared.
+
+The legal page and internal navigation cards now distinguish original OPEN PLAY illustrations from third-party photographs and brand-reference graphics. Preserve the associated source files, commit history, backups and this dated addendum as part of the project's evidence record.
