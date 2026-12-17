@@ -123,6 +123,7 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 - [x] User confirmed that community moderation and its approval/rejection workflow work. Operational community records remain distinct from optional analytics consent.
 
 - [x] Added direct Commons source links to the main Photography and Science page image credits and refreshed sitemap `lastmod` values for the public pages updated on 17 December.
+- [x] Added the visual-balance article's *Balancing Stone* photograph by Prytomb to the main rights register as IMG-096 and confirmed its visible CC BY-SA 4.0 attribution/source link.
 
 ### Still open before declaring every asset rights-cleared
 - [ ] Complete a repository-wide inventory of every active image, thumbnail, video embed, audio/media item and externally hosted resource, then match each one to its exact source record and current licence/permission.
