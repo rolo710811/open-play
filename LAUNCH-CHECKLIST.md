@@ -129,7 +129,7 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 ### Still open before declaring every asset rights-cleared
 - [ ] Complete a repository-wide inventory of every active image, thumbnail, video embed, audio/media item and externally hosted resource, then match each one to its exact source record and current licence/permission.
 - [ ] Recheck every CC BY / CC BY-SA attribution and share-alike requirement after any crop, adaptation or change of use.
-- [ ] Resolve the qualified permission metadata for homepage Sports image IMG-095 (1904 Olympic marathon) for the intended publication territories/use, or replace it if a sufficiently clear basis cannot be established.
+- [x] Documented the 1904 homepage marathon photograph's term basis for Canada, the U.S. and the EU; retained the Commons/Missouri History Museum “UND” metadata caveat and the limitation that this is not worldwide clearance.
 - [ ] Review the 14 Unsplash thumbnails for recognizable people, logos, trademarks or artworks; the Unsplash copyright licence does not grant rights to those depicted elements.
 - [ ] Review territory-specific public-domain status, privacy/publicity rights, trademarks, architecture/artwork rights and any donor restrictions where relevant.
 - [ ] Verify remaining external destinations and media links in a live browser, including whether each resource is available and genuinely free to access.
