@@ -10,7 +10,7 @@ Last updated: 2026-12-17
 - [x] Standardize canonical URLs, Open Graph URLs, robots.txt and sitemap.xml on https://openplayculture.com/.
 - [x] Maintain an asset-rights register with 111 records, including active assets, archived replacements and grouped original OPEN PLAY artwork; status and source notes are recorded per entry.
 - [x] Complete the static inventory of all 33 sitemap pages, root-level CSS/JavaScript/JSON files and local image assets; current external image references are matched to visible credits and rights-register records.
-- [ ] Resolve remaining depicted-rights and source-record qualifications, including the 14 Unsplash thumbnails; obtain permission or replace any item whose specific use cannot be established.
+- [x] Replace all 14 Unsplash navigation-card thumbnails with original OPEN PLAY SVG artwork; archive the former image records IMG-099–IMG-112 while retaining their provenance. No current navigation-card image depends on the Unsplash licence or depicted third-party rights.
 - [x] Review current CC BY / CC BY-SA attribution, source and share-alike obligations; recheck before any future crop, derivative or change of use.
 - [x] Search current repository URLs for `wikipedia.org` and `disney.com`; no such references were found.
 - [x] Confirm the public privacy/copyright contact email `contact@openplayculture.com`; forwarding to the user's Gmail inbox has been tested.
