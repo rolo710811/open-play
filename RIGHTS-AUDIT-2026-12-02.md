@@ -195,3 +195,11 @@ The current photo-credit register and item-level source links document the asset
 - Added missing Open Graph/Twitter metadata to the previously incomplete challenge, cinema, literature, sports, culture, technology, media and editorial pages. Backups are stored under `backups/pre-20261217-open-graph/`.
 - Refreshed every sitemap URL's `lastmod` date to 17 December 2026 to reflect the current page metadata audit and updates.
 - This is a source-code metadata audit; actual search indexing, social-platform rendering and live sitemap retrieval still require external verification.
+
+
+## Indexability and internal-link corrections — 17 December 2026
+
+- Added direct internal links from the homepage and Explore navigation to `technology.html` and the editorial readings hub. The former generic “Technology and science” link incorrectly pointed only to `science.html`; it now points to the dedicated Technology page, with a separate Science link.
+- Linked `design-equilibrio-peso-visual.html` from the Design hub as a related editorial reading, resolving its lack of an internal entry point.
+- Added a semantic static H1 and a meaningful loading fallback to `lecturas.html`. The full reading is still rendered by `lecturas.js`; a JavaScript-rendered crawl is required to assess the actual article body and its language-specific canonical behavior.
+- The Pepe Buenahora page is an explicit “coming soon” placeholder, not a published article. It now carries `noindex,follow` and has been removed from the XML sitemap until substantive content is ready.
