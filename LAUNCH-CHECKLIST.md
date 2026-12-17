@@ -103,3 +103,28 @@ These changes are staged for review and have not been merged or deployed. A beta
 
 ### Release control
 All follow-up changes remain in this review branch and PR #42. They are not live until the pull request is merged and the site deployment completes.
+
+
+## Final rights, privacy and community verification — 17 December 2026
+
+### Completed and checked
+- [x] Backed up the legal page, rights register, photo-credit register, rights audit, homepage, Discover script, shared stylesheet, bilingual editorial content and launch checklist before this review.
+- [x] Updated the Spanish and English legal-page revision date to 17 December 2026.
+- [x] Reconciled the Mississippi John Hurt image against the exact Wikimedia Commons file record and Library of Congress source. Corrected the Spanish and English Blues reading links from the wrong LOC slide (2020731157 / gtfy.01616) to the matching item (2020731153 / gtfy.01612); aligned IMG-006 and documented the correction.
+- [x] Added direct image-source links to each Discover-by-topic category thumbnail credit.
+- [x] Corrected the homepage John Hurt image alternative text to describe the actual portrait.
+- [x] Marked obsolete classroom and Capitol-militia thumbnail records IMG-066 and IMG-070 as archived/not currently used; retained their history in the register.
+- [x] Verified the optional analytics consent behavior in fresh private-browsing sessions: after acceptance, search-topic and challenge events were recorded; after rejection, the corresponding optional analytics event tables had no new rows during the test window.
+- [x] User confirmed that community moderation and its approval/rejection workflow work. Operational community records remain distinct from optional analytics consent.
+
+### Still open before declaring every asset rights-cleared
+- [ ] Complete a repository-wide inventory of every active image, thumbnail, video embed, audio/media item and externally hosted resource, then match each one to its exact source record and current licence/permission.
+- [ ] Recheck every CC BY / CC BY-SA attribution and share-alike requirement after any crop, adaptation or change of use.
+- [ ] Review territory-specific public-domain status, privacy/publicity rights, trademarks, architecture/artwork rights and any donor restrictions where relevant.
+- [ ] Verify remaining external destinations and media links in a live browser, including whether each resource is available and genuinely free to access.
+- [ ] Obtain qualified Canadian privacy/copyright advice for the actual operating model and intended visitor jurisdictions; this repository review is not legal advice or a compliance certification.
+- [ ] Complete final live-domain, mobile/desktop, keyboard, screen-reader, zoom, contrast, reduced-motion and PWA/offline checks after the latest deployment.
+
+### Release assessment
+
+The targeted corrections above are committed to the repository, but they do not establish that every image or third-party media item across all 203 repository files has been independently checked. Keep the rights gate open until the full inventory and the remaining live-browser/legal checks are complete. A GitHub commit is not proof that GitHub Pages has finished deploying or that the live site has been visually verified.
