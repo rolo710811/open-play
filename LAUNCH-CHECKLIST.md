@@ -12,8 +12,10 @@ Last updated: 2026-12-17
 - [x] Complete the static inventory of all 33 sitemap pages, root-level CSS/JavaScript/JSON files and local image assets; current external image references are matched to visible credits and rights-register records.
 - [ ] Resolve remaining depicted-rights and source-record qualifications, including the 14 Unsplash thumbnails; obtain permission or replace any item whose specific use cannot be established.
 - [x] Review current CC BY / CC BY-SA attribution, source and share-alike obligations; recheck before any future crop, derivative or change of use.
-- [x] Confirm the public privacy/copyright contact email `contact@openplayculture.com`; forwarding to the monitored inbox has been tested.
-- [x] Update bilingual privacy, consent, copyright and correction/takedown disclosures. [ ] Obtain qualified legal review for the actual operating model and relevant visitor jurisdictions.
+- [x] Search current repository URLs for `wikipedia.org` and `disney.com`; no such references were found.
+- [x] Confirm the public privacy/copyright contact email `contact@openplayculture.com`; forwarding to the user's Gmail inbox has been tested.
+- [x] Update bilingual privacy, consent, copyright and correction/takedown disclosures.
+- [ ] Obtain qualified legal review for the actual operating model and relevant visitor jurisdictions.
 - [ ] Review all external links and confirm they point to legitimate official or institutional destinations.
 - [x] Add a public correction and takedown procedure in legal.html, with a contact route and review process.
 
@@ -55,19 +57,21 @@ Do not announce a full public launch until all mandatory rights, contact, privac
 
 ### Still required before a full public launch
 - [x] Documented the lead photographs on the nine sports-related pages (including the Millonarios story) with item-level source records and licence notes in `SPORTS-PHOTO-CREDITS-2026-12-06.md`.
-- [x] Complete the static source inventory and current CC attribution review. [ ] Resolve the remaining Unsplash depicted-rights questions and any conditional source/territorial rights before claiming every asset is cleared.
+- [x] Complete the static source inventory and current CC attribution review.
+- [ ] Resolve the remaining Unsplash depicted-rights questions and any conditional source/territorial rights before claiming every asset is cleared.
 - [x] Corrected the outdated AIGA Design Archives address to the current official archive domain after checking the replacement listing.
 - [x] Checked a sample of key institutional destinations: RIBA Collections, Louvre Collections, National Gallery, People’s Graphic Design Archive, National Film Board of Canada and BFI Player load their expected resource pages.
 - [ ] Verify every remaining external destination and direct media link, including availability and whether the linked item is genuinely free to access.
 - [x] Verify the current community path: comments and reviews are stored in Supabase as pending; Web3Forms sends notification emails; the public mailbox forwarding and manual moderation flow have been tested.
-- [x] User confirmed Google Search Console setup and sitemap submission. [ ] Optional: verify Bing Webmaster Tools if desired.
-- [ ] If Google Analytics 4 is desired, provide the Measurement ID and choose a consent approach first. Update the privacy disclosure before enabling non-essential tracking.
+- [x] User confirmed Google Search Console setup and sitemap submission.
+- [ ] Optional: verify Bing Webmaster Tools if desired.
+- [x] Configure GA4 with optional-analytics consent; the user tested both acceptance and rejection.
 - [ ] Test the live custom domain, HTTPS, mobile and desktop layouts, keyboard navigation, screen readers, zoom, contrast, reduced motion, PWA installation and offline behavior in real browsers.
 - [ ] Review English and Spanish indexability, Open Graph metadata and structured data page by page.
 - [ ] Obtain a qualified privacy/terms review for the actual operating model and relevant visitor jurisdictions.
 
 ### Launch assessment
-The repository has a successful main-branch deployment workflow and the core technical corrections above are committed. This does not certify that every external link, image right, browser behavior or live-domain configuration has been independently verified. Treat the site as a pre-launch/beta release until the outstanding rights, form activation, indexing, privacy and hands-on accessibility checks are complete.
+The repository's main-branch deployment workflow has completed successfully for the reviewed release. This does not certify that every external link, image right, browser behavior or live-domain configuration has been independently verified. Treat the site as pre-launch/beta until the remaining depicted-rights, indexing, qualified privacy review and hands-on accessibility checks are complete.
 
 
 ## Launch preparation — 11 December 2026
@@ -79,7 +83,8 @@ The repository has a successful main-branch deployment workflow and the core tec
 - [x] Add the public Culture Challenge and Cinema Challenge pages to the XML sitemap.
 
 ### Still required — cannot be confirmed from repository code alone
-- [x] Confirmed the private admin authentication and moderation flow functionally. [ ] Review Supabase region, backup/retention and email-auth settings in the Supabase dashboard; never publish credentials or administrator UUIDs.
+- [x] Confirmed the private admin authentication and moderation flow functionally.
+- [ ] Review Supabase region, backup/retention and email-auth settings in the Supabase dashboard; never publish credentials or administrator UUIDs.
 - [x] Test public comment and review submissions, pending moderation, approval, rejection and public display; user confirmed the complete workflow works.
 - [x] Confirm Web3Forms notification delivery and domain-mailbox forwarding; the optional email field remains private and is not displayed publicly.
 - [ ] Confirm ongoing monitoring of `contact@openplayculture.com` and document the practical process for access/deletion requests.
