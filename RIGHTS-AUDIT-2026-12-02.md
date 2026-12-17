@@ -224,3 +224,13 @@ The current photo-credit register and item-level source links document the asset
 - The Supabase organization is on the Free plan. Supabase documentation states Free projects do not receive automatic daily database backups; export the database off-site before launch and back up Storage objects separately. No database backup was created in this review.
 
 This is a verified findings log, not a security certification or legal opinion.
+
+
+## Editorial index and sitemap recovery — 17 December 2026
+
+- Promoted the full static editorial index into the visible initial HTML of `lecturas.html`, rather than keeping it only in a `noscript` block. It includes excerpts from all eight original Spanish readings and direct links to their topic URLs. The article renderer continues to replace this index with the selected full reading and sets a topic-specific canonical URL when JavaScript is available. This supports both non-JavaScript crawlers and users while retaining the full article experience.
+- Rebuilt `sitemap.xml` from the preserved pre-change copy after detecting that a prior text replacement had accidentally reduced it to one URL. The restored sitemap contains 40 URLs, includes all eight editorial topic URLs, excludes the unpublished Pepe Buenahora placeholder and the generic Lecturas alias, and has `lastmod=2026-12-17` for every entry. The reduced sitemap was archived before restoration.
+- Confirmed `robots.txt` allows crawling and points to `https://openplayculture.com/sitemap.xml`.
+- The previous crawl was run during deployment and saw mixed cached content; a fresh crawl is running after the successful GitHub Pages deployment. Do not treat the in-progress crawl as a final pass.
+- Google Search Console URL inspection currently reports the homepage, Technology, Design's visual-balance article and Culture Challenge as submitted/indexed. The new topic-specific Lecturas URLs are not yet known to Google; the updated sitemap and static topic links should give Google a discovery path, but indexing is not guaranteed or immediate. The Legal page was previously discovered but not indexed.
+- A JavaScript-rendered crawl was not run because the OpenSEO tool reported that the available credits were insufficient for its $0.07 cost. No credits were purchased.
