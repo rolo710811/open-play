@@ -1,6 +1,6 @@
 # OPEN PLAY — launch readiness checklist
 
-Last updated: 2026-12-02
+Last updated: 2026-12-17
 
 ## Current release preparation
 - [x] Create pre-launch backup branch.
@@ -8,23 +8,23 @@ Last updated: 2026-12-02
 - [x] Add robots.txt and sitemap.xml.
 - [x] Add canonical and social metadata to key pages.
 - [x] Standardize canonical URLs, Open Graph URLs, robots.txt and sitemap.xml on https://openplayculture.com/.
-- [x] Add an asset-rights register with 41 direct image assets identified so far (homepage, editorial articles and dynamic thumbnails); every entry remains pending verification.
-- [ ] Verify every image, thumbnail, illustration, video embed and third-party media item against its exact source record and licence.
-- [ ] Obtain written permission or replace any item whose licence/permission cannot be confirmed.
-- [ ] Confirm attribution and share-alike obligations for Creative Commons items.
-- [x] Add a dedicated privacy/copyright contact email or suitable private contact channel: rolocamelo2028@gmail.com.
-- [ ] Have the privacy, terms and copyright wording reviewed for the actual operating model and relevant jurisdictions.
+- [x] Maintain an asset-rights register with 111 records, including active assets, archived replacements and grouped original OPEN PLAY artwork; status and source notes are recorded per entry.
+- [x] Complete the static inventory of all 33 sitemap pages, root-level CSS/JavaScript/JSON files and local image assets; current external image references are matched to visible credits and rights-register records.
+- [ ] Resolve remaining depicted-rights and source-record qualifications, including the 14 Unsplash thumbnails; obtain permission or replace any item whose specific use cannot be established.
+- [x] Review current CC BY / CC BY-SA attribution, source and share-alike obligations; recheck before any future crop, derivative or change of use.
+- [x] Confirm the public privacy/copyright contact email `contact@openplayculture.com`; forwarding to the monitored inbox has been tested.
+- [x] Update bilingual privacy, consent, copyright and correction/takedown disclosures. [ ] Obtain qualified legal review for the actual operating model and relevant visitor jurisdictions.
 - [ ] Review all external links and confirm they point to legitimate official or institutional destinations.
 - [x] Add a public correction and takedown procedure in legal.html, with a contact route and review process.
 
-## Analytics and search tools — not yet connected
-- [ ] Create/confirm Google Search Console property for https://openplayculture.com/ and verify ownership.
-- [ ] Submit https://openplayculture.com/sitemap.xml.
-- [ ] Create Google Analytics 4 property and provide the Measurement ID (G-XXXXXXXXXX).
-- [ ] Decide whether to add a consent interface before enabling non-essential analytics, considering intended audience and visitor jurisdictions.
-- [ ] Update the privacy policy to name the analytics provider, data collected, purposes, retention and available choices before enabling tracking.
-- [ ] Configure Bing Webmaster Tools and submit the sitemap.
-- [ ] Run PageSpeed Insights and Lighthouse on the deployed pages.
+## Analytics and search tools — configured / final checks
+- [x] User confirmed Google Search Console property setup and ownership verification; account status is not independently accessible from the repository.
+- [x] User confirmed sitemap submission in Search Console; `robots.txt` also references the current sitemap.
+- [x] GA4 is configured in `privacy-consent.js`; the Measurement ID is present in the repository.
+- [x] Implement optional-analytics consent controls and verify both acceptance and rejection in fresh private-browsing sessions.
+- [x] Update the bilingual privacy page to describe GA4 and Supabase optional analytics, data categories, purposes and consent choices.
+- [ ] Optional: configure Bing Webmaster Tools and submit the sitemap if broader search-engine coverage is desired.
+- [x] Complete PageSpeed Insights and Lighthouse performance review and optimization; no further performance changes are currently planned.
 
 ## Technical and editorial quality gates
 - [ ] Verify Spanish and English content is discoverable/indexable, not merely switched by client-side text replacement.
@@ -55,12 +55,12 @@ Do not announce a full public launch until all mandatory rights, contact, privac
 
 ### Still required before a full public launch
 - [x] Documented the lead photographs on the nine sports-related pages (including the Millonarios story) with item-level source records and licence notes in `SPORTS-PHOTO-CREDITS-2026-12-06.md`.
-- [ ] Complete an item-by-item rights review of every image and media asset across the homepage, Art, Cinema, Literature, Discover and all editorial readings. The rights register and prior audit still contain conditional or unresolved entries; obtain written permission or replace any asset that is not cleared.
+- [x] Complete the static source inventory and current CC attribution review. [ ] Resolve the remaining Unsplash depicted-rights questions and any conditional source/territorial rights before claiming every asset is cleared.
 - [x] Corrected the outdated AIGA Design Archives address to the current official archive domain after checking the replacement listing.
 - [x] Checked a sample of key institutional destinations: RIBA Collections, Louvre Collections, National Gallery, People’s Graphic Design Archive, National Film Board of Canada and BFI Player load their expected resource pages.
 - [ ] Verify every remaining external destination and direct media link, including availability and whether the linked item is genuinely free to access.
-- [ ] Verify the FormSubmit address by completing its first-message activation email, then test a real submission and confirm manual moderation works. Do not publish a test comment without consent.
-- [ ] Verify ownership of the site in Google Search Console and Bing Webmaster Tools, then submit the live sitemap.
+- [x] Verify the current community path: comments and reviews are stored in Supabase as pending; Web3Forms sends notification emails; the public mailbox forwarding and manual moderation flow have been tested.
+- [x] User confirmed Google Search Console setup and sitemap submission. [ ] Optional: verify Bing Webmaster Tools if desired.
 - [ ] If Google Analytics 4 is desired, provide the Measurement ID and choose a consent approach first. Update the privacy disclosure before enabling non-essential tracking.
 - [ ] Test the live custom domain, HTTPS, mobile and desktop layouts, keyboard navigation, screen readers, zoom, contrast, reduced motion, PWA installation and offline behavior in real browsers.
 - [ ] Review English and Spanish indexability, Open Graph metadata and structured data page by page.
@@ -72,37 +72,37 @@ The repository has a successful main-branch deployment workflow and the core tec
 
 ## Launch preparation — 11 December 2026
 
-### Changes prepared for review in pull request
+### Changes merged to main via PR #42 on 12 December 2026
 - [x] Align the Spanish and English privacy disclosures with the current community implementation: Supabase database and private admin authentication, with Web3Forms used as an additional homepage email-notification channel.
 - [x] Explain that comments and reviews remain pending until approved, what approved contributions may display, and how likes/shares use a random browser identifier.
 - [x] Update the homepage community form's short privacy notice to describe both Supabase storage and Web3Forms notification.
 - [x] Add the public Culture Challenge and Cinema Challenge pages to the XML sitemap.
 
 ### Still required — cannot be confirmed from repository code alone
-- [ ] Confirm the Supabase project settings, database region, retention/backups, email authentication settings, and the actual administrator UUID/role. Do not publish credentials or UUIDs in this checklist.
-- [ ] Test a real public comment and review submission, pending moderation, approval, rejection and public display using a non-sensitive test entry.
-- [ ] Confirm Web3Forms delivery and inbox handling with a test submission; ensure the optional email field is handled as disclosed.
-- [ ] Confirm the public-facing privacy contact mailbox is monitored and establish a practical process for access/deletion requests.
+- [x] Confirmed the private admin authentication and moderation flow functionally. [ ] Review Supabase region, backup/retention and email-auth settings in the Supabase dashboard; never publish credentials or administrator UUIDs.
+- [x] Test public comment and review submissions, pending moderation, approval, rejection and public display; user confirmed the complete workflow works.
+- [x] Confirm Web3Forms notification delivery and domain-mailbox forwarding; the optional email field remains private and is not displayed publicly.
+- [ ] Confirm ongoing monitoring of `contact@openplayculture.com` and document the practical process for access/deletion requests.
 - [ ] Independently verify the live domain, HTTPS, sitemap response, all listed URLs and search indexing.
 - [ ] Complete the outstanding image/media rights audit and replace or remove every item whose reuse rights cannot be established.
 - [ ] Complete real-browser mobile/desktop, keyboard, screen-reader, contrast, reduced-motion and PWA/offline testing.
 - [ ] Review every external link and editorial citation before broad promotion.
 
 ### Release control
-These changes are staged for review and have not been merged or deployed. A beta invitation should wait until the database permissions, moderation flow, form delivery, content rights and live-domain checks above are verified.
+PR #42 was merged into `main` on 12 December 2026. The moderation correction is in the main branch and the user has confirmed that approval/rejection works. Remaining 17 December rights and privacy updates are also committed to `main`; deployment status is tracked by the latest GitHub Pages workflow.
 
 ## Follow-up verification — 12 December 2026
 
-### Prepared in the review branch
-- [x] Corrected the community moderation handler to submit the explicit `approved` / `rejected` state value instead of the HTML element reference. The correction is staged in `community-admin.js`; it has not been deployed to the live site.
+### Merged to main via PR #42 on 12 December 2026
+- [x] Corrected the community moderation handler to submit the explicit `approved` / `rejected` state value; the correction was merged to `main` in PR #42.
 - [x] Added a clearly labelled RTVC Play documentary link, “El mejor equipo del mundo · Video”, within the Millonarios: Ballet Azul feature in Spanish and English. The link opens the supplied RTVC Play page in a new tab.
 - [x] Confirmed the Supabase `community_reviews_status_check` constraint permits `pending`, `approved` and `rejected`; no constraint change is required.
 - [x] User reports that the Supabase SQL Editor accepted the table/function grants and moderation policy update.
-- [ ] After the corrected dashboard script is deployed, sign out/in and repeat approve/reject tests for both a review and a comment. Confirm approved content appears publicly and rejected content remains hidden.
-- [ ] If moderation still fails, inspect the exact current browser error and confirm the signed-in account's UUID is present in `public.community_admins`. Never place credentials or UUIDs in this checklist.
+- [x] User confirmed the deployed private panel can approve and reject both reviews and comments; approved content appears publicly and rejected content remains hidden.
+- [x] No outstanding moderation error has been reported. Keep administrator credentials and UUIDs private; never store them in this checklist.
 
 ### Release control
-All follow-up changes remain in this review branch and PR #42. They are not live until the pull request is merged and the site deployment completes.
+PR #42 is merged into `main`; the moderation and community changes are confirmed working. Later rights/privacy corrections are tracked in the 17 December section.
 
 
 ## Final rights, privacy and community verification — 17 December 2026
