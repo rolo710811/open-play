@@ -1,18 +1,21 @@
 # OPEN PLAY — Photo credits and licence register
 
-Date: 2 December 2026
+Date: 17 December 2026
+
+## Homepage audit corrections — 17 December 2026
 
 The following photographs are embedded from their source collections; OPEN PLAY does not claim ownership. The visible page credits and licence conditions are retained below. Image URLs use Wikimedia Commons' Special:FilePath redirect or the Library of Congress image server.
 
 | Use | Photograph / creator | Source record | Reuse status |
 |---|---|---|---|
+| Music thumbnail and recommended card (homepage) | *Mississippi John Hurt, blues singer, in NYC* — Bernard Gotfryd, photographer (1965) | [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:Mississippi_John_Hurt,_blues_singer,_in_NYC.jpg); [Library of Congress item 2020731153](https://www.loc.gov/pictures/item/2020731153/) | Library of Congress Rights Advisory: “No known restrictions on publication.” This is not a universal public-domain guarantee; privacy and publicity rights may still apply. Credit the photographer and source. |
 | Cinema thumbnail and cinema-history feature | *Old film projector* — Shyamal | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Old_film_projector.jpg) | CC0 1.0 |
 | Documentary and photography thumbnails; photography-history feature | *Collection of old cameras* — Wilfredor | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Collection_of_old_cameras.jpg) | CC0 1.0. Replaces the previous vintage-camera photograph; original file is not modified. |
 | Family learning thumbnail | *A Sideview of an Empty Classroom* — Paul The Writer | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Sideview_of_an_Empty_Classroom.jpg) | CC0 1.0 |
 | Art/culture thumbnail and art-history feature | *Art Gallery* — DDDmark | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg) | Public domain, released by copyright holder |
 | Science thumbnail and science feature | *Laboratory* — Bill Branson / National Cancer Institute | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laboratory.jpg) | U.S. federal government work; public domain |
 | Inclusion and learning thumbnail | *Rampa de acceso para personas con movilidad reducida* — Manucorera / Mikel Muruzabal | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rampa_de_acceso_para_personas_con_movilidad_reducida.jpg) | CC BY-SA 4.0. Attribution is displayed in the card; adaptations must follow share-alike terms. |
-| History thumbnail | Capitol militia photograph — John Wood | [Library of Congress item 2009631455](https://www.loc.gov/item/2009631455/) | Rights Advisory: “No known restrictions on publication”; source and photographer credited. |
+| History thumbnail and recommended card | Library of Congress image file `ppmsca/87880/87880v.jpg` | [Image resource](https://www.loc.gov/pictures/resource/ppmsca.87880/) | **Verification pending:** the exact catalog record, creator and rights advisory have not yet been confirmed. Do not treat the unrelated item 2009631455 as its source or infer permission from the image URL. Replace with a fully verified image or confirm the catalog record before launch. |
 | Comics-history feature and Marvel editorial reading | *Classic Comics (Unsplash).jpg* — Mitch Rosen | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Classic_Comics_(Unsplash).jpg) | CC0 1.0 Universal Public Domain Dedication; contextual photograph of comic books, not Marvel characters or a Marvel publication. |
 | Tolstoy feature | *Leo Tolstoy 1908 Portrait* — Sergei Prokudin-Gorsky | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg) | Marked public domain by Wikimedia Commons. Copyright terms vary by jurisdiction; this record is not a universal legal guarantee. |
 | Design / Bauhaus feature | *Bauhaus-Dessau main building* — Cethegus | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_main_building.jpg) | Copyright holder's public-domain dedication; Commons also lists GFDL and CC BY-SA tags. |
@@ -51,3 +54,9 @@ The following photographs are embedded from their source collections; OPEN PLAY 
 
 
 - **James Joyce / Ulysses editorial feature** — withdrawn from the homepage and public article bundle at the editor’s request on 2 December 2026. Its article draft is archived in `drafts/james-joyce-ulysses-draft.js`; its former Dublin map image is no longer displayed.
+
+
+## Homepage camera image correction — 17 December 2026
+
+- The Photography area card and the first recommended photography card now use *Collection of old cameras* — Wilfredor, Wikimedia Commons, CC0 1.0, matching the existing registered source above.
+- The Leo Matiz editorial card intentionally retains *Vintage camera.jpg* — Pr7013, CC0 1.0, with its existing visible caption clarifying that it is a symbolic camera image and not a portrait of Leo Matiz.
