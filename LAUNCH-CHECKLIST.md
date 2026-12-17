@@ -169,3 +169,6 @@ The static inventory covers all 34 sitemap pages, all root-level CSS/JavaScript/
 - [x] Restored the XML sitemap from `backups/pre-20261217-final-public-credit-links/sitemap.xml` after detecting an accidental one-entry reduction. The current sitemap has 40 URLs: 8 distinct editorial topic URLs, no unfinished Pepe Buenahora placeholder, and a `lastmod` value on every entry. A copy of the reduced sitemap is preserved under `backups/pre-20261217-broken-sitemap-recovery/`.
 - [x] Confirmed `robots.txt` allows crawling and references the correct sitemap URL.
 - [x] Checked JavaScript syntax for the main navigation, responsive behavior, consent, editorial data/renderer, sports language, Cinema, Leo Matiz and app scripts; all parsed successfully.
+
+
+- [x] Bumped the service-worker shell cache from v125 to v126 so the final editorial-index and sitemap-related site changes are picked up by returning PWA users; backed up the prior worker.
