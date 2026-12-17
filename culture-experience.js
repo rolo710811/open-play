@@ -40,9 +40,13 @@
   const status=$("#op-status"), mood=$("#op-mood"), play=$("#op-play"), pause=$("#op-stop"), volume=$("#op-volume");
   const words={
     es:{launch:"Tu experiencia",title:"Dale forma<br>a tu ambiente.",intro:"Combina una atmósfera visual y una banda sonora para acompañar tu recorrido cultural.",stylesTitle:"01 / Estilos visuales",paletteTitle:"02 / Paleta de color",musicTitle:"03 / Música ambiental",musicHelp:"Elige una atmósfera sonora",play:"▶ Reproducir",pause:"Ⅱ Pausar",volume:"Volumen",statusOff:"La música está apagada. Pulsa reproducir cuando quieras escucharla.",statusPlaying:"Reproduciendo: ",statusPaused:"Música en pausa.",statusError:"No se pudo reproducir esta pista. Inténtalo de nuevo.",reset:"Restablecer experiencia",close:"Cerrar"},
-    en:{launch:"Your experience",title:"Shape your<br>cultural mood.",intro:"Combine a visual atmosphere and a soundtrack to accompany your cultural journey.",stylesTitle:"01 / Visual styles",paletteTitle:"02 / Colour palette",musicTitle:"03 / Ambient music",musicHelp:"Choose a sound atmosphere",play:"▶ Play",pause:"Ⅱ Pause",volume:"Volume",statusOff:"Music is off. Press play whenever you want to listen.",statusPlaying:"Now playing: ",statusPaused:"Music paused.",statusError:"This track could not be played. Please try again.",reset:"Reset experience",close:"Close"}
+    en:{launch:"Your experience",title:"Shape your<br>cultural mood.",intro:"Combine a visual atmosphere and a soundtrack to accompany your cultural journey.",stylesTitle:"01 / Visual styles",paletteTitle:"02 / Colour palette",musicTitle:"03 / Ambient music",musicHelp:"Choose a sound atmosphere",play:"▶ Play",pause:"Ⅱ Pause",volume:"Volume",statusOff:"Music is off. Press play whenever you want to listen.",statusPlaying:"Now playing: ",statusPaused:"Music paused.",statusError:"This track could not be played. Please try again.",reset:"Reset experience",close:"Close"},
+    it:{launch:"La tua esperienza",title:"Crea la tua<br>atmosfera culturale.",intro:"Abbina un’atmosfera visiva e una colonna sonora al tuo percorso culturale.",stylesTitle:"01 / Stili visivi",paletteTitle:"02 / Palette colori",musicTitle:"03 / Musica d’ambiente",musicHelp:"Scegli un’atmosfera sonora",play:"▶ Riproduci",pause:"Ⅱ Pausa",volume:"Volume",statusOff:"La musica è spenta. Premi Riproduci quando vuoi ascoltarla.",statusPlaying:"In riproduzione: ",statusPaused:"Musica in pausa.",statusError:"Impossibile riprodurre questa traccia. Riprova.",reset:"Reimposta esperienza",close:"Chiudi"},
+    fr:{launch:"Votre expérience",title:"Créez votre<br>ambiance culturelle.",intro:"Associez une ambiance visuelle et une bande-son à votre parcours culturel.",stylesTitle:"01 / Styles visuels",paletteTitle:"02 / Palette de couleurs",musicTitle:"03 / Musique d’ambiance",musicHelp:"Choisissez une ambiance sonore",play:"▶ Lire",pause:"Ⅱ Pause",volume:"Volume",statusOff:"La musique est désactivée. Appuyez sur Lire pour l’écouter.",statusPlaying:"Lecture : ",statusPaused:"Musique en pause.",statusError:"Impossible de lire cette piste. Veuillez réessayer.",reset:"Réinitialiser l’expérience",close:"Fermer"},
+    pt:{launch:"Sua experiência",title:"Crie sua<br>atmosfera cultural.",intro:"Combine uma atmosfera visual e uma trilha sonora para acompanhar seu percurso cultural.",stylesTitle:"01 / Estilos visuais",paletteTitle:"02 / Paleta de cores",musicTitle:"03 / Música ambiente",musicHelp:"Escolha uma atmosfera sonora",play:"▶ Reproduzir",pause:"Ⅱ Pausar",volume:"Volume",statusOff:"A música está desligada. Pressione Reproduzir quando quiser ouvir.",statusPlaying:"Reproduzindo: ",statusPaused:"Música pausada.",statusError:"Não foi possível reproduzir esta faixa. Tente novamente.",reset:"Redefinir experiência",close:"Fechar"},
+    de:{launch:"Dein Erlebnis",title:"Gestalte deine<br>kulturelle Atmosphäre.",intro:"Verbinde eine visuelle Atmosphäre mit Musik für deine kulturelle Entdeckungsreise.",stylesTitle:"01 / Visuelle Stile",paletteTitle:"02 / Farbpalette",musicTitle:"03 / Hintergrundmusik",musicHelp:"Wähle eine Klangatmosphäre",play:"▶ Abspielen",pause:"Ⅱ Pause",volume:"Lautstärke",statusOff:"Die Musik ist ausgeschaltet. Drücke auf Abspielen, wenn du zuhören möchtest.",statusPlaying:"Wird abgespielt: ",statusPaused:"Musik pausiert.",statusError:"Dieser Titel konnte nicht abgespielt werden. Bitte versuche es erneut.",reset:"Erlebnis zurücksetzen",close:"Schließen"}
   };
-  const language=()=>root.lang&&root.lang.toLowerCase().startsWith("en")?"en":"es";
+  const language=()=>{const value=(root.lang||"es").toLowerCase();return value.startsWith("en")?"en":value.startsWith("it")?"it":value.startsWith("fr")?"fr":value.startsWith("pt")?"pt":value.startsWith("de")?"de":"es";};
   const copy=key=>words[language()][key];
   const save=()=>{try{localStorage.setItem("openPlayCultureExperience",JSON.stringify(prefs))}catch{}};
   const apply=()=>{root.dataset.opStyle=prefs.style;root.dataset.opPalette=prefs.palette};
@@ -93,10 +97,15 @@
     renderedLanguage = nextLanguage;
     host.querySelectorAll("[data-copy]").forEach(node=>{const key=node.dataset.copy;if(key==="title")node.innerHTML=copy(key);else node.textContent=copy(key)});
     $(".op-close").setAttribute("aria-label",copy("close"));
-    mood.options[0].textContent=language()==="en"?"Forest Mist Whispers · Calm":"Forest Mist Whispers · Calma";
-    mood.options[1].textContent=language()==="en"?"Latin Lovers · Rhythm":"Latin Lovers · Ritmo";
-    mood.options[2].textContent="Smooth Like Jazz · Jazz";
-    mood.options[3].textContent=language()==="en"?"Spanish Heart · Guitar":"Spanish Heart · Guitarra";
+    const moodLabels={
+      es:["Forest Mist Whispers · Calma","Latin Lovers · Ritmo","Smooth Like Jazz · Jazz","Spanish Heart · Guitarra"],
+      en:["Forest Mist Whispers · Calm","Latin Lovers · Rhythm","Smooth Like Jazz · Jazz","Spanish Heart · Guitar"],
+      it:["Forest Mist Whispers · Calma","Latin Lovers · Ritmo","Smooth Like Jazz · Jazz","Spanish Heart · Chitarra"],
+      fr:["Forest Mist Whispers · Calme","Latin Lovers · Rythme","Smooth Like Jazz · Jazz","Spanish Heart · Guitare"],
+      pt:["Forest Mist Whispers · Calma","Latin Lovers · Ritmo","Smooth Like Jazz · Jazz","Spanish Heart · Violão"],
+      de:["Forest Mist Whispers · Ruhe","Latin Lovers · Rhythmus","Smooth Like Jazz · Jazz","Spanish Heart · Gitarre"]
+    };
+    moodLabels[language()].forEach((label,index)=>{mood.options[index].textContent=label;});
     renderChoices("#op-styles",styles,"style");renderChoices("#op-palettes",palettes,"palette",true);
   };
   new MutationObserver(refreshLanguage).observe(root,{attributes:true,attributeFilter:["lang"]});
