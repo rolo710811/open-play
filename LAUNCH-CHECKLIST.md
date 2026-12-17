@@ -115,7 +115,8 @@ PR #42 is merged into `main`; the moderation and community changes are confirmed
 ## Final rights, privacy and community verification — 17 December 2026
 
 ### Completed and checked
-- [x] Backed up the legal page, rights register, photo-credit register, rights audit, homepage, Discover script, shared stylesheet, bilingual editorial content and launch checklist before this review.
+- [x] Replaced the unverified Documania TV directory with RTVE Play Documentales and replaced RT en Español with DW Español; both links are now labelled with regional-availability caveats.
+- [x] Replaced the generic AIGA homepage destination with the AIGA Design Archives destination.- [x] Backed up the legal page, rights register, photo-credit register, rights audit, homepage, Discover script, shared stylesheet, bilingual editorial content and launch checklist before this review.
 - [x] Updated the Spanish and English legal-page revision date to 17 December 2026.
 - [x] Reconciled the Mississippi John Hurt image against the exact Wikimedia Commons file record and Library of Congress source. Corrected the Spanish and English Blues reading links from the wrong LOC slide (2020731157 / gtfy.01616) to the matching item (2020731153 / gtfy.01612); aligned IMG-006 and documented the correction.
 - [x] Added direct image-source links to each Discover-by-topic category thumbnail credit.
@@ -132,7 +133,7 @@ PR #42 is merged into `main`; the moderation and community changes are confirmed
 - [x] Added direct Commons source links to the main Photography and Science page image credits and refreshed sitemap `lastmod` values for the public pages updated on 17 December.
 - [x] Added the visual-balance article's *Balancing Stone* photograph by Prytomb to the main rights register as IMG-096 and confirmed its visible CC BY-SA 4.0 attribution/source link.
 
-- [x] Added small, separate source/licence credits and source links to internal page-navigation cards; registered ENIAC, Intel 4004 and fourteen Unsplash images, and replaced four technology logo/portrait thumbnails with original OPEN PLAY artwork.
+- [x] Added small, separate source/licence credits and source links to internal page-navigation cards; registered ENIAC and Intel 4004, archived the 14 replaced Unsplash thumbnails (IMG-099–IMG-112), and replaced four technology logo/portrait thumbnails with original OPEN PLAY artwork.
 - [x] Registered the original OPEN PLAY editorial, subject and publication-reference SVG collections as IMG-114, noting that third-party brand names remain the property of their owners and the artwork is not presented as official logos.
 - [x] Updated the preliminary copyright/ownership evidence record with a 17 December addendum distinguishing original OPEN PLAY SVG artwork from third-party photographs and brand-reference materials.
 ### Still open before declaring every asset rights-cleared
