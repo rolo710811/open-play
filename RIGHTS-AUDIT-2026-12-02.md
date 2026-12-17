@@ -171,3 +171,10 @@ The current photo-credit register and item-level source links document the asset
 - Archived former Unsplash entries IMG-099–IMG-112 in `rights-register.csv`; original URLs remain only as historical provenance. Current navigation cards no longer request images from `images.unsplash.com`.
 - Retained the existing visible credit behavior: original local SVG artwork is labelled “OPEN PLAY · original artwork”; registered external Commons/LOC assets continue to show their source/licence links.
 - This resolves the specific 14-thumbnail depicted-rights issue for current navigation cards. It does not clear unrelated historical assets, territory-specific rights, or third-party materials elsewhere on the site.
+
+
+## External resource destination correction — 17 December 2026
+
+- The Technology page now links directly to the AIGA Design Archives at `https://designarchives.org/` rather than the generic AIGA homepage. The archive destination is identified in current search results as the AIGA Design Archives and describes its public searchable collections. The change is backed up under `backups/pre-20261217-aiga-archive-link/technology.html`.
+- Sampled live institutional destinations: The Met object 97.34 page confirms the Leutze work, artist, date and Public Domain status; Wikimedia Commons' Old film projector file page identifies Shyamal and CC0 1.0; the National Gallery collection overview states its paintings collection is free to visit; BFI Player's `/free` page lists a dedicated free-film section. Automated access to the Library of Congress page was unavailable in this browser check, so that destination remains unconfirmed here.
+- This is a targeted live sample, not a full external-link crawl. Subscription, rental, region-locked and registration requirements must be checked per linked resource; do not imply that every item on a provider platform is free.
