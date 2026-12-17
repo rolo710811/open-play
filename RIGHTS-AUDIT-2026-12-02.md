@@ -219,7 +219,7 @@ The current photo-credit register and item-level source links document the asset
 
 - The One Play Culture Supabase project is active and healthy. Revoked EXECUTE on `public.open_play_is_admin()` from `anon` and `PUBLIC`. SQL verification confirms anonymous callers can no longer execute it. Authenticated execution remains because RLS policies for community moderation and admin-only reads depend on it.
 - `public.editorial_is_owner()` remains executable by `authenticated`; it returns only whether the current user is the editorial owner and is used by owner-scoped RLS policies. Review it with the editorial ownership workflow before restricting it.
-- Supabase flags leaked-password protection as disabled. It should be enabled in Auth settings before launch; no supported in-chat configuration tool was available, so it remains open.
+- Supabase flags leaked-password protection as disabled. Current Supabase documentation states this feature is available on Pro and above only; the project is in a Free-plan organization, so the setting cannot be enabled without a paid-plan change. This is a plan limitation, not an unconfigured Free-plan setting. Protect the owner/admin account with a unique long password and authenticator-app MFA; do not upgrade solely for this feature without reviewing the cost and need.
 - Multiple permissive RLS policies are performance advisories, not evidence of public data exposure. Preserve working moderation behavior; consolidate only after testing policy equivalence. Five foreign-key indexes and four unused indexes were noted; no change without workload evidence.
 - The Supabase organization is on the Free plan. Supabase documentation states Free projects do not receive automatic daily database backups; export the database off-site before launch and back up Storage objects separately. No database backup was created in this review.
 
@@ -251,3 +251,8 @@ This is a verified findings log, not a security certification or legal opinion.
 - Public comment/review policies allow anonymous and authenticated visitors to read only approved entries and submit new entries only with `status='pending'` and no moderation metadata. Admin-only management policies require `open_play_is_admin()` and are scoped to authenticated users.
 - A read-only query executed under the `anon` database role returned only the currently public rows (4 community comments, 1 review, 0 editorial comments and 0 editorial-post comments); pending records were not exposed by the public SELECT policies.
 - The `open_play_is_admin()` function is no longer executable by `anon` or `PUBLIC`; authenticated execution remains required to evaluate admin RLS policies. Both admin/owner helper functions are SECURITY DEFINER and use an empty search_path with fully qualified table names; Supabase's generic linter still warns about authenticated execution, but their current behavior is limited to checking the caller's own UID and avoids RLS recursion. Do not revoke authenticated EXECUTE without redesigning and testing the policies.
+
+
+## Supabase plan limitation confirmation — 17 December 2026
+
+- Current Supabase password-security documentation explicitly limits leaked-password protection to the Pro plan and above. The One Play Culture organization is on Free. The prior checklist item to enable this toggle was therefore not actionable on the current plan and has been corrected. The site owner/admin account should use a unique long password and authenticator-app MFA. No plan upgrade or recurring cost was initiated.
