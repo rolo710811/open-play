@@ -398,8 +398,15 @@
  // Floating return-to-top button, available on every page that loads this script.
  if(!document.getElementById("op-back-to-top")){
   const topButton=document.createElement("button");topButton.id="op-back-to-top";topButton.type="button";
-  topButton.className="op-back-to-top";topButton.textContent="↑ Go to top";
-  topButton.setAttribute("aria-label","Go to top of page");topButton.hidden=true;document.body.appendChild(topButton);
+  topButton.className="op-back-to-top";topButton.hidden=true;document.body.appendChild(topButton);
+  const topLabels={
+   es:["↑ Volver arriba","Volver al inicio de la página"],en:["↑ Go to top","Go to top of page"],
+   it:["↑ Torna su","Torna all’inizio della pagina"],fr:["↑ Haut de page","Revenir en haut de la page"],
+   pt:["↑ Voltar ao topo","Voltar ao início da página"],de:["↑ Nach oben","Zum Seitenanfang"]
+  };
+  const updateTopLanguage=()=>{const value=(document.documentElement.lang||"es").toLowerCase();const key=value.startsWith("en")?"en":value.startsWith("it")?"it":value.startsWith("fr")?"fr":value.startsWith("pt")?"pt":value.startsWith("de")?"de":"es";topButton.textContent=topLabels[key][0];topButton.setAttribute("aria-label",topLabels[key][1]);};
+  updateTopLanguage();
+  new MutationObserver(updateTopLanguage).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
   const update=()=>{topButton.hidden=window.scrollY<360;};
   window.addEventListener("scroll",update,{passive:true});
   topButton.addEventListener("click",()=>{const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;window.scrollTo({top:0,behavior:reduced?"auto":"smooth"});});
