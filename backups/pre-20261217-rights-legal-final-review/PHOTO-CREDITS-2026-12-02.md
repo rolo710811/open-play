@@ -1,0 +1,71 @@
+# OPEN PLAY — Photo credits and licence register
+
+Date: 17 December 2026
+
+## Homepage audit corrections — 17 December 2026
+
+The following photographs are embedded from their source collections; OPEN PLAY does not claim ownership. The visible page credits and licence conditions are retained below. Image URLs use Wikimedia Commons' Special:FilePath redirect or the Library of Congress image server.
+
+| Use | Photograph / creator | Source record | Reuse status |
+|---|---|---|---|
+| Music thumbnail and recommended card (homepage) | *Mississippi John Hurt, blues singer, in NYC* — Bernard Gotfryd, photographer (1965) | [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:Mississippi_John_Hurt,_blues_singer,_in_NYC.jpg); [Library of Congress item 2020731153](https://www.loc.gov/pictures/item/2020731153/) | Library of Congress Rights Advisory: “No known restrictions on publication.” This is not a universal public-domain guarantee; privacy and publicity rights may still apply. Credit the photographer and source. |
+| Cinema thumbnail and cinema-history feature | *Old film projector* — Shyamal | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Old_film_projector.jpg) | CC0 1.0 |
+| Documentary and photography thumbnails; photography-history feature | *Collection of old cameras* — Wilfredor | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Collection_of_old_cameras.jpg) | CC0 1.0. Replaces the previous vintage-camera photograph; original file is not modified. |
+| Family learning thumbnail | *A Sideview of an Empty Classroom* — Paul The Writer | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Sideview_of_an_Empty_Classroom.jpg) | CC0 1.0 |
+| Art/culture thumbnail and art-history feature | *Art Gallery* — DDDmark | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg) | Public domain, released by copyright holder |
+| Science thumbnail and science feature | *Laboratory* — Bill Branson / National Cancer Institute | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laboratory.jpg) | U.S. federal government work; public domain |
+| Inclusion and learning thumbnail | *Rampa de acceso para personas con movilidad reducida* — Manucorera / Mikel Muruzabal | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rampa_de_acceso_para_personas_con_movilidad_reducida.jpg) | CC BY-SA 4.0. Attribution is displayed in the card; adaptations must follow share-alike terms. |
+| History thumbnail and recommended card | *Washington Crossing the Delaware* — Emanuel Leutze, 1851; collection of The Metropolitan Museum of Art (object 97.34). | [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:Emanuel_Leutze_Washington_Crossing_the_Delaware_The_Metropolitan_Museum_of_Art.jpg) · [The Met collection record](https://www.metmuseum.org/art/collection/search/11417) | Public domain (Public Domain Mark 1.0). The artist died in 1868; Commons identifies the faithful photographic reproduction of this two-dimensional work as public domain. Reuse terms can vary by jurisdiction. |
+| Comics-history feature and Marvel editorial reading | *Classic Comics (Unsplash).jpg* — Mitch Rosen | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Classic_Comics_(Unsplash).jpg) | CC0 1.0 Universal Public Domain Dedication; contextual photograph of comic books, not Marvel characters or a Marvel publication. |
+| Homepage Literature area card | *Leo Tolstoy 1908 Portrait (3x4 cropped)* — Sergei Prokudin-Gorsky (1863–1944), photograph dated 23 May 1908 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg) | Marked public domain by Wikimedia Commons. In Canada, copyright had expired under the former life + 50-year term before the 2022 extension; the extension did not revive expired works. Other territories may apply different terms. |
+| Design / Bauhaus feature and homepage Design & Innovation card | *Bauhaus-Dessau main building* — Cethegus, own photograph, 2005. | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_main_building.jpg) | Copyright holder's public-domain dedication (worldwide); Commons also lists GFDL and CC BY-SA 3.0. The public-domain dedication is the selected basis for reuse. |
+| Digital art feature | *Computer monitor* — Zzubnik | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Computer_monitor.jpg) | Public domain, released by copyright holder |
+
+## Notes
+
+- A source page is not itself a licence; always inspect the exact file record and its current terms before reuse.
+- Creative Commons BY-SA material requires attribution and share-alike compliance. Credits are shown in the relevant visible thumbnail or feature caption.
+- Public-domain status can vary by country, especially for historical works. This register documents the status shown by the source; it is not legal advice or a guarantee for every territory.
+- The image assets remain hosted by Wikimedia Commons or the Library of Congress. OPEN PLAY embeds them remotely and does not copy the original binary files into this GitHub repository.
+
+
+| Homepage featured person and Leo Matiz biography | *Vintage camera.jpg* — Pr7013 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vintage_camera.jpg) | CC0 1.0. Public-domain dedication by the photographer; image is used as an editorial symbol of photography, not as a portrait of Leo Matiz. |
+
+
+## New editorial reading photographs — 2 December 2026
+
+- **Classicviolin.jpg** — Sarahginny, Wikimedia Commons. Public-domain dedication by the photographer. Used for the Vivaldi editorial reading. Source: https://commons.wikimedia.org/wiki/File:Classicviolin.jpg
+- **Antique book page turning.jpg** — Pics_Pd, Wikimedia Commons. CC0 1.0. Used as a generic book photograph for the James Joyce / *Ulysses* reading, not as a reproduction of a specific edition. Source: https://commons.wikimedia.org/wiki/File:Antique_book_page_turning.jpg
+- **Art Gallery.jpg** — DDDmark, Wikimedia Commons. Public domain. Used as a contextual gallery photograph for the art and proportion reading. Source: https://commons.wikimedia.org/wiki/File:Art_Gallery.jpg
+- **Vintage camera.jpg** — Pr7013, Wikimedia Commons. CC0 1.0. Used as a generic camera image on the Leo Matiz editorial profile; it is explicitly not a portrait or equipment attributed to Matiz. Source: https://commons.wikimedia.org/wiki/File:Vintage_camera.jpg
+
+
+## New editorial images — 2 December 2026
+
+- **Modular Data Center.jpg** — Tsgrayson, Wikimedia Commons. CC0 1.0 Universal Public Domain Dedication. Used as a contemporary contextual photograph for the digital art and technology feature. Source: https://commons.wikimedia.org/wiki/File:Modular_Data_Center.jpg
+- **L.N.Tolstoy Prokudin-Gorsky Portrait.jpg** — Sergei Prokudin-Gorsky (1863–1944), photograph dated 23 May 1908. Wikimedia Commons, Public Domain Mark 1.0. Used in the Literature area/article on the homepage and in the Spanish/English editorial article. Commons records public-domain status in the country of origin and jurisdictions applying life + 80 years or fewer. In Canada, the former life + 50-year term expired before the 2022 extension, which did not revive expired copyright. Other territories may differ. Source: https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky_Portrait.jpg
+
+
+## Editorial image updates — 2 December 2026
+
+- **Boland Mills Map.jpg** — FrankFlanagan, Wikimedia Commons. CC0 1.0 Universal Public Domain Dedication. Used as a conceptual map of Dublin connected to James Joyce’s literary geography. Source: https://commons.wikimedia.org/wiki/File:Boland_Mills_Map.jpg
+- **Classic Comics (Unsplash).jpg** — Mitch Rosen, Wikimedia Commons. CC0 1.0 Universal Public Domain Dedication; originally published on Unsplash on 6 February 2017 under the former CC0 terms. Used as a contextual photograph of classic comic books; it does not depict Marvel characters or a Marvel publication. Source: https://commons.wikimedia.org/wiki/File:Classic_Comics_(Unsplash).jpg
+- **Vivaldi reading** — deferred at the editor’s request; removed from the homepage and public sitemap for now. The article draft is archived separately in `drafts/vivaldi-article-draft.js` and is not loaded by the public site.
+
+
+- **James Joyce / Ulysses editorial feature** — withdrawn from the homepage and public article bundle at the editor’s request on 2 December 2026. Its article draft is archived in `drafts/james-joyce-ulysses-draft.js`; its former Dublin map image is no longer displayed.
+
+
+## Homepage camera image correction — 17 December 2026
+
+- The Photography area card and the first recommended photography card now use *Collection of old cameras* — Wilfredor, Wikimedia Commons, CC0 1.0, matching the existing registered source above.
+- The Leo Matiz editorial card intentionally retains *Vintage camera.jpg* — Pr7013, CC0 1.0, with its existing visible caption clarifying that it is a symbolic camera image and not a portrait of Leo Matiz.
+
+| Homepage Sports card | *Group of runners in the 1904 Olympic Marathon Race: Greek competitors and Felix Carbajal de Soto of Cuba* — Jessie Tarbox Beals, 30 August 1904; source: Missouri History Museum, resource 141414 (N15749). | [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:Group_of_runners_in_the_1904_Olympic_Marathon_Race._Greek_competitors_and_Felix_Carbajal_de_Soto_of_Cuba_(-3).jpg) · [Missouri History Museum collection](https://collections.mohistory.org/resource/141414) | Public domain: photographer died in 1942; Commons marks the image Public Domain Mark 1.0 and records publication before 1931 in the United States. Missouri History Museum's Open Access Policy permits use of files it believes to be public domain or free of known restrictions. Check territorial rules when reusing outside these jurisdictions. |
+
+
+## Tolstoy image-rights reconciliation — 17 December 2026
+
+- The current homepage Literature area card uses the extracted file *Leo Tolstoy 1908 Portrait (3x4 cropped).jpg* (IMG-073); the editorial article uses *L.N.Tolstoy Prokudin-Gorsky Portrait.jpg* (IMG-081). Both are extracted versions of the same 1908 Prokudin-Gorsky photograph. Wikimedia Commons identifies the photographer as Sergei Prokudin-Gorsky (1863–1944), dates the photograph to 23 May 1908, and marks the work public domain. See the [Commons portrait record](https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky_Portrait.jpg) and the [Commons 3x4 crop record](https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg).
+- Canada-specific note: the former general term was life plus 50 years. The photographer died in 1944, so that term expired before the 30 December 2022 extension. The extension did not revive copyright in works whose protection had expired before 1 January 2023. Reference: [Canadian Intellectual Property Office — A guide to copyright](https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/guide-copyright). This is a jurisdiction-specific register note, not a legal opinion for every country.
+- IMG-008 referred to the older base filename *L.N.Tolstoy_Prokudin-Gorsky.jpg*, not the exact embedded URLs. It is now marked as a legacy/archived record so it is not mistaken for an unresolved active asset.
