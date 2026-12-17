@@ -117,7 +117,6 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 - [x] Added direct source links to the visible image credits for the Explore and Media page photographs.
 - [x] Removed the obsolete printing-workshop image assignment from the editorial data and corrected Italian, French, Portuguese and German Marvel-reading credits to match Mitch Rosen's current CC0 comics photograph.
 - [x] Corrected the Italian, French, Portuguese and German History-reading image descriptions/credits to match the Leutze painting, and populated the inherited Bauhaus image alt text and credit in all four translations.
-- [x] Kept the Capitol militia photograph recorded as active on `explorar.html`; consolidated duplicate register entry IMG-070 under IMG-007.
 - [x] Archived obsolete classroom thumbnail IMG-066 and consolidated duplicate record IMG-070 under IMG-007; the Capitol militia image remains in use on `explorar.html` and is documented there.
 - [x] Added current homepage History and Sports photographs to the main rights register as IMG-094 (Leutze / The Met) and IMG-095 (1904 Olympic marathon / Missouri History Museum), matching the visible photo-credit records.
 - [x] Verified the optional analytics consent behavior in fresh private-browsing sessions: after acceptance, search-topic and challenge events were recorded; after rejection, the corresponding optional analytics event tables had no new rows during the test window.
@@ -131,6 +130,7 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 - [ ] Complete a repository-wide inventory of every active image, thumbnail, video embed, audio/media item and externally hosted resource, then match each one to its exact source record and current licence/permission.
 - [ ] Recheck every CC BY / CC BY-SA attribution and share-alike requirement after any crop, adaptation or change of use.
 - [ ] Resolve the qualified permission metadata for homepage Sports image IMG-095 (1904 Olympic marathon) for the intended publication territories/use, or replace it if a sufficiently clear basis cannot be established.
+- [ ] Review the 14 Unsplash thumbnails for recognizable people, logos, trademarks or artworks; the Unsplash copyright licence does not grant rights to those depicted elements.
 - [ ] Review territory-specific public-domain status, privacy/publicity rights, trademarks, architecture/artwork rights and any donor restrictions where relevant.
 - [ ] Verify remaining external destinations and media links in a live browser, including whether each resource is available and genuinely free to access.
 - [ ] Obtain qualified Canadian privacy/copyright advice for the actual operating model and intended visitor jurisdictions; this repository review is not legal advice or a compliance certification.
