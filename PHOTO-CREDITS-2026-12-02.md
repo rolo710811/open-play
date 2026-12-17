@@ -74,3 +74,12 @@ The following photographs are embedded from their source collections; OPEN PLAY 
 ## Exact source-link correction — 17 December 2026
 
 The Mississippi John Hurt photograph used in the homepage Music card, recommended Blues card and Spanish/English Blues editorial reading is *Mississippi John Hurt, blues singer, in NYC* by Bernard Gotfryd (1965). The matching Wikimedia Commons file record identifies Library of Congress item **2020731153** (digital ID **gtfy.01612**), whose Rights Advisory states “No known restrictions on publication”: https://www.loc.gov/pictures/item/2020731153/ . The former article link to item 2020731157 was incorrect: that item is a different slide (digital ID gtfy.01616), not the Commons file used by OPEN PLAY. The Spanish and English article source links and IMG-006 in the rights register have been corrected to item 2020731153. The advisory is not a universal public-domain guarantee; privacy and publicity rights may still apply.
+
+
+## Explore page — Capitol militia photograph
+
+The History feature card on `explorar.html` uses *The Capitol a barrack. May 1861. “National Guard” D.C. Militia, Capt. Tate*, Library of Congress item 2009631455. The matching [Wikimedia Commons file record](https://commons.wikimedia.org/wiki/File:Civil_war_troops_LCCN2009631455.jpg) links to the [Library of Congress item](https://www.loc.gov/pictures/item/2009631455/). The LOC item title was devised by Library staff and does not identify a photographer; OPEN PLAY therefore does not invent an individual creator credit. The LOC Rights Advisory reports “No known restrictions on publication.” This is an advisory, not a universal rights guarantee; assess applicable territorial, privacy and other rights before separate reuse.
+
+## John Hurt source-link reconciliation — expanded page check
+
+The homepage Music card, recommended Blues card, Music page feature, Explore page feature and Spanish/English Blues reading all use the same Commons photograph of Mississippi John Hurt by Bernard Gotfryd (1965). All source links now point to the matching Library of Congress item **2020731153** (digital ID **gtfy.01612**). Item 2020731157 is a different slide and is not the source for this Commons file.
