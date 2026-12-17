@@ -1,9 +1,18 @@
 # OPEN PLAY — Rights audit
-Audit date: 2026-12-02
-Scope: third-party images and image URLs listed in `rights-register.csv` and found in the current homepage, editorial content, design script and Leo Matiz page.
-Status: preliminary source-and-license review. This is not a legal opinion and does not replace permission from a rights holder where required.
 
-## Summary
+## Current status — 17 December 2026
+
+**Scope:** current main-branch code, all 33 sitemap pages, root-level CSS/JavaScript/JSON, local image assets, visible image-credit logic and the rights register.
+
+- The 14 Unsplash thumbnails in navigation cards have been replaced with original OPEN PLAY SVG artwork. Their former records IMG-099–IMG-112 are archived; no current navigation-card request uses `images.unsplash.com`.
+- Current navigation-card image sources are original OPEN PLAY artwork or mapped Commons/Library of Congress assets with source/licence credits. The Technology page now links to the AIGA Design Archives, and the Media page replaces the unverified Documania directory and RT en Español card with RTVE Play Documentales and DW Español.
+- The latest code checks confirm that the navigation-card JavaScript parses, the new local sports SVG exists, the service-worker shell cache is version v125, and no Unsplash URL remains in the current navigation-card script.
+- **Not yet cleared:** territory-specific rights and depicted-person/property rights for remaining third-party works; the 1904 marathon photograph's source-page “UND” caveat; the Library of Congress “no known restrictions” advisories; full external-link and regional-access testing; Supabase operational settings; qualified legal review; and real-browser accessibility/PWA testing.
+
+The earlier sections below are retained as dated historical audit notes. Where they describe assets or code that were later replaced, the dated 17 December addenda and current rights register take precedence. This document is not legal advice or a rights certification.
+
+## Historical baseline — 2 December 2026
+
 
 - The register contains 41 data rows, but it is not consistently valid CSV: at least one record contains unquoted commas that shift columns, and the Mississippi John Hurt image is duplicated (IMG-006 / IMG-011).
 - The site code contains repeat uses of several images, so the 41 register rows should not be interpreted as 41 unique works.
