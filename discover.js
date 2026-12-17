@@ -76,9 +76,9 @@
       };
       const creditByCategory={
         "Cine":"Shyamal · CC0 1.0",
-        "Documentales":"Pr7013 · CC0 1.0",
-        "Fotografía":"Pr7013 · CC0 1.0",
-        "Historia":"John Wood · Library of Congress · sin restricciones conocidas",
+        "Documentales":"Wilfredor · Wikimedia Commons · CC0 1.0",
+        "Fotografía":"Wilfredor · Wikimedia Commons · CC0 1.0",
+        "Historia":"Emanuel Leutze, 1851 · The Met · Public Domain Mark 1.0",
         "Arte y cultura":"DDDmark · dominio público",
         "Ciencia":"Bill Branson / NCI · dominio público",
         "Inclusión y aprendizaje":"Manucorera · CC BY-SA 4.0"
