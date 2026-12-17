@@ -115,6 +115,8 @@ PR #42 is merged into `main`; the moderation and community changes are confirmed
 ## Final rights, privacy and community verification — 17 December 2026
 
 ### Completed and checked
+- [x] Added internal navigation links to Technology and Editorial Readings, linked the visual-balance article from the Design hub, and gave the readings page a static semantic H1 fallback for crawlers that do not execute its article renderer.
+- [x] Marked the upcoming Pepe Buenahora placeholder `noindex,follow` and removed it from the XML sitemap until it contains substantive editorial content.
 - [x] Added Open Graph and Twitter summary metadata to every one of the 34 sitemap pages after the page-by-page metadata review; each page retains its canonical URL and meta description.
 - [x] Replaced one Documania TV card with RTVE Play Documentales, removed a second duplicate Documania directory card, and replaced RT en Español with DW Español; regional-availability caveats are displayed.
 - [x] Replaced the generic AIGA homepage destination with the AIGA Design Archives destination.- [x] Backed up the legal page, rights register, photo-credit register, rights audit, homepage, Discover script, shared stylesheet, bilingual editorial content and launch checklist before this review.
