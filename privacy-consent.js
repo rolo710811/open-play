@@ -259,7 +259,14 @@
     render();
     const observer = new MutationObserver(() => {
       const root = document.getElementById("op-privacy-consent");
-      if (root && root.dataset.forceOpen === "true" && !root.querySelector(".op-privacy-panel")) showPanel(true);
+      if (!root) return;
+      const panelOpen = !!root.querySelector(".op-privacy-panel");
+      if (panelOpen) {
+        const settingsMode = !!root.querySelector(".op-privacy-options:not([hidden])");
+        showPanel(settingsMode);
+      } else {
+        render();
+      }
     });
     observer.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
   };
