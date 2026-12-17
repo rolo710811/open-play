@@ -4,7 +4,7 @@
   const GTM_ID = "GTM-5L73W97Z";
   const GA4_ID = "G-Q4X6SD9MKG";
   const STORAGE_KEY = "op_privacy_consent_v1";
-  const lang = () => ((document.documentElement.lang || "es").toLowerCase().startsWith("en") ? "en" : "es");
+  const lang = () => { const value=(document.documentElement.lang||"es").toLowerCase(); return value.startsWith("en")?"en":value.startsWith("it")?"it":value.startsWith("fr")?"fr":value.startsWith("pt")?"pt":value.startsWith("de")?"de":"es"; };
   const copy = {
     es: {
       title: "Tu privacidad importa",
@@ -23,16 +23,25 @@
     en: {
       title: "Your privacy matters",
       body: "OPEN PLAY uses optional measurement to understand how the site is used and improve its content. Google Analytics and Google Tag Manager will only be enabled if you allow them. You can reject or change your choice at any time.",
-      accept: "Accept analytics",
-      reject: "Reject",
-      settings: "Settings",
-      save: "Save preferences",
-      back: "Back",
-      analytics: "Measurement and analytics",
-      analyticsHelp: "Allows collection of usage statistics such as visited pages and general interactions. We do not use search-box contents, names or email addresses as analytics data.",
-      privacy: "Privacy policy",
-      manage: "Privacy",
-      saved: "Preferences saved."
+      accept: "Accept analytics", reject: "Reject", settings: "Settings", save: "Save preferences", back: "Back",
+      analytics: "Measurement and analytics", analyticsHelp: "Allows collection of usage statistics such as visited pages and general interactions. We do not use search-box contents, names or email addresses as analytics data.",
+      privacy: "Privacy policy", manage: "Privacy", saved: "Preferences saved."
+    },
+    it: {
+      title:"La tua privacy è importante",body:"OPEN PLAY utilizza misurazioni facoltative per capire come viene usato il sito e migliorare i contenuti. Google Analytics e Google Tag Manager si attivano solo con il tuo consenso. Puoi rifiutare o modificare la scelta in qualsiasi momento.",
+      accept:"Accetta le analisi",reject:"Rifiuta",settings:"Impostazioni",save:"Salva preferenze",back:"Indietro",analytics:"Misurazione e analisi",analyticsHelp:"Consente di raccogliere statistiche d’uso, come le pagine visitate e le interazioni generali. Non utilizziamo i contenuti delle ricerche, nomi o indirizzi email come dati analitici.",privacy:"Informativa sulla privacy",manage:"Privacy",saved:"Preferenze salvate."
+    },
+    fr: {
+      title:"Votre vie privée compte",body:"OPEN PLAY utilise des mesures facultatives pour comprendre l’utilisation du site et améliorer ses contenus. Google Analytics et Google Tag Manager ne sont activés qu’avec votre accord. Vous pouvez refuser ou modifier votre choix à tout moment.",
+      accept:"Accepter les statistiques",reject:"Refuser",settings:"Paramètres",save:"Enregistrer les préférences",back:"Retour",analytics:"Mesure et statistiques",analyticsHelp:"Permet de recueillir des statistiques d’utilisation, comme les pages consultées et les interactions générales. Le contenu des recherches, les noms et les adresses e-mail ne sont pas utilisés comme données analytiques.",privacy:"Politique de confidentialité",manage:"Confidentialité",saved:"Préférences enregistrées."
+    },
+    pt: {
+      title:"Sua privacidade é importante",body:"A OPEN PLAY usa métricas opcionais para entender como o site é utilizado e melhorar seu conteúdo. O Google Analytics e o Google Tag Manager só serão ativados com sua autorização. Você pode recusar ou alterar sua escolha a qualquer momento.",
+      accept:"Aceitar métricas",reject:"Rejeitar",settings:"Configurações",save:"Salvar preferências",back:"Voltar",analytics:"Medição e análise",analyticsHelp:"Permite coletar estatísticas de uso, como páginas visitadas e interações gerais. Não usamos o conteúdo das buscas, nomes ou endereços de e-mail como dados analíticos.",privacy:"Política de privacidade",manage:"Privacidade",saved:"Preferências salvas."
+    },
+    de: {
+      title:"Deine Privatsphäre ist wichtig",body:"OPEN PLAY verwendet optionale Messungen, um die Nutzung der Website zu verstehen und Inhalte zu verbessern. Google Analytics und Google Tag Manager werden nur mit deiner Zustimmung aktiviert. Du kannst deine Entscheidung jederzeit ablehnen oder ändern.",
+      accept:"Analyse erlauben",reject:"Ablehnen",settings:"Einstellungen",save:"Einstellungen speichern",back:"Zurück",analytics:"Messung und Analyse",analyticsHelp:"Erlaubt die Erfassung von Nutzungsstatistiken wie besuchten Seiten und allgemeinen Interaktionen. Suchinhalte, Namen und E-Mail-Adressen werden nicht als Analysedaten verwendet.",privacy:"Datenschutzerklärung",manage:"Datenschutz",saved:"Einstellungen gespeichert."
     }
   };
   const strings = () => copy[lang()];
@@ -198,7 +207,7 @@
     manage.type = "button";
     manage.className = "op-privacy-manage";
     manage.textContent = t.manage;
-    manage.setAttribute("aria-label", lang() === "en" ? "Change privacy preferences" : "Cambiar preferencias de privacidad");
+    manage.setAttribute("aria-label", ({es:"Cambiar preferencias de privacidad",en:"Change privacy preferences",it:"Modifica le preferenze sulla privacy",fr:"Modifier les préférences de confidentialité",pt:"Alterar preferências de privacidade",de:"Datenschutzeinstellungen ändern"})[lang()]);
     manage.addEventListener("click", () => showPanel(true));
     root.appendChild(manage);
     if (!existing || root.dataset.forceOpen === "true") showPanel(false);
@@ -214,7 +223,7 @@
     panel.setAttribute("aria-modal", "false");
     panel.setAttribute("aria-labelledby", "op-privacy-title");
     panel.innerHTML = `
-      <div class="op-privacy-top"><p class="op-privacy-kicker">OPEN PLAY · PRIVACIDAD</p><button type="button" class="op-privacy-close" aria-label="${lang()==="en"?"Close":"Cerrar"}">×</button></div>
+      <div class="op-privacy-top"><p class="op-privacy-kicker">OPEN PLAY · ${({es:"PRIVACIDAD",en:"PRIVACY",it:"PRIVACY",fr:"CONFIDENTIALITÉ",pt:"PRIVACIDADE",de:"DATENSCHUTZ"})[lang()]}</p><button type="button" class="op-privacy-close" aria-label="${({es:"Cerrar",en:"Close",it:"Chiudi",fr:"Fermer",pt:"Fechar",de:"Schließen"})[lang()]}">×</button></div>
       <h2 id="op-privacy-title">${t.title}</h2>
       <p class="op-privacy-description">${t.body}</p>
       <p class="op-privacy-link"><a href="legal.html#privacidad">${t.privacy}</a></p>
