@@ -234,3 +234,12 @@ This is a verified findings log, not a security certification or legal opinion.
 - The previous crawl was run during deployment and saw mixed cached content; a fresh crawl is running after the successful GitHub Pages deployment. Do not treat the in-progress crawl as a final pass.
 - Google Search Console URL inspection currently reports the homepage, Technology, Design's visual-balance article and Culture Challenge as submitted/indexed. The new topic-specific Lecturas URLs are not yet known to Google; the updated sitemap and static topic links should give Google a discovery path, but indexing is not guaranteed or immediate. The Legal page was previously discovered but not indexed.
 - A JavaScript-rendered crawl was not run because the OpenSEO tool reported that the available credits were insufficient for its $0.07 cost. No credits were purchased.
+
+
+## Post-deployment crawl result — 17 December 2026
+
+- After the visible static Lecturas index and 40-URL sitemap were deployed, OpenSEO completed a fresh non-JavaScript crawl of 42 discovered URLs.
+- All 42 URLs returned successful HTTP responses. The crawl reported no missing image alt text, no missing page titles or meta descriptions, and no remaining thin-content warnings. The Lecturas pages now each expose approximately 1,331 words of static content to the crawler.
+- Four multiple-H1 warnings remain on Cinema, Legal, Leo Matiz and Sports Archive. Inspection of source confirms these are bilingual headings inside paired language panels; the inactive language panel carries the `hidden` attribute. Only one language heading is visible at a time. This is a source-level crawler warning rather than two simultaneously visible page titles.
+- Nine canonicalization notices remain informational: `index.html` correctly canonicalizes to the homepage root, and the eight editorial topic URLs show the static hub canonical in a non-JavaScript crawl. The page's JavaScript renderer changes the canonical to the selected topic URL; the OpenSEO JavaScript-rendered crawl could not be run because the account lacked the required $0.07 credits. The eight topic URLs are present in the sitemap but Google Search Console currently reports them as unknown to Google. Monitor discovery and indexing after sitemap processing.
+- Google Search Console confirms the homepage, Technology, the visual-balance Design article and Culture Challenge are indexed. Legal remains discovered but not indexed at the time checked. This does not indicate a server error.
