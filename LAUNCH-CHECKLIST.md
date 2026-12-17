@@ -130,7 +130,7 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 - [x] Updated the preliminary copyright/ownership evidence record with a 17 December addendum distinguishing original OPEN PLAY SVG artwork from third-party photographs and brand-reference materials.
 ### Still open before declaring every asset rights-cleared
 - [x] Completed a static inventory of all 33 sitemap pages, all root-level CSS/JavaScript/JSON files and all local image assets; matched current external image references to the rights register and visible credits. The sitemap pages contain no embedded iframe/video/audio players; video and audio are linked to external providers.
-- [ ] Recheck every CC BY / CC BY-SA attribution and share-alike requirement after any crop, adaptation or change of use.
+- [x] Reviewed current CC BY / CC BY-SA uses: active credits identify creators, sources and licence versions; CC BY no-changes notes and CC BY-SA share-alike terms are present in the relevant records/pages. No source image files were edited; recheck before any future crop, derivative or change of use.
 - [x] Documented the 1904 homepage marathon photograph's term basis for Canada, the U.S. and the EU; retained the Commons/Missouri History Museum “UND” metadata caveat and the limitation that this is not worldwide clearance.
 - [ ] Review the 14 Unsplash thumbnails for recognizable people, logos, trademarks or artworks; the Unsplash copyright licence does not grant rights to those depicted elements.
 - [ ] Review territory-specific public-domain status, privacy/publicity rights, trademarks, architecture/artwork rights and any donor restrictions where relevant.
