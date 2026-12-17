@@ -107,6 +107,7 @@
     if (nextLanguage === renderedLanguage) return;
     renderedLanguage = nextLanguage;
     host.querySelectorAll("[data-copy]").forEach(node=>{const key=node.dataset.copy;if(key==="title")node.innerHTML=copy(key);else node.textContent=copy(key)});
+    panel.setAttribute("aria-label",({es:"Tu experiencia en OPEN PLAY",en:"Your OPEN PLAY experience",it:"La tua esperienza OPEN PLAY",fr:"Votre expérience OPEN PLAY",pt:"Sua experiência OPEN PLAY",de:"Dein OPEN PLAY Erlebnis"})[language()]);
     $(".op-close").setAttribute("aria-label",copy("close"));
     const moodLabels={
       es:["Forest Mist Whispers · Calma","Latin Lovers · Ritmo","Smooth Like Jazz · Jazz","Spanish Heart · Guitarra"],
