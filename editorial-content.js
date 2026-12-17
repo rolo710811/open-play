@@ -9,7 +9,7 @@ window.OPEN_PLAY_ARTICLES = {
         "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mississippi_John_Hurt,_blues_singer,_in_NYC.jpg",
         "alt": "Mississippi John Hurt, cantante y guitarrista de blues, fotografiado en Nueva York en 1965.",
         "credit": "Bernard Gotfryd, Mississippi John Hurt, New York, 1965. Library of Congress.",
-        "sourceUrl": "https://www.loc.gov/item/2020731157/"
+        "sourceUrl": "https://www.loc.gov/item/2020731153/"
       },
       "sections": [
         [
@@ -58,7 +58,7 @@ window.OPEN_PLAY_ARTICLES = {
         "url": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mississippi_John_Hurt,_blues_singer,_in_NYC.jpg",
         "alt": "Mississippi John Hurt, blues singer and guitarist, photographed in New York in 1965.",
         "credit": "Bernard Gotfryd, Mississippi John Hurt, New York, 1965. Library of Congress.",
-        "sourceUrl": "https://www.loc.gov/item/2020731157/"
+        "sourceUrl": "https://www.loc.gov/item/2020731153/"
       },
       "sections": [
         [
