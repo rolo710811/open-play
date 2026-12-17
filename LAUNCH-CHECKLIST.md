@@ -126,6 +126,7 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 - [x] Added the visual-balance article's *Balancing Stone* photograph by Prytomb to the main rights register as IMG-096 and confirmed its visible CC BY-SA 4.0 attribution/source link.
 
 - [x] Added small, separate source/licence credits and source links to internal page-navigation cards; registered ENIAC, Intel 4004 and fourteen Unsplash images, and replaced four technology logo/portrait thumbnails with original OPEN PLAY artwork.
+- [x] Registered the original OPEN PLAY editorial, subject and publication-reference SVG collections as IMG-114, noting that third-party brand names remain the property of their owners and the artwork is not presented as official logos.
 ### Still open before declaring every asset rights-cleared
 - [ ] Complete a repository-wide inventory of every active image, thumbnail, video embed, audio/media item and externally hosted resource, then match each one to its exact source record and current licence/permission.
 - [ ] Recheck every CC BY / CC BY-SA attribution and share-alike requirement after any crop, adaptation or change of use.
