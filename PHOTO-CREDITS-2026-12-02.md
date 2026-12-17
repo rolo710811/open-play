@@ -105,3 +105,8 @@ The navigation-card map no longer uses the Wikipedia network graphic, Internet A
 
 
 The Canadian term analysis is based on the archived [Copyright Act s.10](https://www.laws-lois.justice.gc.ca/eng/acts/c-42/section-10-20021231.html), current [s.59 (no revival)](https://laws-lois.justice.gc.ca/eng/acts/C-42/FullText.html), and [Library and Archives Canada's archival copyright guide](https://central.bac-lac.canada.ca/.item?app=Library&id=NR57864&oclc_number=754315360&op=pdf#page=37). The EU reference is [Directive 2006/116/EC, Article 1](https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A32006L0116). This is a documented term analysis, not legal advice or a worldwide rights certification.
+
+
+## Original OPEN PLAY vector illustrations and publication-reference graphics
+
+The repository includes original OPEN PLAY SVG artwork in the editorial, subject, science-magazine and sports-publication collections, plus the OPEN PLAY hero and icon assets. The publication-reference graphics are custom editorial illustrations, not official logos; brand names are used only to identify the referenced publications. All third-party names and trademarks remain the property of their respective owners, and inclusion does not imply affiliation or endorsement. These assets are recorded together as IMG-114 in the rights register.
