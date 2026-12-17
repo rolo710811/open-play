@@ -140,4 +140,4 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 
 ### Release assessment
 
-The targeted corrections above are committed to the repository, but they do not establish that every image or third-party media item across all 203 repository files has been independently checked. Keep the rights gate open until the full inventory and the remaining live-browser/legal checks are complete. A GitHub commit is not proof that GitHub Pages has finished deploying or that the live site has been visually verified.
+The static inventory covers all 33 sitemap pages, all root-level CSS/JavaScript/JSON files and all local image assets; it does not independently clear every external destination, dynamic third-party resource or depicted-rights issue. Keep the rights gate open until the remaining Unsplash depicted-rights review, live-browser link checks and qualified legal review are complete. A GitHub commit is not proof that GitHub Pages has finished deploying or that the live site has been visually verified.
