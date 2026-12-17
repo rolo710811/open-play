@@ -1582,3 +1582,13 @@ html.light-mode #comunidad #community-comments > .op-community-item p{color:#263
   #comunidad #community-comments > .op-community-item{padding:13px!important}
   #comunidad #community-comments > .op-community-item p{font-size:14px!important;line-height:1.7!important}
 }
+
+/* OPEN PLAY · tarjeta con enlace principal independiente del crédito fotográfico */
+.home-area-card-main-link,.recommended-card-main-link{position:absolute;inset:0;z-index:0;display:block}
+.home-area-copy{z-index:1;pointer-events:none}
+.home-area-copy .image-credit a{position:relative;z-index:2;pointer-events:auto}
+.home-area-card:focus-within{outline:3px solid #ff7378;outline-offset:3px}
+.recommended-card>span{position:relative;z-index:1;pointer-events:none}
+.recommended-card .image-credit a{position:relative;z-index:2;pointer-events:auto}
+.recommended-card:focus-within{outline:3px solid #ff777c;outline-offset:3px}
+
