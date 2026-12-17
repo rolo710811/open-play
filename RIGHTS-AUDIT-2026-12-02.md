@@ -2,9 +2,9 @@
 
 ## Current status — 17 December 2026
 
-**Scope:** current main-branch code, all 33 sitemap pages, root-level CSS/JavaScript/JSON, local image assets, visible image-credit logic and the rights register.
+**Scope:** current main-branch code, all 34 sitemap pages, root-level CSS/JavaScript/JSON, local image assets, visible image-credit logic and the rights register.
 
-- The 14 Unsplash thumbnails in navigation cards have been replaced with original OPEN PLAY SVG artwork. Their former records IMG-099–IMG-112 are archived; no current navigation-card request uses `images.unsplash.com`.
+- All 14 Unsplash thumbnails in navigation cards have been replaced with original OPEN PLAY SVG artwork. Their former records IMG-099–IMG-112 are archived; no current navigation-card request uses `images.unsplash.com`.
 - Current navigation-card image sources are original OPEN PLAY artwork or mapped Commons/Library of Congress assets with source/licence credits. The Technology page now links to the AIGA Design Archives, and the Media page replaces the unverified Documania directory and RT en Español card with RTVE Play Documentales and DW Español.
 - The latest code checks confirm that the navigation-card JavaScript parses, the new local sports SVG exists, the service-worker shell cache is version v125, and no Unsplash URL remains in the current navigation-card script.
 - **Not yet cleared:** territory-specific rights and depicted-person/property rights for remaining third-party works; the 1904 marathon photograph's source-page “UND” caveat; the Library of Congress “no known restrictions” advisories; full external-link and regional-access testing; Supabase operational settings; qualified legal review; and real-browser accessibility/PWA testing.
@@ -151,7 +151,7 @@ Removed the Museo Nacional de Colombia biographical portrait from the homepage a
 
 ## Targeted rights and attribution review — 17 December 2026
 
-This addendum began as a targeted review and was expanded on 17 December 2026 into a static inventory of all 33 pages listed in `sitemap.xml`, all root-level CSS, JavaScript and JSON files, and all local image assets in the repository. The inventory checked external image references, image-credit rendering and source-register coverage; the 33 sitemap pages contain no embedded iframe, video or audio players, although they do link to external video/audio providers. This is not a live-browser test of every external destination, a review of content after every user interaction, or a legal certification of all third-party rights.
+This addendum began as a targeted review and was expanded on 17 December 2026 into a static inventory of all 33 pages listed in `sitemap.xml`, all root-level CSS, JavaScript and JSON files, and all local image assets in the repository. The inventory checked external image references, image-credit rendering and source-register coverage; the 34 sitemap pages contain no embedded iframe, video or audio players, although they do link to external video/audio providers. This is not a live-browser test of every external destination, a review of content after every user interaction, or a legal certification of all third-party rights.
 
 - **Mississippi John Hurt source reconciliation:** the Commons file used by OPEN PLAY identifies Library of Congress item 2020731153 (digital ID gtfy.01612), photographed by Bernard Gotfryd in 1965. The exact LOC record reports “No known restrictions on publication.” The former article URL to item 2020731157 pointed to a different slide (gtfy.01616). Both Spanish and English Blues reading source links and register entry IMG-006 now point to 2020731153. The homepage and recommended-card source links already pointed to the correct record. The LOC advisory is not a blanket public-domain statement; privacy and publicity rights may still apply.
 - **Discover image provenance:** each category thumbnail now includes a direct link to its matching Commons file page or institutional object record. The source link is separate from the card's external resource link and opens in a new tab.
@@ -187,3 +187,11 @@ The current photo-credit register and item-level source links document the asset
 - The Technology page now links directly to the AIGA Design Archives at `https://designarchives.org/` rather than the generic AIGA homepage. The archive destination is identified in current search results as the AIGA Design Archives and describes its public searchable collections. The change is backed up under `backups/pre-20261217-aiga-archive-link/technology.html`.
 - Sampled live institutional destinations: The Met object 97.34 page confirms the Leutze work, artist, date and Public Domain status; Wikimedia Commons' Old film projector file page identifies Shyamal and CC0 1.0; the National Gallery collection overview states its paintings collection is free to visit; BFI Player's `/free` page lists a dedicated free-film section. Automated access to the Library of Congress page was unavailable in this browser check, so that destination remains unconfirmed here.
 - This is a targeted live sample, not a full external-link crawl. Subscription, rental, region-locked and registration requirements must be checked per linked resource; do not imply that every item on a provider platform is free.
+
+
+## Page metadata audit — 17 December 2026
+
+- Reviewed the homepage plus all 33 non-homepage URLs in the XML sitemap (34 public URLs total). Each page has a title, meta description, canonical URL, Open Graph title/description/type/site name/URL and a Twitter summary card.
+- Added missing Open Graph/Twitter metadata to the previously incomplete challenge, cinema, literature, sports, culture, technology, media and editorial pages. Backups are stored under `backups/pre-20261217-open-graph/`.
+- Refreshed every sitemap URL's `lastmod` date to 17 December 2026 to reflect the current page metadata audit and updates.
+- This is a source-code metadata audit; actual search indexing, social-platform rendering and live sitemap retrieval still require external verification.
