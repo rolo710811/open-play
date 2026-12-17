@@ -115,7 +115,7 @@ PR #42 is merged into `main`; the moderation and community changes are confirmed
 ## Final rights, privacy and community verification — 17 December 2026
 
 ### Completed and checked
-- [x] Replaced the unverified Documania TV directory with RTVE Play Documentales and replaced RT en Español with DW Español; both links are now labelled with regional-availability caveats.
+- [x] Replaced one Documania TV card with RTVE Play Documentales, removed a second duplicate Documania directory card, and replaced RT en Español with DW Español; regional-availability caveats are displayed.
 - [x] Replaced the generic AIGA homepage destination with the AIGA Design Archives destination.- [x] Backed up the legal page, rights register, photo-credit register, rights audit, homepage, Discover script, shared stylesheet, bilingual editorial content and launch checklist before this review.
 - [x] Updated the Spanish and English legal-page revision date to 17 December 2026.
 - [x] Reconciled the Mississippi John Hurt image against the exact Wikimedia Commons file record and Library of Congress source. Corrected the Spanish and English Blues reading links from the wrong LOC slide (2020731157 / gtfy.01616) to the matching item (2020731153 / gtfy.01612); aligned IMG-006 and documented the correction.
