@@ -203,3 +203,24 @@ The current photo-credit register and item-level source links document the asset
 - Linked `design-equilibrio-peso-visual.html` from the Design hub as a related editorial reading, resolving its lack of an internal entry point.
 - Added a semantic static H1 and a meaningful loading fallback to `lecturas.html`. The full reading is still rendered by `lecturas.js`; a JavaScript-rendered crawl is required to assess the actual article body and its language-specific canonical behavior.
 - The Pepe Buenahora page is an explicit “coming soon” placeholder, not a published article. It now carries `noindex,follow` and has been removed from the XML sitemap until substantive content is ready.
+
+
+## Technical SEO and backend security review — 17 December 2026
+
+### Technical SEO crawl
+
+- OpenSEO crawled 43/43 discovered URLs in the first non-JavaScript domain crawl. All returned HTTP 200; no missing image alt text or broken internal-link/server-error issues were reported.
+- That crawl found a thin upcoming author placeholder and a JavaScript-rendered editorial reading index. The author placeholder was deliberately set to `noindex,follow` and removed from the sitemap. The readings hub received a static H1 and a no-JavaScript index of eight topics. A second crawl is underway after these changes; its results must be read before closing SEO review.
+- Multiple H1 warnings on Cinema, Legal, Leo Matiz and Sports Archive reflect paired Spanish/English headings in source; test both language states and screen-reader visibility before altering the structure.
+- Canonicalization of `index.html` to `/` and topic-query URLs to `lecturas.html` is intentional for the hub, but `lecturas.js` rewrites the canonical to the query URL after rendering. This needs correction or a clear separate-page strategy before enabling JavaScript-rendered indexing.
+- Google Search Console showed the homepage and several major subject pages indexed. Legal, Discover/Explore, Cinema Challenge, Literature and several sports pages were unknown or discovered but not indexed at the time checked. Search Console data for 17 Nov–14 Dec 2026 showed only 2 impressions, 0 clicks and one query (“open play”) at average position 7.5: an early, very small baseline.
+
+### Supabase security
+
+- The One Play Culture Supabase project is active and healthy. Revoked EXECUTE on `public.open_play_is_admin()` from `anon` and `PUBLIC`. SQL verification confirms anonymous callers can no longer execute it. Authenticated execution remains because RLS policies for community moderation and admin-only reads depend on it.
+- `public.editorial_is_owner()` remains executable by `authenticated`; it returns only whether the current user is the editorial owner and is used by owner-scoped RLS policies. Review it with the editorial ownership workflow before restricting it.
+- Supabase flags leaked-password protection as disabled. It should be enabled in Auth settings before launch; no supported in-chat configuration tool was available, so it remains open.
+- Multiple permissive RLS policies are performance advisories, not evidence of public data exposure. Preserve working moderation behavior; consolidate only after testing policy equivalence. Five foreign-key indexes and four unused indexes were noted; no change without workload evidence.
+- The Supabase organization is on the Free plan. Supabase documentation states Free projects do not receive automatic daily database backups; export the database off-site before launch and back up Storage objects separately. No database backup was created in this review.
+
+This is a verified findings log, not a security certification or legal opinion.
