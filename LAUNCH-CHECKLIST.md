@@ -122,6 +122,8 @@ All follow-up changes remain in this review branch and PR #42. They are not live
 - [x] Verified the optional analytics consent behavior in fresh private-browsing sessions: after acceptance, search-topic and challenge events were recorded; after rejection, the corresponding optional analytics event tables had no new rows during the test window.
 - [x] User confirmed that community moderation and its approval/rejection workflow work. Operational community records remain distinct from optional analytics consent.
 
+- [x] Added direct Commons source links to the main Photography and Science page image credits and refreshed sitemap `lastmod` values for the public pages updated on 17 December.
+
 ### Still open before declaring every asset rights-cleared
 - [ ] Complete a repository-wide inventory of every active image, thumbnail, video embed, audio/media item and externally hosted resource, then match each one to its exact source record and current licence/permission.
 - [ ] Recheck every CC BY / CC BY-SA attribution and share-alike requirement after any crop, adaptation or change of use.
