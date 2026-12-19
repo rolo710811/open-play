@@ -68,6 +68,13 @@ if(main){
   });
  };
  const positionPrimaryNotes=()=>{
+  // Keep the six-language selector above the discovery cards, not beneath the Tolstoy note.
+  if(path==="literature.html"){
+   const languageBar=main.querySelector(".literature-language-bar");
+   if(languageBar&&section.parentElement===main&&section.previousElementSibling!==languageBar){
+    section.insertAdjacentElement("beforebegin",languageBar);
+   }
+  }
   const literatureNote=main.querySelector("#literature-content .leo-featured-card");
   if(literatureNote){
    const existing=main.querySelector(":scope > .leo-featured-card");
