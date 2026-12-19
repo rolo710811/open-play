@@ -56,6 +56,14 @@ if(discoveryAnchor)discoveryAnchor.insertAdjacentElement("afterend",section);els
 /* Editorial order: primary notes and the live editorial feed follow discovery paths. */
 const main=document.querySelector("main");
 if(main){
+ const removeLiteratureMenuBelowTolstoy=()=>{
+  if(path!=="literature.html")return;
+  const note=main.querySelector(":scope > .leo-featured-card");
+  if(!note)return;
+  main.querySelectorAll(".op-section-index,.lit-subnav,.literature-section-menu,.lit-section-nav").forEach(menu=>{
+   if(note.compareDocumentPosition(menu)&Node.DOCUMENT_POSITION_FOLLOWING)menu.remove();
+  });
+ };
  const positionPrimaryNotes=()=>{
   const literatureNote=main.querySelector("#literature-content .leo-featured-card");
   if(literatureNote){
@@ -82,11 +90,13 @@ if(main){
   });
  };
  positionPrimaryNotes();
+ removeLiteratureMenuBelowTolstoy();
  let positioning=false;
  const observer=new MutationObserver(()=>{
   if(positioning)return;
   positioning=true;
   positionPrimaryNotes();
+  removeLiteratureMenuBelowTolstoy();
   positioning=false;
  });
  observer.observe(main,{childList:true,subtree:true});
