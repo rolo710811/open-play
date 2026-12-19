@@ -81,3 +81,7 @@ html.light-mode .lit-tolstoy-feature{background:linear-gradient(130deg,#e5eef5,#
 
 /* Header layout and shared visual treatment are provided by home-header-fix.css,
    matching the OPEN PLAY homepage and the other section pages. */
+
+/* Literature: keep photographs only in the OPEN PLAY discovery cards. */
+.literature-page .lit-tolstoy-feature{grid-template-columns:minmax(0,1fr)}
+.literature-page .lit-tolstoy-image{display:none!important}
