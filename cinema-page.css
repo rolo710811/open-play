@@ -66,3 +66,7 @@
 /* Editorial notes: restore spacing and readable measure without changing the original page navigation. */
 .cinema-note{display:block;max-width:1080px;margin:26px auto 30px!important;padding:20px 24px!important;border:1px solid #456782!important;border-left:4px solid #8fc5ed!important;border-radius:6px!important;background:linear-gradient(110deg,rgba(28,61,86,.72),rgba(16,37,56,.58))!important;color:#e0eaf3!important;font-size:13px!important;line-height:1.9!important;box-sizing:border-box}
 @media(max-width:700px){.cinema-note{margin:20px 16px 24px!important;padding:16px 17px!important;font-size:13px!important;line-height:1.8!important}}
+
+/* Editorial notes: match OPEN PLAY's clean, readable note treatment. */
+.cinema-page .cinema-note{display:block;max-width:1120px;margin:30px auto 42px!important;padding:clamp(22px,3.2vw,38px)!important;border:1px solid #355675!important;border-left:4px solid #8fc5ed!important;border-radius:8px!important;background:linear-gradient(125deg,#142d43,#0d1b2b 78%)!important;color:#dce8f2!important;font-size:14px!important;line-height:1.9!important;box-sizing:border-box}
+@media(max-width:760px){.cinema-page .cinema-note{margin:22px 14px 30px!important;padding:20px 18px!important}}
