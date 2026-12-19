@@ -89,7 +89,7 @@ if(main){
    ".featured-person-card.music-feature-card"
   ];
   const candidates=[...main.querySelectorAll(selectors.join(","))];
-  const nodes=candidates.filter(node=>!candidates.some(parent=>parent!==node&&parent.contains(node))&&!(path==="media.html"&&node.closest("#catalogo")));
+  const nodes=path==="media.html"?[]:candidates.filter(node=>!candidates.some(parent=>parent!==node&&parent.contains(node)));
   const hosts=[...main.querySelectorAll(".op-editorial-host")];
   let cursor=section;
   [...nodes,...hosts].forEach(node=>{
