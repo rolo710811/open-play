@@ -100,3 +100,15 @@
 html.light-mode .cinema-page .cinema-intro{background:linear-gradient(125deg,#e5eef5,#f4f8fb)!important;border-color:#c5d5e0!important}
 html.light-mode .cinema-page .cinema-intro h2{color:#172b3c!important}
 html.light-mode .cinema-page .cinema-intro>p:last-child{color:#40596d!important}
+
+
+/* Editorial note placed directly after the discovery cards on the cinema page. */
+.cinema-oscars-editorial{max-width:1180px;margin:0 auto 42px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(240px,0.9fr) minmax(0,1.1fr);gap:clamp(20px,3vw,36px);align-items:center;background:linear-gradient(115deg,#101b29,#142d42);border:1px solid rgba(255,255,255,.12);border-radius:12px;color:#f4f7fb}
+.cinema-oscars-editorial .featured-person-image{min-width:0}
+.cinema-oscars-editorial .featured-person-image img{display:block;width:100%;height:clamp(210px,28vw,330px);object-fit:cover;border-radius:8px}
+.cinema-oscars-editorial .featured-person-copy{min-width:0}
+.cinema-oscars-editorial .featured-person-copy h3{margin:.35rem 0 .7rem;font-size:clamp(1.35rem,2.5vw,2rem);line-height:1.2;color:#fff}
+.cinema-oscars-editorial .featured-person-copy p{line-height:1.7;color:#d4dfeb}
+.cinema-oscars-editorial .featured-person-copy .featured-role{font-weight:600;color:#edf3f9}
+.cinema-oscars-editorial .image-credit{display:block;margin-top:12px;color:#b9c8d8;font-size:.72rem;line-height:1.5}
+@media(max-width:700px){.cinema-oscars-editorial{grid-template-columns:1fr;margin:0 16px 30px;padding:16px}.cinema-oscars-editorial .featured-person-image img{height:220px}}
