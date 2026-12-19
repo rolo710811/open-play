@@ -86,6 +86,8 @@ if(main){
  observer.observe(main,{childList:true,subtree:true});
 }
 
+}
+
 const sportsPaths=["sports.html","sports-archive.html","soccer.html","american-football.html","college-football.html","basketball.html","college-basketball.html","baseball.html","tennis.html","formula-1.html","ufc.html","boxing.html"];
 if(sportsPaths.includes(path)){
  const promo=document.createElement("section");promo.className="sports-challenge-promo";promo.setAttribute("aria-labelledby","sports-challenge-promo-title");
