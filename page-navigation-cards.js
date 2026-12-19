@@ -6,6 +6,8 @@ const pageFeatureImages={
  "literature.html":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/L.N.Tolstoy_Prokudin-Gorsky_Portrait.jpg?width=1400",alt:"Portrait of writer Leo Tolstoy by Sergei Prokudin-Gorsky.",credit:"Sergei Prokudin-Gorsky · 1908 · Public Domain Mark 1.0",url:"https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky_Portrait.jpg"},
  "cinema.html":{src:"https://commons.wikimedia.org/wiki/Special:FilePath/Old%20film%20projector.jpg?width=1400",alt:"Historic film projector representing the history of cinema.",credit:"Shyamal · Wikimedia Commons · CC0 1.0",url:"https://commons.wikimedia.org/wiki/File:Old_film_projector.jpg"}
 };
+const featureStyle=document.createElement("style");featureStyle.textContent=".page-feature-image{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,76px) 30px;background:linear-gradient(115deg,#101b29,#142d42)}.page-feature-image img{display:block;width:100%;height:clamp(190px,32vw,360px);object-fit:cover;border-radius:8px;border:1px solid #ffffff28}.page-feature-image-credit{margin-top:8px;color:#b8c8d6;font-size:10px;line-height:1.5}.page-feature-image-credit a{color:#c6dff3;text-decoration:underline}html.light-mode .page-feature-image{background:linear-gradient(115deg,#eaf2f8,#dce8f0)}html.light-mode .page-feature-image-credit{color:#526579}html.light-mode .page-feature-image-credit a{color:#294d6b}@media(max-width:700px){.page-feature-image{padding:0 18px 24px}.page-feature-image img{height:220px}}";
+document.head.appendChild(featureStyle);
 const feature=pageFeatureImages[path];
 if(feature&&!document.querySelector("main .featured-person-image,main .page-feature-image")){
  const intro=document.querySelector("main .thematic-page-intro,main .lit-hero,main .soccer-hero");
