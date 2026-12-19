@@ -84,13 +84,15 @@ function render(posts,translations){
    if(!translated){const note=document.createElement("small");note.className="op-editorial-original";note.textContent=t.read+": "+(post.source_language==="es"?t.es:t.en);copy.append(note);}
    article.append(copy);
   }else if(section==="literature"){
-   article=document.createElement("article");article.className="lit-author op-editorial-literature-entry";
-   const label=document.createElement("span");label.className="lit-author-no";label.textContent=post.category||"OPEN PLAY";article.append(label);
-   const copy=document.createElement("div");
-   if(post.cover_image_url){const media=document.createElement("div");media.className="op-editorial-literature-image";makeImage(media,post);copy.append(media);}
+   article=document.createElement("article");article.className="featured-person-card leo-featured-card op-editorial-literature-entry";
+   if(post.cover_image_url){const media=document.createElement("div");media.className="featured-person-image";makeImage(media,post);article.append(media);}
+   const copy=document.createElement("div");copy.className="featured-person-copy";
+   const label=document.createElement("p");label.className="eyebrow red";label.textContent=post.category||"OPEN PLAY · LITERATURE";copy.append(label);
    const h=document.createElement("h3");h.textContent=titleText||"";copy.append(h);
-   if(excerptText){const p=document.createElement("p");p.className="lit-author-meta";p.textContent=excerptText;copy.append(p);}
+   if(excerptText){const p=document.createElement("p");p.className="featured-role";p.textContent=excerptText;copy.append(p);}
    makeBody(copy,post,translated);
+   if(post.cover_image_credit){const credit=document.createElement("small");credit.className="image-credit op-editorial-image-credit";credit.append(document.createTextNode(post.cover_image_credit+" "));if(post.cover_image_credit_url){const source=document.createElement("a");source.href=post.cover_image_credit_url;source.target="_blank";source.rel="noopener noreferrer";source.textContent=current==="es"?"Consultar fotografía y licencia":"View photo and licence";credit.append(source);}copy.append(credit);}
+   if(post.further_reading_url){const more=document.createElement("a");more.className="btn btn-red op-editorial-further-reading";more.href=post.further_reading_url;more.textContent=post.further_reading_label||(current==="es"?"Leer la nota completa →":"Read the full note →");copy.append(more);}
    if(!translated){const note=document.createElement("small");note.className="op-editorial-original";note.textContent=t.read+": "+(post.source_language==="es"?t.es:t.en);copy.append(note);}
    article.append(copy);
   }else if(section==="sports"){
