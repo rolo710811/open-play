@@ -74,7 +74,7 @@
     card(["Google Fonts Knowledge","Guías abiertas para aprender tipografía, familias tipográficas y uso de fuentes.","https://fonts.google.com/knowledge"],"TIPO")+
     '</div></section>'+
     '<p class="disclaimer">OPEN PLAY ofrece una selección editorial para aprender y descubrir. Los enlaces conducen a fuentes externas; los contenidos, marcas, imágenes y derechos pertenecen a sus respectivos titulares. Antes de reutilizar una obra, consulta siempre su ficha y licencia.</p>';
-  design.insertAdjacentHTML("beforeend", '<div class="op-editorial-host op-editorial-host-design" data-editorial-host="design" aria-live="polite"></div>');
+  /* The Design page keeps its single curated feature note; no second live editorial note below it. */
   const tech = document.createElement("section");
   tech.className = "section curated-design";
   tech.id = "tecnologia-arte";
