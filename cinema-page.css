@@ -70,3 +70,11 @@
 /* Editorial notes: match OPEN PLAY's clean, readable note treatment. */
 .cinema-page .cinema-note{display:block;max-width:1120px;margin:30px auto 42px!important;padding:clamp(22px,3.2vw,38px)!important;border:1px solid #355675!important;border-left:4px solid #8fc5ed!important;border-radius:8px!important;background:linear-gradient(125deg,#142d43,#0d1b2b 78%)!important;color:#dce8f2!important;font-size:14px!important;line-height:1.9!important;box-sizing:border-box}
 @media(max-width:760px){.cinema-page .cinema-note{margin:22px 14px 30px!important;padding:20px 18px!important}}
+
+
+/* Cinema introduction — editorial note treatment consistent with OPEN PLAY sections. */
+.cinema-page .cinema-intro{max-width:1120px;margin:30px auto 42px!important;padding:clamp(22px,3.2vw,38px)!important;border:1px solid #355675!important;border-left:4px solid #8fc5ed!important;border-radius:8px!important;background:linear-gradient(125deg,#142d43,#0d1b2b 78%)!important;box-sizing:border-box}
+.cinema-page .cinema-intro h2{margin:10px 0 14px!important;font:600 clamp(27px,3.4vw,40px)/1.16 "Space Grotesk"!important;letter-spacing:-.045em!important;color:#f1f6fc!important}
+.cinema-page .cinema-intro h2 em{font:italic 400 .72em Georgia,serif!important;color:#a8c9e2!important}
+.cinema-page .cinema-intro>p:last-child{max-width:940px!important;margin:0!important;color:#dce8f2!important;font-size:14px!important;line-height:1.9!important}
+@media(max-width:760px){.cinema-page .cinema-intro{margin:22px 14px 30px!important;padding:20px 18px!important}.cinema-page .cinema-intro h2{font-size:clamp(25px,7vw,32px)!important}.cinema-page .cinema-intro>p:last-child{font-size:13px!important;line-height:1.8!important}}
