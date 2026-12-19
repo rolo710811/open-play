@@ -57,6 +57,12 @@ if(discoveryAnchor)discoveryAnchor.insertAdjacentElement("afterend",section);els
 const main=document.querySelector("main");
 if(main){
  const positionPrimaryNotes=()=>{
+  const literatureNote=main.querySelector("#literature-content .leo-featured-card");
+  if(literatureNote){
+   const existing=main.querySelector(":scope > .lit-tolstoy-feature");
+   if(existing&&existing!==literatureNote)existing.replaceWith(literatureNote);
+   else if(!existing)section.insertAdjacentElement("afterend",literatureNote);
+  }
   const selectors=[
    ".design-reading-feature",
    ".lit-tolstoy-feature",
