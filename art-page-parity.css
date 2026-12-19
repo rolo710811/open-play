@@ -1,88 +1,188 @@
+/* OPEN PLAY — page-scoped visual parity with the actual Art & Culture page.
+   This file is loaded only by Literature and Cinema. Do not move these rules to global CSS. */
 
-/* FINAL OVERRIDE: mirror the actual Art page visual system.
-   Loaded at the end of each page so generated inline page styles cannot override it. */
-body.literature-page>header.topbar,body.cinema-page>header.topbar{
- height:auto!important;min-height:76px!important;padding:12px 5.5%!important;
- display:flex!important;align-items:center!important;flex-wrap:wrap!important;
- gap:10px 24px!important;position:sticky!important;top:0!important;z-index:1000!important;
- background:linear-gradient(180deg,#f8fbfe 0%,#e4edf5 100%)!important;
- border-bottom:1px solid #cbd9e6!important;box-shadow:0 8px 24px rgba(48,76,103,.08)!important;
- color:#263b50!important;backdrop-filter:blur(14px)!important;box-sizing:border-box!important;
+/* Shared dark-blue header palette used by Art & Culture. The page class raises
+   specificity above the runtime header rules in site-responsive.js. */
+html body.soccer-page.literature-page>header.topbar,
+html body.soccer-page.cinema-page>header.topbar,
+html body.literature-page>header.topbar.op-injected-nav,
+html body.cinema-page>header.topbar.op-injected-nav{
+  background:rgba(8,19,33,.97)!important;
+  color:#eaf3fb!important;
+  border-bottom:1px solid #355675!important;
+  box-shadow:0 8px 28px rgba(0,0,0,.24)!important;
+  backdrop-filter:blur(14px)!important;
 }
-body.literature-page>header.topbar .brand,body.cinema-page>header.topbar .brand{color:#263b50!important}
-body.literature-page>header.topbar .brand span,body.cinema-page>header.topbar .brand span{color:#263b50!important}
-body.literature-page>header.topbar .brand b,body.literature-page>header.topbar .brand i,
-body.cinema-page>header.topbar .brand b,body.cinema-page>header.topbar .brand i{color:#6f94b8!important}
-body.literature-page>header.topbar .main-nav,body.cinema-page>header.topbar .main-nav{
- display:flex!important;align-items:center!important;gap:clamp(10px,1.15vw,20px)!important;
- flex:1 1 560px!important;min-width:0!important;flex-wrap:nowrap!important;
- background:transparent!important;border:0!important;padding:0!important;margin:0!important;
+html body.literature-page>header.topbar .brand,
+html body.cinema-page>header.topbar .brand{color:#f1f6fc!important}
+html body.literature-page>header.topbar .brand span,
+html body.cinema-page>header.topbar .brand span{color:#f1f6fc!important}
+html body.literature-page>header.topbar .brand b,
+html body.literature-page>header.topbar .brand i,
+html body.cinema-page>header.topbar .brand b,
+html body.cinema-page>header.topbar .brand i{color:#8fc5ed!important}
+html body.literature-page>header.topbar .main-nav>a,
+html body.literature-page>header.topbar .main-nav>.nav-group>summary,
+html body.cinema-page>header.topbar .main-nav>a,
+html body.cinema-page>header.topbar .main-nav>.nav-group>summary{
+  color:#d7e6f3!important;
+  background:transparent!important;
+  border:0!important;
 }
-body.literature-page>header.topbar .main-nav>a,
-body.literature-page>header.topbar .main-nav>.nav-group>summary,
-body.cinema-page>header.topbar .main-nav>a,
-body.cinema-page>header.topbar .main-nav>.nav-group>summary{
- color:#263b50!important;font-size:clamp(10px,.86vw,13px)!important;
- font-weight:700!important;white-space:nowrap!important;background:transparent!important;border:0!important;
+html body.literature-page>header.topbar .main-nav>a:hover,
+html body.literature-page>header.topbar .main-nav>.nav-group>summary:hover,
+html body.cinema-page>header.topbar .main-nav>a:hover,
+html body.cinema-page>header.topbar .main-nav>.nav-group>summary:hover{color:#fff!important}
+html body.literature-page>header.topbar .main-nav .nav-menu,
+html body.cinema-page>header.topbar .main-nav .nav-menu{
+  background:#13263a!important;border:1px solid #355675!important;
+  box-shadow:0 16px 36px rgba(0,0,0,.38)!important;
 }
-body.literature-page>header.topbar .main-nav a:hover,body.literature-page>header.topbar .main-nav summary:hover,
-body.cinema-page>header.topbar .main-nav a:hover,body.cinema-page>header.topbar .main-nav summary:hover{color:#527da4!important}
-body.literature-page>header.topbar .main-nav .nav-menu,
-body.cinema-page>header.topbar .main-nav .nav-menu{background:#f8fbfe!important;border:1px solid #cbd9e6!important;border-radius:9px!important;box-shadow:0 14px 34px rgba(26,53,78,.2)!important}
-body.literature-page>header.topbar .main-nav .nav-menu a,
-body.cinema-page>header.topbar .main-nav .nav-menu a{color:#263b50!important;border:1px solid #dce6ef!important}
-body.literature-page>header.topbar .main-nav .nav-donate,
-body.cinema-page>header.topbar .main-nav .nav-donate{background:#527da4!important;color:#fff!important;border-radius:6px!important;padding:7px 11px!important}
-body.literature-page>header.topbar .search-wrap,body.cinema-page>header.topbar .search-wrap{background:#edf3f8!important;border-color:#cbd9e6!important;color:#527da4!important}
-body.literature-page>header.topbar .search-wrap input,body.cinema-page>header.topbar .search-wrap input{color:#263b50!important}
-body.literature-page>header.topbar .language-option,body.literature-page>header.topbar .install-app-button,
-body.cinema-page>header.topbar .language-option,body.cinema-page>header.topbar .install-app-button{background:#f8fbfe!important;color:#365b7c!important;border:1px solid #cbd9e6!important}
-body.literature-page>header.topbar .language-option.is-active,
-body.cinema-page>header.topbar .language-option.is-active{background:#527da4!important;color:#fff!important;border-color:#527da4!important}
-/* Art's service-card palette and surface, adapted to the existing page card markup. */
-body.literature-page .lit-genre,body.literature-page .lit-period,body.literature-page .lit-resource,
-body.cinema-page .cinema-card{
- background:#f8fbfe!important;color:#263b50!important;border:1px solid #d1deea!important;
- border-radius:10px!important;box-shadow:0 8px 24px rgba(48,76,103,.07)!important;
+html body.literature-page>header.topbar .main-nav .nav-menu a,
+html body.cinema-page>header.topbar .main-nav .nav-menu a{
+  color:#dceafa!important;background:transparent!important;border-color:#294762!important;
 }
-body.literature-page .lit-genre h3,body.literature-page .lit-period h3,
-body.literature-page .lit-resource strong,body.cinema-page .cinema-card h3{color:#263b50!important}
-body.literature-page .lit-genre>p,body.literature-page .lit-period p,
-body.literature-page .lit-resource small,body.cinema-page .cinema-card p,
-body.cinema-page .cinema-card small{color:#5e7184!important}
-body.literature-page .lit-index,body.literature-page .lit-period>span,
-body.literature-page .lit-resource>span,body.cinema-page .cinema-card-no{color:#6f94b8!important}
-body.literature-page .lit-genre:before,body.cinema-page .cinema-card:before{background:#91aaa0!important}
-body.literature-page .lit-book-list,body.literature-page .lit-book,
-body.literature-page .lit-author,body.literature-page .lit-author-subhead,
-body.cinema-page .cinema-card small{border-color:#d1deea!important}
-body.literature-page .lit-editorial-note,body.cinema-page .cinema-note{
- display:block!important;max-width:1080px!important;margin:28px auto 34px!important;
- padding:clamp(22px,3vw,34px)!important;box-sizing:border-box!important;
- background:#f8fbfe!important;color:#263b50!important;border:1px solid #d1deea!important;
- border-left:4px solid #91aaa0!important;border-radius:10px!important;
- box-shadow:0 8px 24px rgba(48,76,103,.07)!important;
+html body.literature-page>header.topbar .main-nav .nav-menu a:hover,
+html body.cinema-page>header.topbar .main-nav .nav-menu a:hover{
+  background:#1d3a55!important;color:#fff!important;
 }
-body.literature-page .lit-editorial-note h2{color:#263b50!important}
-body.literature-page .lit-editorial-note p,body.cinema-page .cinema-note{color:#5e7184!important;font-size:14px!important;line-height:1.85!important}
-body.literature-page .lit-genre:hover,body.literature-page .lit-period:hover,
-body.literature-page .lit-resource:hover,body.cinema-page .cinema-card:hover{
- background:#fff!important;border-color:#9bb7d1!important;transform:translateY(-2px)!important;
+html body.literature-page>header.topbar .main-nav .nav-donate,
+html body.cinema-page>header.topbar .main-nav .nav-donate{
+  background:linear-gradient(135deg,#8fc5ed,#5f9bc7)!important;
+  color:#102235!important;border:1px solid #b9dcf5!important;border-radius:5px!important;
 }
+html body.literature-page>header.topbar .search-wrap,
+html body.cinema-page>header.topbar .search-wrap{
+  background:#13263a!important;color:#eaf3fb!important;border-color:#456987!important;
+}
+html body.literature-page>header.topbar .search-wrap input,
+html body.cinema-page>header.topbar .search-wrap input{color:#eaf3fb!important}
+html body.literature-page>header.topbar .language-option,
+html body.literature-page>header.topbar .install-app-button,
+html body.cinema-page>header.topbar .language-option,
+html body.cinema-page>header.topbar .install-app-button{
+  background:#172c42!important;color:#c8d7e5!important;border:1px solid #456987!important;
+}
+html body.literature-page>header.topbar .language-option.is-active,
+html body.cinema-page>header.topbar .language-option.is-active{
+  background:#315f87!important;color:#fff!important;border-color:#6b9bc4!important;
+}
+html body.literature-page>header.topbar .mobile-nav-toggle,
+html body.cinema-page>header.topbar .mobile-nav-toggle{
+  background:#172c42!important;color:#f1f6fc!important;border-color:#456987!important;
+}
+
+/* Literature and Cinema cards now use the same dark-blue service-card surface
+   as the resource cards on Art & Culture. */
+html body.literature-page .lit-genre,
+html body.literature-page .lit-period,
+html body.literature-page .lit-resource,
+html body.cinema-page .cinema-card{
+  background:#13263a!important;color:#f1f6fc!important;
+  border:1px solid #355675!important;border-radius:10px!important;
+  box-shadow:0 8px 24px rgba(0,0,0,.18)!important;
+}
+html body.literature-page .lit-genre h3,
+html body.literature-page .lit-period h3,
+html body.literature-page .lit-resource strong,
+html body.cinema-page .cinema-card h3{color:#f1f6fc!important}
+html body.literature-page .lit-genre>p,
+html body.literature-page .lit-period p,
+html body.literature-page .lit-resource small,
+html body.cinema-page .cinema-card p,
+html body.cinema-page .cinema-card small{color:#d2dfeb!important}
+html body.literature-page .lit-index,
+html body.literature-page .lit-period>span,
+html body.literature-page .lit-resource>span,
+html body.cinema-page .cinema-card-no{color:#8fc5ed!important}
+html body.literature-page .lit-genre:before,
+html body.cinema-page .cinema-card:before{background:#8fc5ed!important}
+html body.literature-page .lit-book-list,
+html body.literature-page .lit-book,
+html body.literature-page .lit-author,
+html body.literature-page .lit-author-subhead,
+html body.cinema-page .cinema-card small{border-color:#355675!important}
+html body.literature-page .lit-book strong,
+html body.literature-page .lit-author h3,
+html body.literature-page .lit-period h3,
+html body.literature-page .lit-resource strong{color:#f1f6fc!important}
+html body.literature-page .lit-book p,
+html body.literature-page .lit-author p,
+html body.literature-page .lit-author small,
+html body.literature-page .lit-period p,
+html body.literature-page .lit-resource small{color:#d2dfeb!important}
+
+/* Page-specific editorial notes: dark, readable, padded and consistent with Art. */
+html body.literature-page .lit-editorial-note,
+html body.cinema-page .cinema-note{
+  display:block!important;max-width:1120px!important;
+  margin:30px auto 38px!important;padding:clamp(24px,3.5vw,42px)!important;
+  box-sizing:border-box!important;background:#13263a!important;color:#d2dfeb!important;
+  border:1px solid #355675!important;border-left:4px solid #8fc5ed!important;
+  border-radius:10px!important;box-shadow:0 8px 24px rgba(0,0,0,.18)!important;
+}
+html body.literature-page .lit-editorial-note h2{color:#f1f6fc!important}
+html body.literature-page .lit-editorial-note p,
+html body.cinema-page .cinema-note p{
+  color:#d2dfeb!important;font-size:14px!important;line-height:1.85!important;
+}
+
+/* Dynamic editorial entries share the Art page's featured-person card layout. */
+html body.literature-page .op-editorial-unified-card,
+html body.cinema-page .op-editorial-unified-card{
+  display:grid!important;grid-template-columns:minmax(280px,.92fr) 1.08fr!important;
+  gap:34px!important;align-items:stretch!important;min-height:0!important;
+  margin:24px 0!important;padding:22px!important;overflow:hidden!important;
+  background:#13263a!important;color:#d2dfeb!important;
+  border:1px solid #355675!important;border-radius:12px!important;
+  box-shadow:0 8px 24px rgba(0,0,0,.18)!important;
+}
+html body.literature-page .op-editorial-unified-card .op-editorial-unified-image,
+html body.cinema-page .op-editorial-unified-card .op-editorial-unified-image{
+  min-height:300px!important;height:100%!important;margin:0!important;border-radius:8px!important;
+}
+html body.literature-page .op-editorial-unified-card .op-editorial-unified-image img,
+html body.cinema-page .op-editorial-unified-card .op-editorial-unified-image img{
+  display:block!important;width:100%!important;height:100%!important;min-height:300px!important;object-fit:cover!important;
+}
+html body.literature-page .op-editorial-unified-copy,
+html body.cinema-page .op-editorial-unified-copy{
+  min-width:0!important;padding:12px 8px!important;gap:12px!important;
+}
+html body.literature-page .op-editorial-unified-copy h3,
+html body.cinema-page .op-editorial-unified-copy h3{color:#f1f6fc!important}
+html body.literature-page .op-editorial-unified-copy p,
+html body.cinema-page .op-editorial-unified-copy p{color:#d2dfeb!important;line-height:1.8!important}
+html body.literature-page .op-editorial-unified-copy .featured-role,
+html body.cinema-page .op-editorial-unified-copy .featured-role{color:#a9c6dc!important}
+html body.literature-page .op-editorial-unified-copy .op-editorial-image-credit,
+html body.cinema-page .op-editorial-unified-copy .op-editorial-image-credit,
+html body.literature-page .op-editorial-unified-copy .op-editorial-original,
+html body.cinema-page .op-editorial-unified-copy .op-editorial-original{
+  color:#aebdca!important;font-size:10px!important;font-weight:400!important;
+}
+html body.literature-page .op-editorial-unified-heading h2,
+html body.cinema-page .op-editorial-unified-heading h2{color:#f1f6fc!important}
+html body.literature-page .op-editorial-unified-heading,
+html body.cinema-page .op-editorial-unified-heading{border-color:#355675!important}
+
 @media(max-width:1000px){
- body.literature-page>header.topbar,body.cinema-page>header.topbar{gap:10px 14px!important}
- body.literature-page>header.topbar .main-nav,body.cinema-page>header.topbar .main-nav{gap:8px!important;overflow-x:auto!important}
+  html body.literature-page .op-editorial-unified-card,
+  html body.cinema-page .op-editorial-unified-card{grid-template-columns:minmax(220px,.9fr) 1.1fr!important;gap:22px!important}
 }
-@media(max-width:700px){
- body.literature-page>header.topbar,body.cinema-page>header.topbar{padding:12px 5%!important;gap:10px!important}
- body.literature-page>header.topbar .main-nav,body.cinema-page>header.topbar .main-nav{
-  display:flex!important;flex:0 0 100%!important;flex-wrap:wrap!important;overflow:visible!important;
-  order:6!important;gap:6px 17px!important;padding:6px 0 2px!important;
- }
- body.literature-page>header.topbar .main-nav>a,body.literature-page>header.topbar .main-nav>.nav-group>summary,
- body.cinema-page>header.topbar .main-nav>a,body.cinema-page>header.topbar .main-nav>.nav-group>summary{
-  color:#263b50!important;font-size:12px!important;padding:8px 0!important;
- }
- body.literature-page .lit-editorial-note,body.cinema-page .cinema-note{margin:20px 16px 26px!important;padding:20px 18px!important}
- body.literature-page .lit-genre-grid,body.cinema-page .cinema-card-grid{grid-template-columns:1fr!important;gap:14px!important}
+@media(max-width:760px){
+  html body.literature-page>header.topbar,
+  html body.cinema-page>header.topbar{gap:10px 14px!important}
+  html body.literature-page .op-editorial-unified-card,
+  html body.cinema-page .op-editorial-unified-card{grid-template-columns:1fr!important;gap:14px!important;padding:14px!important}
+  html body.literature-page .op-editorial-unified-card .op-editorial-unified-image,
+  html body.cinema-page .op-editorial-unified-card .op-editorial-unified-image,
+  html body.literature-page .op-editorial-unified-card .op-editorial-unified-image img,
+  html body.cinema-page .op-editorial-unified-card .op-editorial-unified-image img{
+    min-height:0!important;height:auto!important;max-height:340px!important;aspect-ratio:16/9!important;
+  }
+  html body.literature-page .lit-editorial-note,
+  html body.cinema-page .cinema-note{margin:20px 16px 26px!important;padding:20px 18px!important}
+  html body.literature-page .lit-genre-grid,
+  html body.cinema-page .cinema-card-grid{grid-template-columns:1fr!important;gap:14px!important}
 }
