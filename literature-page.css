@@ -85,3 +85,18 @@ html.light-mode .lit-tolstoy-feature{background:linear-gradient(130deg,#e5eef5,#
 /* Literature: keep photographs only in the OPEN PLAY discovery cards. */
 .literature-page .lit-tolstoy-feature{grid-template-columns:minmax(0,1fr)}
 .literature-page .lit-tolstoy-image{display:none!important}
+
+/* Literature discovery cards: ensure their image layer sits above the card background. */
+.literature-page .page-discovery-cards .op-nav-card{background:#152b40!important}
+.literature-page .page-discovery-cards .op-nav-card img{z-index:0!important}
+.literature-page .page-discovery-cards .op-nav-card:after{z-index:1!important}
+.literature-page .page-discovery-cards .op-nav-card>span{position:relative;z-index:2}
+/* Tolstoy is presented as a text-led editorial note, consistent with the page's other notes. */
+.literature-page .lit-tolstoy-feature{display:block!important;max-width:1120px!important;margin:32px auto 48px!important;padding:clamp(24px,3.5vw,42px)!important;border:1px solid #355675!important;border-left:4px solid #8fc5ed!important;border-radius:8px!important;background:linear-gradient(125deg,#142d43,#0d1b2b 78%)!important}
+.literature-page .lit-tolstoy-copy{display:block!important;max-width:900px!important;padding:0!important}
+.literature-page .lit-tolstoy-copy h2{max-width:850px!important;font-size:clamp(26px,3.2vw,38px)!important;line-height:1.18!important;margin:0 0 18px!important}
+.literature-page .lit-tolstoy-copy p:not(.lit-eyebrow){font-size:14px!important;line-height:1.9!important;color:#dce8f2!important}
+@media(max-width:760px){.literature-page .lit-tolstoy-feature{margin:22px 14px 30px!important;padding:20px 18px!important}}
+html.light-mode .literature-page .lit-tolstoy-feature{background:linear-gradient(125deg,#e5eef5,#f4f8fb)!important;border-color:#c5d5e0!important}
+html.light-mode .literature-page .lit-tolstoy-copy h2{color:#172b3c!important}
+html.light-mode .literature-page .lit-tolstoy-copy p:not(.lit-eyebrow){color:#40596d!important}
