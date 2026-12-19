@@ -9,8 +9,20 @@
 <meta name="twitter:card" content="summary"><link rel="icon" href="icons/open-play.svg?v=20261206-blue" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261219-unified-pages6"><link rel="stylesheet" href="culture-experience.css?v=20261209-style-revert1"><link rel="stylesheet" href="open-play-blue-theme.css?v=20261206-art-contrast2"><link rel="stylesheet" href="site-responsive.css?v=20261215-dropdownfit1"><link rel="stylesheet" href="privacy-consent.css?v=20261215-mobilefix1">
+
+<style id="tolstoy-page-header-style">
+/* Header replica scoped only to the internal Tolstoy article */
+.tolstoy-article-page .topbar{position:sticky;top:0;z-index:100;}
+.tolstoy-article-page .main-nav{align-items:center;}
+.tolstoy-article-page .main-nav .nav-group{display:flex;flex-direction:column;align-items:stretch;position:relative;}
+.tolstoy-article-page .main-nav .nav-group>summary{width:max-content;cursor:pointer;}
+.tolstoy-article-page .main-nav .nav-group>.nav-menu{position:static!important;display:none!important;grid-template-columns:1fr!important;grid-auto-flow:row!important;gap:2px;width:100%;min-width:230px;margin:4px 0 8px;padding:7px;background:#171717;border:1px solid #ffffff24;border-radius:7px;box-shadow:0 10px 24px #0008;}
+.tolstoy-article-page .main-nav .nav-group[open]>.nav-menu{display:grid!important;}
+.tolstoy-article-page .main-nav .nav-menu a{display:block!important;width:100%;padding:11px 12px;text-align:left;white-space:normal;border-radius:4px;}
+@media(max-width:700px){.tolstoy-article-page .main-nav{align-items:stretch;}.tolstoy-article-page .main-nav .nav-group{width:100%;flex-basis:100%;}.tolstoy-article-page .main-nav .nav-group>summary{width:100%;}.tolstoy-article-page .main-nav .nav-group>.nav-menu{width:100%;min-width:0;margin:3px 0 8px;}}
+</style>
 </head>
-<body>
+<body class="tolstoy-article-page">
 <div class="accessibility-tools"><button id="accessibility-toggle" class="accessibility-toggle" type="button" aria-expanded="false" aria-controls="accessibility-panel"><span aria-hidden="true">◉</span> <span>Accesibilidad</span></button><section id="accessibility-panel" class="accessibility-panel" aria-label="Preferencias de accesibilidad" aria-labelledby="accessibility-heading" hidden><h2 id="accessibility-heading">Personaliza tu experiencia</h2><label for="font-size-setting">Tamaño del texto</label><select id="font-size-setting"><option value="normal">Normal</option><option value="large">Grande</option><option value="xlarge">Muy grande</option></select><label class="setting-check"><input id="contrast-setting" type="checkbox"> Alto contraste</label><label class="setting-check"><input id="spacing-setting" type="checkbox"> Mayor espaciado de lectura</label><label class="setting-check"><input id="light-setting" type="checkbox"> Modo claro</label><label class="setting-check"><input id="underline-setting" type="checkbox"> Subrayar enlaces</label><label class="setting-check"><input id="motion-setting" type="checkbox"> Reducir movimiento</label><button type="button" id="reset-accessibility" class="reset-accessibility">Restablecer preferencias</button></section></div>
 <a class="skip-link" href="#inicio">Saltar al contenido</a>
 <header class="topbar">
