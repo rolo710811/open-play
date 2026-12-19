@@ -97,7 +97,7 @@ async function init(){
   const visiblePosts=section==="literature"
     ?posts.filter(post=>{
       const translated=translationMap.get(post.id);
-      return !/tolst(?:oy|ói|oj)/i.test([
+      return !/tolst(?:oy|oi|ói|oj)/i.test([
         post.title,post.excerpt,post.body,
         translated?.title,translated?.excerpt,translated?.body
       ].filter(Boolean).join(" "));
