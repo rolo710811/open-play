@@ -1,2 +1,58 @@
-(() => { const nav=[...document.querySelectorAll(".cinema-subnav a[data-en][data-es]")]; const edition=document.querySelector("[data-cinema-edition]"); const setLang=lang=>{const contentLang=lang==="es"?"es":"en";document.documentElement.lang=lang;document.querySelectorAll("[data-panel]").forEach(panel=>{panel.hidden=panel.dataset.panel!==contentLang});nav.forEach(a=>{a.setAttribute("href",a.getAttribute("data-"+contentLang));a.textContent=a.getAttribute("data-label-"+lang)||(a.getAttribute("data-label-"+contentLang))});if(edition)edition.textContent=({es:"OPEN PLAY · EDICIÓN BILINGÜE",en:"OPEN PLAY · BILINGUAL EDITION",it:"OPEN PLAY · EDIZIONE BILINGUE",fr:"OPEN PLAY · ÉDITION BILINGUE","pt-BR":"OPEN PLAY · EDIÇÃO BILÍNGUE",de:"OPEN PLAY · BILINGUALE AUSGABE"})[lang];const footerLinks=document.querySelectorAll(".soccer-footer a");if(footerLinks[1])footerLinks[1].textContent=({es:"Volver a Video y Cine ↗",en:"Return to Video & Cinema ↗",it:"Torna a Video e Cinema ↗",fr:"Retour à Vidéo et Cinéma ↗","pt-BR":"Voltar a Vídeo e Cinema ↗",de:"Zurück zu Video und Kino ↗"})[lang];if(footerLinks[2])footerLinks[2].textContent=({es:"Volver arriba ↑",en:"Back to top ↑",it:"Torna all’inizio ↑",fr:"Retour en haut ↑","pt-BR":"Voltar ao topo ↑",de:"Zurück nach oben ↑"})[lang];document.querySelectorAll(".cinema-language-tools [data-language]").forEach(button=>{const active=button.dataset.language===lang;button.classList.toggle("is-active",active);button.setAttribute("aria-pressed",String(active))})}; let saved="en"; try{saved=localStorage.getItem("openPlayLanguage")||"en"}catch{} if(saved==="pt")saved="pt-BR"; setLang(["es","en","it","fr","pt-BR","de"].includes(saved)?saved:"en"); document.querySelectorAll(".cinema-language-tools [data-language]").forEach(button=>button.addEventListener("click",()=>{setLang(button.dataset.language);try{localStorage.setItem("openPlayLanguage",button.dataset.language)}catch{}})); document.querySelectorAll("[data-panel]").forEach(panel=>{const input=panel.querySelector(".cinema-search");if(!input)return;const cards=[...panel.querySelectorAll(".cinema-card")];const count=panel.querySelector(".cinema-search-count");const update=()=>{const q=input.value.trim().toLocaleLowerCase();let visible=0;cards.forEach(card=>{const hay=(card.innerText+" "+(card.dataset.search||"")).toLocaleLowerCase();const show=!q||hay.includes(q);card.classList.toggle("cinema-search-hidden",!show);if(show)visible++;});if(count)count.textContent=q?(visible+" "+(panel.lang==="es"?"historias encontradas":"stories found")):(panel.lang==="es"?"Explora todas las historias":"Explore all stories");};input.addEventListener("input",update);panel.querySelectorAll("[data-language]").forEach(button=>button.addEventListener("click",()=>{input.value="";update()}));update();});
+(() => {
+  const nav = [...document.querySelectorAll(".cinema-subnav a[data-en][data-es]")];
+  const setPanelsForLanguage = (language) => {
+    const contentLanguage = language === "es" ? "es" : "en";
+    document.querySelectorAll("[data-panel]").forEach(panel => {
+      panel.hidden = panel.dataset.panel !== contentLanguage;
+    });
+    nav.forEach(link => {
+      link.setAttribute("href", link.getAttribute("data-" + contentLanguage));
+      link.textContent = link.getAttribute("data-label-" + language) ||
+        link.getAttribute("data-label-" + contentLanguage);
+    });
+    const footerLinks = document.querySelectorAll(".soccer-footer a");
+    const footerText = {
+      es: ["Volver a Video y Cine ↗", "Volver arriba ↑"],
+      en: ["Return to Video & Cinema ↗", "Back to top ↑"],
+      it: ["Torna a Video e Cinema ↗", "Torna all’inizio ↑"],
+      fr: ["Retour à Vidéo et Cinéma ↗", "Retour en haut ↑"],
+      pt: ["Voltar a Vídeo e Cinema ↗", "Voltar ao topo ↑"],
+      de: ["Zurück zu Video und Kino ↗", "Zurück nach oben ↑"]
+    }[language] || ["Return to Video & Cinema ↗", "Back to top ↑"];
+    if (footerLinks[1]) footerLinks[1].textContent = footerText[0];
+    if (footerLinks[2]) footerLinks[2].textContent = footerText[1];
+  };
+
+  let savedLanguage = "es";
+  try { savedLanguage = localStorage.getItem("openPlayLanguage") || "es"; } catch {}
+  setPanelsForLanguage(savedLanguage === "pt-BR" ? "pt" : savedLanguage);
+
+  // The shared site-wide language selector is now the only language control.
+  // Follow its language changes and keep the cinema's ES/EN content panels in sync.
+  new MutationObserver(() => {
+    const language = (document.documentElement.lang || "es").toLowerCase();
+    setPanelsForLanguage(language === "pt-br" ? "pt" : language);
+  }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+
+  document.querySelectorAll("[data-panel]").forEach(panel => {
+    const input = panel.querySelector(".cinema-search");
+    if (!input) return;
+    const cards = [...panel.querySelectorAll(".cinema-card")];
+    const count = panel.querySelector(".cinema-search-count");
+    const update = () => {
+      const query = input.value.trim().toLocaleLowerCase();
+      let visible = 0;
+      cards.forEach(card => {
+        const haystack = (card.innerText + " " + (card.dataset.search || "")).toLocaleLowerCase();
+        const show = !query || haystack.includes(query);
+        card.classList.toggle("cinema-search-hidden", !show);
+        if (show) visible++;
+      });
+      if (count) count.textContent = query
+        ? visible + " " + (panel.lang === "es" ? "historias encontradas" : "stories found")
+        : (panel.lang === "es" ? "Explora todas las historias" : "Explore all stories");
+    };
+    input.addEventListener("input", update);
+    update();
+  });
 })();
