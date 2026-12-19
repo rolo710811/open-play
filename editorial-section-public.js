@@ -91,7 +91,19 @@ async function init(){
   const ids=posts.map(p=>p.id);
   const {data:translations,error:translationError}=await db.from("editorial_translations").select("post_id,language,title,excerpt,body,body_format").in("post_id",ids).eq("language",lang()).eq("status","approved");
   if(translationError)throw translationError;
-  render(posts,new Map((translations||[]).map(t=>[t.post_id,t])));
+  const translationMap=new Map((translations||[]).map(t=>[t.post_id,t]));
+  // Literature already has one curated Tolstoy feature in its page content.
+  // Exclude Tolstoy-related database posts here, before cards are created.
+  const visiblePosts=section==="literature"
+    ?posts.filter(post=>{
+      const translated=translationMap.get(post.id);
+      return !/tolst(?:oy|ói|oj)/i.test([
+        post.title,post.excerpt,post.body,
+        translated?.title,translated?.excerpt,translated?.body
+      ].filter(Boolean).join(" "));
+    })
+    :posts;
+  render(visiblePosts,translationMap);
  }catch(error){console.warn("OPEN PLAY editorial feed:",error);}
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
