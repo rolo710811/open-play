@@ -186,3 +186,94 @@ html body.cinema-page .op-editorial-unified-heading{border-color:#355675!importa
   html body.literature-page .lit-genre-grid,
   html body.cinema-page .cinema-card-grid{grid-template-columns:1fr!important;gap:14px!important}
 }
+
+/* Editorial notes: clear reading rhythm, consistent image/text balance. */
+html body.literature-page .op-editorial-unified-feed,
+html body.cinema-page .op-editorial-unified-feed{width:min(1180px,calc(100% - 40px))!important;margin:46px auto 58px!important}
+html body.literature-page .op-editorial-unified-heading,
+html body.cinema-page .op-editorial-unified-heading{margin:0 0 22px!important;padding:0 0 18px!important;border-bottom:1px solid #355675!important}
+html body.literature-page .op-editorial-unified-heading h2,
+html body.cinema-page .op-editorial-unified-heading h2{margin:4px 0 0!important;font-size:clamp(26px,3.2vw,38px)!important;line-height:1.15!important}
+html body.literature-page .op-editorial-unified-grid,
+html body.cinema-page .op-editorial-unified-grid{display:grid!important;gap:24px!important}
+html body.literature-page .op-editorial-unified-card,
+html body.cinema-page .op-editorial-unified-card{grid-template-columns:minmax(260px,.86fr) minmax(0,1.14fr)!important;align-items:stretch!important;gap:28px!important;margin:0!important;padding:22px!important;min-height:0!important;border-radius:10px!important}
+html body.literature-page .op-editorial-unified-image,
+html body.cinema-page .op-editorial-unified-image{min-height:300px!important;height:100%!important;overflow:hidden!important;border-radius:7px!important}
+html body.literature-page .op-editorial-unified-image img,
+html body.cinema-page .op-editorial-unified-image img{width:100%!important;height:100%!important;min-height:300px!important;object-fit:cover!important;object-position:center!important}
+html body.literature-page .op-editorial-unified-copy,
+html body.cinema-page .op-editorial-unified-copy{display:flex!important;flex-direction:column!important;justify-content:center!important;min-width:0!important;padding:10px 8px!important;gap:12px!important}
+html body.literature-page .op-editorial-unified-copy .eyebrow,
+html body.cinema-page .op-editorial-unified-copy .eyebrow{margin:0 0 2px!important;color:#8fc5ed!important;font-size:10px!important;letter-spacing:.16em!important}
+html body.literature-page .op-editorial-unified-copy h3,
+html body.cinema-page .op-editorial-unified-copy h3{margin:0!important;color:#f1f6fc!important;font-size:clamp(23px,2.5vw,32px)!important;line-height:1.18!important}
+html body.literature-page .op-editorial-unified-copy .featured-role,
+html body.cinema-page .op-editorial-unified-copy .featured-role{margin:0!important;color:#d8e6f1!important;font-size:15px!important;line-height:1.7!important}
+html body.literature-page .op-editorial-body,
+html body.cinema-page .op-editorial-body{display:grid!important;gap:13px!important;margin:0!important;max-width:68ch!important}
+html body.literature-page .op-editorial-body p,
+html body.cinema-page .op-editorial-body p{margin:0!important;color:#c8d8e5!important;font-size:14px!important;line-height:1.9!important}
+html body.literature-page .op-editorial-body h2,
+html body.literature-page .op-editorial-body h3,
+html body.cinema-page .op-editorial-body h2,
+html body.cinema-page .op-editorial-body h3{margin:8px 0 0!important;color:#f1f6fc!important;line-height:1.3!important}
+html body.literature-page .op-editorial-no-image,
+html body.cinema-page .op-editorial-no-image{grid-template-columns:minmax(0,1fr)!important;max-width:920px!important;margin-inline:auto!important}
+html body.literature-page .op-editorial-image-credit,
+html body.cinema-page .op-editorial-image-credit,
+html body.literature-page .op-editorial-original,
+html body.cinema-page .op-editorial-original{margin:8px 0 0!important;color:#9eb4c7!important;font-size:10px!important;font-weight:400!important;line-height:1.5!important}
+
+/* Literature: real, attributed photographs in genre, period and reading-resource cards. */
+html body.literature-page .lit-genre{padding:0 0 24px!important;overflow:hidden!important}
+html body.literature-page .lit-genre>.lit-index,
+html body.literature-page .lit-genre>h3,
+html body.literature-page .lit-genre>p,
+html body.literature-page .lit-genre>.lit-book-list{margin-left:26px!important;margin-right:26px!important}
+html body.literature-page .lit-genre>.lit-index{display:block!important;margin-top:22px!important}
+html body.literature-page .lit-card-image,
+html body.literature-page .lit-period-image,
+html body.literature-page .lit-resource-image{position:relative!important;display:block!important;margin:0!important;padding:0!important;overflow:hidden!important;background:#102338!important;border:0!important}
+html body.literature-page .lit-card-image{height:164px!important}
+html body.literature-page .lit-period-image{height:132px!important;margin:-24px -24px 20px!important}
+html body.literature-page .lit-resource-image{height:104px!important;grid-column:1/-1!important}
+html body.literature-page .lit-card-image img,
+html body.literature-page .lit-period-image img,
+html body.literature-page .lit-resource-image img{display:block!important;width:100%!important;height:100%!important;min-height:0!important;object-fit:cover!important;object-position:center 48%!important}
+html body.literature-page .lit-card-image figcaption,
+html body.literature-page .lit-period-image figcaption,
+html body.literature-page .lit-resource-image figcaption{position:absolute!important;right:7px!important;bottom:7px!important;max-width:calc(100% - 14px)!important;padding:4px 7px!important;border-radius:3px!important;background:rgba(5,15,25,.82)!important;color:#dbe9f4!important;font-size:9px!important;line-height:1.3!important}
+html body.literature-page .lit-card-image figcaption a,
+html body.literature-page .lit-period-image figcaption a,
+html body.literature-page .lit-resource-image figcaption a{color:#e1effa!important;text-decoration:underline!important;text-underline-offset:2px!important}
+html body.literature-page .lit-period{padding:24px!important;overflow:hidden!important}
+html body.literature-page .lit-resource{grid-template-columns:minmax(0,1fr)!important;gap:0!important;padding:0!important;overflow:hidden!important}
+html body.literature-page .lit-resource>span{display:none!important}
+html body.literature-page .lit-resource>div{margin:14px 16px 0!important}
+html body.literature-page .lit-resource>b{margin:12px 16px 15px!important;justify-self:end!important}
+
+/* Cinema: photograph panels on the subject cards, preserving original copy and links. */
+html body.cinema-page .cinema-card{padding:0 26px 24px!important;overflow:hidden!important}
+html body.cinema-page .cinema-card-image{position:relative!important;height:164px!important;margin:0 -26px 20px!important;padding:0!important;overflow:hidden!important;background:#102338!important}
+html body.cinema-page .cinema-card-image img{display:block!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 45%!important}
+html body.cinema-page .cinema-card-image figcaption{position:absolute!important;right:7px!important;bottom:7px!important;max-width:calc(100% - 14px)!important;padding:4px 7px!important;border-radius:3px!important;background:rgba(5,15,25,.82)!important;color:#e1effa!important;font-size:9px!important;line-height:1.3!important}
+html body.cinema-page .cinema-card-image figcaption a{color:#e1effa!important;text-decoration:underline!important;text-underline-offset:2px!important}
+@media(max-width:760px){
+ html body.literature-page .op-editorial-unified-feed,
+ html body.cinema-page .op-editorial-unified-feed{width:calc(100% - 28px)!important;margin:30px auto 42px!important}
+ html body.literature-page .op-editorial-unified-card,
+ html body.cinema-page .op-editorial-unified-card{grid-template-columns:1fr!important;gap:14px!important;padding:14px!important}
+ html body.literature-page .op-editorial-unified-image,
+ html body.cinema-page .op-editorial-unified-image{height:220px!important;min-height:220px!important}
+ html body.literature-page .op-editorial-unified-image img,
+ html body.cinema-page .op-editorial-unified-image img{height:220px!important;min-height:220px!important}
+ html body.literature-page .op-editorial-unified-copy,
+ html body.cinema-page .op-editorial-unified-copy{padding:8px 4px!important}
+ html body.literature-page .lit-card-image,
+ html body.cinema-page .cinema-card-image{height:150px!important}
+ html body.literature-page .lit-period-image{height:120px!important;margin:-24px -24px 18px!important}
+ html body.literature-page .lit-resource-image{height:125px!important}
+ html body.cinema-page .cinema-card{padding:0 18px 20px!important}
+ html body.cinema-page .cinema-card-image{margin:0 -18px 18px!important}
+}
