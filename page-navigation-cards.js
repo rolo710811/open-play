@@ -58,9 +58,11 @@ const main=document.querySelector("main");
 if(main){
  const removeLiteratureMenuBelowTolstoy=()=>{
   if(path!=="literature.html")return;
-  const note=main.querySelector(":scope > .leo-featured-card");
+  const note=main.querySelector(":scope > .leo-featured-card, #literature-content .leo-featured-card, .lit-tolstoy-with-image");
   if(!note)return;
-  const menuSelectors=".op-section-index,.lit-subnav,.literature-section-menu,.lit-section-nav,.section-menu,.section-nav,.subnav,[class*='section-menu'],[class*='section-nav'],[class*='subnav'],nav[aria-label],nav[role='navigation']";
+  // The Tolstoy card is generated inside #literature-content and then moved
+  // after the discovery cards. Remove only in-page navigation that follows it.
+  const menuSelectors="nav,[role='navigation'],.op-section-index,.lit-subnav,.literature-section-menu,.lit-section-nav,.section-menu,.section-nav,.subnav,[class*='menu'],[class*='nav']";
   main.querySelectorAll(menuSelectors).forEach(menu=>{
    if(menu!==note && (note.compareDocumentPosition(menu)&Node.DOCUMENT_POSITION_FOLLOWING))menu.remove();
   });
