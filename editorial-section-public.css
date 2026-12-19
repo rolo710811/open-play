@@ -56,12 +56,12 @@
 /* OPEN PLAY · Design & Innovation featured editorial note */
 html body .design-reading-feature .design-feature-card.op-editorial-unified-card{
   display:grid!important;
-  grid-template-columns:minmax(260px,.88fr) minmax(0,1.12fr)!important;
+  grid-template-columns:minmax(280px,.92fr) minmax(0,1.08fr)!important;
   align-items:stretch!important;
   gap:0!important;
-  width:min(1120px,90%)!important;
-  max-width:1120px!important;
-  min-height:300px!important;
+  width:min(1440px,90%)!important;
+  max-width:1440px!important;
+  min-height:440px!important;
   margin:26px auto 44px!important;
   padding:0!important;
   box-sizing:border-box!important;
@@ -75,7 +75,7 @@ html body .design-reading-feature .design-feature-card.op-editorial-unified-card
 }
 html body .design-reading-feature .design-feature-card .featured-person-image{
   display:block!important;
-  min-height:300px!important;
+  min-height:440px!important;
   height:100%!important;
   margin:0!important;
   overflow:hidden!important;
@@ -87,7 +87,7 @@ html body .design-reading-feature .design-feature-card .featured-person-image im
   display:block!important;
   width:100%!important;
   height:100%!important;
-  min-height:300px!important;
+  min-height:440px!important;
   object-fit:cover!important;
   object-position:center!important;
 }
