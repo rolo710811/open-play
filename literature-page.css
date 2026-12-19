@@ -79,35 +79,5 @@ html.light-mode .lit-tolstoy-feature{background:linear-gradient(130deg,#e5eef5,#
 }
 
 
-/* Shared OPEN PLAY header — keep the same blue palette as the other sections */
-.literature-page .topbar{
-  background:rgba(8,19,33,.97)!important;
-  color:#eaf2fa!important;
-  border-bottom:1px solid #29445b!important;
-  box-shadow:0 8px 28px rgba(0,0,0,.24)!important;
-}
-.literature-page .topbar .brand span,
-.literature-page .topbar .brand b{color:#eaf2fa!important}
-.literature-page .topbar .brand b{color:#9bc8e8!important}
-.literature-page .topbar .main-nav>a,
-.literature-page .topbar .nav-group>summary{color:#d7e6f3!important}
-.literature-page .topbar .main-nav>a:hover,
-.literature-page .topbar .nav-group>summary:hover,
-.literature-page .topbar .nav-group[open]>summary{color:#fff!important}
-.literature-page .topbar .nav-group>summary:after{color:#9bc8e8!important}
-.literature-page .topbar .nav-menu{
-  background:#13263a!important;
-  border:1px solid #355675!important;
-  box-shadow:0 16px 36px rgba(0,0,0,.38)!important;
-}
-.literature-page .topbar .nav-menu a{color:#dceafa!important}
-.literature-page .topbar .nav-menu a:hover,
-.literature-page .topbar .nav-menu a:focus-visible{background:#1d3a55!important;color:#fff!important}
-.literature-page .topbar .search-wrap{background:#13263a!important;color:#eaf2fa!important;border-color:#456987!important}
-.literature-page .topbar .search-wrap input{background:transparent!important;color:#fff!important}
-.literature-page .topbar .search-wrap input::placeholder{color:#a9bfd2!important}
-.literature-page .topbar .language-switch{background:#172c42!important;border-color:#456987!important;color:#c8d7e5!important}
-.literature-page .topbar .language-option{background:transparent!important;color:#c8d7e5!important}
-.literature-page .topbar .language-option.is-active,
-.literature-page .topbar .language-option[aria-pressed=true]{background:#315f87!important;color:#fff!important;border-color:#6b9bc4!important}
-.literature-page .topbar .install-app-button{background:#315f87!important;color:#fff!important;border-color:#6b9bc4!important}
+/* Header layout and shared visual treatment are provided by home-header-fix.css,
+   matching the OPEN PLAY homepage and the other section pages. */
