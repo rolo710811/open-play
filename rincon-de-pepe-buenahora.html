@@ -53,5 +53,32 @@
 </section>
 </main>
 <footer class="op-blog-footer"><a href="index.html">OPEN PLAY</a><span>El Rincón de Pepe Buenahora</span></footer>
+
+<script id="op-mobile-header-only">
+(()=>{
+ const header=document.querySelector('header.topbar');
+ const nav=header?.querySelector('.main-nav');
+ const brand=header?.querySelector('.brand');
+ if(!header||!nav||!brand||header.querySelector('.mobile-nav-toggle'))return;
+ if(!nav.id)nav.id='open-play-main-nav';
+ const toggle=document.createElement('button');
+ toggle.type='button';
+ toggle.className='mobile-nav-toggle';
+ toggle.setAttribute('aria-expanded','false');
+ toggle.setAttribute('aria-controls',nav.id);
+ toggle.innerHTML='<span class="menu-glyph" aria-hidden="true">☰</span><span data-en="Menu">Menú</span>';
+ brand.insertAdjacentElement('afterend',toggle);
+ toggle.addEventListener('click',()=>{
+  const open=nav.classList.toggle('is-mobile-open');
+  toggle.setAttribute('aria-expanded',String(open));
+ });
+ nav.addEventListener('click',event=>{
+  if(event.target.closest('a')){
+   nav.classList.remove('is-mobile-open');
+   toggle.setAttribute('aria-expanded','false');
+  }
+ });
+})();
+</script>
 </body>
 </html>
