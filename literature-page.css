@@ -100,3 +100,13 @@ html.light-mode .lit-tolstoy-feature{background:linear-gradient(130deg,#e5eef5,#
 html.light-mode .literature-page .lit-tolstoy-feature{background:linear-gradient(125deg,#e5eef5,#f4f8fb)!important;border-color:#c5d5e0!important}
 html.light-mode .literature-page .lit-tolstoy-copy h2{color:#172b3c!important}
 html.light-mode .literature-page .lit-tolstoy-copy p:not(.lit-eyebrow){color:#40596d!important}
+
+
+/* Tolstoy note: restore its archival portrait while preserving the editorial card style. */
+.literature-page .lit-tolstoy-with-image{display:grid!important;grid-template-columns:minmax(210px,280px) minmax(0,1fr)!important;gap:clamp(22px,3vw,38px)!important;align-items:start!important}
+.literature-page .lit-tolstoy-with-image .lit-tolstoy-image{display:block!important;position:relative!important;margin:0!important;min-width:0!important}
+.literature-page .lit-tolstoy-with-image .lit-tolstoy-image img{display:block!important;width:100%!important;aspect-ratio:3/4!important;max-height:390px!important;object-fit:cover!important;object-position:center 18%!important;border:1px solid #456782!important;border-radius:6px!important}
+.literature-page .lit-tolstoy-with-image .lit-tolstoy-image figcaption{margin-top:8px!important;color:#a9bfd2!important;font-size:9px!important;line-height:1.6!important}
+.literature-page .lit-tolstoy-with-image .lit-tolstoy-image figcaption a{color:#b9d9ee!important;text-decoration:underline!important}
+.literature-page .lit-tolstoy-with-image .featured-person-copy{min-width:0!important;max-width:none!important}
+@media(max-width:760px){.literature-page .lit-tolstoy-with-image{grid-template-columns:1fr!important}.literature-page .lit-tolstoy-with-image .lit-tolstoy-image{max-width:300px!important}}
