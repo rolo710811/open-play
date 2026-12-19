@@ -244,4 +244,13 @@
   <script src="topic-timelines.js?v=20261207-topic2" defer></script>
 <script src="editorial-section-public.js?v=20261219-unified-notes1"></script>
 <script src="home-navigation.js?v=20261219-cinema-mobile-nav1" defer></script>
+
+<script>
+// Force an immediate service-worker update on the Cinema page so stale app-shell caches are retired.
+if ("serviceWorker" in navigator && location.protocol === "https:") {
+  navigator.serviceWorker.register("./service-worker.js", { updateViaCache: "none" })
+    .then(registration => registration.update())
+    .catch(() => {});
+}
+</script>
 </body></html>
