@@ -78,3 +78,7 @@
 .cinema-page .cinema-intro h2 em{font:italic 400 .72em Georgia,serif!important;color:#a8c9e2!important}
 .cinema-page .cinema-intro>p:last-child{max-width:940px!important;margin:0!important;color:#dce8f2!important;font-size:14px!important;line-height:1.9!important}
 @media(max-width:760px){.cinema-page .cinema-intro{margin:22px 14px 30px!important;padding:20px 18px!important}.cinema-page .cinema-intro h2{font-size:clamp(25px,7vw,32px)!important}.cinema-page .cinema-intro>p:last-child{font-size:13px!important;line-height:1.8!important}}
+
+
+/* Cinema only: suppress the redundant section-index menu beneath editorial content. */
+.cinema-page .op-section-index{display:none!important}
