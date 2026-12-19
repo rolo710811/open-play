@@ -301,3 +301,38 @@ html body.cinema-page .cinema-note{
  html body.literature-page .lit-editorial-note,
  html body.cinema-page .cinema-note{margin:22px 14px 28px!important;padding:20px 18px!important}
 }
+
+
+/* Literature-only refinements: restore text-first cards and improve Tolstoy's editorial note. */
+html body.literature-page .lit-genre{padding:28px!important}
+html body.literature-page .lit-genre>.lit-index,
+html body.literature-page .lit-genre>h3,
+html body.literature-page .lit-genre>p,
+html body.literature-page .lit-genre>.lit-book-list{margin-left:0!important;margin-right:0!important}
+html body.literature-page .lit-period{padding:24px!important}
+html body.literature-page .lit-resource{display:grid!important;grid-template-columns:35px minmax(0,1fr) 18px!important;gap:14px!important;align-items:center!important;padding:17px!important}
+html body.literature-page .lit-resource>span{display:block!important}
+html body.literature-page .lit-resource>div{margin:0!important}
+html body.literature-page .lit-resource>b{margin:0!important;justify-self:end!important}
+html body.literature-page .lit-tolstoy-feature{
+ display:grid!important;grid-template-columns:minmax(220px,.68fr) minmax(0,1.32fr)!important;
+ gap:clamp(28px,4vw,56px)!important;align-items:center!important;max-width:1240px!important;
+ margin:42px auto!important;padding:clamp(26px,4vw,48px)!important;box-sizing:border-box!important;
+ background:linear-gradient(135deg,#142d43,#102338)!important;border:1px solid #456782!important;
+ border-left:4px solid #8fc5ed!important;border-radius:10px!important;box-shadow:0 10px 28px rgba(0,0,0,.18)!important;
+}
+html body.literature-page .lit-tolstoy-image{min-height:260px!important;padding:14px!important;box-sizing:border-box!important;border:1px solid #456782!important;border-radius:7px!important;background:radial-gradient(circle at 50% 45%,#345a76aa,transparent 65%),#102338!important}
+html body.literature-page .lit-tolstoy-image img{width:min(100%,340px)!important;max-height:320px!important;object-fit:contain!important}
+html body.literature-page .lit-tolstoy-copy{min-width:0!important}
+html body.literature-page .lit-tolstoy-copy .lit-eyebrow{margin:0 0 12px!important}
+html body.literature-page .lit-tolstoy-copy h2{max-width:780px!important;margin:0 0 20px!important;font-size:clamp(27px,3.4vw,40px)!important;line-height:1.18!important}
+html body.literature-page .lit-tolstoy-copy p:not(.lit-eyebrow){max-width:68ch!important;margin:0 0 15px!important;color:#dce8f2!important;font-size:14px!important;line-height:1.9!important}
+html body.literature-page .lit-tolstoy-link{margin-top:8px!important;padding:10px 0 5px!important;color:#a8d5f2!important;font-size:12px!important}
+html body.literature-page .lit-editorial-note{max-width:1120px!important;margin:32px auto 48px!important;padding:clamp(24px,3.5vw,42px)!important}
+@media(max-width:760px){
+ html body.literature-page .lit-tolstoy-feature{grid-template-columns:1fr!important;gap:20px!important;margin:26px 14px!important;padding:20px!important}
+ html body.literature-page .lit-tolstoy-image{min-height:200px!important}
+ html body.literature-page .lit-tolstoy-image img{max-height:230px!important}
+ html body.literature-page .lit-genre{padding:22px 20px!important}
+ html body.literature-page .lit-resource{grid-template-columns:28px minmax(0,1fr) 16px!important;padding:14px!important}
+}
