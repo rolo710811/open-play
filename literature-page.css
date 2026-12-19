@@ -110,3 +110,8 @@ html.light-mode .literature-page .lit-tolstoy-copy p:not(.lit-eyebrow){color:#40
 .literature-page .lit-tolstoy-with-image .lit-tolstoy-image figcaption a{color:#b9d9ee!important;text-decoration:underline!important}
 .literature-page .lit-tolstoy-with-image .featured-person-copy{min-width:0!important;max-width:none!important}
 @media(max-width:760px){.literature-page .lit-tolstoy-with-image{grid-template-columns:1fr!important}.literature-page .lit-tolstoy-with-image .lit-tolstoy-image{max-width:300px!important}}
+
+
+/* OPEN PLAY · Tolstoy note uses the same full editorial width as Design & Innovation. */
+html body.literature-page .lit-tolstoy-feature{width:min(1440px,90vw)!important;max-width:1440px!important;box-sizing:border-box!important;}
+@media(max-width:760px){html body.literature-page .lit-tolstoy-feature{width:calc(100% - 28px)!important;margin-left:auto!important;margin-right:auto!important;}}
