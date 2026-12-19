@@ -59,7 +59,7 @@ if(main){
  const positionPrimaryNotes=()=>{
   const literatureNote=main.querySelector("#literature-content .leo-featured-card");
   if(literatureNote){
-   const existing=main.querySelector(":scope > .lit-tolstoy-feature");
+   const existing=main.querySelector(":scope > .leo-featured-card");
    if(existing&&existing!==literatureNote)existing.replaceWith(literatureNote);
    else if(!existing)section.insertAdjacentElement("afterend",literatureNote);
   }
