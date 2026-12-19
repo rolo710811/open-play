@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Música y culturas sonoras</title>
+<desc id="desc">Ilustración editorial original con un disco de vinilo, ondas sonoras y notas musicales.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#142b43"/><stop offset="1" stop-color="#315d68"/></linearGradient>
+ <linearGradient id="disc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#293247"/><stop offset="1" stop-color="#080d18"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#grid)"/>
+<circle cx="1010" cy="140" r="210" fill="#e8c77c" opacity=".16"/><circle cx="120" cy="720" r="270" fill="#000" opacity=".14"/>
+<g transform="translate(360 100)">
+ <circle cx="300" cy="300" r="250" fill="url(#disc)" stroke="#d5e0df" stroke-opacity=".5" stroke-width="5"/>
+ <g fill="none" stroke="#9caeb7" stroke-opacity=".45" stroke-width="4">
+  <circle cx="300" cy="300" r="215"/><circle cx="300" cy="300" r="190"/><circle cx="300" cy="300" r="165"/><circle cx="300" cy="300" r="140"/>
+ </g>
+ <circle cx="300" cy="300" r="78" fill="#e6a75c"/><circle cx="300" cy="300" r="12" fill="#172334"/>
+ <path d="M560 65v360q0 58-65 58-52 0-52-40 0-48 70-48 20 0 30 6V120l155-38v300q0 58-65 58-52 0-52-40 0-48 70-48 20 0 30 6V52Z" fill="#f2d28a" transform="translate(-20 0)"/>
+</g>
+<path d="M0 630Q280 560 520 660T1200 620V800H0Z" fill="#070707" opacity=".2"/>
+<text x="64" y="92" fill="#fff" fill-opacity=".7" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="8">OPEN PLAY · ORIGINAL ARTWORK</text>
+<text x="64" y="730" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="2">MÚSICA Y CULTURAS SONORAS</text>
+</svg>
