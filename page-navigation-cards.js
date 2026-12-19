@@ -68,6 +68,13 @@ if(main){
   });
  };
  const positionPrimaryNotes=()=>{
+  // On the media page, place the comic feature immediately after the discovery cards.
+  if(path==="media.html"){
+   const comicNote=main.querySelector(".featured-person-card.editorial-feature-card");
+   if(comicNote&&section.parentElement===main&&section.nextElementSibling!==comicNote){
+    section.insertAdjacentElement("afterend",comicNote);
+   }
+  }
   // Keep the six-language selector above the discovery cards, not beneath the Tolstoy note.
   if(path==="literature.html"){
    const languageBar=main.querySelector(".literature-language-bar");
