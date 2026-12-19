@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   const path = location.pathname.split("/").pop() || "index.html";
-  if (["index.html","cinema.html","admin-community.html","sports.html","soccer.html","american-football.html","college-football.html","basketball.html","college-basketball.html","baseball.html","tennis.html","formula-1.html","ufc.html","boxing.html"].includes(path)) return;
+  if (["index.html","cinema.html","literature.html","admin-community.html","sports.html","soccer.html","american-football.html","college-football.html","basketball.html","college-basketball.html","baseball.html","tennis.html","formula-1.html","ufc.html","boxing.html"].includes(path)) return;
   const main = document.querySelector("main");
   if (!main) return;
   const clean = value => String(value || "").replace(/\s+/g, " ").trim();
