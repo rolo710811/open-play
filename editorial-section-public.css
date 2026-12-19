@@ -56,13 +56,14 @@
 /* OPEN PLAY · Design & Innovation featured editorial note */
 html body .design-reading-feature .design-feature-card.op-editorial-unified-card{
   display:grid!important;
-  grid-template-columns:minmax(280px,.92fr) minmax(0,1.08fr)!important;
+  grid-template-columns:minmax(260px,.88fr) minmax(0,1.12fr)!important;
   align-items:stretch!important;
-  gap:clamp(24px,3.5vw,42px)!important;
-  width:min(1180px,calc(100% - 40px))!important;
-  max-width:1180px!important;
+  gap:0!important;
+  width:min(1120px,90%)!important;
+  max-width:1120px!important;
+  min-height:300px!important;
   margin:26px auto 44px!important;
-  padding:22px!important;
+  padding:0!important;
   box-sizing:border-box!important;
   overflow:hidden!important;
   background:linear-gradient(135deg,#142d43,#102338)!important;
@@ -136,10 +137,11 @@ html body .design-reading-feature .design-feature-card .image-credit a{
 @media(max-width:760px){
   html body .design-reading-feature .design-feature-card.op-editorial-unified-card{
     grid-template-columns:1fr!important;
-    gap:14px!important;
-    width:calc(100% - 28px)!important;
+    gap:0!important;
+    width:min(94%,680px)!important;
+    min-height:0!important;
     margin:22px auto 34px!important;
-    padding:14px!important;
+    padding:0!important;
   }
   html body .design-reading-feature .design-feature-card .featured-person-image,
   html body .design-reading-feature .design-feature-card .featured-person-image img{
