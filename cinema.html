@@ -20,7 +20,7 @@
 <meta name="twitter:image:alt" content="OPEN PLAY — Culture, Knowledge &amp; Learning">
 <meta name="twitter:card" content="summary">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261219-global-discovery-cards3"><link rel="stylesheet" href="open-play-blue-theme.css?v=20261206-sports-atlas"><link rel="stylesheet" href="soccer-page.css?v=20261206-world-cup-links"><link rel="stylesheet" href="sports-responsive.css?v=20261206-responsive"><link rel="stylesheet" href="site-responsive.css?v=20261215-dropdownfit1"><link rel="stylesheet" href="cinema-page.css?v=20261219-cinema-cards2">
+<link rel="stylesheet" href="styles.css?v=20261219-home-header-spacing4"><link rel="stylesheet" href="open-play-blue-theme.css?v=20261206-sports-atlas"><link rel="stylesheet" href="soccer-page.css?v=20261206-world-cup-links"><link rel="stylesheet" href="sports-responsive.css?v=20261206-responsive"><link rel="stylesheet" href="site-responsive.css?v=20261215-dropdownfit1"><link rel="stylesheet" href="cinema-page.css?v=20261219-cinema-cards2">
 <link rel="stylesheet" href="community-supabase.css?v=20261206">
   <link rel="stylesheet" href="page-section-navigation.css?v=20261207-index1">
   <link rel="stylesheet" href="topic-timelines.css?v=20261207-topic2">
@@ -28,7 +28,21 @@
   <script defer src="privacy-consent.js?v=20261217-language6b"></script>
 </head>
 <body class="soccer-page cinema-page">
-<header class="soccer-header"><a class="soccer-brand" href="index.html#inicio">OPEN <span>PLAY</span></a><a class="soccer-return" href="index.html#catalogo">← Video & cinema</a></header>
+<header class="topbar">
+    <a class="brand" href="index.html" aria-label="OPEN PLAY inicio"><span>OPEN</span><b>PLAY</b><i>●</i></a>
+    <nav class="main-nav" id="open-play-main-nav" aria-label="Navegación principal">
+      <a class="nav-home" href="index.html">Inicio</a>
+      <details class="nav-group nav-group-explore"><summary>Explorar</summary><div class="nav-menu"><a href="explorar.html">Explorar catálogo</a><a href="descubrir.html">Descubrir por temas</a><a href="culture-challenge.html">Pon a prueba tu conocimiento</a><a href="index.html#personaje-destacado">Destacado</a><a href="lecturas.html">Lecturas editoriales</a></div></details>
+      <details class="nav-group nav-group-arts"><summary>Arte y medios</summary><div class="nav-menu"><a href="art.html">Arte y cultura</a><a href="photography.html">Fotografía</a><a href="cinema.html">Cine y audiovisual</a><a href="music.html">Música</a><a href="literature.html">Literatura</a><a href="media.html#anime">Cómic y anime</a></div></details>
+      <details class="nav-group nav-group-design"><summary>Diseño e innovación</summary><div class="nav-menu"><a href="design.html">Diseño general</a><a href="design.html#diseno-grafico">Diseño gráfico</a><a href="design.html#diseno-ambientes">Interiores y ambientes</a><a href="design.html#arquitectura">Arquitectura</a><a href="technology.html">Tecnología e historia digital</a><a href="science.html">Ciencia y aprendizaje</a></div></details>
+      <details class="nav-group nav-group-ideas"><summary>Historia y conocimiento</summary><div class="nav-menu"><a href="history.html">Historia universal</a><a href="literature.html">Literatura</a><a href="science.html">Ciencia y aprendizaje</a><a href="sports.html">Deportes</a></div></details>
+      <a href="index.html#comunidad">Comunidad</a>
+      <a class="nav-donate" href="https://paypal.me/OpenPlayCulture" target="_blank" rel="noopener noreferrer">Apoya a OPEN PLAY ↗</a>
+    </nav>
+    <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar en OPEN PLAY..." aria-label="Buscar contenido"></label>
+    <button id="install-app" class="install-app-button" type="button" aria-label="Install OPEN PLAY application">Instalar app</button>
+    <div class="language-switch" role="group" aria-label="Language selector"><button type="button" class="language-option is-active" data-language="es" aria-pressed="true">ES</button><span aria-hidden="true">|</span><button type="button" class="language-option" data-language="en" aria-pressed="false">EN</button></div>
+  </header>
 <main>
 <section class="soccer-hero cinema-hero" id="top">
 <div class="cinema-hero-copy-wrap"><div class="soccer-hero-copy cinema-hero-copy" data-panel="en" lang="en"><p class="soccer-kicker">THE ART OF THE MOVING IMAGE · HISTORY · PEOPLE · IDEAS</p><h1>Cinema<span>.</span><br><em>Stories that shape us.</em></h1><p class="soccer-hero-lead">A century and more of images, performances and ideas. Explore the people behind the camera, the artists in front of it, the craft that brings a film to life and the works that changed the language of cinema.</p><a class="soccer-hero-link" href="#cinema-history">Enter the history of cinema <span>↓</span></a></div><div class="soccer-hero-copy cinema-hero-copy" data-panel="es" lang="es" hidden><p class="soccer-kicker">EL ARTE DE LA IMAGEN EN MOVIMIENTO · HISTORIA · PERSONAS · IDEAS</p><h1>Cine<span>.</span><br><em>Historias que nos transforman.</em></h1><p class="soccer-hero-lead">Más de un siglo de imágenes, interpretaciones e ideas. Conoce a quienes están detrás de la cámara, a los artistas frente a ella, los oficios que dan vida a una película y las obras que transformaron el lenguaje cinematográfico.</p><a class="soccer-hero-link" href="#historia-cine">Entrar en la historia del cine <span>↓</span></a></div>
