@@ -53,33 +53,39 @@ const imageCreditFor=src=>{const s=String(src||"");if(s.includes("Vintage%20came
 const discoveryAnchor=document.querySelector(".thematic-page-intro,.sports-hub-hero,.soccer-hero,.lit-hero,.archive-hero,.sports-challenge-hero,.editorial-hero,.creator-hero")||document.querySelector("main > section:first-child");
 if(discoveryAnchor)discoveryAnchor.insertAdjacentElement("afterend",section);else document.querySelector("main")?.prepend(section);
 
-/* Editorial order: primary page notes belong immediately after the discovery paths. */
+/* Editorial order: primary notes and the live editorial feed follow discovery paths. */
 const main=document.querySelector("main");
 if(main){
- const noteSelectors=[
-  ".cinema-intro",".lit-tolstoy-feature",".featured-person-section",
-  ".featured-person-card",".art-resource-note",".op-curated-note",
-  ".history-intro-grid",".tech-feature-band",".tech-note",
-  ".photography-curation-note",".science-magazines-note",
-  ".sports-publications-note",".media-access-note",
-  ".sports-art-note",".sports-specialist-note",".world-cup-note",".source-note"
- ];
- const candidates=[...main.querySelectorAll(noteSelectors.join(","))];
- const movers=[];const seen=new Set();
- candidates.forEach(note=>{
-  let top=note;
-  while(top.parentElement&&top.parentElement!==main)top=top.parentElement;
-  if(top===section||seen.has(top))return;
-  if(!(top.compareDocumentPosition(section)&Node.DOCUMENT_POSITION_FOLLOWING))return;
-  const matches=top.matches(noteSelectors.join(","))?1:top.querySelectorAll(noteSelectors.join(",")).length;
-  const sections=top.matches("section")?1:top.querySelectorAll("section").length;
-  if(matches!==1||sections>1)return;
-  seen.add(top);movers.push(top);
+ const positionPrimaryNotes=()=>{
+  const selectors=[
+   ".design-reading-feature",
+   ".lit-tolstoy-feature",
+   ".featured-person-section",
+   ".featured-person-card.editorial-feature-card",
+   ".featured-person-card.music-feature-card"
+  ];
+  const candidates=[...main.querySelectorAll(selectors.join(","))];
+  const nodes=candidates.filter(node=>!candidates.some(parent=>parent!==node&&parent.contains(node)));
+  const hosts=[...main.querySelectorAll(".op-editorial-host")];
+  let cursor=section;
+  [...nodes,...hosts].forEach(node=>{
+   if(node===section||node.contains(section))return;
+   if(node.parentElement===main&&cursor.nextElementSibling===node){cursor=node;return;}
+   cursor.insertAdjacentElement("afterend",node);
+   cursor=node;
+  });
+ };
+ positionPrimaryNotes();
+ let positioning=false;
+ const observer=new MutationObserver(()=>{
+  if(positioning)return;
+  positioning=true;
+  positionPrimaryNotes();
+  positioning=false;
  });
- let cursor=section;
- movers.forEach(node=>{cursor.insertAdjacentElement("afterend",node);cursor=node;});
+ observer.observe(main,{childList:true,subtree:true});
 }
-}
+
 const sportsPaths=["sports.html","sports-archive.html","soccer.html","american-football.html","college-football.html","basketball.html","college-basketball.html","baseball.html","tennis.html","formula-1.html","ufc.html","boxing.html"];
 if(sportsPaths.includes(path)){
  const promo=document.createElement("section");promo.className="sports-challenge-promo";promo.setAttribute("aria-labelledby","sports-challenge-promo-title");
