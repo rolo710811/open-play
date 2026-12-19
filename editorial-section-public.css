@@ -155,3 +155,9 @@ html body .design-reading-feature .design-feature-card .image-credit a{
     gap:11px!important;
   }
 }
+
+
+/* OPEN PLAY · Let the Design featured-note section use the same full content width as its card. */
+html body .design-reading-feature{width:100%!important;max-width:none!important;box-sizing:border-box!important;padding-left:0!important;padding-right:0!important;}
+html body .design-reading-feature .design-feature-card.op-editorial-unified-card{width:min(1440px,90vw)!important;max-width:1440px!important;}
+@media(max-width:760px){html body .design-reading-feature .design-feature-card.op-editorial-unified-card{width:calc(100% - 28px)!important;}}
