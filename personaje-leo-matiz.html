@@ -54,19 +54,71 @@
   }
 }
 </script>
-<style id="leo-header-blue-finish">
-/* Ajuste exclusivo del encabezado: conserva el diseño editorial y la paleta azul OPEN PLAY. */
-.leo-editorial-page .topbar .brand span{color:#dceafa!important}
-.leo-editorial-page .topbar .brand b{color:#8fc5ed!important}
-.leo-editorial-page .topbar .main-nav>a:hover,
-.leo-editorial-page .topbar .nav-group>summary:hover,
-.leo-editorial-page .topbar .nav-group[open]>summary{color:#a8d2f2!important}
-.leo-editorial-page .topbar .nav-menu a:hover,
-.leo-editorial-page .topbar .nav-menu a:focus-visible{background:#1d3a55!important;color:#a8d2f2!important}
-.leo-editorial-page .topbar .language-option.is-active,
-.leo-editorial-page .topbar .language-option[aria-pressed=true]{background:#315f87!important;color:#dceafa!important;border-color:#6b9bc4!important}
-.leo-editorial-page .topbar .install-app-button{background:#315f87!important;color:#dceafa!important;border-color:#527da4!important}
-.leo-editorial-page .topbar .install-app-button:hover{background:#3d719f!important;color:#f1f6fc!important}
+<style id="leo-header-home-match">
+/* Leo Matiz: reproduce el encabezado horizontal del home, sin alterar el artículo. */
+.leo-editorial-page header.topbar{
+  display:flex!important;flex-flow:row wrap!important;align-items:center!important;
+  align-content:center!important;gap:10px 16px!important;
+  width:100%!important;max-width:none!important;min-height:76px!important;height:auto!important;
+  margin:0!important;padding:12px clamp(22px,2.2vw,40px)!important;
+  border:0!important;border-bottom:1px solid #355675!important;border-radius:0!important;
+  background:#10264a!important;box-shadow:none!important;backdrop-filter:none!important;
+}
+.leo-editorial-page header.topbar>.brand{order:1!important;flex:0 0 auto!important;margin:0!important;color:#f1f6fc!important}
+.leo-editorial-page header.topbar>.brand span,
+.leo-editorial-page header.topbar>.brand b{color:#f1f6fc!important}
+.leo-editorial-page header.topbar>.search-wrap{
+  order:2!important;flex:0 0 168px!important;width:168px!important;min-width:0!important;
+  margin-left:auto!important;padding:8px 13px!important;border:1px solid #355675!important;
+  border-radius:24px!important;background:#173254!important;color:#dceafa!important;
+}
+.leo-editorial-page header.topbar>.search-wrap input{width:112px!important;background:transparent!important;color:#f1f6fc!important}
+.leo-editorial-page header.topbar>.search-wrap input::placeholder{color:#b8cbe0!important}
+.leo-editorial-page header.topbar>.install-app-button{
+  order:3!important;flex:0 0 auto!important;padding:9px 14px!important;
+  border:1px solid #456987!important;border-radius:5px!important;
+  background:#173254!important;color:#eaf3fb!important;
+}
+.leo-editorial-page header.topbar>.language-switch{
+  order:4!important;flex:0 0 auto!important;margin:0 0 0 2px!important;
+  padding:6px 9px!important;gap:5px!important;border:1px solid #355675!important;
+  border-radius:24px!important;background:transparent!important;color:#a9bfd2!important;
+}
+.leo-editorial-page header.topbar .language-option{
+  min-height:38px!important;padding:6px 10px!important;border:1px solid #456987!important;
+  border-radius:5px!important;background:#173254!important;color:#eaf3fb!important;
+}
+.leo-editorial-page header.topbar .language-option.is-active,
+.leo-editorial-page header.topbar .language-option[aria-pressed=true]{
+  background:#173254!important;color:#f1f6fc!important;border-color:#456987!important;
+  text-decoration:underline!important;text-decoration-color:#ed5964!important;text-decoration-thickness:2px!important;
+}
+.leo-editorial-page header.topbar>.main-nav{
+  order:5!important;flex:1 0 100%!important;width:100%!important;min-width:0!important;
+  display:flex!important;flex-flow:row wrap!important;align-items:center!important;
+  justify-content:flex-start!important;gap:4px clamp(12px,1.35vw,24px)!important;
+  padding:4px 0 0!important;margin:0!important;border:0!important;border-radius:0!important;
+  background:transparent!important;overflow:visible!important;max-height:none!important;
+}
+.leo-editorial-page header.topbar .main-nav>a,
+.leo-editorial-page header.topbar .nav-group>summary{color:#e4edf8!important}
+.leo-editorial-page header.topbar .main-nav>a:hover,
+.leo-editorial-page header.topbar .nav-group>summary:hover,
+.leo-editorial-page header.topbar .nav-group[open]>summary{color:#a8d2f2!important}
+.leo-editorial-page header.topbar .nav-group>summary:after{color:#527da4!important}
+.leo-editorial-page header.topbar .nav-menu{
+  background:#132b4b!important;border:1px solid #355675!important;border-radius:6px!important;
+}
+.leo-editorial-page header.topbar .nav-menu a{color:#e4edf8!important}
+.leo-editorial-page header.topbar .nav-menu a:hover{background:#1d3a55!important;color:#a8d2f2!important}
+@media(max-width:760px){
+ .leo-editorial-page header.topbar{gap:9px!important;padding:12px 16px!important;border-radius:0!important}
+ .leo-editorial-page header.topbar>.search-wrap{order:6!important;flex:1 1 100%!important;width:100%!important;margin:0!important}
+ .leo-editorial-page header.topbar>.search-wrap input{width:100%!important}
+ .leo-editorial-page header.topbar>.language-switch{margin-left:auto!important}
+ .leo-editorial-page header.topbar>.main-nav{display:none!important;order:7!important;flex:0 0 100%!important}
+ .leo-editorial-page header.topbar>.main-nav.is-mobile-open{display:flex!important;flex-direction:column!important;align-items:stretch!important}
+}
 </style>
 </head>
 <body class="editorial-page leo-editorial-page">
