@@ -56,7 +56,9 @@ const syncCinemaCardTargets=()=>{
  const en=(document.documentElement.lang||"es").toLowerCase().startsWith("en");
  const targets=en?["cinema-history","actors","directors","films"]:["historia-cine","actores","directores-cine","peliculas"];
  grid.querySelectorAll(".op-nav-card").forEach((card,index)=>{
-  if(index<4)card.href="cinema.html#"+targets[index];
+  if(index<4)card.href="/cinema.html#"+targets[index];
+  else if(index===4)card.href="/photography.html";
+  else if(index===5)card.href="/music.html";
  });
 };
 syncCinemaCardTargets();
