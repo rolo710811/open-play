@@ -26,6 +26,45 @@
   <link rel="stylesheet" href="page-section-navigation.css?v=20261207-index1">
   <link rel="stylesheet" href="privacy-consent.css?v=20261215-mobilefix1">
   <script defer src="privacy-consent.js?v=20261217-language6b"></script>
+<style id="lecturas-openplay-header-reference">
+body.editorial-page>.topbar{
+  box-sizing:border-box;display:grid!important;
+  grid-template-columns:minmax(220px,1fr) auto auto auto;
+  grid-template-rows:64px 60px;column-gap:18px;row-gap:0;
+  align-items:center;height:135px!important;min-height:135px;
+  padding:0 3.3%!important;background:#10284b!important;
+  border-bottom:1px solid #28466c!important;backdrop-filter:none;
+}
+body.editorial-page>.topbar>.brand{grid-column:1;grid-row:1;align-self:center;color:#fff;font-size:25px}
+body.editorial-page>.topbar>.brand b{color:#7397ff}
+body.editorial-page>.topbar>.brand i{color:#7397ff}
+body.editorial-page>.topbar>.main-nav{grid-column:1/-1;grid-row:2;display:flex;align-self:center;gap:26px;flex-wrap:nowrap;min-width:0}
+body.editorial-page>.topbar>.main-nav a,
+body.editorial-page>.topbar>.main-nav summary{color:#e1e9f5!important;font-size:13px;font-weight:600;white-space:nowrap}
+body.editorial-page>.topbar>.search-wrap{grid-column:2;grid-row:1;margin:0;min-width:0;background:#183455;border:1px solid #496486;color:#d8e4f2}
+body.editorial-page>.topbar>.search-wrap input{width:118px;color:#fff}
+body.editorial-page>.topbar>.search-wrap input::placeholder{color:#b7c6d8}
+body.editorial-page>.topbar>.install-app-button{grid-column:3;grid-row:1;margin:0;background:#10284b;border:1px solid #496486;border-radius:7px;color:#f2f6fc;padding:9px 14px}
+body.editorial-page>.topbar>.language-switch{grid-column:4;grid-row:1;display:flex;align-items:center;gap:5px;margin:0;padding:6px 8px;background:#10284b;border:1px solid #29486e;border-radius:28px}
+body.editorial-page>.topbar>.language-switch .language-option{padding:9px 10px;border:1px solid #496486;border-radius:5px;background:#10284b;color:#e1e9f5;font-size:12px}
+body.editorial-page>.topbar>.language-switch .language-option.is-active{color:#fff;text-decoration:underline;text-decoration-color:#e84b5b;text-underline-offset:6px}
+body.editorial-page>.topbar>.language-switch span{color:#d5dfec}
+@media(max-width:900px){
+ body.editorial-page>.topbar{height:auto!important;min-height:0;grid-template-columns:1fr auto auto;grid-template-rows:58px auto auto;padding:10px 4%!important;gap:10px}
+ body.editorial-page>.topbar>.brand{grid-column:1;grid-row:1}
+ body.editorial-page>.topbar>.search-wrap{grid-column:2;grid-row:1}
+ body.editorial-page>.topbar>.install-app-button{grid-column:3;grid-row:1}
+ body.editorial-page>.topbar>.language-switch{grid-column:1/-1;grid-row:2;justify-self:end;flex-wrap:wrap}
+ body.editorial-page>.topbar>.main-nav{grid-column:1/-1;grid-row:3;flex-wrap:wrap;gap:14px}
+}
+@media(max-width:560px){
+ body.editorial-page>.topbar{grid-template-columns:1fr auto;grid-template-rows:auto auto auto auto}
+ body.editorial-page>.topbar>.search-wrap{grid-column:1/-1;grid-row:2}
+ body.editorial-page>.topbar>.install-app-button{grid-column:2;grid-row:1}
+ body.editorial-page>.topbar>.language-switch{grid-column:1/-1;grid-row:3;justify-self:start}
+ body.editorial-page>.topbar>.main-nav{grid-row:4}
+}
+</style>
 </head>
 <body class="editorial-page">
 <a class="skip-link" href="#lectura">Saltar al contenido</a>
