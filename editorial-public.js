@@ -23,13 +23,27 @@ function applyLanguage(lang){
 }
 function cleanRichHtml(value){
  const parsed=new DOMParser().parseFromString(String(value||""),"text/html");
- const allowed=new Set(["P","BR","H2","H3","STRONG","B","EM","I","UL","OL","LI","BLOCKQUOTE","A"]);
+ const allowed=new Set(["P","BR","H2","H3","STRONG","B","EM","I","UL","OL","LI","BLOCKQUOTE","A","DIV","FIGURE","FIGCAPTION","IMG"]);
  const cleanNode=node=>{
   if(node.nodeType===Node.TEXT_NODE)return document.createTextNode(node.textContent||"");
   if(node.nodeType!==Node.ELEMENT_NODE)return document.createDocumentFragment();
   if(!allowed.has(node.tagName)){const fragment=document.createDocumentFragment();[...node.childNodes].forEach(child=>fragment.append(cleanNode(child)));return fragment;}
   const el=document.createElement(node.tagName.toLowerCase());
   if(node.tagName==="A"){const href=node.getAttribute("href")||"";if(/^https?:\/\//i.test(href)){el.href=href;el.rel="noopener noreferrer";el.target="_blank";}}
+  if(node.tagName==="DIV" && node.classList.contains("op-artwork-gallery")){
+   el.className="op-artwork-gallery";
+   el.style.display="grid";el.style.gridTemplateColumns="repeat(auto-fit,minmax(190px,1fr))";el.style.gap="14px";el.style.margin="24px 0 30px";
+  }
+  if(node.tagName==="FIGURE"){el.style.margin="0";}
+  if(node.tagName==="FIGCAPTION"){el.style.fontSize="0.88em";el.style.marginTop="7px";}
+  if(node.tagName==="IMG"){
+   const src=node.getAttribute("src")||"";
+   if(/^https:\/\/openplayculture\.com\//i.test(src)){
+    el.src=src;el.alt=node.getAttribute("alt")||"";el.loading="lazy";
+    el.style.display="block";el.style.width="100%";el.style.height="auto";el.style.borderRadius="10px";
+   }
+   return el;
+  }
   [...node.childNodes].forEach(child=>el.append(cleanNode(child)));
   return el;
  };
