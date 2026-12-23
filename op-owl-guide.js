@@ -48,7 +48,7 @@ function pageContext(){
  if(path==="index.html"||path==="")return null;
  if(/^(admin-|analytics-admin|backups)/i.test(path))return null;
  const heading=document.querySelector("main h1:not([hidden]),h1:not([hidden])");
- const title=(heading?.textContent||document.title.split("|")[0]).replace(/\\s+/g," ").trim();
+ const title=(heading?.textContent||document.title.split("|")[0]).replace(/\s+/g," ").trim();
  const description=(document.querySelector('meta[name="description"]')?.content||"").trim();
  const t={
  es:["Explora esta sección: ","Aquí encontrarás contenidos relacionados con "+title+". "+description+" Recorre las tarjetas y apartados, abre los enlaces para profundizar y utiliza el menú para descubrir temas relacionados."],
