@@ -47,9 +47,9 @@
 #op-owl-copy{min-height:72px}
 #op-owl-guide.is-speaking #op-owl-mascot{filter:drop-shadow(0 10px 12px #8fc5ed66)}
 @media(max-width:600px){
- #op-owl-guide{right:10px;top:160px}
+ #op-owl-guide{right:12px!important;left:auto!important;top:auto!important;bottom:calc(14px + env(safe-area-inset-bottom,0px))!important;z-index:12050!important}
  #op-owl-launch img{width:44px;height:52px}
- #op-owl-panel{width:min(540px,calc(100vw - 20px));max-height:min(76svh,700px);padding:13px}
+ #op-owl-panel{right:0!important;left:auto!important;top:auto!important;bottom:70px!important;width:min(540px,calc(100vw - 24px));max-height:min(72svh,620px);padding:13px}
  .op-owl-head{grid-template-columns:118px minmax(0,1fr) auto;gap:9px;min-height:170px}
  .op-owl-head img{width:118px;height:170px}
  .op-owl-head h2{font-size:15px}
