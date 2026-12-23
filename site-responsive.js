@@ -507,7 +507,7 @@
   let lang=(document.documentElement.lang||"es").toLowerCase();
   if(lang==="pt-br")lang="pt";
   const map=sharedNavTranslations[lang]||{};
-  document.querySelectorAll("header.op-injected-nav .main-nav .nav-home,header.op-injected-nav .main-nav .nav-group>summary,header.op-injected-nav .main-nav .nav-menu>a").forEach(el=>{
+  document.querySelectorAll("header.op-injected-nav .main-nav .nav-home,header.op-injected-nav .main-nav .nav-group>summary,header.op-injected-nav .main-nav .nav-menu>a,header.op-injected-nav .main-nav .op-nav-accessibility .accessibility-toggle span[data-en]").forEach(el=>{
    if(!el.dataset.opNavEs)el.dataset.opNavEs=el.textContent.trim();
    const original=el.dataset.opNavEs;
    const value=lang==="es"?original:lang==="en"?(el.dataset.en||map[original]||original):(map[original]||original);
