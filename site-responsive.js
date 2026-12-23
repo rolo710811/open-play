@@ -394,16 +394,17 @@
   }
  });
 
- // Move the existing accessibility and privacy controls into the shared main menu.
- // Their original handlers and preference panels remain intact.
+ // Keep accessibility floating; privacy remains in the shared main menu.
+ // Existing handlers and preference panels remain intact.
  const attachMenuUtilities=()=>{
   const nav=document.querySelector("header.op-injected-nav .main-nav");
-  if(!nav)return;
   const accessibility=document.querySelector(".accessibility-tools");
-  if(accessibility && !accessibility.closest(".main-nav")){
-   accessibility.classList.add("op-nav-accessibility");
-   nav.appendChild(accessibility);
+  if(accessibility && accessibility.parentElement!==document.body){
+   accessibility.classList.remove("op-nav-accessibility");
+   accessibility.classList.add("op-floating-accessibility");
+   document.body.appendChild(accessibility);
   }
+  if(!nav)return;
   const privacy=document.querySelector(".op-privacy-manage");
   if(privacy && !privacy.closest(".main-nav")){
    privacy.classList.add("op-nav-privacy");
@@ -442,8 +443,8 @@
  const floatingStyle=document.createElement("style");
  floatingStyle.id="op-global-floating-style";
  floatingStyle.textContent=`
-  /* Keep the two floating controls in a vertical stack, never overlapping. */
-  .accessibility-tools{position:fixed!important;right:22px!important;left:auto!important;top:auto!important;bottom:82px!important;z-index:10016!important;max-width:calc(100vw - 24px)!important}
+  /* Accessibility floats directly above Tu experiencia, aligned to its right edge. */
+   .accessibility-tools,.accessibility-tools.op-floating-accessibility{position:fixed!important;right:22px!important;left:auto!important;top:auto!important;bottom:82px!important;z-index:10016!important;max-width:calc(100vw - 24px)!important}
   .accessibility-toggle{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;min-height:46px!important;padding:0 16px!important;border:1px solid #8fc5ed!important;border-radius:999px!important;background:linear-gradient(135deg,#1b4565,#102b43)!important;color:#f4f9ff!important;box-shadow:0 8px 26px #0008!important;font:700 12px Manrope,Arial,sans-serif!important;cursor:pointer!important}
   .accessibility-toggle:hover{background:linear-gradient(135deg,#2b638b,#173b59)!important;border-color:#d1e9fb!important}
   .accessibility-panel{bottom:calc(100% + 10px)!important;right:0!important;z-index:10017!important}
@@ -469,19 +470,12 @@
   #op-experience .op-volume{width:100%!important;accent-color:#8fc5ed!important}
   #op-experience .op-status{color:#a8d2f2!important;min-height:18px!important}
   #op-experience .op-close{min-width:36px!important;min-height:36px!important;background:#172c42!important;color:#fff!important;border:1px solid #456987!important;border-radius:8px!important}
-  @media(max-width:760px){.accessibility-tools{right:10px!important;bottom:max(72px,calc(env(safe-area-inset-bottom) + 68px))!important}.accessibility-panel{width:min(360px,calc(100vw - 20px))!important}.accessibility-toggle{min-height:44px!important;padding:0 13px!important;font-size:11px!important}#op-experience{right:10px!important;bottom:max(10px,env(safe-area-inset-bottom))!important}#op-experience .op-launch{min-height:44px!important;padding:0 13px!important;font-size:11px!important}#op-experience .op-panel{max-height:min(72svh,620px)!important}}
+  @media(max-width:760px){.accessibility-tools,.accessibility-tools.op-floating-accessibility{right:10px!important;bottom:calc(max(10px,env(safe-area-inset-bottom)) + 54px)!important}.accessibility-panel{width:min(360px,calc(100vw - 20px))!important}.accessibility-toggle{min-height:44px!important;padding:0 13px!important;font-size:11px!important}#op-experience{right:10px!important;bottom:max(10px,env(safe-area-inset-bottom))!important}#op-experience .op-launch{min-height:44px!important;padding:0 13px!important;font-size:11px!important}#op-experience .op-panel{max-height:min(72svh,620px)!important}}
   @media(prefers-reduced-motion:reduce){#op-experience *{transition:none!important}}
-  /* Utility controls live inside the main navigation, not in the crowded mobile corners. */
-  header.op-injected-nav .main-nav>.op-nav-accessibility{position:relative!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;margin:0!important;right:auto!important;left:auto!important;top:auto!important;bottom:auto!important;max-width:100%!important}
-  header.op-injected-nav .main-nav>.op-nav-accessibility>.accessibility-toggle{position:static!important;min-height:40px!important;padding:8px 12px!important;border:1px solid #456987!important;border-radius:7px!important;background:#172c42!important;color:#eaf3fb!important;box-shadow:none!important;font:600 12px Manrope,Arial,sans-serif!important;white-space:nowrap!important}
-  header.op-injected-nav .main-nav>.op-nav-accessibility>.accessibility-panel{position:absolute!important;top:calc(100% + 8px)!important;right:0!important;left:auto!important;bottom:auto!important;width:min(360px,calc(100vw - 28px))!important;z-index:10060!important}
   header.op-injected-nav .main-nav>.op-nav-privacy{position:static!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;min-height:40px!important;margin:0!important;padding:8px 12px!important;border:1px solid #456987!important;border-radius:7px!important;background:#172c42!important;color:#eaf3fb!important;box-shadow:none!important;font:600 12px Manrope,Arial,sans-serif!important;white-space:nowrap!important}
   header.op-injected-nav .main-nav>.op-nav-privacy:hover{background:#234461!important;filter:none!important}
   @media(max-width:1000px){
-   header.op-injected-nav .main-nav>.op-nav-accessibility{display:flex!important;flex-direction:column!important;align-items:stretch!important;width:100%!important;padding-top:5px!important;border-top:1px solid #355675!important}
-   header.op-injected-nav .main-nav>.op-nav-accessibility>.accessibility-toggle{width:100%!important;justify-content:flex-start!important;min-height:44px!important}
-   header.op-injected-nav .main-nav>.op-nav-accessibility>.accessibility-panel{position:static!important;width:100%!important;max-width:100%!important;max-height:52svh!important;margin-top:7px!important}
-   header.op-injected-nav .main-nav>.op-nav-privacy{width:100%!important;justify-content:flex-start!important;min-height:44px!important;margin-top:5px!important}
+header.op-injected-nav .main-nav>.op-nav-privacy{width:100%!important;justify-content:flex-start!important;min-height:44px!important;margin-top:5px!important}
   }
  `;
  document.head.appendChild(floatingStyle);
