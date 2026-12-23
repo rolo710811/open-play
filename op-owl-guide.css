@@ -1,0 +1,24 @@
+#op-owl-guide{position:fixed;z-index:1200;left:22px;bottom:22px;font-family:Manrope,Arial,sans-serif;color:#edf5ff}
+#op-owl-guide *{box-sizing:border-box}
+#op-owl-launch{display:flex;align-items:center;gap:10px;border:1px solid #53759c;border-radius:999px;padding:8px 16px 8px 8px;background:#10284b;color:#fff;box-shadow:0 8px 28px #06152c66;cursor:pointer;font-weight:700}
+#op-owl-launch img{width:46px;height:40px;object-fit:contain;background:#eaf4ff;border-radius:50%;padding:2px}
+#op-owl-launch span{font-size:13px}
+#op-owl-panel{position:absolute;left:0;bottom:68px;width:min(390px,calc(100vw - 32px));max-height:min(680px,calc(100vh - 110px));overflow:auto;background:#10284b;border:1px solid #54769a;border-radius:18px;box-shadow:0 18px 55px #06152c99;padding:18px}
+#op-owl-panel[hidden]{display:none}
+.op-owl-head{display:flex;align-items:center;gap:12px}
+.op-owl-head img{width:86px;height:76px;object-fit:contain;background:#eaf4ff;border-radius:14px;padding:3px}
+.op-owl-head h2{font:700 18px/1.2 Manrope,Arial,sans-serif;margin:0 0 5px;color:#fff}
+.op-owl-head p{font-size:12px;margin:0;color:#b9cce2}
+#op-owl-close{margin-left:auto;background:transparent;color:#dbeaff;border:1px solid #54769a;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:18px}
+#op-owl-chapter{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8fc5ed;margin:18px 0 8px}
+#op-owl-copy{font-size:14px;line-height:1.65;color:#edf5ff;min-height:112px;margin:0 0 14px}
+.op-owl-controls{display:flex;flex-wrap:wrap;gap:8px}
+.op-owl-controls button{border:1px solid #6283a7;border-radius:9px;padding:9px 12px;background:#183a61;color:#fff;font:600 12px Manrope,Arial,sans-serif;cursor:pointer}
+.op-owl-controls button.primary{background:#79b9e4;color:#09203e;border-color:#79b9e4}
+#op-owl-progress{height:4px;background:#28496e;border-radius:5px;margin:15px 0 10px;overflow:hidden}
+#op-owl-progress span{display:block;height:100%;width:0;background:#8fc5ed;transition:width .2s}
+#op-owl-status{font-size:11px;color:#b9cce2;margin:8px 0 0}
+#op-owl-guide.is-speaking #op-owl-mascot{animation:opOwlTalk .24s infinite alternate}
+@keyframes opOwlTalk{from{transform:translateY(0)}to{transform:translateY(-3px)}}
+@media(max-width:600px){#op-owl-guide{left:12px;bottom:14px}#op-owl-panel{bottom:62px;width:min(360px,calc(100vw - 24px));padding:15px}#op-owl-launch{padding:6px 12px 6px 6px}#op-owl-launch img{width:40px;height:36px}}
+@media(prefers-reduced-motion:reduce){#op-owl-guide.is-speaking #op-owl-mascot{animation:none}#op-owl-progress span{transition:none}}
