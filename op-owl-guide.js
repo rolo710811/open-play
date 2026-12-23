@@ -83,6 +83,13 @@ const voices=synth.getVoices()||[];
 const prefix=locale.toLowerCase().split("-")[0];
 const matching=voices.filter(v=>(v.lang||"").toLowerCase().startsWith(prefix));
 if(!matching.length)return null;
+if(lang==="es"&&!isIOS){
+ const latin=matching.filter(v=>/^(es-(mx|419|us|co|ar|cl|pe|ve|ec|uy|bo|py|gt|cr|pa|do|hn|sv|ni|pr))/i.test(v.lang||""));
+ const pool=latin.length?latin:matching;
+ const male=pool.filter(v=>/raul|raúl|pablo|jorge|diego|miguel|carlos|andres|andrés|enrique|juan|manuel|male|masculin|hombre/i.test(v.name||""));
+ const natural=(male.length?male:pool).filter(v=>/natural|neural|premium|enhanced|microsoft|google/i.test(v.name||""));
+ return (natural.length?natural:(male.length?male:pool))[0];
+}
 const preferred=matching.filter(v=>/natural|neural|premium|enhanced|google|microsoft/i.test(v.name||""));
 const pool=preferred.length?preferred:matching;
 return pool.find(v=>(v.lang||"").toLowerCase()===locale.toLowerCase())||pool[0];
@@ -91,7 +98,7 @@ function speak(){
 if(!synth||!("SpeechSynthesisUtterance"in window)){
 $("op-owl-status").textContent=({es:"La voz no está disponible en este navegador. Prueba con Safari o Chrome actualizado.",en:"Speech is unavailable in this browser. Try an updated Safari or Chrome.",it:"La voce non è disponibile in questo browser. Prova con Safari o Chrome aggiornato.",fr:"La synthèse vocale est indisponible. Essayez Safari ou Chrome à jour.","pt-BR":"A voz não está disponível neste navegador. Tente uma versão atualizada do Safari ou Chrome.",de:"Sprachausgabe ist in diesem Browser nicht verfügbar. Versuche ein aktuelles Safari oder Chrome."}[lang]);return
 }
-const c=getChapters()[step],locale=({es:"es-ES",en:"en-CA",it:"it-IT",fr:"fr-FR","pt-BR":"pt-BR",de:"de-DE"}[lang]);
+const c=getChapters()[step],locale=({es:(isIOS?"es-ES":"es-MX"),en:"en-CA",it:"it-IT",fr:"fr-FR","pt-BR":"pt-BR",de:"de-DE"}[lang]);
 speechRun++;const run=speechRun;
 if(typeof synth.cancel==="function"){try{synth.cancel()}catch(e){}}
 if(!isIOS&&typeof synth.resume==="function"){try{synth.resume()}catch(e){}}
