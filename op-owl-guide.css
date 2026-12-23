@@ -35,3 +35,28 @@
 @media(prefers-reduced-motion:reduce){
  #op-owl-mascot,#op-owl-guide.is-speaking #op-owl-mascot{animation:none}
 }
+
+/* O+P full-body host: articulated beak, expressive wings and a larger stage */
+#op-owl-launch{gap:9px;padding:5px 15px 5px 6px}
+#op-owl-launch img{width:52px;height:60px;object-fit:contain;background:transparent;border-radius:0;padding:0}
+#op-owl-panel{width:min(610px,calc(100vw - 36px));padding:18px 20px}
+.op-owl-head{display:grid;grid-template-columns:210px minmax(0,1fr) auto;align-items:center;gap:15px;min-height:290px}
+.op-owl-head img{width:210px;height:285px;object-fit:contain;background:transparent;border-radius:0;padding:0;filter:drop-shadow(0 8px 10px #06152c55)}
+.op-owl-head h2{font-size:20px;line-height:1.25}
+.op-owl-head p{font-size:13px;line-height:1.6}
+#op-owl-copy{min-height:72px}
+#op-owl-guide.is-speaking #op-owl-mascot{filter:drop-shadow(0 10px 12px #8fc5ed66)}
+@media(max-width:600px){
+ #op-owl-guide{right:10px;top:160px}
+ #op-owl-launch img{width:44px;height:52px}
+ #op-owl-panel{width:min(540px,calc(100vw - 20px));max-height:min(76svh,700px);padding:13px}
+ .op-owl-head{grid-template-columns:118px minmax(0,1fr) auto;gap:9px;min-height:170px}
+ .op-owl-head img{width:118px;height:170px}
+ .op-owl-head h2{font-size:15px}
+ .op-owl-head p{font-size:11px;line-height:1.45}
+ #op-owl-close{width:28px;height:28px}
+ #op-owl-copy{font-size:13px;min-height:70px}
+}
+@media(prefers-reduced-motion:reduce){
+ #op-owl-mascot{filter:none!important}
+}
