@@ -59,7 +59,7 @@ function pageContext(){
  if(path==="index.html"||path==="")return null;
  if(/^(admin-|analytics-admin|backups)/i.test(path))return null;
  const heading=document.querySelector("main h1:not([hidden]),h1:not([hidden])");
- const title=(heading?.textContent||document.title.split("|")[0]).replace(/\\s+/g," ").trim();
+ const title=(heading?.textContent||document.title.split("|")[0]).replace(/\s+/g," ").trim();
  const description=(document.querySelector('meta[name="description"]')?.content||"").trim();
  const greetings={es:"¡Bienvenido! Soy Nóesis, tu guía de ",en:"Welcome! I’m Noesis, your guide to ",it:"Benvenuto! Sono Noesis, la tua guida per ",fr:"Bienvenue ! Je suis Noésis, votre guide pour ",pt:"Boas-vindas! Sou Noesis, seu guia de ",de:"Willkommen! Ich bin Noesis, dein Guide für "};
  const explore={es:"Cómo explorar esta página",en:"How to explore this page",it:"Come esplorare questa pagina",fr:"Comment explorer cette page",pt:"Como explorar esta página",de:"So erkundest du diese Seite"};
