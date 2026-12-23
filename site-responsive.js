@@ -487,7 +487,7 @@ header.op-injected-nav .main-nav>.op-nav-privacy{width:100%!important;justify-co
   script.async=false;
   document.body.appendChild(script);
  };
- const owlCss="op-owl-guide.css?v=20261223-noesis-blog1";
+ const owlCss="op-owl-guide.css?v=20261223-noesis-visible1";
  if(!document.querySelector('link[href*="op-owl-guide.css"]')){const link=document.createElement("link");link.rel="stylesheet";link.href=owlCss;document.head.appendChild(link);}
  loadShared("op-owl-guide.js","20261223-noesis-home-tour1");
  loadShared("floating-controls.js","20261208-global1");
