@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" role="img" aria-labelledby="title desc">
+<title id="title">Búho guía O + P de OPEN PLAY</title><desc id="desc">Rostro de búho azul con un ojo en forma de O y otro en forma de P.</desc>
+<defs><linearGradient id="feather" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173e72"/><stop offset="1" stop-color="#081a35"/></linearGradient><linearGradient id="letter" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8fc5ed"/><stop offset=".55" stop-color="#3479df"/><stop offset="1" stop-color="#1745a0"/></linearGradient></defs>
+<path d="M35 95 18 28l72 39Q160 18 230 67l72-39-17 67q20 31 16 76-8 70-141 76Q27 220 19 151q-4-30 16-56Z" fill="url(#feather)"/>
+<path d="M47 104Q160 42 273 104q19 77-25 111-36 27-88 27t-88-27q-44-34-25-111Z" fill="#eaf4ff"/>
+<text x="112" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="142" font-weight="900" fill="url(#letter)" stroke="#174a9b" stroke-width="3">O</text>
+<text x="218" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="142" font-weight="900" fill="url(#letter)" stroke="#174a9b" stroke-width="3">P</text>
+<ellipse cx="111" cy="133" rx="19" ry="25" fill="#07162f"/><circle cx="117" cy="125" r="7" fill="#fff"/><circle cx="104" cy="143" r="3.5" fill="#fff"/>
+<ellipse cx="213" cy="133" rx="19" ry="25" fill="#07162f"/><circle cx="219" cy="125" r="7" fill="#fff"/><circle cx="206" cy="143" r="3.5" fill="#fff"/>
+<path d="m143 193 17 19 17-19q-17 8-34 0Z" fill="#f39a38" stroke="#d97922" stroke-width="2"/>
+<path d="M143 221q17 12 34 0" fill="none" stroke="#10284b" stroke-width="5" stroke-linecap="round"/>
+</svg>
