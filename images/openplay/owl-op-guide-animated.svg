@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" role="img" aria-labelledby="title desc">
+<title id="title">Búho guía O + P de OPEN PLAY</title>
+<desc id="desc">Rostro de búho azul con las letras O y P como ojos, con alas discretas y animaciones suaves.</desc>
+<defs>
+  <linearGradient id="feather" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173e72"/><stop offset="1" stop-color="#081a35"/></linearGradient>
+  <linearGradient id="letter" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8fc5ed"/><stop offset=".55" stop-color="#3479df"/><stop offset="1" stop-color="#1745a0"/></linearGradient>
+  <clipPath id="faceClip"><path d="M47 104Q160 42 273 104q19 77-25 111-36 27-88 27t-88-27q-44-34-25-111Z"/></clipPath>
+</defs>
+<style>
+  .wing{transform-box:fill-box;transform-origin:center;animation:wing-rest 5.2s ease-in-out infinite}
+  .wing-left{animation-delay:-.3s}
+  .wing-right{animation-delay:-.3s}
+  .pupil{transform-box:fill-box;transform-origin:center;animation:eye-look 7s ease-in-out infinite}
+  .lid{transform-box:fill-box;transform-origin:center;animation:blink 5.4s ease-in-out infinite}
+  .lid-right{animation-delay:.12s}
+  .beak{transform-box:fill-box;transform-origin:center;animation:beak-breathe 2.8s ease-in-out infinite}
+  @keyframes wing-rest{0%,100%{transform:rotate(0deg)}48%{transform:rotate(-2deg)}54%{transform:rotate(1deg)}}
+  @keyframes eye-look{0%,35%,100%{transform:translate(0,0)}42%,48%{transform:translate(2px,-1px)}55%,61%{transform:translate(-1px,0)}}
+  @keyframes blink{0%,42%,45%,88%,91%,100%{transform:scaleY(0)}43.5%,89.5%{transform:scaleY(1)}}
+  @keyframes beak-breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(1px)}}
+  @media(prefers-reduced-motion:reduce){.wing,.pupil,.lid,.beak{animation:none}}
+</style>
+<!-- Silueta original -->
+<path d="M35 95 18 28l72 39Q160 18 230 67l72-39-17 67q20 31 16 76-8 70-141 76Q27 220 19 151q-4-30 16-56Z" fill="url(#feather)"/>
+<!-- Alas integradas dentro de la silueta original -->
+<g clip-path="url(#faceClip)" opacity=".78">
+  <path class="wing wing-left" d="M53 145Q31 154 31 181q10 15 29 20 4-20-7-56Z" fill="#173e72" opacity=".42"/>
+  <path class="wing wing-right" d="M267 145q22 9 22 36-10 15-29 20-4-20 7-56Z" fill="#173e72" opacity=".42"/>
+</g>
+<!-- Rostro original -->
+<path d="M47 104Q160 42 273 104q19 77-25 111-36 27-88 27t-88-27q-44-34-25-111Z" fill="#eaf4ff"/>
+<!-- Letras originales -->
+<g id="op-letters">
+  <text x="112" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="142" font-weight="900" fill="url(#letter)" stroke="#174a9b" stroke-width="3">O</text>
+  <text x="218" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="142" font-weight="900" fill="url(#letter)" stroke="#174a9b" stroke-width="3">P</text>
+</g>
+<!-- Ojos y pupilas en capas independientes -->
+<g id="eye-left">
+  <ellipse cx="111" cy="133" rx="19" ry="25" fill="#07162f"/>
+  <g class="pupil"><circle cx="117" cy="125" r="7" fill="#fff"/><circle cx="104" cy="143" r="3.5" fill="#fff"/></g>
+  <ellipse class="lid" cx="111" cy="133" rx="20" ry="26" fill="#eaf4ff"/>
+</g>
+<g id="eye-right">
+  <ellipse cx="213" cy="133" rx="19" ry="25" fill="#07162f"/>
+  <g class="pupil"><circle cx="219" cy="125" r="7" fill="#fff"/><circle cx="206" cy="143" r="3.5" fill="#fff"/></g>
+  <ellipse class="lid lid-right" cx="213" cy="133" rx="20" ry="26" fill="#eaf4ff"/>
+</g>
+<path class="beak" d="m143 193 17 19 17-19q-17 8-34 0Z" fill="#f39a38" stroke="#d97922" stroke-width="2"/>
+<path d="M143 221q17 12 34 0" fill="none" stroke="#10284b" stroke-width="5" stroke-linecap="round"/>
+</svg>
