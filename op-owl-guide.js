@@ -78,14 +78,15 @@ utter.onend=()=>{$("op-owl-guide").classList.remove("is-speaking");$("op-owl-sta
 utter.onerror=()=>{$("op-owl-guide").classList.remove("is-speaking");$("op-owl-status").textContent=({es:"No se pudo reproducir la voz. Comprueba las voces disponibles en tu navegador.",en:"The voice could not be played. Check the voices available in your browser.",it:"Impossibile riprodurre la voce. Controlla le voci disponibili nel browser.",fr:"La voix n’a pas pu être lue. Vérifiez les voix disponibles dans votre navigateur.","pt-BR":"Não foi possível reproduzir a voz. Confira as vozes disponíveis no navegador.",de:"Die Stimme konnte nicht wiedergegeben werden. Prüfe die verfügbaren Browser-Stimmen."}[lang])};
 synth.speak(utter);
 }
-function open(){ $("op-owl-panel").hidden=false;$("op-owl-launch").setAttribute("aria-expanded","true");render()}
+function gesture(name){const mascot=$("op-owl-mascot");if(!mascot)return;mascot.classList.remove("gesture-"+name);void mascot.offsetWidth;mascot.classList.add("gesture-"+name);mascot.addEventListener("animationend",()=>mascot.classList.remove("gesture-"+name),{once:true})}
+function open(){ $("op-owl-panel").hidden=false;$("op-owl-launch").setAttribute("aria-expanded","true");render();gesture("greet")}
 function close(){stop();$("op-owl-panel").hidden=true;$("op-owl-launch").setAttribute("aria-expanded","false")}
 document.addEventListener("DOMContentLoaded",()=>{
 const host=document.createElement("div");host.id="op-owl-guide";host.innerHTML='<button id="op-owl-launch" type="button" aria-expanded="false" aria-controls="op-owl-panel"><img src="images/openplay/owl-op-guide.svg" alt=""><span id="op-owl-launch-label">Conoce OPEN PLAY</span></button><section id="op-owl-panel" role="dialog" aria-modal="false" aria-labelledby="op-owl-title" hidden><div class="op-owl-head"><img id="op-owl-mascot" src="images/openplay/owl-op-guide.svg" alt="Búho guía O + P"><div><h2 id="op-owl-title"></h2><p id="op-owl-intro"></p></div><button id="op-owl-close" type="button" aria-label="Close">×</button></div><p id="op-owl-chapter"></p><p id="op-owl-copy" aria-live="polite"></p><div class="op-owl-controls"><button id="op-owl-prev" type="button">Anterior</button><button id="op-owl-next" class="primary" type="button">Siguiente</button><button id="op-owl-speak" type="button">▶ Escuchar</button><button id="op-owl-stop" type="button">■ Detener</button></div><div id="op-owl-progress"><span id="op-owl-progress-fill"></span></div><p id="op-owl-status" role="status" aria-live="polite"></p></section>';
 document.body.append(host);render();
 $("op-owl-launch").addEventListener("click",()=> $("op-owl-panel").hidden?open():close());$("op-owl-close").addEventListener("click",close);
-$("op-owl-prev").addEventListener("click",()=>{stop();step=Math.max(0,step-1);render()});
-$("op-owl-next").addEventListener("click",()=>{stop();step=step===copy[lang].chapters.length-1?0:step+1;render()});
+$("op-owl-prev").addEventListener("click",()=>{stop();step=Math.max(0,step-1);render();gesture("explain")});
+$("op-owl-next").addEventListener("click",()=>{stop();step=step===copy[lang].chapters.length-1?0:step+1;render();gesture("explain")});
 $("op-owl-speak").addEventListener("click",speak);$("op-owl-stop").addEventListener("click",stop);
 document.querySelectorAll(".language-option[data-language]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.language)));try{setLang(localStorage.getItem("openPlayLanguage")||"es")}catch{setLang("es")}
 });
