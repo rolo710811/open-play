@@ -48,8 +48,36 @@ const $=id=>document.getElementById(id);
 function render(){const d=copy[lang]||copy.es,c=d.chapters[step],ui=({es:{prev:"Anterior",listen:"▶ Escuchar",stop:"■ Detener",close:"Cerrar"},en:{prev:"Previous",listen:"▶ Listen",stop:"■ Stop",close:"Close"},it:{prev:"Indietro",listen:"▶ Ascolta",stop:"■ Ferma",close:"Chiudi"},fr:{prev:"Précédent",listen:"▶ Écouter",stop:"■ Arrêter",close:"Fermer"},"pt-BR":{prev:"Anterior",listen:"▶ Ouvir",stop:"■ Parar",close:"Fechar"},de:{prev:"Zurück",listen:"▶ Anhören",stop:"■ Stoppen",close:"Schließen"}}[lang]);$("op-owl-prev").textContent=ui.prev;$("op-owl-speak").textContent=ui.listen;$("op-owl-stop").textContent=ui.stop;$("op-owl-close").setAttribute("aria-label",ui.close);$("op-owl-title").textContent=d.title;$("op-owl-intro").textContent=d.intro;$("op-owl-chapter").textContent=(step+1)+" / "+d.chapters.length+" · "+c[0];$("op-owl-copy").textContent=c[1];$("op-owl-progress-fill").style.width=((step+1)/d.chapters.length*100)+"%";$("op-owl-prev").disabled=step===0;$("op-owl-next").textContent=step===d.chapters.length-1?({es:"Repetir",en:"Replay",it:"Ripeti",fr:"Recommencer","pt-BR":"Repetir",de:"Wiederholen"}[lang]):({es:"Siguiente",en:"Next",it:"Avanti",fr:"Suivant","pt-BR":"Próximo",de:"Weiter"}[lang]);$("op-owl-launch-label").textContent=d.label}
 function setLang(value){lang=copy[value]?value:"es";step=0;stop();render()}
 function stop(){if(synth)synth.cancel();$("op-owl-guide").classList.remove("is-speaking");$("op-owl-status").textContent="";utter=null}
-function speak(){if(!synth||!("SpeechSynthesisUtterance"in window)){$("op-owl-status").textContent=({es:"La voz no está disponible en este navegador.",en:"Speech is not available in this browser.",it:"La voce non è disponibile in questo browser.",fr:"La voix n’est pas disponible dans ce navigateur.","pt-BR":"A voz não está disponível neste navegador.",de:"Sprachausgabe ist in diesem Browser nicht verfügbar."}[lang]);return}
-stop();const c=copy[lang].chapters[step];utter=new SpeechSynthesisUtterance(c[0]+". "+c[1]);utter.lang=({es:"es-ES",en:"en-CA",it:"it-IT",fr:"fr-FR","pt-BR":"pt-BR",de:"de-DE"}[lang]);utter.rate=.96;utter.onstart=()=>{$("op-owl-guide").classList.add("is-speaking");$("op-owl-status").textContent=({es:"El búho está hablando…",en:"The owl is speaking…",it:"Il gufo sta parlando…",fr:"Le hibou parle…","pt-BR":"A coruja está falando…",de:"Die Eule spricht…"}[lang])};utter.onend=()=>{$("op-owl-guide").classList.remove("is-speaking");$("op-owl-status").textContent=""};synth.speak(utter)}
+function chooseNarratorVoice(locale){
+if(!synth)return null;
+const voices=synth.getVoices()||[];
+const prefix=locale.toLowerCase().split("-")[0];
+const matching=voices.filter(v=>(v.lang||"").toLowerCase().startsWith(prefix));
+if(!matching.length)return null;
+const preferred=matching.filter(v=>/natural|neural|premium|enhanced|google|microsoft/i.test(v.name||""));
+const pool=preferred.length?preferred:matching;
+return pool.find(v=>(v.lang||"").toLowerCase()===locale.toLowerCase())||pool[0];
+}
+function speak(){
+if(!synth||!("SpeechSynthesisUtterance"in window)){
+$("op-owl-status").textContent=({es:"La voz no está disponible en este navegador.",en:"Speech is not available in this browser.",it:"La voce non è disponibile in questo browser.",fr:"La voix n’est pas disponible dans ce navigateur.","pt-BR":"A voz não está disponível neste navegador.",de:"Sprachausgabe ist in diesem Browser nicht verfügbar."}[lang]);return}
+stop();
+const c=copy[lang].chapters[step],locale=({es:"es-ES",en:"en-CA",it:"it-IT",fr:"fr-FR","pt-BR":"pt-BR",de:"de-DE"}[lang]);
+utter=new SpeechSynthesisUtterance(c[0]+". "+c[1]);
+utter.lang=locale;
+utter.rate=.91;
+utter.pitch=.96;
+utter.volume=1;
+const voice=chooseNarratorVoice(locale);
+if(voice)utter.voice=voice;
+utter.onstart=()=>{
+$("op-owl-guide").classList.add("is-speaking");
+$("op-owl-status").textContent=({es:"O+P está compartiendo esta idea…",en:"O+P is sharing this idea…",it:"O+P sta condividendo questa idea…",fr:"O+P partage cette idée…","pt-BR":"O+P está compartilhando esta ideia…",de:"O+P teilt diesen Gedanken…"}[lang]);
+};
+utter.onend=()=>{$("op-owl-guide").classList.remove("is-speaking");$("op-owl-status").textContent=""};
+utter.onerror=()=>{$("op-owl-guide").classList.remove("is-speaking");$("op-owl-status").textContent=({es:"No se pudo reproducir la voz. Comprueba las voces disponibles en tu navegador.",en:"The voice could not be played. Check the voices available in your browser.",it:"Impossibile riprodurre la voce. Controlla le voci disponibili nel browser.",fr:"La voix n’a pas pu être lue. Vérifiez les voix disponibles dans votre navigateur.","pt-BR":"Não foi possível reproduzir a voz. Confira as vozes disponíveis no navegador.",de:"Die Stimme konnte nicht wiedergegeben werden. Prüfe die verfügbaren Browser-Stimmen."}[lang])};
+synth.speak(utter);
+}
 function open(){ $("op-owl-panel").hidden=false;$("op-owl-launch").setAttribute("aria-expanded","true");render()}
 function close(){stop();$("op-owl-panel").hidden=true;$("op-owl-launch").setAttribute("aria-expanded","false")}
 document.addEventListener("DOMContentLoaded",()=>{
