@@ -66,6 +66,17 @@
   <g class="pupil"><circle cx="235" cy="204" r="6" fill="#fff"/><circle cx="223" cy="220" r="3" fill="#fff"/></g>
   <ellipse class="lid r" cx="229" cy="211" rx="18" ry="24" fill="#eaf4ff"/>
  </g>
+ <!-- OPEN PLAY signature glasses: O lens on the left, P lens on the right -->
+ <g class="op-glasses" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M91 210c0-23 15-39 38-39s38 16 38 39-15 39-38 39-38-16-38-39Z" stroke="#081a35" stroke-width="10"/>
+  <path d="M91 210c0-23 15-39 38-39s38 16 38 39-15 39-38 39-38-16-38-39Z" stroke="#d9edff" stroke-width="6"/>
+  <path d="M194 171h35c23 0 36 14 36 34 0 21-14 35-36 35h-35Z" stroke="#081a35" stroke-width="10"/>
+  <path d="M194 171h35c23 0 36 14 36 34 0 21-14 35-36 35h-35Z" stroke="#d9edff" stroke-width="6"/>
+  <path d="M167 204q13-9 27 0" stroke="#081a35" stroke-width="10"/>
+  <path d="M167 204q13-9 27 0" stroke="#d9edff" stroke-width="6"/>
+  <path d="M92 193 75 184m188 9 17-9" stroke="#081a35" stroke-width="8"/>
+  <path d="M92 193 75 184m188 9 17-9" stroke="#d9edff" stroke-width="4"/>
+ </g>
  <!-- articulated beak -->
  <path class="beak-upper" d="M161 249q19-15 38 0l-19 28Z" fill="#f6a33f" stroke="#d97922" stroke-width="3" stroke-linejoin="round"/>
  <path class="beak-lower" d="M163 253q17 8 34 0l-17 20Z" fill="#d97922" stroke="#b85f1a" stroke-width="2" stroke-linejoin="round"/>
