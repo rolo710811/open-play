@@ -1,4 +1,4 @@
-#op-owl-guide{position:fixed;z-index:1200;right:22px;top:145px;left:auto;bottom:auto;font-family:Manrope,Arial,sans-serif;color:#edf5ff}
+#op-owl-guide{position:fixed;z-index:10030;right:22px;top:145px;left:auto;bottom:auto;font-family:Manrope,Arial,sans-serif;color:#edf5ff}
 #op-owl-guide *{box-sizing:border-box}
 #op-owl-launch{display:flex;align-items:center;gap:10px;border:1px solid #53759c;border-radius:999px;padding:8px 16px 8px 8px;background:#10284b;color:#fff;box-shadow:0 8px 28px #06152c66;cursor:pointer;font-weight:700}
 #op-owl-launch img{width:46px;height:40px;object-fit:contain;background:#eaf4ff;border-radius:50%;padding:2px}
