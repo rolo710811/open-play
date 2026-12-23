@@ -36,26 +36,26 @@
  #op-owl-mascot,#op-owl-guide.is-speaking #op-owl-mascot{animation:none}
 }
 
-/* O+P full-body host: articulated beak, expressive wings and a larger stage */
+/* Atenea: full-body guide with compact dialogue panel */
 #op-owl-launch{gap:9px;padding:5px 15px 5px 6px}
 #op-owl-launch img{width:52px;height:60px;object-fit:contain;background:transparent;border-radius:0;padding:0}
-#op-owl-panel{width:min(610px,calc(100vw - 36px));padding:18px 20px}
-.op-owl-head{display:grid;grid-template-columns:210px minmax(0,1fr) auto;align-items:center;gap:15px;min-height:290px}
-.op-owl-head img{width:210px;height:285px;object-fit:contain;background:transparent;border-radius:0;padding:0;filter:drop-shadow(0 8px 10px #06152c55)}
+#op-owl-panel{width:min(500px,calc(100vw - 36px));padding:14px 16px}
+.op-owl-head{display:grid;grid-template-columns:160px minmax(0,1fr) auto;align-items:center;gap:12px;min-height:220px}
+.op-owl-head img{width:160px;height:215px;object-fit:contain;background:transparent;border-radius:0;padding:0;filter:drop-shadow(0 8px 10px #06152c55)}
 .op-owl-head h2{font-size:20px;line-height:1.25}
 .op-owl-head p{font-size:13px;line-height:1.6}
 #op-owl-copy{min-height:72px}
 #op-owl-guide.is-speaking #op-owl-mascot{filter:drop-shadow(0 10px 12px #8fc5ed66)}
 @media(max-width:600px){
  #op-owl-guide{right:12px!important;left:auto!important;top:88px;bottom:auto!important;z-index:10014!important;position:fixed!important}
- #op-owl-launch img{width:44px;height:52px}
- #op-owl-panel{position:absolute!important;right:0!important;left:auto!important;top:calc(100% + 10px)!important;bottom:auto!important;width:min(540px,calc(100vw - 24px));max-height:calc(100dvh - var(--op-owl-top, 88px) - 105px);overflow-y:auto;-webkit-overflow-scrolling:touch;padding:13px}
- .op-owl-head{grid-template-columns:118px minmax(0,1fr) auto;gap:9px;min-height:170px}
- .op-owl-head img{width:118px;height:170px}
+ #op-owl-launch img{width:40px;height:46px}
+ #op-owl-panel{position:absolute!important;right:0!important;left:auto!important;top:calc(100% + 8px)!important;bottom:auto!important;width:min(390px,calc(100vw - 24px));max-height:calc(100dvh - var(--op-owl-top, 88px) - 115px);overflow-y:auto;-webkit-overflow-scrolling:touch;padding:10px 12px}
+ .op-owl-head{grid-template-columns:88px minmax(0,1fr) auto;gap:8px;min-height:125px}
+ .op-owl-head img{width:88px;height:125px}
  .op-owl-head h2{font-size:15px}
  .op-owl-head p{font-size:11px;line-height:1.45}
  #op-owl-close{width:28px;height:28px}
- #op-owl-copy{font-size:13px;min-height:70px}
+ #op-owl-copy{font-size:12px;line-height:1.5;min-height:48px}
 }
 @media(prefers-reduced-motion:reduce){
  #op-owl-mascot{filter:none!important}
