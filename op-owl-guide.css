@@ -60,3 +60,8 @@
 @media(prefers-reduced-motion:reduce){
  #op-owl-mascot{filter:none!important}
 }
+
+/* Recomendación editorial de Nóesis en la bienvenida */
+.op-owl-blog-link{display:inline-block;margin:0 0 14px;padding:9px 13px;border:1px solid #79b9e4;border-radius:9px;background:#183a61;color:#dceeff!important;font:700 12px Manrope,Arial,sans-serif;text-decoration:none}
+.op-owl-blog-link:hover,.op-owl-blog-link:focus{background:#79b9e4;color:#09203e!important;outline:2px solid #dceeff;outline-offset:2px}
+.op-owl-blog-link[hidden]{display:none}
