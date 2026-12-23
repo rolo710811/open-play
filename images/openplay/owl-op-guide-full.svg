@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" role="img" aria-labelledby="title desc">
+<title id="title">Búho O+P de cuerpo completo — OPEN PLAY</title>
+<desc id="desc">Búho azul de cuerpo completo, con ojos O y P, alas expresivas, patas y pico articulado.</desc>
+<defs>
+ <linearGradient id="feather" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#28558c"/><stop offset=".55" stop-color="#12325c"/><stop offset="1" stop-color="#081a35"/></linearGradient>
+ <linearGradient id="belly" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7fbff"/><stop offset="1" stop-color="#bcd8f0"/></linearGradient>
+ <linearGradient id="letter" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a9dcff"/><stop offset=".55" stop-color="#438ce2"/><stop offset="1" stop-color="#1745a0"/></linearGradient>
+ <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3c78b5"/><stop offset="1" stop-color="#10284b"/></linearGradient>
+</defs>
+<style>
+ .body{transform-origin:180px 430px;animation:body-idle 4.2s ease-in-out infinite}
+ .wing{transform-box:fill-box;transform-origin:80% 15%;animation:wing-idle 3.4s ease-in-out infinite}
+ .wing.right{transform-origin:20% 15%;animation-delay:-.2s}
+ .head{transform-origin:180px 190px;animation:head-idle 5.2s ease-in-out infinite}
+ .pupil{transform-box:fill-box;transform-origin:center;animation:look 6s ease-in-out infinite}
+ .lid{transform-box:fill-box;transform-origin:center;animation:blink 5.5s ease-in-out infinite}
+ .lid.r{animation-delay:.12s}
+ .beak-upper{transform-origin:180px 248px}
+ .beak-lower{transform-origin:180px 251px}
+ @keyframes body-idle{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+ @keyframes wing-idle{0%,100%{transform:rotate(0)}30%{transform:rotate(-3deg)}55%{transform:rotate(2deg)}}
+ @keyframes head-idle{0%,100%{transform:rotate(0)}35%{transform:rotate(-2deg)}68%{transform:rotate(1.5deg)}}
+ @keyframes look{0%,34%,100%{transform:translate(0,0)}40%,47%{transform:translate(3px,-2px)}56%,62%{transform:translate(-2px,1px)}}
+ @keyframes blink{0%,43%,46%,88%,91%,100%{transform:scaleY(0)}44.5%,89.5%{transform:scaleY(1)}}
+ @keyframes talk-upper{0%,100%{transform:rotate(0)}35%{transform:rotate(-9deg)}70%{transform:rotate(2deg)}}
+ @keyframes talk-lower{0%,100%{transform:rotate(0) translateY(0)}35%{transform:rotate(12deg) translateY(4px)}70%{transform:rotate(-2deg) translateY(1px)}}
+ @keyframes wing-talk{0%,100%{transform:rotate(0)}30%{transform:rotate(-10deg)}65%{transform:rotate(5deg)}}
+ .talking .beak-upper{animation:talk-upper .34s ease-in-out infinite}
+ .talking .beak-lower{animation:talk-lower .34s ease-in-out infinite}
+ .talking .wing.left{animation:wing-talk .9s ease-in-out infinite}
+ .talking .wing.right{animation:wing-talk .9s ease-in-out infinite reverse}
+ @media(prefers-reduced-motion:reduce){.body,.wing,.head,.pupil,.lid,.talking .beak-upper,.talking .beak-lower,.talking .wing{animation:none!important}}
+</style>
+<g class="body">
+ <!-- tail feathers -->
+ <path d="M143 432q-22 36-17 60 22-5 42-31 12 27 32 31 6-24-17-60" fill="#102b50" stroke="#4b83b9" stroke-width="4"/>
+ <!-- feet -->
+ <path d="M145 449q-5 25-23 32m23-32q3 23 17 31m53-31q5 25 23 32m-23-32q-3 23-17 31" fill="none" stroke="#f39a38" stroke-width="10" stroke-linecap="round"/>
+ <path d="M107 482q15-7 30 0m-2 0q14-7 28 0m35 0q15-7 30 0m-2 0q14-7 28 0" fill="none" stroke="#d97922" stroke-width="7" stroke-linecap="round"/>
+ <!-- wings behind body -->
+ <path class="wing left" d="M112 256Q52 248 31 307q-14 48 31 112 19-15 34-41 16 24 34 30 16-53-18-152Z" fill="url(#wing)" stroke="#4f83b8" stroke-width="5"/>
+ <path class="wing right" d="M248 256q60-8 81 51 14 48-31 112-19-15-34-41-16 24-34 30-16-53 18-152Z" fill="url(#wing)" stroke="#4f83b8" stroke-width="5"/>
+ <!-- torso -->
+ <path d="M93 255q87-48 174 0 39 75 9 172-27 69-96 69t-96-69q-30-97 9-172Z" fill="url(#feather)" stroke="#4f83b8" stroke-width="5"/>
+ <path d="M120 290q60-32 120 0 29 65 8 122-20 52-68 52t-68-52q-21-57 8-122Z" fill="url(#belly)" opacity=".96"/>
+ <!-- belly feather details -->
+ <g fill="none" stroke="#8eafd0" stroke-width="3" stroke-linecap="round" opacity=".65">
+  <path d="M145 340q-8 14 0 27m70-27q8 14 0 27M137 378q-5 12 2 23m82-23q5 12-2 23M155 418q25 13 50 0"/>
+ </g>
+</g>
+<g class="head">
+ <!-- head silhouette and ear tufts -->
+ <path d="M58 165 39 53l103 58q38-16 76 0l103-58-19 112q25 37 15 92-17 79-137 79T43 257q-10-55 15-92Z" fill="url(#feather)" stroke="#4f83b8" stroke-width="5"/>
+ <path d="M73 172q107-66 214 0 23 80-19 122-33 31-88 31t-88-31q-42-42-19-122Z" fill="url(#belly)"/>
+ <!-- eye letter marks -->
+ <text x="130" y="258" text-anchor="middle" font-family="Arial,sans-serif" font-size="130" font-weight="900" fill="url(#letter)" stroke="#174a9b" stroke-width="3">O</text>
+ <text x="230" y="258" text-anchor="middle" font-family="Arial,sans-serif" font-size="130" font-weight="900" fill="url(#letter)" stroke="#174a9b" stroke-width="3">P</text>
+ <!-- expressive pupils -->
+ <g>
+  <ellipse cx="129" cy="211" rx="17" ry="23" fill="#07162f"/>
+  <g class="pupil"><circle cx="135" cy="204" r="6" fill="#fff"/><circle cx="123" cy="220" r="3" fill="#fff"/></g>
+  <ellipse class="lid" cx="129" cy="211" rx="18" ry="24" fill="#eaf4ff"/>
+ </g>
+ <g>
+  <ellipse cx="229" cy="211" rx="17" ry="23" fill="#07162f"/>
+  <g class="pupil"><circle cx="235" cy="204" r="6" fill="#fff"/><circle cx="223" cy="220" r="3" fill="#fff"/></g>
+  <ellipse class="lid r" cx="229" cy="211" rx="18" ry="24" fill="#eaf4ff"/>
+ </g>
+ <!-- articulated beak -->
+ <path class="beak-upper" d="M161 249q19-15 38 0l-19 28Z" fill="#f6a33f" stroke="#d97922" stroke-width="3" stroke-linejoin="round"/>
+ <path class="beak-lower" d="M163 253q17 8 34 0l-17 20Z" fill="#d97922" stroke="#b85f1a" stroke-width="2" stroke-linejoin="round"/>
+</g>
+</svg>
