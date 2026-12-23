@@ -86,9 +86,11 @@ if(!matching.length)return null;
 if(lang==="es"&&!isIOS){
  const latin=matching.filter(v=>/^(es-(mx|419|us|co|ar|cl|pe|ve|ec|uy|bo|py|gt|cr|pa|do|hn|sv|ni|pr))/i.test(v.lang||""));
  const pool=latin.length?latin:matching;
- const male=pool.filter(v=>/raul|raúl|pablo|jorge|diego|miguel|carlos|andres|andrés|enrique|juan|manuel|male|masculin|hombre/i.test(v.name||""));
- const natural=(male.length?male:pool).filter(v=>/natural|neural|premium|enhanced|microsoft|google/i.test(v.name||""));
- return (natural.length?natural:(male.length?male:pool))[0];
+ // SpeechSynthesisVoice has no standard gender property. Only accept a voice
+ // whose exposed name explicitly identifies a commonly masculine Spanish voice.
+ const male=pool.filter(v=>/raul|raúl|pablo|jorge|diego|miguel|carlos|andres|andrés|enrique|juan|manuel|male|masculin|hombre/i.test(v.name||"") || /male/i.test(v.gender||""));
+ const natural=male.filter(v=>/natural|neural|premium|enhanced|microsoft|google/i.test(v.name||""));
+ return (natural.length?natural:male)[0]||null;
 }
 const preferred=matching.filter(v=>/natural|neural|premium|enhanced|google|microsoft/i.test(v.name||""));
 const pool=preferred.length?preferred:matching;
@@ -104,7 +106,14 @@ if(typeof synth.cancel==="function"){try{synth.cancel()}catch(e){}}
 if(!isIOS&&typeof synth.resume==="function"){try{synth.resume()}catch(e){}}
 utter=new SpeechSynthesisUtterance(c[0]+". "+c[1]);utter.lang=locale;utter.rate=isIOS ? 1 : 0.96;utter.volume=1;if(!isIOS)utter.pitch=1.02;
 // iOS Safari may list voices that it cannot select; use its native voice for the chosen language.
-if(!isIOS){const voice=chooseNarratorVoice(locale);if(voice)utter.voice=voice;}
+if(!isIOS){
+ const voice=chooseNarratorVoice(locale);
+ if(lang==="es"&&!voice){
+  $("op-owl-status").textContent="No encontré una voz masculina de español latino instalada en este equipo. No usaré una voz femenina para Nóesis. Instala o activa una voz masculina en Windows y vuelve a intentarlo.";
+  utter=null;return;
+ }
+ if(voice)utter.voice=voice;
+}
 utter.onstart=()=>{if(run!==speechRun)return;$("op-owl-guide").classList.add("is-speaking");$("op-owl-mascot").src="images/openplay/owl-op-guide-full-talking.svg?v=20261223-nóesis-voice1";$("op-owl-status").textContent=({es:"Nóesis está compartiendo esta idea…",en:"Noesis is sharing this idea…",it:"Noesis sta condividendo questa idea…",fr:"Noésis partage cette idée…","pt-BR":"Noesis está compartilhando esta ideia…",de:"Noesis teilt diesen Gedanken…"}[lang])};
 utter.onend=()=>{if(run!==speechRun)return;$("op-owl-mascot").src="images/openplay/owl-op-guide-full.svg?v=20261223-nóesis-voice1";$("op-owl-guide").classList.remove("is-speaking");$("op-owl-status").textContent=""};
 utter.onerror=()=>{if(run!==speechRun)return;$("op-owl-mascot").src="images/openplay/owl-op-guide-full.svg?v=20261223-nóesis-voice1";$("op-owl-guide").classList.remove("is-speaking");$("op-owl-status").textContent=({es:"El navegador no inició la voz. Toca «Escuchar» otra vez y comprueba que el sonido del celular esté activado.",en:"The browser did not start speech. Tap “Listen” again and check that your phone sound is on.",it:"Il browser non ha avviato la voce. Tocca di nuovo «Ascolta» e verifica che l’audio del telefono sia attivo.",fr:"Le navigateur n’a pas lancé la voix. Touchez « Écouter » à nouveau et vérifiez le son du téléphone.","pt-BR":"O navegador não iniciou a voz. Toque em «Ouvir» novamente e confira se o som do celular está ativado.",de:"Der Browser hat die Sprachausgabe nicht gestartet. Tippe erneut auf „Anhören“ und prüfe den Ton."}[lang])};
