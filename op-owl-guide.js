@@ -59,6 +59,6 @@ $("op-owl-launch").addEventListener("click",()=> $("op-owl-panel").hidden?open()
 $("op-owl-prev").addEventListener("click",()=>{stop();step=Math.max(0,step-1);render()});
 $("op-owl-next").addEventListener("click",()=>{stop();step=step===copy[lang].chapters.length-1?0:step+1;render()});
 $("op-owl-speak").addEventListener("click",speak);$("op-owl-stop").addEventListener("click",stop);
-document.querySelectorAll(".language-option[data-language]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.language)));
+document.querySelectorAll(".language-option[data-language]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.language)));try{setLang(localStorage.getItem("openPlayLanguage")||"es")}catch{setLang("es")}
 });
 })();
