@@ -71,7 +71,7 @@ function getChapters(){
  if(path==="index.html"||path==="")return [[({es:"¡Hola! Soy Nóesis, tu guía de OPEN PLAY.",en:"Hello! I’m Noesis, your OPEN PLAY guide.",it:"Ciao! Sono Noesis, la guida di OPEN PLAY.",fr:"Bonjour ! Je suis Noésis, votre guide OPEN PLAY.",pt:"Olá! Sou Noesis, seu guia da OPEN PLAY.",de:"Hallo! Ich bin Noesis, dein OPEN-PLAY-Guide."})[lang],({es:"Te doy la bienvenida. Te acompañaré a descubrir cultura, conocimiento y aprendizaje. Después te mostraré cómo recorrer las áreas y encontrar nuevas conexiones.",en:"Welcome. I’ll help you discover culture, knowledge and learning, then show you how to explore the sections and find new connections.",it:"Ti do il benvenuto. Ti accompagnerò alla scoperta di cultura, conoscenza e apprendimento, poi ti mostrerò le sezioni e nuove connessioni.",fr:"Bienvenue. Je vous accompagne à la découverte de la culture, du savoir et de l’apprentissage, puis des rubriques et de leurs liens.",pt:"Boas-vindas! Vou acompanhar você pela cultura, pelo conhecimento e pela aprendizagem e mostrar como explorar as áreas e encontrar conexões.",de:"Willkommen! Ich begleite dich durch Kultur, Wissen und Lernen und zeige dir die Bereiche und neue Verbindungen."})[lang]],...(copy[lang]||copy.es).chapters];
  const page=pageContext();return page||((copy[lang]||copy.es).chapters);
 }
-let lang="es",step=0,synth=window.speechSynthesis,utter=null,speechRun=0,iosSpeechPrimed=false;
+let lang="es",step=0,synth=window.speechSynthesis,utter=null,speechRun=0;
 const isIOS=/iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 const $=id=>document.getElementById(id);
 function render(){const d=copy[lang]||copy.es,chapters=getChapters(),c=chapters[step],ui=({es:{prev:"Anterior",listen:"▶ Escuchar",stop:"■ Detener",close:"Cerrar"},en:{prev:"Previous",listen:"▶ Listen",stop:"■ Stop",close:"Close"},it:{prev:"Indietro",listen:"▶ Ascolta",stop:"■ Ferma",close:"Chiudi"},fr:{prev:"Précédent",listen:"▶ Écouter",stop:"■ Arrêter",close:"Fermer"},"pt-BR":{prev:"Anterior",listen:"▶ Ouvir",stop:"■ Parar",close:"Fechar"},de:{prev:"Zurück",listen:"▶ Anhören",stop:"■ Stoppen",close:"Schließen"}}[lang]);$("op-owl-prev").textContent=ui.prev;$("op-owl-speak").textContent=ui.listen;$("op-owl-stop").textContent=ui.stop;$("op-owl-close").setAttribute("aria-label",ui.close);const pageHeading=document.querySelector("main h1:not([hidden]),h1:not([hidden])");const onHome=(location.pathname.split("/").pop()||"index.html")==="index.html";$("op-owl-title").textContent=!onHome&&pageHeading?pageHeading.textContent.replace(/\s+/g," ").trim():d.title;$("op-owl-intro").textContent=!onHome?({es:"Te acompañaré a explorar esta sección y descubrir sus contenidos.",en:"I’ll guide you through this section and its content.",it:"Ti accompagnerò alla scoperta di questa sezione e dei suoi contenuti.",fr:"Je vous accompagne dans cette rubrique et à la découverte de ses contenus.", "pt-BR":"Vou acompanhar você nesta seção e na descoberta de seus conteúdos.",de:"Ich begleite dich durch diesen Bereich und seine Inhalte."})[lang]:d.intro;$("op-owl-chapter").textContent=(step+1)+" / "+chapters.length+" · "+c[0];$("op-owl-copy").textContent=c[1];$("op-owl-progress-fill").style.width=((step+1)/chapters.length*100)+"%";$("op-owl-prev").disabled=step===0;$("op-owl-next").textContent=step===chapters.length-1?({es:"Repetir",en:"Replay",it:"Ripeti",fr:"Recommencer","pt-BR":"Repetir",de:"Wiederholen"}[lang]):({es:"Siguiente",en:"Next",it:"Avanti",fr:"Suivant","pt-BR":"Próximo",de:"Weiter"}[lang]);$("op-owl-launch-label").textContent=d.label}
@@ -93,13 +93,8 @@ $("op-owl-status").textContent=({es:"La voz no está disponible en este navegado
 }
 const c=getChapters()[step],locale=({es:"es-ES",en:"en-CA",it:"it-IT",fr:"fr-FR","pt-BR":"pt-BR",de:"de-DE"}[lang]);
 speechRun++;const run=speechRun;
-if(!isIOS&&(synth.speaking||synth.pending))synth.cancel();
-if(isIOS&&typeof synth.resume==="function"){try{synth.resume()}catch(e){}}
-if(isIOS&&!iosSpeechPrimed){
- // iOS needs a real user gesture to unlock its speech engine. Prime it silently on the first tap.
- const primer=new SpeechSynthesisUtterance(" ");primer.lang=locale;primer.volume=0;primer.rate=1;
- try{synth.speak(primer);iosSpeechPrimed=true}catch(e){}
-}
+if(typeof synth.cancel==="function"){try{synth.cancel()}catch(e){}}
+if(typeof synth.resume==="function"){try{synth.resume()}catch(e){}}
 utter=new SpeechSynthesisUtterance(c[0]+". "+c[1]);utter.lang=locale;utter.rate=isIOS ? 0.94 : 0.96;utter.pitch=1.02;utter.volume=1;
 // iOS Safari may list voices that it cannot select; use its native voice for the chosen language.
 if(!isIOS){const voice=chooseNarratorVoice(locale);if(voice)utter.voice=voice;}
