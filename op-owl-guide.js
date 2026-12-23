@@ -1,6 +1,6 @@
 (()=>{"use strict";
 const copy={
-es:{label:"Conoce a Nóesis",title:"¡Hola! Soy Nóesis, tu guía de OPEN PLAY",intro:"Te mostraré de forma sencilla qué puedes encontrar aquí y cómo explorar la plataforma.",chapters:[
+es:{label:"Conoce OPEN PLAY",title:"¡Hola! Soy Nóesis, tu guía de OPEN PLAY",intro:"Te mostraré de forma sencilla qué puedes encontrar aquí y cómo explorar la plataforma.",chapters:[
 ["¿Qué es OPEN PLAY?","OPEN PLAY es un espacio independiente de cultura, conocimiento y aprendizaje. Reúne rutas para descubrir arte, ideas, historias y conocimientos. No es solo entretenimiento: busca despertar la curiosidad, conectar perspectivas y acercarte a fuentes y creadores."],
 ["Explora las áreas","En Arte y medios encontrarás arte, fotografía, cine, música y literatura. En Diseño e innovación descubrirás diseño, arquitectura y tecnología. En Historia y conocimiento podrás explorar historia, ciencia y deportes. Cada tarjeta te lleva a una sección especializada."],
 ["Usa el menú y el buscador","El menú superior organiza las rutas principales. Abre Explorar para ver el catálogo, descubrir temas y acceder a los desafíos. Usa el buscador para localizar contenidos por palabra o tema. Selecciona una tarjeta para entrar y sigue sus enlaces para profundizar."],
