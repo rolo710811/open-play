@@ -43,9 +43,28 @@ de:{label:"OPEN PLAY entdecken",title:"Hallo! Ich bin dein OPEN-PLAY-Guide",intr
 ["Sprache und Barrierefreiheit","Mit den Sprachschaltflächen oben wechselst du zwischen Spanisch, Englisch, Italienisch, Französisch, brasilianischem Portugiesisch und Deutsch. Außerdem kannst du die Barrierefreiheit und die Schriftgröße mit den verfügbaren Werkzeugen anpassen."],
 ["Entdecke jetzt!","Du musst nicht alles wissen, um anzufangen. Wähle ein Thema, erkunde die Karten, folge einer Frage und entdecke neue Verbindungen. Bei OPEN PLAY ist Neugier der beste Anfang. Willkommen!"]]}
 };
+function pageContext(){
+ const path=location.pathname.split("/").pop()||"index.html";
+ if(path==="index.html"||path==="")return null;
+ if(/^(admin-|analytics-admin|backups)/i.test(path))return null;
+ const heading=document.querySelector("main h1:not([hidden]),h1:not([hidden])");
+ const title=(heading?.textContent||document.title.split("|")[0]).replace(/\\s+/g," ").trim();
+ const description=(document.querySelector('meta[name="description"]')?.content||"").trim();
+ const t={
+ es:["Explora esta sección: ","Aquí encontrarás contenidos relacionados con "+title+". "+description+" Recorre las tarjetas y apartados, abre los enlaces para profundizar y utiliza el menú para descubrir temas relacionados."],
+ en:["Explore this section: ","This area brings together content about "+title+". "+description+" Browse the cards and sections, follow links to learn more, and use the menu to discover related topics."],
+ it:["Esplora questa sezione: ","Qui trovi contenuti dedicati a "+title+". "+description+" Esplora le schede e le sezioni, segui i link per approfondire e usa il menu per scoprire argomenti correlati."],
+ fr:["Explorez cette rubrique : ","Vous trouverez ici des contenus consacrés à "+title+". "+description+" Parcourez les cartes et les rubriques, suivez les liens pour approfondir et utilisez le menu pour découvrir des sujets connexes."],
+ "pt-BR":["Explore esta seção: ","Aqui você encontra conteúdos sobre "+title+". "+description+" Explore os cartões e as áreas, siga os links para saber mais e use o menu para descobrir assuntos relacionados."],
+ de:["Entdecke diesen Bereich: ","Hier findest du Inhalte zu "+title+". "+description+" Sieh dir die Karten und Abschnitte an, folge den Links für weitere Informationen und entdecke über das Menü verwandte Themen."]
+ };
+ const pair=t[lang]||t.es;
+ return pair;
+}
+function getChapters(){const base=(copy[lang]||copy.es).chapters.slice();const context=pageContext();if(context)base.push(context);return base;}
 let lang="es",step=0,synth=window.speechSynthesis,utter=null;
 const $=id=>document.getElementById(id);
-function render(){const d=copy[lang]||copy.es,c=d.chapters[step],ui=({es:{prev:"Anterior",listen:"▶ Escuchar",stop:"■ Detener",close:"Cerrar"},en:{prev:"Previous",listen:"▶ Listen",stop:"■ Stop",close:"Close"},it:{prev:"Indietro",listen:"▶ Ascolta",stop:"■ Ferma",close:"Chiudi"},fr:{prev:"Précédent",listen:"▶ Écouter",stop:"■ Arrêter",close:"Fermer"},"pt-BR":{prev:"Anterior",listen:"▶ Ouvir",stop:"■ Parar",close:"Fechar"},de:{prev:"Zurück",listen:"▶ Anhören",stop:"■ Stoppen",close:"Schließen"}}[lang]);$("op-owl-prev").textContent=ui.prev;$("op-owl-speak").textContent=ui.listen;$("op-owl-stop").textContent=ui.stop;$("op-owl-close").setAttribute("aria-label",ui.close);$("op-owl-title").textContent=d.title;$("op-owl-intro").textContent=d.intro;$("op-owl-chapter").textContent=(step+1)+" / "+d.chapters.length+" · "+c[0];$("op-owl-copy").textContent=c[1];$("op-owl-progress-fill").style.width=((step+1)/d.chapters.length*100)+"%";$("op-owl-prev").disabled=step===0;$("op-owl-next").textContent=step===d.chapters.length-1?({es:"Repetir",en:"Replay",it:"Ripeti",fr:"Recommencer","pt-BR":"Repetir",de:"Wiederholen"}[lang]):({es:"Siguiente",en:"Next",it:"Avanti",fr:"Suivant","pt-BR":"Próximo",de:"Weiter"}[lang]);$("op-owl-launch-label").textContent=d.label}
+function render(){const d=copy[lang]||copy.es,chapters=getChapters(),c=chapters[step],ui=({es:{prev:"Anterior",listen:"▶ Escuchar",stop:"■ Detener",close:"Cerrar"},en:{prev:"Previous",listen:"▶ Listen",stop:"■ Stop",close:"Close"},it:{prev:"Indietro",listen:"▶ Ascolta",stop:"■ Ferma",close:"Chiudi"},fr:{prev:"Précédent",listen:"▶ Écouter",stop:"■ Arrêter",close:"Fermer"},"pt-BR":{prev:"Anterior",listen:"▶ Ouvir",stop:"■ Parar",close:"Fechar"},de:{prev:"Zurück",listen:"▶ Anhören",stop:"■ Stoppen",close:"Schließen"}}[lang]);$("op-owl-prev").textContent=ui.prev;$("op-owl-speak").textContent=ui.listen;$("op-owl-stop").textContent=ui.stop;$("op-owl-close").setAttribute("aria-label",ui.close);$("op-owl-title").textContent=d.title;$("op-owl-intro").textContent=d.intro;$("op-owl-chapter").textContent=(step+1)+" / "+chapters.length+" · "+c[0];$("op-owl-copy").textContent=c[1];$("op-owl-progress-fill").style.width=((step+1)/chapters.length*100)+"%";$("op-owl-prev").disabled=step===0;$("op-owl-next").textContent=step===chapters.length-1?({es:"Repetir",en:"Replay",it:"Ripeti",fr:"Recommencer","pt-BR":"Repetir",de:"Wiederholen"}[lang]):({es:"Siguiente",en:"Next",it:"Avanti",fr:"Suivant","pt-BR":"Próximo",de:"Weiter"}[lang]);$("op-owl-launch-label").textContent=d.label}
 function setLang(value){lang=copy[value]?value:"es";step=0;stop();render()}
 function stop(){if(synth)synth.cancel();$("op-owl-guide").classList.remove("is-speaking");$("op-owl-status").textContent="";utter=null}
 function chooseNarratorVoice(locale){
@@ -62,7 +81,7 @@ function speak(){
 if(!synth||!("SpeechSynthesisUtterance"in window)){
 $("op-owl-status").textContent=({es:"La voz no está disponible en este navegador.",en:"Speech is not available in this browser.",it:"La voce non è disponibile in questo browser.",fr:"La voix n’est pas disponible dans ce navigateur.","pt-BR":"A voz não está disponível neste navegador.",de:"Sprachausgabe ist in diesem Browser nicht verfügbar."}[lang]);return}
 stop();
-const c=copy[lang].chapters[step],locale=({es:"es-ES",en:"en-CA",it:"it-IT",fr:"fr-FR","pt-BR":"pt-BR",de:"de-DE"}[lang]);
+const c=getChapters()[step],locale=({es:"es-ES",en:"en-CA",it:"it-IT",fr:"fr-FR","pt-BR":"pt-BR",de:"de-DE"}[lang]);
 utter=new SpeechSynthesisUtterance(c[0]+". "+c[1]);
 utter.lang=locale;
 utter.rate=.91;
@@ -81,13 +100,14 @@ synth.speak(utter);
 function gesture(name){const mascot=$("op-owl-mascot");if(!mascot)return;mascot.classList.remove("gesture-"+name);void mascot.offsetWidth;mascot.classList.add("gesture-"+name);mascot.addEventListener("animationend",()=>mascot.classList.remove("gesture-"+name),{once:true})}
 function open(){ $("op-owl-panel").hidden=false;$("op-owl-launch").setAttribute("aria-expanded","true");render();gesture("greet")}
 function close(){stop();$("op-owl-panel").hidden=true;$("op-owl-launch").setAttribute("aria-expanded","false")}
-document.addEventListener("DOMContentLoaded",()=>{
+const init=()=>{
 const host=document.createElement("div");host.id="op-owl-guide";host.innerHTML='<button id="op-owl-launch" type="button" aria-expanded="false" aria-controls="op-owl-panel"><img src="images/openplay/owl-op-guide-animated.svg?v=20261223-layered1" alt=""><span id="op-owl-launch-label">Conoce OPEN PLAY</span></button><section id="op-owl-panel" role="dialog" aria-modal="false" aria-labelledby="op-owl-title" hidden><div class="op-owl-head"><img id="op-owl-mascot" src="images/openplay/owl-op-guide-animated.svg?v=20261223-layered1" alt="Búho guía O + P"><div><h2 id="op-owl-title"></h2><p id="op-owl-intro"></p></div><button id="op-owl-close" type="button" aria-label="Close">×</button></div><p id="op-owl-chapter"></p><p id="op-owl-copy" aria-live="polite"></p><div class="op-owl-controls"><button id="op-owl-prev" type="button">Anterior</button><button id="op-owl-next" class="primary" type="button">Siguiente</button><button id="op-owl-speak" type="button">▶ Escuchar</button><button id="op-owl-stop" type="button">■ Detener</button></div><div id="op-owl-progress"><span id="op-owl-progress-fill"></span></div><p id="op-owl-status" role="status" aria-live="polite"></p></section>';
 document.body.append(host);render();
 $("op-owl-launch").addEventListener("click",()=> $("op-owl-panel").hidden?open():close());$("op-owl-close").addEventListener("click",close);
 $("op-owl-prev").addEventListener("click",()=>{stop();step=Math.max(0,step-1);render();gesture("explain")});
-$("op-owl-next").addEventListener("click",()=>{stop();step=step===copy[lang].chapters.length-1?0:step+1;render();gesture("explain")});
+$("op-owl-next").addEventListener("click",()=>{stop();step=step===getChapters().length-1?0:step+1;render();gesture("explain")});
 $("op-owl-speak").addEventListener("click",speak);$("op-owl-stop").addEventListener("click",stop);
 document.querySelectorAll(".language-option[data-language]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.language)));try{setLang(localStorage.getItem("openPlayLanguage")||"es")}catch{setLang("es")}
-});
+};
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
 })();
