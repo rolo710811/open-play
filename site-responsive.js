@@ -487,9 +487,9 @@ header.op-injected-nav .main-nav>.op-nav-privacy{width:100%!important;justify-co
   script.async=false;
   document.body.appendChild(script);
  };
- const owlCss="op-owl-guide.css?v=20261223-noesis-visible1";
+ const owlCss="op-owl-guide.css?v=20261226-owl-visiblefix2";
  if(!document.querySelector('link[href*="op-owl-guide.css"]')){const link=document.createElement("link");link.rel="stylesheet";link.href=owlCss;document.head.appendChild(link);}
- loadShared("op-owl-guide.js","20261226-restore-owl1");
+ loadShared("op-owl-guide.js","20261226-owl-syntaxfix2");
  loadShared("floating-controls.js","20261208-global1");
  loadShared("culture-experience.js","20261209-backup-themeengine1");
 
