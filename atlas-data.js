@@ -300,8 +300,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Bossa nova instrumental",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Bossa nova. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Tom Jobim — Bossa Nova Instrumental (39 músicas)",
+              "channel": "Guilherme Santini | Açúcar do Pão",
+              "youtubeId": "wR__3bqwsRQ",
+              "source": "Homenaje musical a Antônio Carlos Jobim, grabado en Río de Janeiro.",
+              "sourceUrl": "https://www.youtube.com/watch?v=wR__3bqwsRQ",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "samba-cancao",
@@ -510,16 +519,34 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Huayno puneño",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Huayno. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Mamita Candelaria — Huayño tradicional puneño",
+              "channel": "CUARZO Studios",
+              "youtubeId": "kwEndxNTj4c",
+              "source": "Grabación de huayño pandillero tradicional de Puno.",
+              "sourceUrl": "https://www.youtube.com/watch?v=kwEndxNTj4c",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "huayno-ancashino",
           "name": "Huayno ancashino",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Huayno. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Pastorita Huaracina — Río Santa (Áncash)",
+              "channel": "Juan Alberto Alcalá Torres",
+              "youtubeId": "vJYOXKtOop0",
+              "source": "Interpretación de un huayno tradicional ancashino.",
+              "sourceUrl": "https://www.youtube.com/watch?v=vJYOXKtOop0",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -651,8 +678,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Chacarera doble",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Chacarera. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Chacarera doble — Semilla de Chacarera",
+              "channel": "Folclore en el Alma",
+              "youtubeId": "xeIlPoFIfFs",
+              "source": "Registro coreográfico de chacarera doble con música de Los Manseros Santiagueños.",
+              "sourceUrl": "https://www.youtube.com/watch?v=xeIlPoFIfFs",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "gato-argentino",
