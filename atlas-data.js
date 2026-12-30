@@ -1119,8 +1119,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Arrullo",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Marimba music and traditional chants from Colombia's South Pacific region",
+              "channel": "UNESCO",
+              "youtubeId": "U545QuH5264",
+              "source": "UNESCO describe el arrullo como canto ritual de adoración a los santos, guiado por mujeres y acompañado por percusión.",
+              "sourceUrl": "https://www.youtube.com/watch?v=U545QuH5264",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1280,8 +1289,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Canción ranchera",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Mariachi. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "México Lindo — Canción Ranchera",
+              "channel": "Mariachi Vargas Oficial",
+              "youtubeId": "oxdDxKYqlZ4",
+              "source": "Grabación de Mariachi Vargas de Tecalitlán publicada por su canal oficial.",
+              "sourceUrl": "https://www.youtube.com/watch?v=oxdDxKYqlZ4",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "son-de-mariachi",
@@ -2254,8 +2272,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Son de costumbre",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Son huasteco. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Son de costumbre Teenek",
+              "channel": "QuerrequeFilms",
+              "youtubeId": "oL_pnM692N4",
+              "source": "Registro audiovisual de son de costumbre de la cultura Teenek en la Huasteca Potosina.",
+              "sourceUrl": "https://www.youtube.com/watch?v=oL_pnM692N4",
+              "language": "es"
+            },
+            {
+              "title": "Son de costumbre — Trío Colatlán de don Laco Alvarado",
+              "channel": "Agua Escondida Ediciones",
+              "youtubeId": "4RbnKFWw3rQ",
+              "source": "Interpretación de un son tradicional de la Huasteca en el Museo Nacional de Culturas Populares.",
+              "sourceUrl": "https://www.youtube.com/watch?v=4RbnKFWw3rQ",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
