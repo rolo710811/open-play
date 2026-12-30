@@ -970,6 +970,23 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Bomba puertorriqueña. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [],
           "curationStatus": "pending"
+        },
+        {
+          "id": "bomba-tradicional",
+          "name": "Bomba tradicional",
+          "kind": "variant",
+          "description": "Forma o variante musical asociada a Bomba puertorriqueña; la ficha ampliará su contexto local y sus diferencias regionales.",
+          "videos": [
+            {
+              "title": "Puerto Rico is Bomba — Afro-Puerto Rican Music, Dance & Cultural Heritage",
+              "channel": "Discover Puerto Rico",
+              "youtubeId": "E2RtucnhHWo",
+              "source": "Sitio oficial de turismo de Puerto Rico, sección de patrimonio cultural.",
+              "sourceUrl": "https://www.discoverpuertorico.com/es/articulo/bomba-una-expresion-esencial-de-la-cultura-puertorriquena",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1080,8 +1097,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Punto libre",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Punto guajiro. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El Indio Naborí — Cuba (Punto Cubano)",
+              "channel": "VintageMusicFm",
+              "youtubeId": "8IfeWdzF7DE",
+              "source": "Material académico sobre la décima y el punto cubano.",
+              "sourceUrl": "https://cher.unistra.fr/websites/lge/Recherche/CHER/Documents/Colloques-Seminaires-Journees_d_etudes/PPT_Decimas.pdf",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "punto-fijo",
@@ -1179,16 +1205,42 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Yubá",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tumba francesa. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "La Tumba Francesa",
+              "channel": "UNESCO en español",
+              "youtubeId": "23gDleCxfrc",
+              "source": "UNESCO · La descripción documenta los estilos yubá y masón.",
+              "sourceUrl": "https://www.youtube.com/watch?v=23gDleCxfrc",
+              "language": "es"
+            },
+            {
+              "title": "La Tumba Francesa",
+              "channel": "UNESCO",
+              "youtubeId": "wJlzsXOsg6A",
+              "source": "UNESCO · Representative List (2008).",
+              "sourceUrl": "https://www.youtube.com/watch?v=wJlzsXOsg6A",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "mason",
           "name": "Masón",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tumba francesa. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "La Tumba Francesa",
+              "channel": "UNESCO",
+              "youtubeId": "wJlzsXOsg6A",
+              "source": "UNESCO · La descripción identifica el masón como uno de los estilos vivos.",
+              "sourceUrl": "https://www.youtube.com/watch?v=wJlzsXOsg6A",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1332,8 +1384,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Tamborito santeño",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tamborito. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Tamborito Panameño — Los Santos",
+              "channel": "CULTURA DEL TAMBOR",
+              "youtubeId": "q_JNHULexyA",
+              "source": "Referencia de repertorio regional panameño.",
+              "sourceUrl": "https://www.salsavida.com/es/dancepedia/tamborito/",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "tamborito-norteno",
@@ -1342,6 +1403,40 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Tamborito. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [],
           "curationStatus": "pending"
+        },
+        {
+          "id": "tamborito-darienita",
+          "name": "Tamborito darienita",
+          "kind": "variant",
+          "description": "Forma o variante musical asociada a Tamborito; la ficha ampliará su contexto local y sus diferencias regionales.",
+          "videos": [
+            {
+              "title": "Tamborito Darienita — Las Olas de La Mar",
+              "channel": "CumbieroPanama",
+              "youtubeId": "4g7tITdznrQ",
+              "source": "Folclore panameño · Provincia de Darién.",
+              "sourceUrl": "https://www.salsavida.com/es/dancepedia/tamborito/",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
+        },
+        {
+          "id": "tamborito-veraguense",
+          "name": "Tamborito veragüense",
+          "kind": "variant",
+          "description": "Forma o variante musical asociada a Tamborito; la ficha ampliará su contexto local y sus diferencias regionales.",
+          "videos": [
+            {
+              "title": "Tamborito Veragüense",
+              "channel": "FILMACIONES ALBERTO",
+              "youtubeId": "j1i-AGTRcT4",
+              "source": "Registro de fiesta tradicional en Santiago de Veraguas.",
+              "sourceUrl": "https://www.salsavida.com/es/dancepedia/tamborito/",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
