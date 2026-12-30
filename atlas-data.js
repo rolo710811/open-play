@@ -1410,8 +1410,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Mapalé tradicional",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Mapalé. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Mapalé — Danza tradicional colombiana",
+              "channel": "SERCH DJ",
+              "youtubeId": "w196tabuoYY",
+              "source": "Presentación de estudiantes de Arte Danzario con músicos de la Corporación Cultural Humarí.",
+              "sourceUrl": "https://www.youtube.com/watch?v=w196tabuoYY",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "mapale-escenico",
@@ -1495,8 +1504,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Gaita de furro",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Gaita zuliana. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Discovering Gaita from Cabimas, Zulia State, Venezuela",
+              "channel": "Keito Homma",
+              "youtubeId": "bKb2pJzo5JY",
+              "source": "Registro de práctica musical en Cabimas, estado Zulia.",
+              "sourceUrl": "https://www.youtube.com/watch?v=bKb2pJzo5JY",
+              "language": "es"
+            },
+            {
+              "title": "How to Play Gaita Zuliana on the Venezuelan Cuatro",
+              "channel": "Alis Cruces",
+              "youtubeId": "lr3_OlKKBl0",
+              "source": "Demostración instrumental de gaita zuliana en cuatro venezolano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=lr3_OlKKBl0",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "gaita-de-tambora",
@@ -1727,8 +1753,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Son istmeño de boda",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Son istmeño. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Son istmeño: La San Blaseña",
+              "channel": "Deily Zárate / Soprano ft. Fórmula 7",
+              "youtubeId": "jMKq-XhUlF4",
+              "source": "Interpretación regional desde Villa de San Blas Atempa, Oaxaca; letra en zapoteco y español.",
+              "sourceUrl": "https://www.youtube.com/watch?v=jMKq-XhUlF4",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "son-de-mayordomia",
@@ -2286,8 +2321,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Jongo de roda",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Jongo. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Percursos da Tradição — Jongo da Serrinha",
+              "channel": "Jongo da Serrinha",
+              "youtubeId": "aSxf99pcZxQ",
+              "source": "Recurso educativo de la Prefeitura do Rio sobre las tradiciones del jongo.",
+              "sourceUrl": "https://educacao.prefeitura.rio/wp-content/uploads/sites/42/2022/06/Circular-E_SUBE_CPI_N_02_2022.pdf",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "pontos-de-jongo",
@@ -2296,6 +2340,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Jongo. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [],
           "curationStatus": "pending"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jongo da Serrinha — Sabedoria ancestral",
+          "publisher": "Jongo da Serrinha",
+          "url": "https://jongodaserrinha.org/"
         }
       ]
     },
