@@ -1644,8 +1644,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Punto fijo",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Punto guajiro. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El Indio Naborí — Punto cubano",
+              "channel": "VintageMusicFm",
+              "youtubeId": "UI2NFbGnsqU",
+              "source": "Ejemplo de punto cubano y canto guajiro referenciado en material académico sobre la décima.",
+              "sourceUrl": "https://cher.unistra.fr/websites/lge/Recherche/CHER/Documents/Colloques-Seminaires-Journees_d_etudes/PPT_Decimas.pdf",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ],
       "sources": [
@@ -1691,8 +1700,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Danzón mexicano",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Danzón. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Danzón académico — presentación de Alfredo Freddy Salazar",
+              "channel": "Registro académico citado por El Colegio de México",
+              "youtubeId": "Ud5g2eTZoQ",
+              "source": "Ejemplo audiovisual citado en una investigación sobre danzoneros de la Ciudad de México.",
+              "sourceUrl": "https://repositorio.colmex.mx/downloads/ww72bb641?locale=es",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1897,8 +1915,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Fandango de lengua",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Bullerengue. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Vámonos caminando — Fandango de lengua",
+              "channel": "Bullerengue Coro y Palma",
+              "youtubeId": "tLGCPLwIa6g",
+              "source": "Interpretación tradicional de fandango de lengua por un grupo de Apartadó, Antioquia.",
+              "sourceUrl": "https://www.youtube.com/watch?v=tLGCPLwIa6g",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1944,16 +1971,34 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Gaita de tambora",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Gaita zuliana. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Lección 9 — Gaita de Tambora",
+              "channel": "Juver Ulacio",
+              "youtubeId": "epXIv04yCk8",
+              "source": "Demostración de la gaita de tambora del sur del Lago de Maracaibo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=epXIv04yCk8",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "gaita-perijanera",
           "name": "Gaita perijanera",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Gaita zuliana. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Danzas UNELLEZ — Gaita Perijanera",
+              "channel": "Contrapunto Cultural Venezuela",
+              "youtubeId": "YZ3olID8mBc",
+              "source": "Descripción de la manifestación musical, dancística y devocional de la subregión Perijá.",
+              "sourceUrl": "https://www.youtube.com/watch?v=YZ3olID8mBc",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
