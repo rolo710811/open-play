@@ -41,7 +41,7 @@
 .atlas-listen a.secondary{background:#214f6b;border:1px solid #75bce2}
 .atlas-related{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
 .atlas-related button{border:1px solid #598eae;background:#173d57;color:#dff3ff;border-radius:999px;padding:7px 11px;cursor:pointer}
-.atlas-related button:hover{background:#28658b}
+.atlas-related button:hover{background:#28658b}.atlas-open-genre{display:inline-flex;margin-top:14px;padding:10px 15px;border-radius:999px;background:#214f6b;border:1px solid #75bce2;color:#fff!important;text-decoration:none;font-weight:800}.atlas-open-genre:hover{background:#28658b}
 @media(max-width:600px){.atlas-graph-toolbar{align-items:flex-start;flex-direction:column}.atlas-graph-toolbar span{line-height:1.5}#atlas-graph{height:540px}.atlas-node-label{font-size:11px}.atlas-hub-label{font-size:14px}}
 
 </style>
@@ -217,6 +217,7 @@ function render(){
    const playlist="https://www.youtube.com/results?search_query="+encodeURIComponent(g.name+" playlist latinoamericana");
    $("atlas-detail").innerHTML='<div><h2>'+g.name+'</h2><p>'+g.origin+'</p><p>'+g.roots+'</p><div class="atlas-listen"><a href="'+yt+'" target="_blank" rel="noopener">▶ Escuchar en YouTube</a><a class="secondary" href="'+playlist+'" target="_blank" rel="noopener">♫ Explorar listas</a></div><h3 style="margin:18px 0 7px;font-size:.95rem">Géneros relacionados</h3><div class="atlas-related">'+(related.length?related.map(x=>'<button type="button" data-related="'+x.id+'">'+x.name+'</button>').join(""):'<span>Conexiones editoriales en desarrollo.</span>')+'</div></div><div class="atlas-meta"><div><b>'+tr("family")+'</b><span>'+g.family+'</span></div><div><b>'+tr("origin")+'</b><span>'+g.countries.join(" · ")+'</span></div><div><b>'+tr("instruments")+'</b><span>'+g.instruments+'</span></div><div><b>'+tr("roots")+'</b><span>'+g.roots+'</span></div></div>';
    $("atlas-detail").querySelectorAll("[data-related]").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.related;render()}));
+   const openGenre=document.createElement("a");openGenre.href="genero.html?g="+encodeURIComponent(g.id);openGenre.className="atlas-open-genre";openGenre.textContent="↗ Abrir ficha completa · Subgéneros y playlists";$("atlas-detail").appendChild(openGenre);
  }else{$("atlas-detail").innerHTML='<p class="atlas-empty">'+tr("empty")+'</p>'}
  $("atlas-cards").innerHTML=list.map(g=>'<button class="atlas-card" type="button" data-id="'+g.id+'" aria-pressed="'+(g.id===active)+'"><strong>'+g.name+'</strong><small>'+g.family+' · '+g.countries.slice(0,3).join(", ")+'</small></button>').join("");
  $("atlas-cards").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.id;render()}));
