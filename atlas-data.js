@@ -1213,8 +1213,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Sicá",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Bomba puertorriqueña. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Aprende el Sicá — Bomba puertorriqueña",
+              "channel": "La Music Teacher",
+              "youtubeId": "2p5tv1T-gVM",
+              "source": "Tutorial del ritmo sicá con barril, cuá y maraca.",
+              "sourceUrl": "https://www.youtube.com/watch?v=2p5tv1T-gVM",
+              "language": "es"
+            },
+            {
+              "title": "Bomba puertorriqueña — Ritmo Sicá BPM 96",
+              "channel": "Bomba Land",
+              "youtubeId": "E39yMrcM8ps",
+              "source": "Pista de práctica de ritmo sicá para baile, canto y percusión.",
+              "sourceUrl": "https://www.youtube.com/watch?v=E39yMrcM8ps",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "yuba",
@@ -1246,8 +1263,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Holandé",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Bomba puertorriqueña. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Bomba puertorriqueña — Ritmo Holandé",
+              "channel": "Bomba Land",
+              "youtubeId": "Qku6-3eqlFk",
+              "source": "Pista de práctica del ritmo holandé.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Qku6-3eqlFk",
+              "language": "es"
+            },
+            {
+              "title": "La bomba puertorriqueña: Holandé (pista de práctica)",
+              "channel": "Bomba Pa'l Pueblo · Official Artist Channel",
+              "youtubeId": "q388opidsSQ",
+              "source": "Recurso de práctica para estudiantes y docentes de música y baile.",
+              "sourceUrl": "https://www.youtube.com/watch?v=q388opidsSQ",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "bomba-tradicional",
