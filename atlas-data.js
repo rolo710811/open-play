@@ -743,8 +743,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Comparsa",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Candombe. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Desfile de comparsas 2024 — Candombe y tradición, Montevideo",
+              "channel": "Vita sin Guion",
+              "youtubeId": "Z1Ey_yIj3VQ",
+              "source": "Registro del Desfile de Comparsas de Movida Joven, Montevideo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Z1Ey_yIj3VQ",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "cuerda-de-tambores",
@@ -969,8 +978,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Bunde",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Bunde — Juga, propuesta coreográfica",
+              "channel": "Rudver Rojas",
+              "youtubeId": "RHypQUd7jGs",
+              "source": "Registro educativo de bunde y juga del litoral Pacífico colombiano; describe sus usos comunitarios e instrumentos.",
+              "sourceUrl": "https://www.youtube.com/watch?v=RHypQUd7jGs",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "arrullo",
