@@ -2510,8 +2510,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Saya contemporánea",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Saya afroboliviana. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "AndeSur — Entre Culturas (Saya Afroboliviana)",
+              "channel": "AndeSur Bolivia · Official Artist Channel",
+              "youtubeId": "AmTow9rbSaQ",
+              "source": "Grabación identificada por el artista como saya afroboliviana contemporánea.",
+              "sourceUrl": "https://www.youtube.com/watch?v=AmTow9rbSaQ",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -2675,8 +2684,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Guarania contemporánea",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Guarania. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Melancoliante — Andrea Valobra (Guarania contemporánea)",
+              "channel": "SNT Paraguay",
+              "youtubeId": "_XMokK5qBz4",
+              "source": "Presentación del sencillo contemporáneo de Andrea Valobra, descrito como guarania.",
+              "sourceUrl": "https://www.youtube.com/watch?v=_XMokK5qBz4",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -2928,8 +2946,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Carimbó pastoril",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Carimbó. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Prof. José Veiga da Silva — Aí Menina (Carimbó)",
+              "channel": "Registro educativo de la Universidade Federal de Minas Gerais",
+              "youtubeId": "x1hEInd4nhE",
+              "source": "Material pedagógico que identifica el carimbó pastoril como expresión de Soure, isla de Marajó.",
+              "sourceUrl": "https://repositorio.ufmg.br/server/api/core/bitstreams/addb2781-05ad-42a6-af13-af34cc0d6818/content",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "carimbo-popular",
@@ -2999,8 +3026,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Ijexá",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Afoxé. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Luiz Caldas — Ijexá (Filhos de Gandhy)",
+              "channel": "Luiz Caldas · Official Artist Channel",
+              "youtubeId": "xaHCmmVPdBQ",
+              "source": "Canción de Edil Pacheco inspirada en el afoxé Filhos de Gandhy y el ritmo ijexá.",
+              "sourceUrl": "https://www.youtube.com/watch?v=xaHCmmVPdBQ",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -3092,8 +3128,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Coco de embolada",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Coco. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Northeastern poets — Improvised impromptu poetry (Coco de Embolada)",
+              "channel": "Amigos da Embolada",
+              "youtubeId": "VFiY4ceKmOg",
+              "source": "Explicación y demostración de coco de embolada, improvisación poética acompañada por pandeiro.",
+              "sourceUrl": "https://www.youtube.com/watch?v=VFiY4ceKmOg",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ],
       "sources": [
@@ -3138,8 +3183,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Ciranda de praia",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Ciranda. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Lia de Itamaracá — Clipe Ciranda de Lia",
+              "channel": "Blue Tape Media",
+              "youtubeId": "o1rTUnZSWl8",
+              "source": "Video filmado en la playa de Jaguaribe, donde Lia nació y vive, con música y rueda de ciranda.",
+              "sourceUrl": "https://www.youtube.com/watch?v=o1rTUnZSWl8",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
