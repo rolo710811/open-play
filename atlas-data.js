@@ -301,6 +301,23 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Bossa nova. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [],
           "curationStatus": "pending"
+        },
+        {
+          "id": "bossa-nova-cancion",
+          "name": "Bossa nova canción",
+          "kind": "variant",
+          "description": "Forma o variante musical asociada a Bossa nova; su contexto local se documentará con fuentes culturales y musicales.",
+          "videos": [
+            {
+              "title": "João Gilberto — Chega de Saudade",
+              "channel": "Bossa Nova Clube · Carlos Anglada",
+              "youtubeId": "5z3uEzPuZLM",
+              "source": "Registro de una interpretación emblemática del repertorio de João Gilberto.",
+              "sourceUrl": "https://www.youtube.com/watch?v=5z3uEzPuZLM",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -390,16 +407,34 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Baião",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Forró. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Luiz Gonzaga — Asa Branca (Áudio Oficial)",
+              "channel": "Luiz Gonzaga · Official Artist Channel",
+              "youtubeId": "zIy3EwyBBI0",
+              "source": "Grabación oficial del repertorio del Rei do Baião.",
+              "sourceUrl": "https://www.youtube.com/watch?v=zIy3EwyBBI0",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "xote",
           "name": "Xote",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Forró. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Dominguinhos — Xote da Navegação (Ao Vivo)",
+              "channel": "Gravadora Galeão",
+              "youtubeId": "6FQ12QlARsE",
+              "source": "Interpretación en vivo de Dominguinhos, grabada en el Teatro do Sesc Pompéia.",
+              "sourceUrl": "https://www.youtube.com/watch?v=6FQ12QlARsE",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "xaxado",
@@ -2017,8 +2052,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Chamamé canción",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Chamamé. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Kilómetro 11 — Chango Spasiuk en Chamamé Federal 2022",
+              "channel": "Canal Siete / TV Pública",
+              "youtubeId": "VLgvGGlAIa4",
+              "source": "Presentación en el Festival Nacional del Chamamé Federal, Entre Ríos.",
+              "sourceUrl": "https://www.youtube.com/watch?v=VLgvGGlAIa4",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "chamame-maceta",
