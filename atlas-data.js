@@ -33,87 +33,97 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Corriente de la salsa clásica asociada al sonido urbano y contundente desarrollado entre Nueva York y el Caribe durante las décadas de 1960 y 1970. Sus arreglos priorizan la fuerza rítmica, la improvisación y una sección de metales incisiva.",
           "videos": [
             {
-              "title": "Héctor Lavoe — Periódico de Ayer",
-              "channel": "Fania Records · Official",
-              "youtubeId": "qYkpURie5cU",
-              "source": "Publicado originalmente en De Ti Depende (1976); composición de Tite Curet Alonso.",
-              "sourceUrl": "https://www.youtube.com/watch?v=qYkpURie5cU",
+              "title": "Azúcar",
+              "artist": "Eddie Palmieri",
+              "channel": "Eddie Palmieri · Canal oficial",
+              "youtubeId": "RBHWmo60t7g",
+              "source": "Audio oficial · álbum Azúcar pa’ ti (1965).",
+              "sourceUrl": "https://www.youtube.com/watch?v=RBHWmo60t7g",
               "language": "es"
             },
             {
-              "title": "Willie Colón & Héctor Lavoe — La Murga",
-              "channel": "Fania Records · Official",
-              "youtubeId": "XKCD99urScc",
-              "source": "Publicado originalmente en Asalto Navideño (1971).",
-              "sourceUrl": "https://www.youtube.com/watch?v=XKCD99urScc",
+              "title": "Vámonos pa’l Monte",
+              "artist": "Eddie Palmieri",
+              "channel": "Eddie Palmieri · Canal oficial",
+              "youtubeId": "Rn85kvb4bTk",
+              "source": "Audio oficial · álbum Vámonos pa’l Monte (1971).",
+              "sourceUrl": "https://www.youtube.com/watch?v=Rn85kvb4bTk",
               "language": "es"
             },
             {
-              "title": "Willie Colón & Héctor Lavoe — El Día de Mi Suerte",
-              "channel": "Fania Records · Official",
-              "youtubeId": "wumg6K7LeC8",
-              "source": "Publicado originalmente en Lo Mato (1973).",
-              "sourceUrl": "https://www.youtube.com/watch?v=wumg6K7LeC8",
+              "title": "Acid",
+              "artist": "Ray Barretto",
+              "channel": "Fania Records · Oficial",
+              "youtubeId": "Mhq5cmJG61Y",
+              "source": "Video oficial · álbum Acid (1968).",
+              "sourceUrl": "https://www.youtube.com/watch?v=Mhq5cmJG61Y",
               "language": "es"
             },
             {
-              "title": "Willie Colón & Héctor Lavoe — Todo Tiene Su Final",
-              "channel": "Fania Records · Official",
-              "youtubeId": "8lGU2vz0mdU",
-              "source": "Publicado originalmente en Lo Mato (1973).",
-              "sourceUrl": "https://www.youtube.com/watch?v=8lGU2vz0mdU",
+              "title": "Indestructible",
+              "artist": "Ray Barretto",
+              "channel": "Fania Records · Oficial",
+              "youtubeId": "ZCLeS1ICPuo",
+              "source": "Video oficial · álbum Indestructible (1973).",
+              "sourceUrl": "https://www.youtube.com/watch?v=ZCLeS1ICPuo",
               "language": "es"
             },
             {
-              "title": "Willie Colón & Héctor Lavoe — Che Che Cole",
-              "channel": "Fania Records · Official",
-              "youtubeId": "s-jhq7HOSyY",
-              "source": "Publicado originalmente en Cosa Nuestra (1971).",
-              "sourceUrl": "https://www.youtube.com/watch?v=s-jhq7HOSyY",
+              "title": "Anacaona",
+              "artist": "Cheo Feliciano",
+              "channel": "Fania Records · Oficial",
+              "youtubeId": "pRhKY1jVJwE",
+              "source": "Video oficial · álbum Cheo (1971), composición de Tite Curet Alonso.",
+              "sourceUrl": "https://www.youtube.com/watch?v=pRhKY1jVJwE",
               "language": "es"
             },
             {
-              "title": "Willie Colón & Héctor Lavoe — Aguanile",
-              "channel": "Fania Records · Official",
-              "youtubeId": "5BPYFIWNehg",
-              "source": "Publicado originalmente en El Juicio (1972).",
-              "sourceUrl": "https://www.youtube.com/watch?v=5BPYFIWNehg",
+              "title": "Las Caras Lindas",
+              "artist": "Ismael Rivera y Sus Cachimbos",
+              "channel": "Fania Records · Oficial",
+              "youtubeId": "SwfcDUhNJoI",
+              "source": "Letra oficial · álbum Esto Sí Es Lo Mío (1978).",
+              "sourceUrl": "https://www.youtube.com/watch?v=SwfcDUhNJoI",
               "language": "es"
             },
             {
-              "title": "Willie Colón & Héctor Lavoe — Calle Luna, Calle Sol",
-              "channel": "Fania Records · Official",
-              "youtubeId": "Z7fYCZtaJwo",
-              "source": "Publicado originalmente en Lo Mato (1973).",
-              "sourceUrl": "https://www.youtube.com/watch?v=Z7fYCZtaJwo",
-              "language": "es"
-            },
-            {
-              "title": "Celia Cruz & Johnny Pacheco — Quimbara",
-              "channel": "Fania Records · Official",
+              "title": "Quimbara",
+              "artist": "Celia Cruz & Johnny Pacheco",
+              "channel": "Fania Records · Oficial",
               "youtubeId": "q19yu1m43VM",
-              "source": "Visualizador oficial del álbum Celia & Johnny (1974).",
+              "source": "Visualizador oficial · álbum Celia & Johnny (1974).",
               "sourceUrl": "https://www.youtube.com/watch?v=q19yu1m43VM",
               "language": "es"
             },
             {
-              "title": "Héctor Lavoe — El Cantante",
-              "channel": "Fania Records · Official",
-              "youtubeId": "BNo0vkEYWRc",
-              "source": "Publicado originalmente en Comedia (1978); composición de Rubén Blades.",
-              "sourceUrl": "https://www.youtube.com/watch?v=BNo0vkEYWRc",
+              "title": "El Ratón",
+              "artist": "Joe Cuba Sextet · Cheo Feliciano",
+              "channel": "Craft Recordings / Universal Music Group",
+              "youtubeId": "hhG-bU10jJ8",
+              "source": "Audio oficial distribuido por Universal Music Group · álbum Vagabundeando! (1964).",
+              "sourceUrl": "https://www.youtube.com/watch?v=hhG-bU10jJ8",
               "language": "es"
             },
             {
-              "title": "Willie Colón & Héctor Lavoe — Juanito Alimaña",
-              "channel": "Fania Records · Official",
-              "youtubeId": "pLFtyBfwnJ8",
-              "source": "Publicado originalmente en Vigilante (1983); composición de Tite Curet Alonso.",
-              "sourceUrl": "https://www.youtube.com/watch?v=pLFtyBfwnJ8",
+              "title": "Aguanile",
+              "artist": "Willie Colón & Héctor Lavoe",
+              "channel": "Fania Records · Oficial",
+              "youtubeId": "5BPYFIWNehg",
+              "source": "Grabación clásica del dúo Willie Colón y Héctor Lavoe.",
+              "sourceUrl": "https://www.youtube.com/watch?v=5BPYFIWNehg",
+              "language": "es"
+            },
+            {
+              "title": "Periódico de Ayer",
+              "artist": "Héctor Lavoe",
+              "channel": "Fania Records · Oficial",
+              "youtubeId": "qYkpURie5cU",
+              "source": "Video oficial · álbum De Ti Depende (1976), composición de Tite Curet Alonso.",
+              "sourceUrl": "https://www.youtube.com/watch?v=qYkpURie5cU",
               "language": "es"
             }
           ],
-          "curationStatus": "10 official-label videos selected; editorial review in progress",
+          "curationStatus": "10 videos selected across 7 featured artist acts; diversity update",
           "history": "La salsa dura tomó forma en el ambiente musical latino de Nueva York durante los años sesenta y setenta, sobre una base afrocaribeña en la que el son cubano, la rumba, el mambo y otras tradiciones dialogaron con el jazz y la experiencia de las comunidades puertorriqueñas y latinoamericanas de la ciudad. El sello Fania, fundado en 1964 por Johnny Pacheco y Jerry Masucci, fue decisivo para reunir músicos, grabaciones y escenarios bajo una identidad musical reconocible. La música también expresó la vida del barrio, la migración, la memoria y la afirmación cultural latina. No nació de una sola ciudad ni de un único sello: Fania amplificó y comercializó una práctica musical con raíces anteriores y múltiples protagonistas.",
           "origin": "Se consolidó especialmente en Nueva York, en diálogo permanente con Cuba, Puerto Rico y otros territorios del Caribe. Su expansión posterior encontró escenas fundamentales en Colombia, Venezuela y otros países latinoamericanos.",
           "evolution": "En los años sesenta y setenta se caracterizó por conjuntos de gran energía, solos extensos, coros potentes y una presencia marcada de trombones y trompetas. En las décadas siguientes convivió con arreglos más pulidos, nuevas escenas locales y otras corrientes de salsa. El término salsa dura suele describir una estética de interpretación y arreglo, no una clasificación cerrada con fronteras universales.",
@@ -122,19 +132,29 @@ window.OPENPLAY_SOUND_ATLAS = {
           "roots": "Son cubano y otras tradiciones afrocubanas; mambo y jazz latino; prácticas musicales puertorriqueñas y caribeñas; experiencias de las comunidades latinas de Nueva York.",
           "sources": [
             {
-              "title": "Inventing salsa",
-              "publisher": "United States Patent and Trademark Office",
-              "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/inventing-salsa"
-            },
-            {
-              "title": "Salsa Is More Than Salsa",
-              "publisher": "National Park Service",
-              "url": "https://www.nps.gov/articles/000/salsa-is-more-than-salsa.htm"
-            },
-            {
-              "title": "Fania Records — Official YouTube channel",
+              "title": "Fania Records — Artist Essentials",
               "publisher": "Fania Records",
-              "url": "https://www.youtube.com/@FaniaRecords"
+              "url": "https://fania.com/artist-essentials/"
+            },
+            {
+              "title": "Fania Records — History Timeline",
+              "publisher": "Fania Records",
+              "url": "https://fania.com/history/"
+            },
+            {
+              "title": "A Guide To Fania Records: Essential Artists, Albums & Eras",
+              "publisher": "The Recording Academy / GRAMMY.com",
+              "url": "https://www.grammy.com/news/guide-to-fania-records-important-artists-albums-genres/"
+            },
+            {
+              "title": "Salsa Dura — Essential recordings and context",
+              "publisher": "Salsa Vida",
+              "url": "https://www.salsavida.com/es/salsa-dance-terms/salsa-dura/"
+            },
+            {
+              "title": "Craft Latino Presents Fania Records: The Latin Sound of New York",
+              "publisher": "Craft Recordings",
+              "url": "https://craftrecordings.com/blogs/news/fania-records-the-latin-sound-of-new-york"
             }
           ]
         },
