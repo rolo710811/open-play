@@ -2534,8 +2534,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Cueca argentina",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Cueca. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "La Arenosa — Cueca argentina (Cuchi Leguizamón)",
+              "channel": "Fabiano Borges",
+              "youtubeId": "5VjqlOB0plg",
+              "source": "Interpretación de una cueca argentina compuesta por el salteño Cuchi Leguizamón.",
+              "sourceUrl": "https://www.youtube.com/watch?v=5VjqlOB0plg",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -2575,8 +2584,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Chamamé maceta",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Chamamé. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El Toro — Conjunto Ivoti (Chamamé bien maceta)",
+              "channel": "Conjunto Ivoti · Official Artist Channel",
+              "youtubeId": "jqPyLx8ASu4",
+              "source": "El conjunto identifica expresamente la interpretación como chamamé bien maceta.",
+              "sourceUrl": "https://www.youtube.com/watch?v=jqPyLx8ASu4",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "chamame-orillero",
@@ -2810,8 +2828,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Maracatu rural",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Maracatu. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Maracatu de Baque Solto — Estrela Brilhante, Nazaré da Mata",
+              "channel": "PHOENIX1423",
+              "youtubeId": "PEsG45YRYwY",
+              "source": "Registro de maracatu rural o de baque solto; documenta sus personajes, música y relación con la Zona da Mata Norte de Pernambuco.",
+              "sourceUrl": "https://www.youtube.com/watch?v=PEsG45YRYwY",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Maracatu Rural — Cambinda Brasileira",
+              "channel": "Governo de Pernambuco",
+              "youtubeId": "VGhx0gdwCP4",
+              "source": "Registro del Gobierno de Pernambuco sobre la tradición del maracatu rural en Nazaré da Mata.",
+              "sourceUrl": "https://www.youtube.com/watch?v=VGhx0gdwCP4",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
