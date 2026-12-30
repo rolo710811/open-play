@@ -22,7 +22,7 @@
 #atlas-graph{display:block;width:100%;height:clamp(520px,68vw,760px);touch-action:none;cursor:grab;user-select:none}
 #atlas-graph.is-dragging{cursor:grabbing}
 .atlas-edge{stroke:#78bce7;stroke-opacity:.24;stroke-width:2;fill:none}
-.atlas-edge.is-related{stroke:#e69aa0;stroke-opacity:.9;stroke-width:3}
+.atlas-edge.is-related{stroke:#e69aa0;stroke-opacity:.95;stroke-width:3}.atlas-edge--influence{stroke:#e8bd76;stroke-dasharray:7 5}.atlas-edge--roots{stroke:#a9d9a8;stroke-dasharray:2 5}.atlas-edge--family{stroke:#c6a5e8;stroke-width:3}.atlas-edge--derivation{stroke:#e69aa0;stroke-width:3}.atlas-edge--dialogue{stroke:#78bce7;stroke-dasharray:4 5}
 .atlas-hub{fill:#173d58;stroke:#8ac9ec;stroke-width:2}
 .atlas-hub-label{fill:#e8f6ff;font:700 17px Manrope,sans-serif;text-anchor:middle;pointer-events:none}
 .atlas-node-circle{fill:#1d4b68;stroke:#83c5e8;stroke-width:1.7;transition:fill .15s,stroke .15s}
@@ -155,13 +155,23 @@ function applyLanguage(){document.documentElement.lang=lang;document.querySelect
 function setMode(next){mode=next;$("by-family").setAttribute("aria-pressed",String(mode==="family"));$("by-country").setAttribute("aria-pressed",String(mode==="country"));family="all";render()}
 const countryCoords={"Cuba":[23.1136,-82.3666],"Puerto Rico":[18.4655,-66.1057],"República Dominicana":[18.4861,-69.9312],"Haití":[18.5944,-72.3074],"Colombia":[4.711,-74.0721],"Venezuela":[10.4806,-66.9036],"Ecuador":[-0.1807,-78.4678],"Perú":[-12.0464,-77.0428],"Bolivia":[-16.5,-68.15],"Argentina":[-34.6037,-58.3816],"Uruguay":[-34.9011,-56.1645],"Chile":[-33.4489,-70.6693],"Paraguay":[-25.2637,-57.5759],"Brasil":[-15.7939,-47.8828],"México":[19.4326,-99.1332],"Guatemala":[14.6349,-90.5069],"Costa Rica":[9.9281,-84.0907],"Nicaragua":[12.1149,-86.2362],"Panamá":[8.9824,-79.5199],"Honduras":[14.0723,-87.1921],"Belice":[17.251,-88.759]};
 let geoMap=null,geoMarkers=null;
+const geoDetails=document.querySelector(".atlas-geo-secondary");geoDetails?.addEventListener("toggle",()=>{if(geoDetails.open){setTimeout(()=>{if(geoMap)geoMap.invalidateSize();else renderGeoMap(genres)},100)}});
 function renderGeoMap(list){const el=$("atlas-geography");if(!el||!window.L)return;if(!geoMap){geoMap=L.map(el,{scrollWheelZoom:false}).setView([-8,-67],3);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:8,attribution:"© OpenStreetMap"}).addTo(geoMap);geoMarkers=L.layerGroup().addTo(geoMap)}geoMarkers.clearLayers();const countries=[...new Set(list.flatMap(g=>g.countries))];countries.forEach(country=>{const point=countryCoords[country];if(!point)return;const marker=L.circleMarker(point,{radius:7,color:"#174b6a",weight:2,fillColor:country===family&&mode==="country"?"#c35e69":"#75c2e8",fillOpacity:.95}).addTo(geoMarkers);marker.bindTooltip(country,{direction:"top"});marker.on("click",()=>{mode="country";family=country;$("by-family").setAttribute("aria-pressed","false");$("by-country").setAttribute("aria-pressed","true");render()})});setTimeout(()=>geoMap.invalidateSize(),60)}
 
 const relationshipPairs=[
-["salsa","son"],["salsa","mambo"],["salsa","timba"],["son","changui"],["son","danzon"],["bachata","merengue"],["bachata","bolero"],["cumbia","vallenato"],["cumbia","porro"],["cumbia","chicha"],["bomba-pr","plena"],["bomba-pr","tumba-francesa"],["konpa","meringue-haiti"],["tango","milonga"],["tango","candombe"],["chacarera","cueca"],["cueca","cueca-brava"],["cueca","tonada"],["chamame","guarania"],["chamame","polca-py"],["joropo","vallenato"],["joropo","gaita-zuliana"],["currulao","marimba"],["currulao","mapale"],["currulao","bullerengue"],["punta","parranda-garifuna"],["sonjarocho","son-huasteco"],["sonjarocho","son-istmeno"],["mariachi","jarabe"],["huayno","sanjuanito"],["huayno","sikuri"],["sikuri","saya"],["samba","bossa"],["samba","forro"],["frevo","maracatu"],["maracatu","afoxe"],["jongo","coco"],["coco","ciranda"],["carimbo","ciranda"],["nuevatrova","son"],["saya","jongo"],["tambor-crioula","maracatu"]
+["salsa","son","influence"],["salsa","danzon","roots"],["son","changui","family"],["son","danzon","dialogue"],
+["bachata","merengue","dialogue"],["bachata","son","influence"],["cumbia","vallenato","derivation"],["cumbia","mapale","dialogue"],
+["cumbia","currulao","dialogue"],["tango","milonga","roots"],["tango","candombe","dialogue"],["chacarera","cueca","dialogue"],
+["cueca","cueca-brava","derivation"],["cueca","tonada","dialogue"],["chamame","guarania","dialogue"],["chamame","polca-py","influence"],
+["joropo","vallenato","dialogue"],["joropo","gaita-zuliana","dialogue"],["currulao","marimba","dialogue"],["currulao","mapale","dialogue"],
+["currulao","bullerengue","dialogue"],["punta","parranda-garifuna","family"],["sonjarocho","son-huasteco","family"],["sonjarocho","son-istmeno","dialogue"],
+["mariachi","jarabe","dialogue"],["huayno","sanjuanito","dialogue"],["huayno","sikuri","dialogue"],["samba","bossa","derivation"],
+["samba","forro","dialogue"],["frevo","maracatu","dialogue"],["maracatu","afoxe","dialogue"],["jongo","coco","dialogue"],
+["coco","ciranda","dialogue"],["carimbo","ciranda","dialogue"],["nuevatrova","son","influence"],["tambor-crioula","maracatu","dialogue"]
 ];
+const relationshipLabels={es:{influence:"Influencia",roots:"Raíces compartidas",family:"Familia o tradición",derivation:"Derivación o desarrollo",dialogue:"Intercambio y diálogo"},en:{influence:"Influence",roots:"Shared roots",family:"Family or tradition",derivation:"Derivation or development",dialogue:"Exchange and dialogue"},it:{influence:"Influenza",roots:"Radici condivise",family:"Famiglia o tradizione",derivation:"Derivazione o sviluppo",dialogue:"Scambio e dialogo"},fr:{influence:"Influence",roots:"Racines partagées",family:"Famille ou tradition",derivation:"Dérivation ou évolution",dialogue:"Échange et dialogue"},"pt-BR":{influence:"Influência",roots:"Raízes compartilhadas",family:"Família ou tradição",derivation:"Derivação ou desenvolvimento",dialogue:"Intercâmbio e diálogo"},de:{influence:"Einfluss",roots:"Gemeinsame Wurzeln",family:"Familie oder Tradition",derivation:"Ableitung oder Entwicklung",dialogue:"Austausch und Dialog"}};
 const relatedMap={};
-relationshipPairs.forEach(([a,b])=>{(relatedMap[a]??=[]).push(b);(relatedMap[b]??=[]).push(a)});
+relationshipPairs.forEach(([a,b,type])=>{(relatedMap[a]??=[]).push({id:b,type});(relatedMap[b]??=[]).push({id:a,type})});
 const graphSvg=$("atlas-graph"),world=$("atlas-graph-world");
 let graphScale=.78,graphX=198,graphY=136,dragState=null;
 function graphTransform(){world.setAttribute("transform",`translate(${graphX} ${graphY}) scale(${graphScale})`)}
@@ -186,7 +196,7 @@ function drawGraph(list){
  world.innerHTML="";
  const {positions,centers}=graphPositions(list),visible=new Set(list.map(g=>g.id));
  const edgeKeys=new Set();
- relationshipPairs.forEach(([a,b])=>{if(visible.has(a)&&visible.has(b)){const key=[a,b].sort().join("|");if(!edgeKeys.has(key)){edgeKeys.add(key);const p=positions[a],q=positions[b];svgEl("path",{d:`M ${p.x} ${p.y} Q ${(p.x+q.x)/2} ${(p.y+q.y)/2-18} ${q.x} ${q.y}`,class:"atlas-edge"+((a===active||b===active)?" is-related":"")})}}});
+ relationshipPairs.forEach(([a,b,type])=>{if(visible.has(a)&&visible.has(b)){const key=[a,b].sort().join("|");if(!edgeKeys.has(key)){edgeKeys.add(key);const p=positions[a],q=positions[b];svgEl("path",{d:`M ${p.x} ${p.y} Q ${(p.x+q.x)/2} ${(p.y+q.y)/2-18} ${q.x} ${q.y}`,class:"atlas-edge atlas-edge--"+type+((a===active||b===active)?" is-related":"") ,"data-relation":type})}}});
  list.forEach(g=>{const c=centers[g.family],p=positions[g.id];svgEl("line",{x1:c.x,y1:c.y,x2:p.x,y2:p.y,class:"atlas-edge"})});
  Object.entries(centers).forEach(([fam,c])=>{if(!list.some(g=>g.family===fam))return;svgEl("circle",{cx:c.x,cy:c.y,r:47,class:"atlas-hub"});const t=svgEl("text",{x:c.x,y:c.y+5,class:"atlas-hub-label"});t.textContent=fam});
  list.forEach(g=>{const p=positions[g.id],node=svgEl("g",{class:"atlas-graph-node"+(g.id===active?" is-active":""),tabindex:"0",role:"button","aria-label":"Explorar "+g.name,"data-id":g.id});svgEl("circle",{cx:p.x,cy:p.y,r:24,class:"atlas-node-circle"},node);const label=svgEl("text",{x:p.x,y:p.y+42,class:"atlas-node-label"},node);label.textContent=g.name;node.addEventListener("click",()=>{active=g.id;render()});node.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();active=g.id;render()}})});
@@ -202,7 +212,7 @@ function render(){
  drawGraph(list);
  const g=genres.find(x=>x.id===active);
  if(g&&list.some(x=>x.id===active)){
-   const related=(relatedMap[g.id]||[]).map(id=>genres.find(x=>x.id===id)).filter(Boolean);
+   const related=(relatedMap[g.id]||[]).map(rel=>({...genres.find(x=>x.id===rel.id),relation:rel.type})).filter(x=>x.id);
    const yt="https://www.youtube.com/results?search_query="+encodeURIComponent(g.name+" "+g.countries[0]+" música playlist");
    const playlist="https://www.youtube.com/results?search_query="+encodeURIComponent(g.name+" playlist latinoamericana");
    $("atlas-detail").innerHTML='<div><h2>'+g.name+'</h2><p>'+g.origin+'</p><p>'+g.roots+'</p><div class="atlas-listen"><a href="'+yt+'" target="_blank" rel="noopener">▶ Escuchar en YouTube</a><a class="secondary" href="'+playlist+'" target="_blank" rel="noopener">♫ Explorar listas</a></div><h3 style="margin:18px 0 7px;font-size:.95rem">Géneros relacionados</h3><div class="atlas-related">'+(related.length?related.map(x=>'<button type="button" data-related="'+x.id+'">'+x.name+'</button>').join(""):'<span>Conexiones editoriales en desarrollo.</span>')+'</div></div><div class="atlas-meta"><div><b>'+tr("family")+'</b><span>'+g.family+'</span></div><div><b>'+tr("origin")+'</b><span>'+g.countries.join(" · ")+'</span></div><div><b>'+tr("instruments")+'</b><span>'+g.instruments+'</span></div><div><b>'+tr("roots")+'</b><span>'+g.roots+'</span></div></div>';
