@@ -1,0 +1,1950 @@
+/* OPEN PLAY · Atlas Sonoro Latinoamericano · Datos editoriales */
+window.OPENPLAY_SOUND_ATLAS = {
+  "version": "1.0.0",
+  "languages": [
+    "es",
+    "en",
+    "it",
+    "fr",
+    "pt-BR",
+    "de"
+  ],
+  "genres": [
+    {
+      "id": "salsa",
+      "name": "Salsa",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Cuba",
+        "Puerto Rico",
+        "Colombia",
+        "Venezuela",
+        "Estados Unidos"
+      ],
+      "origin": "Cuba y el Caribe; desarrollo urbano decisivo en Nueva York y expansión continental.",
+      "roots": "Son cubano, mambo, jazz latino y tradiciones afrocubanas.",
+      "instruments": "Clave, congas, bongó, timbales, piano, bajo y metales.",
+      "subgenres": [
+        {
+          "id": "salsa-dura",
+          "name": "Salsa dura",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Salsa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "salsa-romantica",
+          "name": "Salsa romántica",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Salsa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "salsa-choke",
+          "name": "Salsa choke",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Salsa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "name": "Son cubano",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Cuba"
+      ],
+      "origin": "Cuba, con raíces y desarrollos regionales diversos.",
+      "roots": "Tradiciones musicales africanas y españolas; dialoga con la rumba y otros sones.",
+      "instruments": "Tres cubano, bongó, marímbula, guitarra, clave y voz.",
+      "subgenres": [
+        {
+          "id": "son-montuno",
+          "name": "Son montuno",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Son cubano. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "son-oriental",
+          "name": "Son oriental",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Son cubano. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "son-de-conjunto",
+          "name": "Son de conjunto",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Son cubano. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "merengue",
+      "name": "Merengue",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "República Dominicana"
+      ],
+      "origin": "República Dominicana.",
+      "roots": "Música rural y urbana dominicana; múltiples transformaciones a lo largo del tiempo.",
+      "instruments": "Acordeón, tambora, güira, bajo y saxofón.",
+      "subgenres": [
+        {
+          "id": "merengue-tipico",
+          "name": "Merengue típico",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Merengue. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [
+            {
+              "title": "TIPICO LIVE VOL.2 | Merengue Típico / Clásicos del merengue en vivo",
+              "channel": "DJ NIETO",
+              "youtubeId": "VNyeaMfhBwU",
+              "source": "Canal del creador; selección de merengue típico.",
+              "language": "es"
+            },
+            {
+              "title": "Merengue TIPICO Mix Vol 1. en vivo",
+              "channel": "DJ ADONI",
+              "youtubeId": "lSBkfKaV94w",
+              "source": "Canal del creador; repertorio de merengue típico.",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
+        },
+        {
+          "id": "merengue-de-orquesta",
+          "name": "Merengue de orquesta",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Merengue. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "bachata",
+      "name": "Bachata",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "República Dominicana"
+      ],
+      "origin": "República Dominicana.",
+      "roots": "Bolero, son y tradiciones de guitarra dominicanas.",
+      "instruments": "Guitarras, bongó, güira y bajo.",
+      "subgenres": [
+        {
+          "id": "bachata-tradicional",
+          "name": "Bachata tradicional",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Bachata. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [
+            {
+              "title": "Music and dance of Dominican Bachata",
+              "channel": "UNESCO",
+              "youtubeId": "C_UkJ3meWII",
+              "source": "UNESCO · Patrimonio Cultural Inmaterial (2019).",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
+        },
+        {
+          "id": "bachata-moderna",
+          "name": "Bachata moderna",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Bachata. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "cumbia",
+      "name": "Cumbia",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Colombia",
+        "México",
+        "Perú",
+        "Argentina",
+        "Chile"
+      ],
+      "origin": "Costa Caribe colombiana; extendida y transformada en numerosos países.",
+      "roots": "Encuentros indígenas, africanos y europeos; múltiples variantes nacionales.",
+      "instruments": "Tambores, gaitas, flautas, guacharaca, acordeón y bajo según la variante.",
+      "subgenres": [
+        {
+          "id": "cumbia-sabanera",
+          "name": "Cumbia sabanera",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Cumbia. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "cumbia-sonidera",
+          "name": "Cumbia sonidera",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Cumbia. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "cumbia-peruana",
+          "name": "Cumbia peruana",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Cumbia. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "bossa",
+      "name": "Bossa nova",
+      "family": "Brasil",
+      "region": "Brasil",
+      "countries": [
+        "Brasil"
+      ],
+      "origin": "Río de Janeiro, Brasil.",
+      "roots": "Samba, armonía del jazz y canción urbana brasileña.",
+      "instruments": "Guitarra, piano, contrabajo, batería suave y voz.",
+      "subgenres": [
+        {
+          "id": "bossa-nova-instrumental",
+          "name": "Bossa nova instrumental",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Bossa nova. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "samba-cancao",
+          "name": "Samba-canção",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Bossa nova. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "samba",
+      "name": "Samba",
+      "family": "Brasil",
+      "region": "Brasil",
+      "countries": [
+        "Brasil"
+      ],
+      "origin": "Brasil, con centros históricos fundamentales en Bahía y Río de Janeiro.",
+      "roots": "Tradiciones afrobrasileñas y formas musicales urbanas.",
+      "instruments": "Pandeiro, surdo, cavaquinho, tamborim y cuíca.",
+      "subgenres": [
+        {
+          "id": "samba-de-roda",
+          "name": "Samba de roda",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Samba. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [
+            {
+              "title": "La Samba de Roda de Recôncavo de Bahía",
+              "channel": "UNESCO en español",
+              "youtubeId": "drDF59tvcZ0",
+              "source": "UNESCO · Patrimonio Cultural Inmaterial (2008).",
+              "language": "es"
+            },
+            {
+              "title": "The Samba de Roda of Recôncavo of Bahia",
+              "channel": "UNESCO",
+              "youtubeId": "lIN-EIs4VzE",
+              "source": "UNESCO · Representative List (2008).",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
+        },
+        {
+          "id": "samba-enredo",
+          "name": "Samba-enredo",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Samba. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "pagode",
+          "name": "Pagode",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Samba. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "forro",
+      "name": "Forró",
+      "family": "Brasil",
+      "region": "Brasil",
+      "countries": [
+        "Brasil"
+      ],
+      "origin": "Nordeste de Brasil.",
+      "roots": "Baião, xote, xaxado y tradiciones regionales.",
+      "instruments": "Sanfona, zabumba y triángulo.",
+      "subgenres": [
+        {
+          "id": "baiao",
+          "name": "Baião",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Forró. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "xote",
+          "name": "Xote",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Forró. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "xaxado",
+          "name": "Xaxado",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Forró. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "huayno",
+      "name": "Huayno",
+      "family": "Andina",
+      "region": "Andes",
+      "countries": [
+        "Perú",
+        "Bolivia",
+        "Ecuador",
+        "Argentina",
+        "Chile"
+      ],
+      "origin": "Región andina; con variantes locales en varios países.",
+      "roots": "Tradiciones indígenas andinas y procesos de mestizaje regional.",
+      "instruments": "Quena, charango, guitarra, arpa, violín y acordeón según la región.",
+      "subgenres": [
+        {
+          "id": "huayno-ayacuchano",
+          "name": "Huayno ayacuchano",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Huayno. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "huayno-puneno",
+          "name": "Huayno puneño",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Huayno. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "huayno-ancashino",
+          "name": "Huayno ancashino",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Huayno. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sanjuanito",
+      "name": "Sanjuanito",
+      "family": "Andina",
+      "region": "Andes",
+      "countries": [
+        "Ecuador"
+      ],
+      "origin": "Sierra ecuatoriana.",
+      "roots": "Tradiciones indígenas andinas y celebraciones comunitarias.",
+      "instruments": "Rondador, pingullo, bombo, guitarra y bandolín.",
+      "subgenres": [
+        {
+          "id": "sanjuanito-tradicional",
+          "name": "Sanjuanito tradicional",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Sanjuanito. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "sanjuanito-de-banda",
+          "name": "Sanjuanito de banda",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Sanjuanito. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "tango",
+      "name": "Tango",
+      "family": "Cono Sur",
+      "region": "Cono Sur",
+      "countries": [
+        "Argentina",
+        "Uruguay"
+      ],
+      "origin": "Región del Río de la Plata, especialmente Buenos Aires y Montevideo.",
+      "roots": "Encuentros urbanos de tradiciones criollas, afro-rioplatenses e inmigrantes.",
+      "instruments": "Bandoneón, violín, piano, contrabajo y guitarra.",
+      "subgenres": [
+        {
+          "id": "tango-cancion",
+          "name": "Tango canción",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tango. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "tango-instrumental",
+          "name": "Tango instrumental",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tango. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "milonga-rioplatense",
+          "name": "Milonga rioplatense",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tango. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "chacarera",
+      "name": "Chacarera",
+      "family": "Cono Sur",
+      "region": "Cono Sur",
+      "countries": [
+        "Argentina"
+      ],
+      "origin": "Noroeste y centro-norte de Argentina.",
+      "roots": "Tradiciones criollas y mestizas del folklore argentino.",
+      "instruments": "Guitarra, bombo legüero y violín.",
+      "subgenres": [
+        {
+          "id": "chacarera-simple",
+          "name": "Chacarera simple",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Chacarera. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "chacarera-doble",
+          "name": "Chacarera doble",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Chacarera. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "gato-argentino",
+          "name": "Gato argentino",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Chacarera. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "candombe",
+      "name": "Candombe",
+      "family": "Cono Sur",
+      "region": "Cono Sur",
+      "countries": [
+        "Uruguay"
+      ],
+      "origin": "Comunidades afro-uruguayas, especialmente Montevideo.",
+      "roots": "Herencias africanas y prácticas comunitarias afro-uruguayas.",
+      "instruments": "Cuerdas de tambores: chico, repique y piano.",
+      "subgenres": [
+        {
+          "id": "llamadas",
+          "name": "Llamadas",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Candombe. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "comparsa",
+          "name": "Comparsa",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Candombe. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "cuerda-de-tambores",
+          "name": "Cuerda de tambores",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Candombe. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "joropo",
+      "name": "Joropo",
+      "family": "Llanos y norte",
+      "region": "Llanos y norte",
+      "countries": [
+        "Venezuela",
+        "Colombia"
+      ],
+      "origin": "Llanos colombo-venezolanos.",
+      "roots": "Tradiciones llaneras, influencias indígenas, africanas y europeas.",
+      "instruments": "Arpa llanera, cuatro, maracas y bandola.",
+      "subgenres": [
+        {
+          "id": "golpe-llanero",
+          "name": "Golpe llanero",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "pasaje",
+          "name": "Pasaje",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "joropo-recio",
+          "name": "Joropo recio",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "vallenato",
+      "name": "Vallenato",
+      "family": "Llanos y norte",
+      "region": "Llanos y norte",
+      "countries": [
+        "Colombia"
+      ],
+      "origin": "Región Caribe de Colombia, especialmente el antiguo Magdalena Grande.",
+      "roots": "Narración popular, tradiciones campesinas y encuentros culturales regionales.",
+      "instruments": "Acordeón diatónico, caja vallenata y guacharaca.",
+      "subgenres": [
+        {
+          "id": "paseo-vallenato",
+          "name": "Paseo vallenato",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "merengue-vallenato",
+          "name": "Merengue vallenato",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "son-vallenato",
+          "name": "Son vallenato",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "puya",
+          "name": "Puya",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "currulao",
+      "name": "Currulao",
+      "family": "Llanos y norte",
+      "region": "Llanos y norte",
+      "countries": [
+        "Colombia",
+        "Ecuador"
+      ],
+      "origin": "Litoral Pacífico colombiano y comunidades afrodescendientes del Pacífico.",
+      "roots": "Tradiciones afro-pacíficas y memoria comunitaria.",
+      "instruments": "Marimba de chonta, cununos, bombo y guasá.",
+      "subgenres": [
+        {
+          "id": "currulao",
+          "name": "Currulao",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "juga",
+          "name": "Juga",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "bunde",
+          "name": "Bunde",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "arrullo",
+          "name": "Arrullo",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "nuevatrova",
+      "name": "Nueva Trova",
+      "family": "Canción y folklore",
+      "region": "Caribe",
+      "countries": [
+        "Cuba"
+      ],
+      "origin": "Cuba, desde finales de la década de 1960.",
+      "roots": "Trova cubana, canción de autor y canción social latinoamericana.",
+      "instruments": "Guitarra, voz y arreglos instrumentales diversos.",
+      "subgenres": [
+        {
+          "id": "trova-de-autor",
+          "name": "Trova de autor",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Nueva Trova. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "cancion-social",
+          "name": "Canción social",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Nueva Trova. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sonjarocho",
+      "name": "Son jarocho",
+      "family": "México y Centroamérica",
+      "region": "México y Centroamérica",
+      "countries": [
+        "México"
+      ],
+      "origin": "Región del Sotavento, Veracruz, México.",
+      "roots": "Encuentros indígenas, africanos y españoles en el Golfo de México.",
+      "instruments": "Jarana jarocha, requinto, leona, arpa y zapateado.",
+      "subgenres": [
+        {
+          "id": "sones-de-tarima",
+          "name": "Sones de tarima",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Son jarocho. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "fandango-jarocho",
+          "name": "Fandango jarocho",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Son jarocho. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "sones-de-pareja",
+          "name": "Sones de pareja",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Son jarocho. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "mariachi",
+      "name": "Mariachi",
+      "family": "México y Centroamérica",
+      "region": "México y Centroamérica",
+      "countries": [
+        "México"
+      ],
+      "origin": "Occidente de México, con desarrollo histórico en Jalisco y regiones vecinas.",
+      "roots": "Tradiciones rurales, repertorios regionales y arreglos urbanos.",
+      "instruments": "Violines, trompetas, vihuela, guitarrón y guitarra.",
+      "subgenres": [
+        {
+          "id": "son-jalisciense",
+          "name": "Son jalisciense",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Mariachi. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "cancion-ranchera",
+          "name": "Canción ranchera",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Mariachi. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "son-de-mariachi",
+          "name": "Son de mariachi",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Mariachi. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "marimba",
+      "name": "Marimba tradicional",
+      "family": "México y Centroamérica",
+      "region": "México y Centroamérica",
+      "countries": [
+        "Guatemala",
+        "México",
+        "Costa Rica",
+        "Nicaragua",
+        "Ecuador"
+      ],
+      "origin": "Mesoamérica y Centroamérica, con tradiciones locales diversas.",
+      "roots": "Prácticas musicales indígenas, africanas y mestizas según la región.",
+      "instruments": "Marimba y conjuntos de percusión e instrumentos locales.",
+      "subgenres": [
+        {
+          "id": "marimba-de-chonta",
+          "name": "Marimba de chonta",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Marimba tradicional. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [
+            {
+              "title": "Marimba music, traditional chants and dances",
+              "channel": "UNESCO",
+              "youtubeId": "MIS71R5rOsk",
+              "source": "UNESCO · Patrimonio Cultural Inmaterial (2015).",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
+        },
+        {
+          "id": "arrullo-del-pacifico",
+          "name": "Arrullo del Pacífico",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Marimba tradicional. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "currulao-de-marimba",
+          "name": "Currulao de marimba",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Marimba tradicional. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "bomba-pr",
+      "name": "Bomba puertorriqueña",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Puerto Rico"
+      ],
+      "origin": "Puerto Rico, con centros comunitarios históricos en Loíza y otras localidades.",
+      "roots": "Prácticas afro-puertorriqueñas, percusión, canto responsorial y baile de bomba.",
+      "instruments": "Barriles de bomba, cuá y maraca.",
+      "subgenres": [
+        {
+          "id": "sica",
+          "name": "Sicá",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Bomba puertorriqueña. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "yuba",
+          "name": "Yubá",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Bomba puertorriqueña. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "holande",
+          "name": "Holandé",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Bomba puertorriqueña. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "plena",
+      "name": "Plena",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Puerto Rico"
+      ],
+      "origin": "Puerto Rico; tradición urbana y comunitaria desarrollada entre finales del siglo XIX y comienzos del XX.",
+      "roots": "Memoria oral, crónica popular y herencias afrocaribeñas.",
+      "instruments": "Panderos de plena, güiro y voces.",
+      "subgenres": [
+        {
+          "id": "plena-tradicional",
+          "name": "Plena tradicional",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Plena. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "plena-moderna",
+          "name": "Plena moderna",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Plena. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "konpa",
+      "name": "Konpa / Compas",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Haití"
+      ],
+      "origin": "Haití, desde mediados del siglo XX.",
+      "roots": "Méringue haitiana, ritmos afrocaribeños y conjuntos de baile modernos.",
+      "instruments": "Guitarra, bajo, teclados, batería y percusión.",
+      "subgenres": [
+        {
+          "id": "konpa-direk",
+          "name": "Konpa dirèk",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Konpa / Compas. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "mini-jazz",
+          "name": "Mini-jazz",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Konpa / Compas. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "meringue-haiti",
+      "name": "Méringue haitiana",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Haití"
+      ],
+      "origin": "Haití; tradición de salón y baile con múltiples formas.",
+      "roots": "Cruces afrocaribeños y repertorios criollos haitianos.",
+      "instruments": "Guitarra, acordeón, saxofón, tambores y metales.",
+      "subgenres": [
+        {
+          "id": "meringue-lente",
+          "name": "Méringue lente",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Méringue haitiana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "meringue-carnavalesca",
+          "name": "Méringue carnavalesca",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Méringue haitiana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "punto-guajiro",
+      "name": "Punto guajiro",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Cuba"
+      ],
+      "origin": "Áreas rurales de Cuba, con variantes regionales.",
+      "roots": "Poesía improvisada, décima campesina y tradiciones hispánicas y criollas.",
+      "instruments": "Laúd, tres, guitarra, clave y percusión.",
+      "subgenres": [
+        {
+          "id": "punto-libre",
+          "name": "Punto libre",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Punto guajiro. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "punto-fijo",
+          "name": "Punto fijo",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Punto guajiro. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "danzon",
+      "name": "Danzón",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Cuba",
+        "México"
+      ],
+      "origin": "Cuba; adoptado y transformado especialmente en México.",
+      "roots": "Contradanza criolla y prácticas de baile de salón caribeñas.",
+      "instruments": "Charanga: flauta, violines, piano, contrabajo y percusión.",
+      "subgenres": [
+        {
+          "id": "danzon-cubano",
+          "name": "Danzón cubano",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Danzón. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "danzon-mexicano",
+          "name": "Danzón mexicano",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Danzón. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "changui",
+      "name": "Changüí",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Cuba"
+      ],
+      "origin": "Región de Guantánamo, Cuba.",
+      "roots": "Tradiciones campesinas del oriente cubano y sones tempranos.",
+      "instruments": "Tres, marímbula, bongó, maracas y güiro.",
+      "subgenres": [
+        {
+          "id": "changui-guantanamero",
+          "name": "Changüí guantanamero",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Changüí. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "changui-de-conjunto",
+          "name": "Changüí de conjunto",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Changüí. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "tumba-francesa",
+      "name": "Tumba francesa",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Cuba"
+      ],
+      "origin": "Comunidades del oriente de Cuba vinculadas a migraciones desde Saint-Domingue.",
+      "roots": "Herencias afrohaitianas, tambores y baile comunitario.",
+      "instruments": "Tambores premier, second y bula; catá y chachá.",
+      "subgenres": [
+        {
+          "id": "tahona",
+          "name": "Tahona",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tumba francesa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "yuba",
+          "name": "Yubá",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tumba francesa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "mason",
+          "name": "Masón",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tumba francesa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "mapale",
+      "name": "Mapalé",
+      "family": "Afrodescendiente",
+      "region": "Caribe",
+      "countries": [
+        "Colombia"
+      ],
+      "origin": "Litoral Caribe colombiano, con fuerte presencia afrodescendiente.",
+      "roots": "Tradiciones de percusión, canto y danza afrocolombianas.",
+      "instruments": "Tambor alegre, llamador, tambora, maracas y palmas.",
+      "subgenres": [
+        {
+          "id": "mapale-tradicional",
+          "name": "Mapalé tradicional",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Mapalé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "mapale-escenico",
+          "name": "Mapalé escénico",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Mapalé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "bullerengue",
+      "name": "Bullerengue",
+      "family": "Afrodescendiente",
+      "region": "Caribe",
+      "countries": [
+        "Colombia"
+      ],
+      "origin": "Comunidades afrodescendientes del Caribe colombiano.",
+      "roots": "Cantos de mujeres, memoria comunitaria, tambor y respuesta coral.",
+      "instruments": "Tambor alegre, llamador, totuma o tablitas y voces.",
+      "subgenres": [
+        {
+          "id": "sentao",
+          "name": "Sentao",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Bullerengue. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "chalupa",
+          "name": "Chalupa",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Bullerengue. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "fandango-de-lengua",
+          "name": "Fandango de lengua",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Bullerengue. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "gaita-zuliana",
+      "name": "Gaita zuliana",
+      "family": "Llanos y norte",
+      "region": "Llanos y norte",
+      "countries": [
+        "Venezuela"
+      ],
+      "origin": "Estado Zulia, Venezuela; con expresiones festivas y comunitarias diversas.",
+      "roots": "Tradiciones populares zulianas, canto colectivo y percusión.",
+      "instruments": "Furro, tambora, charrasca, cuatro y maracas.",
+      "subgenres": [
+        {
+          "id": "gaita-de-furro",
+          "name": "Gaita de furro",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Gaita zuliana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "gaita-de-tambora",
+          "name": "Gaita de tambora",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Gaita zuliana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "gaita-perijanera",
+          "name": "Gaita perijanera",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Gaita zuliana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "tamborito",
+      "name": "Tamborito",
+      "family": "Centroamericana",
+      "region": "México y Centroamérica",
+      "countries": [
+        "Panamá"
+      ],
+      "origin": "Panamá, con variantes regionales y comunitarias.",
+      "roots": "Tradiciones afro-panameñas, hispánicas y locales.",
+      "instruments": "Caja, repicador, pujador, voces y palmas.",
+      "subgenres": [
+        {
+          "id": "tamborito-santeno",
+          "name": "Tamborito santeño",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tamborito. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "tamborito-norteno",
+          "name": "Tamborito norteño",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tamborito. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "punta",
+      "name": "Punta garífuna",
+      "family": "Afrodescendiente",
+      "region": "México y Centroamérica",
+      "countries": [
+        "Honduras",
+        "Belice",
+        "Guatemala",
+        "Nicaragua"
+      ],
+      "origin": "Comunidades garífunas de la costa caribeña centroamericana.",
+      "roots": "Herencias africanas e indígenas caribeñas, canto y danza comunitaria.",
+      "instruments": "Tambores garaón, sisira (maracas) y voces.",
+      "subgenres": [
+        {
+          "id": "punta-tradicional",
+          "name": "Punta tradicional",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Punta garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "punta-contemporanea",
+          "name": "Punta contemporánea",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Punta garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "parranda-garifuna",
+      "name": "Parranda garífuna",
+      "family": "Afrodescendiente",
+      "region": "México y Centroamérica",
+      "countries": [
+        "Honduras",
+        "Belice",
+        "Guatemala"
+      ],
+      "origin": "Comunidades garífunas de Centroamérica.",
+      "roots": "Canto narrativo, memoria oral y tradiciones musicales garífunas.",
+      "instruments": "Guitarra, tambores y percusión manual.",
+      "subgenres": [
+        {
+          "id": "parranda-tradicional",
+          "name": "Parranda tradicional",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Parranda garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "hunguhungu",
+          "name": "Hunguhungu",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Parranda garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "son-huasteco",
+      "name": "Son huasteco",
+      "family": "México y Centroamérica",
+      "region": "México y Centroamérica",
+      "countries": [
+        "México"
+      ],
+      "origin": "La Huasteca, región cultural compartida por varios estados mexicanos.",
+      "roots": "Tradiciones indígenas, españolas y mestizas; poesía improvisada.",
+      "instruments": "Violín, jarana huasteca y quinta huapanguera.",
+      "subgenres": [
+        {
+          "id": "huapango-huasteco",
+          "name": "Huapango huasteco",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Son huasteco. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "son-de-costumbre",
+          "name": "Son de costumbre",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Son huasteco. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "son-istmeno",
+      "name": "Son istmeño",
+      "family": "México y Centroamérica",
+      "region": "México y Centroamérica",
+      "countries": [
+        "México"
+      ],
+      "origin": "Istmo de Tehuantepec, Oaxaca.",
+      "roots": "Tradiciones zapotecas y repertorios regionales del sur de México.",
+      "instruments": "Voces, guitarras, bajo, teclados y conjuntos de viento según la ocasión.",
+      "subgenres": [
+        {
+          "id": "son-istmeno-de-boda",
+          "name": "Son istmeño de boda",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Son istmeño. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "son-de-mayordomia",
+          "name": "Son de mayordomía",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Son istmeño. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "jarabe",
+      "name": "Jarabe tapatío",
+      "family": "México y Centroamérica",
+      "region": "México y Centroamérica",
+      "countries": [
+        "México"
+      ],
+      "origin": "Jalisco y occidente de México; repertorio escénico y festivo con historia compleja.",
+      "roots": "Sones y jarabes regionales, baile popular y arreglos de mariachi.",
+      "instruments": "Violines, trompetas, vihuela, guitarrón y guitarra.",
+      "subgenres": [
+        {
+          "id": "jarabe-tapatio",
+          "name": "Jarabe tapatío",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Jarabe tapatío. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "jarabes-regionales-de-jalisco",
+          "name": "Jarabes regionales de Jalisco",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Jarabe tapatío. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "chilena-costa",
+      "name": "Chilena de la Costa Chica",
+      "family": "Afrodescendiente",
+      "region": "México y Centroamérica",
+      "countries": [
+        "México"
+      ],
+      "origin": "Costa Chica de Guerrero y Oaxaca, México.",
+      "roots": "Intercambios afrodescendientes, indígenas y mestizos del Pacífico.",
+      "instruments": "Violín, guitarra, cajón, arpa o instrumentos locales según la comunidad.",
+      "subgenres": [
+        {
+          "id": "chilena-tradicional",
+          "name": "Chilena tradicional",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Chilena de la Costa Chica. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "chilena-costena",
+          "name": "Chilena costeña",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Chilena de la Costa Chica. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sikuri",
+      "name": "Sikuri / Sikuriada",
+      "family": "Andina",
+      "region": "Andes",
+      "countries": [
+        "Perú",
+        "Bolivia"
+      ],
+      "origin": "Altiplano andino, con tradiciones comunitarias y variantes locales.",
+      "roots": "Prácticas musicales aymaras y quechuas, música colectiva y ciclos festivos.",
+      "instruments": "Sikus o zampoñas en conjuntos dialogantes, bombos y percusión.",
+      "subgenres": [
+        {
+          "id": "sikuriada",
+          "name": "Sikuriada",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Sikuri / Sikuriada. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "sikumoreno",
+          "name": "Sikumoreno",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Sikuri / Sikuriada. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "ayarachi",
+          "name": "Ayarachi",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Sikuri / Sikuriada. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "saya",
+      "name": "Saya afroboliviana",
+      "family": "Afrodescendiente",
+      "region": "Andes",
+      "countries": [
+        "Bolivia"
+      ],
+      "origin": "Comunidades afrobolivianas de los Yungas.",
+      "roots": "Memoria afroboliviana, canto colectivo, danza y organización comunitaria.",
+      "instruments": "Tambores, cascabeles, matracas y voces.",
+      "subgenres": [
+        {
+          "id": "saya-tradicional",
+          "name": "Saya tradicional",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Saya afroboliviana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "saya-contemporanea",
+          "name": "Saya contemporánea",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Saya afroboliviana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "cueca",
+      "name": "Cueca",
+      "family": "Cono Sur",
+      "region": "Cono Sur",
+      "countries": [
+        "Chile",
+        "Bolivia",
+        "Argentina",
+        "Perú"
+      ],
+      "origin": "Tradición extendida por el Cono Sur y los Andes, con formas nacionales y locales distintas.",
+      "roots": "Danzas de pareja, repertorios criollos y procesos regionales de adaptación.",
+      "instruments": "Guitarra, arpa, piano, acordeón, charango y percusión según la variante.",
+      "subgenres": [
+        {
+          "id": "cueca-chilena",
+          "name": "Cueca chilena",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Cueca. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "cueca-boliviana",
+          "name": "Cueca boliviana",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Cueca. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "cueca-argentina",
+          "name": "Cueca argentina",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Cueca. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "chamame",
+      "name": "Chamamé",
+      "family": "Cono Sur",
+      "region": "Cono Sur",
+      "countries": [
+        "Argentina",
+        "Paraguay",
+        "Brasil"
+      ],
+      "origin": "Nordeste argentino y región cultural guaranítica transfronteriza.",
+      "roots": "Tradiciones guaraníes, criollas e inmigrantes europeas.",
+      "instruments": "Acordeón, bandoneón, guitarra y bajo.",
+      "subgenres": [
+        {
+          "id": "chamame-cancion",
+          "name": "Chamamé canción",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Chamamé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "chamame-maceta",
+          "name": "Chamamé maceta",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Chamamé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "chamame-orillero",
+          "name": "Chamamé orillero",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Chamamé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "guarania",
+      "name": "Guarania",
+      "family": "Cono Sur",
+      "region": "Cono Sur",
+      "countries": [
+        "Paraguay"
+      ],
+      "origin": "Paraguay; creada como forma de canción urbana en el siglo XX.",
+      "roots": "Canción paraguaya, sensibilidad melódica local y poesía en guaraní y español.",
+      "instruments": "Guitarra, arpa paraguaya, voz y conjuntos instrumentales.",
+      "subgenres": [
+        {
+          "id": "guarania-clasica",
+          "name": "Guarania clásica",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Guarania. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "guarania-contemporanea",
+          "name": "Guarania contemporánea",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Guarania. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "polca-py",
+      "name": "Polca paraguaya",
+      "family": "Cono Sur",
+      "region": "Cono Sur",
+      "countries": [
+        "Paraguay"
+      ],
+      "origin": "Paraguay, con patrones rítmicos y formas propias.",
+      "roots": "Danza europea reelaborada en contextos paraguayos y guaraníes.",
+      "instruments": "Arpa paraguaya, guitarra, acordeón y bandoneón.",
+      "subgenres": [
+        {
+          "id": "polca-kyre-y",
+          "name": "Polca kyre’y",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Polca paraguaya. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "polca-syryry",
+          "name": "Polca syryry",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Polca paraguaya. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "milonga",
+      "name": "Milonga rioplatense",
+      "family": "Cono Sur",
+      "region": "Cono Sur",
+      "countries": [
+        "Argentina",
+        "Uruguay"
+      ],
+      "origin": "Región rioplatense, en formas rurales y urbanas.",
+      "roots": "Payada, canción criolla y prácticas afro-rioplatenses; antecedente y pariente del tango.",
+      "instruments": "Guitarra, voz, piano y bandoneón según el estilo.",
+      "subgenres": [
+        {
+          "id": "milonga-campera",
+          "name": "Milonga campera",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Milonga rioplatense. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "milonga-ciudadana",
+          "name": "Milonga ciudadana",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Milonga rioplatense. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "milonga-candombera",
+          "name": "Milonga candombera",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Milonga rioplatense. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "frevo",
+      "name": "Frevo",
+      "family": "Brasil",
+      "region": "Brasil",
+      "countries": [
+        "Brasil"
+      ],
+      "origin": "Recife y Olinda, Pernambuco, Brasil.",
+      "roots": "Bandas urbanas, marchas, polcas y prácticas carnavalescas.",
+      "instruments": "Metales, maderas y percusión de banda.",
+      "subgenres": [
+        {
+          "id": "frevo-de-rua",
+          "name": "Frevo de rua",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Frevo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "frevo-cancao",
+          "name": "Frevo-canção",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Frevo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "frevo-de-bloco",
+          "name": "Frevo de bloco",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Frevo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "maracatu",
+      "name": "Maracatu",
+      "family": "Brasil",
+      "region": "Brasil",
+      "countries": [
+        "Brasil"
+      ],
+      "origin": "Pernambuco, especialmente Recife y zona metropolitana.",
+      "roots": "Tradiciones afrobrasileñas, cortejos de nación y memoria de comunidades negras.",
+      "instruments": "Alfaia, gonguê, caixa, mineiro y agbê.",
+      "subgenres": [
+        {
+          "id": "maracatu-nacao",
+          "name": "Maracatu nação",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Maracatu. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "maracatu-rural",
+          "name": "Maracatu rural",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Maracatu. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "carimbo",
+      "name": "Carimbó",
+      "family": "Brasil",
+      "region": "Brasil",
+      "countries": [
+        "Brasil"
+      ],
+      "origin": "Estado de Pará, Amazonía brasileña.",
+      "roots": "Encuentros indígenas, africanos y caboclos; baile y percusión comunitaria.",
+      "instruments": "Tambores curimbó, maracas, banjo, flautas y voces.",
+      "subgenres": [
+        {
+          "id": "carimbo-praieiro",
+          "name": "Carimbó praieiro",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Carimbó. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "carimbo-pastoril",
+          "name": "Carimbó pastoril",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Carimbó. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "afoxe",
+      "name": "Afoxé",
+      "family": "Brasil",
+      "region": "Brasil",
+      "countries": [
+        "Brasil"
+      ],
+      "origin": "Bahía y otras regiones de Brasil, vinculado a comunidades afrobrasileñas.",
+      "roots": "Tradiciones de matriz yoruba y prácticas de candomblé en contexto festivo.",
+      "instruments": "Agogô, xequerê y tambores.",
+      "subgenres": [
+        {
+          "id": "afoxe-de-rua",
+          "name": "Afoxé de rua",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Afoxé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "ijexa",
+          "name": "Ijexá",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Afoxé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "jongo",
+      "name": "Jongo",
+      "family": "Afrodescendiente",
+      "region": "Brasil",
+      "countries": [
+        "Brasil"
+      ],
+      "origin": "Comunidades afrobrasileñas del sudeste de Brasil.",
+      "roots": "Herencias africanas, canto responsorial, memoria y baile comunitario.",
+      "instruments": "Tambores, puíta y palmas.",
+      "subgenres": [
+        {
+          "id": "jongo-de-roda",
+          "name": "Jongo de roda",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Jongo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "pontos-de-jongo",
+          "name": "Pontos de jongo",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Jongo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "coco",
+      "name": "Coco",
+      "family": "Brasil",
+      "region": "Brasil",
+      "countries": [
+        "Brasil"
+      ],
+      "origin": "Nordeste de Brasil, con variantes locales.",
+      "roots": "Tradiciones afro-indígenas, canto, percusión y baile de comunidad.",
+      "instruments": "Ganzá, pandeiro, zabumba, tambores y palmas.",
+      "subgenres": [
+        {
+          "id": "coco-de-roda",
+          "name": "Coco de roda",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Coco. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "coco-de-embolada",
+          "name": "Coco de embolada",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Coco. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ciranda",
+      "name": "Ciranda",
+      "family": "Brasil",
+      "region": "Brasil",
+      "countries": [
+        "Brasil"
+      ],
+      "origin": "Tradición de baile colectivo especialmente asociada a Pernambuco.",
+      "roots": "Rondas comunitarias, canto y prácticas populares costeras.",
+      "instruments": "Bombo, caixa, ganzá y voces.",
+      "subgenres": [
+        {
+          "id": "ciranda-de-roda",
+          "name": "Ciranda de roda",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Ciranda. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "ciranda-de-praia",
+          "name": "Ciranda de praia",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Ciranda. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "tonada",
+      "name": "Tonada chilena",
+      "family": "Cono Sur",
+      "region": "Cono Sur",
+      "countries": [
+        "Chile"
+      ],
+      "origin": "Tradición campesina y urbana de Chile central.",
+      "roots": "Canción criolla, poesía popular y repertorios rurales.",
+      "instruments": "Guitarra, arpa, guitarrón chileno y voz.",
+      "subgenres": [
+        {
+          "id": "tonada-campesina",
+          "name": "Tonada campesina",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tonada chilena. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "tonada-urbana",
+          "name": "Tonada urbana",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tonada chilena. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "cueca-brava",
+      "name": "Cueca urbana / brava",
+      "family": "Cono Sur",
+      "region": "Cono Sur",
+      "countries": [
+        "Chile"
+      ],
+      "origin": "Barrios urbanos de Chile central, con especial desarrollo en Santiago y Valparaíso.",
+      "roots": "Cueca, canto popular urbano y memoria de barrios y puertos.",
+      "instruments": "Guitarra, piano, acordeón, pandero y voces.",
+      "subgenres": [
+        {
+          "id": "cueca-brava-tradicional",
+          "name": "Cueca brava tradicional",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Cueca urbana / brava. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "cueca-urbana",
+          "name": "Cueca urbana",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Cueca urbana / brava. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    },
+    {
+      "id": "tambor-crioula",
+      "name": "Tambor de crioula",
+      "family": "Afrodescendiente",
+      "region": "Brasil",
+      "countries": [
+        "Brasil"
+      ],
+      "origin": "Maranhão, nordeste de Brasil.",
+      "roots": "Prácticas afrobrasileñas, devoción, danza y celebración comunitaria.",
+      "instruments": "Tambores parelha: meião, crivador y grande.",
+      "subgenres": [
+        {
+          "id": "tambor-de-crioula-de-roda",
+          "name": "Tambor de crioula de roda",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tambor de crioula. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        },
+        {
+          "id": "toques-de-tambor",
+          "name": "Toques de tambor",
+          "kind": "variant",
+          "description": "Forma, variante o desarrollo regional asociado a Tambor de crioula. Su contexto histórico y musical se ampliará con documentación específica.",
+          "videos": [],
+          "curationStatus": "pending"
+        }
+      ]
+    }
+  ]
+};
