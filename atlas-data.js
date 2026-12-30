@@ -952,8 +952,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Juga",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El currulao me llama — Grupo Bahía (Juga)",
+              "channel": "Grupo Bahía · Official Artist Channel",
+              "youtubeId": "anoJVDNuK5M",
+              "source": "El canal oficial identifica el ritmo de esta canción como juga.",
+              "sourceUrl": "https://www.youtube.com/watch?v=anoJVDNuK5M",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "bunde",
@@ -1054,8 +1063,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Fandango jarocho",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Son jarocho. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Fandango Jarocho — Tlen Huicani & Lino Chávez",
+              "channel": "The Recording Consort",
+              "youtubeId": "hZb4s-2i9FQ",
+              "source": "Grabación del repertorio Veracruz Son y Huapango.",
+              "sourceUrl": "https://www.youtube.com/watch?v=hZb4s-2i9FQ",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "sones-de-pareja",
