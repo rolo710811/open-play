@@ -11,7 +11,7 @@
 .sound-explorer{display:grid;grid-template-columns:210px minmax(0,1fr);gap:12px;align-items:stretch;margin:12px 0 18px;min-height:300px}
 .sound-side-nav{display:flex;flex-direction:column;gap:7px;padding:8px;border:1px solid #78bce733;border-radius:15px;background:#10283a}
 .sound-tab{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:13px 12px;border:1px solid transparent;border-radius:10px;background:transparent;color:#c5d9e7;text-align:left;font:600 .92rem inherit;cursor:pointer}
-.sound-tab span{font-size:1.35rem;color:#84c6e9}
+.sound-tab>span:last-child{font-size:1.35rem;color:#84c6e9}.sound-tab .sound-tab-label{font-size:inherit;color:inherit}
 .sound-tab:hover,.sound-tab.is-active{background:linear-gradient(110deg,#1b4058,#153149);border-color:#78bce755;color:#f0f9ff}
 .sound-tab.is-active{box-shadow:inset 3px 0 #e08b94}
 .sound-panel-area{min-width:0;border:1px solid #78bce744;border-radius:15px;background:linear-gradient(145deg,#18364c,#0b1b2a);padding:18px;overflow:hidden;animation:soundSlideIn .24s ease-out}
@@ -46,9 +46,9 @@
 <section class="sound-hero"><div class="sound-kicker">OPEN PLAY · MAPA SONORO LATINOAMERICANO</div><h1 id="subgenre-name">Subgénero musical</h1><p id="subgenre-description"></p><div class="sound-facts" id="subgenre-facts"></div><p id="translation-notice" class="sound-note" hidden></p></section>
 <div class="sound-explorer">
 <nav class="sound-side-nav" aria-label="Explorar subgénero">
-<button class="sound-tab is-active" type="button" data-panel="history">Historia y contexto <span>›</span></button>
-<button class="sound-tab" type="button" data-panel="variants">Variantes <span>›</span></button>
-<button class="sound-tab" type="button" data-panel="songs">Canciones y videos <span>›</span></button>
+<button class="sound-tab is-active" type="button" data-panel="history"><span class="sound-tab-label" data-tab-label="history">Historia y contexto</span><span>›</span></button>
+<button class="sound-tab" type="button" data-panel="variants"><span class="sound-tab-label" data-tab-label="variants">Variantes</span><span>›</span></button>
+<button class="sound-tab" type="button" data-panel="songs"><span class="sound-tab-label" data-tab-label="songs">Canciones y videos</span><span>›</span></button>
 </nav>
 <div class="sound-panel-area">
 <section class="sound-panel" data-panel-content="history"><h2 id="history-heading">Historia y contexto cultural</h2><div id="subgenre-history"></div></section>
@@ -80,7 +80,7 @@ function render(){
  document.querySelector('meta[name="description"]').content=sub.name+" — historia, variantes y videos en OPEN PLAY.";
  $("genre-back").href="genero.html?g="+encodeURIComponent(genre.id);$("genre-back").textContent=t().back+genre.name;
  $("subgenre-name").textContent=sub.name;$("subgenre-description").textContent=sub.description||("Expresión musical vinculada a "+genre.name+".");
- $("history-heading").textContent=t().history;$("variants-heading").textContent=t().variants;$("songs-heading").textContent=t().songs;
+ $("history-heading").textContent=t().history;$("variants-heading").textContent=t().variants;$("songs-heading").textContent=t().songs;document.querySelectorAll("[data-tab-label]").forEach(el=>{const key=el.dataset.tabLabel;el.textContent=key==="history"?t().history:key==="variants"?t().variants:t().songs});
  const facts=[["Género relacionado",genre.name],["Territorios",genre.countries.join(" · ")],["Familia musical",genre.family]];
  $("subgenre-facts").innerHTML=facts.map(([k,v])=>'<div class="sound-fact"><b>'+safe(k)+'</b><span>'+safe(v)+'</span></div>').join("");
  const history=sub.history||sub.historicalContext||sub.culturalContext||"";
