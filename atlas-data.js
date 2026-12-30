@@ -1258,8 +1258,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Konpa dirèk",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Konpa / Compas. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Gemini All Stars — Mariage d’intérêts",
+              "channel": "Gemini All Stars de Ti Manno",
+              "youtubeId": "eyp41VW6O3k",
+              "source": "Selección de canciones de konpa haitiano documentada por Saida Dance.",
+              "sourceUrl": "https://saidadance.com/konpa-influence-outside-of-haiti-part-3-3-of-the-konpa-series/",
+              "language": "fr"
+            },
+            {
+              "title": "Tabou Combo — New York City (Live)",
+              "channel": "Tabou Combo",
+              "youtubeId": "2loEu5EMEkE",
+              "source": "Selección de konpa haitiano documentada por Saida Dance.",
+              "sourceUrl": "https://saidadance.com/konpa-influence-outside-of-haiti-part-3-3-of-the-konpa-series/",
+              "language": "fr"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "mini-jazz",
@@ -1365,8 +1382,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Danzón cubano",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Danzón. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Del danzón al chachachá — Danzoneando TV",
+              "channel": "Orquesta Failde · Official",
+              "youtubeId": "t5QoHhG0W3Y",
+              "source": "Capítulo educativo sobre el desarrollo del danzón y su relación con el chachachá, con música grabada en vivo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=t5QoHhG0W3Y",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "danzon-mexicano",
@@ -1926,8 +1952,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Chilena costeña",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Chilena de la Costa Chica. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Aníbal Pérez y Humberto Clavel — Chilena de Pinotepa Nacional",
+              "channel": "Fonoteca del INAH · registro difundido por fulanodetal4",
+              "youtubeId": "RkfcIlbO7Qw",
+              "source": "Grabación de Thomas Stanford realizada en Pinotepa Nacional, Oaxaca, en 1959.",
+              "sourceUrl": "https://www.youtube.com/watch?v=RkfcIlbO7Qw",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -2222,8 +2257,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Milonga campera",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Milonga rioplatense. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Atahualpa Yupanqui — Milonga del Solitario",
+              "channel": "luzazulprod",
+              "youtubeId": "noPUoRgGy0E",
+              "source": "Interpretación de una milonga campera en el repertorio de Atahualpa Yupanqui.",
+              "sourceUrl": "https://www.youtube.com/watch?v=noPUoRgGy0E",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "milonga-ciudadana",
@@ -2414,8 +2458,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Afoxé de rua",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Afoxé. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Afoxé Filhos de Gandhy — TVE Bahia",
+              "channel": "TVE Bahia",
+              "youtubeId": "Mkye-NiR8Vo",
+              "source": "Registro del desfile del grupo afoxé Filhos de Gandhy en el Carnaval de Salvador.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Mkye-NiR8Vo",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "ijexa",
@@ -2583,8 +2636,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Tonada campesina",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tonada chilena. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El Imposible — Tonada chilena (Claudia Belén)",
+              "channel": "Diario Sonoro Latinoamericano",
+              "youtubeId": "GaqX6ktkCbA",
+              "source": "Grabación en Santiago de Chile de una tonada tradicional chilena.",
+              "sourceUrl": "https://www.youtube.com/watch?v=GaqX6ktkCbA",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "tonada-urbana",
