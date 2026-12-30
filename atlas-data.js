@@ -2076,7 +2076,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "yuba",
           "name": "Yubá",
           "kind": "variant",
-          "description": "Yubá es uno de los estilos rítmicos y danzarios conservados dentro de la tradición de la Tumba Francesa cubana. Su práctica combina percusión, canto y danza; no debe confundirse con el yubá de la bomba puertorriqueña.",
+          "description": "Yubá es uno de los patrones rítmicos y estilos de baile de la bomba puertorriqueña. Se interpreta mediante el diálogo entre el tambor primo y el movimiento improvisado del bailador.",
           "videos": [
             {
               "title": "Yubá — Bomba puertorriqueña | Escuela Cultural GPR",
@@ -2096,17 +2096,22 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated",
-          "history": "La Tumba Francesa llegó al oriente de Cuba con personas haitianas que migraron a la isla durante y después de la revolución haitiana de finales del siglo XVIII. Allí se desarrolló una tradición comunitaria que enlaza herencias afrohaitianas con elementos de bailes franceses. El yubá es uno de los estilos que continúan interpretándose dentro de esta práctica, junto con el masón. Las sociedades de Tumba Francesa han sido fundamentales para transmitir repertorios, cantos, danzas y conocimientos de generación en generación.",
-          "origin": "Oriente de Cuba, especialmente las comunidades vinculadas históricamente a la migración haitiana y a las sociedades de Tumba Francesa.",
-          "evolution": "Tras la abolición de la esclavitud en Cuba, las sociedades se establecieron también en centros urbanos. Hoy la tradición se mantiene mediante agrupaciones comunitarias y presentaciones que conservan sus formas de canto, percusión y danza.",
-          "characteristics": "Canto dirigido por un solista, respuesta coral, percusión de tambores y danza colectiva. En el yubá, la improvisación danzada y el carácter rítmico de los tambores tienen un papel destacado.",
-          "instruments": "Tumbas o tambores de madera de distintos registros, catá —idiófono de madera— y chachás o sonajeros metálicos; participan cantante principal, coro y bailarines.",
-          "roots": "Herencias afrohaitianas, tradiciones de África occidental y central y elementos de bailes franceses reelaborados en el oriente cubano.",
+          "history": "Dentro de la bomba puertorriqueña, yubá nombra uno de los patrones rítmicos tradicionales. Como otros estilos de bomba, forma parte de una práctica afro-puertorriqueña en la que el tambor principal conversa musicalmente con el bailador. La tradición se transmitió en comunidades afrodescendientes y continúa viva en agrupaciones, talleres y encuentros comunitarios. La denominación yubá también aparece en la Tumba Francesa cubana, pero se refiere allí a otra tradición y contexto histórico.",
+          "origin": "Puerto Rico, dentro de las comunidades y repertorios regionales de bomba.",
+          "evolution": "El yubá continúa interpretándose dentro del repertorio de bomba, tanto en contextos comunitarios como en escenarios y proyectos de transmisión cultural. Su ejecución concreta puede variar entre familias, maestros y agrupaciones.",
+          "characteristics": "Patrón rítmico propio dentro de la diversidad de la bomba; canto responsorial y diálogo improvisado entre el bailador y el tambor primo. No debe confundirse con el yubá de la Tumba Francesa de Cuba.",
+          "instruments": "Barriles de bomba, en especial el tambor primo o subidor y los tambores de apoyo; cuá o fuá y maracas.",
+          "roots": "Tradiciones afro-puertorriqueñas con raíces en prácticas musicales de África occidental y central, desarrolladas en el contexto colonial de Puerto Rico.",
           "sources": [
             {
-              "title": "La Tumba Francesa",
-              "publisher": "UNESCO — Patrimonio Cultural Inmaterial",
-              "url": "https://ich.unesco.org/es/RL/la-tumba-francesa-00052"
+              "title": "Puerto Rican Bomba and Plena: Shared Traditions — Distinct Rhythms",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/puerto-rican-bomba-plena-shared-traditions-distinct-rhythms/latin-world/music/article/smithsonian"
+            },
+            {
+              "title": "Modesto Cepeda — National Heritage Fellow",
+              "publisher": "National Endowment for the Arts",
+              "url": "https://www.arts.gov/honors/heritage/modesto-cepeda"
             }
           ],
           "editorialStatus": "documented-first-pass"
@@ -2580,7 +2585,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "yuba",
           "name": "Yubá",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tumba francesa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Yubá es uno de los estilos rítmicos y danzarios conservados dentro de la tradición de la Tumba Francesa cubana. Su práctica combina percusión, canto y danza; no debe confundirse con el yubá de la bomba puertorriqueña.",
           "videos": [
             {
               "title": "La Tumba Francesa",
@@ -2599,7 +2604,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La Tumba Francesa llegó al oriente de Cuba con personas haitianas que migraron a la isla durante y después de la revolución haitiana de finales del siglo XVIII. Allí se desarrolló una tradición comunitaria que enlaza herencias afrohaitianas con elementos de bailes franceses. El yubá es uno de los estilos que continúan interpretándose dentro de esta práctica, junto con el masón. Las sociedades de Tumba Francesa han sido fundamentales para transmitir repertorios, cantos, danzas y conocimientos de generación en generación.",
+          "origin": "Oriente de Cuba, especialmente las comunidades vinculadas históricamente a la migración haitiana y a las sociedades de Tumba Francesa.",
+          "evolution": "Tras la abolición de la esclavitud en Cuba, las sociedades se establecieron también en centros urbanos. Hoy la tradición se mantiene mediante agrupaciones comunitarias y presentaciones que conservan sus formas de canto, percusión y danza.",
+          "characteristics": "Canto dirigido por un solista, respuesta coral, percusión de tambores y danza colectiva. En el yubá, la improvisación danzada y el carácter rítmico de los tambores tienen un papel destacado.",
+          "instruments": "Tumbas o tambores de madera de distintos registros, catá —idiófono de madera— y chachás o sonajeros metálicos; participan cantante principal, coro y bailarines.",
+          "roots": "Herencias afrohaitianas, tradiciones de África occidental y central y elementos de bailes franceses reelaborados en el oriente cubano.",
+          "sources": [
+            {
+              "title": "La Tumba Francesa",
+              "publisher": "UNESCO — Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/la-tumba-francesa-00052"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "mason",
