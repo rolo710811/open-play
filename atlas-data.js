@@ -64,8 +64,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Salsa choke",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Salsa. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "La Salsa Choke (Yeah) — Cali Flow Latino",
+              "channel": "Cali Flow Latino · Official Artist Channel",
+              "youtubeId": "ixWuv-jkHs0",
+              "source": "Video oficial; la descripción identifica la salsa choke como expresión nacida en el Pacífico colombiano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ixWuv-jkHs0",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
