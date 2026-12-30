@@ -174,8 +174,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Merengue de orquesta",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Merengue. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Juan Luis Guerra 4.40 — La Bilirrubina",
+              "channel": "The Orchard Enterprises",
+              "youtubeId": "BF3yLhIgkXU",
+              "source": "Grabación de Juan Luis Guerra 4.40 del álbum Bachata Rosa (1990).",
+              "sourceUrl": "https://www.youtube.com/watch?v=BF3yLhIgkXU",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -271,8 +280,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Cumbia sonidera",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Cumbia. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Alberto Pedraza y su Cumbia Sonidera — Mosaico de 45 Aniversario en vivo",
+              "channel": "Baila Mi Rey",
+              "youtubeId": "d3eNkMNEZcA",
+              "source": "Presentación en vivo con sonido sonidero en Ciudad de México.",
+              "sourceUrl": "https://www.youtube.com/watch?v=d3eNkMNEZcA",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "cumbia-peruana",
