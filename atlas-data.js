@@ -879,7 +879,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "samba-de-roda",
           "name": "Samba de roda",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Samba. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Manifestación musical, coreográfica y poética del Recôncavo de Bahía, organizada alrededor de una roda. Integra canto responsorial, palmas, danza improvisada y percusión; sus variantes regionales incluyen samba chula y samba corrido.",
           "videos": [
             {
               "title": "La Samba de Roda de Recôncavo de Bahía",
@@ -899,17 +899,27 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated",
-          "history": "La samba de roda es una práctica festiva de música, danza y poesía desarrollada en el Recôncavo de Bahía. UNESCO sitúa su desarrollo en el siglo XVII y destaca la relación entre tradiciones afrobrasileñas y elementos portugueses. La roda —círculo de músicos, cantantes y participantes— es central para la participación y transmisión comunitaria.",
-          "origin": "Recôncavo de Bahía, Brasil, especialmente en comunidades alrededor de la bahía de Todos los Santos.",
-          "evolution": "La práctica influyó en la evolución de la samba urbana en Río de Janeiro, a través de migraciones y circulación cultural. Continúa viva en fiestas, celebraciones religiosas y reuniones comunitarias.",
-          "characteristics": "Roda de participantes, canto responsorial, palmas, danza individual en el centro y movimientos rítmicos de pies y caderas.",
-          "instruments": "Pandeiro, viola machete, atabaques y otros tambores, reco-reco y palmas; la instrumentación cambia entre comunidades.",
-          "roots": "Tradiciones afrobrasileñas, especialmente de ascendencia bantú, en diálogo con elementos culturales portugueses.",
+          "history": "El samba de roda se desarrolló en el Recôncavo de Bahía desde el siglo XVII, a partir de tradiciones de comunidades africanas esclavizadas y sus descendientes, en diálogo con elementos portugueses como la lengua, la poesía y ciertos instrumentos. Su práctica reúne músicos, sambadeiras y sambadores en una rueda donde el canto, las palmas y el baile son inseparables. La umbigada y el paso miudinho forman parte de su vocabulario coreográfico. La migración de bahianos a Río de Janeiro contribuyó a su influencia en la evolución del samba urbano.",
+          "origin": "Recôncavo de Bahía, alrededor de la Baía de Todos os Santos; con presencia extendida por el estado de Bahía.",
+          "evolution": "Transmitido en fiestas populares y celebraciones religiosas afrobrasileñas, el samba de roda fue reconocido como patrimonio brasileño y por UNESCO. La salvaguarda actual depende de grupos comunitarios, sambadeiras, sambadores y artesanos que mantienen repertorios e instrumentos.",
+          "characteristics": "Roda circular; canto y respuesta; palmas; danza improvisada; umbigada; paso miudinho; variantes como samba chula y samba corrido. La participación colectiva es central.",
+          "instruments": "Atabaques, viola machete, pandeiro, ganzá, reco-reco, agogô y chocalho; la dotación cambia según la localidad.",
+          "roots": "Herencias africanas, especialmente bantúes, en diálogo con lengua, poesía e instrumentos portugueses y con prácticas religiosas y festivas afrobrasileñas.",
           "sources": [
             {
               "title": "Samba de Roda of the Recôncavo of Bahia",
-              "publisher": "UNESCO",
-              "url": "https://ich.unesco.org/en/RL/samba-de-roda-from-the-reconcavo-of-bahia-00101"
+              "publisher": "UNESCO — Intangible Cultural Heritage",
+              "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-the-reconcavo-of-bahia-00101"
+            },
+            {
+              "title": "Samba de Roda do Recôncavo",
+              "publisher": "IPAC — Governo da Bahia",
+              "url": "https://www.ba.gov.br/ipac/samba-de-roda-do-reconcavo"
+            },
+            {
+              "title": "Samba de Roda do Recôncavo Baiano",
+              "publisher": "IPHAN",
+              "url": "https://bcr.iphan.gov.br/acoes-de-salvaguarda/reconhecimento-do-samba-de-roda-do-estado-da-bahia-pela-unesco-como-obra-prima-do-patrimonio-oral-e-imaterial-da-humanidade-e-posterior-incorporacao-a-lista-representativa/"
             }
           ],
           "editorialStatus": "documented-first-pass"
@@ -918,7 +928,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "samba-enredo",
           "name": "Samba-enredo",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Samba. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma de samba carioca criada para narrar el enredo de una escuela de samba durante los desfiles de Carnaval. Su letra y su cadencia organizan el canto colectivo y acompañan la evolución de la agremiação en la avenida.",
           "videos": [
             {
               "title": "Grande Rio — Ao Vivo Rio Carnaval 2025 · Samba-enredo",
@@ -930,17 +940,22 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated",
-          "history": "La samba-enredo es la composición creada para acompañar el desfile de una escola de samba durante el carnaval brasileño. Su letra y música se articulan con el enredo, es decir, el tema narrativo elegido por la escuela para presentar su desfile. Es una forma musical ligada a una institución comunitaria y a una producción colectiva.",
-          "origin": "Río de Janeiro, Brasil, en el desarrollo de las escolas de samba y sus desfiles de carnaval.",
-          "evolution": "Las composiciones y arreglos se transformaron junto con la escala de los desfiles, los sistemas de sonido y las competencias carnavalescas; cada año las escuelas presentan nuevos sambas-enredo.",
-          "characteristics": "Coro colectivo, melodía memorable, ritmo de desfile, narrativa temática y estructura pensada para sostener el canto y la marcha de miles de participantes.",
-          "instruments": "Bateria de escola de samba: surdos, caixas, repiques, tamborins, cuícas, chocalhos y agogôs, además de cavaquinho, violão y voces.",
-          "roots": "Samba carioca, cultura de las escolas de samba, asociaciones barriales y celebraciones afrobrasileñas.",
+          "history": "El samba-enredo se desarrolló entre las décadas de 1920 y 1930, en el proceso de consolidación de las escuelas de samba de Río de Janeiro y de sus desfiles carnavalescos. Sus composiciones cuentan historias elegidas por cada escuela: episodios históricos, personajes, memorias afrobrasileñas, religiosidades y temas de la cultura popular. La forma se convirtió en parte central de la identidad de las agremiações y en un trabajo colectivo que reúne compositores, intérpretes, músicos, bailarines y comunidades.",
+          "origin": "Río de Janeiro, especialmente los barrios y comunidades vinculados a las primeras escuelas de samba y al entorno de Estácio de Sá.",
+          "evolution": "Con el crecimiento de los desfiles, el samba-enredo se profesionalizó y sus arreglos se adaptaron a grandes conjuntos de percusión y canto coral. Aun así, conserva su vínculo con los territorios, las escuelas y las comunidades que lo crean.",
+          "characteristics": "Letra narrativa ligada a un tema anual; estribillos memorables; melodía y cadencia pensadas para el desfile; canto colectivo; articulación con percusión, danza, vestuario y artes visuales.",
+          "instruments": "Batería de escuela de samba: surdos, caixas, repiques, tamborins, cuícas, agogôs, chocalhos y pandeiros; cavaquinho y otros instrumentos armónicos pueden acompañar la composición y los ensayos.",
+          "roots": "Samba carioca, tradiciones afrobrasileñas, canto comunitario y prácticas culturales de las escuelas de samba.",
           "sources": [
             {
-              "title": "Samba de Roda of the Recôncavo of Bahia",
-              "publisher": "UNESCO",
-              "url": "https://ich.unesco.org/en/RL/samba-de-roda-from-the-reconcavo-of-bahia-00101"
+              "title": "Matrizes do samba no Rio de Janeiro reúnem memória, ancestralidade e criação coletiva",
+              "publisher": "Ministério da Cultura do Brasil",
+              "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-do-samba-no-rio-de-janeiro-reunem-memoria-ancestralidade-e-criacao-coletiva"
+            },
+            {
+              "title": "Matrizes do Samba no Rio de Janeiro — Dossiê",
+              "publisher": "IPHAN",
+              "url": "https://portal.iphan.gov.br/uploads/publicacao/DossieSambaWeb.pdf"
             }
           ],
           "editorialStatus": "documented-first-pass"
