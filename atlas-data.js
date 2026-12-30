@@ -121,8 +121,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Son oriental",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Son cubano. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Los Compadres — Mi Son Oriental",
+              "channel": "Caribe Music dos",
+              "youtubeId": "HIS9eATKJS8",
+              "source": "Grabación de Los Compadres, representantes del son de la región oriental de Cuba.",
+              "sourceUrl": "https://www.youtube.com/watch?v=HIS9eATKJS8",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "son-de-conjunto",
@@ -1852,8 +1861,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Tahona",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tumba francesa. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "La Tahona — Santiago de Cuba",
+              "channel": "D Ritmacuba",
+              "youtubeId": "AWtBvXESQvU",
+              "source": "Registro de la tahona preservada por la sociedad de tumba francesa La Caridad.",
+              "sourceUrl": "https://www.youtube.com/watch?v=AWtBvXESQvU",
+              "language": "fr"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "yuba",
@@ -1933,8 +1951,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Mapalé escénico",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Mapalé. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Mapalé Sabroso — Coreografía de mapalé colombiano",
+              "channel": "Danzas Sikioui",
+              "youtubeId": "8Q9NjMAZ0lA",
+              "source": "Propuesta escénica y coreográfica de danza mapalé colombiana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=8Q9NjMAZ0lA",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -2844,16 +2871,42 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Milonga ciudadana",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Milonga rioplatense. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El día que nació la milonga ciudadana",
+              "channel": "Cambalache, la historia del otro lado",
+              "youtubeId": "8q5cC5sZJpI",
+              "source": "Documental breve sobre el nacimiento de la milonga ciudadana con Sebastián Piana y Homero Manzi.",
+              "sourceUrl": "https://www.youtube.com/watch?v=8q5cC5sZJpI",
+              "language": "es"
+            },
+            {
+              "title": "Ejercicio musical sobre la Milonga Ciudadana",
+              "channel": "Pepa Palazon",
+              "youtubeId": "O_qtOo6z7-U",
+              "source": "Ejercicio de musicalidad dedicado expresamente a la milonga ciudadana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=O_qtOo6z7-U",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "milonga-candombera",
           "name": "Milonga candombera",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Milonga rioplatense. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Rubén Rada — Tango, Milonga y Candombe (En Vivo)",
+              "channel": "Montevideo Music Group",
+              "youtubeId": "i08qx1SBiz0",
+              "source": "Concierto en el Teatro Solís, Montevideo, con repertorio que cruza tango, milonga y candombe.",
+              "sourceUrl": "https://www.youtube.com/watch?v=i08qx1SBiz0",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -3146,8 +3199,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Pontos de jongo",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Jongo. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Pontos de Jongo — Barra do Piraí, Rio de Janeiro",
+              "channel": "Chico Abelha",
+              "youtubeId": "Yy45WfT0i1k",
+              "source": "Pontos cantados por Dona Célia y su hija Camila en Barra do Piraí.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Yy45WfT0i1k",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Disco Jongo do Rio — 20 Pontos de Jongo",
+              "channel": "Jongo do Rio",
+              "youtubeId": "2UhCFo3aONM",
+              "source": "Proyecto de la Prefeitura da Cidade do Rio de Janeiro y su Secretaría Municipal de Cultura.",
+              "sourceUrl": "https://www.youtube.com/watch?v=2UhCFo3aONM",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ],
       "sources": [
@@ -3398,8 +3468,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Toques de tambor",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tambor de crioula. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Pátio Aberto 2023 — Tambor de Crioula Mimo de São Benedito",
+              "channel": "Centro Cultural Vale Maranhão",
+              "youtubeId": "KfWHzdDPNYM",
+              "source": "Registro de danza, toque y canto del grupo Mimo de São Benedito, transmitidos a nuevas generaciones.",
+              "sourceUrl": "https://www.youtube.com/watch?v=KfWHzdDPNYM",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     }
