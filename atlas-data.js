@@ -1221,8 +1221,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Yubá",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Bomba puertorriqueña. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Yubá — Bomba puertorriqueña | Escuela Cultural GPR",
+              "channel": "Gíbaro de Puerto Rico",
+              "youtubeId": "lhYlIXzFQys",
+              "source": "Demostración y enseñanza de los pasos básicos del ritmo yubá.",
+              "sourceUrl": "https://www.youtube.com/watch?v=lhYlIXzFQys",
+              "language": "es"
+            },
+            {
+              "title": "Aprende el Yubá — Bomba puertorriqueña",
+              "channel": "La Music Teacher",
+              "youtubeId": "RSaDAm2Z8jk",
+              "source": "Tutorial de percusión del ritmo yubá: barril, cuá y maraca.",
+              "sourceUrl": "https://www.youtube.com/watch?v=RSaDAm2Z8jk",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "holande",
