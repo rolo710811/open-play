@@ -170,8 +170,10 @@ const relationshipPairs=[
 ["coco","ciranda","dialogue"],["carimbo","ciranda","dialogue"],["nuevatrova","son","influence"],["tambor-crioula","maracatu","dialogue"]
 ];
 const relationshipLabels={es:{influence:"Influencia",roots:"Raíces compartidas",family:"Familia o tradición",derivation:"Derivación o desarrollo",dialogue:"Intercambio y diálogo"},en:{influence:"Influence",roots:"Shared roots",family:"Family or tradition",derivation:"Derivation or development",dialogue:"Exchange and dialogue"},it:{influence:"Influenza",roots:"Radici condivise",family:"Famiglia o tradizione",derivation:"Derivazione o sviluppo",dialogue:"Scambio e dialogo"},fr:{influence:"Influence",roots:"Racines partagées",family:"Famille ou tradition",derivation:"Dérivation ou évolution",dialogue:"Échange et dialogue"},"pt-BR":{influence:"Influência",roots:"Raízes compartilhadas",family:"Família ou tradição",derivation:"Derivação ou desenvolvimento",dialogue:"Intercâmbio e diálogo"},de:{influence:"Einfluss",roots:"Gemeinsame Wurzeln",family:"Familie oder Tradition",derivation:"Ableitung oder Entwicklung",dialogue:"Austausch und Dialog"}};
+const genreIds=new Set(genres.map(g=>g.id));
+const validRelationshipPairs=relationshipPairs.filter(([a,b])=>genreIds.has(a)&&genreIds.has(b));
 const relatedMap={};
-relationshipPairs.forEach(([a,b,type])=>{(relatedMap[a]??=[]).push({id:b,type});(relatedMap[b]??=[]).push({id:a,type})});
+validRelationshipPairs.forEach(([a,b,type])=>{(relatedMap[a]??=[]).push({id:b,type});(relatedMap[b]??=[]).push({id:a,type})});
 const graphSvg=$("atlas-graph"),world=$("atlas-graph-world");
 let graphScale=1,graphX=0,graphY=0,dragState=null,hovered=null;
 const SVG_NS="http://www.w3.org/2000/svg";
@@ -233,7 +235,7 @@ function drawGraph(list){
    graphTransform();return;
  }
  const edgesSeen=new Set();
- relationshipPairs.forEach(([a,b,type])=>{
+ validRelationshipPairs.forEach(([a,b,type])=>{
    if(!visible.has(a)||!visible.has(b)||!positions[a]||!positions[b])return;
    const key=[a,b].sort().join("|")+":"+type;if(edgesSeen.has(key))return;edgesSeen.add(key);
    const p=positions[a],q=positions[b],dx=q.x-p.x,dy=q.y-p.y;
@@ -265,17 +267,26 @@ function render(){
  $("atlas-filter").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{family=b.dataset.filter;render()}));
  if(!list.some(g=>g.id===active)&&list.length)active=list[0].id;
  drawGraph(list);
+ const overview=family==="all"&&!q&&mode==="family";
  const g=genres.find(x=>x.id===active);
- if(g&&list.some(x=>x.id===active)){
+ if(overview){
+   $("atlas-detail").innerHTML='<div><h2>'+tr("choose")+'</h2><p>Selecciona una familia musical en el mapa para entrar en sus géneros, explorar sus conexiones y abrir cada ficha.</p></div>';
+   $("atlas-cards").innerHTML=families.map(fam=>'<button class="atlas-card" type="button" data-family="'+fam.replace(/"/g,"&quot;")+'"><strong>'+fam+'</strong><small>'+genres.filter(x=>x.family===fam).length+' géneros · entrar en la familia →</small></button>').join("");
+   $("atlas-cards").querySelectorAll("[data-family]").forEach(b=>b.addEventListener("click",()=>{family=b.dataset.family;render();graphReset()}));
+ }else if(g&&list.some(x=>x.id===active)){
    const related=(relatedMap[g.id]||[]).map(rel=>({...genres.find(x=>x.id===rel.id),relation:rel.type})).filter(x=>x.id);
    const yt="https://www.youtube.com/results?search_query="+encodeURIComponent(g.name+" "+g.countries[0]+" música playlist");
    const playlist="https://www.youtube.com/results?search_query="+encodeURIComponent(g.name+" playlist latinoamericana");
-   $("atlas-detail").innerHTML='<div><h2>'+g.name+'</h2><p>'+g.origin+'</p><p>'+g.roots+'</p><div class="atlas-listen"><a href="'+yt+'" target="_blank" rel="noopener">▶ Escuchar en YouTube</a><a class="secondary" href="'+playlist+'" target="_blank" rel="noopener">♫ Explorar listas</a></div><h3 style="margin:18px 0 7px;font-size:.95rem">Géneros relacionados</h3><div class="atlas-related">'+(related.length?related.map(x=>'<button type="button" data-related="'+x.id+'">'+x.name+'</button>').join(""):'<span>Conexiones editoriales en desarrollo.</span>')+'</div></div><div class="atlas-meta"><div><b>'+tr("family")+'</b><span>'+g.family+'</span></div><div><b>'+tr("origin")+'</b><span>'+g.countries.join(" · ")+'</span></div><div><b>'+tr("instruments")+'</b><span>'+g.instruments+'</span></div><div><b>'+tr("roots")+'</b><span>'+g.roots+'</span></div></div>';
+   $("atlas-detail").innerHTML='<div><h2>'+g.name+'</h2><p>'+g.origin+'</p><p>'+g.roots+'</p><div class="atlas-listen"><a href="'+yt+'" target="_blank" rel="noopener">▶ Escuchar en YouTube</a><a class="secondary" href="'+playlist+'" target="_blank" rel="noopener">♫ Explorar listas</a></div><h3 style="margin:18px 0 7px;font-size:.95rem">Conexiones documentadas</h3><div class="atlas-related">'+(related.length?related.map(x=>'<button type="button" data-related="'+x.id+'">'+x.name+' · '+(relationshipLabels[lang]?.[x.relation]||relationshipLabels.es[x.relation])+'</button>').join(""):'<span>Conexiones editoriales en desarrollo.</span>')+'</div></div><div class="atlas-meta"><div><b>'+tr("family")+'</b><span>'+g.family+'</span></div><div><b>'+tr("origin")+'</b><span>'+g.countries.join(" · ")+'</span></div><div><b>'+tr("instruments")+'</b><span>'+g.instruments+'</span></div><div><b>'+tr("roots")+'</b><span>'+g.roots+'</span></div></div>';
    $("atlas-detail").querySelectorAll("[data-related]").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.related;render()}));
    const openGenre=document.createElement("a");openGenre.href="genero.html?g="+encodeURIComponent(g.id);openGenre.className="atlas-open-genre";openGenre.textContent="↗ Abrir ficha completa · Subgéneros y playlists";$("atlas-detail").appendChild(openGenre);
- }else{$("atlas-detail").innerHTML='<p class="atlas-empty">'+tr("empty")+'</p>'}
- $("atlas-cards").innerHTML=list.map(g=>'<button class="atlas-card" type="button" data-id="'+g.id+'" aria-pressed="'+(g.id===active)+'"><strong>'+g.name+'</strong><small>'+g.family+' · '+g.countries.slice(0,3).join(", ")+'</small></button>').join("");
- $("atlas-cards").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.id;render()}));
+   $("atlas-cards").innerHTML=list.map(g=>'<button class="atlas-card" type="button" data-id="'+g.id+'" aria-pressed="'+(g.id===active)+'"><strong>'+g.name+'</strong><small>'+g.family+' · '+g.countries.slice(0,3).join(", ")+'</small></button>').join("");
+   $("atlas-cards").querySelectorAll("button[data-id]").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.id;render()}));
+ }else{
+   $("atlas-detail").innerHTML='<p class="atlas-empty">'+tr("empty")+'</p>';
+   $("atlas-cards").innerHTML=list.map(g=>'<button class="atlas-card" type="button" data-id="'+g.id+'"><strong>'+g.name+'</strong><small>'+g.family+' · '+g.countries.slice(0,3).join(", ")+'</small></button>').join("");
+   $("atlas-cards").querySelectorAll("[data-id]").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.id;render()}));
+ }
 }
 $("by-family").addEventListener("click",()=>setMode("family"));$("by-country").addEventListener("click",()=>setMode("country"));$("atlas-search").addEventListener("input",render);$("region-filter").addEventListener("change",render);document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lang;applyLanguage()}));applyLanguage();
 })();
