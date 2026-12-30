@@ -930,8 +930,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Pasaje",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Pasaje Brisas de Achaguas — Instrumental llanero para baile",
+              "channel": "Baila Joropo",
+              "youtubeId": "8OKpIh7pij4",
+              "source": "El canal identifica expresamente el ritmo como pasaje y pajarillo, con arpa llanera.",
+              "sourceUrl": "https://www.youtube.com/watch?v=8OKpIh7pij4",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "joropo-recio",
@@ -1222,8 +1231,18 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Sones de pareja",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Son jarocho. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El Colás — Son jarocho (extracto del álbum Fandango Jarocho)",
+              "channel": "Los Tigres de la Costa",
+              "youtubeId": "vjawF3kQwow",
+              "startSeconds": 1265,
+              "source": "El Colás es identificado como son de pareja en el estudio académico de Carlos Cuestas sobre son jarocho.",
+              "sourceUrl": "https://cuny.manifoldapp.org/read/open-music-commons/section/c5ef7a1d-d1cf-4eb0-85fb-b508acd083c0",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1318,16 +1337,34 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Arrullo del Pacífico",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Marimba tradicional. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Marimba music and traditional chants from Colombia's South Pacific region",
+              "channel": "UNESCO",
+              "youtubeId": "U545QuH5264",
+              "source": "UNESCO explica el arrullo como ritual de adoración a los santos, dirigido por mujeres y acompañado por cantos y tambores.",
+              "sourceUrl": "https://www.youtube.com/watch?v=U545QuH5264",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "currulao-de-marimba",
           "name": "Currulao de marimba",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Marimba tradicional. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Marimba music and traditional chants from Colombia's South Pacific region",
+              "channel": "UNESCO",
+              "youtubeId": "U545QuH5264",
+              "source": "UNESCO documenta el currulao o danza de marimba como celebración festiva de comunidades afrodescendientes del Pacífico.",
+              "sourceUrl": "https://www.youtube.com/watch?v=U545QuH5264",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ],
       "sources": [
