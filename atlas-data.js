@@ -1802,11 +1802,19 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Danzón. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Danzón académico — presentación de Alfredo Freddy Salazar",
-              "channel": "Registro académico citado por El Colegio de México",
-              "youtubeId": "Ud5g2eTZoQ",
-              "source": "Ejemplo audiovisual citado en una investigación sobre danzoneros de la Ciudad de México.",
-              "sourceUrl": "https://repositorio.colmex.mx/downloads/ww72bb641?locale=es",
+              "title": "Danzón desde Veracruz — La Playa de Gonzalo Varela en el Zócalo",
+              "channel": "Secretaría de Cultura Ciudad de México",
+              "youtubeId": "5M1rYbYP5Wo",
+              "source": "Registro institucional del Gran Baile de Danzón, con la Danzonera La Playa de Gonzalo Varela.",
+              "sourceUrl": "https://www.youtube.com/watch?v=5M1rYbYP5Wo",
+              "language": "es"
+            },
+            {
+              "title": "Mi Veracruz — Danzonera La Playa (Video oficial)",
+              "channel": "Danzonera La Playa de Gonzalo Varela",
+              "youtubeId": "HhScsFF16-E",
+              "source": "Video oficial grabado en el barrio de La Huaca, Veracruz.",
+              "sourceUrl": "https://www.youtube.com/watch?v=HhScsFF16-E",
               "language": "es"
             }
           ],
