@@ -88,11 +88,11 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Son cubano. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Cuban Son",
-              "channel": "Musical examples · Sones of Latin America",
-              "youtubeId": "Qx6MI3MlsGQ",
-              "source": "Programa de historia musical de mariachi y sones latinoamericanos.",
-              "sourceUrl": "https://www.wphsorchestra.org/uploads/5/4/1/3/54130443/2020_summit_-_performances-history_videos.pdf",
+              "title": "The practice of Cuban Son",
+              "channel": "UNESCO",
+              "youtubeId": "jRMWQRRj-c0",
+              "source": "UNESCO · Representative List of the Intangible Cultural Heritage of Humanity (2025).",
+              "sourceUrl": "https://www.youtube.com/watch?v=jRMWQRRj-c0",
               "language": "en"
             }
           ],
@@ -510,8 +510,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Tango canción",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tango. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El tango",
+              "channel": "UNESCO en español",
+              "youtubeId": "5zSWuMUhKIk",
+              "source": "UNESCO · Patrimonio Cultural Inmaterial (2009).",
+              "sourceUrl": "https://www.youtube.com/watch?v=5zSWuMUhKIk",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "tango-instrumental",
@@ -1801,8 +1810,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Sikuriada",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Sikuri / Sikuriada. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Nieve en los Andes — Marco Antonio Oblitas",
+              "channel": "Marco Antonio Oblitas",
+              "youtubeId": "QnIwfVomkUg",
+              "source": "Descripción del intérprete: sikuri tradicional del altiplano peruano-boliviano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=QnIwfVomkUg",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "sikumoreno",
