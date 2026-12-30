@@ -56,8 +56,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Salsa romántica",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Salsa. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Eddie Santiago — Lluvia (Salsa romántica)",
+              "channel": "Mi Rincon Romantico",
+              "youtubeId": "xmllLw3uYSw",
+              "source": "Registro de un clásico de la salsa romántica puertorriqueña de finales de los años ochenta.",
+              "sourceUrl": "https://www.youtube.com/watch?v=xmllLw3uYSw",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "salsa-choke",
@@ -203,8 +212,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Bachata moderna",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Bachata. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Romeo Santos — Propuesta Indecente (Official Video)",
+              "channel": "Romeo Santos · Official Artist Channel",
+              "youtubeId": "QFs3PIZb3js",
+              "source": "Video oficial de Romeo Santos, referente de la bachata moderna.",
+              "sourceUrl": "https://www.youtube.com/watch?v=QFs3PIZb3js",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ],
       "sources": [
@@ -396,8 +414,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Pagode",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Samba. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Turma do Pagode — Deixa a Vida Me Levar (Ao Vivo)",
+              "channel": "Turma do Pagode · Official Artist Channel",
+              "youtubeId": "da6d0chir7g",
+              "source": "Video oficial en vivo del proyecto Turma Canta Zeca Pagodinho.",
+              "sourceUrl": "https://www.youtube.com/watch?v=da6d0chir7g",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ],
       "sources": [
