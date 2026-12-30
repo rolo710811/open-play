@@ -1786,7 +1786,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "trova-de-autor",
           "name": "Trova de autor",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Nueva Trova. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Canción de autor asociada al movimiento de la Nueva Trova cubana. La categoría destaca la escritura personal y la centralidad de la voz y la guitarra, pero no constituye un género musical cerrado.",
           "videos": [
             {
               "title": "Ojalá — Silvio Rodríguez (concierto en La Habana)",
@@ -1797,7 +1797,22 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La Nueva Trova surgió en Cuba a finales de la década de 1960 y se articuló como movimiento de cantautores, con figuras centrales como Silvio Rodríguez y Pablo Milanés. No se define por un único ritmo: sus canciones pueden recurrir al bolero, la guajira, el son, la guaracha, el danzón y la balada. La canción de autor fue uno de sus vehículos principales para explorar la experiencia íntima, la historia y los debates sociales de su tiempo.",
+          "origin": "Cuba, a finales de los años sesenta, en el contexto cultural y político posterior a la Revolución.",
+          "evolution": "El movimiento se diversificó en generaciones y estilos posteriores. Sus repertorios se difundieron por América Latina y dialogaron con la Nueva Canción de otros países, sin que ambos términos sean completamente intercambiables.",
+          "characteristics": "Letras de autor; voz protagonista; acompañamiento frecuentemente acústico; libertad para combinar formas musicales; temas personales, históricos, sociales y poéticos.",
+          "instruments": "Voz, guitarra acústica y, según los arreglos, piano, percusión, bajo, cuerdas y conjuntos instrumentales.",
+          "roots": "Trova cubana, canción latinoamericana, balada, bolero y tradiciones de canción social y poesía musicalizada.",
+          "sources": [
+            {
+              "title": "The Nueva Trova: Frank Delgado and Survival of a Critical Voice",
+              "publisher": "Cuba Today — academic chapter",
+              "url": "https://cubaproject.org/wp-content/uploads/2014/07/cubatodaybook.pdf"
+            }
+          ],
+          "editorialStatus": "documented-first-pass",
+          "classificationNote": "La Nueva Trova es un movimiento de canción de autor, no un género definido por un patrón rítmico único. Esta ficha describe una práctica creativa dentro del movimiento."
         },
         {
           "id": "cancion-social",
@@ -2413,7 +2428,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "punto-libre",
           "name": "Punto libre",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Punto guajiro. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante del punto cubano en la que la melodía se desarrolla con métrica flexible, permitiendo que el cantante acomode la décima y su fraseo a la interpretación.",
           "videos": [
             {
               "title": "El Indio Naborí — Cuba (Punto Cubano)",
@@ -2424,13 +2439,32 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El punto es la poesía y música de los campesinos cubanos: una tonada sirve de base a décimas que pueden ser aprendidas o improvisadas. El punto libre se distingue por su compás variable, frente a la organización métrica más estable del punto fijo. La práctica ha sido transmitida oralmente y por imitación, en reuniones rurales, controversias poéticas y espacios culturales.",
+          "origin": "Cuba, dentro de la tradición campesina guajira extendida por distintas regiones de la isla.",
+          "evolution": "La tradición continúa en fiestas campesinas, festivales, concursos y programas de enseñanza de las Casas de Cultura. El reconocimiento patrimonial ha impulsado su transmisión y revitalización.",
+          "characteristics": "Décima espinela cantada; melodía de compás flexible; libertad de fraseo; improvisación poética; diálogo entre intérpretes y comunidad.",
+          "instruments": "Voz solista; tres, laúd o guitarra; güiro, claves y otros instrumentos de percusión según la región y el conjunto.",
+          "roots": "Tradiciones poéticas hispánicas adaptadas a la vida rural cubana y a prácticas musicales criollas; relación con el zapateo y otras expresiones campesinas.",
+          "sources": [
+            {
+              "title": "El punto",
+              "publisher": "UNESCO — Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/el-punto-01297"
+            },
+            {
+              "title": "UNESCO Collection Week 60: Folk music in Cuba",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/news-and-press/unesco-collection-week-60-an-overview-of-contemporary-folk-music-in-cuba-and-croatia"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "punto-fijo",
           "name": "Punto fijo",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Punto guajiro. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante del punto cubano basada en una melodía de compás estable. Puede presentarse en clave o cruzado y sostiene el canto de décimas aprendidas o improvisadas.",
           "videos": [
             {
               "title": "El Indio Naborí — Punto cubano",
@@ -2441,7 +2475,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El punto fijo forma, junto con el punto libre, una de las dos variantes principales reconocidas del punto cubano. Su estructura métrica más estable ofrece un marco para la interpretación de décimas y el intercambio entre cantadores. Como práctica campesina, ha servido para expresar conocimientos, sentimientos, valores comunitarios y destreza en la improvisación poética.",
+          "origin": "Cuba, especialmente las comunidades rurales donde la tradición guajira se desarrolló y transmitió.",
+          "evolution": "La práctica pasó de reuniones campesinas y controversias locales a festivales, concursos y espacios de enseñanza cultural. Continúa viva mediante la transmisión entre generaciones y la participación de portadores tradicionales.",
+          "characteristics": "Compás fijo; melodía organizada en clave o cruzado; décimas de diez versos; canto solista y posibilidad de controversia o improvisación.",
+          "instruments": "Voz; tres, laúd o guitarra; güiro, claves y percusión ligera, con variantes según el territorio.",
+          "roots": "Décima de tradición hispánica, poesía oral campesina y prácticas musicales criollas de Cuba.",
+          "sources": [
+            {
+              "title": "El punto",
+              "publisher": "UNESCO — Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/el-punto-01297"
+            },
+            {
+              "title": "UNESCO Collection Week 60: Folk music in Cuba",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/news-and-press/unesco-collection-week-60-an-overview-of-contemporary-folk-music-in-cuba-and-croatia"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ],
       "sources": [
@@ -2469,7 +2522,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "danzon-cubano",
           "name": "Danzón cubano",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Danzón. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Género de baile de pareja surgido en Cuba a partir de la contradanza y la danza criolla, con secciones contrastantes y un desarrollo instrumental que pasó de las orquestas típicas a formatos de charanga.",
           "videos": [
             {
               "title": "Del danzón al chachachá — Danzoneando TV",
@@ -2480,7 +2533,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El danzón se consolidó en Matanzas durante la segunda mitad del siglo XIX. La presentación de «Las Alturas de Simpson», de Miguel Faílde, en 1879 suele señalarse como un hito de su historia. La forma combinó estructuras de la contradanza con ritmos y sensibilidades cubanas. Desde las orquestas típicas pasó a conjuntos de salón, donde flauta, violines y piano adquirieron protagonismo.",
+          "origin": "Matanzas, Cuba, con rápida expansión a La Habana y otras ciudades de la isla.",
+          "evolution": "A finales del siglo XIX se transformó en baile de salón y desarrolló formatos instrumentales más ligeros. Durante el siglo XX siguió evolucionando en diálogo con el danzonete, el mambo y otras músicas cubanas y mexicanas.",
+          "characteristics": "Música instrumental de pareja; secciones contrastantes; paseo introductorio y pasajes melódicos diferenciados; ritmo de cinquillo y fraseo elegante.",
+          "instruments": "En las orquestas típicas: metales, clarinete, violines, contrabajo, timbales y güiro. En formatos posteriores: flauta, violines y piano.",
+          "roots": "Contradanza y danza criolla, con incorporación de patrones rítmicos afrocubanos y prácticas de baile urbano del siglo XIX.",
+          "sources": [
+            {
+              "title": "Danzón",
+              "publisher": "Cubans in America — Cuban Institute",
+              "url": "https://cubansinamerica.cubaninstitute.org/cuban-music/danzon/"
+            },
+            {
+              "title": "Cuban Music in America",
+              "publisher": "University of Southern California",
+              "url": "https://scalar.usc.edu/works/music-in-global-america/cuban-music-in-america.29"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "danzon-mexicano",
