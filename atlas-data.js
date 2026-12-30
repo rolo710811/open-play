@@ -654,17 +654,27 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated",
-          "history": "La cumbia sonidera se desarrolló en México en relación con los sonideros: DJs y colectivos que difunden música tropical en bailes populares, barrios y celebraciones. Su identidad se construye tanto desde la música grabada como desde las prácticas de selección, mezcla, dedicatorias y circulación comunitaria. No es una única escuela musical ni una clasificación idéntica en todas las ciudades.",
-          "origin": "México, con escenas especialmente visibles en Ciudad de México y otras ciudades donde los sonideros consolidaron redes de baile y difusión.",
-          "evolution": "Los sonideros adaptaron repertorios colombianos y de otros países, incorporaron mezclas, efectos, saludos y producciones locales y contribuyeron a nuevas cumbias urbanas.",
-          "characteristics": "Base bailable de cumbia; selección y mezcla de grabaciones; bajos y teclados destacados en muchas producciones; saludos y dedicatorias en los eventos sonideros.",
-          "instruments": "En grabaciones: acordeón, teclados, bajo, percusión y guitarras según el estilo. En la práctica sonidera, tornamesas, mezcladoras y sistemas de sonido son centrales.",
-          "roots": "Cumbia colombiana y otras músicas tropicales latinoamericanas; cultura del DJ, bailes barriales y circulación transnacional de discos.",
+          "history": "La cumbia sonidera se desarrolló en México en relación con la cultura sonidera, un movimiento de baile y difusión musical que surgió en barrios populares de Ciudad de México a finales de los años cincuenta. Los sonideros seleccionan y mezclan grabaciones, animan fiestas con micrófono y dedicatorias y crean circuitos de circulación de música tropical. La cumbia sonidera no es solamente un subestilo musical: también es una práctica cultural urbana de escucha, baile, memoria y comunidad.",
+          "origin": "México, con un foco histórico en los barrios de Ciudad de México y redes que se extienden a otras ciudades y comunidades migrantes.",
+          "evolution": "Los equipos de sonido y las colecciones discográficas permitieron difundir cumbias colombianas y de otros países; con el tiempo, los sonideros popularizaron versiones, mezclas, saludos y producciones locales. La cultura sonidera fue declarada patrimonio cultural inmaterial de Ciudad de México en 2023.",
+          "characteristics": "Base rítmica de cumbia; selección y mezcla de grabaciones; dedicatorias y saludos hablados; versiones extendidas y modificaciones de velocidad o sonido; bailes comunitarios en espacios públicos y privados.",
+          "instruments": "La práctica sonidera se apoya en tornamesas o reproductores, mezcladoras, micrófonos, amplificación e iluminación. Las grabaciones incluyen acordeón, teclados, bajo, percusión, guitarra y otros instrumentos según el conjunto.",
+          "roots": "Cumbia colombiana, música tropical caribeña, cultura del DJ y prácticas de baile barrial y migrante en México.",
           "sources": [
             {
-              "title": "Everything you need to know about Cumbia",
-              "publisher": "Colombia Country Brand",
-              "url": "https://colombia.co/en/colombia-country/colombia-culture/music/everything-you-need-to-know-about-cumbia"
+              "title": "Cultura Sonidera",
+              "publisher": "Secretaría de Cultura de la Ciudad de México",
+              "url": "https://repospatrimonio.cultura.cdmx.gob.mx/declaratorias-de-patrimonio-cdmx/cultura-sonidera/"
+            },
+            {
+              "title": "Los sonideros en México",
+              "publisher": "Instituto Nacional de Antropología e Historia",
+              "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/view/2834"
+            },
+            {
+              "title": "Listening across borders: migration, dedications, and voice in cumbia sonidera",
+              "publisher": "Tapuya: Latin American Science, Technology and Society",
+              "url": "https://www.tandfonline.com/doi/full/10.1080/25729861.2018.1497273"
             }
           ],
           "editorialStatus": "documented-first-pass"
