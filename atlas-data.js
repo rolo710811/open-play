@@ -235,7 +235,20 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "title": "Salsa and Migration",
+          "publisher": "U.S. National Park Service",
+          "url": "https://www.nps.gov/articles/000/salsa-and-migration.htm"
+        },
+        {
+          "title": "Inventing salsa",
+          "publisher": "United States Patent and Trademark Office",
+          "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/inventing-salsa"
+        }
+      ],
+      "editorialStatus": "documented-first-pass"
     },
     {
       "id": "son",
@@ -357,7 +370,20 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "title": "The practice of Cuban Son",
+          "publisher": "UNESCO",
+          "url": "https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299"
+        },
+        {
+          "title": "Music of Cuba and Cuban music in the United States, 1900–1960",
+          "publisher": "University of Southern California",
+          "url": "https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.72"
+        }
+      ],
+      "editorialStatus": "documented-first-pass"
     },
     {
       "id": "merengue",
@@ -451,7 +477,15 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "title": "La música y el baile del merengue en la República Dominicana",
+          "publisher": "UNESCO",
+          "url": "https://ich.unesco.org/es/RL/la-msica-y-el-baile-del-merengue-en-la-repblica-dominicana-01162"
+        }
+      ],
+      "editorialStatus": "documented-first-pass"
     },
     {
       "id": "bachata",
@@ -540,11 +574,17 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Music and dance of Dominican Bachata",
+          "title": "Música y baile de la bachata dominicana",
           "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514"
+          "url": "https://ich.unesco.org/es/RL/musica-y-baile-de-la-bachata-dominicana-01514"
+        },
+        {
+          "title": "Bachata’s Imagined Communities",
+          "publisher": "Latin American Research Review · Cambridge University Press",
+          "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57"
         }
-      ]
+      ],
+      "editorialStatus": "documented-first-pass"
     },
     {
       "id": "cumbia",
@@ -653,27 +693,45 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated",
-          "history": "La cumbia peruana surgió de la apropiación y transformación de repertorios tropicales y colombianos en diálogo con músicas locales del Perú. A partir de la segunda mitad del siglo XX, grupos de distintas regiones desarrollaron sonidos propios que combinaron cumbia, guitarra eléctrica, ritmos afroperuanos y referencias andinas. La denominación reúne corrientes diversas y no un estilo único.",
-          "origin": "Perú, con escenas fundamentales en Lima, la Amazonía y otras regiones del país.",
-          "evolution": "Durante las décadas de 1960 y 1970 se consolidaron agrupaciones y estilos que después dieron lugar a nuevas escenas regionales, chicha y cumbia amazónica, entre otras expresiones.",
-          "characteristics": "Guitarras eléctricas melódicas, patrones de cumbia, bajo y percusión; en algunas corrientes aparecen escalas, timbres y melodías asociadas a tradiciones andinas o amazónicas.",
-          "instruments": "Guitarra eléctrica, bajo, batería y percusión; teclados y vientos según la agrupación y la época.",
-          "roots": "Cumbia colombiana, músicas populares peruanas, tradiciones andinas y amazónicas y tecnologías de grabación eléctrica.",
+          "history": "La cumbia peruana reúne distintas apropiaciones locales de la cumbia colombiana que se difundió en el Perú desde mediados del siglo XX. En ciudades y regiones diferentes, músicos la combinaron con repertorios andinos, amazónicos, costeños y con instrumentos eléctricos. Por eso la etiqueta no describe un sonido único: incluye trayectorias como la cumbia amazónica y la chicha, cuyos nombres y límites son discutidos por músicos e investigadores.",
+          "origin": "Perú, con escenas propias en Lima, la Amazonía y otras regiones; los procesos y cronologías difieren entre localidades.",
+          "evolution": "Desde finales de los años cincuenta y durante los sesenta se difundieron repertorios colombianos y surgieron adaptaciones peruanas. En la Amazonía, grupos como Los Wembler's de Iquitos desarrollaron una sonoridad particular; en Lima, la migración andina contribuyó al desarrollo de la chicha.",
+          "characteristics": "Base rítmica de cumbia con arreglos y timbres regionales; puede incluir guitarras eléctricas, teclados, vientos, patrones melódicos andinos y referencias amazónicas. La chicha y la cumbia amazónica tienen perfiles propios.",
+          "instruments": "Guitarra eléctrica, bajo, batería y percusión; acordeón, órgano Farfisa, teclados, saxofón y clarinete en distintas escenas y épocas.",
+          "roots": "Cumbia colombiana, tradiciones musicales peruanas, huayno, repertorios amazónicos y recursos del rock y la música popular internacional.",
           "sources": [
             {
-              "title": "Everything you need to know about Cumbia",
-              "publisher": "Colombia Country Brand",
-              "url": "https://colombia.co/en/colombia-country/colombia-culture/music/everything-you-need-to-know-about-cumbia"
+              "title": "Urban Art and Music · Cumbia Amazónica",
+              "publisher": "Smithsonian Folklife Festival",
+              "url": "https://festival.si.edu/2015/peru/performing-and-visual-arts/urban-art-and-music/smithsonian"
             },
             {
-              "title": "Indigenous Peoples of the Andes: Music",
-              "publisher": "Library of Congress · American Folklife Center",
-              "url": "https://guides.loc.gov/indigenous-andes-folklife/music"
+              "title": "A Field Guide to Peru",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/playlist/a-field-guide-to-peru"
             }
           ],
           "editorialStatus": "documented-first-pass"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "title": "La cumbia tradicional del Caribe colombiano",
+          "publisher": "Ministerio de Cultura de Colombia",
+          "url": "https://www.mincultura.gov.co/direcciones/patrimonio-y-memoria/Documents/manifestaciones-LRPCI.pdf"
+        },
+        {
+          "title": "Everything you need to know about Cumbia",
+          "publisher": "Colombia Country Brand",
+          "url": "https://colombia.co/en/colombia-country/colombia-culture/music/everything-you-need-to-know-about-cumbia"
+        },
+        {
+          "title": "Urban Art and Music · Cumbia Amazónica",
+          "publisher": "Smithsonian Folklife Festival",
+          "url": "https://festival.si.edu/2015/peru/performing-and-visual-arts/urban-art-and-music/smithsonian"
+        }
+      ],
+      "editorialStatus": "documented-first-pass"
     },
     {
       "id": "bossa",
@@ -780,7 +838,15 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "title": "Origins of Bossa Nova",
+          "publisher": "Bossa Nova Project",
+          "url": "https://www.bossanovaproject.us/Mini-Exhibits/exhibits/01.html"
+        }
+      ],
+      "editorialStatus": "documented-first-pass"
     },
     {
       "id": "samba",
@@ -900,9 +966,10 @@ window.OPENPLAY_SOUND_ATLAS = {
         {
           "title": "Samba de Roda of the Recôncavo of Bahia",
           "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-reconcavo-of-bahia-00101"
+          "url": "https://ich.unesco.org/en/RL/samba-de-roda-from-the-reconcavo-of-bahia-00101"
         }
-      ]
+      ],
+      "editorialStatus": "documented-first-pass"
     },
     {
       "id": "forro",
@@ -1110,7 +1177,20 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "title": "Indigenous Peoples of the Andes: Music",
+          "publisher": "Library of Congress · American Folklife Center",
+          "url": "https://guides.loc.gov/indigenous-andes-folklife/music"
+        },
+        {
+          "title": "Andean Music Teacher Guide",
+          "publisher": "The Ohio State University",
+          "url": "https://clas.osu.edu/andean-music-teacher-guide"
+        }
+      ],
+      "editorialStatus": "documented-first-pass"
     },
     {
       "id": "sanjuanito",
@@ -1277,11 +1357,12 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Tango",
+          "title": "El tango",
           "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/en/RL/tango-00258"
+          "url": "https://ich.unesco.org/es/RL/el-tango-00258"
         }
-      ]
+      ],
+      "editorialStatus": "documented-first-pass"
     },
     {
       "id": "chacarera",
