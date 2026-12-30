@@ -1682,12 +1682,20 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Son huasteco. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Son huasteco (huapango)",
-              "channel": "Musical examples · Sones of Latin America",
-              "youtubeId": "I4nK2ngfsLw",
-              "source": "Programa de historia musical de mariachi y sones latinoamericanos.",
-              "sourceUrl": "https://www.wphsorchestra.org/uploads/5/4/1/3/54130443/2020_summit_-_performances-history_videos.pdf",
-              "language": "en"
+              "title": "Trío Tlacuatzin — Son huasteco",
+              "channel": "Vive el Huapango",
+              "youtubeId": "H-5GYkr7qQw",
+              "source": "Presentación en el Concurso Nacional de Baile de Huapango, Hidalgo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=H-5GYkr7qQw",
+              "language": "es"
+            },
+            {
+              "title": "Trío de son Huasteco de Pánuco",
+              "channel": "SECVER Oficial",
+              "youtubeId": "fo1qgrbCIWU",
+              "source": "Canal institucional de la Secretaría de Cultura de Veracruz.",
+              "sourceUrl": "https://www.youtube.com/watch?v=fo1qgrbCIWU",
+              "language": "es"
             }
           ],
           "curationStatus": "curated"
@@ -2308,8 +2316,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Coco de roda",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Coco. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Roda de ritmos — O Coco de Roda",
+              "channel": "Secult PE",
+              "youtubeId": "wv9v8xmfBY4",
+              "source": "Catálogo de Patrimônio Vivo de Pernambuco; registro de mestres e mestras do coco.",
+              "sourceUrl": "https://fliphtml5.com/rabfh/haku/Catalogo_PV_2016-2021/",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Mestre Assis Calixto — Coco de Roda",
+              "channel": "Mestre Assis Calixto",
+              "youtubeId": "Za4uXhkvcAI",
+              "source": "Catálogo de Patrimônio Vivo de Pernambuco.",
+              "sourceUrl": "https://fliphtml5.com/rabfh/haku/Catalogo_PV_2016-2021/",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "coco-de-embolada",
@@ -2318,6 +2343,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Coco. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [],
           "curationStatus": "pending"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Iphan aprova registro dos Cocos do Nordeste",
+          "publisher": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN)",
+          "url": "https://www.gov.br/iphan/pt-br/assuntos/noticias/iphan-aprova-registro"
         }
       ]
     },
@@ -2338,8 +2370,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Ciranda de roda",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Ciranda. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Essa Ciranda — Lia de Itamaracá",
+              "channel": "Lia de Itamaracá Oficial",
+              "youtubeId": "8QlYLKAUmKA",
+              "source": "Referencia educativa y documental sobre la tradición de ciranda de Pernambuco.",
+              "sourceUrl": "https://embed-rech-01.dialog.cm/editoraftd/docs/a_conquista_arte_volume_2",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "ciranda-de-praia",
@@ -2437,8 +2478,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Tambor de crioula de roda",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tambor de crioula. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Tambor de Crioula do Maranhão",
+              "channel": "Canal Cultma",
+              "youtubeId": "s7msEK2vSAY",
+              "source": "Registro cultural del Maranhão; tradición afrobrasileña dedicada a São Benedito.",
+              "sourceUrl": "https://www.youtube.com/watch?v=s7msEK2vSAY",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "toques-de-tambor",
