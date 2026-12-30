@@ -303,8 +303,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Samba-enredo",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Samba. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Grande Rio — Ao Vivo Rio Carnaval 2025 · Samba-enredo",
+              "channel": "Rio Carnaval",
+              "youtubeId": "zqJNc51Zwp8",
+              "source": "Registro oficial del samba-enredo de Grande Rio para el Carnaval 2025.",
+              "sourceUrl": "https://www.youtube.com/watch?v=zqJNc51Zwp8",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "pagode",
@@ -351,6 +360,23 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Forró. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [],
           "curationStatus": "pending"
+        },
+        {
+          "id": "forro-pe-de-serra",
+          "name": "Forró pé de serra",
+          "kind": "variant",
+          "description": "Forma o variante musical asociada a Forró; su contexto local se documentará con fuentes culturales y musicales.",
+          "videos": [
+            {
+              "title": "Forró pé de serra — Sanfona, zabumba e triângulo",
+              "channel": "RRMix Sound Studio",
+              "youtubeId": "Lft2Ia9P2dc",
+              "source": "Registro musical de un conjunto de forró pé de serra.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Lft2Ia9P2dc",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1860,8 +1886,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Guarania clásica",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Guarania. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Guarania — Panambi Vera (José Asunción Flores)",
+              "channel": "Edgar Galeano",
+              "youtubeId": "ta_8wHT37Co",
+              "source": "Interpretación orquestal de una composición emblemática de la guarania.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ta_8wHT37Co",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "guarania-contemporanea",
@@ -2054,6 +2089,31 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Carimbó. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [],
           "curationStatus": "pending"
+        },
+        {
+          "id": "carimbo-popular",
+          "name": "Carimbó popular",
+          "kind": "variant",
+          "description": "Forma o variante musical asociada a Carimbó; su contexto local se documentará con fuentes culturales y musicales.",
+          "videos": [
+            {
+              "title": "Pinduca — A Dança do Carimbó",
+              "channel": "Thomas Beckman",
+              "youtubeId": "svUhydae2kI",
+              "source": "Registro popular de Pinduca, conocido como el Rei do Carimbó.",
+              "sourceUrl": "https://www.youtube.com/watch?v=svUhydae2kI",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Dança do Carimbó",
+              "channel": "Pinduca · Universal Music Group",
+              "youtubeId": "AZWNZCJVdBo",
+              "source": "Grabación publicada por Universal Music Group.",
+              "sourceUrl": "https://www.youtube.com/watch?v=AZWNZCJVdBo",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
