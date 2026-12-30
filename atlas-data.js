@@ -375,8 +375,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Huayno ayacuchano",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Huayno. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Putka mayu — Huayno ayacuchano antiguo",
+              "channel": "Josefina Ñahuis",
+              "youtubeId": "s45nLO7i_fw",
+              "source": "Interpretación en vivo de una canción tradicional de Huamanga.",
+              "sourceUrl": "https://www.youtube.com/watch?v=s45nLO7i_fw",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "huayno-puneno",
@@ -482,8 +491,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Chacarera simple",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Chacarera. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Horacio Banegas — Mensaje de Chacarera (Live)",
+              "channel": "Viewcy",
+              "youtubeId": "-etK1StHYcI",
+              "source": "Interpretación en vivo de folklore de Santiago del Estero.",
+              "sourceUrl": "https://www.youtube.com/watch?v=-etK1StHYcI",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "chacarera-doble",
@@ -520,8 +538,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Llamadas",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Candombe. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Uruguayan Candombe: History, neighborhood rhythms, and the art of the drum",
+              "channel": "Canal Encuentro",
+              "youtubeId": "geb2nc6u7lE",
+              "source": "Documental sobre los tambores chico, repique y piano y las llamadas de Montevideo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=geb2nc6u7lE",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "comparsa",
@@ -560,6 +587,14 @@ window.OPENPLAY_SOUND_ATLAS = {
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
+            {
+              "title": "Joropo in Venezuela",
+              "channel": "UNESCO",
+              "youtubeId": "BtIM5YLJ9gs",
+              "source": "UNESCO · Representative List of the Intangible Cultural Heritage of Humanity (2025).",
+              "sourceUrl": "https://www.youtube.com/watch?v=BtIM5YLJ9gs",
+              "language": "en"
+            },
             {
               "title": "Venezuela Son (Joropo)",
               "channel": "Musical examples · Sones of Latin America",
@@ -1204,8 +1239,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Sentao",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Bullerengue. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Punta Candela — encuentro ancestral con el Bullerengue",
+              "channel": "I Love Bullerengue",
+              "youtubeId": "kMELJ55uKJw",
+              "source": "Registro de una agrupación dedicada al bullerengue tradicional.",
+              "sourceUrl": "https://www.regioncaribe.org/post/punta-candela-encuentro-ancestral-con-el-bullerengue-en-mangle-festival",
+              "language": "es"
+            },
+            {
+              "title": "A pila el arroz — María Mulata",
+              "channel": "María Mulata",
+              "youtubeId": "yj2IPMXfe08",
+              "source": "Material pedagógico colombiano sobre músicas tradicionales.",
+              "sourceUrl": "https://colombiaaprende.edu.co/sites/default/files/files_public/2021-08/Cartilla_Pedagoogica_Maria_Mulata.pdf",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "chalupa",
@@ -1543,8 +1595,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Saya tradicional",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Saya afroboliviana. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Suma Qamaña 2014 — Saya Afroboliviana",
+              "channel": "Smithsonian National Museum of the American Indian",
+              "youtubeId": "qNa4TUgNDAA",
+              "source": "Presentación de Saya Afroboliviana en el festival Suma Qamaña.",
+              "sourceUrl": "https://www.youtube.com/watch?v=qNa4TUgNDAA",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "saya-contemporanea",
