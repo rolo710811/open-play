@@ -2774,16 +2774,34 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Frevo-canção",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Frevo. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Madeira Que Cupim Não Rói — Letícia Bastos (Frevo pop)",
+              "channel": "Letícia Bastos",
+              "youtubeId": "uoFMUqLQOHY",
+              "source": "Relectura contemporánea de una composición de Capiba, con frevo y voz.",
+              "sourceUrl": "https://www.youtube.com/watch?v=uoFMUqLQOHY",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "frevo-de-bloco",
           "name": "Frevo de bloco",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Frevo. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Evocação Número 1 — Bloco da Saudade",
+              "channel": "Rádio Frevo PE",
+              "youtubeId": "jre2nzziqyU",
+              "source": "Selección de frevos de bloco interpretados por Bloco da Saudade.",
+              "sourceUrl": "https://www.youtube.com/watch?v=jre2nzziqyU",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ],
       "sources": [
@@ -3163,8 +3181,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Cueca urbana",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Cueca urbana / brava. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Cueca Urbana Chilena",
+              "channel": "Talleralechvaz",
+              "youtubeId": "ZMra2sItg5k",
+              "source": "Video que documenta la cueca urbana, también conocida como chora o brava.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ZMra2sItg5k",
+              "language": "es"
+            },
+            {
+              "title": "Chile: Cueca urbana — La Rueda de los días Martes",
+              "channel": "Marca Chile",
+              "youtubeId": "sUSLfSr3zdk",
+              "source": "Registro de una comunidad urbana de cantores, músicos y bailarines de cueca en Santiago.",
+              "sourceUrl": "https://www.youtube.com/watch?v=sUSLfSr3zdk",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
