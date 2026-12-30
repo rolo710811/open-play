@@ -1753,8 +1753,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Frevo de rua",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Frevo. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Frevo: arte del espectáculo del carnaval de Recife",
+              "channel": "UNESCO en español",
+              "youtubeId": "ROSXdMcdTkw",
+              "source": "UNESCO · Patrimonio Cultural Inmaterial (2012).",
+              "sourceUrl": "https://www.youtube.com/watch?v=ROSXdMcdTkw",
+              "language": "es"
+            },
+            {
+              "title": "Frevo, performing arts of the Carnival of Recife",
+              "channel": "UNESCO",
+              "youtubeId": "dOjtXpl77_E",
+              "source": "UNESCO · Representative List (2012).",
+              "sourceUrl": "https://www.youtube.com/watch?v=dOjtXpl77_E",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "frevo-cancao",
