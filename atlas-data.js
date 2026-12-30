@@ -173,7 +173,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La salsa romántica se desarrolló con fuerza durante la década de 1980, especialmente en Puerto Rico y Nueva York, cuando productores y músicos adaptaron baladas populares y nuevas canciones amorosas a arreglos de salsa. El cambio no fue solamente temático: también favoreció voces más melódicas, arreglos de estudio pulidos y una mayor centralidad del cantante. Es una corriente dentro de la historia plural de la salsa, no una sustitución de sus raíces afrocaribeñas.",
+          "origin": "Puerto Rico y Nueva York fueron centros decisivos de su desarrollo y difusión durante los años ochenta; su recepción se extendió rápidamente por América Latina.",
+          "evolution": "A partir de los años noventa convivió con la salsa dura, la salsa sensual y otras escenas nacionales. Sus arreglos y repertorios se han renovado con intérpretes de distintas generaciones.",
+          "characteristics": "Líneas melódicas más suaves; letras centradas con frecuencia en el amor, el desamor y las relaciones; interpretación vocal protagonista; arreglos de metales y percusión generalmente más contenidos que en muchas grabaciones de salsa dura.",
+          "instruments": "Voz principal y coros; piano; bajo; congas; bongó; timbales; campana; trompetas y trombones, con variaciones según la producción.",
+          "roots": "Salsa afrocaribeña y repertorios de son, mambo y guaracha; diálogo comercial y estilístico con la balada romántica latinoamericana.",
+          "sources": [
+            {
+              "title": "A Guide to Salsa: Music, History, Popular Artists",
+              "publisher": "Discover Puerto Rico",
+              "url": "https://www.discoverpuertorico.com/article/guide-to-salsa"
+            },
+            {
+              "title": "Salsa and Migration",
+              "publisher": "U.S. National Park Service",
+              "url": "https://www.nps.gov/articles/000/salsa-and-migration.htm"
+            },
+            {
+              "title": "Salsa Choke: una panorámica",
+              "publisher": "Universidad de Antioquia",
+              "url": "https://revistas.udea.edu.co/index.php/boletin/article/view/344649"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "salsa-choke",
@@ -190,7 +214,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La salsa choke surgió en el Pacífico colombiano en los primeros años del siglo XXI. Las investigaciones sitúan sus primeras experimentaciones en Tumaco y otros núcleos del litoral; su configuración como sonido urbano y baile reconocible se consolidó también en Cali, ciudad que amplificó su circulación. Combina recursos de la salsa con hip-hop, ragga, dancehall, reguetón y sonoridades del Pacífico. Su historia está ligada a la creatividad juvenil afrocolombiana y a la vida de los barrios.",
+          "origin": "Pacífico colombiano, con focos de creación en Tumaco y Buenaventura y consolidación, circulación y transformación en Cali.",
+          "evolution": "Las primeras mezclas se desarrollaron aproximadamente entre 2004 y 2008. Durante la década siguiente el género alcanzó visibilidad nacional e internacional y continuó cambiando mediante nuevas producciones y formas de baile.",
+          "characteristics": "Bases rítmicas urbanas y bailables; patrones de salsa mezclados con hip-hop y dancehall; producción digital; estribillos repetitivos; baile colectivo de contacto y choque corporal. Las prácticas varían entre artistas y comunidades.",
+          "instruments": "Secuenciadores y bases electrónicas; percusión; samples de salsa; y, según la producción, marimba, clarinete, guasá y otras referencias tímbricas del Pacífico.",
+          "roots": "Músicas afrocolombianas del Pacífico; salsa; hip-hop; ragga; dancehall y reguetón. No debe confundirse con la salsa clásica ni reducirse a una simple variante de baile.",
+          "sources": [
+            {
+              "title": "El origen musical de la salsa choke",
+              "publisher": "Señal Colombia",
+              "url": "https://www.senalcolombia.tv/documental/origen-musical-salsa-choke"
+            },
+            {
+              "title": "Salsa Choke: una panorámica",
+              "publisher": "Universidad de Antioquia",
+              "url": "https://revistas.udea.edu.co/index.php/boletin/article/view/344649"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ]
     },
@@ -221,7 +264,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El son montuno es una forma de desarrollo del son cubano en la que el montuno —sección de intercambio entre coro y solista— adquiere un papel estructural y expresivo central. Su historia está vinculada a la evolución de los conjuntos soneros y a la incorporación de recursos de improvisación, piano y metales durante el siglo XX. No es una etiqueta uniforme para todas las escenas: el término también se usa para describir secciones y prácticas interpretativas.",
+          "origin": "Cuba, dentro de la tradición sonera que se desarrolló en el oriente de la isla y se expandió hacia La Habana y otros centros musicales.",
+          "evolution": "Los formatos de sexteto y septeto, y posteriormente los conjuntos ampliados, transformaron el sonido del son. El montuno influyó en la música bailable cubana y en corrientes posteriores de la salsa.",
+          "characteristics": "Alternancia de verso y coro; llamadas del cantante; improvisación; patrón repetitivo de bajo y percusión; diálogo entre piano, tres y voces.",
+          "instruments": "Tres cubano, bongó, claves, maracas, guitarra o contrabajo; en formatos posteriores, piano y trompeta.",
+          "roots": "Tradiciones africanas y españolas en Cuba; canto responsorial; sones regionales y prácticas instrumentales campesinas y urbanas.",
+          "sources": [
+            {
+              "title": "The practice of Cuban Son",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299"
+            },
+            {
+              "title": "Music of Cuba and Cuban music in the United States, 1900–1960",
+              "publisher": "University of Southern California",
+              "url": "https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.72"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "son-oriental",
@@ -238,7 +300,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El son oriental remite a las prácticas soneras del oriente cubano, territorio fundamental en la formación histórica del son. En esta región se desarrollaron repertorios, formas de interpretación y agrupaciones que mantienen una relación estrecha con el tres, la guitarra, el canto y las celebraciones comunitarias. No constituye una única fórmula cerrada: sus expresiones cambian entre localidades y generaciones.",
+          "origin": "Oriente de Cuba, con referencias importantes en Santiago de Cuba, Guantánamo y otras comunidades de la región.",
+          "evolution": "Desde sus expresiones rurales y comunitarias, el son oriental circuló por ciudades y escenarios nacionales e internacionales. Septetos y agrupaciones contemporáneas continúan recreando el repertorio y sus formas de transmisión.",
+          "characteristics": "Melodías vocales, diálogo entre solista y coro, patrones de clave, acompañamiento de tres y guitarra y repertorios vinculados a la vida cotidiana y la memoria local.",
+          "instruments": "Tres cubano, guitarra, bongó, maracas, claves, contrabajo o marímbula y voces; la instrumentación depende del conjunto.",
+          "roots": "Tradiciones musicales afrodescendientes y españolas de Cuba; repertorios campesinos y urbanos del oriente de la isla.",
+          "sources": [
+            {
+              "title": "The practice of Cuban Son",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299"
+            },
+            {
+              "title": "Music of Cuba and Cuban music in the United States, 1900–1960",
+              "publisher": "University of Southern California",
+              "url": "https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.72"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "son-de-conjunto",
@@ -255,7 +336,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El son de conjunto describe una formación y una estética de interpretación del son cubano desarrollada a partir de agrupaciones que ampliaron el formato de sexteto o septeto. La incorporación de piano, bajo y secciones de metales permitió mayor densidad armónica y arreglos más elaborados. Se trata de una categoría de formato musical, por lo que sus límites pueden variar según la fuente y el período.",
+          "origin": "Cuba, con especial desarrollo en los conjuntos urbanos del siglo XX.",
+          "evolution": "Los conjuntos ampliados consolidaron un sonido decisivo para la música bailable cubana y dejaron una huella profunda en las orquestas y agrupaciones de salsa.",
+          "characteristics": "Arreglos colectivos, secciones instrumentales, solos, montunos extensos, diálogo entre voces y metales y una base rítmica de son.",
+          "instruments": "Piano, bajo, tres, bongó, congas, claves, maracas, trompetas y voces; el número de instrumentos depende de la agrupación.",
+          "roots": "Son cubano, sextetos y septetos tradicionales, prácticas de improvisación y arreglos de la música popular urbana.",
+          "sources": [
+            {
+              "title": "The practice of Cuban Son",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299"
+            },
+            {
+              "title": "Music of Cuba and Cuban music in the United States, 1900–1960",
+              "publisher": "University of Southern California",
+              "url": "https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.72"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ]
     },
@@ -294,7 +394,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=lSBkfKaV94w"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El merengue típico, también llamado merengue cibaeño, se desarrolló en el norte de la República Dominicana, especialmente en la región del Cibao. Su historia combina prácticas rurales, baile social y repertorios transmitidos entre músicos y comunidades. El acordeón se convirtió en uno de sus timbres más reconocibles, acompañado por tambora y güira.",
+          "origin": "Región del Cibao, en el norte de la República Dominicana.",
+          "evolution": "Las agrupaciones tradicionales evolucionaron en instrumentación, grabación y repertorio, pero el formato de acordeón, tambora y güira continúa siendo un referente. La tradición se mantiene en fiestas, bailes y festivales.",
+          "characteristics": "Pulso vivo y bailable; melodías de acordeón; patrones de tambora y güira; improvisación y variaciones regionales; repertorio instrumental y cantado.",
+          "instruments": "Acordeón diatónico, tambora dominicana y güira; pueden añadirse bajo, saxofón y otros instrumentos según la agrupación.",
+          "roots": "Músicas populares dominicanas y tradiciones de baile del Cibao; intercambios afrocaribeños y europeos.",
+          "sources": [
+            {
+              "title": "La música y el baile del merengue en la República Dominicana",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/es/RL/la-msica-y-el-baile-del-merengue-en-la-repblica-dominicana-01162"
+            },
+            {
+              "title": "From Radio Guarachita to El Tieto eShow: Bachata’s Imagined Communities",
+              "publisher": "Latin American Research Review · Cambridge University Press",
+              "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "merengue-de-orquesta",
@@ -311,7 +430,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El merengue de orquesta amplió el formato tradicional mediante arreglos para conjuntos numerosos, secciones de viento y una producción orientada a salones, radio, discos y grandes escenarios. Su desarrollo acompañó la transformación del merengue dominicano en música popular urbana y de alcance internacional.",
+          "origin": "República Dominicana; desarrollo en circuitos urbanos y de baile, con difusión nacional e internacional.",
+          "evolution": "Durante el siglo XX incorporó instrumentación de bandas y arreglos orquestales. En diferentes décadas convivió con el merengue típico y produjo estilos de orquesta muy diversos.",
+          "characteristics": "Arreglos de metales, secciones rítmicas compactas, estribillos de gran impacto, canto principal y coros; el tempo y el tratamiento instrumental cambian entre épocas.",
+          "instruments": "Saxofones, trompetas, trombones, piano, bajo eléctrico, tambora, güira y voces.",
+          "roots": "Merengue dominicano tradicional, prácticas de bandas y orquestas populares y músicas bailables del Caribe.",
+          "sources": [
+            {
+              "title": "La música y el baile del merengue en la República Dominicana",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/es/RL/la-msica-y-el-baile-del-merengue-en-la-repblica-dominicana-01162"
+            },
+            {
+              "title": "From Radio Guarachita to El Tieto eShow: Bachata’s Imagined Communities",
+              "publisher": "Latin American Research Review · Cambridge University Press",
+              "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ]
     },
@@ -342,7 +480,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=C_UkJ3meWII"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La bachata dominicana se formó a partir de repertorios de bolero de guitarra y de otros géneros afroantillanos, entre ellos el son, el chachachá y el merengue. Su desarrollo temprano estuvo ligado a barrios populares, reuniones sociales, emisoras y músicos que interpretaban canciones de amor, nostalgia y desengaño. La palabra bachata designaba originalmente una fiesta o reunión animada antes de consolidarse como nombre de género.",
+          "origin": "República Dominicana, con desarrollo urbano especialmente visible en Santo Domingo y transmisión en todo el país.",
+          "evolution": "Desde los formatos de guitarra y trío, la bachata incorporó amplificación, nuevas técnicas de guitarra y producción discográfica. Su reconocimiento social e internacional creció notablemente desde finales del siglo XX.",
+          "characteristics": "Compás de cuatro tiempos; guitarra melódica; letras de amor y nostalgia; patrones de bongó y güira; baile en pareja. Las formas tradicionales presentan diferencias regionales.",
+          "instruments": "Una o dos guitarras, bajo, bongó, güira y voz; en grabaciones posteriores, guitarra eléctrica y recursos de estudio.",
+          "roots": "Bolero, son cubano, chachachá, merengue y prácticas musicales dominicanas.",
+          "sources": [
+            {
+              "title": "Música y baile de la bachata dominicana",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/es/RL/musica-y-baile-de-la-bachata-dominicana-01514"
+            },
+            {
+              "title": "From Radio Guarachita to El Tieto eShow: Bachata’s Imagined Communities",
+              "publisher": "Latin American Research Review · Cambridge University Press",
+              "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "bachata-moderna",
@@ -359,7 +516,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La bachata moderna amplía la instrumentación, la producción y los lenguajes de la bachata dominicana. Mantiene elementos reconocibles —la guitarra melódica, el patrón rítmico y la canción sentimental— mientras incorpora timbres eléctricos, arreglos pop y colaboraciones con otros géneros. No existe una fecha única ni una frontera estilística universal para esta denominación.",
+          "origin": "República Dominicana y comunidades de la diáspora dominicana; su desarrollo se relaciona con circuitos discográficos y escenarios internacionales.",
+          "evolution": "Desde los años noventa y especialmente en el siglo XXI, la bachata alcanzó audiencias internacionales y adoptó técnicas de producción contemporáneas, sin perder su vínculo con la tradición dominicana.",
+          "characteristics": "Guitarra eléctrica destacada, arreglos de estudio, letras románticas, producción pop y cruces con R&B, hip-hop y otros lenguajes según el artista.",
+          "instruments": "Guitarras eléctricas y acústicas, bajo, bongó, güira, teclados, programación y voces.",
+          "roots": "Bachata tradicional dominicana, bolero y son; intercambios con el pop latino y la industria musical global.",
+          "sources": [
+            {
+              "title": "Música y baile de la bachata dominicana",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/es/RL/musica-y-baile-de-la-bachata-dominicana-01514"
+            },
+            {
+              "title": "From Radio Guarachita to El Tieto eShow: Bachata’s Imagined Communities",
+              "publisher": "Latin American Research Review · Cambridge University Press",
+              "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ],
       "sources": [
@@ -401,7 +577,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La cumbia sabanera es una expresión regional de la cumbia de las sabanas del Caribe colombiano. Se relaciona con las prácticas musicales y festivas de comunidades de Córdoba, Sucre y territorios vecinos. La cumbia tradicional del Caribe colombiano reúne música, danza y espacios colectivos de participación; sus formas locales no son idénticas entre sí.",
+          "origin": "Sabanas de los departamentos de Córdoba y Sucre y áreas próximas del Caribe colombiano.",
+          "evolution": "La tradición ha convivido con conjuntos de gaitas, bandas, acordeones y formatos contemporáneos. Su repertorio se transmite en fiestas, bailes y celebraciones locales.",
+          "characteristics": "Patrones de tambor y percusión; melodías de gaitas o flautas según el conjunto; canto y baile colectivo; variaciones locales de ritmo y forma.",
+          "instruments": "Tambores, gaitas, caña de millo, maracas y voces; en algunas agrupaciones se incorporan acordeón y otros instrumentos.",
+          "roots": "Prácticas indígenas, africanas y europeas del Caribe colombiano, con particularidades comunitarias y territoriales.",
+          "sources": [
+            {
+              "title": "La cumbia tradicional del Caribe colombiano",
+              "publisher": "Ministerio de Cultura de Colombia",
+              "url": "https://www.mincultura.gov.co/direcciones/patrimonio-y-memoria/Documents/manifestaciones-LRPCI.pdf"
+            },
+            {
+              "title": "Everything you need to know about Cumbia",
+              "publisher": "Colombia Country Brand",
+              "url": "https://colombia.co/en/colombia-country/colombia-culture/music/everything-you-need-to-know-about-cumbia"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "cumbia-sonidera",
@@ -418,7 +613,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La cumbia sonidera se desarrolló en México en relación con los sonideros: DJs y colectivos que difunden música tropical en bailes populares, barrios y celebraciones. Su identidad se construye tanto desde la música grabada como desde las prácticas de selección, mezcla, dedicatorias y circulación comunitaria. No es una única escuela musical ni una clasificación idéntica en todas las ciudades.",
+          "origin": "México, con escenas especialmente visibles en Ciudad de México y otras ciudades donde los sonideros consolidaron redes de baile y difusión.",
+          "evolution": "Los sonideros adaptaron repertorios colombianos y de otros países, incorporaron mezclas, efectos, saludos y producciones locales y contribuyeron a nuevas cumbias urbanas.",
+          "characteristics": "Base bailable de cumbia; selección y mezcla de grabaciones; bajos y teclados destacados en muchas producciones; saludos y dedicatorias en los eventos sonideros.",
+          "instruments": "En grabaciones: acordeón, teclados, bajo, percusión y guitarras según el estilo. En la práctica sonidera, tornamesas, mezcladoras y sistemas de sonido son centrales.",
+          "roots": "Cumbia colombiana y otras músicas tropicales latinoamericanas; cultura del DJ, bailes barriales y circulación transnacional de discos.",
+          "sources": [
+            {
+              "title": "Everything you need to know about Cumbia",
+              "publisher": "Colombia Country Brand",
+              "url": "https://colombia.co/en/colombia-country/colombia-culture/music/everything-you-need-to-know-about-cumbia"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "cumbia-peruana",
@@ -443,7 +652,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La cumbia peruana surgió de la apropiación y transformación de repertorios tropicales y colombianos en diálogo con músicas locales del Perú. A partir de la segunda mitad del siglo XX, grupos de distintas regiones desarrollaron sonidos propios que combinaron cumbia, guitarra eléctrica, ritmos afroperuanos y referencias andinas. La denominación reúne corrientes diversas y no un estilo único.",
+          "origin": "Perú, con escenas fundamentales en Lima, la Amazonía y otras regiones del país.",
+          "evolution": "Durante las décadas de 1960 y 1970 se consolidaron agrupaciones y estilos que después dieron lugar a nuevas escenas regionales, chicha y cumbia amazónica, entre otras expresiones.",
+          "characteristics": "Guitarras eléctricas melódicas, patrones de cumbia, bajo y percusión; en algunas corrientes aparecen escalas, timbres y melodías asociadas a tradiciones andinas o amazónicas.",
+          "instruments": "Guitarra eléctrica, bajo, batería y percusión; teclados y vientos según la agrupación y la época.",
+          "roots": "Cumbia colombiana, músicas populares peruanas, tradiciones andinas y amazónicas y tecnologías de grabación eléctrica.",
+          "sources": [
+            {
+              "title": "Everything you need to know about Cumbia",
+              "publisher": "Colombia Country Brand",
+              "url": "https://colombia.co/en/colombia-country/colombia-culture/music/everything-you-need-to-know-about-cumbia"
+            },
+            {
+              "title": "Indigenous Peoples of the Andes: Music",
+              "publisher": "Library of Congress · American Folklife Center",
+              "url": "https://guides.loc.gov/indigenous-andes-folklife/music"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ]
     },
@@ -474,7 +702,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La bossa nova surgió en Río de Janeiro a finales de los años cincuenta como una renovación de la samba urbana. Su lenguaje armónico dialogó con el jazz y la música de concierto, mientras la guitarra de João Gilberto propuso un acompañamiento rítmico y armónico de gran sutileza. En su vertiente instrumental, la composición y la interacción entre guitarra, piano, bajo y percusión adquieren especial protagonismo.",
+          "origin": "Río de Janeiro, Brasil, a finales de la década de 1950.",
+          "evolution": "Desde los primeros discos y encuentros musicales, la bossa nova se expandió internacionalmente y generó repertorios instrumentales para pequeños conjuntos, jazz y música de cámara.",
+          "characteristics": "Armonías extendidas, síncopas, dinámica contenida, melodías fluidas y patrones de guitarra que combinan bajo y acordes.",
+          "instruments": "Guitarra de nylon, piano, contrabajo, batería ligera, percusión y, en arreglos, flauta, saxofón y cuerdas.",
+          "roots": "Samba urbana, choro, armonía de jazz y tradiciones de canción popular brasileña.",
+          "sources": [
+            {
+              "title": "Origins of Bossa Nova",
+              "publisher": "Bossa Nova Project",
+              "url": "https://www.bossanovaproject.us/Mini-Exhibits/exhibits/01.html"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "samba-cancao",
@@ -491,7 +733,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La samba-canção es una forma de canción brasileña vinculada a la samba, caracterizada por un tratamiento más lírico y sentimental. Su desarrollo precede a la bossa nova y contribuyó a un repertorio urbano de canción romántica que influyó en generaciones posteriores. Aunque el atlas la ubica junto a la familia de bossa nova por sus conexiones históricas y estilísticas, no debe confundirse con la bossa nova como género.",
+          "origin": "Brasil, especialmente los circuitos urbanos de canción popular y radio del siglo XX.",
+          "evolution": "Se consolidó en la canción popular brasileña antes de la bossa nova y siguió transformándose en diálogo con la radio, los intérpretes vocales y los arreglos orquestales.",
+          "characteristics": "Melodías expresivas, tempo generalmente moderado o lento, letras sentimentales y arreglos que pueden ser íntimos o sinfónicos.",
+          "instruments": "Voz, guitarra, piano, contrabajo, percusión ligera y, en muchas grabaciones, arreglos de cuerdas y vientos.",
+          "roots": "Samba urbana, modinha, bolero y canción popular brasileña.",
+          "sources": [
+            {
+              "title": "Origins of Bossa Nova",
+              "publisher": "Bossa Nova Project",
+              "url": "https://www.bossanovaproject.us/Mini-Exhibits/exhibits/01.html"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "bossa-nova-cancion",
@@ -508,7 +764,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La bossa nova canción combina la interpretación vocal íntima con el lenguaje armónico y rítmico surgido en Río de Janeiro a finales de los años cincuenta. Su ideal interpretativo suele privilegiar la naturalidad del fraseo, como si la voz conversara con la melodía, junto a la síncopa de la guitarra y la riqueza armónica.",
+          "origin": "Río de Janeiro, Brasil, en el ambiente musical urbano de finales de los años cincuenta.",
+          "evolution": "La canción de bossa nova se difundió por Brasil y el mundo mediante compositores, cantantes y grabaciones que conectaron samba, jazz y canción popular.",
+          "characteristics": "Voz cercana y contenida, melodías refinadas, armonías con acordes extendidos, síncopa y letras poéticas en portugués.",
+          "instruments": "Voz, guitarra de nylon, piano, contrabajo, batería y percusión suave; arreglos ocasionales de flauta y cuerdas.",
+          "roots": "Samba urbana, choro, canción brasileña y jazz.",
+          "sources": [
+            {
+              "title": "Origins of Bossa Nova",
+              "publisher": "Bossa Nova Project",
+              "url": "https://www.bossanovaproject.us/Mini-Exhibits/exhibits/01.html"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ]
     },
@@ -547,7 +817,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=lIN-EIs4VzE"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La samba de roda es una práctica festiva de música, danza y poesía desarrollada en el Recôncavo de Bahía. UNESCO sitúa su desarrollo en el siglo XVII y destaca la relación entre tradiciones afrobrasileñas y elementos portugueses. La roda —círculo de músicos, cantantes y participantes— es central para la participación y transmisión comunitaria.",
+          "origin": "Recôncavo de Bahía, Brasil, especialmente en comunidades alrededor de la bahía de Todos los Santos.",
+          "evolution": "La práctica influyó en la evolución de la samba urbana en Río de Janeiro, a través de migraciones y circulación cultural. Continúa viva en fiestas, celebraciones religiosas y reuniones comunitarias.",
+          "characteristics": "Roda de participantes, canto responsorial, palmas, danza individual en el centro y movimientos rítmicos de pies y caderas.",
+          "instruments": "Pandeiro, viola machete, atabaques y otros tambores, reco-reco y palmas; la instrumentación cambia entre comunidades.",
+          "roots": "Tradiciones afrobrasileñas, especialmente de ascendencia bantú, en diálogo con elementos culturales portugueses.",
+          "sources": [
+            {
+              "title": "Samba de Roda of the Recôncavo of Bahia",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/en/RL/samba-de-roda-from-the-reconcavo-of-bahia-00101"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "samba-enredo",
@@ -564,7 +848,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La samba-enredo es la composición creada para acompañar el desfile de una escola de samba durante el carnaval brasileño. Su letra y música se articulan con el enredo, es decir, el tema narrativo elegido por la escuela para presentar su desfile. Es una forma musical ligada a una institución comunitaria y a una producción colectiva.",
+          "origin": "Río de Janeiro, Brasil, en el desarrollo de las escolas de samba y sus desfiles de carnaval.",
+          "evolution": "Las composiciones y arreglos se transformaron junto con la escala de los desfiles, los sistemas de sonido y las competencias carnavalescas; cada año las escuelas presentan nuevos sambas-enredo.",
+          "characteristics": "Coro colectivo, melodía memorable, ritmo de desfile, narrativa temática y estructura pensada para sostener el canto y la marcha de miles de participantes.",
+          "instruments": "Bateria de escola de samba: surdos, caixas, repiques, tamborins, cuícas, chocalhos y agogôs, además de cavaquinho, violão y voces.",
+          "roots": "Samba carioca, cultura de las escolas de samba, asociaciones barriales y celebraciones afrobrasileñas.",
+          "sources": [
+            {
+              "title": "Samba de Roda of the Recôncavo of Bahia",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/en/RL/samba-de-roda-from-the-reconcavo-of-bahia-00101"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "pagode",
@@ -581,7 +879,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "Pagode es un término que designa reuniones festivas y, desde finales del siglo XX, una corriente de samba urbana brasileña asociada a rodas y conjuntos que desarrollaron arreglos, repertorios y formas de interpretación propias. La denominación abarca escenas distintas y no debe confundirse con una única fórmula sonora.",
+          "origin": "Brasil, con un foco decisivo en las rodas de samba y circuitos urbanos de Río de Janeiro y São Paulo.",
+          "evolution": "A partir de las décadas de 1970 y 1980, nuevas agrupaciones ampliaron el repertorio y la instrumentación; después surgieron vertientes comerciales y regionales.",
+          "characteristics": "Samba de pulso bailable, canto colectivo, letras cotidianas y románticas, síncopas y diálogo entre solista y coro.",
+          "instruments": "Cavaquinho, banjo brasileño, tantã, repique de mão, pandeiro, surdo, violão y voces; la formación cambia según la corriente.",
+          "roots": "Samba carioca, rodas comunitarias, partido-alto y prácticas musicales afrobrasileñas.",
+          "sources": [
+            {
+              "title": "Samba de Roda of the Recôncavo of Bahia",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/en/RL/samba-de-roda-from-the-reconcavo-of-bahia-00101"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ],
       "sources": [
@@ -705,7 +1017,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El huayno ayacuchano forma parte de la amplia familia de huaynos andinos y expresa una tradición regional de canto, baile y memoria en los Andes centrales del Perú. Sus repertorios combinan herencias indígenas y transformaciones posteriores, y suelen abordar afectos, migración, comunidad y vida cotidiana. La forma y la instrumentación varían entre intérpretes y contextos.",
+          "origin": "Región de Ayacucho, en los Andes del sur-centro del Perú.",
+          "evolution": "La tradición se ha transmitido en comunidades, fiestas y circuitos urbanos. La migración y la grabación discográfica ampliaron sus públicos y favorecieron nuevos arreglos.",
+          "characteristics": "Melodías cantables, pulso de huayno, alternancia de secciones y, en algunas formas, fuga final; letras en quechua, español o ambos.",
+          "instruments": "Guitarra, violín, arpa, quena y percusión; en formatos contemporáneos pueden aparecer teclados y amplificación.",
+          "roots": "Tradiciones musicales quechuas y andinas, canto regional y procesos de mestizaje musical.",
+          "sources": [
+            {
+              "title": "Indigenous Peoples of the Andes: Music",
+              "publisher": "Library of Congress · American Folklife Center",
+              "url": "https://guides.loc.gov/indigenous-andes-folklife/music"
+            },
+            {
+              "title": "Andean Music Teacher Guide",
+              "publisher": "The Ohio State University · Center for Latin American Studies",
+              "url": "https://clas.osu.edu/andean-music-teacher-guide"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "huayno-puneno",
@@ -722,7 +1053,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El huayno puneño pertenece a las expresiones musicales andinas del altiplano peruano. Se desarrolla en un territorio de intensa diversidad lingüística y cultural, donde las prácticas quechuas y aimaras dialogan con repertorios festivos, rituales y urbanos. Las formas musicales varían según la comunidad, la ocasión y la agrupación.",
+          "origin": "Departamento de Puno y altiplano del sur peruano, en diálogo con regiones vecinas de Bolivia.",
+          "evolution": "Las prácticas tradicionales conviven con bandas, conjuntos de cuerdas, grabaciones y escenas migrantes. La circulación regional ha creado múltiples arreglos sin borrar la diversidad local.",
+          "characteristics": "Melodías y patrones rítmicos de huayno adaptados a repertorios altiplánicos; canto y baile social; variación de timbres y formas entre comunidades.",
+          "instruments": "Charango, guitarra, violín, quena, siku y bombo, además de instrumentos de banda en contextos festivos.",
+          "roots": "Tradiciones quechuas y aimaras, prácticas festivas del altiplano y transformaciones musicales andinas.",
+          "sources": [
+            {
+              "title": "Indigenous Peoples of the Andes: Music",
+              "publisher": "Library of Congress · American Folklife Center",
+              "url": "https://guides.loc.gov/indigenous-andes-folklife/music"
+            },
+            {
+              "title": "Andean Music Teacher Guide",
+              "publisher": "The Ohio State University · Center for Latin American Studies",
+              "url": "https://clas.osu.edu/andean-music-teacher-guide"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "huayno-ancashino",
@@ -739,7 +1089,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El huayno ancashino es una expresión regional del huayno desarrollada en los Andes de Áncash. Forma parte de una tradición de música y baile que combina canto, memoria local y repertorios festivos. Sus timbres y arreglos han cambiado con el tiempo y no deben reducirse a una instrumentación fija.",
+          "origin": "Departamento de Áncash, en los Andes norcentrales del Perú.",
+          "evolution": "La transmisión comunitaria y la circulación por escenarios urbanos, radio y grabaciones han contribuido a la continuidad y renovación del repertorio.",
+          "characteristics": "Melodías vocales y bailables, fraseo regional, letras sobre afectos y vida comunitaria y variaciones según localidades y conjuntos.",
+          "instruments": "Guitarra, violín, arpa, quena y percusión; los formatos contemporáneos pueden incorporar instrumentos eléctricos.",
+          "roots": "Tradiciones andinas locales, repertorios quechuas y procesos históricos de intercambio cultural.",
+          "sources": [
+            {
+              "title": "Indigenous Peoples of the Andes: Music",
+              "publisher": "Library of Congress · American Folklife Center",
+              "url": "https://guides.loc.gov/indigenous-andes-folklife/music"
+            },
+            {
+              "title": "Andean Music Teacher Guide",
+              "publisher": "The Ohio State University · Center for Latin American Studies",
+              "url": "https://clas.osu.edu/andean-music-teacher-guide"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ]
     },
@@ -819,7 +1188,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El tango canción consolidó una forma de tango en la que la voz y la letra ocupan un lugar central. Su expansión está asociada al crecimiento de la canción urbana rioplatense y a intérpretes que transformaron el tango en una narrativa de ciudad, memoria, amor, pérdida y vida cotidiana. La cultura del tango es compartida por Buenos Aires y Montevideo.",
+          "origin": "Cuenca del Río de la Plata, especialmente Buenos Aires y Montevideo.",
+          "evolution": "Durante el siglo XX la canción tanguera pasó de repertorios tempranos a grandes orquestas, grabaciones y nuevas interpretaciones vocales. Su repertorio continúa vivo en escenarios y milongas.",
+          "characteristics": "Melodía vocal expresiva, fraseo flexible, letras narrativas y acompañamiento rítmico y armónico de tango.",
+          "instruments": "Voz, bandoneón, piano, violín, contrabajo y guitarra; las formaciones varían desde dúos y tríos hasta orquestas típicas.",
+          "roots": "Milonga rioplatense, habanera, prácticas musicales afro-rioplatenses y tradiciones de inmigración europea.",
+          "sources": [
+            {
+              "title": "El tango",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/es/RL/el-tango-00258"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "tango-instrumental",
@@ -836,7 +1219,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El tango instrumental pone en primer plano el diálogo entre bandoneón, piano, violines y contrabajo. Su desarrollo se relaciona con los conjuntos y orquestas típicas que definieron distintas épocas del tango rioplatense. La música instrumental también sostiene el baile social y la escucha de concierto.",
+          "origin": "Buenos Aires y Montevideo, en la cuenca del Río de la Plata.",
+          "evolution": "Los conjuntos iniciales evolucionaron hacia sextetos y orquestas típicas; durante el siglo XX surgieron arreglos de concierto y renovaciones instrumentales que ampliaron el lenguaje del tango.",
+          "characteristics": "Ritmos marcados y rubato, contrastes dinámicos, melodías instrumentales, síncopas y variaciones de tempo según el estilo y la función de baile o escucha.",
+          "instruments": "Bandoneón, violín, piano, contrabajo y guitarra; en algunas propuestas, viola, violonchelo y otros instrumentos.",
+          "roots": "Milonga, habanera, tradiciones afro-rioplatenses y músicas urbanas de inmigración.",
+          "sources": [
+            {
+              "title": "El tango",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/es/RL/el-tango-00258"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "milonga-rioplatense",
@@ -861,7 +1258,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La milonga rioplatense es una tradición musical y de baile vinculada a la cultura popular de Argentina y Uruguay. Comparte un territorio cultural con el tango y conserva formas propias de canto, acompañamiento y danza. En el uso cotidiano, milonga también nombra el encuentro social donde se baila tango y milonga.",
+          "origin": "Región del Río de la Plata, especialmente las zonas rurales y urbanas de Argentina y Uruguay.",
+          "evolution": "La milonga precedió y dialogó con el tango; sus formas rurales y urbanas evolucionaron en repertorios de guitarra, canto y baile, y siguen presentes en las milongas contemporáneas.",
+          "characteristics": "Pulso vivaz o pausado según la variante; acompañamiento de guitarra o conjunto; décimas y otras formas poéticas en la milonga cantada; baile con patrones propios.",
+          "instruments": "Guitarra, voz, piano, bandoneón, violín y contrabajo según la tradición y el arreglo.",
+          "roots": "Payada, canción criolla, habanera y prácticas musicales afro-rioplatenses; los orígenes y relaciones exactas siguen siendo objeto de debate histórico.",
+          "sources": [
+            {
+              "title": "El tango",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/es/RL/el-tango-00258"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ],
       "sources": [
