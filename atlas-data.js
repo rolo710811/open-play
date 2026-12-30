@@ -531,8 +531,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Sanjuanito tradicional",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Sanjuanito. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Sanjuanito ecuatoriano — Baile tradicional",
+              "channel": "Folk Ecuador",
+              "youtubeId": "vwermAaQnz4",
+              "source": "Referencia de repertorio de ritmos musicales del Ecuador.",
+              "sourceUrl": "https://www.balletdeecuador.com/pdf/ritmos-musicales-ecuador.pdf",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "sanjuanito-de-banda",
@@ -863,8 +872,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Currulao",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Con el corazón — Grupo Bahía (Currulao)",
+              "channel": "Grupo Bahía · Official Artist Channel",
+              "youtubeId": "oMj8pkaledk",
+              "source": "Composición de Hugo Candelario González; el canal identifica el ritmo como currulao.",
+              "sourceUrl": "https://www.youtube.com/watch?v=oMj8pkaledk",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "juga",
@@ -909,8 +927,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Trova de autor",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Nueva Trova. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Ojalá — Silvio Rodríguez (concierto en La Habana)",
+              "channel": "Silvio Rodríguez · Official Artist Channel",
+              "youtubeId": "52gWgxvqUic",
+              "source": "Interpretación en concierto del cantautor cubano, grabada en el Teatro Martí.",
+              "sourceUrl": "https://www.youtube.com/watch?v=52gWgxvqUic",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "cancion-social",
@@ -1844,8 +1871,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Jarabe tapatío",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Jarabe tapatío. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El Jarabe Tapatío — Baile tradicional",
+              "channel": "José Alberto",
+              "youtubeId": "Zbn-P11Gbto",
+              "source": "Presentación de baile tradicional originario de Jalisco.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Zbn-P11Gbto",
+              "language": "es"
+            },
+            {
+              "title": "Jarabe tapatío — Mariachi Vargas de Tecalitlán",
+              "channel": "MCM Mexico / WMI",
+              "youtubeId": "6qdX9jeVC6s",
+              "source": "Grabación publicada por MCM Mexico / Warner Music.",
+              "sourceUrl": "https://www.youtube.com/watch?v=6qdX9jeVC6s",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "jarabes-regionales-de-jalisco",
