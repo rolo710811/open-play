@@ -163,10 +163,10 @@ const relationshipPairs=[
 const relatedMap={};
 relationshipPairs.forEach(([a,b])=>{(relatedMap[a]??=[]).push(b);(relatedMap[b]??=[]).push(a)});
 const graphSvg=$("atlas-graph"),world=$("atlas-graph-world");
-let graphScale=1,graphX=0,graphY=0,dragState=null;
+let graphScale=.78,graphX=198,graphY=136,dragState=null;
 function graphTransform(){world.setAttribute("transform",`translate(${graphX} ${graphY}) scale(${graphScale})`)}
-function graphZoom(factor){const next=Math.max(.48,Math.min(2.7,graphScale*factor));const rect=graphSvg.getBoundingClientRect();const cx=rect.width/2,cy=rect.height/2;graphX=cx-(cx-graphX)*next/graphScale;graphY=cy-(cy-graphY)*next/graphScale;graphScale=next;graphTransform()}
-function graphReset(){graphScale=.78;graphX=0;graphY=0;graphTransform()}
+function graphZoom(factor){const next=Math.max(.48,Math.min(2.7,graphScale*factor));const cx=900,cy=660;graphX=cx-(cx-graphX)*next/graphScale;graphY=cy-(cy-graphY)*next/graphScale;graphScale=next;graphTransform()}
+function graphReset(){graphScale=.78;graphX=198;graphY=136;graphTransform()}
 $("atlas-zoom-in").addEventListener("click",()=>graphZoom(1.22));
 $("atlas-zoom-out").addEventListener("click",()=>graphZoom(.82));
 $("atlas-zoom-reset").addEventListener("click",graphReset);
