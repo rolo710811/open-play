@@ -69,8 +69,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Son montuno",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Son cubano. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Cuban Son",
+              "channel": "Musical examples · Sones of Latin America",
+              "youtubeId": "Qx6MI3MlsGQ",
+              "source": "Programa de historia musical de mariachi y sones latinoamericanos.",
+              "sourceUrl": "https://www.wphsorchestra.org/uploads/5/4/1/3/54130443/2020_summit_-_performances-history_videos.pdf",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "son-oriental",
@@ -194,8 +203,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Cumbia sabanera",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Cumbia. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Carmelo Torres y su Cumbia Sabanera — La Pava Congona",
+              "channel": "Carmelo Torres",
+              "youtubeId": "h8IK6rKEgu8",
+              "source": "Referencia editorial sobre cumbia sabanera.",
+              "sourceUrl": "https://mytriptocolombia.com/cumbia-music-of-colombia-caribbean/",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "cumbia-sonidera",
@@ -541,8 +559,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Golpe llanero",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Venezuela Son (Joropo)",
+              "channel": "Musical examples · Sones of Latin America",
+              "youtubeId": "1gb5L5cgsil",
+              "source": "Programa de historia musical de mariachi y sones latinoamericanos.",
+              "sourceUrl": "https://www.wphsorchestra.org/uploads/5/4/1/3/54130443/2020_summit_-_performances-history_videos.pdf",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "pasaje",
@@ -579,32 +606,68 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Paseo vallenato",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Paseo vallenato — ejemplo musical",
+              "channel": "Ejemplo académico de los cuatro aires vallenatos",
+              "youtubeId": "1BB5tzbfkvM",
+              "source": "Artículo académico sobre los aires vallenatos.",
+              "sourceUrl": "https://www.hechoxnosotros.org/_files/ugd/0fbe27_a29713635ae94835ac74ed71cceae62c.pdf",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "merengue-vallenato",
           "name": "Merengue vallenato",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Merengue vallenato — ejemplo musical",
+              "channel": "Ejemplo académico de los cuatro aires vallenatos",
+              "youtubeId": "6aAKarIov7c",
+              "source": "Artículo académico sobre los aires vallenatos.",
+              "sourceUrl": "https://www.hechoxnosotros.org/_files/ugd/0fbe27_a29713635ae94835ac74ed71cceae62c.pdf",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "son-vallenato",
           "name": "Son vallenato",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Son vallenato — ejemplo musical",
+              "channel": "Ejemplo académico de los cuatro aires vallenatos",
+              "youtubeId": "qHDEj9eYbyQ",
+              "source": "Artículo académico sobre los cuatro aires vallenatos.",
+              "sourceUrl": "https://www.hechoxnosotros.org/_files/ugd/0fbe27_a29713635ae94835ac74ed71cceae62c.pdf",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "puya",
           "name": "Puya",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Puya vallenata — ejemplo musical",
+              "channel": "Ejemplo académico de los cuatro aires vallenatos",
+              "youtubeId": "0rMx1iGTm6E",
+              "source": "Artículo académico sobre los cuatro aires vallenatos.",
+              "sourceUrl": "https://www.hechoxnosotros.org/_files/ugd/0fbe27_a29713635ae94835ac74ed71cceae62c.pdf",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -702,8 +765,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Sones de tarima",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Son jarocho. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El Son Jarocho | La Tienda. Son Veracruzano",
+              "channel": "El Fandanguito",
+              "youtubeId": "aCBuy3buZjk",
+              "source": "Descripción del fandango y la tradición jarocha.",
+              "sourceUrl": "https://www.youtube.com/watch?v=aCBuy3buZjk",
+              "language": "es"
+            },
+            {
+              "title": "Son jarocho (from Veracruz)",
+              "channel": "Musical examples · Sones of Latin America",
+              "youtubeId": "-CcvRKB7mIs",
+              "source": "Programa de historia musical de mariachi y sones latinoamericanos.",
+              "sourceUrl": "https://www.wphsorchestra.org/uploads/5/4/1/3/54130443/2020_summit_-_performances-history_videos.pdf",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "fandango-jarocho",
@@ -740,8 +820,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Son jalisciense",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Mariachi. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Traditional Mariachi Son",
+              "channel": "Musical examples · Sones of Latin America",
+              "youtubeId": "97Ez0ZZx6iY",
+              "source": "Programa de historia musical de mariachi y sones latinoamericanos.",
+              "sourceUrl": "https://www.wphsorchestra.org/uploads/5/4/1/3/54130443/2020_summit_-_performances-history_videos.pdf",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "cancion-ranchera",
@@ -1286,8 +1375,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Huapango huasteco",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Son huasteco. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Son huasteco (huapango)",
+              "channel": "Musical examples · Sones of Latin America",
+              "youtubeId": "I4nK2ngfsLw",
+              "source": "Programa de historia musical de mariachi y sones latinoamericanos.",
+              "sourceUrl": "https://www.wphsorchestra.org/uploads/5/4/1/3/54130443/2020_summit_-_performances-history_videos.pdf",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "son-de-costumbre",
