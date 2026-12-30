@@ -459,8 +459,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Xaxado",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Forró. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Luiz Gonzaga — Xaxado (Áudio Oficial)",
+              "channel": "Luiz Gonzaga · Official Artist Channel",
+              "youtubeId": "UseNutuEDYM",
+              "source": "Grabación oficial de la canción Xaxado, publicada por el canal oficial del artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=UseNutuEDYM",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "forro-pe-de-serra",
@@ -742,8 +751,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Cuerda de tambores",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Candombe. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Cuerda de Tambores — Alejandro Luzardo & La Candombera",
+              "channel": "The Orchard Enterprises",
+              "youtubeId": "MuuBd2vHHrs",
+              "source": "Grabación de candombe publicada por The Orchard Enterprises.",
+              "sourceUrl": "https://www.youtube.com/watch?v=MuuBd2vHHrs",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ],
       "sources": [
