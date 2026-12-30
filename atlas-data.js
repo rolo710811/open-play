@@ -978,11 +978,35 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma o variante musical asociada a Bomba puertorriqueña; la ficha ampliará su contexto local y sus diferencias regionales.",
           "videos": [
             {
-              "title": "Puerto Rico is Bomba — Afro-Puerto Rican Music, Dance & Cultural Heritage",
-              "channel": "Discover Puerto Rico",
-              "youtubeId": "E2RtucnhHWo",
-              "source": "Sitio oficial de turismo de Puerto Rico, sección de patrimonio cultural.",
-              "sourceUrl": "https://www.discoverpuertorico.com/es/articulo/bomba-una-expresion-esencial-de-la-cultura-puertorriquena",
+              "title": "Bomba with Rafael Cepeda and Caridad Brenes",
+              "channel": "Puerto Rican Folkloric Dance",
+              "youtubeId": "F68huZvsAdg",
+              "source": "Archivo de videos históricos de música y danza puertorriqueña.",
+              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
+              "language": "es"
+            },
+            {
+              "title": "More Bomba with Rafael Cepeda and Caridad Brenes",
+              "channel": "Puerto Rican Folkloric Dance",
+              "youtubeId": "uT9yPnvz_Pw",
+              "source": "Archivo de videos históricos de música y danza puertorriqueña.",
+              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
+              "language": "es"
+            },
+            {
+              "title": "Bomba Domingo & Rumba with Modesto Cepeda",
+              "channel": "Puerto Rican Folkloric Dance",
+              "youtubeId": "gj6xHggPs0o",
+              "source": "Archivo de videos históricos de música y danza puertorriqueña.",
+              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
+              "language": "es"
+            },
+            {
+              "title": "Bomba with Pleneros de la 21 on Sesame Street",
+              "channel": "Puerto Rican Folkloric Dance",
+              "youtubeId": "-EfGR4IrPrE",
+              "source": "Archivo de videos históricos de música y danza puertorriqueña.",
+              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
               "language": "es"
             }
           ],
@@ -1007,8 +1031,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Plena tradicional",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Plena. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Plena unplugged with Tito Matos",
+              "channel": "Puerto Rican Folkloric Dance",
+              "youtubeId": "273hMdR-Xvg",
+              "source": "Archivo de videos históricos de música y danza puertorriqueña.",
+              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
+              "language": "es"
+            },
+            {
+              "title": "Plena Dance with Gibaro de Puerto Rico",
+              "channel": "Puerto Rican Folkloric Dance",
+              "youtubeId": "2U6JWegEqn0",
+              "source": "Archivo de videos históricos de música y danza puertorriqueña.",
+              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "plena-moderna",
@@ -1460,8 +1501,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Punta tradicional",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Punta garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "La Punta, ritmo garífuna de Honduras",
+              "channel": "Mario Galeas",
+              "youtubeId": "71XJ4SDriKQ",
+              "source": "Registro audiovisual de la música punta garífuna y su práctica regional.",
+              "sourceUrl": "https://www.youtube.com/watch?v=71XJ4SDriKQ",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "punta-contemporanea",
