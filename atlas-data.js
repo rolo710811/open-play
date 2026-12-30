@@ -353,8 +353,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Samba-canção",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Bossa nova. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Nora Ney — Ninguém me Ama (Samba-canção)",
+              "channel": "Cinegrar",
+              "youtubeId": "-jpgKBbNmN0",
+              "source": "Registro histórico de samba-canção de 1952.",
+              "sourceUrl": "https://www.youtube.com/watch?v=-jpgKBbNmN0",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "bossa-nova-cancion",
@@ -638,8 +647,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Sanjuanito de banda",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Sanjuanito. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Sanjuanitos y pasacalles — Banda La Otra Dimensión, Diablada Pillareña 2026",
+              "channel": "DJ Javier Mix",
+              "youtubeId": "TMSTSc_w3Q8",
+              "source": "Registro de banda de pueblo en Píllaro, Tungurahua, con sanjuanitos y pasacalles.",
+              "sourceUrl": "https://www.youtube.com/watch?v=TMSTSc_w3Q8",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -695,8 +713,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Milonga rioplatense",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tango. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "La Milonga — Historia, características y formas de la milonga rioplatense",
+              "channel": "Pablo Despeyroux",
+              "youtubeId": "NoxCjisOT9c",
+              "source": "Video educativo con historia y ejemplos musicales de la milonga rioplatense.",
+              "sourceUrl": "https://www.youtube.com/watch?v=NoxCjisOT9c",
+              "language": "es"
+            },
+            {
+              "title": "Miguel Villaboas — Tango, vals y milonga rioplatense",
+              "channel": "argentinatangodj",
+              "youtubeId": "3C49iG-ugwY",
+              "source": "Selección de clásicos rioplatenses interpretados al estilo de Miguel Villaboas.",
+              "sourceUrl": "https://www.youtube.com/watch?v=3C49iG-ugwY",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ],
       "sources": [
@@ -758,8 +793,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Gato argentino",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Chacarera. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Gato — Danza folklórica argentina",
+              "channel": "Danza y Mate · Lucas Molina",
+              "youtubeId": "NPqys9CrknY",
+              "source": "Coreografía de la danza folklórica argentina el gato.",
+              "sourceUrl": "https://www.youtube.com/watch?v=NPqys9CrknY",
+              "language": "es"
+            },
+            {
+              "title": "Gato norteño y cuyano — explicación y coreografía",
+              "channel": "Nahuel Folk",
+              "youtubeId": "S4sEGpDJPVQ",
+              "source": "Demostración y explicación de variantes norteña y cuyana del gato.",
+              "sourceUrl": "https://www.youtube.com/watch?v=S4sEGpDJPVQ",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1088,8 +1140,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Canción social",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Nueva Trova. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "La era está pariendo un corazón — Silvio Rodríguez",
+              "channel": "Silvio Rodríguez · Official Artist Channel",
+              "youtubeId": "XY-7l6GhGbY",
+              "source": "Interpretación en concierto de una canción de contenido social del repertorio de la Nueva Trova.",
+              "sourceUrl": "https://www.youtube.com/watch?v=XY-7l6GhGbY",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
