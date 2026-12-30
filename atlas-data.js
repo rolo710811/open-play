@@ -1306,8 +1306,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Son de mariachi",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Mariachi. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El Son de la Negra — Mariachi Vargas de Tecalitlán",
+              "channel": "Mariachi Vargas Oficial",
+              "youtubeId": "ivqVdgxNCxA",
+              "source": "Interpretación de uno de los sones emblemáticos del repertorio de mariachi jalisciense.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ivqVdgxNCxA",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ],
       "sources": [
@@ -1565,8 +1574,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Plena moderna",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Plena. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Que Bonita Bandera — Plena Libre",
+              "channel": "The Orchard Enterprises",
+              "youtubeId": "3RrAuD1uwVE",
+              "source": "Grabación de Plena Libre, agrupación que fusiona la plena tradicional con influencias afrocaribeñas contemporáneas.",
+              "sourceUrl": "https://www.youtube.com/watch?v=3RrAuD1uwVE",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1803,8 +1821,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Changüí de conjunto",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Changüí. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Changüí de Guantánamo — National Changüí Festival",
+              "channel": "International Timba Conspiracy",
+              "youtubeId": "lboz0Tkz0gc",
+              "source": "Registro de la agrupación profesional Changüí de Guantánamo durante el festival nacional en 2007.",
+              "sourceUrl": "https://www.youtube.com/watch?v=lboz0Tkz0gc",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -2167,8 +2194,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Punta contemporánea",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Punta garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Baila Señor — Punta Rock / Garifuna Roots",
+              "channel": "Power Latin Fusion · Official Artist Channel",
+              "youtubeId": "BIVZHDFLlPg",
+              "source": "Producción contemporánea de punta rock con tambores garífunas, guitarra eléctrica y caracol.",
+              "sourceUrl": "https://www.youtube.com/watch?v=BIVZHDFLlPg",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -2375,8 +2411,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Jarabes regionales de Jalisco",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Jarabe tapatío. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Jalisco — Jarabe Tapatío: música y pasos",
+              "channel": "yhopunky07",
+              "youtubeId": "6Wo8Hgq3114",
+              "source": "Demostración de baile folklórico regional de Jalisco.",
+              "sourceUrl": "https://www.youtube.com/watch?v=6Wo8Hgq3114",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -2397,8 +2442,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Chilena tradicional",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Chilena de la Costa Chica. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Arenita Azul — Enrique Ayona (Chilena tradicional)",
+              "channel": "Colectivo Chacahua Discos y Videos",
+              "youtubeId": "r6e3jOCeIEQ",
+              "source": "Grabación de música y poesía tradicional de la Costa Chica de Oaxaca.",
+              "sourceUrl": "https://www.youtube.com/watch?v=r6e3jOCeIEQ",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "chilena-costena",
@@ -2454,8 +2508,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Sikumoreno",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Sikuri / Sikuriada. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Tutorial Sikumoreno N°1 — Catálogo de la música tradicional de Puno",
+              "channel": "FinlAndino Pletórico",
+              "youtubeId": "W5wmGo5a1q0",
+              "source": "Ejemplo de sikumoreno con referencia al catálogo de música tradicional de Puno de Virgilio Palacios.",
+              "sourceUrl": "https://www.youtube.com/watch?v=W5wmGo5a1q0",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "ayarachi",
@@ -2732,8 +2795,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Polca syryry",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Polca paraguaya. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Polca Syryry — Che Rogami",
+              "channel": "Tanya Olmedo",
+              "youtubeId": "kZ8c9EN2Ljg",
+              "source": "Interpretación y coreografía de polca syryry para la materia Danza Paraguaya II de la FADA/UNA.",
+              "sourceUrl": "https://www.youtube.com/watch?v=kZ8c9EN2Ljg",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
