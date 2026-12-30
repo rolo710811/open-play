@@ -252,8 +252,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Cumbia peruana",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Cumbia. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Los Shapis — Lado B completo (vinilo)",
+              "channel": "Zona de Vinilos",
+              "youtubeId": "4ALpOUKTrRg",
+              "source": "Registro de repertorio de Los Shapis, grupo clave en la difusión de la chicha peruana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=4ALpOUKTrRg",
+              "language": "es"
+            },
+            {
+              "title": "Los Shapis — En el mundo de los pobres (1986)",
+              "channel": "CORNELIO",
+              "youtubeId": "baZgxvWs9iI",
+              "source": "Álbum de cumbia andina / chicha peruana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=baZgxvWs9iI",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1942,16 +1959,34 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Cueca chilena",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Cueca. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Cueca Chilena — La Consentida",
+              "channel": "Claudio Televisión",
+              "youtubeId": "Xz6PJTGA-i8",
+              "source": "Registro de cueca tradicional chilena.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Xz6PJTGA-i8",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "cueca-boliviana",
           "name": "Cueca boliviana",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Cueca. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Cueca Boliviana — Ballet Tradiciones de Mi Tierra",
+              "channel": "BAFOTT",
+              "youtubeId": "2FyYORZj7JY",
+              "source": "Presentación de estilos de cueca de las regiones del altiplano, valles y oriente de Bolivia.",
+              "sourceUrl": "https://www.youtube.com/watch?v=2FyYORZj7JY",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "cueca-argentina",
