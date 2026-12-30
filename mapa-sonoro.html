@@ -22,14 +22,14 @@
 #atlas-graph{display:block;width:100%;height:clamp(520px,68vw,760px);touch-action:none;cursor:grab;user-select:none}
 #atlas-graph.is-dragging{cursor:grabbing}
 .atlas-edge{stroke:#78bce7;stroke-opacity:.24;stroke-width:2;fill:none}
-.atlas-edge.is-related{stroke:#e69aa0;stroke-opacity:.95;stroke-width:3}.atlas-edge--influence{stroke:#e8bd76;stroke-dasharray:7 5}.atlas-edge--roots{stroke:#a9d9a8;stroke-dasharray:2 5}.atlas-edge--family{stroke:#c6a5e8;stroke-width:3}.atlas-edge--derivation{stroke:#e69aa0;stroke-width:3}.atlas-edge--dialogue{stroke:#78bce7;stroke-dasharray:4 5}
+.atlas-edge.is-related{stroke:#ffd18a;stroke-opacity:1;stroke-width:4}.atlas-edge--influence{stroke:#e8bd76;stroke-dasharray:7 5}.atlas-edge--roots{stroke:#a9d9a8;stroke-dasharray:2 5}.atlas-edge--family{stroke:#c6a5e8;stroke-width:3}.atlas-edge--derivation{stroke:#e69aa0;stroke-width:3}.atlas-edge--dialogue{stroke:#78bce7;stroke-dasharray:4 5}
 .atlas-hub{fill:#173d58;stroke:#8ac9ec;stroke-width:2}
-.atlas-hub-label{fill:#e8f6ff;font:700 17px Manrope,sans-serif;text-anchor:middle;pointer-events:none}
+.atlas-hub-label{fill:#e8f6ff;font:700 17px Manrope,sans-serif;text-anchor:middle;pointer-events:none}.atlas-hub-count{fill:#b9d7e9;font:600 12px Manrope,sans-serif;text-anchor:middle;pointer-events:none}.atlas-hub-node{cursor:pointer;outline:none}.atlas-hub-node:hover .atlas-hub,.atlas-hub-node:focus .atlas-hub{fill:#28658b;stroke:#fff;stroke-width:4}
 .atlas-node-circle{fill:#1d4b68;stroke:#83c5e8;stroke-width:1.7;transition:fill .15s,stroke .15s}
 .atlas-graph-node{cursor:pointer;outline:none}
 .atlas-graph-node:hover .atlas-node-circle,.atlas-graph-node:focus .atlas-node-circle{fill:#2c7099;stroke:#fff;stroke-width:3}
 .atlas-graph-node.is-active .atlas-node-circle{fill:#bd5966;stroke:#ffd1d4;stroke-width:3}
-.atlas-graph-node.is-dim{opacity:.13}
+.atlas-graph-node.is-dim{opacity:.12}.atlas-hub-node .atlas-hub{transition:fill .18s,stroke .18s}.atlas-graph-node,.atlas-edge{transition:opacity .18s,stroke-opacity .18s}
 .atlas-node-label{fill:#eff8ff;font:600 13px Manrope,sans-serif;text-anchor:middle;pointer-events:none}
 .atlas-node-label.is-small{font-size:11px}
 .atlas-graph-hint{padding:9px 14px 12px;text-align:center;color:#91b2c8;font-size:.72rem}
@@ -59,7 +59,7 @@
 <div class="atlas-tools"><input id="atlas-search" type="search" data-ph="search" placeholder="Buscar ritmo, país o instrumento..." aria-label="Buscar ritmo, país o instrumento"><select id="region-filter" aria-label="Filtrar por región"><option value="all" data-t="allRegions">Todas las regiones</option><option value="Caribe">Caribe</option><option value="México y Centroamérica">México y Centroamérica</option><option value="Andes">Andes</option><option value="Llanos y norte">Llanos y norte</option><option value="Cono Sur">Cono Sur</option><option value="Brasil">Brasil</option></select></div>
 <div id="atlas-filter" class="atlas-filter" aria-label="Familias musicales"></div>
 <div class="atlas-network atlas-genealogy" aria-label="Mapa interactivo de géneros musicales conectados">
-  <div class="atlas-graph-toolbar"><span>MAPA DE GÉNEROS · Explora, acerca y descubre conexiones</span><div><button type="button" id="atlas-zoom-out" aria-label="Alejar">−</button><button type="button" id="atlas-zoom-in" aria-label="Acercar">+</button><button type="button" id="atlas-zoom-reset">Centrar</button></div></div>
+  <div class="atlas-graph-toolbar"><span>MAPA DE GÉNEROS · Explora, acerca y descubre conexiones</span><div><button type="button" id="atlas-back-overview" aria-label="Volver a todas las familias">Todas las familias</button><button type="button" id="atlas-zoom-out" aria-label="Alejar">−</button><button type="button" id="atlas-zoom-in" aria-label="Acercar">+</button><button type="button" id="atlas-zoom-reset">Centrar</button></div></div>
   <svg id="atlas-graph" viewBox="0 0 1800 1320" role="group" aria-label="Red visual de familias y géneros musicales. Selecciona un género para ver sus conexiones y escuchar ejemplos.">
     <g id="atlas-graph-world"></g>
   </svg>
@@ -173,35 +173,90 @@ const relationshipLabels={es:{influence:"Influencia",roots:"Raíces compartidas"
 const relatedMap={};
 relationshipPairs.forEach(([a,b,type])=>{(relatedMap[a]??=[]).push({id:b,type});(relatedMap[b]??=[]).push({id:a,type})});
 const graphSvg=$("atlas-graph"),world=$("atlas-graph-world");
-let graphScale=.78,graphX=198,graphY=136,dragState=null;
+let graphScale=1,graphX=0,graphY=0,dragState=null,hovered=null;
+const SVG_NS="http://www.w3.org/2000/svg";
 function graphTransform(){world.setAttribute("transform",`translate(${graphX} ${graphY}) scale(${graphScale})`)}
-function graphZoom(factor){const next=Math.max(.48,Math.min(2.7,graphScale*factor));const cx=900,cy=660;graphX=cx-(cx-graphX)*next/graphScale;graphY=cy-(cy-graphY)*next/graphScale;graphScale=next;graphTransform()}
-function graphReset(){graphScale=.78;graphX=198;graphY=136;graphTransform()}
-$("atlas-zoom-in").addEventListener("click",()=>graphZoom(1.22));
-$("atlas-zoom-out").addEventListener("click",()=>graphZoom(.82));
+function graphZoom(factor,clientX,clientY){
+ const rect=graphSvg.getBoundingClientRect(),px=clientX??(rect.left+rect.width/2),py=clientY??(rect.top+rect.height/2);
+ const sx=(px-rect.left)*1800/rect.width,sy=(py-rect.top)*1320/rect.height;
+ const next=Math.max(.55,Math.min(3.2,graphScale*factor));
+ graphX=sx-(sx-graphX)*next/graphScale;graphY=sy-(sy-graphY)*next/graphScale;graphScale=next;graphTransform();
+}
+function graphReset(){graphScale=1;graphX=0;graphY=0;graphTransform()}
+$("atlas-zoom-in").addEventListener("click",()=>graphZoom(1.25));
+$("atlas-zoom-out").addEventListener("click",()=>graphZoom(.8));
 $("atlas-zoom-reset").addEventListener("click",graphReset);
-graphSvg.addEventListener("wheel",e=>{e.preventDefault();graphZoom(e.deltaY<0?1.12:.89)},{passive:false});
-graphSvg.addEventListener("pointerdown",e=>{if(e.target.closest(".atlas-graph-node"))return;dragState={x:e.clientX,y:e.clientY,ox:graphX,oy:graphY};graphSvg.classList.add("is-dragging");graphSvg.setPointerCapture(e.pointerId)});
-graphSvg.addEventListener("pointermove",e=>{if(!dragState)return;const rect=graphSvg.getBoundingClientRect();graphX=dragState.ox+(e.clientX-dragState.x)*1800/rect.width;graphY=dragState.oy+(e.clientY-dragState.y)*1320/rect.height;graphTransform()});
+graphSvg.addEventListener("wheel",e=>{e.preventDefault();graphZoom(e.deltaY<0?1.12:.89,e.clientX,e.clientY)},{passive:false});
+graphSvg.addEventListener("pointerdown",e=>{if(e.target.closest(".atlas-graph-node,.atlas-hub-node"))return;dragState={x:e.clientX,y:e.clientY,ox:graphX,oy:graphY};graphSvg.classList.add("is-dragging");graphSvg.setPointerCapture(e.pointerId)});
+graphSvg.addEventListener("pointermove",e=>{if(!dragState)return;const r=graphSvg.getBoundingClientRect();graphX=dragState.ox+(e.clientX-dragState.x)*1800/r.width;graphY=dragState.oy+(e.clientY-dragState.y)*1320/r.height;graphTransform()});
 function stopGraphDrag(){dragState=null;graphSvg.classList.remove("is-dragging")}
 graphSvg.addEventListener("pointerup",stopGraphDrag);graphSvg.addEventListener("pointercancel",stopGraphDrag);
-function svgEl(tag,attrs={},parent=world){const el=document.createElementNS("http://www.w3.org/2000/svg",tag);Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));parent.appendChild(el);return el}
+function svgEl(tag,attrs={},parent=world){const el=document.createElementNS(SVG_NS,tag);Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,String(v)));parent.appendChild(el);return el}
 function graphPositions(list){
- const groups=[...new Set(genres.map(g=>g.family))],positions={},centers={};
- groups.forEach((fam,i)=>{const col=i%3,row=Math.floor(i/3);centers[fam]={x:300+col*600,y:170+row*300}});
- groups.forEach(fam=>{const items=list.filter(g=>g.family===fam);const c=centers[fam];items.forEach((g,i)=>{const angle=(-Math.PI/2)+(i/Math.max(items.length,1))*Math.PI*2;const radius=items.length>7?112:88;positions[g.id]={x:c.x+Math.cos(angle)*radius,y:c.y+Math.sin(angle)*radius,family:fam}})});
- return {positions,centers};
+ const groups=[...new Set(list.map(g=>g.family))],positions={},centers={};
+ if(family==="all"&&!$("atlas-search").value.trim()&&mode==="family"){
+   groups.forEach((fam,i)=>{const col=i%3,row=Math.floor(i/3);centers[fam]={x:300+col*600,y:260+row*390}});
+   return {positions,centers,overview:true};
+ }
+ const cols=groups.length===1?1:3;
+ groups.forEach((fam,i)=>{
+   const col=groups.length===1?0:i%cols,row=groups.length===1?0:Math.floor(i/cols);
+   centers[fam]={x:groups.length===1?900:300+col*600,y:groups.length===1?650:230+row*390};
+ });
+ groups.forEach(fam=>{
+   const items=list.filter(g=>g.family===fam),c=centers[fam];
+   const radius=groups.length===1?Math.min(340,180+items.length*7):Math.min(145,92+items.length*3);
+   items.forEach((g,i)=>{const angle=-Math.PI/2+i/Math.max(items.length,1)*Math.PI*2;positions[g.id]={x:c.x+Math.cos(angle)*radius,y:c.y+Math.sin(angle)*radius,family:fam}});
+ });
+ return {positions,centers,overview:false};
 }
+function highlightGraph(id){
+ hovered=id;
+ const linked=new Set([id,...(relatedMap[id]||[]).map(x=>x.id)]);
+ world.querySelectorAll(".atlas-graph-node").forEach(n=>n.classList.toggle("is-dim",!linked.has(n.dataset.id)));
+ world.querySelectorAll(".atlas-edge").forEach(edge=>edge.classList.toggle("is-related",edge.dataset.from===id||edge.dataset.to===id));
+}
+function clearGraphHighlight(){hovered=null;world.querySelectorAll(".atlas-graph-node").forEach(n=>n.classList.remove("is-dim"));world.querySelectorAll(".atlas-edge").forEach(edge=>edge.classList.remove("is-related"))}
 function drawGraph(list){
  world.innerHTML="";
- const {positions,centers}=graphPositions(list),visible=new Set(list.map(g=>g.id));
- const edgeKeys=new Set();
- relationshipPairs.forEach(([a,b,type])=>{if(visible.has(a)&&visible.has(b)){const key=[a,b].sort().join("|");if(!edgeKeys.has(key)){edgeKeys.add(key);const p=positions[a],q=positions[b];svgEl("path",{d:`M ${p.x} ${p.y} Q ${(p.x+q.x)/2} ${(p.y+q.y)/2-18} ${q.x} ${q.y}`,class:"atlas-edge atlas-edge--"+type+((a===active||b===active)?" is-related":"") ,"data-relation":type})}}});
- list.forEach(g=>{const c=centers[g.family],p=positions[g.id];svgEl("line",{x1:c.x,y1:c.y,x2:p.x,y2:p.y,class:"atlas-edge"})});
- Object.entries(centers).forEach(([fam,c])=>{if(!list.some(g=>g.family===fam))return;svgEl("circle",{cx:c.x,cy:c.y,r:47,class:"atlas-hub"});const t=svgEl("text",{x:c.x,y:c.y+5,class:"atlas-hub-label"});t.textContent=fam});
- list.forEach(g=>{const p=positions[g.id],node=svgEl("g",{class:"atlas-graph-node"+(g.id===active?" is-active":""),tabindex:"0",role:"button","aria-label":"Explorar "+g.name,"data-id":g.id});svgEl("circle",{cx:p.x,cy:p.y,r:24,class:"atlas-node-circle"},node);const label=svgEl("text",{x:p.x,y:p.y+42,class:"atlas-node-label"},node);label.textContent=g.name;node.addEventListener("click",()=>{active=g.id;render()});node.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();active=g.id;render()}})});
+ const {positions,centers,overview}=graphPositions(list),visible=new Set(list.map(g=>g.id));
+ if(overview){
+   Object.entries(centers).forEach(([fam,c])=>{
+     const count=genres.filter(g=>g.family===fam).length;
+     const node=svgEl("g",{class:"atlas-hub-node",tabindex:"0",role:"button","aria-label":`Explorar familia ${fam}, ${count} géneros`,"data-family":fam});
+     svgEl("circle",{cx:c.x,cy:c.y,r:82,class:"atlas-hub"},node);
+     const title=svgEl("text",{x:c.x,y:c.y-5,class:"atlas-hub-label"},node);title.textContent=fam;
+     const sub=svgEl("text",{x:c.x,y:c.y+23,class:"atlas-hub-count"},node);sub.textContent=`${count} géneros · explorar →`;
+     const open=()=>{family=fam;render();graphReset()};
+     node.addEventListener("click",open);node.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}});
+   });
+   graphTransform();return;
+ }
+ const edgesSeen=new Set();
+ relationshipPairs.forEach(([a,b,type])=>{
+   if(!visible.has(a)||!visible.has(b)||!positions[a]||!positions[b])return;
+   const key=[a,b].sort().join("|")+":"+type;if(edgesSeen.has(key))return;edgesSeen.add(key);
+   const p=positions[a],q=positions[b],dx=q.x-p.x,dy=q.y-p.y;
+   const bend=Math.max(-42,Math.min(42,dx*.035-dy*.025));
+   const path=svgEl("path",{d:`M ${p.x} ${p.y} Q ${(p.x+q.x)/2+bend} ${(p.y+q.y)/2-bend} ${q.x} ${q.y}`,class:"atlas-edge atlas-edge--"+type,"data-from":a,"data-to":b,"data-relation":type});
+ });
+ Object.entries(centers).forEach(([fam,c])=>{
+   svgEl("circle",{cx:c.x,cy:c.y,r:40,class:"atlas-hub"});
+   const t=svgEl("text",{x:c.x,y:c.y+5,class:"atlas-hub-label"});t.textContent=fam;
+ });
+ list.forEach(g=>{
+   const p=positions[g.id];if(!p)return;
+   const node=svgEl("g",{class:"atlas-graph-node"+(g.id===active?" is-active":""),tabindex:"0",role:"button","aria-label":"Explorar "+g.name,"data-id":g.id});
+   svgEl("circle",{cx:p.x,cy:p.y,r:27,class:"atlas-node-circle"},node);
+   const label=svgEl("text",{x:p.x,y:p.y+45,class:"atlas-node-label"},node);label.textContent=g.name;
+   node.addEventListener("mouseenter",()=>highlightGraph(g.id));node.addEventListener("focus",()=>highlightGraph(g.id));
+   node.addEventListener("mouseleave",clearGraphHighlight);node.addEventListener("blur",clearGraphHighlight);
+   const select=()=>{active=g.id;render()};
+   node.addEventListener("click",select);node.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();select()}});
+ });
  graphTransform();
 }
+$("atlas-back-overview")?.addEventListener("click",()=>{family="all";$("atlas-search").value="";render();graphReset()});
 function render(){
  const q=$("atlas-search").value.trim().toLocaleLowerCase(),region=$("region-filter").value;
  const list=genres.filter(g=>(region==="all"||g.region===region)&&(!q||[g.name,g.family,g.region,...g.countries,g.origin,g.roots,g.instruments].join(" ").toLocaleLowerCase().includes(q))&&(family==="all"||(mode==="family"?g.family===family:g.countries.includes(family))));
