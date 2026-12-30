@@ -938,8 +938,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Joropo recio",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Recias Llaneras — Joropo venezolano",
+              "channel": "Marmaz Records",
+              "youtubeId": "2qT9nXARyng",
+              "source": "Selección de joropo recio con contrapunteo y repertorio llanero venezolano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=2qT9nXARyng",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ],
       "sources": [
@@ -1548,8 +1557,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Mini-jazz",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Konpa / Compas. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Haiti & Shleu Shleu — Mini Jazz",
+              "channel": "DJ van Eck",
+              "youtubeId": "JkhTI5EGNDM",
+              "source": "Registro histórico de Les Shleu-Shleu, grupo asociado al movimiento mini-jazz haitiano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=JkhTI5EGNDM",
+              "language": "fr"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1862,8 +1880,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Chalupa",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Bullerengue. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Bullerengue Chalupa — Vamos pa Venecia",
+              "channel": "Tonada",
+              "youtubeId": "NNXxk55YH3A",
+              "source": "Interpretación de chalupa bullerenguera por el grupo Tonada.",
+              "sourceUrl": "https://www.youtube.com/watch?v=NNXxk55YH3A",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "fandango-de-lengua",
@@ -2318,8 +2345,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Ayarachi",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Sikuri / Sikuriada. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Llaq'ulla — Música y danza Ayarachi",
+              "channel": "Angel Romero Pacheco / Cine y Sonido",
+              "youtubeId": "aGXJ6LYLjfQ",
+              "source": "Registro audiovisual de músicos ayarachi de Cusco, Perú.",
+              "sourceUrl": "https://www.youtube.com/watch?v=aGXJ6LYLjfQ",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
