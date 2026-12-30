@@ -86,6 +86,7 @@ function render(){
  const history=sub.history||sub.historicalContext||sub.culturalContext||"";
  const historyParts=[[t().historyLabel,history],[t().originLabel,sub.origin],[t().evolutionLabel,sub.evolution],[t().characteristicsLabel,sub.characteristics],[t().instrumentsLabel,sub.instruments],[t().rootsLabel,sub.roots]].filter(x=>x[1]);
  $("subgenre-history").innerHTML=historyParts.length?historyParts.map(([h,v])=>'<h3>'+safe(h)+'</h3><p>'+safe(v)+'</p>').join(""):'<p>'+safe(t().historyPending)+'</p>';
+ if(sub.classificationNote){$("subgenre-history").innerHTML='<p class="sound-note">'+safe(sub.classificationNote)+'</p>'+$("subgenre-history").innerHTML;}
  const sourceItems=Array.isArray(sub.sources)?sub.sources.filter(src=>/^https:\/\//i.test(String(src.url||""))):[];
  $("subgenre-history").innerHTML+=(sourceItems.length?'<h3>'+safe(t().sources)+'</h3><ul class="sound-sources">'+sourceItems.map(src=>'<li><a href="'+safe(src.url)+'" target="_blank" rel="noopener noreferrer">'+safe(src.title)+' — '+safe(src.publisher)+'</a></li>').join("")+'</ul>':"");
  const variants=Array.isArray(sub.variants)?sub.variants:[];
