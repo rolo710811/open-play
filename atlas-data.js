@@ -2076,7 +2076,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "yuba",
           "name": "Yubá",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Bomba puertorriqueña. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Yubá es uno de los estilos rítmicos y danzarios conservados dentro de la tradición de la Tumba Francesa cubana. Su práctica combina percusión, canto y danza; no debe confundirse con el yubá de la bomba puertorriqueña.",
           "videos": [
             {
               "title": "Yubá — Bomba puertorriqueña | Escuela Cultural GPR",
@@ -2095,7 +2095,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La Tumba Francesa llegó al oriente de Cuba con personas haitianas que migraron a la isla durante y después de la revolución haitiana de finales del siglo XVIII. Allí se desarrolló una tradición comunitaria que enlaza herencias afrohaitianas con elementos de bailes franceses. El yubá es uno de los estilos que continúan interpretándose dentro de esta práctica, junto con el masón. Las sociedades de Tumba Francesa han sido fundamentales para transmitir repertorios, cantos, danzas y conocimientos de generación en generación.",
+          "origin": "Oriente de Cuba, especialmente las comunidades vinculadas históricamente a la migración haitiana y a las sociedades de Tumba Francesa.",
+          "evolution": "Tras la abolición de la esclavitud en Cuba, las sociedades se establecieron también en centros urbanos. Hoy la tradición se mantiene mediante agrupaciones comunitarias y presentaciones que conservan sus formas de canto, percusión y danza.",
+          "characteristics": "Canto dirigido por un solista, respuesta coral, percusión de tambores y danza colectiva. En el yubá, la improvisación danzada y el carácter rítmico de los tambores tienen un papel destacado.",
+          "instruments": "Tumbas o tambores de madera de distintos registros, catá —idiófono de madera— y chachás o sonajeros metálicos; participan cantante principal, coro y bailarines.",
+          "roots": "Herencias afrohaitianas, tradiciones de África occidental y central y elementos de bailes franceses reelaborados en el oriente cubano.",
+          "sources": [
+            {
+              "title": "La Tumba Francesa",
+              "publisher": "UNESCO — Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/la-tumba-francesa-00052"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "holande",
@@ -2126,7 +2140,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "bomba-tradicional",
           "name": "Bomba tradicional",
           "kind": "variant",
-          "description": "Forma o variante musical asociada a Bomba puertorriqueña; la ficha ampliará su contexto local y sus diferencias regionales.",
+          "description": "Tradición musical y danzaria afro-puertorriqueña basada en el diálogo entre tambor, canto y movimiento. El término reúne numerosos patrones rítmicos y prácticas regionales; no designa un único ritmo.",
           "videos": [
             {
               "title": "Bomba with Rafael Cepeda and Caridad Brenes",
@@ -2161,7 +2175,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La bomba se formó en comunidades afrodescendientes de Puerto Rico durante el periodo colonial, especialmente en entornos costeros y de plantación. Fue espacio de expresión colectiva, memoria, celebración y resistencia. Su transmisión familiar y comunitaria mantuvo viva una práctica en la que el baile no acompaña simplemente a la música: interviene en su desarrollo, porque el tambor principal responde a los gestos improvisados de quien baila. Las comunidades preservan diferentes ritmos y estilos, por lo que no existe una única forma de interpretar la bomba.",
+          "origin": "Puerto Rico, con focos históricos en comunidades costeras y presencia actual en toda la isla y en la diáspora puertorriqueña.",
+          "evolution": "De práctica comunitaria transmitida entre generaciones pasó también a escenarios, talleres y proyectos de revitalización cultural. Agrupaciones contemporáneas incorporan nuevas armonías y formatos sin abandonar el diálogo entre bailador, cantante y percusión.",
+          "characteristics": "Canto responsorial; improvisación; interacción directa entre bailador y tambor primo o subidor; patrones rítmicos regionales; participación comunitaria. La persona que baila propone piquetes y el tambor responde.",
+          "instruments": "Barriles de bomba de distintos registros —primo o subidor y buleador/seguidora—, cuá o fuá y maracas; la instrumentación puede variar por región y agrupación.",
+          "roots": "Herencias musicales de África occidental y central reelaboradas en Puerto Rico durante la colonia; intercambios afrocaribeños y continuidad de prácticas comunitarias.",
+          "sources": [
+            {
+              "title": "Bomba and Plena: Shared Traditions — Distinct Rhythms",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/puerto-rican-bomba-plena-shared-traditions-distinct-rhythms/latin-world/music/article/smithsonian"
+            },
+            {
+              "title": "Modesto Cepeda — National Heritage Fellow",
+              "publisher": "National Endowment for the Arts",
+              "url": "https://www.arts.gov/honors/heritage/modesto-cepeda"
+            },
+            {
+              "title": "Bomba Drum — National Museum of American History",
+              "publisher": "Smithsonian Institution",
+              "url": "https://www.americanhistory.si.edu/ne/collections/object/nmah_681731"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ]
     },
@@ -2181,7 +2219,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "plena-tradicional",
           "name": "Plena tradicional",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Plena. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Expresión musical afro-puertorriqueña de carácter narrativo, sostenida por panderetas y canto colectivo. Se conoce como «periódico cantado» por su capacidad de contar noticias, sucesos y asuntos de la vida cotidiana.",
           "videos": [
             {
               "title": "Plena unplugged with Tito Matos",
@@ -2200,7 +2238,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La plena se desarrolló en las ciudades costeras de Puerto Rico, especialmente en el entorno de Ponce y Mayagüez, alrededor del cambio del siglo XIX al XX. Sus canciones narran acontecimientos locales, comentarios sociales y experiencias de la comunidad. La alternancia entre coplas solistas y estribillos colectivos permitió que las letras circularan y se actualizaran con cada generación. Aunque comparte raíces afrocaribeñas y algunos contextos históricos con la bomba, posee una estructura rítmica e instrumental propia.",
+          "origin": "Costa sur y oeste de Puerto Rico, con especial vínculo histórico con Ponce y Mayagüez; posteriormente se difundió por la isla y la diáspora.",
+          "evolution": "En el siglo XX pasó de los espacios populares y comunitarios a conjuntos urbanos, grabaciones y escenarios. Las agrupaciones actuales combinan la pandereta tradicional con bajo, metales, cuatro, guitarra y otros recursos, manteniendo el carácter narrativo.",
+          "characteristics": "Ritmo de base reconocible; conjunto de panderetas con funciones diferenciadas; coplas narrativas y estribillos responsoriales; sátira, comentario social y memoria de acontecimientos cotidianos.",
+          "instruments": "Panderetas o panderos de varios tamaños —requinto, segundo y seguidor— y güiro; según el conjunto, cuatro, guitarra, acordeón, bajo o instrumentos de viento.",
+          "roots": "Tradiciones afro-puertorriqueñas y afrocaribeñas, canto responsorial y prácticas musicales urbanas de trabajadores y comunidades costeras.",
+          "sources": [
+            {
+              "title": "Bomba and Plena: Shared Traditions — Distinct Rhythms",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/puerto-rican-bomba-plena-shared-traditions-distinct-rhythms/latin-world/music/article/smithsonian"
+            },
+            {
+              "title": "Plena, the People’s Newspaper",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/plena-peoples-newspaper-puerto-rican-classroom/music/tools-for-teaching/smithsonian"
+            },
+            {
+              "title": "Juan Gutiérrez — National Heritage Fellow",
+              "publisher": "National Endowment for the Arts",
+              "url": "https://www.arts.gov/honors/heritage/juan-gutierrez"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "plena-moderna",
@@ -2543,7 +2605,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "mason",
           "name": "Masón",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tumba francesa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Masón es uno de los estilos de canto y danza de la Tumba Francesa cubana. Su carácter paródico dialoga históricamente con los bailes de salón franceses, dentro de una tradición afrohaitiana desarrollada en Cuba.",
           "videos": [
             {
               "title": "La Tumba Francesa",
@@ -2554,7 +2616,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La Tumba Francesa se estableció en el oriente de Cuba a partir de la llegada de personas haitianas desplazadas por los acontecimientos revolucionarios de la década de 1790. En la isla, las comunidades combinaron prácticas musicales de raíz africana con referencias de danzas francesas. El masón se conserva como uno de los estilos interpretados por las sociedades de Tumba Francesa y se caracteriza por su relación lúdica con los bailes de salón europeos.",
+          "origin": "Oriente de Cuba, en las sociedades comunitarias de Tumba Francesa vinculadas a la historia de la migración haitiana.",
+          "evolution": "La tradición pasó de las comunidades de origen a sociedades organizadas en distintas ciudades del este cubano. Aunque hoy solo algunos estilos se interpretan regularmente, el masón permanece como parte del repertorio transmitido por sus agrupaciones.",
+          "characteristics": "Canto y danza colectiva; diálogo entre solista y coro; percusión de tambores; gestualidad coreográfica que parodia o reinterpreta bailes de salón franceses.",
+          "instruments": "Tumbas o tambores, catá de madera y chachás metálicos, junto con la voz del composé y el coro.",
+          "roots": "Músicas afrohaitianas y tradiciones de África occidental y central en contacto con danzas francesas del periodo colonial.",
+          "sources": [
+            {
+              "title": "La Tumba Francesa",
+              "publisher": "UNESCO — Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/la-tumba-francesa-00052"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ]
     },
