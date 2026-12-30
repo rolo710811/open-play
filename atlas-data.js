@@ -175,14 +175,16 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "DJ NIETO",
               "youtubeId": "VNyeaMfhBwU",
               "source": "Canal del creador; selección de merengue típico.",
-              "language": "es"
+              "language": "es",
+              "sourceUrl": "https://www.youtube.com/watch?v=VNyeaMfhBwU"
             },
             {
               "title": "Merengue TIPICO Mix Vol 1. en vivo",
               "channel": "DJ ADONI",
               "youtubeId": "lSBkfKaV94w",
               "source": "Canal del creador; repertorio de merengue típico.",
-              "language": "es"
+              "language": "es",
+              "sourceUrl": "https://www.youtube.com/watch?v=lSBkfKaV94w"
             }
           ],
           "curationStatus": "curated"
@@ -229,7 +231,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "UNESCO",
               "youtubeId": "C_UkJ3meWII",
               "source": "UNESCO · Patrimonio Cultural Inmaterial (2019).",
-              "language": "en"
+              "language": "en",
+              "sourceUrl": "https://www.youtube.com/watch?v=C_UkJ3meWII"
             }
           ],
           "curationStatus": "curated"
@@ -425,14 +428,16 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "UNESCO en español",
               "youtubeId": "drDF59tvcZ0",
               "source": "UNESCO · Patrimonio Cultural Inmaterial (2008).",
-              "language": "es"
+              "language": "es",
+              "sourceUrl": "https://www.youtube.com/watch?v=drDF59tvcZ0"
             },
             {
               "title": "The Samba de Roda of Recôncavo of Bahia",
               "channel": "UNESCO",
               "youtubeId": "lIN-EIs4VzE",
               "source": "UNESCO · Representative List (2008).",
-              "language": "en"
+              "language": "en",
+              "sourceUrl": "https://www.youtube.com/watch?v=lIN-EIs4VzE"
             }
           ],
           "curationStatus": "curated"
@@ -1372,7 +1377,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "UNESCO",
               "youtubeId": "MIS71R5rOsk",
               "source": "UNESCO · Patrimonio Cultural Inmaterial (2015).",
-              "language": "en"
+              "language": "en",
+              "sourceUrl": "https://www.youtube.com/watch?v=MIS71R5rOsk"
             }
           ],
           "curationStatus": "curated"
