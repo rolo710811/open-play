@@ -401,7 +401,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "merengue-tipico",
           "name": "Merengue típico",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Merengue. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Tradición bailable dominicana también conocida como merengue cibaeño o perico ripiao. Su sonido característico combina acordeón, tambora y güira, con variantes regionales y aportes de otros instrumentos.",
           "videos": [
             {
               "title": "TIPICO LIVE VOL.2 | Merengue Típico / Clásicos del merengue en vivo",
@@ -421,22 +421,27 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated",
-          "history": "El merengue típico, también llamado merengue cibaeño, se desarrolló en el norte de la República Dominicana, especialmente en la región del Cibao. Su historia combina prácticas rurales, baile social y repertorios transmitidos entre músicos y comunidades. El acordeón se convirtió en uno de sus timbres más reconocibles, acompañado por tambora y güira.",
-          "origin": "Región del Cibao, en el norte de la República Dominicana.",
-          "evolution": "Las agrupaciones tradicionales evolucionaron en instrumentación, grabación y repertorio, pero el formato de acordeón, tambora y güira continúa siendo un referente. La tradición se mantiene en fiestas, bailes y festivales.",
-          "characteristics": "Pulso vivo y bailable; melodías de acordeón; patrones de tambora y güira; improvisación y variaciones regionales; repertorio instrumental y cantado.",
-          "instruments": "Acordeón diatónico, tambora dominicana y güira; pueden añadirse bajo, saxofón y otros instrumentos según la agrupación.",
-          "roots": "Músicas populares dominicanas y tradiciones de baile del Cibao; intercambios afrocaribeños y europeos.",
+          "history": "El merengue típico se consolidó en la región del Cibao durante el siglo XIX. Sus primeras formaciones utilizaron instrumentos de cuerda pulsada, tambora y güiro; la llegada del acordeón en la segunda mitad del siglo XIX transformó profundamente su timbre. Aunque en sus inicios fue asociado con sectores rurales y populares, terminó ocupando un lugar central en la identidad musical dominicana. La tradición se transmite mediante músicos, bailes, fiestas y repertorios locales.",
+          "origin": "Región del Cibao, en el norte de la República Dominicana, con difusión posterior por el país y comunidades dominicanas en el exterior.",
+          "evolution": "El acordeón pasó a ocupar un papel melódico principal. En el siglo XX se sumaron saxofón, bajo eléctrico y otros recursos, sin desplazar el núcleo de acordeón, tambora y güira. Las interpretaciones actuales mantienen la improvisación y el pulso bailable, con diferencias entre generaciones y regiones.",
+          "characteristics": "Pulso rápido y enérgico; melodías de acordeón; patrones de tambora y güira; improvisación instrumental y vocal; letras coloquiales y repertorio asociado a baile y celebración.",
+          "instruments": "Acordeón diatónico, tambora de doble parche y güira; según el conjunto, saxofón alto, bajo eléctrico, congas o marímbula.",
+          "roots": "Mestizaje musical dominicano con aportes africanos y europeos, prácticas rurales del Cibao y evolución de bailes de pareja del siglo XIX.",
           "sources": [
             {
-              "title": "La música y el baile del merengue en la República Dominicana",
-              "publisher": "UNESCO",
-              "url": "https://ich.unesco.org/es/RL/la-msica-y-el-baile-del-merengue-en-la-repblica-dominicana-01162"
+              "title": "Music and dance of the merengue in the Dominican Republic",
+              "publisher": "UNESCO — Intangible Cultural Heritage",
+              "url": "https://ich.unesco.org/en/RL/music-and-dance-of-the-merengue-in-the-dominican-republic-01162"
             },
             {
-              "title": "From Radio Guarachita to El Tieto eShow: Bachata’s Imagined Communities",
-              "publisher": "Latin American Research Review · Cambridge University Press",
-              "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57"
+              "title": "Merengue and Bachata",
+              "publisher": "Oxford Bibliographies in Latino Studies",
+              "url": "https://academic.oup.com/reference/62380/reference-article-abstract/554995770"
+            },
+            {
+              "title": "Merengue Típico from the Dominican Republic",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/merengue-tipico-from-the-dominican-republic/world/music/album/smithsonian"
             }
           ],
           "editorialStatus": "documented-first-pass"
@@ -2520,7 +2525,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "changui-guantanamero",
           "name": "Changüí guantanamero",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Changüí. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Expresión musical campesina del oriente de Cuba, especialmente de Guantánamo. Combina tres, marímbula, bongó, güiro y maracas con canto improvisado, coplas y montuno.",
           "videos": [
             {
               "title": "Changüí Majadero — Cuban Roots Music from California",
@@ -2531,13 +2536,37 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El changüí se desarrolló en el entorno rural de Guantánamo durante el siglo XIX, en un paisaje cultural marcado por comunidades campesinas y migraciones caribeñas, incluidas las haitianas. Sus prácticas familiares y comunitarias lo vinculan con otras músicas orientales como el nengón y el kiribá. Su relación con el son cubano es estrecha, aunque conserva un lenguaje rítmico, instrumental y vocal propio. La tradición continúa transmitiéndose mediante músicos portadores, agrupaciones locales y espacios de memoria musical.",
+          "origin": "Provincia de Guantánamo, en el extremo oriental de Cuba; especialmente comunidades rurales y cafetales de la región.",
+          "evolution": "Del formato campesino y familiar surgieron conjuntos organizados que llevaron el changüí a escenarios y festivales. La práctica contemporánea conserva el tres y la marímbula, mientras músicos de Cuba y la diáspora realizan nuevos diálogos sin borrar su procedencia local.",
+          "characteristics": "Compás binario; alternancia de copla y montuno; improvisación vocal; diálogo entre solista y coro; ritmo sincopado y una base instrumental que sostiene el baile.",
+          "instruments": "Tres cubano, marímbula, bongó, güiro y maracas; pueden aparecer otros apoyos según el conjunto.",
+          "roots": "Tradiciones campesinas del oriente cubano y cruces culturales del Caribe oriental, incluidas influencias afrocaribeñas y migraciones haitianas.",
+          "sources": [
+            {
+              "title": "Changüí, nengón y mucho más. Las músicas tradicionales en Guantánamo, Cuba",
+              "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+              "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/view/2838"
+            },
+            {
+              "title": "Homegrown Plus: Changüí Majadero",
+              "publisher": "Library of Congress — Folklife Today",
+              "url": "https://blogs.loc.gov/folklife/2022/01/homegrown-plus-chang-majadero/"
+            },
+            {
+              "title": "Festival Recordings: Grupo Changüí de Guantánamo",
+              "publisher": "Smithsonian Institution",
+              "url": "https://www.si.edu/object/archives/components/sova-cfch-sff-1989-ref611"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "changui-de-conjunto",
           "name": "Changüí de conjunto",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Changüí. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Formato de conjunto que interpreta y proyecta el changüí de Guantánamo. Se refiere principalmente a una configuración de músicos y a una forma de presentar la tradición, no necesariamente a un subgénero musical independiente.",
           "videos": [
             {
               "title": "Changüí de Guantánamo — National Changüí Festival",
@@ -2548,7 +2577,37 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La interpretación en conjuntos organizados permitió llevar el changüí desde sus espacios rurales y comunitarios a escenarios, festivales y grabaciones. Un hito documentado es la organización de Grupo Changüí de Guantánamo en 1945 por los hermanos Veranes. Estas agrupaciones han contribuido a conservar repertorios y estilos locales, al tiempo que los presentan a nuevas audiencias.",
+          "origin": "Guantánamo, Cuba, con proyección posterior a otras ciudades cubanas y a circuitos internacionales de música tradicional.",
+          "evolution": "Los conjuntos contemporáneos mantienen los instrumentos y estructuras centrales del changüí, aunque pueden adaptar amplificación, arreglos y formatos escénicos. La categoría describe una práctica de conjunto; sus límites con el changüí tradicional son flexibles.",
+          "characteristics": "Ensamble centrado en el tres, la marímbula y la percusión; canto de copla y montuno; improvisación; intercambio entre solista y coro; repertorio ligado a la tradición guantanamera.",
+          "instruments": "Tres, marímbula, bongó, güiro y maracas; la dotación exacta depende de cada agrupación.",
+          "roots": "Changüí rural guantanamero, tradiciones campesinas del oriente cubano y redes comunitarias de transmisión musical.",
+          "sources": [
+            {
+              "title": "Changüí, nengón y mucho más. Las músicas tradicionales en Guantánamo, Cuba",
+              "publisher": "Instituto Nacional de Antropología e Historia (INAH)",
+              "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/view/2838"
+            },
+            {
+              "title": "Homegrown Plus: Changüí Majadero",
+              "publisher": "Library of Congress — Folklife Today",
+              "url": "https://blogs.loc.gov/folklife/2022/01/homegrown-plus-chang-majadero/"
+            },
+            {
+              "title": "Festival Recordings: Grupo Changüí de Guantánamo",
+              "publisher": "Smithsonian Institution",
+              "url": "https://www.si.edu/object/archives/components/sova-cfch-sff-1989-ref611"
+            },
+            {
+              "title": "Changüí: The Sound of Guantánamo",
+              "publisher": "SAMA: Music + Art",
+              "url": "https://samamusicarts.org/artist-listings/chang-the-sound-of-guantnamo"
+            }
+          ],
+          "editorialStatus": "documented-first-pass",
+          "classificationNote": "Esta ficha describe un formato de interpretación y transmisión. No se presenta como una clasificación musicológica universalmente aceptada."
         }
       ]
     },
