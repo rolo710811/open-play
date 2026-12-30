@@ -1305,8 +1305,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Méringue lente",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Méringue haitiana. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Haïti Chérie — Méringue",
+              "channel": "Ti Band L'avenir",
+              "youtubeId": "21SbauKy_fA",
+              "source": "Grabación identificada por el distribuidor como méringue haitiana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=21SbauKy_fA",
+              "language": "fr"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "meringue-carnavalesca",
@@ -1421,8 +1430,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Changüí guantanamero",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Changüí. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Changüí Majadero — Cuban Roots Music from California",
+              "channel": "Library of Congress",
+              "youtubeId": "bRsvGNEoLKU",
+              "source": "Library of Congress · músicos formados en la tradición changüí de Guantánamo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=bRsvGNEoLKU",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "changui-de-conjunto",
@@ -1781,8 +1799,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Parranda tradicional",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Parranda garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Traditional Garifuna drumming — Paranda with Warasa",
+              "channel": "Warasa Garifuna Drum School",
+              "youtubeId": "0rBEywJ5NAc",
+              "source": "Interpretación tradicional de paranda con músicos de Punta Gorda, Belice.",
+              "sourceUrl": "https://www.youtube.com/watch?v=0rBEywJ5NAc",
+              "language": "en"
+            },
+            {
+              "title": "Awante at Lebeha — Traditional Garifuna dance music",
+              "channel": "Neuma Records · Official Artist Channel",
+              "youtubeId": "zp-eplf9nHQ",
+              "source": "Medley punta-paranda interpretado por jóvenes percusionistas garífunas en Hopkins, Belice.",
+              "sourceUrl": "https://www.youtube.com/watch?v=zp-eplf9nHQ",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "hunguhungu",
@@ -2366,8 +2401,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Maracatu nação",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Maracatu. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Maracatu Nação Pernambuco — Noite para os Tambores Silenciosos de Olinda (Carnaval 2025)",
+              "channel": "Maracatu Nação Pernambuco",
+              "youtubeId": "_yg6SO9mQiE",
+              "source": "Registro audiovisual del colectivo Maracatu Nação Pernambuco.",
+              "sourceUrl": "https://www.youtube.com/watch?v=_yg6SO9mQiE",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "maracatu-rural",
