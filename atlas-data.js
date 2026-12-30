@@ -633,8 +633,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Tango instrumental",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tango. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Astor Piazzolla — Libertango",
+              "channel": "Astor Piazzolla Oficial",
+              "youtubeId": "mdGE8gyKB6c",
+              "source": "Video musical oficial publicado por Universal Music Argentina.",
+              "sourceUrl": "https://www.youtube.com/watch?v=mdGE8gyKB6c",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "milonga-rioplatense",
@@ -1974,8 +1983,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Hunguhungu",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Parranda garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Garifuna Fedu — Club de Umadagu & Darawamei",
+              "channel": "Love Garifuna Culture",
+              "youtubeId": "8U7ppLRSLbg",
+              "source": "Registro de hunguhungu o fedu, danza circular tradicional garífuna.",
+              "sourceUrl": "https://www.youtube.com/watch?v=8U7ppLRSLbg",
+              "language": "en"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
