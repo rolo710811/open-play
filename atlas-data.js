@@ -138,8 +138,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Son de conjunto",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Son cubano. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Septeto Santiaguero — Hay un run run",
+              "channel": "Expresión Latina",
+              "youtubeId": "xRECifXcfEw",
+              "source": "Grabación del Septeto Santiaguero, conjunto contemporáneo dedicado al son cubano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=xRECifXcfEw",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -1687,8 +1696,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Méringue carnavalesca",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Méringue haitiana. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Barikad Crew — Tann Jou Pa w! (Kanaval 2017)",
+              "channel": "kompagrooves",
+              "youtubeId": "EoXuRTKSpbY",
+              "source": "Canción del repertorio de méringues carnavalesques del carnaval haitiano 2017.",
+              "sourceUrl": "https://www.youtube.com/watch?v=EoXuRTKSpbY",
+              "language": "ht"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -2145,8 +2163,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Tamborito norteño",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tamborito. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Tambor Norte — ejemplo de la modalidad norteña del tamborito",
+              "channel": "Registro didáctico de ritmos panameños",
+              "youtubeId": "_OCZiVIgXt8",
+              "source": "Ejemplo identificado como Tambor Norte en material didáctico sobre ritmos y danzas de Panamá.",
+              "sourceUrl": "https://pdfcoffee.com/ritmos-latinoamericanospdf-5-pdf-free.html",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "tamborito-darienita",
@@ -2391,8 +2418,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Son de mayordomía",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Son istmeño. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "La Tortuga — Son istmeño tradicional (1979)",
+              "channel": "IIET audiovisual",
+              "youtubeId": "8JA2Wq4vPDA",
+              "source": "Grabación de la Fonoteca del INAH reseñada por el Instituto de Investigación en Etnomusicología; el disco documenta fiestas de mayordomía del Istmo Oaxaqueño.",
+              "sourceUrl": "https://www.youtube.com/watch?v=8JA2Wq4vPDA",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -2735,8 +2771,18 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Chamamé orillero",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Chamamé. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "El Carancho Orillero — El Tirabuzón (extracto)",
+              "channel": "Alberto Maza",
+              "youtubeId": "o9UTgMoUz50",
+              "startSeconds": 1978,
+              "source": "Compilación de 15 versiones del chamamé El Tirabuzón; el segmento enlazado corresponde a El Carancho Orillero.",
+              "sourceUrl": "https://www.youtube.com/watch?v=o9UTgMoUz50",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
@@ -3063,8 +3109,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Carimbó praieiro",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Carimbó. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Silvan Galvão — Filho do Rio",
+              "channel": "Silvan Galvão",
+              "youtubeId": "a-NdeTWT93Q",
+              "source": "Selección educativa de carimbós del Pará. La clasificación específica como praieiro queda sujeta a validación regional.",
+              "sourceUrl": "https://fruturos.museudoamanha.org.br/wp-content/uploads/2022/07/FRUTUROS-EDUCATIVO_3a6.pdf",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Guerreira Surara — Suraras do Tapajós",
+              "channel": "Suraras do Tapajós",
+              "youtubeId": "r8xQjqCG-c8",
+              "source": "Selección educativa de carimbós del Pará; agrupación de mujeres indígenas del Tapajós.",
+              "sourceUrl": "https://fruturos.museudoamanha.org.br/wp-content/uploads/2022/07/FRUTUROS-EDUCATIVO_3a6.pdf",
+              "language": "pt-BR"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "carimbo-pastoril",
@@ -3373,8 +3436,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Tonada urbana",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Tonada chilena. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Tonada — Sírveme el Café, Pabla",
+              "channel": "Tonada",
+              "youtubeId": "949ynbaTGI0",
+              "source": "Concierto seleccionado por el Ministerio de Cultura de Chile en una convocatoria de música popular y urbana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=949ynbaTGI0",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         }
       ]
     },
