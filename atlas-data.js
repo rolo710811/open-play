@@ -180,6 +180,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "videos": [],
           "curationStatus": "pending"
         }
+      ],
+      "sources": [
+        {
+          "title": "Music and dance of Dominican Bachata",
+          "publisher": "UNESCO",
+          "url": "https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514"
+        }
       ]
     },
     {
@@ -322,6 +329,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Samba. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [],
           "curationStatus": "pending"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Samba de Roda of the Recôncavo of Bahia",
+          "publisher": "UNESCO",
+          "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-reconcavo-of-bahia-00101"
         }
       ]
     },
@@ -498,6 +512,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "videos": [],
           "curationStatus": "pending"
         }
+      ],
+      "sources": [
+        {
+          "title": "Tango",
+          "publisher": "UNESCO",
+          "url": "https://ich.unesco.org/en/RL/tango-00258"
+        }
       ]
     },
     {
@@ -592,6 +613,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "videos": [],
           "curationStatus": "pending"
         }
+      ],
+      "sources": [
+        {
+          "title": "Candombe and its socio-cultural space: a community practice",
+          "publisher": "UNESCO",
+          "url": "https://ich.unesco.org/en/RL/candombe-and-its-socio-cultural-space-a-community-practice-00182"
+        }
       ]
     },
     {
@@ -647,6 +675,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [],
           "curationStatus": "pending"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Joropo in Venezuela",
+          "publisher": "UNESCO",
+          "url": "https://ich.unesco.org/en/RL/joropo-in-venezuela-02092"
         }
       ]
     },
@@ -909,6 +944,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "videos": [],
           "curationStatus": "pending"
         }
+      ],
+      "sources": [
+        {
+          "title": "Mariachi, string music, song and trumpet",
+          "publisher": "UNESCO",
+          "url": "https://ich.unesco.org/en/RL/mariachi-string-music-song-and-trumpet-00575"
+        }
       ]
     },
     {
@@ -958,6 +1000,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Marimba tradicional. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [],
           "curationStatus": "pending"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador",
+          "publisher": "UNESCO",
+          "url": "https://ich.unesco.org/en/RL/marimba-music-traditional-chants-and-dances-from-the-colombia-south-pacific-region-01099"
         }
       ]
     },
@@ -1183,6 +1232,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Punto guajiro. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [],
           "curationStatus": "pending"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Punto",
+          "publisher": "UNESCO",
+          "url": "https://ich.unesco.org/en/RL/punto-cubano-01297"
         }
       ]
     },
@@ -2030,6 +2086,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "videos": [],
           "curationStatus": "pending"
         }
+      ],
+      "sources": [
+        {
+          "title": "Frevo, performing arts of the Carnival of Recife",
+          "publisher": "UNESCO",
+          "url": "https://ich.unesco.org/en/RL/frevo-performing-arts-of-the-carnival-of-recife-00603"
+        }
       ]
     },
     {
@@ -2114,6 +2177,13 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Carimbó é manifestação cultural transmitida entre gerações nas comunidades do Pará",
+          "publisher": "Ministério da Cultura do Brasil",
+          "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/carimbo-e-manifestacao-cultural-transmitida-entre-geracoes-nas-comunidades-do-para/"
         }
       ]
     },
