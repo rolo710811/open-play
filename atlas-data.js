@@ -30,26 +30,113 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "salsa-dura",
           "name": "Salsa dura",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Salsa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Corriente de la salsa clásica asociada al sonido urbano y contundente desarrollado entre Nueva York y el Caribe durante las décadas de 1960 y 1970. Sus arreglos priorizan la fuerza rítmica, la improvisación y una sección de metales incisiva.",
           "videos": [
             {
-              "title": "Fania All Stars — Our Latin Thing (Nuestra Cosa Latina)",
-              "channel": "Fania Records",
-              "youtubeId": "W5LAEYGuERo",
-              "source": "Documental musical oficial sobre la explosión de la salsa neoyorquina de los años setenta.",
-              "sourceUrl": "https://www.youtube.com/watch?v=W5LAEYGuERo",
-              "language": "en"
+              "title": "Héctor Lavoe — Periódico de Ayer",
+              "channel": "Fania Records · Official",
+              "youtubeId": "qYkpURie5cU",
+              "source": "Publicado originalmente en De Ti Depende (1976); composición de Tite Curet Alonso.",
+              "sourceUrl": "https://www.youtube.com/watch?v=qYkpURie5cU",
+              "language": "es"
             },
             {
-              "title": "Fania All Stars — Estrellas de Fania (Our Latin Thing)",
-              "channel": "Fania Records",
-              "youtubeId": "7xfLjpNcS3Q",
-              "source": "Video musical oficial del archivo de Fania Records.",
-              "sourceUrl": "https://www.youtube.com/watch?v=7xfLjpNcS3Q",
+              "title": "Willie Colón & Héctor Lavoe — La Murga",
+              "channel": "Fania Records · Official",
+              "youtubeId": "XKCD99urScc",
+              "source": "Publicado originalmente en Asalto Navideño (1971).",
+              "sourceUrl": "https://www.youtube.com/watch?v=XKCD99urScc",
+              "language": "es"
+            },
+            {
+              "title": "Willie Colón & Héctor Lavoe — El Día de Mi Suerte",
+              "channel": "Fania Records · Official",
+              "youtubeId": "wumg6K7LeC8",
+              "source": "Publicado originalmente en Lo Mato (1973).",
+              "sourceUrl": "https://www.youtube.com/watch?v=wumg6K7LeC8",
+              "language": "es"
+            },
+            {
+              "title": "Willie Colón & Héctor Lavoe — Todo Tiene Su Final",
+              "channel": "Fania Records · Official",
+              "youtubeId": "8lGU2vz0mdU",
+              "source": "Publicado originalmente en Lo Mato (1973).",
+              "sourceUrl": "https://www.youtube.com/watch?v=8lGU2vz0mdU",
+              "language": "es"
+            },
+            {
+              "title": "Willie Colón & Héctor Lavoe — Che Che Cole",
+              "channel": "Fania Records · Official",
+              "youtubeId": "s-jhq7HOSyY",
+              "source": "Publicado originalmente en Cosa Nuestra (1971).",
+              "sourceUrl": "https://www.youtube.com/watch?v=s-jhq7HOSyY",
+              "language": "es"
+            },
+            {
+              "title": "Willie Colón & Héctor Lavoe — Aguanile",
+              "channel": "Fania Records · Official",
+              "youtubeId": "5BPYFIWNehg",
+              "source": "Publicado originalmente en El Juicio (1972).",
+              "sourceUrl": "https://www.youtube.com/watch?v=5BPYFIWNehg",
+              "language": "es"
+            },
+            {
+              "title": "Willie Colón & Héctor Lavoe — Calle Luna, Calle Sol",
+              "channel": "Fania Records · Official",
+              "youtubeId": "Z7fYCZtaJwo",
+              "source": "Publicado originalmente en Lo Mato (1973).",
+              "sourceUrl": "https://www.youtube.com/watch?v=Z7fYCZtaJwo",
+              "language": "es"
+            },
+            {
+              "title": "Celia Cruz & Johnny Pacheco — Quimbara",
+              "channel": "Fania Records · Official",
+              "youtubeId": "q19yu1m43VM",
+              "source": "Visualizador oficial del álbum Celia & Johnny (1974).",
+              "sourceUrl": "https://www.youtube.com/watch?v=q19yu1m43VM",
+              "language": "es"
+            },
+            {
+              "title": "Héctor Lavoe — El Cantante",
+              "channel": "Fania Records · Official",
+              "youtubeId": "BNo0vkEYWRc",
+              "source": "Publicado originalmente en Comedia (1978); composición de Rubén Blades.",
+              "sourceUrl": "https://www.youtube.com/watch?v=BNo0vkEYWRc",
+              "language": "es"
+            },
+            {
+              "title": "Willie Colón & Héctor Lavoe — Juanito Alimaña",
+              "channel": "Fania Records · Official",
+              "youtubeId": "pLFtyBfwnJ8",
+              "source": "Publicado originalmente en Vigilante (1983); composición de Tite Curet Alonso.",
+              "sourceUrl": "https://www.youtube.com/watch?v=pLFtyBfwnJ8",
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "10 official-label videos selected; editorial review in progress",
+          "history": "La salsa dura tomó forma en el ambiente musical latino de Nueva York durante los años sesenta y setenta, sobre una base afrocaribeña en la que el son cubano, la rumba, el mambo y otras tradiciones dialogaron con el jazz y la experiencia de las comunidades puertorriqueñas y latinoamericanas de la ciudad. El sello Fania, fundado en 1964 por Johnny Pacheco y Jerry Masucci, fue decisivo para reunir músicos, grabaciones y escenarios bajo una identidad musical reconocible. La música también expresó la vida del barrio, la migración, la memoria y la afirmación cultural latina. No nació de una sola ciudad ni de un único sello: Fania amplificó y comercializó una práctica musical con raíces anteriores y múltiples protagonistas.",
+          "origin": "Se consolidó especialmente en Nueva York, en diálogo permanente con Cuba, Puerto Rico y otros territorios del Caribe. Su expansión posterior encontró escenas fundamentales en Colombia, Venezuela y otros países latinoamericanos.",
+          "evolution": "En los años sesenta y setenta se caracterizó por conjuntos de gran energía, solos extensos, coros potentes y una presencia marcada de trombones y trompetas. En las décadas siguientes convivió con arreglos más pulidos, nuevas escenas locales y otras corrientes de salsa. El término salsa dura suele describir una estética de interpretación y arreglo, no una clasificación cerrada con fronteras universales.",
+          "characteristics": "Pulso bailable de raíz afrocaribeña; montuno y llamada-respuesta; improvisación vocal e instrumental; secciones de metales incisivas; percusión de alta intensidad; letras que pueden abordar la vida cotidiana, el barrio, el amor, la identidad y la crítica social.",
+          "instruments": "Voz y coro; piano; bajo; congas; bongó; timbales; campana; clave; trombones y trompetas. La instrumentación concreta varía según la orquesta y el arreglo.",
+          "roots": "Son cubano y otras tradiciones afrocubanas; mambo y jazz latino; prácticas musicales puertorriqueñas y caribeñas; experiencias de las comunidades latinas de Nueva York.",
+          "sources": [
+            {
+              "title": "Inventing salsa",
+              "publisher": "United States Patent and Trademark Office",
+              "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/inventing-salsa"
+            },
+            {
+              "title": "Salsa Is More Than Salsa",
+              "publisher": "National Park Service",
+              "url": "https://www.nps.gov/articles/000/salsa-is-more-than-salsa.htm"
+            },
+            {
+              "title": "Fania Records — Official YouTube channel",
+              "publisher": "Fania Records",
+              "url": "https://www.youtube.com/@FaniaRecords"
+            }
+          ]
         },
         {
           "id": "salsa-romantica",
