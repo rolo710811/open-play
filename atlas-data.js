@@ -31,8 +31,25 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Salsa dura",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Salsa. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Fania All Stars — Our Latin Thing (Nuestra Cosa Latina)",
+              "channel": "Fania Records",
+              "youtubeId": "W5LAEYGuERo",
+              "source": "Documental musical oficial sobre la explosión de la salsa neoyorquina de los años setenta.",
+              "sourceUrl": "https://www.youtube.com/watch?v=W5LAEYGuERo",
+              "language": "en"
+            },
+            {
+              "title": "Fania All Stars — Estrellas de Fania (Our Latin Thing)",
+              "channel": "Fania Records",
+              "youtubeId": "7xfLjpNcS3Q",
+              "source": "Video musical oficial del archivo de Fania Records.",
+              "sourceUrl": "https://www.youtube.com/watch?v=7xfLjpNcS3Q",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "salsa-romantica",
@@ -1981,8 +1998,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Polca kyre’y",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Polca paraguaya. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Ejecución de arpa y polca paraguaya — Lucas Saracho y Julio Cristaldo",
+              "channel": "LV16 Multimedio",
+              "youtubeId": "hb94eKi6pEE",
+              "source": "Interpretación en vivo de repertorio tradicional paraguayo con arpa y guitarra.",
+              "sourceUrl": "https://www.youtube.com/watch?v=hb94eKi6pEE",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "polca-syryry",
@@ -2354,8 +2380,17 @@ window.OPENPLAY_SOUND_ATLAS = {
           "name": "Cueca brava tradicional",
           "kind": "variant",
           "description": "Forma, variante o desarrollo regional asociado a Cueca urbana / brava. Su contexto histórico y musical se ampliará con documentación específica.",
-          "videos": [],
-          "curationStatus": "pending"
+          "videos": [
+            {
+              "title": "Los Chileneros — La Cueca Brava 1968 (álbum completo)",
+              "channel": "LaCuecaChilena",
+              "youtubeId": "NY7ZPSLX28o",
+              "source": "Grabación histórica del repertorio de cueca brava de Santiago y Valparaíso.",
+              "sourceUrl": "https://www.youtube.com/watch?v=NY7ZPSLX28o",
+              "language": "es"
+            }
+          ],
+          "curationStatus": "curated"
         },
         {
           "id": "cueca-urbana",
