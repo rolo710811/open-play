@@ -4276,49 +4276,54 @@ window.OPENPLAY_SOUND_ATLAS = {
           "verificationNote": "Lista editorial de diez canciones de intérpretes y agrupaciones variados. Enlaces directos añadidos; pendiente auditoría automática de metadatos y endpoint de inserción y prueba manual de reproducción dentro de OPEN PLAY.",
           "translations": {
             "en": {
-              "description": "A regional form of Colombian Caribbean cumbia associated with the savannas of Córdoba, Sucre and neighboring territories, and with local festivals and musical practices.",
-              "history": "Cumbia sabanera is a regional expression of cumbia from the Colombian Caribbean savannas. It is connected to the musical and festive practices of communities in Córdoba, Sucre and nearby areas. Traditional cumbia in the Colombian Caribbean brings together music, dance and collective participation; local forms differ from one another.",
+              "name": "Cumbia sabanera",
+              "description": "A regional expression of cumbia from the savannas of Colombia’s Caribbean region, linked to festivals and musical practices in Córdoba, Sucre and nearby territories.",
+              "history": "Cumbia sabanera is a regional expression of cumbia from the savannas of Colombia’s Caribbean region. It is connected to the musical and festive practices of communities in Córdoba, Sucre and neighbouring territories. Traditional Colombian Caribbean cumbia brings together music, dance and collective participation; local forms are not identical.",
               "origin": "The savannas of Córdoba and Sucre and nearby areas of the Colombian Caribbean.",
-              "evolution": "The tradition has coexisted with gaita ensembles, brass bands, accordion groups and contemporary formats. Its repertoire is passed on through local festivals, dances and celebrations.",
-              "characteristics": "Drum and percussion patterns; melodies played on gaitas or flutes depending on the ensemble; collective singing and dancing; local rhythmic and formal variations.",
-              "instruments": "Drums, gaitas, caña de millo, maracas and voices; some groups also use accordion and other instruments.",
+              "evolution": "The tradition has coexisted with gaita ensembles, brass bands, accordion groups and contemporary formats. Its repertoire is transmitted through local festivals, dances and celebrations.",
+              "characteristics": "Drum and percussion patterns; gaita or flute melodies depending on the ensemble; singing and collective dancing; local rhythmic and formal variations.",
+              "instruments": "Drums, gaitas, caña de millo, maracas and voices; some groups also include accordion and other instruments.",
               "roots": "Indigenous, African and European practices of the Colombian Caribbean, shaped by specific communities and territories."
             },
             "it": {
-              "description": "Espressione regionale della cumbia dei savani dei Caraibi colombiani, legata alle feste e alle pratiche musicali di Córdoba, Sucre e territori vicini.",
-              "history": "La cumbia sabanera è un’espressione regionale della cumbia dei savani caraibici colombiani. È legata alle pratiche musicali e festive delle comunità di Córdoba, Sucre e aree limitrofe. La cumbia tradizionale dei Caraibi colombiani unisce musica, danza e partecipazione collettiva; le forme locali non sono tutte uguali.",
+              "name": "Cumbia sabanera",
+              "description": "Espressione regionale della cumbia delle savane dei Caraibi colombiani, legata alle feste e alle pratiche musicali di Córdoba, Sucre e territori vicini.",
+              "history": "La cumbia sabanera è un’espressione regionale della cumbia delle savane dei Caraibi colombiani. È legata alle pratiche musicali e festive delle comunità di Córdoba, Sucre e territori limitrofi. La cumbia tradizionale dei Caraibi colombiani riunisce musica, danza e partecipazione collettiva; le forme locali non sono identiche.",
               "origin": "Savane dei dipartimenti di Córdoba e Sucre e aree vicine dei Caraibi colombiani.",
-              "evolution": "La tradizione convive con gruppi di gaitas, bande, formazioni con fisarmonica e gruppi contemporanei. Il repertorio si trasmette attraverso feste, balli e celebrazioni locali.",
-              "characteristics": "Pattern di tamburi e percussioni; melodie di gaitas o flauti secondo il gruppo; canto e ballo collettivi; variazioni ritmiche e formali locali.",
-              "instruments": "Tamburi, gaitas, caña de millo, maracas e voci; alcuni gruppi incorporano fisarmonica e altri strumenti.",
-              "roots": "Pratiche indigene, africane ed europee dei Caraibi colombiani, con caratteristiche proprie delle comunità e dei territori."
+              "evolution": "La tradizione ha convissuto con gruppi di gaitas, bande, fisarmoniche e formazioni contemporanee. Il repertorio si trasmette nelle feste, nei balli e nelle celebrazioni locali.",
+              "characteristics": "Schemi di tamburi e percussioni; melodie di gaitas o flauti secondo il gruppo; canto e danza collettiva; variazioni ritmiche e formali locali.",
+              "instruments": "Tamburi, gaitas, caña de millo, maracas e voci; alcuni gruppi includono anche fisarmonica e altri strumenti.",
+              "roots": "Pratiche indigene, africane ed europee dei Caraibi colombiani, con particolarità comunitarie e territoriali."
             },
             "fr": {
+              "name": "Cumbia sabanera",
               "description": "Expression régionale de la cumbia des savanes des Caraïbes colombiennes, liée aux fêtes et aux pratiques musicales de Córdoba, Sucre et des territoires voisins.",
-              "history": "La cumbia sabanera est une expression régionale de la cumbia des savanes caraïbes colombiennes. Elle est liée aux pratiques musicales et festives des communautés de Córdoba, de Sucre et des régions voisines. La cumbia traditionnelle des Caraïbes colombiennes associe musique, danse et participation collective ; les formes locales ne sont pas identiques.",
-              "origin": "Savanes des départements de Córdoba et de Sucre et régions voisines des Caraïbes colombiennes.",
+              "history": "La cumbia sabanera est une expression régionale de la cumbia des savanes des Caraïbes colombiennes. Elle est liée aux pratiques musicales et festives des communautés de Córdoba, Sucre et des territoires voisins. La cumbia traditionnelle des Caraïbes colombiennes réunit musique, danse et participation collective ; les formes locales ne sont pas identiques.",
+              "origin": "Savanes des départements de Córdoba et de Sucre et zones voisines des Caraïbes colombiennes.",
               "evolution": "La tradition a coexisté avec des ensembles de gaitas, des fanfares, des groupes d’accordéon et des formations contemporaines. Son répertoire se transmet lors des fêtes, des bals et des célébrations locales.",
-              "characteristics": "Motifs de tambours et de percussions ; mélodies de gaitas ou de flûtes selon l’ensemble ; chant et danse collectifs ; variations rythmiques et formelles locales.",
-              "instruments": "Tambours, gaitas, caña de millo, maracas et voix ; certains groupes ajoutent l’accordéon et d’autres instruments.",
-              "roots": "Pratiques autochtones, africaines et européennes des Caraïbes colombiennes, avec des particularités propres aux communautés et aux territoires."
+              "characteristics": "Motifs de tambours et de percussions ; mélodies de gaitas ou de flûtes selon l’ensemble ; chant et danse collective ; variations rythmiques et formelles locales.",
+              "instruments": "Tambours, gaitas, caña de millo, maracas et voix ; certains groupes ajoutent accordéon et autres instruments.",
+              "roots": "Pratiques autochtones, africaines et européennes des Caraïbes colombiennes, avec des particularités communautaires et territoriales."
             },
             "pt-BR": {
-              "description": "Expressão regional da cumbia das savanas do Caribe colombiano, ligada às festas e práticas musicais de Córdoba, Sucre e territórios vizinhos.",
-              "history": "A cumbia sabanera é uma expressão regional da cumbia das savanas caribenhas colombianas. Está relacionada às práticas musicais e festivas de comunidades de Córdoba, Sucre e áreas próximas. A cumbia tradicional do Caribe colombiano reúne música, dança e participação coletiva; suas formas locais não são todas iguais.",
+              "name": "Cumbia sabanera",
+              "description": "Expressão regional da cumbia das savanas do Caribe colombiano, ligada a festas e práticas musicais de Córdoba, Sucre e territórios vizinhos.",
+              "history": "A cumbia sabanera é uma expressão regional da cumbia das savanas do Caribe colombiano. Está ligada às práticas musicais e festivas de comunidades de Córdoba, Sucre e territórios próximos. A cumbia tradicional do Caribe colombiano reúne música, dança e participação coletiva; suas formas locais não são idênticas.",
               "origin": "Savanas dos departamentos de Córdoba e Sucre e áreas próximas do Caribe colombiano.",
               "evolution": "A tradição conviveu com conjuntos de gaitas, bandas, grupos de acordeão e formações contemporâneas. Seu repertório é transmitido em festas, bailes e celebrações locais.",
-              "characteristics": "Padrões de tambores e percussão; melodias de gaitas ou flautas, conforme o conjunto; canto e dança coletivos; variações rítmicas e formais locais.",
+              "characteristics": "Padrões de tambores e percussão; melodias de gaitas ou flautas conforme o conjunto; canto e dança coletiva; variações locais de ritmo e forma.",
               "instruments": "Tambores, gaitas, caña de millo, maracas e vozes; alguns grupos também incorporam acordeão e outros instrumentos.",
-              "roots": "Práticas indígenas, africanas e europeias do Caribe colombiano, com particularidades de cada comunidade e território."
+              "roots": "Práticas indígenas, africanas e europeias do Caribe colombiano, com particularidades comunitárias e territoriais."
             },
             "de": {
-              "description": "Regionale Ausprägung der Cumbia aus den Savannen der kolumbianischen Karibik, verbunden mit Festen und Musikpraktiken in Córdoba, Sucre und angrenzenden Gebieten.",
-              "history": "Cumbia sabanera ist eine regionale Form der Cumbia aus den karibischen Savannen Kolumbiens. Sie steht mit den musikalischen und festlichen Praktiken der Gemeinschaften in Córdoba, Sucre und den Nachbarregionen in Verbindung. Traditionelle Cumbia in der kolumbianischen Karibik vereint Musik, Tanz und gemeinschaftliche Teilnahme; die lokalen Formen unterscheiden sich voneinander.",
+              "name": "Cumbia Sabanera",
+              "description": "Eine regionale Cumbia-Form aus den Savannen der kolumbianischen Karibik, verbunden mit Festen und Musikpraktiken in Córdoba, Sucre und angrenzenden Gebieten.",
+              "history": "Cumbia Sabanera ist eine regionale Ausdrucksform der Cumbia aus den Savannen der kolumbianischen Karibik. Sie ist mit den musikalischen und festlichen Praktiken der Gemeinden in Córdoba, Sucre und benachbarten Gebieten verbunden. Traditionelle Cumbia der kolumbianischen Karibik vereint Musik, Tanz und gemeinschaftliche Teilnahme; die lokalen Formen sind nicht identisch.",
               "origin": "Savannen der Departements Córdoba und Sucre sowie angrenzende Gebiete der kolumbianischen Karibik.",
-              "evolution": "Die Tradition bestand neben Gaita-Ensembles, Blaskapellen, Akkordeongruppen und zeitgenössischen Formationen. Ihr Repertoire wird bei lokalen Festen, Tänzen und Feiern weitergegeben.",
-              "characteristics": "Trommel- und Percussionmuster; Melodien auf Gaitas oder Flöten je nach Ensemble; gemeinschaftlicher Gesang und Tanz; lokale rhythmische und formale Varianten.",
-              "instruments": "Trommeln, Gaitas, Caña de millo, Maracas und Gesang; manche Gruppen ergänzen Akkordeon und weitere Instrumente.",
-              "roots": "Indigene, afrikanische und europäische Praktiken der kolumbianischen Karibik mit Besonderheiten der jeweiligen Gemeinschaften und Regionen."
+              "evolution": "Die Tradition bestand neben Gaita-Ensembles, Blaskapellen, Akkordeongruppen und zeitgenössischen Formationen. Ihr Repertoire wird bei lokalen Festen, Tänzen und Feierlichkeiten weitergegeben.",
+              "characteristics": "Trommel- und Percussionmuster; Gaita- oder Flötenmelodien je nach Ensemble; Gesang und gemeinschaftlicher Tanz; lokale rhythmische und formale Varianten.",
+              "instruments": "Trommeln, Gaitas, Caña de Millo, Maracas und Gesang; einige Gruppen ergänzen Akkordeon und weitere Instrumente.",
+              "roots": "Indigene, afrikanische und europäische Praktiken der kolumbianischen Karibik mit besonderen gemeinschaftlichen und territorialen Ausprägungen."
             }
           }
         },
@@ -4661,49 +4666,54 @@ window.OPENPLAY_SOUND_ATLAS = {
       "description": "Familia de músicas y bailes de origen colombiano que, desde la región Caribe, se transformó en múltiples tradiciones locales por toda América Latina.",
       "translations": {
         "en": {
-          "description": "A family of music and dance traditions originating in Colombia that spread from the Caribbean region and developed into many local forms throughout Latin America.",
-          "history": "Cumbia took shape in Colombia’s Caribbean region in rural, riverside and popular settings through historical encounters among Indigenous, Afro-descendant and European communities. Its genealogy cannot be reduced to one date or place: distinct community processes developed along the Caribbean coast and in port cities such as Cartagena. Music and dance became central to regional festive life.",
-          "origin": "Colombia’s Caribbean coast, later transformed and expanded across many Latin American countries.",
-          "evolution": "During the twentieth century, cumbia moved from traditional gaita-and-drum ensembles to orchestras, commercial recordings and electric formats. From mid-century onward it spread across Latin America, producing national scenes and styles in Mexico, Peru, Argentina, Chile and elsewhere. These transformations do not replace Colombian source traditions; they form a broad universe of local cumbias.",
-          "characteristics": "Binary pulse, repeating percussion patterns, dialogue between melody and drum, and partner dancing. Instrumentation varies: gaitas and drums in traditional formats; accordion, brass, keyboards, bass and drums in modern arrangements.",
+          "name": "Cumbia",
+          "description": "A family of Colombian music and dances that developed in the Caribbean region and transformed into many local traditions across Latin America.",
+          "history": "Cumbia formed in Colombia’s Caribbean region in rural, riverside and popular settings through historical encounters among Indigenous, Afro-descendant and European communities. Its genealogy cannot be reduced to one date or place: different community processes developed along the Caribbean coast and in port cities such as Cartagena. Music and dance became central to regional festive life.",
+          "origin": "Colombia’s Caribbean coast, later spread and transformed in many Latin American countries.",
+          "evolution": "During the twentieth century, cumbia moved from traditional gaita-and-drum ensembles to orchestras, commercial recordings and electric formats. From the middle of the century it spread across Latin America and generated national scenes and styles in Mexico, Peru, Argentina, Chile and elsewhere. These transformations do not replace Colombian traditions of origin; they form a broad universe of local cumbias.",
+          "characteristics": "Duple pulse, repeating percussion patterns, dialogue between melody and drums, and partner dancing. Instrumentation varies: gaitas and drums in traditional formats; accordion, brass, keyboards, bass and drum kit in modern arrangements.",
           "instruments": "Drums, gaitas, flutes, guacharaca, accordion and bass, depending on the variant.",
           "roots": "Encounters among Indigenous, African and European traditions in the Colombian Caribbean, followed by diverse local developments."
         },
         "it": {
-          "description": "Famiglia di musiche e danze di origine colombiana che, dalla regione caraibica, si è trasformata in numerose tradizioni locali in tutta l’America Latina.",
-          "history": "La cumbia si formò nella regione caraibica della Colombia, in contesti rurali, fluviali e popolari, attraverso incontri storici tra comunità indigene, afrodiscendenti ed europee. La sua genealogia non può essere ridotta a una sola data o località: processi comunitari distinti si svilupparono lungo la costa caraibica e in città portuali come Cartagena. Musica e danza divennero centrali nella vita festiva regionale.",
-          "origin": "Costa caraibica colombiana, poi trasformata e diffusa in numerosi paesi dell’America Latina.",
-          "evolution": "Nel XX secolo passò dai gruppi tradizionali di gaitas e tamburi a orchestre, registrazioni commerciali e formazioni elettriche. Dalla metà del secolo si diffuse in America Latina, generando scene e stili nazionali in Messico, Perù, Argentina, Cile e altri paesi. Queste trasformazioni non sostituiscono le tradizioni colombiane d’origine: costituiscono un ampio universo di cumbie locali.",
-          "characteristics": "Pulsazione binaria, pattern percussivi ripetitivi, dialogo tra melodia e tamburo e ballo di coppia. La strumentazione varia: gaitas e tamburi nelle forme tradizionali; fisarmonica, ottoni, tastiere, basso e batteria negli arrangiamenti moderni.",
+          "name": "Cumbia",
+          "description": "Famiglia di musiche e danze colombiane che, dalla regione caraibica, si è trasformata in numerose tradizioni locali in tutta l’America Latina.",
+          "history": "La cumbia si è formata nella regione caraibica della Colombia, in contesti rurali, fluviali e popolari, attraverso incontri storici tra comunità indigene, afrodiscendenti ed europee. La sua genealogia non può essere ridotta a una sola data o a un unico luogo: diversi processi comunitari si sono sviluppati lungo la costa caraibica e in città portuali come Cartagena. Musica e danza sono diventate centrali nella vita festiva regionale.",
+          "origin": "Costa caraibica colombiana, con successiva diffusione e trasformazione in numerosi paesi dell’America Latina.",
+          "evolution": "Nel XX secolo è passata dai gruppi tradizionali di gaitas e tamburi alle orchestre, alle registrazioni commerciali e ai formati elettrici. Dalla metà del secolo si è diffusa in America Latina, generando scene e stili nazionali in Messico, Perù, Argentina, Cile e altrove. Queste trasformazioni non sostituiscono le tradizioni colombiane d’origine: formano un ampio universo di cumbie locali.",
+          "characteristics": "Pulsazione binaria, schemi ripetitivi di percussione, dialogo tra melodia e tamburo e danza in coppia. La strumentazione varia: gaitas e tamburi nelle forme tradizionali; fisarmonica, ottoni, tastiere, basso e batteria negli arrangiamenti moderni.",
           "instruments": "Tamburi, gaitas, flauti, guacharaca, fisarmonica e basso, secondo la variante.",
-          "roots": "Incontri tra tradizioni indigene, africane ed europee nei Caraibi colombiani, seguiti da sviluppi locali diversi."
+          "roots": "Incontri tra tradizioni indigene, africane ed europee nei Caraibi colombiani, con successivi sviluppi locali diversi."
         },
         "fr": {
-          "description": "Famille de musiques et de danses d’origine colombienne qui, depuis la région caraïbe, s’est transformée en de nombreuses traditions locales dans toute l’Amérique latine.",
-          "history": "La cumbia s’est formée dans la région caraïbe de la Colombie, dans des contextes ruraux, fluviaux et populaires, à travers des rencontres historiques entre communautés autochtones, afro-descendantes et européennes. Sa généalogie ne se réduit ni à une date ni à un lieu unique : des processus communautaires distincts se sont développés sur la côte caraïbe et dans des villes portuaires comme Carthagène. Musique et danse sont devenues centrales dans la vie festive régionale.",
-          "origin": "Côte caraïbe colombienne, puis transformation et diffusion dans de nombreux pays d’Amérique latine.",
-          "evolution": "Au XXe siècle, la cumbia est passée des ensembles traditionnels de gaitas et de tambours aux orchestres, aux enregistrements commerciaux et aux formations électriques. À partir du milieu du siècle, elle s’est diffusée en Amérique latine et a donné naissance à des scènes nationales au Mexique, au Pérou, en Argentine, au Chili et ailleurs. Ces transformations ne remplacent pas les traditions colombiennes d’origine : elles composent un vaste univers de cumbias locales.",
-          "characteristics": "Pulsation binaire, motifs percussifs répétitifs, dialogue entre mélodie et tambour et danse en couple. L’instrumentation varie : gaitas et tambours dans les formes traditionnelles ; accordéon, cuivres, claviers, basse et batterie dans les arrangements modernes.",
+          "name": "Cumbia",
+          "description": "Famille de musiques et de danses colombiennes qui, depuis la région caraïbe, s’est transformée en de nombreuses traditions locales dans toute l’Amérique latine.",
+          "history": "La cumbia s’est formée dans la région caraïbe de la Colombie, dans des contextes ruraux, fluviaux et populaires, à travers des rencontres historiques entre communautés autochtones, afro-descendantes et européennes. Sa généalogie ne peut être réduite à une date ou à un lieu unique : différents processus communautaires se sont développés le long de la côte caraïbe et dans des villes portuaires comme Carthagène. Musique et danse sont devenues centrales dans la vie festive régionale.",
+          "origin": "Côte caraïbe colombienne, puis diffusion et transformation dans de nombreux pays d’Amérique latine.",
+          "evolution": "Au XXe siècle, elle est passée des ensembles traditionnels de gaitas et de tambours aux orchestres, aux enregistrements commerciaux et aux formats électriques. À partir du milieu du siècle, elle s’est diffusée dans toute l’Amérique latine et a donné naissance à des scènes et styles nationaux au Mexique, au Pérou, en Argentine, au Chili et ailleurs. Ces transformations ne remplacent pas les traditions colombiennes d’origine : elles forment un vaste univers de cumbias locales.",
+          "characteristics": "Pulsation binaire, motifs répétitifs de percussion, dialogue entre mélodie et tambour et danse en couple. L’instrumentation varie : gaitas et tambours dans les formes traditionnelles ; accordéon, cuivres, claviers, basse et batterie dans les arrangements modernes.",
           "instruments": "Tambours, gaitas, flûtes, guacharaca, accordéon et basse selon la variante.",
-          "roots": "Rencontres entre traditions autochtones, africaines et européennes dans les Caraïbes colombiennes, suivies de développements locaux variés."
+          "roots": "Rencontres entre traditions autochtones, africaines et européennes dans les Caraïbes colombiennes, suivies de développements locaux divers."
         },
         "pt-BR": {
-          "description": "Família de músicas e danças de origem colombiana que, a partir da região caribenha, transformou-se em muitas tradições locais por toda a América Latina.",
-          "history": "A cumbia formou-se na região caribenha da Colômbia, em contextos rurais, ribeirinhos e populares, por meio de encontros históricos entre comunidades indígenas, afrodescendentes e europeias. Sua genealogia não pode ser reduzida a uma única data ou local: processos comunitários distintos se desenvolveram no litoral caribenho e em cidades portuárias como Cartagena. Música e dança tornaram-se centrais na vida festiva regional.",
-          "origin": "Litoral caribenho colombiano, posteriormente transformado e difundido em muitos países da América Latina.",
-          "evolution": "No século XX, passou dos conjuntos tradicionais de gaitas e tambores para orquestras, gravações comerciais e formações elétricas. A partir de meados do século, espalhou-se pela América Latina e gerou cenas e estilos nacionais no México, Peru, Argentina, Chile e outros países. Essas transformações não substituem as tradições colombianas de origem: formam um amplo universo de cumbias locais.",
-          "characteristics": "Pulso binário, padrões percussivos repetitivos, diálogo entre melodia e tambor e dança a dois. A instrumentação varia: gaitas e tambores nas formações tradicionais; acordeão, metais, teclados, baixo e bateria nos arranjos modernos.",
+          "name": "Cumbia",
+          "description": "Família de músicas e danças colombianas que, a partir da região caribenha, se transformou em muitas tradições locais por toda a América Latina.",
+          "history": "A cumbia se formou na região caribenha da Colômbia, em contextos rurais, ribeirinhos e populares, por meio de encontros históricos entre comunidades indígenas, afrodescendentes e europeias. Sua genealogia não pode ser reduzida a uma única data ou lugar: diferentes processos comunitários se desenvolveram ao longo da costa caribenha e em cidades portuárias como Cartagena. Música e dança tornaram-se centrais na vida festiva regional.",
+          "origin": "Costa caribenha colombiana, com posterior difusão e transformação em muitos países da América Latina.",
+          "evolution": "Durante o século XX, passou dos conjuntos tradicionais de gaitas e tambores para orquestras, gravações comerciais e formatos elétricos. A partir de meados do século, espalhou-se pela América Latina e gerou cenas e estilos nacionais no México, Peru, Argentina, Chile e outros países. Essas transformações não substituem as tradições colombianas de origem: formam um amplo universo de cumbias locais.",
+          "characteristics": "Pulso binário, padrões repetitivos de percussão, diálogo entre melodia e tambor e dança em pares. A instrumentação varia: gaitas e tambores nos formatos tradicionais; acordeão, metais, teclados, baixo e bateria nos arranjos modernos.",
           "instruments": "Tambores, gaitas, flautas, guacharaca, acordeão e baixo, conforme a variante.",
           "roots": "Encontros entre tradições indígenas, africanas e europeias no Caribe colombiano, seguidos por diversos desenvolvimentos locais."
         },
         "de": {
-          "description": "Familie kolumbianischer Musik- und Tanztraditionen, die sich von der Karibikregion aus verbreiteten und in ganz Lateinamerika zahlreiche lokale Formen entwickelten.",
-          "history": "Cumbia entstand in der Karibikregion Kolumbiens in ländlichen, flussnahen und populären Milieus durch historische Begegnungen indigener, afro-kolumbianischer und europäischer Gemeinschaften. Ihre Entstehung lässt sich weder auf ein Datum noch auf einen einzigen Ort reduzieren: Unterschiedliche gemeinschaftliche Prozesse entwickelten sich an der Karibikküste und in Hafenstädten wie Cartagena. Musik und Tanz wurden zu einem zentralen Bestandteil des regionalen Festlebens.",
-          "origin": "Kolumbiens Karibikküste; später in vielen Ländern Lateinamerikas verbreitet und weiterentwickelt.",
-          "evolution": "Im 20. Jahrhundert entwickelte sich Cumbia von traditionellen Gaita- und Trommelensembles zu Orchestern, kommerziellen Aufnahmen und elektrischen Formationen. Seit der Mitte des Jahrhunderts verbreitete sie sich in Lateinamerika und brachte nationale Szenen und Stile in Mexiko, Peru, Argentinien, Chile und weiteren Ländern hervor. Diese Entwicklungen ersetzen die kolumbianischen Ursprungstraditionen nicht, sondern bilden ein vielfältiges Universum lokaler Cumbias.",
-          "characteristics": "Binärer Puls, wiederkehrende Percussionmuster, Dialog zwischen Melodie und Trommel sowie Paartanz. Die Besetzung variiert: Gaitas und Trommeln in traditionellen Formen; Akkordeon, Bläser, Keyboards, Bass und Schlagzeug in modernen Arrangements.",
-          "instruments": "Trommeln, Gaitas, Flöten, Guacharaca, Akkordeon und Bass, je nach Variante.",
-          "roots": "Begegnungen indigener, afrikanischer und europäischer Traditionen in der kolumbianischen Karibik mit vielfältigen lokalen Weiterentwicklungen."
+          "name": "Cumbia",
+          "description": "Eine Familie kolumbianischer Musik- und Tanzformen, die sich aus der Karibikregion heraus in viele lokale Traditionen Lateinamerikas verwandelte.",
+          "history": "Cumbia entstand in Kolumbiens Karibikregion in ländlichen, flussnahen und populären Kontexten durch historische Begegnungen indigener, afro-kolumbianischer und europäischer Gemeinschaften. Ihre Genealogie lässt sich nicht auf ein Datum oder einen einzigen Ort reduzieren: Verschiedene Gemeinschaftsprozesse entwickelten sich entlang der Karibikküste und in Hafenstädten wie Cartagena. Musik und Tanz wurden zu einem zentralen Bestandteil des regionalen Festlebens.",
+          "origin": "Kolumbiens Karibikküste, von der aus sich Cumbia in vielen Ländern Lateinamerikas verbreitete und wandelte.",
+          "evolution": "Im 20. Jahrhundert entwickelte sie sich von traditionellen Gaita- und Trommelensembles zu Orchestern, kommerziellen Aufnahmen und elektrischen Formaten. Seit der Mitte des Jahrhunderts verbreitete sie sich in Lateinamerika und brachte nationale Szenen und Stile in Mexiko, Peru, Argentinien, Chile und anderen Ländern hervor. Diese Veränderungen ersetzen die kolumbianischen Ursprungstraditionen nicht, sondern bilden ein breites Universum lokaler Cumbias.",
+          "characteristics": "Gerader Takt, wiederkehrende Percussionmuster, Dialog zwischen Melodie und Trommel sowie Paartanz. Die Besetzung variiert: Gaitas und Trommeln in traditionellen Formen; Akkordeon, Blechbläser, Keyboards, Bass und Schlagzeug in modernen Arrangements.",
+          "instruments": "Trommeln, Gaitas, Flöten, Guacharaca, Akkordeon und Bass je nach Variante.",
+          "roots": "Begegnungen indigener, afrikanischer und europäischer Traditionen in der kolumbianischen Karibik mit vielfältigen lokalen Entwicklungen."
         }
       }
     },
