@@ -4903,10 +4903,92 @@ window.OPENPLAY_SOUND_ATLAS = {
           "videos": [
             {
               "title": "João Gilberto — Chega de Saudade",
+              "artist": "João Gilberto",
               "channel": "Bossa Nova Clube · Carlos Anglada",
               "youtubeId": "5z3uEzPuZLM",
-              "source": "Registro de una interpretación emblemática del repertorio de João Gilberto.",
+              "source": "Interpretación emblemática de la canción que dio nombre al movimiento.",
               "sourceUrl": "https://www.youtube.com/watch?v=5z3uEzPuZLM",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Stan Getz feat. Astrud Gilberto — The Girl from Ipanema",
+              "artist": "Stan Getz, João Gilberto y Astrud Gilberto",
+              "channel": "Verve Records",
+              "youtubeId": "s61-e29Vr6Q",
+              "source": "Video oficial de Verve Records.",
+              "sourceUrl": "https://www.youtube.com/watch?v=s61-e29Vr6Q",
+              "language": "en"
+            },
+            {
+              "title": "Antônio Carlos Jobim — Wave",
+              "artist": "Antônio Carlos Jobim",
+              "channel": "Verve Records",
+              "youtubeId": "c1a1imMYO6g",
+              "source": "Visualizador oficial de Verve Records.",
+              "sourceUrl": "https://www.youtube.com/watch?v=c1a1imMYO6g",
+              "language": "en"
+            },
+            {
+              "title": "Stan Getz feat. João Gilberto — Desafinado",
+              "artist": "Stan Getz y João Gilberto",
+              "channel": "Verve Records",
+              "youtubeId": "fE4Ks8Aj934",
+              "source": "Visualizador oficial de Verve Records.",
+              "sourceUrl": "https://www.youtube.com/watch?v=fE4Ks8Aj934",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Stan Getz feat. Astrud Gilberto — Corcovado (Quiet Nights of Quiet Stars)",
+              "artist": "Stan Getz, João Gilberto y Astrud Gilberto",
+              "channel": "UMG / Verve Records",
+              "youtubeId": "s3nfZ_aRRV0",
+              "source": "Audio oficial distribuido por UMG.",
+              "sourceUrl": "https://www.youtube.com/watch?v=s3nfZ_aRRV0",
+              "language": "en"
+            },
+            {
+              "title": "Astrud Gilberto — Água de Beber",
+              "artist": "Astrud Gilberto",
+              "channel": "Verve Records",
+              "youtubeId": "AcoKBiei5mQ",
+              "source": "Video oficial de Verve Records.",
+              "sourceUrl": "https://www.youtube.com/watch?v=AcoKBiei5mQ",
+              "language": "pt-BR"
+            },
+            {
+              "title": "João Gilberto — Samba de Uma Nota Só (Montreux 1985)",
+              "artist": "João Gilberto",
+              "channel": "Registro de concierto · Montreux",
+              "youtubeId": "r0Oz6HkdVaI",
+              "source": "Interpretación en directo documentada en una referencia biográfica y discográfica.",
+              "sourceUrl": "https://www.youtube.com/watch?v=r0Oz6HkdVaI",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Elis Regina y Antônio Carlos Jobim — Águas de Março",
+              "artist": "Elis Regina y Antônio Carlos Jobim",
+              "channel": "Universal Music Group",
+              "youtubeId": "BnB1G63XvCQ",
+              "source": "Grabación de 1974 del álbum Elis & Tom, distribuida por Universal Music Group.",
+              "sourceUrl": "https://www.youtube.com/watch?v=BnB1G63XvCQ",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Luiz Bonfá — Manhã de Carnaval",
+              "artist": "Luiz Bonfá",
+              "channel": "Smithsonian Folkways Recordings",
+              "youtubeId": "FNK-OaWhwGU",
+              "source": "Grabación de Solo in Rio 1959, distribuida por Smithsonian Folkways.",
+              "sourceUrl": "https://www.youtube.com/watch?v=FNK-OaWhwGU",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Stan Getz & João Gilberto — Só Danço Samba",
+              "artist": "Stan Getz y João Gilberto",
+              "channel": "Registro audiovisual de concierto",
+              "youtubeId": "POXvY53pJcQ",
+              "source": "Interpretación del repertorio de bossa nova en un registro audiovisual.",
+              "sourceUrl": "https://www.youtube.com/watch?v=POXvY53pJcQ",
               "language": "pt-BR"
             }
           ],
@@ -4971,7 +5053,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Gesang, Nylonsaitengitarre, Klavier, Kontrabass, Schlagzeug und leichte Percussion; gelegentlich Flöte und Streicher.",
               "roots": "Urbaner Samba, Choro, brasilianisches Lied und Jazz."
             }
-          }
+          },
+          "playlistStatus": "10 canciones seleccionadas; verificación técnica automatizada pendiente",
+          "verificationNote": "Selección ampliada con artistas y grabaciones variadas. La comprobación automatizada de metadatos y permisos de inserción se ejecuta al actualizar esta rama; el resultado no sustituye la prueba manual de reproducción."
         }
       ],
       "sources": [
