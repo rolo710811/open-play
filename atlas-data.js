@@ -4161,7 +4161,59 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "translations": {
+            "en": {
+              "name": "Tango canción",
+              "description": "A Rioplatense tango form in which the singer and lyrics take the lead, telling urban stories of memory, love, loss and everyday life.",
+              "history": "Tango canción consolidated a form of tango in which voice and lyrics occupy a central place. Its expansion is associated with the growth of Rioplatense urban song and performers who transformed tango into a narrative of the city, memory, love, loss and everyday life. Tango culture is shared by Buenos Aires and Montevideo.",
+              "origin": "The Río de la Plata basin, especially Buenos Aires and Montevideo.",
+              "evolution": "During the twentieth century, tango song moved from early repertoires to large orchestras, recordings and new vocal interpretations. Its repertoire remains alive on stages and in milongas.",
+              "characteristics": "Expressive vocal melody, flexible phrasing, narrative lyrics and tango rhythmic and harmonic accompaniment.",
+              "instruments": "Voice, bandoneon, piano, violin, double bass and guitar; ensembles range from duos and trios to typical orchestras.",
+              "roots": "Rioplatense milonga, habanera, Afro-Rioplatense musical practices and European immigrant traditions."
+            },
+            "it": {
+              "name": "Tango canción",
+              "description": "Una forma del tango rioplatense in cui la voce e il testo assumono un ruolo centrale, raccontando storie urbane di memoria, amore, perdita e vita quotidiana.",
+              "history": "Il tango canción consolidò una forma di tango in cui voce e testo occupano un posto centrale. La sua diffusione è legata alla crescita della canzone urbana rioplatense e a interpreti che trasformarono il tango in un racconto della città, della memoria, dell’amore, della perdita e della vita quotidiana. La cultura del tango è condivisa da Buenos Aires e Montevideo.",
+              "origin": "Bacino del Río de la Plata, soprattutto Buenos Aires e Montevideo.",
+              "evolution": "Nel XX secolo la canzone tanguera passò dai repertori iniziali alle grandi orchestre, alle registrazioni e a nuove interpretazioni vocali. Il repertorio continua a vivere nei palcoscenici e nelle milonghe.",
+              "characteristics": "Melodia vocale espressiva, fraseggio flessibile, testi narrativi e accompagnamento ritmico e armonico del tango.",
+              "instruments": "Voce, bandoneón, pianoforte, violino, contrabbasso e chitarra; le formazioni vanno dai duetti e trii alle orchestre tipiche.",
+              "roots": "Milonga rioplatense, habanera, pratiche musicali afro-rioplatensi e tradizioni dell’immigrazione europea."
+            },
+            "fr": {
+              "name": "Tango canción",
+              "description": "Une forme du tango rioplatense où la voix et les paroles occupent le premier plan, racontant des histoires urbaines de mémoire, d’amour, de perte et de vie quotidienne.",
+              "history": "Le tango canción a consolidé une forme de tango où la voix et les paroles occupent une place centrale. Son expansion est liée au développement de la chanson urbaine rioplatense et à des interprètes qui ont transformé le tango en récit de la ville, de la mémoire, de l’amour, de la perte et de la vie quotidienne. La culture du tango est partagée par Buenos Aires et Montevideo.",
+              "origin": "Bassin du Río de la Plata, notamment Buenos Aires et Montevideo.",
+              "evolution": "Au XXe siècle, la chanson tanguera est passée des premiers répertoires aux grands orchestres, aux enregistrements et à de nouvelles interprétations vocales. Son répertoire reste vivant sur scène et dans les milongas.",
+              "characteristics": "Mélodie vocale expressive, phrasé souple, paroles narratives et accompagnement rythmique et harmonique du tango.",
+              "instruments": "Voix, bandonéon, piano, violon, contrebasse et guitare ; les formations vont du duo et du trio aux orchestres typiques.",
+              "roots": "Milonga rioplatense, habanera, pratiques musicales afro-rioplatenses et traditions de l’immigration européenne."
+            },
+            "pt-BR": {
+              "name": "Tango canción",
+              "description": "Uma vertente do tango rioplatense em que a voz e a letra ganham protagonismo, contando histórias urbanas de memória, amor, perda e vida cotidiana.",
+              "history": "O tango canción consolidou uma forma de tango na qual voz e letra ocupam lugar central. Sua expansão está ligada ao crescimento da canção urbana rioplatense e a intérpretes que transformaram o tango em narrativa da cidade, da memória, do amor, da perda e da vida cotidiana. A cultura do tango é compartilhada por Buenos Aires e Montevidéu.",
+              "origin": "Bacia do Río de la Plata, especialmente Buenos Aires e Montevidéu.",
+              "evolution": "Durante o século XX, a canção tanguera passou dos repertórios iniciais às grandes orquestras, às gravações e a novas interpretações vocais. Seu repertório continua vivo em palcos e milongas.",
+              "characteristics": "Melodia vocal expressiva, fraseado flexível, letras narrativas e acompanhamento rítmico e harmônico de tango.",
+              "instruments": "Voz, bandoneón, piano, violino, contrabaixo e violão; as formações variam de duos e trios a orquestras típicas.",
+              "roots": "Milonga rioplatense, habanera, práticas musicais afro-rioplatenses e tradições da imigração europeia."
+            },
+            "de": {
+              "name": "Tango canción",
+              "description": "Eine Form des Río-de-la-Plata-Tango, in der Gesang und Text im Mittelpunkt stehen und urbane Geschichten über Erinnerung, Liebe, Verlust und Alltag erzählen.",
+              "history": "Tango canción festigte eine Tangoform, in der Stimme und Text eine zentrale Rolle spielen. Seine Verbreitung hängt mit dem Wachstum des urbanen Río-de-la-Plata-Liedes und mit Interpreten zusammen, die Tango zu einer Erzählung über Stadt, Erinnerung, Liebe, Verlust und Alltag machten. Die Tangokultur wird von Buenos Aires und Montevideo geteilt.",
+              "origin": "Das Río-de-la-Plata-Becken, besonders Buenos Aires und Montevideo.",
+              "evolution": "Im 20. Jahrhundert entwickelte sich das Tangolied von frühen Repertoires zu großen Orchestern, Aufnahmen und neuen vokalen Interpretationen. Das Repertoire lebt weiterhin auf Bühnen und in Milongas.",
+              "characteristics": "Ausdrucksvolle Gesangsmelodie, flexible Phrasierung, erzählende Texte und rhythmische sowie harmonische Tango-Begleitung.",
+              "instruments": "Gesang, Bandoneon, Klavier, Violine, Kontrabass und Gitarre; die Besetzungen reichen von Duos und Trios bis zu typischen Orchestern.",
+              "roots": "Río-de-la-Plata-Milonga, Habanera, afro-rioplatensische Musikpraktiken und europäische Einwanderungstraditionen."
+            }
+          }
         },
         {
           "id": "tango-instrumental",
@@ -4523,7 +4575,59 @@ window.OPENPLAY_SOUND_ATLAS = {
       "history": "El tango nació en la cuenca del Río de la Plata, entre sectores populares de Buenos Aires y Montevideo, durante la segunda mitad del siglo XIX. Su formación refleja el encuentro entre criollos, descendientes de africanos esclavizados y comunidades inmigrantes europeas. Música, danza y poesía se desarrollaron juntas en patios, conventillos, cafés, puertos y salones populares.",
       "evolution": "Desde sus primeras formas de baile y conjuntos pequeños, el tango pasó a orquestas típicas, al protagonismo del bandoneón, a la canción urbana y a arreglos de concierto. En el siglo XX se proyectó internacionalmente, atravesó etapas de renovación y experimentación y mantuvo una comunidad viva de músicos, bailarines, letristas, docentes y milongas en ambas orillas del Río de la Plata.",
       "characteristics": "Ritmo marcado y flexible, fraseo expresivo, síncopa, diálogo entre melodía y acompañamiento, poesía urbana y una relación inseparable entre música, baile y canto. La interpretación puede ser instrumental, cantada o coreográfica.",
-      "description": "Tradición musical, poética y coreográfica nacida en la cuenca del Río de la Plata, compartida por Argentina y Uruguay. Incluye tango cantado e instrumental, milonga y corrientes de renovación como el tango nuevo."
+      "description": "Tradición musical, poética y coreográfica nacida en la cuenca del Río de la Plata, compartida por Argentina y Uruguay. Incluye tango cantado e instrumental, milonga y corrientes de renovación como el tango nuevo.",
+      "translations": {
+        "en": {
+          "name": "Tango",
+          "description": "A musical, poetic and dance tradition born in the Río de la Plata basin and shared by Argentina and Uruguay. It includes vocal and instrumental tango, milonga and renewal movements such as tango nuevo.",
+          "history": "Tango emerged in the Río de la Plata basin among popular communities in Buenos Aires and Montevideo during the second half of the nineteenth century. Its formation reflects encounters among criollos, descendants of enslaved Africans and European immigrant communities. Music, dance and poetry developed together in courtyards, tenement houses, cafés, ports and popular halls.",
+          "origin": "The Río de la Plata region, especially Buenos Aires and Montevideo.",
+          "evolution": "From early dance forms and small ensembles, tango developed into orquestas típicas, with the bandoneon taking a central role, and into urban song and concert arrangements. It gained international reach during the twentieth century, passed through periods of renewal and experimentation, and maintained a living community of musicians, dancers, lyricists, teachers and milongas on both sides of the Río de la Plata.",
+          "characteristics": "A marked yet flexible pulse, expressive phrasing, syncopation, dialogue between melody and accompaniment, urban poetry and an inseparable relationship among music, dance and singing. Performances may be instrumental, vocal or choreographic.",
+          "instruments": "Bandoneon, violin, piano, double bass and guitar.",
+          "roots": "Urban encounters among criollo, Afro-Rioplatense and immigrant traditions."
+        },
+        "it": {
+          "name": "Tango",
+          "description": "Una tradizione musicale, poetica e coreutica nata nel bacino del Río de la Plata e condivisa da Argentina e Uruguay. Comprende tango cantato e strumentale, milonga e correnti di rinnovamento come il tango nuevo.",
+          "history": "Il tango nacque nel bacino del Río de la Plata, tra le comunità popolari di Buenos Aires e Montevideo, nella seconda metà del XIX secolo. La sua formazione riflette l’incontro tra criollos, discendenti di africani ridotti in schiavitù e comunità di immigrati europei. Musica, danza e poesia si svilupparono insieme nei cortili, nei conventillos, nei caffè, nei porti e nelle sale popolari.",
+          "origin": "Regione del Río de la Plata, in particolare Buenos Aires e Montevideo.",
+          "evolution": "Dalle prime forme di danza e dai piccoli gruppi, il tango passò alle orchestre tipiche, al ruolo centrale del bandoneón, alla canzone urbana e agli arrangiamenti da concerto. Nel XX secolo si diffuse a livello internazionale, attraversò fasi di rinnovamento e sperimentazione e mantenne viva una comunità di musicisti, ballerini, parolieri, insegnanti e milonghe su entrambe le sponde del Río de la Plata.",
+          "characteristics": "Ritmo marcato ma flessibile, fraseggio espressivo, sincopi, dialogo tra melodia e accompagnamento, poesia urbana e relazione inseparabile tra musica, danza e canto. L’interpretazione può essere strumentale, cantata o coreografica.",
+          "instruments": "Bandoneón, violino, pianoforte, contrabbasso e chitarra.",
+          "roots": "Incontri urbani tra tradizioni criollas, afro-rioplatensi e immigrate."
+        },
+        "fr": {
+          "name": "Tango",
+          "description": "Une tradition musicale, poétique et chorégraphique née dans le bassin du Río de la Plata et partagée par l’Argentine et l’Uruguay. Elle comprend le tango chanté et instrumental, la milonga et des courants de renouvellement comme le tango nuevo.",
+          "history": "Le tango est né dans le bassin du Río de la Plata, au sein des communautés populaires de Buenos Aires et de Montevideo, dans la seconde moitié du XIXe siècle. Sa formation reflète la rencontre entre les criollos, les descendants d’Africains réduits en esclavage et les communautés immigrées européennes. Musique, danse et poésie se sont développées ensemble dans les cours, les conventillos, les cafés, les ports et les salles populaires.",
+          "origin": "Région du Río de la Plata, en particulier Buenos Aires et Montevideo.",
+          "evolution": "Des premières formes de danse et des petits ensembles, le tango est passé aux orchestres typiques, au rôle central du bandonéon, à la chanson urbaine et aux arrangements de concert. Au XXe siècle, il s’est diffusé à l’international, a traversé des périodes de renouvellement et d’expérimentation et a conservé une communauté vivante de musiciens, danseurs, paroliers, enseignants et milongas sur les deux rives du Río de la Plata.",
+          "characteristics": "Pulsation marquée mais souple, phrasé expressif, syncope, dialogue entre mélodie et accompagnement, poésie urbaine et lien indissociable entre musique, danse et chant. L’interprétation peut être instrumentale, chantée ou chorégraphique.",
+          "instruments": "Bandonéon, violon, piano, contrebasse et guitare.",
+          "roots": "Rencontres urbaines entre traditions criollas, afro-rioplatenses et immigrées."
+        },
+        "pt-BR": {
+          "name": "Tango",
+          "description": "Uma tradição musical, poética e coreográfica nascida na bacia do Río de la Plata e compartilhada por Argentina e Uruguai. Inclui tango cantado e instrumental, milonga e correntes de renovação como o tango nuevo.",
+          "history": "O tango nasceu na bacia do Río de la Plata, entre comunidades populares de Buenos Aires e Montevidéu, durante a segunda metade do século XIX. Sua formação reflete o encontro entre criollos, descendentes de africanos escravizados e comunidades de imigrantes europeus. Música, dança e poesia se desenvolveram juntas em pátios, conventillos, cafés, portos e salões populares.",
+          "origin": "Região do Río de la Plata, especialmente Buenos Aires e Montevidéu.",
+          "evolution": "Das primeiras formas de dança e pequenos conjuntos, o tango passou às orquestras típicas, ao protagonismo do bandoneón, à canção urbana e aos arranjos de concerto. No século XX ganhou projeção internacional, atravessou períodos de renovação e experimentação e manteve uma comunidade viva de músicos, dançarinos, letristas, professores e milongas nas duas margens do Río de la Plata.",
+          "characteristics": "Pulso marcado e flexível, fraseado expressivo, síncope, diálogo entre melodia e acompanhamento, poesia urbana e relação inseparável entre música, dança e canto. A interpretação pode ser instrumental, cantada ou coreográfica.",
+          "instruments": "Bandoneón, violino, piano, contrabaixo e violão.",
+          "roots": "Encontros urbanos entre tradições criollas, afro-rioplatenses e de imigração."
+        },
+        "de": {
+          "name": "Tango",
+          "description": "Eine musikalische, poetische und tänzerische Tradition aus dem Río-de-la-Plata-Becken, die Argentinien und Uruguay gemeinsam ist. Dazu gehören gesungener und instrumentaler Tango, Milonga und Erneuerungsbewegungen wie Tango Nuevo.",
+          "history": "Tango entstand in der zweiten Hälfte des 19. Jahrhunderts in den populären Gemeinschaften von Buenos Aires und Montevideo im Río-de-la-Plata-Becken. Seine Entstehung spiegelt Begegnungen zwischen Criollos, Nachkommen versklavter Afrikaner und europäischen Einwanderergemeinschaften wider. Musik, Tanz und Poesie entwickelten sich gemeinsam in Innenhöfen, Mietskasernen, Cafés, Häfen und populären Tanzsälen.",
+          "origin": "Die Río-de-la-Plata-Region, besonders Buenos Aires und Montevideo.",
+          "evolution": "Aus frühen Tanzformen und kleinen Ensembles entwickelte sich Tango zu typischen Orchestern mit dem Bandoneon im Zentrum sowie zu urbanem Lied und Konzertarrangements. Im 20. Jahrhundert verbreitete er sich international, durchlief Erneuerungs- und Experimentierphasen und bewahrte auf beiden Seiten des Río de la Plata eine lebendige Gemeinschaft aus Musikern, Tänzern, Textautoren, Lehrenden und Milongas.",
+          "characteristics": "Markanter und zugleich flexibler Puls, ausdrucksvolle Phrasierung, Synkopen, Dialog zwischen Melodie und Begleitung, urbane Poesie und eine untrennbare Verbindung von Musik, Tanz und Gesang. Die Aufführung kann instrumental, gesungen oder choreografisch sein.",
+          "instruments": "Bandoneon, Violine, Klavier, Kontrabass und Gitarre.",
+          "roots": "Urbane Begegnungen zwischen criollischen, afro-rioplatensischen und eingewanderten Traditionen."
+        }
+      }
     },
     {
       "id": "chacarera",
