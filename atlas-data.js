@@ -607,10 +607,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "La bomba soy yo",
-              "artist": "Pupy y Los Que Son Son",
+              "artist": "Los Van Van con César «Pupy» Pedroso",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=La%20bomba%20soy%20yo%20Pupy%20y%20Los%20Que%20Son%20Son"
+              "sourceUrl": "https://www.youtube.com/watch?v=R6xyia8rTZ0",
+              "youtubeId": "R6xyia8rTZ0"
             }
           ],
           "playlistStatus": "curated-tracklist-video-verification-in-progress"
