@@ -5627,11 +5627,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Género musical y de baile nordestino que se consolidó y alcanzó proyección nacional a mediados del siglo XX, especialmente mediante la obra de Luiz Gonzaga y el letrista Humberto Teixeira. Su patrón rítmico se convirtió en una de las matrices centrales del universo del forró.",
           "videos": [
             {
-              "title": "Luiz Gonzaga — Asa Branca (Áudio Oficial)",
-              "channel": "Luiz Gonzaga · Official Artist Channel",
-              "youtubeId": "zIy3EwyBBI0",
-              "source": "Grabación oficial del repertorio del Rei do Baião.",
-              "sourceUrl": "https://www.youtube.com/watch?v=zIy3EwyBBI0",
+              "title": "Baião",
+              "artist": "Luiz Gonzaga",
+              "youtubeId": "mwFGvGMxotc",
+              "sourceUrl": "https://www.youtube.com/watch?v=mwFGvGMxotc",
+              "source": "Luiz Gonzaga Oficial · grabación de baião",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Baião",
+              "artist": "Elba Ramalho",
+              "youtubeId": "SSegzJYZXDA",
+              "sourceUrl": "https://www.youtube.com/watch?v=SSegzJYZXDA",
+              "source": "Elba Ramalho · interpretación de Baião",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Baião",
+              "artist": "Astrud Gilberto",
+              "youtubeId": "Xtx27HX4L0c",
+              "sourceUrl": "https://www.youtube.com/watch?v=Xtx27HX4L0c",
+              "source": "Astrud Gilberto - Topic · audio auto-generado por YouTube",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Baião de Dois",
+              "artist": "Emilinha Borba",
+              "youtubeId": "_a3R39GJhYQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=_a3R39GJhYQ",
+              "source": "Emilinha Borba · grabación clásica de Baião de Dois",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Asa Branca",
+              "artist": "Luiz Gonzaga",
+              "youtubeId": "zsFSHg2hxbc",
+              "sourceUrl": "https://www.youtube.com/watch?v=zsFSHg2hxbc",
+              "source": "Luiz Gonzaga · interpretación con Fagner, Sivuca y Guadalupe",
+              "language": "pt-BR"
+            },
+            {
+              "title": "A Vida do Viajante",
+              "artist": "Luiz Gonzaga e Gonzaguinha",
+              "youtubeId": "2G2mDtQWQrk",
+              "sourceUrl": "https://www.youtube.com/watch?v=2G2mDtQWQrk",
+              "source": "Luiz Gonzaga e Gonzaguinha · audio auto-generado por YouTube",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Feira de Mangaio",
+              "artist": "Clara Nunes e Sivuca",
+              "youtubeId": "f8LASJNy4Zs",
+              "sourceUrl": "https://www.youtube.com/watch?v=f8LASJNy4Zs",
+              "source": "Clara Nunes · interpretação de Feira de Mangaio",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Isso Aqui Tá Bom Demais",
+              "artist": "Dominguinhos e Nando Cordel",
+              "youtubeId": "ZVDTe1i6-_k",
+              "sourceUrl": "https://www.youtube.com/watch?v=ZVDTe1i6-_k",
+              "source": "Dominguinhos · apresentação de Isso Aqui Tá Bom Demais",
+              "language": "pt-BR"
+            },
+            {
+              "title": "O Fole Roncou",
+              "artist": "Luiz Gonzaga",
+              "youtubeId": "f4tTI4nKLLo",
+              "sourceUrl": "https://www.youtube.com/watch?v=f4tTI4nKLLo",
+              "source": "Luiz Gonzaga · audio oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "De Onde Vem o Baião",
+              "artist": "Gilberto Gil",
+              "youtubeId": "AT5FGAWMvdQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=AT5FGAWMvdQ",
+              "source": "Gilberto Gil · gravação de De Onde Vem o Baião",
               "language": "pt-BR"
             }
           ],
@@ -5711,7 +5783,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Sanfona, Zabumba und Triangel; außerdem Gesang, Viola, Rabeca und weitere regionale Instrumente.",
               "roots": "Musikpraktiken des Nordostens, afrobrasilianische Rhythmen und lokale Tanz- und Gesangstraditionen; die moderne Form ist besonders mit Luiz Gonzaga und Humberto Teixeira verbunden."
             }
-          }
+          },
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones y presentaciones de intérpretes y agrupaciones variados. Enlaces directos añadidos; pendiente auditoría automática de metadatos y endpoint de inserción y prueba manual de reproducción dentro de OPEN PLAY."
         },
         {
           "id": "xote",
@@ -5720,11 +5794,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Ritmo y baile de pareja de andamento geralmente mais moderado, incorporado y transformado por las comunidades del Nordeste brasileño dentro de las matrices tradicionales del forró.",
           "videos": [
             {
-              "title": "Dominguinhos — Xote da Navegação (Ao Vivo)",
-              "channel": "Gravadora Galeão",
-              "youtubeId": "6FQ12QlARsE",
-              "source": "Interpretación en vivo de Dominguinhos, grabada en el Teatro do Sesc Pompéia.",
-              "sourceUrl": "https://www.youtube.com/watch?v=6FQ12QlARsE",
+              "title": "Eu Só Quero um Xodó",
+              "artist": "Dominguinhos",
+              "youtubeId": "TPm6YnDNyj0",
+              "sourceUrl": "https://www.youtube.com/watch?v=TPm6YnDNyj0",
+              "source": "Universal Music Brasil · áudio oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Xote das Meninas",
+              "artist": "Luiz Gonzaga",
+              "youtubeId": "zT8y4brLke0",
+              "sourceUrl": "https://www.youtube.com/watch?v=zT8y4brLke0",
+              "source": "Luiz Gonzaga · gravação clássica",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Anunciação",
+              "artist": "Alceu Valença",
+              "youtubeId": "OR74idpsweg",
+              "sourceUrl": "https://www.youtube.com/watch?v=OR74idpsweg",
+              "source": "Alceu Valença - Topic · áudio auto-gerado por YouTube",
+              "language": "pt-BR"
+            },
+            {
+              "title": "De Volta pro Aconchego",
+              "artist": "Elba Ramalho",
+              "youtubeId": "uxGTdMoyV78",
+              "sourceUrl": "https://www.youtube.com/watch?v=uxGTdMoyV78",
+              "source": "Elba Ramalho - Topic · áudio auto-gerado por YouTube",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Xote da Alegria",
+              "artist": "Falamansa",
+              "youtubeId": "bGVH0CxQi24",
+              "sourceUrl": "https://www.youtube.com/watch?v=bGVH0CxQi24",
+              "source": "Falamansa · vídeo oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Rindo à Toa",
+              "artist": "Falamansa",
+              "youtubeId": "7lP_YaIacZ0",
+              "sourceUrl": "https://www.youtube.com/watch?v=7lP_YaIacZ0",
+              "source": "Falamansa · vídeo oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Xote dos Milagres",
+              "artist": "Falamansa",
+              "youtubeId": "chwyjJbcs1Y",
+              "sourceUrl": "https://www.youtube.com/watch?v=chwyjJbcs1Y",
+              "source": "Deck · Falamansa · vídeo oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Esperando na Janela",
+              "artist": "Targino Gondim",
+              "youtubeId": "d3-YsrzH7ho",
+              "sourceUrl": "https://www.youtube.com/watch?v=d3-YsrzH7ho",
+              "source": "Targino Gondim · vídeo oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Xote Ecológico",
+              "artist": "Luiz Gonzaga",
+              "youtubeId": "oqtOB84CA7U",
+              "sourceUrl": "https://www.youtube.com/watch?v=oqtOB84CA7U",
+              "source": "Luiz Gonzaga · gravação de Xote Ecológico",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Coração Bobo",
+              "artist": "Alceu Valença",
+              "youtubeId": "U2iGXPtbk9o",
+              "sourceUrl": "https://www.youtube.com/watch?v=U2iGXPtbk9o",
+              "source": "Alceu Valença VEVO · vídeo oficial",
               "language": "pt-BR"
             }
           ],
@@ -5804,7 +5950,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Sanfona, Zabumba und Triangel; dazu können Gesang, Gitarre, Bass, Pandeiro und weitere Instrumente kommen.",
               "roots": "Brasilianische Anpassung des europäischen Schottisch, verändert durch Musiker und Gemeinschaften des Nordostens und die soziale Praxis des Forró."
             }
-          }
+          },
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones y presentaciones de intérpretes y agrupaciones variados. Enlaces directos añadidos; pendiente auditoría automática de metadatos y endpoint de inserción y prueba manual de reproducción dentro de OPEN PLAY."
         },
         {
           "id": "xaxado",
@@ -5813,11 +5961,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Expresión musical y danzaria asociada al sertão nordestino y a la memoria del cangaço. Su paso arrastrado y su representación escénica quedaron ligados a repertorios difundidos durante el siglo XX.",
           "videos": [
             {
-              "title": "Luiz Gonzaga — Xaxado (Áudio Oficial)",
-              "channel": "Luiz Gonzaga · Official Artist Channel",
+              "title": "Xaxado",
+              "artist": "Luiz Gonzaga",
               "youtubeId": "UseNutuEDYM",
-              "source": "Grabación oficial de la canción Xaxado, publicada por el canal oficial del artista.",
               "sourceUrl": "https://www.youtube.com/watch?v=UseNutuEDYM",
+              "source": "Luiz Gonzaga · Official Artist Channel · áudio oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Mulher Rendeira",
+              "artist": "Volta Seca",
+              "youtubeId": "yxjWPUJmVvA",
+              "sourceUrl": "https://www.youtube.com/watch?v=yxjWPUJmVvA",
+              "source": "Volta Seca · registro histórico da canção ligada ao cangaço",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Rainha do Xaxado",
+              "artist": "Marinês",
+              "youtubeId": "0Fi83I6Y10A",
+              "sourceUrl": "https://www.youtube.com/watch?v=0Fi83I6Y10A",
+              "source": "Marinês · áudio auto-gerado por YouTube",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Olha a Pisada",
+              "artist": "Luiz Gonzaga",
+              "youtubeId": "h9pWE7xi4a4",
+              "sourceUrl": "https://www.youtube.com/watch?v=h9pWE7xi4a4",
+              "source": "Luiz Gonzaga · registro de Olha a Pisada",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Xaxado no Pé",
+              "artist": "Trio Nordestino",
+              "youtubeId": "noSPTkfGAa8",
+              "sourceUrl": "https://www.youtube.com/watch?v=noSPTkfGAa8",
+              "source": "Trio Nordestino · vídeo musical",
+              "language": "pt-BR"
+            },
+            {
+              "title": "É Lampa, É Lampa, É Lampa",
+              "artist": "Cabras de Lampião",
+              "youtubeId": "OnNfplTpmAs",
+              "sourceUrl": "https://www.youtube.com/watch?v=OnNfplTpmAs",
+              "source": "Cabras de Lampião · apresentação cultural",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Pisada de Lampião",
+              "artist": "Grupo Pisada do Sertão",
+              "youtubeId": "vFN7hFUl4mg",
+              "sourceUrl": "https://www.youtube.com/watch?v=vFN7hFUl4mg",
+              "source": "Grupo Pisada do Sertão · apresentação de xaxado",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Xaxado Pisada de Lampião",
+              "artist": "Grupo Pisada do Sertão",
+              "youtubeId": "jDH9fDLUz70",
+              "sourceUrl": "https://www.youtube.com/watch?v=jDH9fDLUz70",
+              "source": "Grupo Pisada do Sertão · apresentação de xaxado",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Cavalos do Cão",
+              "artist": "Zé Ramalho",
+              "youtubeId": "WRmJJSmzHKs",
+              "sourceUrl": "https://www.youtube.com/watch?v=WRmJJSmzHKs",
+              "source": "Zé Ramalho · canção inspirada no imaginário do cangaço",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Candeeiro Encantado",
+              "artist": "Lenine",
+              "youtubeId": "a7T99Qw4WZc",
+              "sourceUrl": "https://www.youtube.com/watch?v=a7T99Qw4WZc",
+              "source": "Lenine · interpretação de repertório ligado ao sertão e ao cangaço",
               "language": "pt-BR"
             }
           ],
@@ -5897,7 +6117,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "In musikalischen Fassungen: Sanfona, Zabumba, Triangel, Gesang und Percussion; Bühnenformen können Klatschen und Stampfen einbeziehen.",
               "roots": "Tanzpraktiken des Sertão und kulturelle Erinnerung an den Cangaço; die Entwicklung zur Bühnenmusik wurde von Luiz Gonzaga und Humberto Teixeira gefördert."
             }
-          }
+          },
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones y presentaciones de intérpretes y agrupaciones variados. Enlaces directos añadidos; pendiente auditoría automática de metadatos y endpoint de inserción y prueba manual de reproducción dentro de OPEN PLAY."
         },
         {
           "id": "forro-pe-de-serra",
@@ -5906,11 +6128,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Denominación asociada al forró tradicional de raíz, especialmente al formato de trío y a la sonoridad de sanfona, zabumba y triángulo. También designa espacios y prácticas de baile que mantienen viva la tradición.",
           "videos": [
             {
-              "title": "Forró pé de serra — Sanfona, zabumba e triângulo",
-              "channel": "RRMix Sound Studio",
-              "youtubeId": "Lft2Ia9P2dc",
-              "source": "Registro musical de un conjunto de forró pé de serra.",
-              "sourceUrl": "https://www.youtube.com/watch?v=Lft2Ia9P2dc",
+              "title": "No Meu Pé de Serra",
+              "artist": "Luiz Gonzaga",
+              "youtubeId": "ztREyWurW8U",
+              "sourceUrl": "https://www.youtube.com/watch?v=ztREyWurW8U",
+              "source": "Luiz Gonzaga · gravação clássica",
+              "language": "pt-BR"
+            },
+            {
+              "title": "A Feira de Caruaru",
+              "artist": "Luiz Gonzaga",
+              "youtubeId": "M4Hb2II7rFk",
+              "sourceUrl": "https://www.youtube.com/watch?v=M4Hb2II7rFk",
+              "source": "Luiz Gonzaga · repertório tradicional nordestino",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Forró de Mané Vito",
+              "artist": "Dominguinhos e Gilberto Gil",
+              "youtubeId": "-XBQzcyrCJ8",
+              "sourceUrl": "https://www.youtube.com/watch?v=-XBQzcyrCJ8",
+              "source": "Gravadora Galeão · interpretação de Dominguinhos e Gilberto Gil",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Eu Só Quero um Xodó",
+              "artist": "Dominguinhos",
+              "youtubeId": "TPm6YnDNyj0",
+              "sourceUrl": "https://www.youtube.com/watch?v=TPm6YnDNyj0",
+              "source": "Universal Music Brasil · áudio oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Procurando Tu",
+              "artist": "Trio Nordestino",
+              "youtubeId": "DZLeJsw9gmw",
+              "sourceUrl": "https://www.youtube.com/watch?v=DZLeJsw9gmw",
+              "source": "Trio Nordestino · vídeo oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "É Proibido Cochilar",
+              "artist": "Os 3 do Nordeste",
+              "youtubeId": "jguGH3WoeOU",
+              "sourceUrl": "https://www.youtube.com/watch?v=jguGH3WoeOU",
+              "source": "Os 3 do Nordeste - Topic · áudio auto-gerado por YouTube",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Forró de Tamanco",
+              "artist": "Os 3 do Nordeste",
+              "youtubeId": "8xPf68upLV0",
+              "sourceUrl": "https://www.youtube.com/watch?v=8xPf68upLV0",
+              "source": "Os 3 do Nordeste - Topic · áudio auto-gerado por YouTube",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Forró Sem Frescura",
+              "artist": "Os 3 do Nordeste",
+              "youtubeId": "u-EZpufYfMI",
+              "sourceUrl": "https://www.youtube.com/watch?v=u-EZpufYfMI",
+              "source": "Os 3 do Nordeste - Topic · áudio auto-gerado por YouTube",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Sanfona Sentida",
+              "artist": "Dominguinhos",
+              "youtubeId": "U0bnZ5AHgfI",
+              "sourceUrl": "https://www.youtube.com/watch?v=U0bnZ5AHgfI",
+              "source": "Gravadora Galeão · áudio oficial de Dominguinhos",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Cintura Fina",
+              "artist": "Luiz Gonzaga",
+              "youtubeId": "ob-E2nmK4Js",
+              "sourceUrl": "https://www.youtube.com/watch?v=ob-E2nmK4Js",
+              "source": "Luiz Gonzaga · áudio oficial",
               "language": "pt-BR"
             }
           ],
@@ -5990,7 +6284,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Sanfona, Zabumba und Triangel als Kern; außerdem Rabeca, Pífano, Pandeiro, Gitarre und Gesang.",
               "roots": "Traditionelle Forró-Matrizes des Nordostens, Junifeste, gemeinschaftliche Tänze, regionale Repertoires und Weitergabe zwischen Generationen."
             }
-          }
+          },
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones y presentaciones de intérpretes y agrupaciones variados. Enlaces directos añadidos; pendiente auditoría automática de metadatos y endpoint de inserción y prueba manual de reproducción dentro de OPEN PLAY."
         }
       ],
       "sources": [
