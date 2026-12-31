@@ -103,7 +103,7 @@ function render(){
  const total=allVideos.reduce((n,list)=>n+list.length,0);
  $("playlist-progress").textContent=total+" "+t().coverage+". "+t().target;
  $("youtube-player").hidden=true;$("player-frame").innerHTML="";
- const requiredFields=["description","history","origin","evolution","characteristics","instruments","roots"];const fullyTranslated=requiredFields.every(k=>typeof localized[k]==="string"&&localized[k].trim());$("translation-notice").hidden=lang==="es"||fullyTranslated;$("translation-notice").textContent=lang==="es"||fullyTranslated?"":"Esta ficha todavía conserva algunos campos en español; la traducción editorial se completará antes de publicar la versión final.";
+ const requiredFields=["name","description","history","origin","evolution","characteristics","instruments","roots"];const fullyTranslated=requiredFields.every(k=>typeof localized[k]==="string"&&localized[k].trim())&&(!sub.relationship||!!localized.relationship);$("translation-notice").hidden=lang==="es"||fullyTranslated;$("translation-notice").textContent=lang==="es"||fullyTranslated?"":"Esta ficha todavía conserva algunos campos en español; la traducción editorial se completará antes de publicar la versión final.";
  document.querySelectorAll("[data-language]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.language===lang)));
 }
 document.querySelectorAll("[data-language]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.language;render()}));
