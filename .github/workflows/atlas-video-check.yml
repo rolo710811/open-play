@@ -192,6 +192,11 @@ jobs:
           }
 
           fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary.join('\n') + '\n');
+          console.log('METADATA_ENDPOINT_DETAILS=' + JSON.stringify(results.filter(x => x.metadataEndpointIssue).map(x => ({
+            id: x.id, oembedStatus: x.oembedStatus, embedStatus: x.embedStatus,
+            title: x.title, author: x.author,
+            tracks: x.tracks.map(t => ({genre:t.genre, section:t.section, title:t.title, artist:t.artist}))
+          }))));
           console.log('FAILED_VIDEO_DETAILS=' + JSON.stringify(failed.map(x => ({
             id: x.id, oembedStatus: x.oembedStatus, embedStatus: x.embedStatus,
             playability: x.playability, title: x.title, author: x.author,
