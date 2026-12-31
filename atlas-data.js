@@ -6624,11 +6624,84 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Estilo regional de huayno de Ayacucho, con repertorios andinos de canto y baile que expresan memoria, afectos, migración y vida comunitaria.",
           "videos": [
             {
-              "title": "Putka mayu — Huayno ayacuchano antiguo",
+              "title": "Putka Mayu — Huayno ayacuchano antiguo",
+              "artist": "Josefina Ñahuis",
               "channel": "Josefina Ñahuis",
               "youtubeId": "s45nLO7i_fw",
               "source": "Interpretación en vivo de una canción tradicional de Huamanga.",
               "sourceUrl": "https://www.youtube.com/watch?v=s45nLO7i_fw",
+              "language": "es"
+            },
+            {
+              "title": "Milder Oré — Yo Soy Ayacuchano (Carnavales)",
+              "artist": "Milder Oré y su Banda Proyecto Ayacucho",
+              "channel": "Milder Oré",
+              "youtubeId": "8ZHi2uwNKnA",
+              "source": "Canal oficial del intérprete; huayno ayacuchano y carnaval.",
+              "sourceUrl": "https://www.youtube.com/watch?v=8ZHi2uwNKnA",
+              "language": "es"
+            },
+            {
+              "title": "Palomita blanca — Huayno de Pauza",
+              "artist": "Intérprete tradicional",
+              "channel": "Biblioteca Nacional del Perú · Canciones Viajeras",
+              "youtubeId": "njMuQEtWzGk",
+              "source": "Repertorio identificado como huayno de Pauza, Ayacucho, en la colección Canciones Viajeras de la Biblioteca Nacional del Perú.",
+              "sourceUrl": "https://www.youtube.com/watch?v=njMuQEtWzGk",
+              "language": "es"
+            },
+            {
+              "title": "Palomita cantora",
+              "artist": "Pepita García-Miró",
+              "channel": "Biblioteca Nacional del Perú · Canciones Viajeras",
+              "youtubeId": "Umfz-pmUuKw",
+              "source": "Registro incluido en la colección Canciones Viajeras de la Biblioteca Nacional del Perú.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Umfz-pmUuKw",
+              "language": "es"
+            },
+            {
+              "title": "Lorito verde — Huayno",
+              "artist": "Intérprete tradicional",
+              "channel": "Biblioteca Nacional del Perú · Canciones Viajeras",
+              "youtubeId": "BGjBFXC9Yxo",
+              "source": "Tema catalogado como huayno en la colección Canciones Viajeras de la Biblioteca Nacional del Perú.",
+              "sourceUrl": "https://www.youtube.com/watch?v=BGjBFXC9Yxo",
+              "language": "es"
+            },
+            {
+              "title": "Nostalgia Huamanguina",
+              "artist": "Nelly Munguía",
+              "channel": "Nelly Munguía",
+              "youtubeId": "QomLENkvKKg",
+              "source": "Referencia académica sobre el repertorio musical de Ayacucho.",
+              "sourceUrl": "https://www.youtube.com/watch?v=QomLENkvKKg",
+              "language": "es"
+            },
+            {
+              "title": "Huaino Victor",
+              "artist": "Estudiantina Típica Ayacucho",
+              "channel": "AVIRUKÁ",
+              "youtubeId": "-788MkEIXTo",
+              "source": "Grabación histórica realizada en Lima en 1930 para Victor; documentada con matriz y catálogo discográfico.",
+              "sourceUrl": "https://www.youtube.com/watch?v=-788MkEIXTo",
+              "language": "es"
+            },
+            {
+              "title": "Peras Perascha",
+              "artist": "Estudiantina Típica Ayacucho",
+              "channel": "AVIRUKÁ",
+              "youtubeId": "IF76gAV1XwU",
+              "source": "Grabación histórica de 1930 para Victor; documentada con número de disco y matriz.",
+              "sourceUrl": "https://www.youtube.com/watch?v=IF76gAV1XwU",
+              "language": "es"
+            },
+            {
+              "title": "Popurrí de carnavales ayacuchanos",
+              "artist": "Dúo Hermanos Gaitán Castro",
+              "channel": "Dúo Hermanos Gaitán Castro",
+              "youtubeId": "M3BX9fcbOu4",
+              "source": "Repertorio ayacuchano recomendado por PROMPERÚ.",
+              "sourceUrl": "https://www.youtube.com/watch?v=M3BX9fcbOu4",
               "language": "es"
             }
           ],
@@ -6698,7 +6771,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Gitarre, Violine, Harfe, Quena und Percussion; zeitgenössische Formationen können Keyboards und Verstärkung ergänzen.",
               "roots": "Quechua- und andine Musiktraditionen, regionaler Gesang und Prozesse musikalischer Vermischung."
             }
-          }
+          },
+          "playlistStatus": "9 videos directos seleccionados; falta 1 enlace comprobado",
+          "verificationNote": "Selección basada en repertorios documentados por PROMPERÚ, Biblioteca Nacional del Perú, referencias académicas y registros históricos. Los nueve IDs se someterán a comprobación automática de metadatos y endpoint de inserción antes de considerarse finalizados."
         },
         {
           "id": "huayno-puneno",
