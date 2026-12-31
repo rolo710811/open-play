@@ -9107,6 +9107,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=jSzv1KFi0Jg",
               "language": "es",
               "artist": "Músicos tradicionales del joropo central"
+            },
+            {
+              "title": "El Tesoro Más Grande",
+              "artist": "Reynaldo Armas",
+              "channel": "Reynaldo Armas Oficial",
+              "youtubeId": "JV5vpecxjD8",
+              "source": "Video oficial; la descripción lo identifica como obra representativa del joropo tradicional y pasaje llanero.",
+              "sourceUrl": "https://www.youtube.com/watch?v=JV5vpecxjD8",
+              "language": "es"
+            },
+            {
+              "title": "Hoy por Fin",
+              "artist": "Reynaldo Armas",
+              "channel": "Tributo Al Llano",
+              "youtubeId": "Tcx5RfIZFaY",
+              "source": "La descripción oficial del video identifica explícitamente la canción como pasaje llanero.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Tcx5RfIZFaY",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
