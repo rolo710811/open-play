@@ -4898,8 +4898,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Urbaner Samba, Choro, Jazzharmonik und brasilianisches populäres Lied."
             }
           },
-          "playlistStatus": "10 canciones instrumentales seleccionadas; verificación técnica automatizada pendiente",
-          "verificationNote": "Selección instrumental ampliada con compositores e intérpretes diversos. La comprobación automática de metadatos y disponibilidad de inserción se ejecuta al actualizar la rama."
+          "playlistStatus": "10 canciones; verificación técnica de inserción superada",
+          "verificationNote": "Los 10 enlaces superaron la comprobación automática de los endpoints de inserción de YouTube. La reproducción puede variar según navegador, país o restricciones del titular; se mantiene pendiente la prueba manual en distintos dispositivos."
         },
         {
           "id": "samba-cancao",
@@ -5060,8 +5060,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Urbaner Samba, Modinha, Bolero und brasilianisches populäres Lied."
             }
           },
-          "playlistStatus": "10 canciones seleccionadas; verificación técnica automatizada pendiente",
-          "verificationNote": "Lista ampliada con distintas voces y grabaciones históricas. Se ejecutará la comprobación automática de metadatos y disponibilidad de inserción; la prueba manual de reproducción en página sigue siendo necesaria."
+          "playlistStatus": "10 canciones; verificación técnica de inserción superada",
+          "verificationNote": "Los 10 enlaces superaron la comprobación automática de los endpoints de inserción de YouTube. La reproducción puede variar según navegador, país o restricciones del titular; se mantiene pendiente la prueba manual en distintos dispositivos."
         },
         {
           "id": "bossa-nova-cancion",
@@ -5222,8 +5222,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Urbaner Samba, Choro, brasilianisches Lied und Jazz."
             }
           },
-          "playlistStatus": "10 canciones seleccionadas; verificación técnica automatizada pendiente",
-          "verificationNote": "Selección ampliada con artistas y grabaciones variadas. La comprobación automatizada de metadatos y permisos de inserción se ejecuta al actualizar esta rama; el resultado no sustituye la prueba manual de reproducción."
+          "playlistStatus": "10 canciones; verificación técnica de inserción superada",
+          "verificationNote": "Los 10 enlaces superaron la comprobación automática de los endpoints de inserción de YouTube. La reproducción puede variar según navegador, país o restricciones del titular; se mantiene pendiente la prueba manual en distintos dispositivos."
         }
       ],
       "sources": [
