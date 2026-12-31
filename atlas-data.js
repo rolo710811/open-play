@@ -4230,9 +4230,9 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "La Pollera Colorá",
               "artist": "Pedro Salcedo y su Orquesta (canta Wilson Choperena)",
-              "youtubeId": "66L3dd1Sf2U",
-              "sourceUrl": "https://www.youtube.com/watch?v=66L3dd1Sf2U",
-              "source": "Registro discográfico y audiovisual citado en investigación de la Universidad Distrital",
+              "youtubeId": "GN5NJIEWdR4",
+              "sourceUrl": "https://www.youtube.com/watch?v=GN5NJIEWdR4",
+              "source": "Registro audiovisual de la grabación original de La Pollera Colorá, de Pedro Salcedo y Wilson Choperena",
               "language": "es"
             },
             {
@@ -5103,11 +5103,11 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             },
             {
-              "title": "Samba de Nicinha",
-              "artist": "Nicinha e Raízes de Santo Amaro",
-              "youtubeId": "Tjif5GvdmX8",
-              "sourceUrl": "https://www.youtube.com/watch?v=Tjif5GvdmX8",
-              "source": "Nicinha e Raízes de Santo Amaro - Topic · áudio auto-gerado por YouTube",
+              "title": "Samba de Viola",
+              "artist": "Nicinha & Raízes de Santo Amaro",
+              "youtubeId": "T8lv-XC9NZQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=T8lv-XC9NZQ",
+              "source": "Nicinha & Raízes de Santo Amaro - Topic · áudio auto-gerado por YouTube · álbum Samba de Nicinha: Raízes de Santo Amaro (2012)",
               "language": "pt-BR"
             },
             {
@@ -5135,11 +5135,11 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             },
             {
-              "title": "O Samba de Roda na Palma da Mão",
-              "artist": "Samba de Roda do Recôncavo",
-              "youtubeId": "06Ta7QRjrUA",
-              "sourceUrl": "https://www.youtube.com/watch?v=06Ta7QRjrUA",
-              "source": "Registro audiovisual de samba de roda do Recôncavo",
+              "title": "Samba Corrido",
+              "artist": "Nicinha & Raízes de Santo Amaro",
+              "youtubeId": "g-nOCg4GxYc",
+              "sourceUrl": "https://www.youtube.com/watch?v=g-nOCg4GxYc",
+              "source": "Nicinha & Raízes de Santo Amaro - Topic · áudio auto-gerado por YouTube · álbum Samba de Nicinha: Raízes de Santo Amaro (2012)",
               "language": "pt-BR"
             }
           ],
