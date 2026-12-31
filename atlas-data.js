@@ -402,11 +402,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "-5IofyG0Z84"
             },
             {
-              "title": "Puerto Rico, Puerto Rico",
-              "artist": "Marcial Reyes Arvelo",
+              "title": "Quinto y Tumbador (plena)",
+              "artist": "Viento de Agua",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Puerto%20Rico%2C%20Puerto%20Rico%20Marcial%20Reyes%20Arvelo"
+              "sourceUrl": "https://www.youtube.com/watch?v=3jxJiWVo6j0",
+              "youtubeId": "3jxJiWVo6j0"
             },
             {
               "title": "El león",
@@ -708,18 +709,20 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "58LWf6NS0bw"
             },
             {
-              "title": "Fuego",
+              "title": "I Like It Like That",
               "artist": "Pete Rodríguez",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Fuego%20Pete%20Rodr%C3%ADguez"
+              "sourceUrl": "https://www.youtube.com/watch?v=DGuViX8X0aE",
+              "youtubeId": "DGuViX8X0aE"
             },
             {
-              "title": "At the Party",
-              "artist": "Hector Rivera",
+              "title": "El Watusi",
+              "artist": "Ray Barretto",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=At%20the%20Party%20Hector%20Rivera"
+              "sourceUrl": "https://www.youtube.com/watch?v=3uZx9KnlTyg",
+              "youtubeId": "3uZx9KnlTyg"
             },
             {
               "title": "Get Out of My Way",
