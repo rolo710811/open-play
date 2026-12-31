@@ -1035,7 +1035,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "salsa-romantica",
           "name": "Salsa romántica",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Salsa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Corriente de la salsa que se consolidó en los años ochenta, con letras amorosas y arreglos melódicos más suaves, sin abandonar la clave, el montuno y la base afrocubana.",
           "videos": [
             {
               "title": "Tú Con Él",
@@ -1148,7 +1148,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "salsa-choke",
           "name": "Salsa choke",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Salsa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Expresión urbana surgida en el Pacífico colombiano, que mezcla referencias de salsa con ritmos afro-pacíficos, hip-hop, reguetón y producción electrónica.",
           "videos": [
             {
               "title": "La Salsa Choke (Yeah)",
@@ -1279,7 +1279,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "son-montuno",
           "name": "Son montuno",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Son cubano. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Desarrollo del son cubano en el que el montuno, con coro y respuesta del solista, se convierte en el centro de la estructura y la improvisación.",
           "videos": [
             {
               "title": "The practice of Cuban Son",
@@ -1315,7 +1315,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "son-oriental",
           "name": "Son oriental",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Son cubano. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Tradiciones soneras del oriente cubano, territorio fundamental en la formación del son, con repertorios y estilos locales de tres, guitarra y canto.",
           "videos": [
             {
               "title": "Los Compadres — Mi Son Oriental",
@@ -1351,7 +1351,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "son-de-conjunto",
           "name": "Son de conjunto",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Son cubano. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Formato ampliado del son cubano, con piano, bajo y metales, que desarrolla arreglos más densos y una interacción instrumental mayor que el sexteto o septeto.",
           "videos": [
             {
               "title": "Septeto Santiaguero — Hay un run run",
@@ -1466,7 +1466,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "merengue-de-orquesta",
           "name": "Merengue de orquesta",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Merengue. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Formato de merengue dominicano para grandes conjuntos, con arreglos de metales, piano, bajo y percusión, desarrollado para salones, radio y grandes escenarios.",
           "videos": [
             {
               "title": "Juan Luis Guerra 4.40 — La Bilirrubina",
@@ -1527,7 +1527,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "bachata-tradicional",
           "name": "Bachata tradicional",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Bachata. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma temprana de la bachata dominicana, basada en guitarra, bolero y son, con letras de amor, nostalgia y vida popular.",
           "videos": [
             {
               "title": "Music and dance of Dominican Bachata",
@@ -1563,7 +1563,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "bachata-moderna",
           "name": "Bachata moderna",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Bachata. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Desarrollo contemporáneo de la bachata con producción eléctrica y pop, arreglos ampliados y colaboraciones con otros géneros.",
           "videos": [
             {
               "title": "Romeo Santos — Propuesta Indecente (Official Video)",
@@ -1638,7 +1638,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "cumbia-sabanera",
           "name": "Cumbia sabanera",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Cumbia. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Expresión regional de la cumbia de las sabanas del Caribe colombiano, vinculada a fiestas y prácticas musicales de Córdoba, Sucre y territorios vecinos.",
           "videos": [
             {
               "title": "La Pava Congona",
@@ -1675,7 +1675,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "cumbia-sonidera",
           "name": "Cumbia sonidera",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Cumbia. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Escena mexicana de cumbia ligada a los sonideros, sus fiestas de barrio, mezclas, dedicatorias por micrófono y circuitos populares de baile.",
           "videos": [
             {
               "title": "Alberto Pedraza y su Cumbia Sonidera — Mosaico de 45 Aniversario en vivo",
@@ -1716,7 +1716,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "cumbia-peruana",
           "name": "Cumbia peruana",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Cumbia. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Conjunto de estilos peruanos surgidos de la apropiación local de la cumbia colombiana, con influencias andinas, amazónicas, costeñas y eléctricas.",
           "videos": [
             {
               "title": "Los Shapis — Lado B completo (vinilo)",
@@ -1790,7 +1790,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "bossa-nova-instrumental",
           "name": "Bossa nova instrumental",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Bossa nova. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Vertiente instrumental de la bossa nova, en la que guitarra, piano, bajo y percusión desarrollan sus armonías y síncopas sin depender de la voz.",
           "videos": [
             {
               "title": "Tom Jobim — Bossa Nova Instrumental (39 músicas)",
@@ -1821,7 +1821,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "samba-cancao",
           "name": "Samba-canção",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Bossa nova. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma brasileña de canción sentimental vinculada a la samba, anterior a la bossa nova e influyente en su desarrollo melódico y armónico.",
           "videos": [
             {
               "title": "Nora Ney — Ninguém me Ama (Samba-canção)",
@@ -1852,7 +1852,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "bossa-nova-cancion",
           "name": "Bossa nova canción",
           "kind": "variant",
-          "description": "Forma o variante musical asociada a Bossa nova; su contexto local se documentará con fuentes culturales y musicales.",
+          "description": "Canción vocal de bossa nova, caracterizada por el fraseo íntimo, la síncopa de guitarra y la armonía sofisticada del movimiento carioca.",
           "videos": [
             {
               "title": "João Gilberto — Chega de Saudade",
@@ -2003,7 +2003,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "pagode",
           "name": "Pagode",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Samba. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Corriente urbana de samba desarrollada alrededor de rodas y reuniones populares, con arreglos, repertorios y formatos de conjunto propios.",
           "videos": [
             {
               "title": "Turma do Pagode — Deixa a Vida Me Levar (Ao Vivo)",
@@ -2272,7 +2272,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "huayno-ayacuchano",
           "name": "Huayno ayacuchano",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Huayno. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Estilo regional de huayno de Ayacucho, con repertorios andinos de canto y baile que expresan memoria, afectos, migración y vida comunitaria.",
           "videos": [
             {
               "title": "Putka mayu — Huayno ayacuchano antiguo",
@@ -2308,7 +2308,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "huayno-puneno",
           "name": "Huayno puneño",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Huayno. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Expresión de huayno del altiplano puneño, en diálogo con las tradiciones quechuas y aymaras, las fiestas y la vida urbana regional.",
           "videos": [
             {
               "title": "Mamita Candelaria — Huayño tradicional puneño",
@@ -2344,7 +2344,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "huayno-ancashino",
           "name": "Huayno ancashino",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Huayno. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante regional de huayno de Áncash, con repertorios y timbres propios de los Andes centrales del Perú.",
           "videos": [
             {
               "title": "Pastorita Huaracina — Río Santa (Áncash)",
@@ -2515,7 +2515,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "tango-cancion",
           "name": "Tango canción",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tango. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Vertiente del tango rioplatense donde la voz y la letra adquieren protagonismo, con relatos urbanos de memoria, amor, pérdida y vida cotidiana.",
           "videos": [
             {
               "title": "El tango",
@@ -2546,7 +2546,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "tango-instrumental",
           "name": "Tango instrumental",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tango. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Vertiente instrumental del tango, centrada en el diálogo entre bandoneón, piano, violines y contrabajo, tanto para el baile como para la escucha.",
           "videos": [
             {
               "title": "Astor Piazzolla — Libertango",
@@ -2577,7 +2577,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "milonga-rioplatense",
           "name": "Milonga rioplatense",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tango. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Familia musical y de baile del Río de la Plata, vinculada a la payada, el canto criollo y el desarrollo histórico del tango.",
           "videos": [
             {
               "title": "La Milonga — Historia, características y formas de la milonga rioplatense",
