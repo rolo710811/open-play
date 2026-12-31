@@ -6806,7 +6806,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "guarania-clasica",
           "name": "Guarania clásica",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Guarania. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Repertorio clásico de la guarania, formado por las primeras composiciones de José Asunción Flores y sus contemporáneos.",
           "videos": [
             {
               "title": "Guarania — Panambi Vera (José Asunción Flores)",
@@ -6817,13 +6817,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La guarania clásica se define por las composiciones fundacionales de José Asunción Flores, como Jejuí, India, Arribeño resay y Panambi vera. Sus melodías lentas y letras poéticas consolidaron un nuevo lenguaje musical paraguayo durante el siglo XX.",
+          "origin": "Asunción, Paraguay, desde 1925, con José Asunción Flores y el poeta Manuel Ortiz Guerrero como figuras centrales.",
+          "evolution": "El repertorio clásico se difundió en conjuntos vocales e instrumentales y luego en arreglos sinfónicos. Sus canciones se convirtieron en parte del patrimonio cultural paraguayo y continúan siendo interpretadas por músicos de distintas generaciones.",
+          "characteristics": "Tempo lento, compás de 6/8, melodías expresivas y letras de nostalgia, amor, identidad y paisaje; suele combinar español y guaraní.",
+          "instruments": "Guitarra, contrabajo, voz, arpa paraguaya, violín y conjuntos de cámara o sinfónicos.",
+          "roots": "Polca paraguaya ralentizada, canción popular urbana, poesía guaraní y tradición criolla paraguaya.",
+          "sources": [
+            {
+              "title": "Guarania, sonido del alma paraguaya",
+              "publisher": "Secretaría Nacional de Cultura de Paraguay",
+              "url": "https://cultura.gov.py/2025/09/guarania-sonido-del-alma-paraguaya/"
+            },
+            {
+              "title": "Guarania, sonido del alma paraguaya",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/guarania-sonido-del-alma-paraguaya-02128"
+            },
+            {
+              "title": "Creación de la Guarania: legado universal de José A. Flores",
+              "publisher": "Agencia IP · Paraguay",
+              "url": "https://www.ip.gov.py/ip/2018/08/27/creacion-de-la-guarania-legado-universal-de-jose-a-flores/"
+            }
+          ]
         },
         {
           "id": "guarania-contemporanea",
           "name": "Guarania contemporánea",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Guarania. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Desarrollo moderno de la guarania que incorpora nuevos arreglos, voces y lenguajes instrumentales sin perder su carácter pausado y poético.",
           "videos": [
             {
               "title": "Melancoliante — Andrea Valobra (Guarania contemporánea)",
@@ -6834,7 +6857,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La guarania contemporánea reúne composiciones y reinterpretaciones posteriores a la generación fundacional. Los músicos han ampliado sus arreglos, explorado armonías nuevas y combinado instrumentos tradicionales con formatos eléctricos y orquestales.",
+          "origin": "Paraguay, con proyección en ciudades y comunidades de la diáspora paraguaya.",
+          "evolution": "Desde la segunda mitad del siglo XX, compositores e intérpretes han llevado la guarania a la música popular, el jazz, la canción de autor y la orquesta sinfónica. La inscripción de UNESCO en 2024 reforzó su difusión y transmisión.",
+          "characteristics": "Mantiene el tempo lento y la expresión melódica de la guarania, pero admite armonías, timbres y arreglos contemporáneos; las letras pueden abordar temas íntimos, sociales y de identidad.",
+          "instruments": "Guitarra, arpa paraguaya, contrabajo, piano, bajo eléctrico, batería, cuerdas y voz.",
+          "roots": "Guarania clásica, polca paraguaya, canción de autor y música popular paraguaya contemporánea.",
+          "sources": [
+            {
+              "title": "Guarania, sonido del alma paraguaya",
+              "publisher": "Secretaría Nacional de Cultura de Paraguay",
+              "url": "https://cultura.gov.py/2025/09/guarania-sonido-del-alma-paraguaya/"
+            },
+            {
+              "title": "Guarania, sonido del alma paraguaya",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/guarania-sonido-del-alma-paraguaya-02128"
+            },
+            {
+              "title": "Creación de la Guarania: legado universal de José A. Flores",
+              "publisher": "Agencia IP · Paraguay",
+              "url": "https://www.ip.gov.py/ip/2018/08/27/creacion-de-la-guarania-legado-universal-de-jose-a-flores/"
+            }
+          ]
         }
       ],
       "history": "La guarania fue creada en Asunción, Paraguay, por el músico José Asunción Flores en 1925. Flores transformó una polca paraguaya de tempo rápido en una canción más lenta, melancólica y reflexiva, capaz de expresar experiencias, sentimientos e identidad del pueblo paraguayo. El poeta Manuel Ortiz Guerrero fue un colaborador fundamental en algunas de sus obras más conocidas.",
@@ -6874,7 +6920,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "polca-kyre-y",
           "name": "Polca kyre’y",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Polca paraguaya. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma rápida y vivaz de la polca paraguaya, asociada a la energía del baile y a la destreza instrumental.",
           "videos": [
             {
               "title": "Ejecución de arpa y polca paraguaya — Lucas Saracho y Julio Cristaldo",
@@ -6885,13 +6931,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La polca kyre’y es una modalidad de movimiento rápido dentro de la polca paraguaya. Su nombre guaraní alude a la viveza y alegría, y se utiliza para repertorios de gran energía rítmica e instrumental.",
+          "origin": "Paraguay, dentro de las tradiciones de polca de distintas regiones del país.",
+          "evolution": "La forma rápida se ha mantenido en repertorios de arpa y guitarra, conjuntos populares y festivales. La grabación y la enseñanza musical han ampliado su difusión más allá de las fiestas comunitarias.",
+          "characteristics": "Tempo muy vivo, compás de 3/4, síncopas marcadas y melodías ágiles, a menudo instrumentales y aptas para el baile.",
+          "instruments": "Arpa paraguaya, guitarra, violín, acordeón y voz según el repertorio.",
+          "roots": "Polca paraguaya tradicional, danzas criollas y ritmos populares en guaraní.",
+          "sources": [
+            {
+              "title": "Polka",
+              "publisher": "Secretaría Nacional de Cultura de Paraguay",
+              "url": "https://cultura.gov.py/2025/09/polka/"
+            },
+            {
+              "title": "Simposio de música paraguaya",
+              "publisher": "Secretaría Nacional de Cultura de Paraguay",
+              "url": "https://www.cultura.gov.py/wp-content/uploads/2019/10/Libro_Simposio_Web.pdf"
+            }
+          ]
         },
         {
           "id": "polca-syryry",
           "name": "Polca syryry",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Polca paraguaya. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante de tempo moderado de la polca paraguaya, con movimiento fluido y carácter bailable.",
           "videos": [
             {
               "title": "Polca Syryry — Che Rogami",
@@ -6902,7 +6966,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La polca syryry conserva el patrón sincopado de la polca paraguaya, pero utiliza un tempo más moderado y un flujo melódico más continuo. Su nombre guaraní se asocia al deslizamiento o movimiento fluido.",
+          "origin": "Paraguay, dentro de las tradiciones regionales de polca.",
+          "evolution": "Se mantiene en repertorios de baile y canción y aparece en conjuntos de arpa y guitarra. Comparte raíces con la polca canción, aunque conserva mayor énfasis en el movimiento bailable.",
+          "characteristics": "Tempo moderado, compás de 3/4, síncopas y melodías fluidas; puede ser instrumental o cantada.",
+          "instruments": "Arpa paraguaya, guitarra, violín, acordeón y voz.",
+          "roots": "Polca paraguaya, canción criolla y repertorio de danza popular.",
+          "sources": [
+            {
+              "title": "Polka",
+              "publisher": "Secretaría Nacional de Cultura de Paraguay",
+              "url": "https://cultura.gov.py/2025/09/polka/"
+            },
+            {
+              "title": "Simposio de música paraguaya",
+              "publisher": "Secretaría Nacional de Cultura de Paraguay",
+              "url": "https://www.cultura.gov.py/wp-content/uploads/2019/10/Libro_Simposio_Web.pdf"
+            }
+          ]
         }
       ],
       "history": "La polca paraguaya es una música y danza popular que se desarrolló en Paraguay durante el siglo XIX. Aunque comparte nombre con la polka europea, su ritmo, acentuación y práctica social adquirieron características propias en el contexto paraguayo. La tradición combina elementos criollos, indígenas y europeos y se transmite en español, guaraní y jopara.",
@@ -6938,7 +7020,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "milonga-campera",
           "name": "Milonga campera",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Milonga rioplatense. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma rural de la milonga rioplatense, vinculada al canto gauchesco, la guitarra y la payada.",
           "videos": [
             {
               "title": "Atahualpa Yupanqui — Milonga del Solitario",
@@ -6949,13 +7031,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La milonga campera se desarrolló en el ámbito rural rioplatense como canción criolla y acompañamiento de payadores. Sus letras suelen narrar la vida del campo, el trabajo, el amor, la nostalgia y las experiencias del gaucho.",
+          "origin": "Pampas de Argentina y Uruguay, en el repertorio criollo de los siglos XIX y XX.",
+          "evolution": "La milonga campera se difundió por payadores, guitarristas y cantores populares y fue grabada por artistas de folklore. Su patrón rítmico continúa siendo base para la improvisación poética y la canción criolla.",
+          "characteristics": "Guitarra con patrón sincopado, canto narrativo y estrofas en cuartetas, sextinas o décimas; puede acompañar payadas y contrapuntos.",
+          "instruments": "Guitarra criolla, voz y, en arreglos posteriores, contrabajo y otros instrumentos.",
+          "roots": "Canto gauchesco, payada, cifra, estilo criollo y tradiciones poéticas rioplatenses.",
+          "sources": [
+            {
+              "title": "La milonga folklórica",
+              "publisher": "Uruguay Educa · ANEP",
+              "url": "https://uruguayeduca.anep.edu.uy/recursos/primaria-4o/la-milonga-folklorica"
+            },
+            {
+              "title": "La milonga",
+              "publisher": "Centro de Fotografía de Montevideo",
+              "url": "https://cdf.montevideo.gub.uy/fotosexposicion/8793"
+            },
+            {
+              "title": "Arte de la Payada",
+              "publisher": "Argentina.gob.ar",
+              "url": "https://www.argentina.gob.ar/node/463130"
+            }
+          ]
         },
         {
           "id": "milonga-ciudadana",
           "name": "Milonga ciudadana",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Milonga rioplatense. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma urbana de la milonga rioplatense desarrollada en el siglo XX y vinculada a los salones y orquestas de tango.",
           "videos": [
             {
               "title": "El día que nació la milonga ciudadana",
@@ -6974,13 +7079,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La milonga ciudadana fue creada y sistematizada en Buenos Aires durante el siglo XX, con una referencia clave en Sebastián Piana en 1931. Su ritmo y su carácter bailable dialogan con el tango y se integraron al repertorio de las orquestas típicas.",
+          "origin": "Buenos Aires y Montevideo, en el circuito urbano de tango y milonga.",
+          "evolution": "La milonga ciudadana se consolidó en salones, clubes y grabaciones, y continúa presente en las milongas de baile junto al tango y el vals criollo.",
+          "characteristics": "Patrón rítmico marcado, síncopas, fraseo urbano y estructura pensada para el baile en pareja; puede ser instrumental o cantada.",
+          "instruments": "Piano, bandoneón, violines, contrabajo y voz en orquesta típica; guitarra en formatos pequeños.",
+          "roots": "Milonga campera, tango rioplatense, candombe y música popular urbana.",
+          "sources": [
+            {
+              "title": "La milonga folklórica",
+              "publisher": "Uruguay Educa · ANEP",
+              "url": "https://uruguayeduca.anep.edu.uy/recursos/primaria-4o/la-milonga-folklorica"
+            },
+            {
+              "title": "La milonga",
+              "publisher": "Centro de Fotografía de Montevideo",
+              "url": "https://cdf.montevideo.gub.uy/fotosexposicion/8793"
+            },
+            {
+              "title": "Arte de la Payada",
+              "publisher": "Argentina.gob.ar",
+              "url": "https://www.argentina.gob.ar/node/463130"
+            }
+          ]
         },
         {
           "id": "milonga-candombera",
           "name": "Milonga candombera",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Milonga rioplatense. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante de milonga que incorpora patrones y timbres del candombe afro-rioplatense.",
           "videos": [
             {
               "title": "Rubén Rada — Tango, Milonga y Candombe (En Vivo)",
@@ -6991,7 +7119,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La milonga candombera es una forma de diálogo entre la milonga y la tradición afro-rioplatense del candombe. Su desarrollo refleja la presencia de tambores y patrones afrodescendientes en la cultura musical de Buenos Aires y Montevideo.",
+          "origin": "Río de la Plata, especialmente Uruguay y Buenos Aires.",
+          "evolution": "Se ha desarrollado en repertorios de músicos que exploran la relación entre milonga, tango y candombe. Su presencia se mantiene en proyectos contemporáneos y en espacios de música rioplatense.",
+          "characteristics": "Base de milonga con acentos y patrones de tambor, síncopa y fraseo vocal o instrumental que dialoga con el candombe.",
+          "instruments": "Guitarra, tamboriles de candombe, piano, contrabajo y voz según el conjunto.",
+          "roots": "Milonga rioplatense, candombe afro-uruguayo y tradiciones criollas de guitarra.",
+          "sources": [
+            {
+              "title": "La milonga folklórica",
+              "publisher": "Uruguay Educa · ANEP",
+              "url": "https://uruguayeduca.anep.edu.uy/recursos/primaria-4o/la-milonga-folklorica"
+            },
+            {
+              "title": "La milonga",
+              "publisher": "Centro de Fotografía de Montevideo",
+              "url": "https://cdf.montevideo.gub.uy/fotosexposicion/8793"
+            },
+            {
+              "title": "Arte de la Payada",
+              "publisher": "Argentina.gob.ar",
+              "url": "https://www.argentina.gob.ar/node/463130"
+            }
+          ]
         }
       ],
       "history": "La milonga rioplatense es una familia musical de Argentina y Uruguay con raíces en el repertorio criollo y gauchesco. Se documenta con claridad desde mediados del siglo XIX y se desarrolló tanto en el ámbito rural como en los suburbios urbanos. Su relación con la payada, el canto improvisado y la guitarra es fundamental; con el tiempo, la milonga urbana también dialogó con el tango.",
@@ -7031,7 +7182,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "frevo-de-rua",
           "name": "Frevo de rua",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Frevo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante instrumental del frevo interpretada por bandas y fanfarrias en las calles del carnaval de Recife.",
           "videos": [
             {
               "title": "Frevo: arte del espectáculo del carnaval de Recife",
@@ -7050,13 +7201,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El frevo de rua se desarrolló para el desfile callejero y el movimiento de las multitudes durante el carnaval de Recife. Su sonido potente de metales y percusión acompaña el passo, danza acrobática de gran velocidad.",
+          "origin": "Recife, Pernambuco, Brasil.",
+          "evolution": "Las bandas militares y fanfarrias dieron forma al estilo, que se difundió por asociaciones carnavalescas y escuelas de música. Hoy es una de las expresiones centrales del carnaval pernambucano.",
+          "characteristics": "Ritmo rápido y vigoroso, metales brillantes, melodías instrumentales y cortes rítmicos que impulsan saltos, giros y acrobacias del baile.",
+          "instruments": "Trompetas, trombones, saxofones, tubas, clarinetes, caja, bombo y platillos.",
+          "roots": "Marcha, polca, tango brasileño, contradanza, música de banda y capoeira.",
+          "sources": [
+            {
+              "title": "Frevo: arte del espectáculo del carnaval de Recife",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/frevo-performing-arts-of-the-carnival-of-recife-00603"
+            },
+            {
+              "title": "Las ciudades y el patrimonio vivo",
+              "publisher": "UNESCO",
+              "url": "https://www.unesco.org/es/articles/las-ciudades-y-el-patrimonio-vivo"
+            }
+          ]
         },
         {
           "id": "frevo-cancao",
           "name": "Frevo-canção",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Frevo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma cantada del frevo, con melodías y letras que se interpretan sobre el ritmo carnavalesco.",
           "videos": [
             {
               "title": "Madeira Que Cupim Não Rói — Letícia Bastos (Frevo pop)",
@@ -7067,13 +7236,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El frevo-canção surgió como una variante vocal del frevo, combinando el pulso de la banda con canciones y estribillos que el público puede cantar durante el carnaval.",
+          "origin": "Recife y Pernambuco, Brasil.",
+          "evolution": "Se difundió mediante grabaciones, radios y repertorios de carnaval, incorporando arreglos de orquesta y voces solistas. Continúa siendo parte del repertorio de artistas y bandas carnavalescas.",
+          "characteristics": "Introducción instrumental, estrofas y estribillos cantados, ritmo vivo y arreglos de metales y percusión.",
+          "instruments": "Metales, clarinetes, saxofones, percusión, voces y, en versiones de estudio, bajo y teclados.",
+          "roots": "Frevo de rua, canción popular brasileña, marchas de carnaval y repertorio de bandas.",
+          "sources": [
+            {
+              "title": "Frevo: arte del espectáculo del carnaval de Recife",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/frevo-performing-arts-of-the-carnival-of-recife-00603"
+            },
+            {
+              "title": "Las ciudades y el patrimonio vivo",
+              "publisher": "UNESCO",
+              "url": "https://www.unesco.org/es/articles/las-ciudades-y-el-patrimonio-vivo"
+            }
+          ]
         },
         {
           "id": "frevo-de-bloco",
           "name": "Frevo de bloco",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Frevo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante del frevo asociada a blocos líricos, con canto coral, orquestas de pau e corda y un carácter más melódico.",
           "videos": [
             {
               "title": "Evocação Número 1 — Bloco da Saudade",
@@ -7084,7 +7271,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El frevo de bloco se desarrolló en asociaciones carnavalescas de Recife y se distingue por su repertorio cantado y su ambiente de desfile lírico. Las agrupaciones reúnen coros, instrumentos de cuerda y vientos y preservan memorias de carnaval.",
+          "origin": "Recife, Pernambuco, Brasil.",
+          "evolution": "Los blocos líricos mantuvieron repertorios tradicionales y compusieron nuevas canciones para el carnaval. Sus desfiles y ensayos transmiten la tradición entre generaciones.",
+          "characteristics": "Melodías cantables, coros colectivos, ritmo de frevo moderado y arreglos con cuerdas y vientos; desfile menos acrobático que el frevo de rua.",
+          "instruments": "Violines, cavaquinho, guitarra, clarinete, flauta, metales, percusión y coro.",
+          "roots": "Frevo pernambucano, canción carnavalesca, serenata y tradición de bandas de Recife.",
+          "sources": [
+            {
+              "title": "Frevo: arte del espectáculo del carnaval de Recife",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/frevo-performing-arts-of-the-carnival-of-recife-00603"
+            },
+            {
+              "title": "Las ciudades y el patrimonio vivo",
+              "publisher": "UNESCO",
+              "url": "https://www.unesco.org/es/articles/las-ciudades-y-el-patrimonio-vivo"
+            }
+          ]
         }
       ],
       "sources": [
@@ -7119,7 +7324,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "maracatu-nacao",
           "name": "Maracatu nação",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Maracatu. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Maracatu de baque virado, con cortejo real, batuque de percusión y vínculos con religiones afrobrasileñas.",
           "videos": [
             {
               "title": "Maracatu Nação Pernambuco — Noite para os Tambores Silenciosos de Olinda (Carnaval 2025)",
@@ -7130,13 +7335,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El Maracatu Nação se relaciona con las coronaciones de reyes y reinas del Congo realizadas por hermandades negras durante el periodo colonial. Las naciones de maracatu conservan prácticas religiosas, musicales y ceremoniales que se expresan en el carnaval y en la vida comunitaria de Recife.",
+          "origin": "Recife y su región metropolitana, Pernambuco, Brasil.",
+          "evolution": "Las naciones mantuvieron sus prácticas en barrios populares y desarrollaron desfiles, toadas y batuques propios. En 2014 fue registrado por Iphan como patrimonio cultural de Brasil y continúa transmitiéndose mediante maestros, familias y comunidades.",
+          "characteristics": "Cortejo de corte real, calunga, personajes simbólicos, toadas y ritmo de baque virado conducido por el mestre batuqueiro.",
+          "instruments": "Alfaias, gonguê, taróis, caixas de guerra, mineiros y ganzás.",
+          "roots": "Tradiciones afrobrasileñas, coronaciones del Congo, candomblé, Xangô de Pernambuco y carnaval.",
+          "sources": [
+            {
+              "title": "Maracatu Nação",
+              "publisher": "Iphan · Bem Brasileiro",
+              "url": "https://bcr.iphan.gov.br/bens-culturais/maracatu-nacao/"
+            },
+            {
+              "title": "Filme Maracatu Nação",
+              "publisher": "Fundarpe · Secretaria de Cultura de Pernambuco",
+              "url": "https://cms.cultura.pe.gov.br/canal/fundarpe/filme-maracatu-nacao/"
+            },
+            {
+              "title": "Maracatu Nação é eleito Patrimônio Cultural Imaterial da Humanidade",
+              "publisher": "Iphan",
+              "url": "https://www.gov.br/iphan/pt-br/assuntos/noticias/maracatu-nacao-e-eleito-patrimonio-cultural-imaterial-da-humanidade"
+            }
+          ]
         },
         {
           "id": "maracatu-rural",
           "name": "Maracatu rural",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Maracatu. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Maracatu de baque solto, tradición carnavalesca de la Zona da Mata pernambucana con caboclos de lança y orquesta de percusión y viento.",
           "videos": [
             {
               "title": "Maracatu de Baque Solto — Estrela Brilhante, Nazaré da Mata",
@@ -7155,7 +7383,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El Maracatu Rural se desarrolló en comunidades de trabajadores de la caña de azúcar de la Zona da Mata de Pernambuco. Sus desfiles reúnen caboclos de lança, cortejos, personajes, cantos y música, y expresan identidades rurales y afroindígenas.",
+          "origin": "Zona da Mata norte de Pernambuco, especialmente Nazaré da Mata y municipios cercanos.",
+          "evolution": "La tradición se consolidó en asociaciones y clubes carnavalescos y pasó a festivales y presentaciones fuera de la región. Las comunidades mantienen el oficio de confeccionar vestuarios, sombreros y lanzas y transmiten los repertorios.",
+          "characteristics": "Baque solto, desfile de caboclos de lança, canto de loas, movimientos coreográficos y mezcla de percusión y metales.",
+          "instruments": "Percusión, bombo, gonguê, trompeta, trombón y otros vientos según la agrupación.",
+          "roots": "Cultura rural pernambucana, tradiciones afroindígenas, trabajo de la caña y carnaval popular.",
+          "sources": [
+            {
+              "title": "Maracatu Nação",
+              "publisher": "Iphan · Bem Brasileiro",
+              "url": "https://bcr.iphan.gov.br/bens-culturais/maracatu-nacao/"
+            },
+            {
+              "title": "Filme Maracatu Nação",
+              "publisher": "Fundarpe · Secretaria de Cultura de Pernambuco",
+              "url": "https://cms.cultura.pe.gov.br/canal/fundarpe/filme-maracatu-nacao/"
+            },
+            {
+              "title": "Maracatu Nação é eleito Patrimônio Cultural Imaterial da Humanidade",
+              "publisher": "Iphan",
+              "url": "https://www.gov.br/iphan/pt-br/assuntos/noticias/maracatu-nacao-e-eleito-patrimonio-cultural-imaterial-da-humanidade"
+            }
+          ]
         }
       ],
       "history": "Maracatu es una familia de manifestaciones afrobrasileñas de Pernambuco, con dos grandes tradiciones: Maracatu Nação o baque virado y Maracatu Rural o baque solto. El Maracatu Nação se relaciona con las coronaciones de reyes y reinas del Congo organizadas por hermandades negras durante el periodo colonial. Sus naciones y comunidades de Recife y alrededores mantienen una dimensión musical, religiosa, ceremonial y festiva.",
@@ -7195,7 +7446,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "carimbo-praieiro",
           "name": "Carimbó praieiro",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Carimbó. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma costera del carimbó asociada a comunidades de pescadores y a celebraciones junto al litoral de Pará.",
           "videos": [
             {
               "title": "Silvan Galvão — Filho do Rio",
@@ -7214,13 +7465,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El carimbó praieiro se relaciona con las comunidades costeras y ribereñas del Pará, donde la música acompaña fiestas, reuniones y celebraciones. Sus letras suelen hablar del mar, la pesca, la naturaleza y la vida cotidiana.",
+          "origin": "Litoral y comunidades pesqueras del estado de Pará, Brasil.",
+          "evolution": "Se ha transmitido entre comunidades costeras y grupos tradicionales y ha sido difundido por festivales y grabaciones. La forma contemporánea conserva el curimbó y otros instrumentos tradicionales, aunque puede incorporar arreglos modernos.",
+          "characteristics": "Ritmo bailable, canto narrativo, curimbó y maracas, con movimientos circulares y baile de pareja.",
+          "instruments": "Curimbó, maracas, banjo, flauta, milheiros y voces.",
+          "roots": "Tradiciones indígenas, africanas e ibéricas del Pará, cultura pesquera y celebraciones costeras.",
+          "sources": [
+            {
+              "title": "Carimbó é manifestação cultural transmitida entre gerações nas comunidades do Pará",
+              "publisher": "Ministério da Cultura do Brasil",
+              "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/carimbo-e-manifestacao-cultural-transmitida-entre-geracoes-nas-comunidades-do-para"
+            },
+            {
+              "title": "Carimbó",
+              "publisher": "Fundação Joaquim Nabuco",
+              "url": "https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/carimbo/"
+            },
+            {
+              "title": "Pará – Carimbó",
+              "publisher": "Iphan · iPatrimônio",
+              "url": "https://www.ipatrimonio.org/para-carimbo"
+            }
+          ]
         },
         {
           "id": "carimbo-pastoril",
           "name": "Carimbó pastoril",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Carimbó. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma del carimbó vinculada a celebraciones rurales, repertorios de trabajo y fiestas comunitarias del interior de Pará.",
           "videos": [
             {
               "title": "Prof. José Veiga da Silva — Aí Menina (Carimbó)",
@@ -7231,13 +7505,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El carimbó pastoril se relaciona con comunidades rurales y sus celebraciones, donde las canciones narran la vida cotidiana, el trabajo y las relaciones con el entorno. Su práctica forma parte de la diversidad regional del carimbó paraense.",
+          "origin": "Comunidades rurales del estado de Pará, Brasil.",
+          "evolution": "La tradición se transmitió por maestros y grupos locales y se incorporó a festivales y presentaciones culturales. Las variaciones locales mantienen formas propias de canto, baile y organización de la rueda.",
+          "characteristics": "Canto de versos y estribillos, ritmo marcado por el curimbó y baile circular de pareja, con variaciones según la localidad.",
+          "instruments": "Curimbó, maracas, banjo, flauta, triángulo y voces.",
+          "roots": "Carimbó tradicional, cultura rural amazónica, tradiciones indígenas y afrobrasileñas.",
+          "sources": [
+            {
+              "title": "Carimbó é manifestação cultural transmitida entre gerações nas comunidades do Pará",
+              "publisher": "Ministério da Cultura do Brasil",
+              "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/carimbo-e-manifestacao-cultural-transmitida-entre-geracoes-nas-comunidades-do-para"
+            },
+            {
+              "title": "Carimbó",
+              "publisher": "Fundação Joaquim Nabuco",
+              "url": "https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/carimbo/"
+            },
+            {
+              "title": "Pará – Carimbó",
+              "publisher": "Iphan · iPatrimônio",
+              "url": "https://www.ipatrimonio.org/para-carimbo"
+            }
+          ]
         },
         {
           "id": "carimbo-popular",
           "name": "Carimbó popular",
           "kind": "variant",
-          "description": "Forma o variante musical asociada a Carimbó; su contexto local se documentará con fuentes culturales y musicales.",
+          "description": "Forma urbana y popular del carimbó, con arreglos ampliados y difusión mediante grabaciones, radio y festivales.",
           "videos": [
             {
               "title": "Pinduca — A Dança do Carimbó",
@@ -7256,7 +7553,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El carimbó popular se desarrolló a medida que la tradición paraense pasó a escenarios urbanos y grabaciones. Los músicos ampliaron instrumentación y arreglos, conectando el ritmo tradicional con la música popular del norte de Brasil.",
+          "origin": "Belém y otras ciudades del estado de Pará, Brasil.",
+          "evolution": "Durante el siglo XX surgieron arreglos con guitarra eléctrica, bajo y batería y se desarrollaron fusiones con lambada y otros ritmos amazónicos. La música popularizada amplió la audiencia del carimbó, sin sustituir sus prácticas comunitarias.",
+          "characteristics": "Ritmo tradicional de carimbó con arreglos amplificados, melodías pegadizas y producción de conjunto; conserva el pulso de baile y la relación con la danza.",
+          "instruments": "Curimbó, guitarra eléctrica, bajo, batería, teclados, maracas y voces.",
+          "roots": "Carimbó tradicional, música popular paraense y fusiones amazónicas.",
+          "sources": [
+            {
+              "title": "Carimbó é manifestação cultural transmitida entre gerações nas comunidades do Pará",
+              "publisher": "Ministério da Cultura do Brasil",
+              "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/carimbo-e-manifestacao-cultural-transmitida-entre-geracoes-nas-comunidades-do-para"
+            },
+            {
+              "title": "Carimbó",
+              "publisher": "Fundação Joaquim Nabuco",
+              "url": "https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/carimbo/"
+            },
+            {
+              "title": "Pará – Carimbó",
+              "publisher": "Iphan · iPatrimônio",
+              "url": "https://www.ipatrimonio.org/para-carimbo"
+            }
+          ]
         }
       ],
       "sources": [
@@ -7296,7 +7616,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "afoxe-de-rua",
           "name": "Afoxé de rua",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Afoxé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Cortejo callejero de afoxé vinculado a terreiros de candomblé, con ritmo ijexá, cantos rituales y símbolos religiosos.",
           "videos": [
             {
               "title": "Afoxé Filhos de Gandhy — TVE Bahia",
@@ -7307,13 +7627,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El afoxé de rua llevó a las calles de Salvador las músicas, cantos y símbolos de los terreiros de candomblé. Los primeros registros de desfiles datan de finales del siglo XIX y su presencia pública se convirtió en una afirmación de identidad afrobrasileña.",
+          "origin": "Salvador de Bahía, Brasil.",
+          "evolution": "Los afoxés atravesaron periodos de represión y luego se consolidaron como parte del carnaval de Salvador. Continúan organizados por asociaciones y comunidades religiosas y culturales.",
+          "characteristics": "Ritmo ijexá, canto responsorial, cortejo con estandarte, vestuario simbólico y percusión de atabaques, agogô y xequerê.",
+          "instruments": "Atabaques, agogô, xequerê, afoxé y voces.",
+          "roots": "Candomblé, tradiciones yoruba, cultura afrobaiana y carnaval popular.",
+          "sources": [
+            {
+              "title": "Desfile de Afoxés",
+              "publisher": "IPAC · Instituto do Patrimônio Artístico e Cultural da Bahia",
+              "url": "https://www.ba.gov.br/ipac/desfile-de-afoxes"
+            },
+            {
+              "title": "The Difference Orùnmilá Makes: The Past as Project",
+              "publisher": "Cornell University · tesis académica",
+              "url": "https://ecommons.cornell.edu/bitstream/1813/14036/1/Da%20Costa%2C%20Alexandre.pdf"
+            }
+          ]
         },
         {
           "id": "ijexa",
           "name": "Ijexá",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Afoxé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Patrón rítmico y musical de origen yoruba asociado al candomblé y adoptado por los afoxés de Bahía.",
           "videos": [
             {
               "title": "Luiz Caldas — Ijexá (Filhos de Gandhy)",
@@ -7324,7 +7662,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El ijexá es un ritmo de matriz yoruba vinculado a prácticas religiosas afrobrasileñas y a cantos dedicados a orixás. Su presencia en los afoxés lo convirtió en uno de los sonidos más reconocibles del carnaval afrobaiano.",
+          "origin": "Tradiciones yoruba de África occidental, recreadas en terreiros de candomblé de Bahía, Brasil.",
+          "evolution": "El ritmo se transmitió en ceremonias religiosas y luego se difundió en cortejos de afoxé, música popular y repertorios afrobaianos contemporáneos.",
+          "characteristics": "Pulso moderado y balanceado, patrón de percusión repetitivo, canto responsorial y movimiento de danza fluido.",
+          "instruments": "Atabaques, agogô, xequerê, afoxé y voces.",
+          "roots": "Música ritual yoruba, candomblé y tradiciones afrobrasileñas de Bahía.",
+          "sources": [
+            {
+              "title": "Desfile de Afoxés",
+              "publisher": "IPAC · Instituto do Patrimônio Artístico e Cultural da Bahia",
+              "url": "https://www.ba.gov.br/ipac/desfile-de-afoxes"
+            },
+            {
+              "title": "The Difference Orùnmilá Makes: The Past as Project",
+              "publisher": "Cornell University · tesis académica",
+              "url": "https://ecommons.cornell.edu/bitstream/1813/14036/1/Da%20Costa%2C%20Alexandre.pdf"
+            }
+          ]
         }
       ],
       "history": "El afoxé es una manifestación afrobrasileña vinculada al candomblé y a los terreiros de Salvador de Bahía. Sus primeros registros en la ciudad datan de finales del siglo XIX, cuando grupos negros organizados comenzaron a desfilar en el carnaval con cantos, ritmos y símbolos religiosos. A menudo se describe como un candomblé de rua, porque lleva a las calles una dimensión ritual y comunitaria.",
@@ -7359,7 +7715,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "jongo-de-roda",
           "name": "Jongo de roda",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Jongo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma de jongo interpretada en rueda, con tambores, puntos cantados y baile colectivo.",
           "videos": [
             {
               "title": "Percursos da Tradição — Jongo da Serrinha",
@@ -7370,13 +7726,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El jongo de roda es la forma comunitaria de reunión en la que los participantes cantan puntos, responden al solista y bailan alrededor de los tambores. La rueda permite transmitir memoria, códigos, saberes y vínculos entre generaciones.",
+          "origin": "Comunidades afrobrasileñas del sudeste de Brasil, especialmente Río de Janeiro, São Paulo, Minas Gerais y Espírito Santo.",
+          "evolution": "Las rodas se mantuvieron en patios, barrios y comunidades rurales y hoy también se realizan en centros culturales y festivales de salvaguardia.",
+          "characteristics": "Rueda de participantes, canto responsorial, puntos improvisados o tradicionales, tambores y baile de pareja o individual.",
+          "instruments": "Tambores caxambu y candongueiro, palmas y voces.",
+          "roots": "Tradiciones bantúes, comunicación codificada en contextos de esclavitud y cultura comunitaria afrobrasileña.",
+          "sources": [
+            {
+              "title": "Jongo no Sudeste",
+              "publisher": "Iphan · Bem Brasileiro",
+              "url": "https://bcr.iphan.gov.br/bens-culturais/jongo-no-sudeste/"
+            },
+            {
+              "title": "Jongo no Sudeste",
+              "publisher": "Biblioteca Digital do Iphan",
+              "url": "https://bibliotecadigital.iphan.gov.br/items/5401163f-dfca-47ee-ac7f-2d45ee4d4a90"
+            }
+          ]
         },
         {
           "id": "pontos-de-jongo",
           "name": "Pontos de jongo",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Jongo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Cantos poéticos del jongo que contienen mensajes, enigmas, memorias y comentarios sobre la vida comunitaria.",
           "videos": [
             {
               "title": "Pontos de Jongo — Barra do Piraí, Rio de Janeiro",
@@ -7395,7 +7769,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "Los pontos son el repertorio vocal del jongo. Pueden transmitir recados cifrados, homenajes a ancestros, críticas sociales, relatos del cotidiano y desafíos entre cantadores. En contextos de esclavitud, algunos puntos funcionaron como formas de comunicación que los señores no comprendían.",
+          "origin": "Comunidades jongueiras del sudeste brasileño, especialmente el Vale do Paraíba.",
+          "evolution": "Los puntos se transmiten oralmente y se recrean en cada roda. Las comunidades mantienen repertorios antiguos y componen nuevos versos para abordar la vida contemporánea.",
+          "characteristics": "Versos breves, metáforas, enigmas, improvisación y respuesta coral; la interpretación se apoya en el ritmo de los tambores.",
+          "instruments": "Tambores caxambu y candongueiro, voces y palmas.",
+          "roots": "Poesía oral bantú, memoria afrobrasileña, improvisación y comunicación comunitaria.",
+          "sources": [
+            {
+              "title": "Jongo no Sudeste",
+              "publisher": "Iphan · Bem Brasileiro",
+              "url": "https://bcr.iphan.gov.br/bens-culturais/jongo-no-sudeste/"
+            },
+            {
+              "title": "Jongo no Sudeste",
+              "publisher": "Biblioteca Digital do Iphan",
+              "url": "https://bibliotecadigital.iphan.gov.br/items/5401163f-dfca-47ee-ac7f-2d45ee4d4a90"
+            }
+          ]
         }
       ],
       "sources": [
@@ -7430,7 +7822,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "coco-de-roda",
           "name": "Coco de roda",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Coco. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma de coco interpretada en rueda, con canto responsorial, palmas, zapateado y participación colectiva.",
           "videos": [
             {
               "title": "Samba de Coco — Mestra Severina Lopes",
@@ -7450,13 +7842,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El coco de roda se desarrolla en comunidades del Nordeste brasileño como una práctica de canto y danza colectiva. Las personas forman ruedas o filas, responden al puxador y marcan el ritmo con palmas, pasos y movimientos de pareja.",
+          "origin": "Pernambuco, Alagoas, Paraíba y otras regiones del Norte y Nordeste de Brasil.",
+          "evolution": "Se mantiene en fiestas juninas, celebraciones locales y encuentros comunitarios. Grupos de maestros y maestras han llevado la rueda a festivales y programas de patrimonio, conservando su carácter participativo.",
+          "characteristics": "Rueda de participantes, canto de llamada y respuesta, estribillos, zapateado, palmas y umbigada en algunas variantes.",
+          "instruments": "Ganzá, pandeiro, zabumba o bumbo, zambê, caja, tarol y voces.",
+          "roots": "Tradiciones afrobrasileñas, cantos de trabajo, cultura popular nordestina y prácticas de danza comunitaria.",
+          "sources": [
+            {
+              "title": "Coco (Dança)",
+              "publisher": "Fundação Joaquim Nabuco",
+              "url": "https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/coco-danca/"
+            },
+            {
+              "title": "Coco de roda e manifestações populares de Pernambuco",
+              "publisher": "Secretaria de Cultura de Pernambuco",
+              "url": "https://www.cultura.pe.gov.br/wp-content/uploads/2025/10/anexo-17-b-conceitos-deste-edital-ciclo-junino-11.pdf"
+            }
+          ]
         },
         {
           "id": "coco-de-embolada",
           "name": "Coco de embolada",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Coco. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma de coco basada en la improvisación poética y el intercambio rápido de versos entre emboladores.",
           "videos": [
             {
               "title": "Geovane e Pena Branca na praça",
@@ -7468,7 +7878,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Geovane e Pena Branca"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El coco de embolada se caracteriza por el duelo verbal y musical entre dos cantadores, que improvisan versos rimados sobre un tema propuesto por el público o acordado entre ellos. La rapidez de la palabra y la agilidad de la rima son centrales.",
+          "origin": "Nordeste de Brasil, con fuerte presencia en Pernambuco, Paraíba y Alagoas.",
+          "evolution": "La embolada se difundió en mercados, ferias, calles y escenarios. Los cantadores han adaptado sus temas a la actualidad y a nuevos formatos de presentación y grabación.",
+          "characteristics": "Improvisación de versos, rima rápida, alternancia entre cantadores, humor y sátira; el ritmo acompaña el flujo de la palabra.",
+          "instruments": "Pandeiro, ganzá y otros instrumentos de percusión; voz de los emboladores.",
+          "roots": "Coco nordestino, poesía oral, repentismo y tradiciones de canto improvisado.",
+          "sources": [
+            {
+              "title": "Coco (Dança)",
+              "publisher": "Fundação Joaquim Nabuco",
+              "url": "https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/coco-danca/"
+            },
+            {
+              "title": "Coco de roda e manifestações populares de Pernambuco",
+              "publisher": "Secretaria de Cultura de Pernambuco",
+              "url": "https://www.cultura.pe.gov.br/wp-content/uploads/2025/10/anexo-17-b-conceitos-deste-edital-ciclo-junino-11.pdf"
+            }
+          ]
         }
       ],
       "sources": [
@@ -7503,7 +7931,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "ciranda-de-roda",
           "name": "Ciranda de roda",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Ciranda. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma participativa de ciranda en la que una gran rueda de personas baila tomada de las manos y canta estribillos colectivos.",
           "videos": [
             {
               "title": "Essa Ciranda — Lia de Itamaracá",
@@ -7514,13 +7942,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La ciranda de roda es la forma central de esta danza popular pernambucana. La rueda permite que personas de distintas edades se sumen al baile y compartan el canto, guiadas por el mestre o mestra que conduce la secuencia de versos.",
+          "origin": "Litoral de Pernambuco, especialmente Olinda e Ilha de Itamaracá.",
+          "evolution": "Se mantiene en reuniones de barrio, fiestas, festivales y celebraciones públicas. La tradición se difundió ampliamente gracias a Lia de Itamaracá y otros maestros de ciranda.",
+          "characteristics": "Rueda amplia, pasos sencillos y cadenciados, canto de llamada y respuesta y estribillos repetitivos.",
+          "instruments": "Bombo, ganzá, tarol, caixa, voces y palmas.",
+          "roots": "Danzas de rueda, cultura popular pernambucana y prácticas de sociabilidad costera.",
+          "sources": [
+            {
+              "title": "Ciranda",
+              "publisher": "IPCI Maceió · Inventário do Patrimônio Cultural Imaterial",
+              "url": "https://ipcimaceio.com.br/bens_culturais/ciranda/"
+            },
+            {
+              "title": "Ciranda",
+              "publisher": "Fundação Joaquim Nabuco",
+              "url": "https://pesquisaescolar.fundaj.gov.br/es/artigo/ciranda/"
+            }
+          ]
         },
         {
           "id": "ciranda-de-praia",
           "name": "Ciranda de praia",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Ciranda. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante de ciranda asociada a comunidades costeras de Pernambuco y a las fiestas y reuniones junto al mar.",
           "videos": [
             {
               "title": "Lia de Itamaracá — Clipe Ciranda de Lia",
@@ -7531,7 +7977,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La ciranda de praia se relaciona con las comunidades del litoral norte de Pernambuco, donde la rueda de baile acompaña fiestas y encuentros junto al mar. Su repertorio refleja la vida costera y la participación colectiva.",
+          "origin": "Playas y pueblos costeros de Pernambuco, especialmente Ilha de Itamaracá y Olinda.",
+          "evolution": "La tradición pasó de reuniones locales a festivales y escenarios, manteniendo su carácter abierto y participativo. Los repertorios se renuevan con nuevas composiciones y maestros.",
+          "characteristics": "Ritmo cadenciado, rueda de participantes, canto colectivo y pasos sencillos que permiten la incorporación espontánea de nuevos bailarines.",
+          "instruments": "Bombo, ganzá, tarol, voces y palmas.",
+          "roots": "Ciranda pernambucana, fiestas costeras y cultura comunitaria del litoral.",
+          "sources": [
+            {
+              "title": "Ciranda",
+              "publisher": "IPCI Maceió · Inventário do Patrimônio Cultural Imaterial",
+              "url": "https://ipcimaceio.com.br/bens_culturais/ciranda/"
+            },
+            {
+              "title": "Ciranda",
+              "publisher": "Fundação Joaquim Nabuco",
+              "url": "https://pesquisaescolar.fundaj.gov.br/es/artigo/ciranda/"
+            }
+          ]
         }
       ],
       "history": "La ciranda es una manifestación musical y de danza colectiva del litoral de Pernambuco, especialmente de Olinda e Ilha de Itamaracá. Se caracteriza por una gran rueda de participantes que bailan tomados de las manos mientras cantan versos y refranes. Aunque hay diversas interpretaciones sobre el origen del nombre y de la práctica, su historia está ligada a la sociabilidad popular de las comunidades costeras y a la participación intergeneracional.",
@@ -7566,7 +8030,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "tonada-campesina",
           "name": "Tonada campesina",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tonada chilena. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma rural de la tonada chilena, asociada a cantoras campesinas, guitarra y arpa y a celebraciones del campo.",
           "videos": [
             {
               "title": "El Imposible — Tonada chilena (Claudia Belén)",
@@ -7577,13 +8041,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La tonada campesina se desarrolló en el valle central de Chile como canción de las comunidades rurales. Fue interpretada especialmente por cantoras y dúos femeninos, con repertorios de amor, paisaje, trabajo, celebraciones y devoción.",
+          "origin": "Valle central de Chile y comunidades campesinas de la zona central.",
+          "evolution": "Se transmitió oralmente en familias, rodeos, fondas y serenatas. Durante el siglo XX fue recopilada por folcloristas y grabada por conjuntos y cantoras, manteniendo su relación con la vida rural.",
+          "characteristics": "Cuartetas octosilábicas, alternancia de compases binarios y ternarios, canto a una o dos voces y melodías de carácter lírico o festivo.",
+          "instruments": "Guitarra, arpa y, en algunas regiones, acordeón y piano.",
+          "roots": "Canción arábigo-andaluza, tradición hispánica, copla campesina y repertorio criollo chileno.",
+          "sources": [
+            {
+              "title": "Tonadas",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-91943.html"
+            },
+            {
+              "title": "La tonada",
+              "publisher": "Música de Chile",
+              "url": "https://www.musicadechile.org/biblioteca/historia-de-la-musica-en-Chile/5"
+            },
+            {
+              "title": "The Tonada in Central Chile",
+              "publisher": "CANTALAR · José Ortiz Sepúlveda",
+              "url": "https://www.youtube.com/watch?v=cWk9o5d17IE"
+            }
+          ]
         },
         {
           "id": "tonada-urbana",
           "name": "Tonada urbana",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tonada chilena. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Adaptación urbana de la tonada chilena difundida por radios, conjuntos de música típica y arreglos de escenario durante el siglo XX.",
           "videos": [
             {
               "title": "Tonada — Sírveme el Café, Pabla",
@@ -7594,7 +8081,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La tonada urbana surgió cuando el repertorio campesino pasó a espacios de concierto, radio y grabación. Conjuntos masculinos de música típica estilizaron el canto y ampliaron la instrumentación, transformando la presentación sin eliminar la base melódica tradicional.",
+          "origin": "Ciudades de la zona central de Chile, especialmente Santiago, durante la primera mitad del siglo XX.",
+          "evolution": "La radio y los conjuntos como Los Cuatro Huasos y Los Huasos Quincheros difundieron la tonada urbana a nivel nacional. Las versiones posteriores incorporaron piano, arreglos corales y orquestación.",
+          "characteristics": "Canto armonizado, arreglos de conjunto, letras tradicionales y melodías de tonada con una interpretación más estilizada y escénica.",
+          "instruments": "Guitarra, piano, arpa, acordeón, contrabajo y voces en conjunto.",
+          "roots": "Tonada campesina, canción típica chilena, repertorio de radio y armonización vocal urbana.",
+          "sources": [
+            {
+              "title": "Tonadas",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-91943.html"
+            },
+            {
+              "title": "La tonada",
+              "publisher": "Música de Chile",
+              "url": "https://www.musicadechile.org/biblioteca/historia-de-la-musica-en-Chile/5"
+            },
+            {
+              "title": "The Tonada in Central Chile",
+              "publisher": "CANTALAR · José Ortiz Sepúlveda",
+              "url": "https://www.youtube.com/watch?v=cWk9o5d17IE"
+            }
+          ]
         }
       ],
       "history": "La tonada chilena es una familia de canciones folclóricas, especialmente vinculada al valle central y a las comunidades campesinas. Sus antecedentes se relacionan con formas arábigo-andaluzas y con la canción hispánica, transformadas en América. A diferencia de la cueca, la tonada suele ser una canción para escuchar y cantar, aunque puede acompañar celebraciones y bailes sociales.",
@@ -7634,7 +8144,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "cueca-brava-tradicional",
           "name": "Cueca brava tradicional",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Cueca urbana / brava. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma clásica de cueca brava asociada a cantinas, barrios populares y conjuntos urbanos de mediados del siglo XX.",
           "videos": [
             {
               "title": "Los Chileneros — La Cueca Brava 1968 (álbum completo)",
@@ -7645,13 +8155,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La cueca brava tradicional se desarrolló en ambientes populares urbanos de Santiago y Valparaíso, donde cantores y músicos adaptaron la cueca a la vida de cantinas, barrios y espacios nocturnos. Sus letras narran historias de personajes, amores, oficios y conflictos cotidianos.",
+          "origin": "Barrios populares y espacios de sociabilidad urbana de Chile, especialmente Santiago y Valparaíso.",
+          "evolution": "Roberto Parra y Los Chileneros fueron figuras centrales en su documentación y difusión. La cueca brava se mantuvo en repertorios de músicos populares y fue revitalizada por nuevas generaciones.",
+          "characteristics": "Canto directo, letras narrativas y picarescas, ritmo marcado, guitarra y pandero, con baile de pañuelo y zapateo de carácter callejero.",
+          "instruments": "Guitarra, pandero, piano, contrabajo, acordeón y voces.",
+          "roots": "Cueca chilena, tango, vals peruano, música de cantina y cultura popular urbana.",
+          "sources": [
+            {
+              "title": "Cueca brava",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-93128.html"
+            },
+            {
+              "title": "La cueca",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-3510.html"
+            }
+          ]
         },
         {
           "id": "cueca-urbana",
           "name": "Cueca urbana",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Cueca urbana / brava. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Desarrollo contemporáneo de la cueca brava en barrios, clubes y escenarios urbanos, con nuevas letras y arreglos.",
           "videos": [
             {
               "title": "Cueca Urbana Chilena",
@@ -7670,7 +8198,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La cueca urbana amplía la tradición de la cueca brava mediante composiciones sobre la ciudad contemporánea, sus barrios, personajes y experiencias sociales. Conserva la estructura de la cueca, pero dialoga con nuevas sonoridades y públicos.",
+          "origin": "Santiago, Valparaíso y otras ciudades chilenas.",
+          "evolution": "Desde finales del siglo XX y durante el XXI, agrupaciones jóvenes revitalizaron la cueca urbana en festivales, clubes, escenarios y espacios comunitarios, combinando repertorio clásico y nuevas composiciones.",
+          "characteristics": "Ritmo de cueca, letras urbanas, canto colectivo y arreglos que pueden incorporar bajo, piano, acordeón y percusión moderna.",
+          "instruments": "Guitarra, pandero, piano, contrabajo, acordeón, batería ligera y voces.",
+          "roots": "Cueca brava tradicional, música popular urbana chilena y repertorio de barrios.",
+          "sources": [
+            {
+              "title": "Cueca brava",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-93128.html"
+            },
+            {
+              "title": "La cueca",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-3510.html"
+            }
+          ]
         }
       ],
       "history": "La cueca brava, también llamada cueca chora, se desarrolló en ambientes urbanos populares de Chile durante la primera mitad del siglo XX, especialmente en cantinas, prostíbulos, restaurantes y antiguos espacios de chingana. Su sonido y repertorio dialogan con el tango, el vals peruano, el flamenco, el jazz y otras músicas urbanas, y sus letras narran la vida de barrios y sectores populares.",
@@ -7705,7 +8251,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "tambor-de-crioula-de-roda",
           "name": "Tambor de crioula de roda",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tambor de crioula. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma de presentación en rueda del tambor de crioula, donde cantadores, percusionistas y coreiras participan en una celebración comunitaria.",
           "videos": [
             {
               "title": "Tambor de Crioula do Maranhão",
@@ -7716,13 +8262,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La roda es el espacio social y musical del tambor de crioula. Los tambores sostienen las toadas, los cantadores alternan versos y las coreiras bailan en el centro, invitando a otra participante mediante la punga o umbigada.",
+          "origin": "Estado de Maranhão, Brasil, en comunidades afrodescendientes.",
+          "evolution": "Las rodas se realizan en patios, calles, plazas, terreiros y fiestas religiosas. La transmisión oral y la participación de niños y jóvenes mantienen viva la práctica.",
+          "characteristics": "Rueda de baile, canto solista y coro, polirritmia de tambores y punga como gesto de invitación y reconocimiento.",
+          "instruments": "Tres tambores artesanales, voces y palmas.",
+          "roots": "Tradiciones afrobrasileñas, devoción a São Benedito, memoria de esclavitud y celebración comunitaria.",
+          "sources": [
+            {
+              "title": "Tambor de Crioula do Maranhão",
+              "publisher": "Iphan · Bem Brasileiro",
+              "url": "https://bcr.iphan.gov.br/bens-culturais/tambor-de-crioula-do-maranhao/"
+            },
+            {
+              "title": "Registro do Tambor de crioula do Maranhão como Patrimônio Cultural do Brasil",
+              "publisher": "Iphan",
+              "url": "https://bcr.iphan.gov.br/acoes-de-salvaguarda/registro-do-tambor-de-crioula-do-maranhao-como-patrimonio-cultural-do-brasil/"
+            },
+            {
+              "title": "Tambor de Crioula: 1979",
+              "publisher": "Iphan",
+              "url": "https://bcr.iphan.gov.br/bibliografias/tambor-de-crioula-1979/"
+            }
+          ]
         },
         {
           "id": "toques-de-tambor",
           "name": "Toques de tambor",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tambor de crioula. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Patrones rítmicos y estilos de ejecución de los tambores de crioula, diferenciados por grupos y comunidades de Maranhão.",
           "videos": [
             {
               "title": "Pátio Aberto 2023 — Tambor de Crioula Mimo de São Benedito",
@@ -7733,7 +8302,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "Los toques de tambor organizan la musicalidad del tambor de crioula y varían según el grupo, llamado también sotaque. Cada comunidad conserva formas de afinar, golpear y combinar los tambores, transmitidas mediante la práctica y el aprendizaje oral.",
+          "origin": "Comunidades de Maranhão, Brasil, con estilos locales en distintas regiones del estado.",
+          "evolution": "Los toques se han documentado en investigaciones y acciones de salvaguardia, mientras los grupos mantienen sus estilos particulares en fiestas, celebraciones y presentaciones.",
+          "characteristics": "Polirritmia, diálogo entre tambores de diferentes registros, patrones repetitivos y acentos que guían el canto y la danza.",
+          "instruments": "Tambor grande, meião y crivador, con variaciones de nombre y función según el sotaque.",
+          "roots": "Tradiciones rítmicas afrobrasileñas, canto responsorial y prácticas comunitarias del Maranhão.",
+          "sources": [
+            {
+              "title": "Tambor de Crioula do Maranhão",
+              "publisher": "Iphan · Bem Brasileiro",
+              "url": "https://bcr.iphan.gov.br/bens-culturais/tambor-de-crioula-do-maranhao/"
+            },
+            {
+              "title": "Registro do Tambor de crioula do Maranhão como Patrimônio Cultural do Brasil",
+              "publisher": "Iphan",
+              "url": "https://bcr.iphan.gov.br/acoes-de-salvaguarda/registro-do-tambor-de-crioula-do-maranhao-como-patrimonio-cultural-do-brasil/"
+            },
+            {
+              "title": "Tambor de Crioula: 1979",
+              "publisher": "Iphan",
+              "url": "https://bcr.iphan.gov.br/bibliografias/tambor-de-crioula-1979/"
+            }
+          ]
         }
       ],
       "history": "El tambor de crioula es una manifestación afrobrasileña del estado de Maranhão que reúne percusión, canto y danza en rueda. Sus raíces se remontan al periodo colonial y a las comunidades africanas y afrodescendientes que desarrollaron prácticas de celebración, espiritualidad y resistencia. En muchas comunidades se vincula a la devoción a São Benedito y a las fiestas religiosas y populares.",
