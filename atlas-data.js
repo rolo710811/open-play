@@ -7231,6 +7231,42 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Interpretación vocal e instrumental registrada en el Centro Cultural Guayasamín de Québec.",
               "sourceUrl": "https://www.youtube.com/watch?v=Hizx2O3Z1gs",
               "language": "es"
+            },
+            {
+              "title": "Mix Sanjuanitos: Agua de guayusa, Chapita de Ronda y Corazón equivocado",
+              "artist": "Los Zhunaulas",
+              "channel": "Los Zhunaulas",
+              "youtubeId": "YV2f4iTMQus",
+              "source": "Canal oficial del grupo; la descripción identifica explícitamente el sanjuanito.",
+              "sourceUrl": "https://www.youtube.com/watch?v=YV2f4iTMQus",
+              "language": "es"
+            },
+            {
+              "title": "Añañay — Sanjuanito tradicional del Ecuador",
+              "artist": "Antonio Maldonado; Mauricio Vicencio y Pablo Vicencio",
+              "channel": "MUSKUY360 | Music Without Borders",
+              "youtubeId": "caXo0J7t4S0",
+              "source": "Canal de publicación musical; créditos identifican el género como sanjuanito ecuatoriano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=caXo0J7t4S0",
+              "language": "es"
+            },
+            {
+              "title": "Ñanda Mañachi — Corazón equivocado",
+              "artist": "Ñanda Mañachi",
+              "channel": "UNEMI / archivo académico",
+              "youtubeId": "tI8KLQC223c",
+              "source": "Ejemplo de sanjuanito reproducido en material académico de música ecuatoriana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=tI8KLQC223c",
+              "language": "es"
+            },
+            {
+              "title": "Ñuca llacta — Sanjuanito",
+              "artist": "Intérprete no identificado en la referencia",
+              "channel": "Recursos musicales Eva Fierro Luna",
+              "youtubeId": "X9xfjgYgRGM",
+              "source": "Referencia pedagógica dedicada a la pieza identificada como sanjuanito.",
+              "sourceUrl": "https://www.youtube.com/watch?v=X9xfjgYgRGM",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -8230,6 +8266,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "MFn82FKKH4I",
               "source": "Audio oficial publicado por el canal oficial del conjunto.",
               "sourceUrl": "https://www.youtube.com/watch?v=MFn82FKKH4I",
+              "language": "es"
+            },
+            {
+              "title": "Chacarera del Rancho (Official Audio)",
+              "artist": "Los Manseros Santiagueños",
+              "channel": "Los Manseros Santiagueños",
+              "youtubeId": "2LlRonA3tHY",
+              "source": "Audio oficial del canal del artista; título y descripción identifican la chacarera.",
+              "sourceUrl": "https://www.youtube.com/watch?v=2LlRonA3tHY",
+              "language": "es"
+            },
+            {
+              "title": "Chacarera Santiagueña",
+              "artist": "Los Manseros Santiagueños de Leocadio Torres",
+              "channel": "The Orchard Enterprises",
+              "youtubeId": "o5Ja970M9MQ",
+              "source": "Publicación musical distribuida por The Orchard Enterprises; título identifica la chacarera santiagueña.",
+              "sourceUrl": "https://www.youtube.com/watch?v=o5Ja970M9MQ",
               "language": "es"
             }
           ],
