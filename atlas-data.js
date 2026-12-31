@@ -7213,6 +7213,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Referencia de repertorio de ritmos musicales del Ecuador.",
               "sourceUrl": "https://www.youtube.com/watch?v=vwermAaQnz4",
               "language": "es"
+            },
+            {
+              "title": "Pobre Corazón — Sanjuanito",
+              "artist": "Maryangel",
+              "channel": "Maryangel música Ec",
+              "youtubeId": "3VrGcb1hsfw",
+              "source": "Interpretación publicada en el canal oficial de la artista; identifica explícitamente el ritmo como sanjuanito.",
+              "sourceUrl": "https://www.youtube.com/watch?v=3VrGcb1hsfw",
+              "language": "es"
+            },
+            {
+              "title": "Pobre corazón — Sanjuanito ecuatoriano",
+              "artist": "Marcelo Ortiz",
+              "channel": "Marcelo Ortiz",
+              "youtubeId": "Hizx2O3Z1gs",
+              "source": "Interpretación vocal e instrumental registrada en el Centro Cultural Guayasamín de Québec.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Hizx2O3Z1gs",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -9066,6 +9084,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "2qT9nXARyng",
               "source": "Selección de joropo recio con contrapunteo y repertorio llanero venezolano.",
               "sourceUrl": "https://www.youtube.com/watch?v=2qT9nXARyng",
+              "language": "es"
+            },
+            {
+              "title": "Joropo Recio — Escuela de Joropo Los Catarí",
+              "artist": "Escuela de Joropo Los Catarí",
+              "channel": "Igor Ramones",
+              "youtubeId": "ceuIl4hs7l4",
+              "source": "Presentación de joropo recio en el Auditorio Ambrosio Oropeza, Barquisimeto.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ceuIl4hs7l4",
+              "language": "es"
+            },
+            {
+              "title": "Joropo Recio Venezolano — selección de intérpretes",
+              "artist": "Varios intérpretes",
+              "channel": "Stallion Music Discplay",
+              "youtubeId": "5MtX1Tbx7aY",
+              "source": "Selección de música llanera recia con Luis Silva, Carrao de Palmarito, Ali Cabello, Teo Galíndez, Scarlet Linares y Reynaldo Armas.",
+              "sourceUrl": "https://www.youtube.com/watch?v=5MtX1Tbx7aY",
               "language": "es"
             }
           ],
