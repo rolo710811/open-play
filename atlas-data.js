@@ -3330,8 +3330,8 @@ window.OPENPLAY_SOUND_ATLAS = {
         "República Dominicana"
       ],
       "origin": "República Dominicana.",
-      "roots": "Música rural y urbana dominicana; múltiples transformaciones a lo largo del tiempo.",
-      "instruments": "Acordeón, tambora, güira, bajo y saxofón.",
+      "roots": "Prácticas musicales rurales y urbanas dominicanas, con aportes africanos y europeos transformados en el contexto caribeño.",
+      "instruments": "Acordeón, tambora, güira, bajo, saxofón, piano y metales, según la variante.",
       "subgenres": [
         {
           "id": "merengue-tipico",
@@ -3456,7 +3456,54 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "youtube-links-technically-checked",
-          "verificationNote": "Lista de diez canciones individuales y enlaces directos. En la revisión técnica, los diez identificadores devolvieron metadatos mediante YouTube oEmbed y respuesta HTTP 200 en /embed. La prueba no garantiza reproducción ni permisos de inserción en todos los países o navegadores; falta probar manualmente cada reproducción dentro de la página."
+          "verificationNote": "Lista de diez canciones individuales y enlaces directos. En la revisión técnica, los diez identificadores devolvieron metadatos mediante YouTube oEmbed y respuesta HTTP 200 en /embed. La prueba no garantiza reproducción ni permisos de inserción en todos los países o navegadores; falta probar manualmente cada reproducción dentro de la página.",
+          "translations": {
+            "en": {
+              "description": "A Dominican dance tradition also known as merengue cibaeño or perico ripiao. Its signature sound combines accordion, tambora and güira, with regional variations and later instrumental additions.",
+              "history": "Merengue típico took shape in the Cibao region during the nineteenth century. Early ensembles used plucked strings, tambora and güiro; the arrival of the accordion in the second half of that century profoundly changed its sound. Once associated mainly with rural and working-class communities, it became central to Dominican musical identity and is passed on through musicians, dances, celebrations and local repertoires.",
+              "origin": "The Cibao region of northern Dominican Republic, later spreading throughout the country and Dominican communities abroad.",
+              "evolution": "The accordion became the principal melodic voice. During the twentieth century, saxophone, electric bass and other instruments were added without displacing the core accordion, tambora and güira. Contemporary performances retain improvisation and dance pulse while reflecting generational and regional differences.",
+              "characteristics": "Fast, energetic pulse; accordion melodies; tambora and güira patterns; instrumental and vocal improvisation; colloquial lyrics and repertoire for dancing and celebration.",
+              "instruments": "Diatonic accordion, double-headed tambora and güira; some ensembles add alto saxophone, electric bass, congas or marímbula.",
+              "roots": "Dominican musical mestizaje with African and European contributions, rural Cibao practices and nineteenth-century couple dances."
+            },
+            "it": {
+              "description": "Tradizione da ballo dominicana nota anche come merengue cibaeño o perico ripiao. Il suo suono caratteristico combina fisarmonica, tambora e güira, con varianti regionali e successive aggiunte strumentali.",
+              "history": "Il merengue típico si consolidò nella regione del Cibao nel XIX secolo. Le prime formazioni usavano strumenti a corda pizzicata, tambora e güiro; l’arrivo della fisarmonica nella seconda metà del secolo trasformò profondamente il timbro. Inizialmente associato soprattutto agli ambienti rurali e popolari, divenne centrale nell’identità musicale dominicana ed è trasmesso attraverso musicisti, balli, feste e repertori locali.",
+              "origin": "Regione del Cibao, nel nord della Repubblica Dominicana, con successiva diffusione nel paese e nelle comunità dominicane all’estero.",
+              "evolution": "La fisarmonica assunse il ruolo melodico principale. Nel XX secolo si aggiunsero sassofono, basso elettrico e altri strumenti, senza sostituire il nucleo di fisarmonica, tambora e güira. Le esecuzioni attuali conservano improvvisazione e impulso danzante, con differenze generazionali e regionali.",
+              "characteristics": "Ritmo rapido ed energico; melodie di fisarmonica; pattern di tambora e güira; improvvisazione strumentale e vocale; testi colloquiali e repertorio legato al ballo e alla festa.",
+              "instruments": "Fisarmonica diatonica, tambora a doppia pelle e güira; secondo il gruppo, sassofono contralto, basso elettrico, congas o marímbula.",
+              "roots": "Mestizaje musicale dominicano con apporti africani ed europei, pratiche rurali del Cibao e danze di coppia dell’Ottocento."
+            },
+            "fr": {
+              "description": "Tradition dansante dominicaine également appelée merengue cibaeño ou perico ripiao. Son timbre caractéristique associe accordéon, tambora et güira, avec des variantes régionales et des ajouts instrumentaux ultérieurs.",
+              "history": "Le merengue típico s’est consolidé dans la région du Cibao au XIXe siècle. Les premières formations utilisaient des cordes pincées, la tambora et le güiro ; l’arrivée de l’accordéon dans la seconde moitié du siècle a profondément transformé son timbre. D’abord associé aux milieux ruraux et populaires, il est devenu central dans l’identité musicale dominicaine et se transmet par les musiciens, les danses, les fêtes et les répertoires locaux.",
+              "origin": "Région du Cibao, au nord de la République dominicaine, puis diffusion dans le pays et les communautés dominicaines à l’étranger.",
+              "evolution": "L’accordéon est devenu la principale voix mélodique. Au XXe siècle, le saxophone, la basse électrique et d’autres instruments se sont ajoutés sans remplacer le noyau accordéon-tambora-güira. Les interprétations actuelles conservent l’improvisation et l’élan dansant, avec des différences générationnelles et régionales.",
+              "characteristics": "Rythme rapide et énergique ; mélodies d’accordéon ; motifs de tambora et de güira ; improvisation instrumentale et vocale ; paroles familières et répertoire festif.",
+              "instruments": "Accordéon diatonique, tambora à deux peaux et güira ; selon l’ensemble, saxophone alto, basse électrique, congas ou marímbula.",
+              "roots": "Métissage musical dominicain aux apports africains et européens, pratiques rurales du Cibao et danses de couple du XIXe siècle."
+            },
+            "pt-BR": {
+              "description": "Tradição dançante dominicana também conhecida como merengue cibaeño ou perico ripiao. Seu som característico combina acordeão, tambora e güira, com variações regionais e acréscimos instrumentais posteriores.",
+              "history": "O merengue típico consolidou-se na região do Cibao durante o século XIX. Os primeiros conjuntos usavam instrumentos de cordas dedilhadas, tambora e güiro; a chegada do acordeão na segunda metade do século transformou profundamente seu timbre. Inicialmente associado a comunidades rurais e populares, tornou-se central na identidade musical dominicana e é transmitido por músicos, bailes, festas e repertórios locais.",
+              "origin": "Região do Cibao, no norte da República Dominicana, com posterior difusão pelo país e pelas comunidades dominicanas no exterior.",
+              "evolution": "O acordeão assumiu o papel melódico principal. No século XX, saxofone, baixo elétrico e outros instrumentos foram incorporados sem substituir o núcleo de acordeão, tambora e güira. As interpretações atuais preservam a improvisação e o pulso dançante, com diferenças entre gerações e regiões.",
+              "characteristics": "Pulso rápido e enérgico; melodias de acordeão; padrões de tambora e güira; improvisação instrumental e vocal; letras coloquiais e repertório ligado à dança e à celebração.",
+              "instruments": "Acordeão diatônico, tambora de duas peles e güira; dependendo do conjunto, saxofone alto, baixo elétrico, congas ou marímbula.",
+              "roots": "Mestiçagem musical dominicana com contribuições africanas e europeias, práticas rurais do Cibao e danças de casal do século XIX."
+            },
+            "de": {
+              "description": "Dominikanische Tanztradition, auch Merengue cibaeño oder Perico ripiao genannt. Ihr charakteristischer Klang verbindet Akkordeon, Tambora und Güira mit regionalen Varianten und späteren Instrumentenergänzungen.",
+              "history": "Der Merengue típico festigte sich im 19. Jahrhundert in der Cibao-Region. Frühe Ensembles nutzten gezupfte Saiteninstrumente, Tambora und Güiro; die Einführung des Akkordeons in der zweiten Jahrhunderthälfte veränderte den Klang grundlegend. Zunächst vor allem mit ländlichen und einfachen Bevölkerungsschichten verbunden, wurde er zentral für die dominikanische Musikidentität und wird durch Musiker, Tänze, Feste und lokale Repertoires weitergegeben.",
+              "origin": "Cibao-Region im Norden der Dominikanischen Republik; später Verbreitung im ganzen Land und in dominikanischen Gemeinschaften im Ausland.",
+              "evolution": "Das Akkordeon wurde zur wichtigsten Melodiestimme. Im 20. Jahrhundert kamen Saxophon, E-Bass und weitere Instrumente hinzu, ohne das Kerntrio aus Akkordeon, Tambora und Güira zu verdrängen. Heutige Aufführungen bewahren Improvisation und Tanzpuls und zeigen zugleich regionale und generationelle Unterschiede.",
+              "characteristics": "Schneller, energiegeladener Puls; Akkordeonmelodien; Tambora- und Güira-Patterns; instrumentale und vokale Improvisation; umgangssprachliche Texte und Tanzrepertoire.",
+              "instruments": "Diatonisches Akkordeon, zweifellige Tambora und Güira; je nach Ensemble Altsaxophon, E-Bass, Congas oder Marímbula.",
+              "roots": "Dominikanische musikalische Mestizaje mit afrikanischen und europäischen Beiträgen, ländliche Praktiken des Cibao und Paartänze des 19. Jahrhunderts."
+            }
+          }
         },
         {
           "id": "merengue-de-orquesta",
@@ -3575,7 +3622,54 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "youtube-links-technically-checked",
-          "verificationNote": "Diez enlaces directos. En esta revisión, los diez identificadores devolvieron metadatos mediante YouTube oEmbed y respuesta HTTP 200 en el endpoint /embed. Esto comprueba la respuesta técnica de los enlaces, no garantiza reproducción ni permisos de inserción en todos los países o navegadores; falta la prueba manual dentro de la página."
+          "verificationNote": "Diez enlaces directos. En esta revisión, los diez identificadores devolvieron metadatos mediante YouTube oEmbed y respuesta HTTP 200 en el endpoint /embed. Esto comprueba la respuesta técnica de los enlaces, no garantiza reproducción ni permisos de inserción en todos los países o navegadores; falta la prueba manual dentro de la página.",
+          "translations": {
+            "en": {
+              "description": "An orchestral Dominican merengue format for larger ensembles, with brass arrangements, piano, bass and percussion, developed for dance halls, radio and major stages.",
+              "history": "Orchestral merengue expanded the traditional ensemble through larger groups, wind sections and production designed for dance halls, radio, records and major stages. Its growth accompanied the transformation of Dominican merengue into urban popular music with international reach.",
+              "origin": "Dominican Republic, developing in urban dance circuits before spreading nationally and internationally.",
+              "evolution": "During the twentieth century it incorporated big-band instrumentation and orchestral arrangements. Across different decades it coexisted with merengue típico and produced a wide range of orchestral styles.",
+              "characteristics": "Brass arrangements, tight rhythm sections, memorable refrains, lead singing and choruses; tempo and instrumental treatment vary by period and band.",
+              "instruments": "Saxophones, trumpets, trombones, piano, electric bass, tambora, güira and vocals.",
+              "roots": "Traditional Dominican merengue, popular band and orchestra practices, and Caribbean dance music."
+            },
+            "it": {
+              "description": "Formato orchestrale del merengue dominicano per grandi ensemble, con arrangiamenti di ottoni, pianoforte, basso e percussioni, sviluppato per sale da ballo, radio e grandi palchi.",
+              "history": "Il merengue orchestrale ampliò il formato tradizionale con gruppi numerosi, sezioni di fiati e una produzione pensata per sale da ballo, radio, dischi e grandi palchi. Il suo sviluppo accompagnò la trasformazione del merengue dominicano in musica popolare urbana e internazionale.",
+              "origin": "Repubblica Dominicana, con sviluppo nei circuiti urbani del ballo e successiva diffusione nazionale e internazionale.",
+              "evolution": "Nel XX secolo incorporò strumentazione da big band e arrangiamenti orchestrali. In diverse epoche ha convissuto con il merengue típico, dando vita a stili orchestrali differenti.",
+              "characteristics": "Arrangiamenti di ottoni, sezioni ritmiche compatte, ritornelli incisivi, voce solista e cori; tempi e trattamento strumentale variano secondo epoca e orchestra.",
+              "instruments": "Sassofoni, trombe, tromboni, pianoforte, basso elettrico, tambora, güira e voci.",
+              "roots": "Merengue dominicano tradizionale, pratiche di bande e orchestre popolari e musiche da ballo caraibiche."
+            },
+            "fr": {
+              "description": "Format orchestral du merengue dominicain destiné aux grands ensembles, avec arrangements de cuivres, piano, basse et percussions, développé pour les salles de danse, la radio et les grandes scènes.",
+              "history": "Le merengue orchestral a élargi le format traditionnel grâce à des ensembles plus nombreux, des sections de vents et une production pensée pour les salles de danse, la radio, les disques et les grandes scènes. Son développement a accompagné la transformation du merengue dominicain en musique populaire urbaine à portée internationale.",
+              "origin": "République dominicaine ; développement dans les circuits urbains de danse, puis diffusion nationale et internationale.",
+              "evolution": "Au XXe siècle, il a intégré l’instrumentation des big bands et des arrangements orchestraux. Selon les décennies, il a coexisté avec le merengue típico et donné naissance à des styles orchestraux variés.",
+              "characteristics": "Arrangements de cuivres, sections rythmiques compactes, refrains marquants, chant principal et chœurs ; le tempo et le traitement instrumental varient selon les époques et les orchestres.",
+              "instruments": "Saxophones, trompettes, trombones, piano, basse électrique, tambora, güira et voix.",
+              "roots": "Merengue dominicain traditionnel, pratiques des orchestres populaires et musiques de danse des Caraïbes."
+            },
+            "pt-BR": {
+              "description": "Formato orquestral do merengue dominicano para grandes conjuntos, com arranjos de metais, piano, baixo e percussão, desenvolvido para salões de dança, rádio e grandes palcos.",
+              "history": "O merengue de orquestra ampliou o formato tradicional com grupos maiores, seções de sopros e produção voltada a salões, rádio, discos e grandes palcos. Seu desenvolvimento acompanhou a transformação do merengue dominicano em música popular urbana de alcance internacional.",
+              "origin": "República Dominicana, com desenvolvimento nos circuitos urbanos de dança e posterior difusão nacional e internacional.",
+              "evolution": "No século XX, incorporou instrumentação de big band e arranjos orquestrais. Em diferentes décadas, conviveu com o merengue típico e produziu estilos orquestrais variados.",
+              "characteristics": "Arranjos de metais, seções rítmicas compactas, refrões marcantes, voz principal e coros; o andamento e o tratamento instrumental variam conforme a época e o conjunto.",
+              "instruments": "Saxofones, trompetes, trombones, piano, baixo elétrico, tambora, güira e vozes.",
+              "roots": "Merengue dominicano tradicional, práticas de bandas e orquestras populares e músicas dançantes do Caribe."
+            },
+            "de": {
+              "description": "Orchesterformat des dominikanischen Merengue für größere Ensembles mit Bläsersätzen, Klavier, Bass und Schlagwerk, entwickelt für Tanzsäle, Radio und große Bühnen.",
+              "history": "Der Orchester-Merengue erweiterte die traditionelle Besetzung durch größere Ensembles, Bläsersektionen und eine Produktion für Tanzsäle, Radio, Schallplatten und große Bühnen. Seine Entwicklung begleitete den Wandel des dominikanischen Merengue zu urbaner Populärmusik mit internationaler Reichweite.",
+              "origin": "Dominikanische Republik; Entwicklung in städtischen Tanzszenen und spätere nationale wie internationale Verbreitung.",
+              "evolution": "Im 20. Jahrhundert kamen Big-Band-Instrumentierung und orchestrale Arrangements hinzu. Je nach Jahrzehnt bestand er neben dem Merengue típico und brachte unterschiedliche Orchesterstile hervor.",
+              "characteristics": "Bläsersätze, kompakte Rhythmusgruppen, einprägsame Refrains, Leadgesang und Chöre; Tempo und Instrumentierung variieren je nach Epoche und Band.",
+              "instruments": "Saxophone, Trompeten, Posaunen, Klavier, E-Bass, Tambora, Güira und Gesang.",
+              "roots": "Traditioneller dominikanischer Merengue, populäre Band- und Orchesterpraktiken sowie karibische Tanzmusik."
+            }
+          }
         }
       ],
       "sources": [
@@ -3586,9 +3680,57 @@ window.OPENPLAY_SOUND_ATLAS = {
         }
       ],
       "editorialStatus": "documented-first-pass",
-      "history": "El merengue dominicano se desarrolló durante el siglo XIX como música y baile popular, con presencia tanto rural como urbana. En sus primeras etapas fue objeto de disputas sociales y de valoraciones desiguales entre sectores populares y élites. Durante el siglo XX se convirtió en un emblema nacional y en una práctica central de fiestas, bailes y celebraciones dominicanas.",
-      "evolution": "Los conjuntos rurales de acordeón, tambora y güira dieron paso a orquestas y formatos modernos con saxofones, piano, bajo y metales. En el siglo XX, las políticas culturales, la radio, las grabaciones y las migraciones ampliaron su alcance. El merengue típico y el merengue de orquesta conviven con variantes regionales y contemporáneas.",
-      "characteristics": "Compás binario, energía bailable, síncopas y diálogo entre güira y tambora. El acordeón es característico del merengue típico; en el merengue de orquesta los metales y arreglos amplían el sonido."
+      "history": "El merengue dominicano se desarrolló durante el siglo XIX como música y baile popular, con presencia rural y urbana. En sus primeras etapas fue objeto de disputas sociales y valoraciones desiguales entre sectores populares y élites. Durante el siglo XX se convirtió en emblema nacional y práctica central de fiestas y celebraciones.",
+      "evolution": "Los conjuntos rurales de acordeón, tambora y güira dieron paso también a orquestas con saxofones, piano, bajo y metales. La radio, las grabaciones, las políticas culturales y las migraciones ampliaron su alcance. El merengue típico y el de orquesta conviven con variantes regionales y contemporáneas.",
+      "characteristics": "Compás binario, energía bailable, síncopas y diálogo entre güira y tambora. El acordeón caracteriza al merengue típico; los metales y arreglos amplían el sonido del merengue de orquesta.",
+      "description": "Familia de músicas y bailes populares de la República Dominicana, con expresiones rurales y orquestales que han evolucionado en diálogo con la historia social del país y el Caribe.",
+      "translations": {
+        "en": {
+          "description": "A family of popular music and dance from the Dominican Republic, with rural and orchestral expressions shaped by the country’s social history and the wider Caribbean.",
+          "history": "Dominican merengue developed during the nineteenth century as popular music and dance in both rural and urban settings. Early on, it was subject to social disputes and unequal judgments by popular sectors and elites. During the twentieth century it became a national emblem and a central part of Dominican celebrations.",
+          "origin": "Dominican Republic.",
+          "evolution": "Rural ensembles built around accordion, tambora and güira coexisted with orchestras featuring saxophones, piano, bass and brass. Radio, recordings, cultural policies and migration expanded its reach. Merengue típico and orchestral merengue continue alongside regional and contemporary forms.",
+          "characteristics": "Binary meter, dance-driven energy, syncopation and interplay between güira and tambora. Accordion defines merengue típico, while brass and larger arrangements broaden the orchestral sound.",
+          "instruments": "Accordion, tambora drum, güira, bass, saxophone, piano and brass, depending on the style.",
+          "roots": "Dominican rural and urban musical practices, shaped by African and European contributions within the Caribbean."
+        },
+        "it": {
+          "description": "Famiglia di musiche e danze popolari della Repubblica Dominicana, con espressioni rurali e orchestrali modellate dalla storia sociale del paese e dei Caraibi.",
+          "history": "Il merengue dominicano si sviluppò nel XIX secolo come musica e danza popolare, in contesti rurali e urbani. Nelle prime fasi fu oggetto di controversie sociali e di giudizi diversi tra classi popolari ed élite. Nel XX secolo divenne un simbolo nazionale e una presenza centrale nelle feste dominicane.",
+          "origin": "Repubblica Dominicana.",
+          "evolution": "Ai gruppi rurali con fisarmonica, tambora e güira si affiancarono orchestre con sassofoni, pianoforte, basso e ottoni. Radio, registrazioni, politiche culturali e migrazioni ne ampliarono la diffusione. Il merengue típico e quello orchestrale convivono con varianti regionali e contemporanee.",
+          "characteristics": "Metro binario, energia da ballo, sincopi e dialogo tra güira e tambora. La fisarmonica caratterizza il merengue típico; gli ottoni e gli arrangiamenti più ampi definiscono il suono orchestrale.",
+          "instruments": "Fisarmonica, tambora, güira, basso, sassofono, pianoforte e ottoni, secondo la variante.",
+          "roots": "Pratiche musicali rurali e urbane dominicane, con contributi africani ed europei trasformati nel contesto caraibico."
+        },
+        "fr": {
+          "description": "Famille de musiques et de danses populaires de la République dominicaine, avec des expressions rurales et orchestrales façonnées par l’histoire sociale du pays et des Caraïbes.",
+          "history": "Le merengue dominicain s’est développé au XIXe siècle comme musique et danse populaires, dans les milieux ruraux et urbains. À ses débuts, il a fait l’objet de controverses sociales et de jugements divergents entre classes populaires et élites. Au XXe siècle, il est devenu un symbole national et un élément central des fêtes dominicaines.",
+          "origin": "République dominicaine.",
+          "evolution": "Les ensembles ruraux accordéon-tambora-güira ont coexisté avec des orchestres intégrant saxophones, piano, basse et cuivres. La radio, les enregistrements, les politiques culturelles et les migrations ont élargi sa diffusion. Le merengue típico et le merengue orchestral continuent d’évoluer avec des variantes régionales et contemporaines.",
+          "characteristics": "Mesure binaire, énergie dansante, syncopes et dialogue entre güira et tambora. L’accordéon caractérise le merengue típico ; les cuivres et les arrangements plus amples définissent le son orchestral.",
+          "instruments": "Accordéon, tambora, güira, basse, saxophone, piano et cuivres selon la variante.",
+          "roots": "Pratiques musicales rurales et urbaines dominicaines, nourries d’apports africains et européens dans le contexte caribéen."
+        },
+        "pt-BR": {
+          "description": "Família de músicas e danças populares da República Dominicana, com expressões rurais e orquestrais moldadas pela história social do país e do Caribe.",
+          "history": "O merengue dominicano desenvolveu-se no século XIX como música e dança populares, tanto em áreas rurais quanto urbanas. Em suas primeiras etapas, foi alvo de disputas sociais e avaliações distintas entre setores populares e elites. No século XX, tornou-se símbolo nacional e presença central nas festas dominicanas.",
+          "origin": "República Dominicana.",
+          "evolution": "Os conjuntos rurais de acordeão, tambora e güira passaram a conviver com orquestras de saxofones, piano, baixo e metais. Rádio, gravações, políticas culturais e migrações ampliaram sua circulação. O merengue típico e o merengue de orquestra seguem vivos ao lado de variantes regionais e contemporâneas.",
+          "characteristics": "Compasso binário, energia dançante, síncopes e diálogo entre güira e tambora. O acordeão caracteriza o merengue típico; os metais e arranjos maiores ampliam o som orquestral.",
+          "instruments": "Acordeão, tambora, güira, baixo, saxofone, piano e metais, conforme a variante.",
+          "roots": "Práticas musicais rurais e urbanas dominicanas, com contribuições africanas e europeias transformadas no contexto caribenho."
+        },
+        "de": {
+          "description": "Familie populärer Musik- und Tanzformen aus der Dominikanischen Republik mit ländlichen und orchestralen Ausprägungen, geprägt von der Sozialgeschichte des Landes und der Karibik.",
+          "history": "Der dominikanische Merengue entwickelte sich im 19. Jahrhundert als populäre Musik und Tanzform in ländlichen wie städtischen Milieus. Anfangs war er Gegenstand sozialer Auseinandersetzungen und wurde von Bevölkerungsschichten und Eliten unterschiedlich bewertet. Im 20. Jahrhundert wurde er zu einem nationalen Symbol und zu einem festen Bestandteil dominikanischer Feste.",
+          "origin": "Dominikanische Republik.",
+          "evolution": "Ländliche Ensembles mit Akkordeon, Tambora und Güira standen neben Orchestern mit Saxophonen, Klavier, Bass und Blechbläsern. Radio, Tonaufnahmen, Kulturpolitik und Migration vergrößerten seine Reichweite. Merengue típico und Orchester-Merengue bestehen neben regionalen und zeitgenössischen Varianten fort.",
+          "characteristics": "Binäres Metrum, tänzerische Energie, Synkopen und Wechselspiel zwischen Güira und Tambora. Das Akkordeon prägt den Merengue típico; Bläser und größere Arrangements erweitern den Orchestersound.",
+          "instruments": "Akkordeon, Tambora, Güira, Bass, Saxophon, Klavier und Bläser, je nach Variante.",
+          "roots": "Ländliche und städtische Musikpraktiken der Dominikanischen Republik mit afrikanischen und europäischen Einflüssen im karibischen Kontext."
+        }
+      }
     },
     {
       "id": "bachata",
@@ -3599,7 +3741,7 @@ window.OPENPLAY_SOUND_ATLAS = {
         "República Dominicana"
       ],
       "origin": "República Dominicana.",
-      "roots": "Bolero, son y tradiciones de guitarra dominicanas.",
+      "roots": "Bolero, son cubano y tradiciones dominicanas de guitarra.",
       "instruments": "Guitarras, bongó, güira y bajo.",
       "subgenres": [
         {
@@ -3720,7 +3862,54 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs respondieron con metadatos de YouTube y HTTP 200 en el endpoint de inserción. La reproducción en la página debe confirmarse en navegador."
+          "verificationNote": "Las 10 URLs respondieron con metadatos de YouTube y HTTP 200 en el endpoint de inserción. La reproducción en la página debe confirmarse en navegador.",
+          "translations": {
+            "en": {
+              "description": "Rooted Dominican bachata built around guitars, bolero and son influences, and lyrics of love and heartbreak; it brings together pioneers and voices that established the genre.",
+              "history": "Traditional bachata developed in the Dominican Republic during the second half of the twentieth century in popular and urban contexts. Its early sound combined guitar, bass and percussion with the sensibility of bolero and son. For years it was marginalized by elite sectors, yet it found a broad audience in neighborhoods, on radio and at social gatherings. Performers such as José Manuel Calderón, Luis Segura, Leonardo Paniagua, Blas Durán and Ramón Cordero were essential to its consolidation.",
+              "origin": "Dominican Republic, rooted in popular circuits of the Cibao, Santo Domingo and other cities.",
+              "evolution": "Early guitar ensembles and recordings of the 1960s and 1970s gave way to electric formats and new romantic currents. In the 1980s and 1990s, artists including Blas Durán renewed instrumentation and phrasing, preparing the ground for modern bachata.",
+              "characteristics": "Melodic guitar and requinto, bass, bongó and güira; expressive singing, lyrics of heartbreak, nostalgia and everyday life, and partner-dance patterns.",
+              "instruments": "Guitar or requinto, second guitar, bass, bongó, güira and voice.",
+              "roots": "Bolero, Cuban son, merengue and Dominican guitar traditions."
+            },
+            "it": {
+              "description": "Bachata dominicana di radice, con chitarre, influenze di bolero e son e testi d’amore e disillusione; riunisce pionieri e voci che hanno consolidato il genere.",
+              "history": "La bachata tradizionale si sviluppò nella Repubblica Dominicana nella seconda metà del XX secolo, in contesti popolari e urbani. Il suono iniziale univa chitarra, basso e percussioni alla sensibilità del bolero e del son. Per anni fu emarginata dalle élite, ma conquistò un vasto pubblico nei quartieri, alla radio e negli incontri sociali. Interpreti come José Manuel Calderón, Luis Segura, Leonardo Paniagua, Blas Durán e Ramón Cordero furono essenziali per il suo consolidamento.",
+              "origin": "Repubblica Dominicana, con radici nei circuiti popolari del Cibao, di Santo Domingo e di altre città.",
+              "evolution": "Dai primi gruppi di chitarre e dalle registrazioni degli anni Sessanta e Settanta si passò a formazioni elettriche e nuove correnti romantiche. Negli anni Ottanta e Novanta artisti come Blas Durán rinnovarono strumentazione e fraseggio, preparando il terreno alla bachata moderna.",
+              "characteristics": "Chitarra melodica e requinto, basso, bongó e güira; canto espressivo, testi di disillusione, nostalgia e vita quotidiana e schemi di ballo di coppia.",
+              "instruments": "Chitarra o requinto, seconda chitarra, basso, bongó, güira e voce.",
+              "roots": "Bolero, son cubano, merengue e tradizioni dominicane della chitarra."
+            },
+            "fr": {
+              "description": "Bachata dominicaine traditionnelle, fondée sur les guitares, les influences du boléro et du son et des paroles d’amour ou de désillusion ; elle rassemble les pionniers et les voix qui ont établi le genre.",
+              "history": "La bachata traditionnelle s’est développée en République dominicaine dans la seconde moitié du XXe siècle, au sein de milieux populaires et urbains. Son premier son associait guitare, basse et percussions à la sensibilité du boléro et du son. Longtemps marginalisée par les élites, elle a trouvé un large public dans les quartiers, à la radio et lors de réunions sociales. José Manuel Calderón, Luis Segura, Leonardo Paniagua, Blas Durán et Ramón Cordero ont joué un rôle essentiel dans sa consolidation.",
+              "origin": "République dominicaine, avec des racines dans les circuits populaires du Cibao, de Saint-Domingue et d’autres villes.",
+              "evolution": "Les premiers ensembles de guitares et les enregistrements des années 1960 et 1970 ont évolué vers des formations électriques et de nouveaux courants romantiques. Dans les années 1980 et 1990, des artistes comme Blas Durán ont renouvelé l’instrumentation et le phrasé, préparant le terrain à la bachata moderne.",
+              "characteristics": "Guitare mélodique et requinto, basse, bongó et güira ; chant expressif, paroles de rupture, de nostalgie et de vie quotidienne, et pas de danse en couple.",
+              "instruments": "Guitare ou requinto, deuxième guitare, basse, bongó, güira et voix.",
+              "roots": "Boléro, son cubain, merengue et traditions dominicaines de guitare."
+            },
+            "pt-BR": {
+              "description": "Bachata dominicana de raiz, com guitarras, influências do bolero e do son e letras de amor e desilusão; reúne pioneiros e vozes que consolidaram o gênero.",
+              "history": "A bachata tradicional desenvolveu-se na República Dominicana na segunda metade do século XX, em contextos populares e urbanos. Seu som inicial combinava guitarra, baixo e percussão com a sensibilidade do bolero e do son. Durante anos foi marginalizada por setores da elite, mas conquistou público amplo nos bairros, no rádio e em encontros sociais. Intérpretes como José Manuel Calderón, Luis Segura, Leonardo Paniagua, Blas Durán e Ramón Cordero foram essenciais para sua consolidação.",
+              "origin": "República Dominicana, com raízes nos circuitos populares do Cibao, de Santo Domingo e de outras cidades.",
+              "evolution": "Dos primeiros conjuntos de guitarra e gravações das décadas de 1960 e 1970, passou a formatos elétricos e novas correntes românticas. Nas décadas de 1980 e 1990, artistas como Blas Durán renovaram a instrumentação e o fraseado, preparando o terreno para a bachata moderna.",
+              "characteristics": "Guitarra melódica e requinto, baixo, bongô e güira; canto expressivo, letras de desilusão, nostalgia e cotidiano e padrões de dança a dois.",
+              "instruments": "Guitarra ou requinto, segunda guitarra, baixo, bongô, güira e voz.",
+              "roots": "Bolero, son cubano, merengue e tradições dominicanas de guitarra."
+            },
+            "de": {
+              "description": "Traditionelle dominikanische Bachata mit Gitarren, Einflüssen aus Bolero und Son sowie Texten über Liebe und Enttäuschung; sie vereint Pioniere und Stimmen, die das Genre geprägt haben.",
+              "history": "Die traditionelle Bachata entwickelte sich in der zweiten Hälfte des 20. Jahrhunderts in der Dominikanischen Republik in populären und städtischen Milieus. Ihr früher Klang verband Gitarre, Bass und Percussion mit der Sensibilität von Bolero und Son. Lange von Eliten marginalisiert, fand sie ein breites Publikum in Stadtvierteln, im Radio und bei geselligen Treffen. José Manuel Calderón, Luis Segura, Leonardo Paniagua, Blas Durán und Ramón Cordero waren entscheidend für ihre Festigung.",
+              "origin": "Dominikanische Republik, verwurzelt in populären Musikkreisen des Cibao, von Santo Domingo und anderen Städten.",
+              "evolution": "Aus frühen Gitarrenensembles und Aufnahmen der 1960er- und 1970er-Jahre entwickelten sich elektrische Formationen und romantische Strömungen. In den 1980er- und 1990er-Jahren erneuerten Künstler wie Blas Durán Instrumentierung und Phrasierung und bereiteten den Weg für moderne Bachata.",
+              "characteristics": "Melodiegitarre und Requinto, Bass, Bongó und Güira; ausdrucksvoller Gesang, Texte über Liebeskummer, Nostalgie und Alltag sowie Paartanzmuster.",
+              "instruments": "Gitarre oder Requinto, zweite Gitarre, Bass, Bongó, Güira und Gesang.",
+              "roots": "Bolero, kubanischer Son, Merengue und dominikanische Gitarrentraditionen."
+            }
+          }
         },
         {
           "id": "bachata-moderna",
@@ -3840,7 +4029,54 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs respondieron con metadatos de YouTube y HTTP 200 en el endpoint de inserción. La reproducción en la página debe confirmarse en navegador."
+          "verificationNote": "Las 10 URLs respondieron con metadatos de YouTube y HTTP 200 en el endpoint de inserción. La reproducción en la página debe confirmarse en navegador.",
+          "translations": {
+            "en": {
+              "description": "Contemporary bachata with electric production, pop arrangements, melodic guitars and collaborations that expanded its international audience.",
+              "history": "Modern bachata spread from the late 1990s into the twenty-first century, as Dominican artists and members of the diaspora updated the sound with electric guitars, studio production, pop arrangements and international collaborations. Aventura, Romeo Santos, Prince Royce, Xtreme, Frank Reyes, Monchy & Alexandra and Raulin Rodríguez helped bring bachata to global audiences.",
+              "origin": "Dominican Republic and Dominican communities in New York and other U.S. cities.",
+              "evolution": "Modernization began earlier with electric bachata and accelerated in the 1990s and 2000s. The genre absorbed R&B, Latin pop and urban music influences while retaining its rhythmic pattern, requinto and romantic storytelling.",
+              "characteristics": "Electric and acoustic guitars, a more prominent bass, polished production, choruses and pop arrangements; love and heartbreak lyrics set to rhythms for social dancing.",
+              "instruments": "Electric and acoustic guitar, requinto, bass, bongó, güira, keyboards, drums and vocals.",
+              "roots": "Traditional bachata, bolero, son, Latin pop, R&B and urban production."
+            },
+            "it": {
+              "description": "Bachata contemporanea con produzione elettrica, arrangiamenti pop, chitarre melodiche e collaborazioni che ne hanno ampliato il pubblico internazionale.",
+              "history": "La bachata moderna si diffuse dalla fine degli anni Novanta e nel XXI secolo, quando artisti dominicani e della diaspora aggiornarono il suono con chitarre elettriche, produzione in studio, arrangiamenti pop e collaborazioni internazionali. Aventura, Romeo Santos, Prince Royce, Xtreme, Frank Reyes, Monchy & Alexandra e Raulin Rodríguez contribuirono alla sua diffusione globale.",
+              "origin": "Repubblica Dominicana e comunità dominicane di New York e di altre città statunitensi.",
+              "evolution": "La modernizzazione era iniziata prima con la bachata elettrica e accelerò negli anni Novanta e Duemila. Il genere incorporò influenze di R&B, pop latino e musica urbana, senza abbandonare il suo schema ritmico, il requinto e la narrazione romantica.",
+              "characteristics": "Chitarre elettriche e acustiche, basso più presente, produzione curata, cori e arrangiamenti pop; testi d’amore e disillusione su ritmi pensati per il ballo sociale.",
+              "instruments": "Chitarra elettrica e acustica, requinto, basso, bongó, güira, tastiere, batteria e voci.",
+              "roots": "Bachata tradizionale, bolero, son, pop latino, R&B e produzione urbana."
+            },
+            "fr": {
+              "description": "Bachata contemporaine avec production électrique, arrangements pop, guitares mélodiques et collaborations qui ont élargi son public international.",
+              "history": "La bachata moderne s’est diffusée à partir de la fin des années 1990 et au XXIe siècle, lorsque des artistes dominicains et de la diaspora ont actualisé le son grâce aux guitares électriques, à la production en studio, aux arrangements pop et aux collaborations internationales. Aventura, Romeo Santos, Prince Royce, Xtreme, Frank Reyes, Monchy & Alexandra et Raulin Rodríguez ont contribué à sa diffusion mondiale.",
+              "origin": "République dominicaine et communautés dominicaines de New York et d’autres villes des États-Unis.",
+              "evolution": "La modernisation avait commencé auparavant avec la bachata électrique et s’est accélérée dans les années 1990 et 2000. Le genre a intégré des influences R&B, pop latino et musiques urbaines tout en conservant son motif rythmique, le requinto et ses récits romantiques.",
+              "characteristics": "Guitares électriques et acoustiques, basse plus présente, production soignée, chœurs et arrangements pop ; paroles d’amour et de rupture sur des rythmes destinés à la danse sociale.",
+              "instruments": "Guitare électrique et acoustique, requinto, basse, bongó, güira, claviers, batterie et voix.",
+              "roots": "Bachata traditionnelle, boléro, son, pop latino, R&B et production urbaine."
+            },
+            "pt-BR": {
+              "description": "Bachata contemporânea com produção elétrica, arranjos pop, guitarras melódicas e colaborações que ampliaram seu público internacional.",
+              "history": "A bachata moderna se expandiu a partir do fim dos anos 1990 e ao longo do século XXI, quando artistas dominicanos e da diáspora atualizaram o som com guitarras elétricas, produção de estúdio, arranjos pop e colaborações internacionais. Aventura, Romeo Santos, Prince Royce, Xtreme, Frank Reyes, Monchy & Alexandra e Raulin Rodríguez ajudaram a levar a bachata a públicos globais.",
+              "origin": "República Dominicana e comunidades dominicanas de Nova York e de outras cidades dos Estados Unidos.",
+              "evolution": "A modernização começou antes com a bachata elétrica e acelerou nas décadas de 1990 e 2000. O gênero incorporou influências de R&B, pop latino e música urbana, sem abandonar seu padrão rítmico, o requinto e a narrativa romântica.",
+              "characteristics": "Guitarras elétricas e acústicas, baixo mais destacado, produção refinada, coros e arranjos pop; letras de amor e desilusão em ritmos voltados à dança social.",
+              "instruments": "Guitarra elétrica e acústica, requinto, baixo, bongô, güira, teclados, bateria e vozes.",
+              "roots": "Bachata tradicional, bolero, son, pop latino, R&B e produção urbana."
+            },
+            "de": {
+              "description": "Zeitgenössische Bachata mit elektrischer Produktion, Pop-Arrangements, melodischen Gitarren und Kooperationen, die ihr internationales Publikum erweitert haben.",
+              "history": "Moderne Bachata verbreitete sich ab Ende der 1990er-Jahre und im 21. Jahrhundert, als dominikanische Künstler und die Diaspora den Klang mit E-Gitarren, Studioproduktion, Pop-Arrangements und internationalen Kooperationen erneuerten. Aventura, Romeo Santos, Prince Royce, Xtreme, Frank Reyes, Monchy & Alexandra und Raulin Rodríguez trugen dazu bei, Bachata einem weltweiten Publikum näherzubringen.",
+              "origin": "Dominikanische Republik und dominikanische Gemeinschaften in New York und anderen US-Städten.",
+              "evolution": "Die Modernisierung begann bereits mit der elektrischen Bachata und beschleunigte sich in den 1990er- und 2000er-Jahren. Das Genre nahm Einflüsse aus R&B, Latin Pop und urbaner Musik auf, ohne seinen Rhythmus, das Requinto und seine romantischen Erzählungen aufzugeben.",
+              "characteristics": "Akustische und elektrische Gitarren, stärkerer Bass, ausgefeilte Produktion, Chöre und Pop-Arrangements; Liebes- und Trennungstexte zu Rhythmen für den Gesellschaftstanz.",
+              "instruments": "Elektrische und akustische Gitarre, Requinto, Bass, Bongó, Güira, Keyboards, Schlagzeug und Gesang.",
+              "roots": "Traditionelle Bachata, Bolero, Son, Latin Pop, R&B und urbane Produktion."
+            }
+          }
         }
       ],
       "sources": [
@@ -3861,9 +4097,57 @@ window.OPENPLAY_SOUND_ATLAS = {
         }
       ],
       "editorialStatus": "documented-first-pass",
-      "history": "La bachata dominicana surgió como música popular bailable en la segunda mitad del siglo XX, con especial presencia en el Cibao y en circuitos rurales y urbanos. Su nombre se relacionaba inicialmente con una fiesta o reunión animada, antes de identificar un género. Se formó mediante la fusión del bolero con el son cubano, el cha-cha-chá, el merengue y otras músicas afroantillanas. Durante sus primeras décadas fue marginada por sectores de la élite, pero se convirtió en una expresión fundamental de la identidad popular dominicana.",
-      "evolution": "Desde los conjuntos de guitarras acústicas, bajo y percusión pasó a formatos eléctricos y a una industria discográfica de alcance internacional. En los años ochenta y noventa se diversificó en estilos más urbanos y románticos; posteriormente, la bachata moderna amplió sus arreglos y públicos. La música y el baile fueron inscritos por UNESCO en 2019 como patrimonio cultural inmaterial.",
-      "characteristics": "Compás de cuatro tiempos, guitarra o requinto como voz melódica, bajo, bongó, güira o maracas y canto principal. Las letras suelen abordar amor, nostalgia, desamor y vida cotidiana; el baile de pareja se organiza en secuencias de ocho tiempos."
+      "history": "La bachata dominicana surgió como música popular bailable en la segunda mitad del siglo XX, con presencia en el Cibao y en circuitos rurales y urbanos. Su nombre se relacionaba inicialmente con una fiesta o reunión animada, antes de identificar un género. Se formó mediante la fusión del bolero con el son cubano, el cha-cha-chá, el merengue y otras músicas afroantillanas. Durante sus primeras décadas fue marginada por sectores de la élite, pero se convirtió en una expresión fundamental de la identidad popular dominicana.",
+      "evolution": "Desde conjuntos de guitarras acústicas, bajo y percusión pasó a formatos eléctricos y a una industria discográfica internacional. En los años ochenta y noventa se diversificó en estilos urbanos y románticos; después, la bachata moderna amplió sus arreglos y públicos. La música y el baile fueron inscritos por UNESCO en 2019 como patrimonio cultural inmaterial.",
+      "characteristics": "Compás de cuatro tiempos, guitarra o requinto como voz melódica, bajo, bongó, güira o maracas y canto principal. Las letras suelen abordar amor, nostalgia, desamor y vida cotidiana; el baile de pareja se organiza en secuencias de ocho tiempos.",
+      "description": "Género musical y baile popular de la República Dominicana, surgido de la transformación del bolero y otras músicas afroantillanas en una tradición propia de guitarra, canto y baile de pareja.",
+      "translations": {
+        "en": {
+          "description": "A popular music and dance genre from the Dominican Republic, shaped from bolero and other Afro-Antillean styles into a distinct tradition of guitar, singing and partner dance.",
+          "history": "Dominican bachata emerged as popular dance music in the second half of the twentieth century, especially in the Cibao and in rural and urban circuits. The word initially referred to a lively gathering or party before it named a genre. Bachata blended bolero with Cuban son, cha-cha-chá, merengue and other Afro-Antillean music. Marginalized by elite sectors in its early decades, it became a defining expression of Dominican popular identity.",
+          "origin": "Dominican Republic.",
+          "evolution": "It moved from acoustic-guitar ensembles with bass and percussion to electric formats and an international recording industry. During the 1980s and 1990s it diversified into urban and romantic styles; later, modern bachata broadened its arrangements and audiences. UNESCO inscribed its music and dance as intangible cultural heritage in 2019.",
+          "characteristics": "Four-beat meter, guitar or requinto as the melodic voice, bass, bongó, güira or maracas, and lead singing. Lyrics often explore love, nostalgia, heartbreak and everyday life; partner dancing is organized in eight-count sequences.",
+          "instruments": "Guitars, bongó, güira and bass.",
+          "roots": "Bolero, Cuban son and Dominican guitar traditions."
+        },
+        "it": {
+          "description": "Genere musicale e danza popolare della Repubblica Dominicana, nato dalla trasformazione del bolero e di altre musiche afro-antillane in una tradizione propria di chitarra, canto e ballo di coppia.",
+          "history": "La bachata dominicana emerse come musica popolare da ballo nella seconda metà del XX secolo, soprattutto nel Cibao e nei circuiti rurali e urbani. In origine il termine indicava una festa o un incontro vivace, prima di identificare un genere. La bachata unì bolero, son cubano, cha-cha-chá, merengue e altre musiche afro-antillane. Dopo essere stata emarginata dalle élite nei primi decenni, divenne un’espressione fondamentale dell’identità popolare dominicana.",
+          "origin": "Repubblica Dominicana.",
+          "evolution": "Dai gruppi con chitarre acustiche, basso e percussioni passò a formazioni elettriche e a un’industria discografica internazionale. Negli anni Ottanta e Novanta si diversificò in stili urbani e romantici; in seguito la bachata moderna ampliò arrangiamenti e pubblico. Nel 2019 l’UNESCO ha iscritto musica e danza nella lista del patrimonio culturale immateriale.",
+          "characteristics": "Metro in quattro tempi, chitarra o requinto come voce melodica, basso, bongó, güira o maracas e voce principale. I testi parlano spesso di amore, nostalgia, delusione e vita quotidiana; il ballo di coppia segue sequenze di otto tempi.",
+          "instruments": "Chitarre, bongó, güira e basso.",
+          "roots": "Bolero, son cubano e tradizioni dominicane della chitarra."
+        },
+        "fr": {
+          "description": "Genre musical et danse populaires de la République dominicaine, issus de la transformation du boléro et d’autres musiques afro-antillaises en une tradition propre de guitare, de chant et de danse en couple.",
+          "history": "La bachata dominicaine est apparue comme musique populaire à danser dans la seconde moitié du XXe siècle, notamment dans le Cibao et dans les circuits ruraux et urbains. Le mot désignait d’abord une fête ou une réunion animée avant de nommer un genre. La bachata a mêlé boléro, son cubain, cha-cha-chá, merengue et autres musiques afro-antillaises. Marginalisée par les élites durant ses premières décennies, elle est devenue une expression majeure de l’identité populaire dominicaine.",
+          "origin": "République dominicaine.",
+          "evolution": "Des ensembles de guitares acoustiques, basse et percussions, elle est passée à des formations électriques et à une industrie discographique internationale. Dans les années 1980 et 1990, elle s’est diversifiée en styles urbains et romantiques ; la bachata moderne a ensuite élargi ses arrangements et son public. L’UNESCO a inscrit sa musique et sa danse au patrimoine culturel immatériel en 2019.",
+          "characteristics": "Mesure à quatre temps, guitare ou requinto comme voix mélodique, basse, bongó, güira ou maracas et chant principal. Les paroles évoquent souvent l’amour, la nostalgie, la rupture et la vie quotidienne ; la danse en couple suit des séquences de huit temps.",
+          "instruments": "Guitares, bongó, güira et basse.",
+          "roots": "Boléro, son cubain et traditions dominicaines de guitare."
+        },
+        "pt-BR": {
+          "description": "Gênero musical e dança popular da República Dominicana, formado pela transformação do bolero e de outras músicas afro-antilhanas em uma tradição própria de guitarra, canto e dança a dois.",
+          "history": "A bachata dominicana surgiu como música popular dançante na segunda metade do século XX, especialmente no Cibao e em circuitos rurais e urbanos. Inicialmente, a palavra designava uma festa ou reunião animada, antes de nomear um gênero. A bachata combinou bolero, son cubano, cha-cha-chá, merengue e outras músicas afro-antilhanas. Marginalizada por setores da elite em suas primeiras décadas, tornou-se uma expressão fundamental da identidade popular dominicana.",
+          "origin": "República Dominicana.",
+          "evolution": "Dos conjuntos de violões acústicos, baixo e percussão, passou a formatos elétricos e a uma indústria fonográfica internacional. Nas décadas de 1980 e 1990, diversificou-se em estilos urbanos e românticos; depois, a bachata moderna ampliou seus arranjos e públicos. Em 2019, a UNESCO inscreveu sua música e dança como patrimônio cultural imaterial.",
+          "characteristics": "Compasso de quatro tempos, guitarra ou requinto como voz melódica, baixo, bongô, güira ou maracas e voz principal. As letras costumam abordar amor, nostalgia, desilusão e cotidiano; a dança a dois se organiza em sequências de oito tempos.",
+          "instruments": "Guitarras, bongô, güira e baixo.",
+          "roots": "Bolero, son cubano e tradições dominicanas de guitarra."
+        },
+        "de": {
+          "description": "Populäres Musik- und Tanzgenre aus der Dominikanischen Republik, das aus der Umformung des Bolero und anderer afro-antillischer Musik zu einer eigenen Gitarren-, Gesangs- und Paartanztradition entstand.",
+          "history": "Die dominikanische Bachata entstand in der zweiten Hälfte des 20. Jahrhunderts als populäre Tanzmusik, besonders im Cibao sowie in ländlichen und städtischen Milieus. Das Wort bezeichnete zunächst ein lebhaftes Fest oder Treffen, bevor es zum Namen eines Genres wurde. Bachata verband Bolero mit kubanischem Son, Cha-Cha-Chá, Merengue und weiterer afro-antillischer Musik. In den ersten Jahrzehnten von Eliten marginalisiert, wurde sie zu einem prägenden Ausdruck dominikanischer Populärkultur.",
+          "origin": "Dominikanische Republik.",
+          "evolution": "Aus akustischen Gitarrenensembles mit Bass und Percussion entwickelte sie sich zu elektrischen Formationen und einer internationalen Musikindustrie. In den 1980er- und 1990er-Jahren entstanden urbane und romantische Stile; später erweiterte moderne Bachata Arrangements und Publikum. 2019 nahm die UNESCO Musik und Tanz in die Liste des immateriellen Kulturerbes auf.",
+          "characteristics": "Vierer-Metrum, Gitarre oder Requinto als Melodiestimme, Bass, Bongó, Güira oder Maracas und Leadgesang. Die Texte handeln oft von Liebe, Nostalgie, Liebeskummer und Alltag; der Paartanz folgt Acht-Zählzeiten-Sequenzen.",
+          "instruments": "Gitarren, Bongó, Güira und Bass.",
+          "roots": "Bolero, kubanischer Son und dominikanische Gitarrentraditionen."
+        }
+      }
     },
     {
       "id": "cumbia",
