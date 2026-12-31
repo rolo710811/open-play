@@ -10390,6 +10390,33 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Programa de historia musical de mariachi y sones latinoamericanos.",
               "sourceUrl": "https://www.youtube.com/watch?v=-CcvRKB7mIs",
               "language": "en"
+            },
+            {
+              "title": "La Caña",
+              "artist": "Taller de Son Jarocho Carrizal",
+              "channel": "Taller de Son Jarocho Carrizal",
+              "youtubeId": "pf3GedBMJ7A",
+              "source": "Video recomendado como son jarocho por el material docente de la Universidad Veracruzana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=pf3GedBMJ7A",
+              "language": "es"
+            },
+            {
+              "title": "La Petenera",
+              "artist": "Son Madera",
+              "channel": "Universidad Veracruzana · bibliografía audiovisual",
+              "youtubeId": "kcklwhHtQbc",
+              "source": "Referencia de audio incluida en la guía de Son Jarocho de la Universidad Veracruzana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=kcklwhHtQbc",
+              "language": "es"
+            },
+            {
+              "title": "El Jarabe Loco",
+              "artist": "Chávez O.",
+              "channel": "Universidad Veracruzana · bibliografía audiovisual",
+              "youtubeId": "QToKF3FC8eE",
+              "source": "Referencia de audio incluida en la guía de Son Jarocho de la Universidad Veracruzana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=QToKF3FC8eE",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -10438,6 +10465,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "57vZ1XMzNuc",
               "source": "Registro audiovisual del Smithsonian Folkways; interpretación documentada de son jarocho.",
               "sourceUrl": "https://www.youtube.com/watch?v=57vZ1XMzNuc",
+              "language": "es"
+            },
+            {
+              "title": "El Camotal",
+              "artist": "Los Cojolites",
+              "channel": "Los Cojolites · canal del grupo",
+              "youtubeId": "kQgEC6LaP2Y",
+              "source": "Son jarocho tradicional; descripción publicada por Los Cojolites.",
+              "sourceUrl": "https://www.youtube.com/watch?v=kQgEC6LaP2Y",
+              "language": "es"
+            },
+            {
+              "title": "La Bamba — versión tradicional",
+              "artist": "Son jarocho tradicional",
+              "channel": "Universidad Veracruzana · bibliografía audiovisual",
+              "youtubeId": "hP054M3kBsY",
+              "source": "Referencia de La Bamba incluida en la guía histórico-musical de Son Jarocho de la Universidad Veracruzana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=hP054M3kBsY",
               "language": "es"
             }
           ],
@@ -10488,6 +10533,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "wJlMOilkZKs",
               "source": "Son tradicional; video oficial de Los Cojolites, grabado en la presentación del álbum No Tiene Fin.",
               "sourceUrl": "https://www.youtube.com/watch?v=wJlMOilkZKs",
+              "language": "es"
+            },
+            {
+              "title": "El Siquisirí II — Chucumite",
+              "artist": "Grupo tradicional de son jarocho",
+              "channel": "Universidad Veracruzana · bibliografía audiovisual",
+              "youtubeId": "uHerm1m2OjQ",
+              "source": "Referencia de video incluida en la guía de Son Jarocho de la Universidad Veracruzana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=uHerm1m2OjQ",
+              "language": "es"
+            },
+            {
+              "title": "La Guanábana",
+              "artist": "Antonio García de León con Grupo Zacamandú",
+              "channel": "Universidad Veracruzana · bibliografía audiovisual",
+              "youtubeId": "47EDC1mpTRo",
+              "source": "Referencia de audio incluida en la guía de Son Jarocho de la Universidad Veracruzana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=47EDC1mpTRo",
               "language": "es"
             }
           ],
