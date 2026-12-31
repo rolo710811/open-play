@@ -2883,7 +2883,59 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "translations": {
+            "en": {
+              "name": "Bolero filin",
+              "description": "A Cuban current that emerged in the late 1940s, with intimate performance, expanded harmonies and jazz influences.",
+              "history": "Filin—derived from the English word “feeling”—emerged in Havana in the late 1940s as an intimate renewal of bolero. Composers and guitarists such as César Portillo de la Luz, José Antonio Méndez and Frank Domínguez sought greater harmonic freedom, personal vocal expression and finely crafted lyrics. The movement developed in gatherings, cafés and small music venues, then influenced generations of Cuban singers and songwriters.",
+              "origin": "Havana, Cuba, especially circles of young composers, guitarists and singers in the late 1940s and 1950s.",
+              "evolution": "Filin spread through performers such as Elena Burke, Omara Portuondo and Lucho Gatica. Its harmonic and expressive resources influenced nueva canción cubana and nueva trova.",
+              "characteristics": "Often slow tempo, rich harmonies, modulations, extended chords, intimate phrasing, interpretive freedom and introspective lyrics.",
+              "instruments": "Voice, guitar, piano, double bass, light percussion and, in later arrangements, saxophone and other jazz instruments.",
+              "roots": "Cuban bolero, troubadour song, jazz and twentieth-century popular harmony."
+            },
+            "it": {
+              "name": "Bolero filin",
+              "description": "Corrente cubana nata alla fine degli anni Quaranta, caratterizzata da interpretazione intima, armonie ampliate e influenze jazz.",
+              "history": "Il filin—dal termine inglese «feeling»—nacque all’Avana alla fine degli anni Quaranta come rinnovamento intimo del bolero. Compositori e chitarristi come César Portillo de la Luz, José Antonio Méndez e Frank Domínguez cercarono maggiore libertà armonica, espressione vocale personale e testi di grande elaborazione poetica. Il movimento si sviluppò in incontri, caffè e piccoli spazi musicali, influenzando poi generazioni di cantanti e compositori cubani.",
+              "origin": "L’Avana, Cuba, soprattutto nei circoli di giovani compositori, chitarristi e cantanti tra la fine degli anni Quaranta e gli anni Cinquanta.",
+              "evolution": "Il filin si diffuse attraverso interpreti come Elena Burke, Omara Portuondo e Lucho Gatica. Le sue risorse armoniche ed espressive influenzarono la nueva canción cubana e la nueva trova.",
+              "characteristics": "Tempo spesso lento, armonie ricche, modulazioni, accordi estesi, fraseggio intimo, libertà interpretativa e testi introspettivi.",
+              "instruments": "Voce, chitarra, pianoforte, contrabbasso, percussioni leggere e, negli arrangiamenti successivi, sassofono e altri strumenti jazz.",
+              "roots": "Bolero cubano, canzone dei trovatori, jazz e armonia della musica popolare del XX secolo."
+            },
+            "fr": {
+              "name": "Boléro filin",
+              "description": "Courant cubain apparu à la fin des années 1940, caractérisé par une interprétation intime, des harmonies élargies et des influences du jazz.",
+              "history": "Le filin—du mot anglais « feeling »—est apparu à La Havane à la fin des années 1940 comme un renouvellement intime du boléro. Des compositeurs et guitaristes comme César Portillo de la Luz, José Antonio Méndez et Frank Domínguez ont recherché une plus grande liberté harmonique, une expression vocale personnelle et des paroles très travaillées. Le mouvement s’est développé dans des réunions, des cafés et de petites salles, avant d’influencer plusieurs générations de chanteurs et compositeurs cubains.",
+              "origin": "La Havane, Cuba, notamment les cercles de jeunes compositeurs, guitaristes et chanteurs de la fin des années 1940 et des années 1950.",
+              "evolution": "Le filin s’est diffusé grâce à des interprètes comme Elena Burke, Omara Portuondo et Lucho Gatica. Ses ressources harmoniques et expressives ont influencé la nueva canción cubaine et la nueva trova.",
+              "characteristics": "Tempo souvent lent, harmonies riches, modulations, accords étendus, phrasé intime, liberté d’interprétation et paroles introspectives.",
+              "instruments": "Voix, guitare, piano, contrebasse, percussions légères et, dans les arrangements ultérieurs, saxophone et autres instruments de jazz.",
+              "roots": "Boléro cubain, chanson des trovadores, jazz et harmonie de la musique populaire du XXe siècle."
+            },
+            "pt-BR": {
+              "name": "Bolero filin",
+              "description": "Corrente cubana surgida no fim dos anos 1940, com interpretação intimista, harmonias ampliadas e influências do jazz.",
+              "history": "O filin—derivado da palavra inglesa «feeling»—surgiu em Havana no fim dos anos 1940 como uma renovação intimista do bolero. Compositores e violonistas como César Portillo de la Luz, José Antonio Méndez e Frank Domínguez buscaram maior liberdade harmônica, expressão vocal pessoal e letras de elaboração poética. O movimento se desenvolveu em encontros, cafés e pequenos espaços musicais e, depois, influenciou gerações de cantores e compositores cubanos.",
+              "origin": "Havana, Cuba, especialmente os círculos de jovens compositores, violonistas e cantores do fim dos anos 1940 e dos anos 1950.",
+              "evolution": "O filin se difundiu por intérpretes como Elena Burke, Omara Portuondo e Lucho Gatica. Seus recursos harmônicos e expressivos influenciaram a nueva canción cubana e a nueva trova.",
+              "characteristics": "Andamento frequentemente lento, harmonias ricas, modulações, acordes expandidos, fraseado intimista, liberdade interpretativa e letras introspectivas.",
+              "instruments": "Voz, violão, piano, contrabaixo, percussão leve e, em arranjos posteriores, saxofone e outros instrumentos de jazz.",
+              "roots": "Bolero cubano, canção trovadoresca, jazz e harmonia da música popular do século XX."
+            },
+            "de": {
+              "name": "Bolero Filin",
+              "description": "Eine kubanische Strömung, die Ende der 1940er-Jahre entstand und durch intime Interpretation, erweiterte Harmonien und Jazzeinflüsse geprägt ist.",
+              "history": "Filin—abgeleitet vom englischen Wort „feeling“—entstand Ende der 1940er-Jahre in Havanna als intime Erneuerung des Bolero. Komponisten und Gitarristen wie César Portillo de la Luz, José Antonio Méndez und Frank Domínguez suchten größere harmonische Freiheit, persönlichen Gesangsausdruck und poetisch ausgearbeitete Texte. Die Bewegung entwickelte sich bei Zusammenkünften, in Cafés und kleinen Musikorten und beeinflusste später Generationen kubanischer Sänger und Songwriter.",
+              "origin": "Havanna, Kuba, besonders Kreise junger Komponisten, Gitarristen und Sänger Ende der 1940er- und in den 1950er-Jahren.",
+              "evolution": "Filin verbreitete sich durch Interpreten wie Elena Burke, Omara Portuondo und Lucho Gatica. Seine harmonischen und ausdrucksbezogenen Mittel beeinflussten Nueva Canción Cubana und Nueva Trova.",
+              "characteristics": "Oft langsames Tempo, reiche Harmonien, Modulationen, erweiterte Akkorde, intime Phrasierung, interpretatorische Freiheit und introspektive Texte.",
+              "instruments": "Gesang, Gitarre, Klavier, Kontrabass, leichte Perkussion und in späteren Arrangements Saxofon und weitere Jazzinstrumente.",
+              "roots": "Kubanischer Bolero, Troubadourlied, Jazz und die Harmonik populärer Musik des 20. Jahrhunderts."
+            }
+          }
         },
         {
           "id": "bolero-ranchero",
