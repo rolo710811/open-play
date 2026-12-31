@@ -84,7 +84,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Vieja Trova Santiaguera",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20paral%C3%ADtico%20Vieja%20Trova%20Santiaguera"
+              "sourceUrl": "https://www.youtube.com/watch?v=DbBXv3-edrE",
+              "youtubeId": "DbBXv3-edrE"
             },
             {
               "title": "Buscando la melodía",
@@ -270,10 +271,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Silencio",
-              "artist": "Celia Cruz",
+              "artist": "Celia Cruz y La Sonora Matancera",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Silencio%20Celia%20Cruz"
+              "sourceUrl": "https://www.youtube.com/watch?v=mUsBhY-OXbs",
+              "youtubeId": "mUsBhY-OXbs"
             }
           ],
           "playlistStatus": "curated-tracklist-video-verification-in-progress"
