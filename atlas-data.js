@@ -1599,16 +1599,24 @@ window.OPENPLAY_SOUND_ATLAS = {
       "sources": [
         {
           "title": "Música y baile de la bachata dominicana",
-          "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/es/RL/musica-y-baile-de-la-bachata-dominicana-01514"
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+          "url": "https://ich.unesco.org/es/RL/la-bachata-dominicana-01514"
         },
         {
-          "title": "Bachata’s Imagined Communities",
-          "publisher": "Latin American Research Review · Cambridge University Press",
-          "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57"
+          "title": "Music and dance of Dominican Bachata",
+          "publisher": "UNESCO · Video de documentación",
+          "url": "https://www.youtube.com/watch?v=C_UkJ3meWII"
+        },
+        {
+          "title": "Music",
+          "publisher": "Dominicana Online",
+          "url": "https://www.dominicanaonline.org/en/cultura/musica/"
         }
       ],
-      "editorialStatus": "documented-first-pass"
+      "editorialStatus": "documented-first-pass",
+      "history": "La bachata dominicana surgió como música popular bailable en la segunda mitad del siglo XX, con especial presencia en el Cibao y en circuitos rurales y urbanos. Su nombre se relacionaba inicialmente con una fiesta o reunión animada, antes de identificar un género. Se formó mediante la fusión del bolero con el son cubano, el cha-cha-chá, el merengue y otras músicas afroantillanas. Durante sus primeras décadas fue marginada por sectores de la élite, pero se convirtió en una expresión fundamental de la identidad popular dominicana.",
+      "evolution": "Desde los conjuntos de guitarras acústicas, bajo y percusión pasó a formatos eléctricos y a una industria discográfica de alcance internacional. En los años ochenta y noventa se diversificó en estilos más urbanos y románticos; posteriormente, la bachata moderna amplió sus arreglos y públicos. La música y el baile fueron inscritos por UNESCO en 2019 como patrimonio cultural inmaterial.",
+      "characteristics": "Compás de cuatro tiempos, guitarra o requinto como voz melódica, bajo, bongó, güira o maracas y canto principal. Las letras suelen abordar amor, nostalgia, desamor y vida cotidiana; el baile de pareja se organiza en secuencias de ocho tiempos."
     },
     {
       "id": "cumbia",
@@ -1874,12 +1882,25 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Origins of Bossa Nova",
-          "publisher": "Bossa Nova Project",
-          "url": "https://www.bossanovaproject.us/Mini-Exhibits/exhibits/01.html"
+          "title": "Bossa Nova",
+          "publisher": "Brown University · Brazil: Five Centuries of Change",
+          "url": "https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-6/bossa-nov/"
+        },
+        {
+          "title": "Bossa Nova: the sound that seduced the world",
+          "publisher": "ABC Australia",
+          "url": "https://www.abc.net.au/rn/features/bossanova/about.htm"
+        },
+        {
+          "title": "O que é a Bossa Nova?",
+          "publisher": "Instituto Rio Patrimônio da Humanidade",
+          "url": "https://irph.prefeitura.rio/wp-content/uploads/sites/65/2022/11/revista1.pdf"
         }
       ],
-      "editorialStatus": "documented-first-pass"
+      "editorialStatus": "documented-first-pass",
+      "history": "La bossa nova nació en Río de Janeiro a finales de los años cincuenta, especialmente en los barrios de la Zona Sul y en reuniones de jóvenes músicos y compositores. João Gilberto desarrolló una nueva manera de acompañar con la guitarra, sintetizando la síncopa del samba con armonías sofisticadas y recursos del jazz. Tom Jobim, Vinícius de Moraes, Nara Leão, Roberto Menescal y otros artistas contribuyeron a formar el movimiento.",
+      "evolution": "A partir de grabaciones como «Chega de Saudade» y de la colaboración entre João Gilberto y Tom Jobim, la bossa nova se difundió por Brasil y luego internacionalmente. El concierto de Carnegie Hall de 1962 y las colaboraciones con músicos de jazz estadounidense ampliaron su audiencia. Dentro de Brasil dialogó con la MPB, el tropicalismo y otras corrientes, sin dejar de influir en el jazz y la canción popular mundial.",
+      "characteristics": "Batida de guitarra sincopada que incorpora el patrón del samba, armonías extendidas y acordes disonantes, voz íntima y contenida, melodías fluidas y letras urbanas y poéticas. Su sonido suele ser más ligero y menos percusivo que el samba de conjunto."
     },
     {
       "id": "samba",
@@ -2423,6 +2444,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "El sanjuanito es una tradición musical y de danza del Ecuador andino, estrechamente vinculada a comunidades indígenas, especialmente de Imbabura y Otavalo. Se practica en fiestas del calendario agrícola y ceremonial, entre ellas el Inti Raymi y las celebraciones de San Juan. Sus melodías y danzas reflejan procesos históricos de continuidad indígena y mestizaje; por eso existen repertorios y estilos diferentes según comunidad, contexto y músicos.",
+      "evolution": "Los formatos comunitarios de flautas de carrizo y tambor conviven con agrupaciones que incorporan guitarra, rondín, acordeón y otros instrumentos. La música tradicional se ha trasladado a escenarios, festivales y grabaciones, y los grupos folklóricos han creado arreglos de concierto sin sustituir las prácticas comunitarias que la mantienen viva.",
+      "characteristics": "Melodías breves y repetitivas, a menudo heterofónicas, patrones de danza en compás binario y baile colectivo en círculo o espiral. El estilo varía entre las comunidades indígenas, los conjuntos mestizos y las agrupaciones escénicas.",
+      "sources": [
+        {
+          "title": "La música nacional en el Ecuador",
+          "publisher": "Ketty Wong · Universidad Nacional de Loja",
+          "url": "https://unl.edu.ec/sites/default/files/archivo/2021-02/MEMORIAS%20JOIM%202020%20%28a%29.pdf"
+        },
+        {
+          "title": "Sanjuanitos tradicionales del Ecuador",
+          "publisher": "Discos Fénix · grabación histórica",
+          "url": "https://www.youtube.com/watch?v=IJH5GnFsdVE"
         }
       ]
     },
@@ -3702,6 +3738,21 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass"
         }
+      ],
+      "history": "La bomba puertorriqueña se desarrolló desde el periodo colonial entre personas africanas esclavizadas y sus descendientes. Sus prácticas musicales y coreográficas fueron espacios de expresión espiritual, identidad comunitaria y resistencia frente a la esclavitud y la desigualdad. La tradición reúne múltiples ritmos y estilos regionales, con comunidades históricas en Loíza, Santurce, Ponce y otros lugares de Puerto Rico.",
+      "evolution": "La bomba se transmitió en familias, barrios y comunidades afroboricuas. La migración puertorriqueña la llevó a Nueva York y otras ciudades, donde grupos como Los Pleneros de la 21 y Viento de Agua han contribuido a su revitalización. Hoy conviven prácticas tradicionales de batey con presentaciones escénicas, talleres y nuevas composiciones.",
+      "characteristics": "El tambor primo o subidor dialoga con los movimientos del bailador o bailadora; el buleador sostiene el patrón, mientras el canto responsorial, las maracas y el cuá articulan la música. Los ritmos regionales determinan el carácter del canto y el baile.",
+      "sources": [
+        {
+          "title": "Puerto Rican Bomba and Plena: Shared Traditions — Distinct Rhythms",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/puerto-rican-bomba-plena-shared-traditions-distinct-rhythms/latin-world/music/article/smithsonian"
+        },
+        {
+          "title": "Bomba and Plena",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/latino-music-in-the-usa/puerto-ricans/bomba-plena"
+        }
       ]
     },
     {
@@ -3781,6 +3832,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La plena puertorriqueña se desarrolló a comienzos del siglo XX, especialmente en el sur de la isla y en barrios obreros de Ponce. Sus canciones narran sucesos, comentan la actualidad, satirizan a figuras públicas y transmiten noticias y experiencias de la comunidad. Por esa función se la conoce como «el periódico del pueblo». Sus raíces afrocaribeñas reflejan las relaciones entre Puerto Rico y otras islas del Caribe.",
+      "evolution": "La plena se difundió por Puerto Rico y las comunidades migrantes de Nueva York y otras ciudades. Los conjuntos tradicionales de panderetas y güiro evolucionaron hacia formatos con bajo, cuatro, metales y arreglos modernos. Grupos como Los Pleneros de la 21 y Viento de Agua han mantenido la tradición y ampliado sus posibilidades musicales.",
+      "characteristics": "Canto narrativo y responsorial, estribillos pegadizos y patrones diferenciados de panderetas —seguidor, segundo y requinto— acompañados por güiro. Sus letras pueden ser humorísticas, críticas, políticas o testimoniales.",
+      "sources": [
+        {
+          "title": "Plena, the People’s Newspaper",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/plena-peoples-newspaper-puerto-rican-classroom/music/tools-for-teaching/smithsonian"
+        },
+        {
+          "title": "Puerto Rican Bomba and Plena: Shared Traditions — Distinct Rhythms",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/puerto-rican-bomba-plena-shared-traditions-distinct-rhythms/latin-world/music/article/smithsonian"
         }
       ]
     },
@@ -3886,6 +3952,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La méringue haitiana es una tradición musical y de baile de pareja desarrollada en Haití durante los siglos XIX y XX. Sus antecedentes se relacionan con danzas de salón europeas transformadas por músicos afrodescendientes y con expresiones locales como el karabinyè. Ha circulado en fiestas rurales, salones, bares populares, celebraciones urbanas y espacios de élite. No debe confundirse con el merengue dominicano, aunque ambos pertenecen a una historia caribeña de intercambios.",
+      "evolution": "La méringue adoptó instrumentaciones distintas según el contexto: percusión en celebraciones comunitarias, piano y cuerdas en formas lentas de salón, y conjuntos de baile y orquestas en escenarios urbanos. Durante el siglo XX se difundió por grabaciones y radios, y siguió dialogando con el jazz, la música cubana y las músicas populares haitianas.",
+      "characteristics": "Ritmo de baile de pareja, fraseo melódico flexible y diversidad de tempos. La méringue lente utiliza un aire pausado y elegante; otras formas son más vivas y festivas. La instrumentación depende del contexto social y de la región.",
+      "sources": [
+        {
+          "title": "Meringues with the Jazz Majestic Orchestra",
+          "publisher": "Smithsonian Folkways · Harold Courlander",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW06808.pdf"
+        },
+        {
+          "title": "Haití – Músicas latinoamericanas",
+          "publisher": "Universidad de los Andes",
+          "url": "https://blogs.uniandes.edu.co/musicas-latinoamericanas/2025/02/26/__trashed/"
         }
       ]
     },
@@ -4362,6 +4443,21 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "El mapalé es una danza y música afrocolombiana de la región Caribe, asociada especialmente a comunidades palenqueras y a territorios costeros. Sus raíces se relacionan con las poblaciones africanas esclavizadas y con las prácticas de celebración, sociabilidad y resistencia cultural que mantuvieron sus descendientes. Su historia oral no es uniforme y algunas explicaciones sobre el nombre y los orígenes específicos siguen siendo debatidas.",
+      "evolution": "El mapalé pasó de prácticas comunitarias y festivas a repertorios de grupos folclóricos, festivales y escenarios nacionales. En las representaciones escénicas contemporáneas se desarrollaron coreografías y arreglos que resaltan la velocidad, la energía corporal y la percusión, mientras las comunidades mantienen sus propios modos de transmisión y práctica.",
+      "characteristics": "Ritmo rápido y enérgico, percusión de tambores, palmas y canto; el baile utiliza movimientos intensos de torso, cadera y extremidades. Las versiones escénicas pueden incluir coreografías de conjunto, pero no deben confundirse con todas las prácticas comunitarias.",
+      "sources": [
+        {
+          "title": "El calor del Mapalé",
+          "publisher": "Señal Memoria · RTVC",
+          "url": "https://www.senalmemoria.co/piezas/calor-del-mapale"
+        },
+        {
+          "title": "Música palenquera",
+          "publisher": "Fundación BAT Colombia",
+          "url": "https://www.fundacionbat.com.co/site2012/file/Documento/115567.Msicapalenquera.pdf"
+        }
       ]
     },
     {
@@ -4436,6 +4532,26 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "El bullerengue es una familia de bailes cantados afrocolombianos del Caribe, con fuertes vínculos con San Basilio de Palenque, Bolívar y comunidades de los departamentos de Córdoba, Sucre y Antioquia. Su transmisión ha estado protagonizada por mujeres cantadoras que conservan repertorios, técnicas vocales y memoria comunitaria. Sus cantos acompañan celebraciones, labores, acontecimientos cotidianos y procesos de vida y duelo.",
+      "evolution": "La tradición se transmitió oralmente en patios, fiestas y encuentros familiares. Durante el siglo XX y XXI cantadoras como Petrona Martínez, Eustiquia Santana y otras portadoras llevaron el bullerengue a festivales y escenarios, sin dejar de vincularlo a sus comunidades. Nuevas generaciones y colectivos han ampliado su circulación y documentación.",
+      "characteristics": "Canto líder y coro responsorial, palmas y tambores de mano, con patrones que distinguen sentao, chalupa y fandango de lengua. El liderazgo vocal, la improvisación y la memoria de las cantadoras son fundamentales.",
+      "sources": [
+        {
+          "title": "Petrona Martínez, reina del bullerengue",
+          "publisher": "Ministerio de las Culturas, las Artes y los Saberes de Colombia",
+          "url": "https://www.mincultura.gov.co/especiales/trayectorias"
+        },
+        {
+          "title": "Bullerengue, Canto del Alma Palenquera",
+          "publisher": "Banco de Contenidos · Ministerio de Cultura de Colombia",
+          "url": "https://bancodecontenidos.mincultura.gov.co/FichaDocumental?id=9020"
+        },
+        {
+          "title": "Música palenquera",
+          "publisher": "Fundación BAT Colombia",
+          "url": "https://www.fundacionbat.com.co/site2012/file/Documento/115567.Msicapalenquera.pdf"
+        }
       ]
     },
     {
@@ -4508,6 +4624,26 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La gaita zuliana es una tradición musical del estado Zulia, en el occidente de Venezuela, especialmente de Maracaibo y comunidades de la cuenca del Lago de Maracaibo. Su desarrollo reúne influencias africanas, indígenas y españolas. Algunas formas se vinculan a celebraciones religiosas, especialmente las fiestas de Santa Lucía y la Virgen de Chiquinquirá; otras expresan la vida barrial, la crítica social, el humor y la identidad regional.",
+      "evolution": "La gaita pasó de reuniones comunitarias e improvisación en barrios a conjuntos organizados, grabaciones y radio. Desde los años sesenta se difundió por toda Venezuela y se convirtió en una música emblemática de la temporada navideña. Los arreglos modernos incorporaron bajo, piano, metales y otros instrumentos; grupos como Guaco desarrollaron fusiones con salsa, jazz, rock y funk.",
+      "characteristics": "Canto colectivo con estribillos y versos, alternancia entre solista y coro y patrones rítmicos regionales. La instrumentación tradicional incluye furro, cuatro, charrasca, tambora y maracas; los conjuntos modernos añaden bajo, piano y metales.",
+      "sources": [
+        {
+          "title": "Instruments from the State of Zulia Showcase Venezuela’s Unique Musical Genres",
+          "publisher": "Musical Instrument Museum",
+          "url": "https://mim.org/news/instruments-from-the-state-of-zulia-showcase-venezuelas-unique-musical-genres/"
+        },
+        {
+          "title": "The Unsung Folk Music of Venezuela",
+          "publisher": "UCLA · Strachwitz Frontera Collection",
+          "url": "https://frontera.library.ucla.edu/blog/2018/09/unsung-folk-music-venezuela"
+        },
+        {
+          "title": "La gaita zuliana y su evolución",
+          "publisher": "La Academia de la Gaita · Universidad del Zulia",
+          "url": "https://www.youtube.com/watch?v=RZQqMwhHHnI"
         }
       ]
     },
