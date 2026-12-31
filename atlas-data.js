@@ -242,10 +242,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Drume negrita",
-              "artist": "Bola de Nieve",
+              "artist": "Bola de Nieve (interpretación en Classical Baby / HBO)",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Drume%20negrita%20Bola%20de%20Nieve"
+              "sourceUrl": "https://www.youtube.com/watch?v=jrcgow6hXs0",
+              "youtubeId": "jrcgow6hXs0"
             },
             {
               "title": "Dos gardenias",
@@ -385,10 +386,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Ola de la mar",
-              "artist": "Pedro Ruiz",
+              "artist": "Viento de Agua con Tito Matos y Pedrito Ruiz",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Ola%20de%20la%20mar%20Pedro%20Ruiz"
+              "sourceUrl": "https://www.youtube.com/watch?v=-5IofyG0Z84",
+              "youtubeId": "-5IofyG0Z84"
             },
             {
               "title": "Puerto Rico, Puerto Rico",
