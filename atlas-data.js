@@ -920,7 +920,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "6mCM6BgGjW0"
             },
             {
-              "title": "El Pescador (El alegre pescador)",
+              "title": "El Pescador",
               "artist": "Isaac et Nora (composición de José Barros)",
               "language": "es",
               "source": "YouTube",
