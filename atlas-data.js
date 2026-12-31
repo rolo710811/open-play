@@ -227,10 +227,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=UammPLtG-sE"
             },
             {
-              "title": "La polémica",
+              "title": "Tiembla la tierra",
               "artist": "Los Papines",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "O2GCAj9uJGs",
+              "sourceUrl": "https://www.youtube.com/watch?v=O2GCAj9uJGs"
             },
             {
               "title": "Yambú",
@@ -241,10 +243,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://youtu.be/03I4bz-NWHI"
             },
             {
-              "title": "Congo yambumba",
-              "artist": "Mongo Santamaría",
+              "title": "Congo Yambumba",
+              "artist": "Eddie Palmieri",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "tF89ZCuLahc",
+              "sourceUrl": "https://www.youtube.com/watch?v=tF89ZCuLahc"
             },
             {
               "title": "Drume negrita",
@@ -392,15 +396,19 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Ola de la mar",
-              "artist": "Pedro Ruiz",
+              "artist": "Los Pleneros de la 21",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "oFOq6MkXnHU",
+              "sourceUrl": "https://www.youtube.com/watch?v=oFOq6MkXnHU"
             },
             {
               "title": "Juba",
-              "artist": "Raul y Freddy Ayala",
+              "artist": "Raul and Freddy Ayala",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "KCLFdL_pLGY",
+              "sourceUrl": "https://www.youtube.com/watch?v=KCLFdL_pLGY"
             },
             {
               "title": "El león",
@@ -419,10 +427,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=9HANCoVDn7k"
             },
             {
-              "title": "Para todos ustedes",
+              "title": "El Testigo",
               "artist": "Los Pleneros de la 21",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "5Sz2JvQYaT8",
+              "sourceUrl": "https://www.youtube.com/watch?v=5Sz2JvQYaT8"
             },
             {
               "title": "Mayelá",
@@ -445,10 +455,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "YouTube"
             },
             {
-              "title": "Cucú (bomba)",
-              "artist": "Hermanos Cepeda",
+              "title": "Cucú",
+              "artist": "Viento de Agua",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "jGngBMSSWKw",
+              "sourceUrl": "https://www.youtube.com/watch?v=jGngBMSSWKw"
             }
           ],
           "playlistStatus": "editorial-diversification-video-verification-in-progress"
