@@ -9802,6 +9802,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "El canal oficial identifica el ritmo de esta canción como juga.",
               "sourceUrl": "https://www.youtube.com/watch?v=anoJVDNuK5M",
               "language": "es"
+            },
+            {
+              "title": "El currulao me llama",
+              "artist": "Grupo Bahía",
+              "channel": "Grupo Bahía · Official Artist Channel",
+              "youtubeId": "M2yYd8YFzfo",
+              "source": "El canal oficial acredita explícitamente esta grabación al ritmo de juga.",
+              "sourceUrl": "https://www.youtube.com/watch?v=M2yYd8YFzfo",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -9862,6 +9871,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "UNESCO describe el arrullo como canto ritual de adoración a los santos, guiado por mujeres y acompañado por percusión.",
               "sourceUrl": "https://www.youtube.com/watch?v=U545QuH5264",
               "language": "en"
+            },
+            {
+              "title": "Festival de Arrullos del Pacífico — Vamos arrullar en el Pacífico",
+              "artist": "Cantadoras y comunidades del Pacífico",
+              "channel": "Cámara de Comercio de Buenaventura",
+              "youtubeId": "L322siLwK_o",
+              "source": "La Cámara de Comercio de Buenaventura presenta el video como una invitación a conocer la práctica musical del arrullo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=L322siLwK_o",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
