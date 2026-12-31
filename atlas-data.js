@@ -113,7 +113,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=Br1otx7yxuI"
             }
           ],
-          "playlistStatus": "editorial-diversification-video-verification-in-progress"
+          "playlistStatus": "youtube-links-verified",
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
         },
         {
           "id": "guaracha-mambo-cha-cha-cha",
@@ -202,7 +203,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://youtu.be/hX7wlk9wLcs"
             }
           ],
-          "playlistStatus": "editorial-diversification-video-verification-in-progress"
+          "playlistStatus": "youtube-links-verified",
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
         },
         {
           "id": "rumba-bolero",
@@ -291,7 +293,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=mUsBhY-OXbs"
             }
           ],
-          "playlistStatus": "editorial-diversification-video-verification-in-progress"
+          "playlistStatus": "youtube-links-verified",
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
         },
         {
           "id": "pachanga",
@@ -380,7 +383,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=N6SPUdtGFWs"
             }
           ],
-          "playlistStatus": "editorial-diversification-video-verification-in-progress"
+          "playlistStatus": "youtube-links-verified",
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
         },
         {
           "id": "bomba-plena",
@@ -469,7 +473,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=et2Q_mkubKU"
             }
           ],
-          "playlistStatus": "editorial-diversification-video-verification-in-progress"
+          "playlistStatus": "youtube-links-verified",
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
         },
         {
           "id": "cumbia-merengue-pambiche",
@@ -558,7 +563,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "HkVGJlfP7so"
             }
           ],
-          "playlistStatus": "editorial-diversification-video-verification-in-progress"
+          "playlistStatus": "youtube-links-verified",
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
         },
         {
           "id": "timba",
@@ -647,7 +653,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://youtu.be/XoZ-xOzn4aM"
             }
           ],
-          "playlistStatus": "editorial-diversification-video-verification-in-progress"
+          "playlistStatus": "youtube-links-verified",
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
         },
         {
           "id": "boogaloo",
@@ -736,7 +743,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=KdXZZvwzZHs"
             }
           ],
-          "playlistStatus": "editorial-diversification-video-verification-in-progress"
+          "playlistStatus": "youtube-links-verified",
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
         }
       ],
       "subgenres": [
