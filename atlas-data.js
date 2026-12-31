@@ -219,18 +219,20 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "TPqWwldJHI0"
             },
             {
-              "title": "Guaguancó pa' los rumberos",
+              "title": "Rumba: Columbia (demostración en vivo)",
               "artist": "Los Muñequitos de Matanzas",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Guaguanc%C3%B3%20pa'%20los%20rumberos%20Los%20Mu%C3%B1equitos%20de%20Matanzas"
+              "sourceUrl": "https://www.youtube.com/watch?v=UammPLtG-sE",
+              "youtubeId": "UammPLtG-sE"
             },
             {
-              "title": "La polémica",
-              "artist": "Los Papines",
+              "title": "Rumba en Cuba: Columbia (Fiesta del Tambor)",
+              "artist": "Los Muñequitos de Matanzas",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=La%20pol%C3%A9mica%20Los%20Papines"
+              "sourceUrl": "https://www.youtube.com/watch?v=VoxpSjYVHH0",
+              "youtubeId": "VoxpSjYVHH0"
             },
             {
               "title": "Yambú",
@@ -241,11 +243,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "pCilnTcXKk8"
             },
             {
-              "title": "Congo yambumba",
-              "artist": "Mongo Santamaría",
+              "title": "Yambú (demostración en vivo)",
+              "artist": "Los Muñequitos de Matanzas",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Congo%20yambumba%20Mongo%20Santamar%C3%ADa"
+              "sourceUrl": "https://www.youtube.com/watch?v=96TsMtRggAk",
+              "youtubeId": "96TsMtRggAk"
             },
             {
               "title": "Drume negrita",
@@ -725,11 +728,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "3uZx9KnlTyg"
             },
             {
-              "title": "Get Out of My Way",
-              "artist": "The Lebron Brothers",
+              "title": "Soul Sauce (cruce de latin jazz y boogaloo)",
+              "artist": "Cal Tjader con Willie Bobo",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Get%20Out%20of%20My%20Way%20The%20Lebron%20Brothers"
+              "sourceUrl": "https://www.youtube.com/watch?v=dEOjjeYEiRs",
+              "youtubeId": "dEOjjeYEiRs"
             }
           ],
           "playlistStatus": "curated-tracklist-video-verification-in-progress"
