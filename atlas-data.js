@@ -570,10 +570,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "El baile del buey cansao",
-              "artist": "Los Van Van",
+              "artist": "Juan Formell y Los Van Van",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20baile%20del%20buey%20cansao%20Los%20Van%20Van"
+              "sourceUrl": "https://www.youtube.com/watch?v=9XJXosAWmlc",
+              "youtubeId": "9XJXosAWmlc"
             },
             {
               "title": "Esto te pone la cabeza mala",
