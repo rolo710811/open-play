@@ -498,10 +498,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Compadre Pedro Juan",
-              "artist": "Luis Alberti",
+              "artist": "Orquesta Santa Cecilia (composición de Luis Alberti)",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Compadre%20Pedro%20Juan%20Luis%20Alberti"
+              "sourceUrl": "https://www.youtube.com/watch?v=CxpN3APdlM8",
+              "youtubeId": "CxpN3APdlM8"
             },
             {
               "title": "A bailar merengue",
@@ -556,10 +557,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Esto te pone la cabeza mala",
-              "artist": "Los Van Van",
+              "artist": "Juan Formell y Los Van Van",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Esto%20te%20pone%20la%20cabeza%20mala%20Los%20Van%20Van"
+              "sourceUrl": "https://www.youtube.com/watch?v=48VjCS6i4Sc",
+              "youtubeId": "48VjCS6i4Sc"
             },
             {
               "title": "Me dicen Cuba",
