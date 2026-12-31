@@ -437,11 +437,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=5Sz2JvQYaT8"
             },
             {
-              "title": "Mayelá",
+              "title": "Del Oyé (bomba)",
               "artist": "Viento de Agua",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://folkways.si.edu/viento-de-agua/mayela-bomba/latin-world/music/track/smithsonian"
+              "sourceUrl": "https://www.youtube.com/watch?v=1XkeSzAY1bc",
+              "youtubeId": "1XkeSzAY1bc"
             },
             {
               "title": "Siré y Siré",
@@ -460,12 +461,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=9y4-wYxLfn0"
             },
             {
-              "title": "Cucú",
-              "artist": "Viento de Agua",
+              "title": "María Luisa",
+              "artist": "Hermanos Ayala",
               "language": "es",
               "source": "YouTube",
-              "youtubeId": "jGngBMSSWKw",
-              "sourceUrl": "https://www.youtube.com/watch?v=jGngBMSSWKw"
+              "youtubeId": "et2Q_mkubKU",
+              "sourceUrl": "https://www.youtube.com/watch?v=et2Q_mkubKU"
             }
           ],
           "playlistStatus": "editorial-diversification-video-verification-in-progress"
