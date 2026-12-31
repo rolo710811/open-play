@@ -2218,27 +2218,15 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Matrizes Tradicionais do Forró",
-          "publisher": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN)",
-          "url": "https://bcr.iphan.gov.br/bens-culturais/matrizes-tradicionais-do-forro/"
-        },
-        {
           "title": "Sobre o forró",
-          "publisher": "IPHAN",
+          "publisher": "Iphan · Instituto do Patrimônio Histórico e Artístico Nacional",
           "url": "https://www.gov.br/iphan/pt-br/assuntos/forro-do-mundo/sobre-o-forro"
-        },
-        {
-          "title": "Parecer de registro das Matrizes Tradicionais do Forró",
-          "publisher": "IPHAN",
-          "url": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/banco-de-pareceres/registros/matrizes-tradicionais-do-forro.pdf"
-        },
-        {
-          "title": "Matrizes Tradicionais do Forró reúnem ritmos, danças e saberes transmitidos entre gerações",
-          "publisher": "Ministério da Cultura do Brasil",
-          "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-tradicionais-do-forro-reunem-ritmos-dancas-e-saberes-transmitidos-entre-geracoes/"
         }
       ],
-      "editorialStatus": "documented-first-pass"
+      "editorialStatus": "documented-first-pass",
+      "history": "Forró es un supergénero y universo de música, baile y fiesta popular del Nordeste de Brasil. Sus matrices tradicionales se formaron en celebraciones comunitarias, especialmente las fiestas juninas, y reúnen formas como baião, xote, xaxado, arrasta-pé, rojão y coco. Sus repertorios narran la vida cotidiana, el trabajo, los desplazamientos y la saudade de quienes migraron desde el Nordeste.",
+      "evolution": "El trío de sanfona, zabumba y triángulo se convirtió en una formación emblemática. En el siglo XX, artistas y grabaciones difundieron el forró por todo Brasil; más tarde surgieron nuevas generaciones, bandas y fusiones urbanas. El Iphan reconoció en 2021 las Matrices Tradicionales del Forró como Patrimonio Cultural Inmaterial de Brasil.",
+      "characteristics": "Música de baile en pareja, con patrones rítmicos y tempos que varían entre baião, xote, xaxado y arrasta-pé; el diálogo entre melodía de acordeón y percusión define muchos formatos tradicionales."
     },
     {
       "id": "huayno",
@@ -2367,17 +2355,25 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Indigenous Peoples of the Andes: Music",
-          "publisher": "Library of Congress · American Folklife Center",
-          "url": "https://guides.loc.gov/indigenous-andes-folklife/music"
+          "title": "Huayno Music of Peru, Vol. 1",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/huayno-music-of-peru-vol-1/latin-world/music/album/smithsonian"
         },
         {
-          "title": "Andean Music Teacher Guide",
-          "publisher": "The Ohio State University",
-          "url": "https://clas.osu.edu/andean-music-teacher-guide"
+          "title": "Huayno from Ayacucho",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/louis-lamasca/huayno-from-ayacucho/american-indian-world/music/track/smithsonian"
+        },
+        {
+          "title": "Huayño Potosino",
+          "publisher": "Smithsonian National Museum of the American Indian",
+          "url": "https://www.youtube.com/watch?v=Sv6sDB6TnlY"
         }
       ],
-      "editorialStatus": "documented-first-pass"
+      "editorialStatus": "documented-first-pass",
+      "history": "El huayno es una familia de músicas y danzas andinas de gran diversidad regional, con presencia en Perú, Bolivia y zonas de Argentina, Chile y Ecuador. Sus formas se desarrollaron en comunidades quechuas y aymaras y en contextos mestizos, integrando lenguas indígenas, instrumentos locales y aportes de instrumentos europeos. Sus canciones expresan afectos, memoria, vida cotidiana y relación con el territorio.",
+      "evolution": "El huayno se mantuvo en fiestas, celebraciones, bodas y reuniones comunitarias, y también migró hacia ciudades como Lima. La radio, los estudios de grabación y la industria discográfica hicieron circular estilos regionales que conservaron sus identidades locales. Existen versiones campesinas, mestizas, urbanas y escénicas, con instrumentaciones diversas.",
+      "characteristics": "Melodías cantables, ritmos de danza en pareja, alternancia de frases vocales e instrumentales y letras en quechua, aimara o español. Los patrones y timbres cambian entre regiones y no existe un único modelo de huayno."
     },
     {
       "id": "sanjuanito",
@@ -3346,6 +3342,26 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "El son jarocho es la música tradicional rural de Veracruz y de la región del Sotavento, en el Golfo de México. Se formó durante varios siglos mediante el encuentro de culturas musicales españolas, indígenas y africanas. Sus sones reúnen coplas cantadas, instrumentos de cuerda regionales, zapateado y participación comunitaria. El fandango es su contexto festivo central: una reunión en torno a la tarima donde se toca, canta, improvisa y baila.",
+      "evolution": "La tradición pasó de ranchos y comunidades rurales a escenarios nacionales e internacionales. Durante el siglo XX, grabaciones y reinterpretaciones populares difundieron sones como «La Bamba». Desde finales del siglo XX, colectivos como Grupo Mono Blanco impulsaron una revitalización que acercó a nuevas generaciones a los fandangos, la improvisación y los instrumentos tradicionales.",
+      "characteristics": "Coplas y versos improvisados, patrones rítmicos en compases compuestos, jarana y requinto, arpa en algunas regiones y zapateado sobre tarima como parte del entramado percusivo.",
+      "sources": [
+        {
+          "title": "Son jarocho",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/genre/son-jarocho"
+        },
+        {
+          "title": "The Fandango in Son Jarocho",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/fandango-son-jarocho-community-tradition-improvisation/music/tools-for-teaching/smithsonian"
+        },
+        {
+          "title": "José Gutiérrez and Los Hermanos Ochoa: Sones jarochos from Veracruz",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/jose-gutierrez-los-hermanos-ochoa-sones-jarochos-veracruz/latin-world/music/article/smithsonian"
+        }
       ]
     },
     {
@@ -3414,11 +3430,14 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Mariachi, string music, song and trumpet",
-          "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/en/RL/mariachi-string-music-song-and-trumpet-00575"
+          "title": "El Mariachi, Música de Cuerdas, Canto y Trompetas",
+          "publisher": "UNESCO · Archivo de patrimonio cultural",
+          "url": "https://www.unesco.org/archives/multimedia/document-2185"
         }
-      ]
+      ],
+      "history": "El mariachi es una tradición musical mexicana asociada históricamente al occidente del país, especialmente Jalisco y regiones vecinas. Se desarrolló a partir de repertorios rurales, bailes, sones y prácticas comunitarias, y se transformó con la vida urbana y los medios de comunicación. Es una música de cuerdas, canto y trompeta que transmite historias, valores, memoria y distintas lenguas y tradiciones regionales.",
+      "evolution": "Los conjuntos tradicionales de cuerdas evolucionaron hacia el mariachi moderno con trompetas, violines, vihuela, guitarrón y guitarra. La radio, el cine mexicano, las grabaciones y las presentaciones públicas difundieron su repertorio por todo el país y el mundo. Las técnicas se transmiten por aprendizaje familiar, comunitario y profesional. UNESCO inscribió el mariachi en 2011 como patrimonio cultural inmaterial.",
+      "characteristics": "Conjuntos de varios músicos, canto solista y coral, repertorio que incluye sones, rancheras, jarabes, huapangos y canciones de distintas regiones. El traje de charro es parte de su presentación escénica moderna, aunque no define por sí solo la tradición."
     },
     {
       "id": "marimba",
@@ -3943,11 +3962,19 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Punto",
-          "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/en/RL/punto-cubano-01297"
+          "title": "El punto",
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+          "url": "https://ich.unesco.org/es/RL/el-punto-01297"
+        },
+        {
+          "title": "Punto Guajiro Cubano reconocido por UNESCO",
+          "publisher": "Subdirección Nacional de Patrimonio Cultural Inmaterial de Chile",
+          "url": "https://www.patrimonioinmaterial.gob.cl/noticias/punto-guajiro-cubano-reconocido-por-unesco"
         }
-      ]
+      ],
+      "history": "El punto guajiro o punto cubano es una tradición poético-musical de las comunidades campesinas de Cuba. Su base literaria es la décima, forma estrófica de diez versos de tradición hispánica que fue adaptada a la creación e improvisación local. La tonada proporciona la melodía sobre la que el cantante interpreta versos aprendidos o improvisados, y la controversia permite el diálogo poético entre repentistas.",
+      "evolution": "La radio contribuyó a su difusión durante el siglo XX y las Casas de Cultura, festivales, talleres y concursos han impulsado su salvaguardia. La tradición se practica hoy tanto en zonas rurales como en otros espacios de la sociedad cubana. UNESCO inscribió el punto en 2017 en la Lista Representativa del Patrimonio Cultural Inmaterial.",
+      "characteristics": "Décimas cantadas, improvisación o interpretación de versos memorizados, tonadas regionales y contrapunto entre cantores. Existen dos grandes variantes musicales: punto libre y punto fijo, este último con patrones de clave."
     },
     {
       "id": "danzon",
@@ -4022,6 +4049,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "El danzón se originó en Matanzas, Cuba, a finales del siglo XIX, a partir de la contradanza criolla y de formas de baile de salón. Se asocia con el compositor y director Miguel Faílde y con la consolidación de una forma instrumental para parejas. Desde Cuba viajó a México, donde encontró una recepción duradera, especialmente en Veracruz y la península de Yucatán.",
+      "evolution": "El danzón pasó de las orquestas típicas a las charangas, con flauta, violines, piano, contrabajo y percusión. Incorporó secciones y recursos de otros géneros cubanos, como el son montuno. En México se adaptó a salones, plazas y danzoneras, convirtiéndose en una tradición propia con repertorios y prácticas sociales locales.",
+      "characteristics": "Estructura por secciones, melodías elegantes y contrastes entre pasajes instrumentales; baile de pareja con pasos medidos y pausas. En la tradición mexicana, la escucha y el baile social son tan importantes como la ejecución musical.",
+      "sources": [
+        {
+          "title": "Imágenes del danzón: iconografía del danzón en México",
+          "publisher": "Secretaría de Cultura de México · Centro de Información y Documentación Alberto Beltrán",
+          "url": "https://cid-albertobeltran.cultura.gob.mx/biblioteca-3/imagenes-del-danzon-iconografia-del-danzon-en-mexico/"
+        },
+        {
+          "title": "Danzones mexicanos",
+          "publisher": "Secretaría de Cultura de México · Fonoteca",
+          "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-en-linea-fonoteca/danzaones-mexicanos/"
         }
       ]
     },
@@ -4125,6 +4167,21 @@ window.OPENPLAY_SOUND_ATLAS = {
           "editorialStatus": "documented-first-pass",
           "classificationNote": "Esta ficha describe un formato de interpretación y transmisión. No se presenta como una clasificación musicológica universalmente aceptada."
         }
+      ],
+      "history": "El changüí es una tradición musical del oriente de Cuba, especialmente de la provincia de Guantánamo. Está vinculada a comunidades rurales y a la historia social de la región, donde convivieron poblaciones cubanas, haitianas y caribeñas. Forma parte de un conjunto de músicas orientales relacionadas con el nengón, el son y otras expresiones campesinas.",
+      "evolution": "El changüí se mantuvo en fiestas, reuniones y espacios comunitarios, con transmisión oral y aprendizaje entre generaciones. Sus músicos y conjuntos lo han llevado a festivales y escenarios nacionales e internacionales, conservando la instrumentación y los patrones que lo distinguen. Su diálogo con el son cubano es estrecho, pero no son términos intercambiables.",
+      "characteristics": "Pulso vivo, síncopa, patrones de tres y percusión, canto responsorial y baile cercano. La marímbula aporta una línea grave característica y el tres conduce los guajeos y las respuestas melódicas.",
+      "sources": [
+        {
+          "title": "Changüí, nengón y mucho más. Las músicas tradicionales en Guantánamo, Cuba",
+          "publisher": "Instituto Nacional de Antropología e Historia de México",
+          "url": "https://revistas.inah.gob.mx/index.php/antropologia/article/view/2838"
+        },
+        {
+          "title": "Festival Recordings: Grupo Changüí de Guantánamo",
+          "publisher": "Smithsonian Institution",
+          "url": "https://www.si.edu/object/archives/components/sova-cfch-sff-1989-ref611"
+        }
       ]
     },
     {
@@ -4225,6 +4282,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass"
+        }
+      ],
+      "history": "La tumba francesa llegó al oriente de Cuba con personas haitianas desplazadas tras las revoluciones y conflictos de Saint-Domingue en la década de 1790. La tradición se formó mediante el encuentro de músicas de África occidental —en particular Dahomey— con danzas francesas y prácticas afrohaitianas. Sus sociedades comunitarias surgieron en varias ciudades orientales de Cuba después de la abolición de la esclavitud.",
+      "evolution": "La tumba francesa alcanzó gran popularidad a fines del siglo XIX. Aunque muchas formas históricas se han reducido, conjuntos comunitarios mantienen repertorios y bailes como masón y yubá. UNESCO la inscribió en 2008 en la Lista Representativa del Patrimonio Cultural Inmaterial y promueve su transmisión intergeneracional.",
+      "characteristics": "Canto solista del composé, respuesta coral, percusión de catá y tumbas, baile dirigido por el Mayor de Plaza y participación comunitaria. El masón dialoga con formas de baile de salón francés; el yubá privilegia la improvisación y la intensidad rítmica.",
+      "sources": [
+        {
+          "title": "La Tumba Francesa",
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+          "url": "https://ich.unesco.org/es/RL/la-tumba-francesa-00052"
+        },
+        {
+          "title": "The French Tumba: La Caridad de Oriente",
+          "publisher": "UNESCO Archives",
+          "url": "https://www.unesco.org/archives/multimedia/document-3746"
         }
       ]
     },
