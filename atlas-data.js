@@ -5382,9 +5382,9 @@ window.OPENPLAY_SOUND_ATLAS = {
       "countries": [
         "Brasil"
       ],
-      "origin": "Nordeste de Brasil, con una fuerte presencia histórica en Pernambuco, Paraíba, Ceará y otros estados de la región. Forró también nombra un universo de música, baile, fiestas, repertorios y saberes comunitarios.",
+      "origin": "Nordeste de Brasil, con fuerte presencia histórica en Pernambuco, Paraíba, Ceará y otros estados de la región. Forró también nombra un universo de música, baile, fiestas, repertorios y saberes comunitarios.",
       "roots": "Múltiples tradiciones musicales y de danza del Nordeste brasileño, con aportes afrobrasileños, indígenas y europeos transformados localmente; no deriva de una sola raíz.",
-      "instruments": "Sanfona o acordeón, zabumba y triángulo como núcleo emblemático del trío tradicional; también rabeca, pífano, pandeiro, guitarra y voces.",
+      "instruments": "Sanfona o acordeón, zabumba y triángulo como núcleo del trío tradicional; también rabeca, pífano, pandeiro, guitarra y voces.",
       "subgenres": [
         {
           "id": "baiao",
@@ -5430,7 +5430,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-tradicionais-do-forro-reunem-ritmos-dancas-e-saberes-transmitidos-entre-geracoes/"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "A northeastern Brazilian music and dance genre consolidated nationally in the mid-twentieth century, especially through Luiz Gonzaga and lyricist Humberto Teixeira.",
+              "history": "Baião has antecedents in northeastern musical and dance practices, but its consolidation as a recording-industry genre took place in the 1940s. “Baião,” by Luiz Gonzaga and Humberto Teixeira, recorded in 1946 by Quatro Ases e um Coringa, was an early milestone. Gonzaga later developed a distinctive performance style that brought sounds and stories of the sertão to a national audience. Baião is one of forró’s matrices, not a synonym for the whole universe.",
+              "origin": "Northeastern Brazil, especially Pernambuco and the sertão; national circulation was linked to northeastern migration, radio and the recording industry.",
+              "evolution": "It consolidated through recordings and radio in the 1940s and 1950s. Its language continued to evolve in traditional forró, instrumental repertoires and later fusions with Brazilian popular music.",
+              "characteristics": "Strong, syncopated duple pulse; alternation of sung and instrumental melodies; characteristic zabumba patterns; tempos range from lively dance forms to slower, narrative baião-toada.",
+              "instruments": "Sanfona, zabumba and triangle; also voice, viola, rabeca and other regional instruments.",
+              "roots": "Northeastern musical practices, Afro-Brazilian rhythms and local dance and singing traditions; the modern genre is especially associated with Luiz Gonzaga and Humberto Teixeira."
+            },
+            "it": {
+              "description": "Genere musicale e di danza del Nordeste brasiliano consolidato a livello nazionale a metà del XX secolo, soprattutto grazie a Luiz Gonzaga e al paroliere Humberto Teixeira.",
+              "history": "Il baião ha antecedenti nelle pratiche musicali e coreutiche del Nordeste, ma si consolidò come genere discografico negli anni Quaranta. La canzone «Baião» di Luiz Gonzaga e Humberto Teixeira, registrata nel 1946 da Quatro Ases e um Coringa, fu una tappa iniziale. Gonzaga sviluppò poi uno stile interpretativo personale che diffuse su scala nazionale suoni e racconti del sertão. Il baião è una delle matrici del forró, non un sinonimo dell’intero universo.",
+              "origin": "Nordeste del Brasile, soprattutto Pernambuco e sertão; la diffusione nazionale fu legata alla migrazione nordestina, alla radio e all’industria discografica.",
+              "evolution": "Si consolidò attraverso registrazioni e radio negli anni Quaranta e Cinquanta. Il suo linguaggio continuò a evolversi nel forró tradizionale, nei repertori strumentali e in successive fusioni con la musica popolare brasiliana.",
+              "characteristics": "Pulsazione binaria marcata e sincopata; alternanza di melodie cantate e strumentali; pattern caratteristici di zabumba; tempi vivaci per il ballo o più lenti e narrativi, come nel baião-toada.",
+              "instruments": "Sanfona, zabumba e triangolo; anche voce, viola, rabeca e altri strumenti regionali.",
+              "roots": "Pratiche musicali del Nordeste, ritmi afro-brasiliani e tradizioni locali di danza e canto; la forma moderna è associata soprattutto a Luiz Gonzaga e Humberto Teixeira."
+            },
+            "fr": {
+              "description": "Genre musical et dansé du Nordeste brésilien, consolidé à l’échelle nationale au milieu du XXe siècle, notamment grâce à Luiz Gonzaga et au parolier Humberto Teixeira.",
+              "history": "Le baião possède des antécédents dans les pratiques musicales et dansées du Nordeste, mais sa consolidation comme genre de l’industrie du disque date des années 1940. La chanson « Baião », de Luiz Gonzaga et Humberto Teixeira, enregistrée en 1946 par Quatro Ases e um Coringa, fut une étape importante. Gonzaga développa ensuite une interprétation singulière qui fit connaître les sons et les récits du sertão à l’échelle nationale. Le baião est une des matrices du forró, et non un synonyme de tout cet univers.",
+              "origin": "Nordeste du Brésil, notamment le Pernambuco et le sertão ; sa diffusion nationale est liée aux migrations nordestines, à la radio et à l’industrie du disque.",
+              "evolution": "Il s’est consolidé grâce aux enregistrements et à la radio dans les années 1940 et 1950. Son langage a continué d’évoluer dans le forró traditionnel, les répertoires instrumentaux et les fusions ultérieures avec la musique populaire brésilienne.",
+              "characteristics": "Pulsation binaire marquée et syncopée ; alternance de mélodies chantées et instrumentales ; motifs caractéristiques de zabumba ; tempos vifs pour la danse ou plus lents et narratifs, comme le baião-toada.",
+              "instruments": "Sanfona, zabumba et triangle ; aussi voix, viola, rabeca et autres instruments régionaux.",
+              "roots": "Pratiques musicales du Nordeste, rythmes afro-brésiliens et traditions locales de danse et de chant ; la forme moderne est particulièrement associée à Luiz Gonzaga et Humberto Teixeira."
+            },
+            "pt-BR": {
+              "description": "Gênero musical e de dança nordestino que se consolidou nacionalmente em meados do século XX, especialmente por meio da obra de Luiz Gonzaga e do letrista Humberto Teixeira.",
+              "history": "O baião tem antecedentes em práticas musicais e de dança do Nordeste, mas sua consolidação como gênero da indústria fonográfica ocorreu na década de 1940. A canção “Baião”, de Luiz Gonzaga e Humberto Teixeira, gravada em 1946 por Quatro Ases e um Coringa, foi um marco inicial. Gonzaga desenvolveu depois uma interpretação própria que difundiu sons e histórias do sertão em escala nacional. O baião é uma das matrizes do forró, não um sinônimo de todo esse universo.",
+              "origin": "Nordeste do Brasil, especialmente Pernambuco e o sertão; sua difusão nacional esteve ligada à migração nordestina, ao rádio e à indústria fonográfica.",
+              "evolution": "Consolidou-se em gravações e no rádio nas décadas de 1940 e 1950. Sua linguagem continuou a se transformar no forró tradicional, em repertórios instrumentais e em fusões posteriores com a música popular brasileira.",
+              "characteristics": "Pulso binário marcado e sincopado; alternância de melodias cantadas e instrumentais; padrões característicos de zabumba; andamentos vivos para dançar ou mais lentos e narrativos, como no baião-toada.",
+              "instruments": "Sanfona, zabumba e triângulo; também voz, viola, rabeca e outros instrumentos regionais.",
+              "roots": "Práticas musicais do Nordeste, ritmos afro-brasileiros e tradições locais de dança e canto; a forma moderna está especialmente associada a Luiz Gonzaga e Humberto Teixeira."
+            },
+            "de": {
+              "description": "Musik- und Tanzgenre aus dem Nordosten Brasiliens, das sich Mitte des 20. Jahrhunderts landesweit etablierte, besonders durch Luiz Gonzaga und den Texter Humberto Teixeira.",
+              "history": "Baião hat Vorläufer in Musik- und Tanzpraktiken des Nordostens, festigte sich aber erst in den 1940er-Jahren als Genre der Schallplattenindustrie. Das Lied „Baião“ von Luiz Gonzaga und Humberto Teixeira, 1946 von Quatro Ases e um Coringa aufgenommen, war ein früher Meilenstein. Gonzaga entwickelte später einen eigenen Vortrag, der Klänge und Geschichten des Sertão landesweit bekannt machte. Baião ist eine der Grundlagen des Forró, nicht gleichbedeutend mit dem gesamten Forró-Universum.",
+              "origin": "Nordosten Brasiliens, besonders Pernambuco und der Sertão; die landesweite Verbreitung war mit Migration, Radio und Schallplattenindustrie verbunden.",
+              "evolution": "In den 1940er- und 1950er-Jahren etablierte sich Baião durch Aufnahmen und Radio. Seine Sprache entwickelte sich im traditionellen Forró, in Instrumentalrepertoires und späteren Fusionen mit brasilianischer Populärmusik weiter.",
+              "characteristics": "Markanter synkopierter Zweiertakt; Wechsel von Gesangs- und Instrumentalmelodien; typische Zabumba-Muster; lebhafte Tanztempi oder langsamere erzählerische Formen wie Baião-toada.",
+              "instruments": "Sanfona, Zabumba und Triangel; außerdem Gesang, Viola, Rabeca und weitere regionale Instrumente.",
+              "roots": "Musikpraktiken des Nordostens, afrobrasilianische Rhythmen und lokale Tanz- und Gesangstraditionen; die moderne Form ist besonders mit Luiz Gonzaga und Humberto Teixeira verbunden."
+            }
+          }
         },
         {
           "id": "xote",
@@ -5476,7 +5523,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-tradicionais-do-forro-reunem-ritmos-dancas-e-saberes-transmitidos-entre-geracoes/"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "A partner-dance rhythm within northeastern Brazilian forró, generally at a moderate pace and reshaped by local communities.",
+              "history": "The name xote comes from the Brazilian adaptation of schottisch, a European ballroom dance that reached Brazil in the nineteenth century. The form was adopted and recreated in different regional settings. In the Northeast it entered sanfoneiro repertoires and popular festivals, developing its own cadence, instrumentation and sensibility. Iphan’s dossier highlights “No Meu Pé de Serra” as an early landmark in the recorded northeastern xote repertoire.",
+              "origin": "Formed through the Brazilian adaptation of European schottisch; in the Northeast it acquired a distinct identity within forró festivals and repertoires.",
+              "evolution": "During the twentieth century it moved from ballrooms and regional repertoires into forró trios and radio. Contemporary forms range from traditional performances to urban and university arrangements.",
+              "characteristics": "Usually more relaxed than baião; partner dancing with regular movement; singable melodies and lyrics about love, saudade, daily life and regional belonging.",
+              "instruments": "Sanfona, zabumba and triangle; voice, guitar, bass, pandeiro and other instruments may be added.",
+              "roots": "Brazilian adaptation of European schottisch, transformed by northeastern regional musicians and communities and by the social practice of forró."
+            },
+            "it": {
+              "description": "Ritmo di ballo di coppia del forró nordestino brasiliano, generalmente di andamento moderato e trasformato dalle comunità locali.",
+              "history": "Il nome xote deriva dall’adattamento brasiliano dello schottisch, una danza da sala europea arrivata in Brasile nel XIX secolo. La forma fu reinterpretata in diversi contesti regionali. Nel Nordeste entrò nel repertorio dei sanfoneiros e nelle feste popolari, acquisendo una cadenza, una strumentazione e una sensibilità proprie. Il dossier dell’Iphan indica «No Meu Pé de Serra» come registrazione fondamentale per la presenza dello xote nel repertorio nordestino.",
+              "origin": "Nato dall’adattamento brasiliano dello schottisch europeo; nel Nordeste ha acquisito un’identità propria all’interno delle feste e dei repertori del forró.",
+              "evolution": "Nel XX secolo passò dai saloni e dai repertori regionali ai trii di forró e alla radio. Le forme contemporanee vanno dalle interpretazioni tradizionali agli arrangiamenti urbani e universitari.",
+              "characteristics": "Cadenza generalmente più rilassata del baião; ballo di coppia con movimento regolare; melodie cantabili e testi su amore, saudade, vita quotidiana e appartenenza regionale.",
+              "instruments": "Sanfona, zabumba e triangolo; possono aggiungersi voce, chitarra, basso, pandeiro e altri strumenti.",
+              "roots": "Adattamento brasiliano dello schottisch europeo, trasformato da musicisti e comunità del Nordeste e dalla pratica sociale del forró."
+            },
+            "fr": {
+              "description": "Rythme de danse en couple du forró du Nordeste brésilien, généralement modéré et transformé par les communautés locales.",
+              "history": "Le nom xote vient de l’adaptation brésilienne du schottisch, une danse de salon européenne arrivée au Brésil au XIXe siècle. La forme a été réappropriée dans différents contextes régionaux. Dans le Nordeste, elle a intégré le répertoire des sanfoneiros et les fêtes populaires, acquérant une cadence, une instrumentation et une sensibilité propres. Le dossier de l’Iphan cite « No Meu Pé de Serra » comme enregistrement fondateur de la présence du xote dans le répertoire nordestin.",
+              "origin": "Issu de l’adaptation brésilienne du schottisch européen ; dans le Nordeste, il a acquis une identité propre au sein des fêtes et répertoires du forró.",
+              "evolution": "Au XXe siècle, il est passé des salons et répertoires régionaux aux trios de forró et à la radio. Les formes contemporaines vont des interprétations traditionnelles aux arrangements urbains et universitaires.",
+              "characteristics": "Cadence généralement plus posée que le baião ; danse en couple à mouvement régulier ; mélodies chantantes et paroles sur l’amour, la saudade, le quotidien et l’appartenance régionale.",
+              "instruments": "Sanfona, zabumba et triangle ; voix, guitare, basse, pandeiro et autres instruments peuvent s’y ajouter.",
+              "roots": "Adaptation brésilienne du schottisch européen, transformée par les musiciens et communautés du Nordeste et par la pratique sociale du forró."
+            },
+            "pt-BR": {
+              "description": "Ritmo e dança a dois do forró nordestino, geralmente de andamento moderado e transformado pelas comunidades locais.",
+              "history": "O nome xote vem da adaptação brasileira da schottisch, dança de salão europeia que chegou ao Brasil no século XIX. A forma foi apropriada e recriada em diferentes contextos regionais. No Nordeste, integrou o repertório dos sanfoneiros e as festas populares, adquirindo cadência, instrumentação e sensibilidade próprias. O dossiê do Iphan destaca “No Meu Pé de Serra” como gravação seminal para a presença do xote no repertório fonográfico nordestino.",
+              "origin": "Formou-se pela adaptação brasileira da schottisch europeia; no Nordeste adquiriu identidade própria dentro das festas e repertórios do forró.",
+              "evolution": "Durante o século XX, passou dos salões e repertórios regionais para os trios de forró e o rádio. Suas formas contemporâneas vão das interpretações tradicionais a arranjos urbanos e universitários.",
+              "characteristics": "Cadência geralmente mais tranquila que a do baião; dança a dois com deslocamento regular; melodias cantáveis e letras sobre amor, saudade, cotidiano e pertencimento regional.",
+              "instruments": "Sanfona, zabumba e triângulo; podem ser acrescentados voz, guitarra, baixo, pandeiro e outros instrumentos.",
+              "roots": "Adaptação brasileira da schottisch europeia, transformada por músicos e comunidades regionais do Nordeste e pela prática social do forró."
+            },
+            "de": {
+              "description": "Paartanzrhythmus innerhalb des Forró im Nordosten Brasiliens, meist in gemäßigtem Tempo und von lokalen Gemeinschaften weiterentwickelt.",
+              "history": "Der Name Xote geht auf die brasilianische Anpassung des Schottisch zurück, eines europäischen Gesellschaftstanzes, der im 19. Jahrhundert nach Brasilien kam. Die Form wurde in unterschiedlichen Regionen neu gestaltet. Im Nordosten gelangte sie in das Repertoire der Sanfoneiros und auf Volksfeste und entwickelte eine eigene Kadenz, Besetzung und Ausdrucksweise. Das Iphan-Dossier hebt „No Meu Pé de Serra“ als frühe wichtige Aufnahme im nordostbrasilianischen Xote-Repertoire hervor.",
+              "origin": "Entstanden aus der brasilianischen Anpassung des europäischen Schottisch; im Nordosten erhielt Xote eine eigene Identität innerhalb der Forró-Feste und -Repertoires.",
+              "evolution": "Im 20. Jahrhundert gelangte Xote aus Tanzsälen und regionalen Repertoires in Forró-Trios und ins Radio. Heute reicht er von traditionellen Interpretationen bis zu urbanen und universitären Arrangements.",
+              "characteristics": "Meist ruhiger als Baião; Paartanz mit regelmäßigem Bewegungsablauf; eingängige Melodien und Texte über Liebe, Saudade, Alltag und regionale Zugehörigkeit.",
+              "instruments": "Sanfona, Zabumba und Triangel; dazu können Gesang, Gitarre, Bass, Pandeiro und weitere Instrumente kommen.",
+              "roots": "Brasilianische Anpassung des europäischen Schottisch, verändert durch Musiker und Gemeinschaften des Nordostens und die soziale Praxis des Forró."
+            }
+          }
         },
         {
           "id": "xaxado",
@@ -5522,7 +5616,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-tradicionais-do-forro-reunem-ritmos-dancas-e-saberes-transmitidos-entre-geracoes/"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "A musical and dance expression associated with the northeastern sertão and the cultural memory of cangaço. Its dragging step and staged representation became linked to twentieth-century repertoires.",
+              "history": "Xaxado is historically associated with the cangaceiros of the Northeast, particularly the cultural image of Lampião’s group. In the 1950s, Luiz Gonzaga and Humberto Teixeira helped turn it into a song and stage performance through recordings and concerts. This later folklorization should be distinguished from the historical practices of cangaço groups.",
+              "origin": "The sertão of northeastern Brazil, especially inland Pernambuco and neighboring areas; its memory is connected to cangaço culture.",
+              "evolution": "From a dance practice associated with the imagery of cangaço, xaxado entered recorded and staged forró repertoires in the mid-twentieth century. Today it appears in festivals, folkloric performances and cultural reenactments.",
+              "characteristics": "A dragging step that creates rhythm with footwear; group choreography; a marked, energetic character; lyrics and performances evoking the sertão and cangaço history.",
+              "instruments": "In musical versions: sanfona, zabumba, triangle, voice and percussion; staged forms may include clapping and footwork.",
+              "roots": "Dance practices of the sertão and the cultural memory of cangaço; its formation as a staged musical genre was promoted by Luiz Gonzaga and Humberto Teixeira."
+            },
+            "it": {
+              "description": "Espressione musicale e coreutica legata al sertão nordestino e alla memoria culturale del cangaço. Il passo trascinato e la rappresentazione scenica si legarono ai repertori del XX secolo.",
+              "history": "Lo xaxado è storicamente associato ai cangaceiros del Nordeste, in particolare all’immaginario del gruppo di Lampião. Negli anni Cinquanta, Luiz Gonzaga e Humberto Teixeira contribuirono a trasformarlo in canzone e spettacolo musicale attraverso registrazioni e concerti. Questa folklorizzazione successiva va distinta dalle pratiche storiche dei gruppi del cangaço.",
+              "origin": "Sertão del Nordeste brasiliano, soprattutto l’interno del Pernambuco e le zone vicine; la sua memoria è legata alla cultura del cangaço.",
+              "evolution": "Da pratica coreutica associata all’immaginario del cangaço, a metà del XX secolo entrò nei repertori registrati e scenici del forró. Oggi compare in feste, spettacoli folklorici e rievocazioni culturali.",
+              "characteristics": "Passo trascinato che produce un suono ritmico con le calzature; coreografia collettiva; carattere marcato ed energico; testi e rappresentazioni che evocano il sertão e la storia del cangaço.",
+              "instruments": "Nelle versioni musicali: sanfona, zabumba, triangolo, voce e percussioni; le forme sceniche possono includere battiti di mani e passi ritmici.",
+              "roots": "Pratiche di danza del sertão e memoria culturale del cangaço; la configurazione come genere musicale scenico fu promossa da Luiz Gonzaga e Humberto Teixeira."
+            },
+            "fr": {
+              "description": "Expression musicale et dansée associée au sertão du Nordeste et à la mémoire culturelle du cangaço. Son pas traîné et sa représentation scénique sont liés aux répertoires du XXe siècle.",
+              "history": "Le xaxado est historiquement associé aux cangaceiros du Nordeste, notamment à l’imaginaire du groupe de Lampião. Dans les années 1950, Luiz Gonzaga et Humberto Teixeira ont contribué à en faire une chanson et un spectacle musical par les enregistrements et les concerts. Cette folklorisation ultérieure doit être distinguée des pratiques historiques des groupes du cangaço.",
+              "origin": "Sertão du Nordeste brésilien, notamment l’intérieur du Pernambuco et les régions voisines ; sa mémoire est liée à la culture du cangaço.",
+              "evolution": "D’une pratique dansée associée à l’imaginaire du cangaço, le xaxado est entré au milieu du XXe siècle dans les répertoires enregistrés et scéniques du forró. Il apparaît aujourd’hui dans les fêtes, spectacles folkloriques et reconstitutions culturelles.",
+              "characteristics": "Pas traîné produisant un son rythmique avec les chaussures ; chorégraphie collective ; caractère marqué et énergique ; paroles et mises en scène évoquant le sertão et l’histoire du cangaço.",
+              "instruments": "Dans les versions musicales : sanfona, zabumba, triangle, voix et percussions ; les formes scéniques peuvent inclure battements de mains et frappes de pieds.",
+              "roots": "Pratiques de danse du sertão et mémoire culturelle du cangaço ; sa configuration comme genre musical scénique a été favorisée par Luiz Gonzaga et Humberto Teixeira."
+            },
+            "pt-BR": {
+              "description": "Expressão musical e de dança associada ao sertão nordestino e à memória cultural do cangaço. Seu passo arrastado e sua representação cênica ficaram ligados a repertórios difundidos no século XX.",
+              "history": "O xaxado é historicamente associado aos cangaceiros do Nordeste, especialmente ao imaginário do grupo de Lampião. Na década de 1950, Luiz Gonzaga e Humberto Teixeira contribuíram para transformá-lo em canção e espetáculo musical, por meio de gravações e apresentações. Esse processo posterior de folclorização deve ser distinguido das práticas históricas dos grupos do cangaço.",
+              "origin": "Sertão do Nordeste brasileiro, especialmente o interior de Pernambuco e áreas vizinhas; sua memória está ligada à cultura do cangaço.",
+              "evolution": "De prática de dança associada ao imaginário do cangaço, passou a integrar repertórios gravados e cênicos do forró em meados do século XX. Hoje aparece em festas, apresentações folclóricas e recriações culturais.",
+              "characteristics": "Passo arrastado que produz som rítmico com o calçado; coreografia coletiva; caráter marcado e enérgico; letras e encenações que evocam o sertão e a história do cangaço.",
+              "instruments": "Nas versões musicais: sanfona, zabumba, triângulo, voz e percussão; formas cênicas podem incorporar palmas e sapateado.",
+              "roots": "Práticas de dança do sertão e memória cultural do cangaço; sua configuração como gênero musical cênico foi impulsionada por Luiz Gonzaga e Humberto Teixeira."
+            },
+            "de": {
+              "description": "Musik- und Tanzform, die mit dem Sertão im Nordosten Brasiliens und der kulturellen Erinnerung an den Cangaço verbunden ist. Ihr schleifender Schritt und ihre Bühnenform wurden Teil von Repertoires des 20. Jahrhunderts.",
+              "history": "Xaxado wird historisch mit den Cangaceiros des Nordostens verbunden, besonders mit dem Bild der Gruppe von Lampião. In den 1950er-Jahren trugen Luiz Gonzaga und Humberto Teixeira dazu bei, Xaxado durch Aufnahmen und Auftritte in Lied und Bühnendarbietung zu verwandeln. Diese spätere Folklorisierung ist von den historischen Praktiken der Cangaço-Gruppen zu unterscheiden.",
+              "origin": "Sertão im Nordosten Brasiliens, besonders das Landesinnere von Pernambuco und angrenzende Gebiete; die Erinnerung ist mit der Cangaço-Kultur verbunden.",
+              "evolution": "Aus einer Tanzpraxis im Umfeld des Cangaço-Bildes wurde Xaxado Mitte des 20. Jahrhunderts Teil der aufgenommenen und inszenierten Forró-Repertoires. Heute erscheint er bei Festen, Folkloreaufführungen und kulturellen Nachstellungen.",
+              "characteristics": "Schleifender Schritt, der mit dem Schuhwerk rhythmische Klänge erzeugt; Gruppenchoreografie; markanter, energischer Charakter; Texte und Darstellungen über den Sertão und die Geschichte des Cangaço.",
+              "instruments": "In musikalischen Fassungen: Sanfona, Zabumba, Triangel, Gesang und Percussion; Bühnenformen können Klatschen und Stampfen einbeziehen.",
+              "roots": "Tanzpraktiken des Sertão und kulturelle Erinnerung an den Cangaço; die Entwicklung zur Bühnenmusik wurde von Luiz Gonzaga und Humberto Teixeira gefördert."
+            }
+          }
         },
         {
           "id": "forro-pe-de-serra",
@@ -5568,7 +5709,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-tradicionais-do-forro-reunem-ritmos-dancas-e-saberes-transmitidos-entre-geracoes/"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "A term for traditional, roots-oriented forró, especially the trio format and the sound of sanfona, zabumba and triangle. It also names dance spaces and practices that keep the tradition alive.",
+              "history": "Forró pé de serra refers to a traditional aesthetic linked to northeastern repertoire and the legacy of musicians such as Luiz Gonzaga. The expression gained strength as an identity marker distinguishing roots-based sound from later commercial developments. It is not a fixed historical category: it may refer to instrumentation, repertoire, dance or the atmosphere of traditional forró gatherings.",
+              "origin": "Northeastern Brazil; the expression evokes the rural sertão and, in particular, the cultural memory of the Serra do Araripe region and Exu, Pernambuco, associated with Luiz Gonzaga.",
+              "evolution": "From traditional trio formations to contemporary dance circuits, festivals and gatherings, pé de serra has been preserved and renewed by musicians, dancers, teachers and communities in Brazil and abroad.",
+              "characteristics": "Repertoire includes baião, xote, xaxado, arrasta-pé and other matrices; performance centers on the traditional trio, social dancing, oral transmission and community life.",
+              "instruments": "Sanfona, zabumba and triangle at the core; also rabeca, pífano, pandeiro, guitar and vocals.",
+              "roots": "Traditional forró matrices of the Northeast, June festivals, community dances, regional repertoires and intergenerational transmission."
+            },
+            "it": {
+              "description": "Espressione che indica il forró tradizionale di radice, soprattutto il formato in trio e il suono di sanfona, zabumba e triangolo. Designa anche spazi e pratiche di ballo che mantengono viva la tradizione.",
+              "history": "Forró pé de serra indica un’estetica tradizionale legata al repertorio nordestino e all’eredità di musicisti come Luiz Gonzaga. L’espressione si è rafforzata come riferimento identitario per distinguere il suono di radice dagli sviluppi commerciali successivi. Non è una categoria storica rigida: può riferirsi alla formazione strumentale, al repertorio, al ballo o all’ambiente dei forrós tradizionali.",
+              "origin": "Nordeste del Brasile; l’espressione richiama il paesaggio rurale del sertão e, in particolare, la memoria culturale della Serra do Araripe e di Exu, Pernambuco, legate a Luiz Gonzaga.",
+              "evolution": "Dalle formazioni tradizionali in trio ai circuiti di ballo, festival e incontri contemporanei, il pé de serra è stato preservato e rinnovato da musicisti, ballerini, maestri e comunità in Brasile e all’estero.",
+              "characteristics": "Repertorio di baião, xote, xaxado, arrasta-pé e altre matrici; interpretazione centrata sul trio tradizionale; ballo sociale; trasmissione orale e vita comunitaria.",
+              "instruments": "Sanfona, zabumba e triangolo come nucleo; anche rabeca, pífano, pandeiro, chitarra e voci.",
+              "roots": "Matrici tradizionali del forró nordestino, feste junine, balli comunitari, repertori regionali e trasmissione tra generazioni."
+            },
+            "fr": {
+              "description": "Terme désignant le forró traditionnel de racine, notamment le trio et le son de la sanfona, de la zabumba et du triangle. Il désigne aussi des lieux et pratiques de danse qui maintiennent la tradition vivante.",
+              "history": "Forró pé de serra désigne une esthétique traditionnelle liée au répertoire du Nordeste et à l’héritage de musiciens comme Luiz Gonzaga. L’expression s’est imposée comme marqueur identitaire pour distinguer le son de racine des évolutions commerciales ultérieures. Ce n’est pas une catégorie historique fixe : elle peut désigner la formation instrumentale, le répertoire, la danse ou l’ambiance des forrós traditionnels.",
+              "origin": "Nordeste du Brésil ; l’expression évoque le sertão rural et, notamment, la mémoire culturelle de la Serra do Araripe et d’Exu, Pernambuco, associée à Luiz Gonzaga.",
+              "evolution": "Des trios traditionnels aux circuits de danse, festivals et rencontres contemporains, le pé de serra a été préservé et renouvelé par des musiciens, danseurs, enseignants et communautés au Brésil et à l’étranger.",
+              "characteristics": "Répertoire de baião, xote, xaxado, arrasta-pé et autres matrices ; interprétation centrée sur le trio traditionnel ; danse sociale ; transmission orale et vie communautaire.",
+              "instruments": "Sanfona, zabumba et triangle au cœur de la formation ; aussi rabeca, pífano, pandeiro, guitare et voix.",
+              "roots": "Matrices traditionnelles du forró du Nordeste, fêtes de juin, danses communautaires, répertoires régionaux et transmission entre générations."
+            },
+            "pt-BR": {
+              "description": "Denominação associada ao forró tradicional de raiz, especialmente ao formato de trio e à sonoridade de sanfona, zabumba e triângulo. Também designa espaços e práticas de dança que mantêm a tradição viva.",
+              "history": "Forró pé de serra nomeia uma estética tradicional ligada ao repertório nordestino e ao legado de músicos como Luiz Gonzaga. A expressão ganhou força como referência identitária para diferenciar o som de raiz de desenvolvimentos comerciais posteriores. Não é uma categoria histórica totalmente fixa: pode se referir à formação instrumental, ao repertório, à dança ou ao ambiente dos forrós tradicionais.",
+              "origin": "Nordeste do Brasil; a expressão evoca a paisagem rural do sertão e, em particular, a memória cultural da Serra do Araripe e de Exu, Pernambuco, associada a Luiz Gonzaga.",
+              "evolution": "Das formações tradicionais de trio aos circuitos de dança, festivais e encontros contemporâneos, o pé de serra foi preservado e renovado por músicos, dançarinos, mestres e comunidades dentro e fora do Brasil.",
+              "characteristics": "Repertório de baião, xote, xaxado, arrasta-pé e outras matrizes; interpretação centrada no trio tradicional; dança social; transmissão oral e convivência comunitária.",
+              "instruments": "Sanfona, zabumba e triângulo como núcleo; também rabeca, pífano, pandeiro, guitarra e vozes.",
+              "roots": "Matrizes tradicionais do forró nordestino, festas juninas, bailes comunitários, repertórios regionais e transmissão entre gerações."
+            },
+            "de": {
+              "description": "Bezeichnung für traditionellen, wurzelverbundenen Forró, besonders für das Trioformat und den Klang von Sanfona, Zabumba und Triangel. Sie steht auch für Tanzorte und Praktiken, die die Tradition lebendig halten.",
+              "history": "Forró pé de serra bezeichnet eine traditionelle Ästhetik, die mit dem Repertoire des Nordostens und dem Erbe von Musikern wie Luiz Gonzaga verbunden ist. Der Ausdruck wurde zu einem Identitätsmerkmal, das den ursprünglichen Klang von späteren kommerziellen Entwicklungen unterscheidet. Es handelt sich nicht um eine starre historische Kategorie: Gemeint sein können Besetzung, Repertoire, Tanz oder Atmosphäre traditioneller Forró-Treffen.",
+              "origin": "Nordosten Brasiliens; der Ausdruck erinnert an den ländlichen Sertão und besonders an die kulturelle Erinnerung der Serra do Araripe und von Exu in Pernambuco, die mit Luiz Gonzaga verbunden sind.",
+              "evolution": "Von traditionellen Trioformationen bis zu heutigen Tanzveranstaltungen, Festivals und Treffen wurde Pé de Serra von Musikern, Tänzern, Lehrern und Gemeinschaften in Brasilien und im Ausland bewahrt und erneuert.",
+              "characteristics": "Repertoire aus Baião, Xote, Xaxado, Arrasta-pé und weiteren Grundlagen; traditionelles Trio; Gesellschaftstanz; mündliche Weitergabe und Gemeinschaftsleben.",
+              "instruments": "Sanfona, Zabumba und Triangel als Kern; außerdem Rabeca, Pífano, Pandeiro, Gitarre und Gesang.",
+              "roots": "Traditionelle Forró-Matrizes des Nordostens, Junifeste, gemeinschaftliche Tänze, regionale Repertoires und Weitergabe zwischen Generationen."
+            }
+          }
         }
       ],
       "sources": [
@@ -5579,9 +5767,57 @@ window.OPENPLAY_SOUND_ATLAS = {
         }
       ],
       "editorialStatus": "documented-first-pass",
-      "history": "Forró es un supergénero y universo de música, baile y fiesta popular del Nordeste de Brasil. Sus matrices tradicionales se formaron en celebraciones comunitarias, especialmente las fiestas juninas, y reúnen formas como baião, xote, xaxado, arrasta-pé, rojão y coco. Sus repertorios narran la vida cotidiana, el trabajo, los desplazamientos y la saudade de quienes migraron desde el Nordeste.",
-      "evolution": "El trío de sanfona, zabumba y triángulo se convirtió en una formación emblemática. En el siglo XX, artistas y grabaciones difundieron el forró por todo Brasil; más tarde surgieron nuevas generaciones, bandas y fusiones urbanas. El Iphan reconoció en 2021 las Matrices Tradicionales del Forró como Patrimonio Cultural Inmaterial de Brasil.",
-      "characteristics": "Música de baile en pareja, con patrones rítmicos y tempos que varían entre baião, xote, xaxado y arrasta-pé; el diálogo entre melodía de acordeón y percusión define muchos formatos tradicionales."
+      "history": "Forró es un universo de música, baile y fiesta popular del Nordeste de Brasil. Sus matrices tradicionales se formaron en celebraciones comunitarias, especialmente las fiestas juninas, y reúnen formas como baião, xote, xaxado, arrasta-pé, rojão y coco. Sus repertorios narran la vida cotidiana, el trabajo, los desplazamientos y la saudade de quienes migraron desde el Nordeste.",
+      "evolution": "El trío de sanfona, zabumba y triángulo se convirtió en una formación emblemática. En el siglo XX, artistas y grabaciones difundieron el forró por todo Brasil; después surgieron nuevas generaciones, bandas y fusiones urbanas. Iphan reconoció en 2021 las Matrices Tradicionales del Forró como Patrimonio Cultural Inmaterial de Brasil.",
+      "characteristics": "Música de baile en pareja, con patrones rítmicos y tempos que varían entre baião, xote, xaxado y arrasta-pé; el diálogo entre melodía de acordeón y percusión define muchos formatos tradicionales.",
+      "description": "Universo musical y danzario del Nordeste brasileño que reúne tradiciones de baile, fiesta y repertorios regionales como baião, xote, xaxado y arrasta-pé.",
+      "translations": {
+        "en": {
+          "description": "A musical and dance universe from northeastern Brazil, bringing together regional dance, festival and repertoire traditions such as baião, xote, xaxado and arrasta-pé.",
+          "history": "Forró is a popular music, dance and festive universe from northeastern Brazil. Its traditional matrices took shape in community celebrations, especially June festivals, and include forms such as baião, xote, xaxado, arrasta-pé, rojão and coco. Its songs tell of everyday life, work, migration and the saudade experienced by people who left the Northeast.",
+          "origin": "Northeastern Brazil, with deep historical roots in Pernambuco, Paraíba, Ceará and other states. Forró also names a wider world of music, dance, festivals, repertoires and community knowledge.",
+          "evolution": "The trio of sanfona, zabumba and triangle became emblematic. During the twentieth century, artists and recordings spread forró across Brazil; later generations, bands and urban fusions followed. In 2021, Iphan recognized the Traditional Matrices of Forró as Brazilian intangible cultural heritage.",
+          "characteristics": "Partner-dance music whose rhythms and tempos vary among baião, xote, xaxado and arrasta-pé; the dialogue between accordion melody and percussion defines many traditional formats.",
+          "instruments": "Sanfona or accordion, zabumba and triangle as the traditional trio’s core; also rabeca, pífano, pandeiro, guitar and vocals.",
+          "roots": "Multiple musical and dance traditions of northeastern Brazil, locally transformed through Afro-Brazilian, Indigenous and European contributions; it has no single root."
+        },
+        "it": {
+          "description": "Universo musicale e coreutico del Nordeste brasiliano che riunisce tradizioni di ballo, festa e repertori regionali come baião, xote, xaxado e arrasta-pé.",
+          "history": "Il forró è un universo di musica, danza e festa popolare del Nordeste brasiliano. Le sue matrici tradizionali si formarono nelle celebrazioni comunitarie, soprattutto nelle feste junine, e comprendono baião, xote, xaxado, arrasta-pé, rojão e coco. I repertori raccontano vita quotidiana, lavoro, migrazioni e saudade di chi ha lasciato il Nordeste.",
+          "origin": "Nordeste del Brasile, con forti radici storiche in Pernambuco, Paraíba, Ceará e altri stati. Forró indica anche un universo di musica, danza, feste, repertori e saperi comunitari.",
+          "evolution": "Il trio di sanfona, zabumba e triangolo divenne emblematico. Nel XX secolo artisti e registrazioni diffusero il forró in tutto il Brasile; in seguito emersero nuove generazioni, band e fusioni urbane. Nel 2021 l’Iphan ha riconosciuto le Matrici Tradizionali del Forró come patrimonio culturale immateriale brasiliano.",
+          "characteristics": "Musica da ballo di coppia, con ritmi e tempi diversi tra baião, xote, xaxado e arrasta-pé; il dialogo tra melodia della fisarmonica e percussioni caratterizza molti formati tradizionali.",
+          "instruments": "Sanfona o fisarmonica, zabumba e triangolo come nucleo del trio tradizionale; anche rabeca, pífano, pandeiro, chitarra e voci.",
+          "roots": "Molteplici tradizioni musicali e di danza del Nordeste brasiliano, trasformate localmente da contributi afro-brasiliani, indigeni ed europei; non deriva da un’unica radice."
+        },
+        "fr": {
+          "description": "Univers musical et chorégraphique du Nordeste brésilien réunissant des traditions de danse, de fête et des répertoires régionaux comme le baião, le xote, le xaxado et l’arrasta-pé.",
+          "history": "Le forró est un univers de musique, de danse et de fête populaire du Nordeste brésilien. Ses matrices traditionnelles se sont formées lors de célébrations communautaires, notamment les fêtes de juin, et comprennent le baião, le xote, le xaxado, l’arrasta-pé, le rojão et le coco. Les répertoires racontent la vie quotidienne, le travail, les déplacements et la saudade des personnes ayant quitté le Nordeste.",
+          "origin": "Nordeste du Brésil, avec des racines historiques fortes au Pernambuco, en Paraíba, au Ceará et dans d’autres États. Forró désigne aussi un univers de musique, de danse, de fêtes, de répertoires et de savoirs communautaires.",
+          "evolution": "Le trio sanfona-zabumba-triangle est devenu emblématique. Au XXe siècle, artistes et enregistrements ont diffusé le forró dans tout le Brésil ; de nouvelles générations, des groupes et des fusions urbaines ont suivi. En 2021, l’Iphan a reconnu les matrices traditionnelles du forró comme patrimoine culturel immatériel du Brésil.",
+          "characteristics": "Musique de danse en couple, avec des rythmes et tempos variables entre baião, xote, xaxado et arrasta-pé ; le dialogue entre mélodie d’accordéon et percussions définit de nombreux formats traditionnels.",
+          "instruments": "Sanfona ou accordéon, zabumba et triangle au cœur du trio traditionnel ; aussi rabeca, pífano, pandeiro, guitare et voix.",
+          "roots": "Multiples traditions musicales et dansées du Nordeste brésilien, transformées localement par des apports afro-brésiliens, autochtones et européens ; le forró n’a pas une seule racine."
+        },
+        "pt-BR": {
+          "description": "Universo musical e de dança do Nordeste brasileiro que reúne tradições de baile, festa e repertórios regionais como baião, xote, xaxado e arrasta-pé.",
+          "history": "Forró é um universo de música, dança e festa popular do Nordeste do Brasil. Suas matrizes tradicionais se formaram em celebrações comunitárias, especialmente nas festas juninas, e reúnem formas como baião, xote, xaxado, arrasta-pé, rojão e coco. Seus repertórios narram o cotidiano, o trabalho, os deslocamentos e a saudade de quem migrou do Nordeste.",
+          "origin": "Nordeste do Brasil, com forte presença histórica em Pernambuco, Paraíba, Ceará e outros estados da região. Forró também nomeia um universo de música, dança, festas, repertórios e saberes comunitários.",
+          "evolution": "O trio de sanfona, zabumba e triângulo tornou-se emblemático. No século XX, artistas e gravações difundiram o forró por todo o Brasil; depois surgiram novas gerações, bandas e fusões urbanas. Em 2021, o Iphan reconheceu as Matrizes Tradicionais do Forró como Patrimônio Cultural Imaterial do Brasil.",
+          "characteristics": "Música de dança a dois, com padrões rítmicos e andamentos que variam entre baião, xote, xaxado e arrasta-pé; o diálogo entre a melodia da sanfona e a percussão define muitos formatos tradicionais.",
+          "instruments": "Sanfona ou acordeão, zabumba e triângulo como núcleo do trio tradicional; também rabeca, pífano, pandeiro, guitarra e vozes.",
+          "roots": "Múltiplas tradições musicais e de dança do Nordeste brasileiro, transformadas localmente por contribuições afro-brasileiras, indígenas e europeias; não deriva de uma única raiz."
+        },
+        "de": {
+          "description": "Musik- und Tanzuniversum aus dem Nordosten Brasiliens mit regionalen Tanz-, Fest- und Repertoiretraditionen wie Baião, Xote, Xaxado und Arrasta-pé.",
+          "history": "Forró ist ein populäres Musik-, Tanz- und Festuniversum aus dem Nordosten Brasiliens. Seine traditionellen Grundlagen entstanden bei gemeinschaftlichen Feiern, besonders den Junifesten, und umfassen Baião, Xote, Xaxado, Arrasta-pé, Rojão und Coco. Die Lieder erzählen vom Alltag, von Arbeit, Migration und der saudade der Menschen, die den Nordosten verlassen haben.",
+          "origin": "Nordosten Brasiliens, mit starken historischen Wurzeln in Pernambuco, Paraíba, Ceará und weiteren Bundesstaaten. Forró bezeichnet auch eine Welt aus Musik, Tanz, Festen, Repertoires und gemeinschaftlichem Wissen.",
+          "evolution": "Das Trio aus Sanfona, Zabumba und Triangel wurde zum Markenzeichen. Im 20. Jahrhundert verbreiteten Künstler und Aufnahmen Forró in ganz Brasilien; später kamen neue Generationen, Bands und urbane Fusionen hinzu. 2021 erkannte Iphan die traditionellen Matrizes des Forró als immaterielles Kulturerbe Brasiliens an.",
+          "characteristics": "Paartanzmusik mit wechselnden Rhythmen und Tempi von Baião, Xote, Xaxado und Arrasta-pé; der Dialog zwischen Akkordeonmelodie und Percussion prägt viele traditionelle Besetzungen.",
+          "instruments": "Sanfona oder Akkordeon, Zabumba und Triangel als Kern des traditionellen Trios; außerdem Rabeca, Pífano, Pandeiro, Gitarre und Gesang.",
+          "roots": "Vielfältige Musik- und Tanztraditionen des Nordostens Brasiliens, lokal durch afrobrasilianische, indigene und europäische Beiträge geprägt; Forró hat keine einzelne Wurzel."
+        }
+      }
     },
     {
       "id": "huayno",
@@ -5597,7 +5833,7 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "origin": "Región andina; con variantes locales en varios países.",
       "roots": "Tradiciones indígenas andinas y procesos de mestizaje regional.",
-      "instruments": "Quena, charango, guitarra, arpa, violín y acordeón según la región.",
+      "instruments": "Quena, charango, guitarra, arpa, violín y acordeón, según la región.",
       "subgenres": [
         {
           "id": "huayno-ayacuchano",
@@ -5633,7 +5869,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://clas.osu.edu/andean-music-teacher-guide"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "Regional huayno style from Ayacucho, with Andean singing and dance repertoires expressing memory, affection, migration and community life.",
+              "history": "Ayacucho huayno belongs to the broad family of Andean huaynos and expresses a regional tradition of song, dance and memory in Peru’s central Andes. Its repertoires combine Indigenous heritage and later transformations, often addressing affection, migration, community and everyday life. Form and instrumentation vary among performers and settings.",
+              "origin": "Ayacucho region in the south-central Peruvian Andes.",
+              "evolution": "The tradition has been transmitted in communities, festivals and urban circuits. Migration and commercial recordings expanded its audiences and encouraged new arrangements.",
+              "characteristics": "Singable melodies, huayno pulse, alternating sections and, in some forms, a faster closing fuga; lyrics may be in Quechua, Spanish or both.",
+              "instruments": "Guitar, violin, harp, quena and percussion; contemporary formats may add keyboards and amplification.",
+              "roots": "Quechua and Andean musical traditions, regional song and processes of musical mixing."
+            },
+            "it": {
+              "description": "Stile regionale di huayno di Ayacucho, con repertori andini di canto e danza che esprimono memoria, affetti, migrazione e vita comunitaria.",
+              "history": "L’huayno ayacuchano appartiene alla vasta famiglia degli huaynos andini ed esprime una tradizione regionale di canto, danza e memoria nelle Ande centrali del Perù. I repertori combinano eredità indigene e trasformazioni successive e affrontano spesso affetti, migrazione, comunità e vita quotidiana. Forma e strumentazione variano tra interpreti e contesti.",
+              "origin": "Regione di Ayacucho, nelle Ande centro-meridionali del Perù.",
+              "evolution": "La tradizione si trasmette nelle comunità, nelle feste e nei circuiti urbani. Migrazione e registrazioni discografiche ne hanno ampliato il pubblico e favorito nuovi arrangiamenti.",
+              "characteristics": "Melodie cantabili, pulsazione di huayno, alternanza di sezioni e, in alcune forme, fuga finale più veloce; testi in quechua, spagnolo o entrambe le lingue.",
+              "instruments": "Chitarra, violino, arpa, quena e percussioni; i formati contemporanei possono includere tastiere e amplificazione.",
+              "roots": "Tradizioni musicali quechua e andine, canto regionale e processi di meticciato musicale."
+            },
+            "fr": {
+              "description": "Style régional de huayno d’Ayacucho, avec des répertoires andins de chant et de danse qui expriment mémoire, sentiments, migration et vie communautaire.",
+              "history": "Le huayno ayacuchano appartient à la vaste famille des huaynos andins et exprime une tradition régionale de chant, de danse et de mémoire dans les Andes centrales du Pérou. Ses répertoires associent héritages autochtones et transformations ultérieures et abordent souvent les sentiments, la migration, la communauté et la vie quotidienne. La forme et l’instrumentation varient selon les interprètes et les contextes.",
+              "origin": "Région d’Ayacucho, dans les Andes du centre-sud du Pérou.",
+              "evolution": "La tradition se transmet dans les communautés, les fêtes et les circuits urbains. Les migrations et les enregistrements ont élargi son public et favorisé de nouveaux arrangements.",
+              "characteristics": "Mélodies chantantes, pulsation de huayno, alternance de sections et, dans certaines formes, fuga finale plus rapide ; paroles en quechua, en espagnol ou dans les deux langues.",
+              "instruments": "Guitare, violon, harpe, quena et percussions ; les formations contemporaines peuvent ajouter claviers et amplification.",
+              "roots": "Traditions musicales quechuas et andines, chant régional et processus de métissage musical."
+            },
+            "pt-BR": {
+              "description": "Estilo regional de huayno de Ayacucho, com repertórios andinos de canto e dança que expressam memória, afetos, migração e vida comunitária.",
+              "history": "O huayno ayacuchano faz parte da ampla família dos huaynos andinos e expressa uma tradição regional de canto, dança e memória nos Andes centrais do Peru. Seus repertórios combinam heranças indígenas e transformações posteriores, abordando afetos, migração, comunidade e cotidiano. A forma e a instrumentação variam entre intérpretes e contextos.",
+              "origin": "Região de Ayacucho, nos Andes centro-sul do Peru.",
+              "evolution": "A tradição é transmitida em comunidades, festas e circuitos urbanos. A migração e as gravações ampliaram seu público e favoreceram novos arranjos.",
+              "characteristics": "Melodias cantáveis, pulso de huayno, alternância de seções e, em algumas formas, fuga final mais rápida; letras em quéchua, espanhol ou ambos.",
+              "instruments": "Violão, violino, harpa, quena e percussão; formatos contemporâneos podem acrescentar teclados e amplificação.",
+              "roots": "Tradições musicais quéchuas e andinas, canto regional e processos de mestiçagem musical."
+            },
+            "de": {
+              "description": "Regionale Huayno-Form aus Ayacucho mit andinen Gesangs- und Tanzrepertoires, die Erinnerung, Gefühle, Migration und Gemeinschaftsleben ausdrücken.",
+              "history": "Ayacucho-Huayno gehört zur großen Familie der andinen Huaynos und verkörpert eine regionale Gesangs-, Tanz- und Erinnerungstradition in den Zentralanden Perus. Die Repertoires verbinden indigene Erbschaften mit späteren Veränderungen und behandeln oft Gefühle, Migration, Gemeinschaft und Alltag. Form und Besetzung unterscheiden sich je nach Künstlern und Anlass.",
+              "origin": "Region Ayacucho in den südzentralen peruanischen Anden.",
+              "evolution": "Die Tradition wird in Gemeinschaften, bei Festen und in urbanen Musikkreisen weitergegeben. Migration und kommerzielle Aufnahmen erweiterten das Publikum und förderten neue Arrangements.",
+              "characteristics": "Eingängige Melodien, Huayno-Puls, Wechsel verschiedener Abschnitte und in manchen Formen eine schnellere Schluss-Fuga; Texte auf Quechua, Spanisch oder beiden Sprachen.",
+              "instruments": "Gitarre, Violine, Harfe, Quena und Percussion; zeitgenössische Formationen können Keyboards und Verstärkung ergänzen.",
+              "roots": "Quechua- und andine Musiktraditionen, regionaler Gesang und Prozesse musikalischer Vermischung."
+            }
+          }
         },
         {
           "id": "huayno-puneno",
@@ -5669,7 +5952,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://clas.osu.edu/andean-music-teacher-guide"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "Huayno expression from the Puno high plateau, in dialogue with Quechua and Aymara traditions, festivals and regional urban life.",
+              "history": "Puno huayno belongs to the Andean musical expressions of the Peruvian high plateau. It develops in a territory of intense linguistic and cultural diversity, where Quechua and Aymara practices interact with festive, ritual and urban repertoires. Musical forms vary according to community, occasion and ensemble.",
+              "origin": "Department of Puno and the southern Peruvian high plateau, in dialogue with neighboring regions of Bolivia.",
+              "evolution": "Traditional practices coexist with brass bands, string ensembles, recordings and migrant scenes. Regional circulation has produced many arrangements without erasing local diversity.",
+              "characteristics": "Huayno melodies and rhythmic patterns adapted to highland repertoires; singing and social dancing; timbres and forms vary among communities.",
+              "instruments": "Charango, guitar, violin, quena, siku and bombo, as well as band instruments in festive settings.",
+              "roots": "Quechua and Aymara traditions, highland festive practices and Andean musical transformations."
+            },
+            "it": {
+              "description": "Espressione di huayno dell’altopiano di Puno, in dialogo con le tradizioni quechua e aymara, le feste e la vita urbana regionale.",
+              "history": "L’huayno puneño appartiene alle espressioni musicali andine dell’altopiano peruviano. Si sviluppa in un territorio di intensa diversità linguistica e culturale, dove le pratiche quechua e aymara dialogano con repertori festivi, rituali e urbani. Le forme musicali variano secondo comunità, occasione e gruppo.",
+              "origin": "Dipartimento di Puno e altopiano del sud del Perù, in dialogo con le regioni vicine della Bolivia.",
+              "evolution": "Le pratiche tradizionali convivono con bande, gruppi di corde, registrazioni e scene migranti. La circolazione regionale ha creato molti arrangiamenti senza cancellare la diversità locale.",
+              "characteristics": "Melodie e pattern ritmici di huayno adattati ai repertori dell’altopiano; canto e ballo sociale; timbri e forme variano tra le comunità.",
+              "instruments": "Charango, chitarra, violino, quena, siku e bombo, oltre agli strumenti da banda nelle feste.",
+              "roots": "Tradizioni quechua e aymara, pratiche festive dell’altopiano e trasformazioni musicali andine."
+            },
+            "fr": {
+              "description": "Expression du huayno de l’altiplano de Puno, en dialogue avec les traditions quechuas et aymaras, les fêtes et la vie urbaine régionale.",
+              "history": "Le huayno puneño appartient aux expressions musicales andines de l’altiplano péruvien. Il se développe dans un territoire d’une grande diversité linguistique et culturelle, où les pratiques quechuas et aymaras dialoguent avec des répertoires festifs, rituels et urbains. Les formes musicales varient selon la communauté, l’occasion et l’ensemble.",
+              "origin": "Département de Puno et altiplano du sud du Pérou, en dialogue avec les régions voisines de Bolivie.",
+              "evolution": "Les pratiques traditionnelles coexistent avec les fanfares, les ensembles à cordes, les enregistrements et les scènes migrantes. La circulation régionale a produit de nombreux arrangements sans effacer la diversité locale.",
+              "characteristics": "Mélodies et motifs rythmiques du huayno adaptés aux répertoires de l’altiplano ; chant et danse sociale ; timbres et formes variables selon les communautés.",
+              "instruments": "Charango, guitare, violon, quena, siku et bombo, ainsi que des instruments de fanfare dans les contextes festifs.",
+              "roots": "Traditions quechuas et aymaras, pratiques festives de l’altiplano et transformations musicales andines."
+            },
+            "pt-BR": {
+              "description": "Expressão de huayno do altiplano de Puno, em diálogo com as tradições quéchuas e aimarás, as festas e a vida urbana regional.",
+              "history": "O huayno puneño pertence às expressões musicais andinas do altiplano peruano. Desenvolve-se em um território de intensa diversidade linguística e cultural, onde práticas quéchuas e aimarás dialogam com repertórios festivos, rituais e urbanos. As formas musicais variam conforme a comunidade, a ocasião e o conjunto.",
+              "origin": "Departamento de Puno e altiplano do sul do Peru, em diálogo com regiões vizinhas da Bolívia.",
+              "evolution": "As práticas tradicionais convivem com bandas, conjuntos de cordas, gravações e cenas migrantes. A circulação regional criou muitos arranjos sem apagar a diversidade local.",
+              "characteristics": "Melodias e padrões rítmicos de huayno adaptados aos repertórios do altiplano; canto e dança social; timbres e formas variam entre comunidades.",
+              "instruments": "Charango, violão, violino, quena, siku e bombo, além de instrumentos de banda em contextos festivos.",
+              "roots": "Tradições quéchuas e aimarás, práticas festivas do altiplano e transformações musicais andinas."
+            },
+            "de": {
+              "description": "Huayno-Ausprägung aus dem Hochland von Puno im Austausch mit Quechua- und Aymara-Traditionen, Festen und dem regionalen Stadtleben.",
+              "history": "Puno-Huayno gehört zu den andinen Musikformen des peruanischen Hochlands. Er entsteht in einem Gebiet großer sprachlicher und kultureller Vielfalt, in dem Quechua- und Aymara-Praktiken mit festlichen, rituellen und urbanen Repertoires in Dialog treten. Die musikalischen Formen unterscheiden sich je nach Gemeinschaft, Anlass und Ensemble.",
+              "origin": "Departement Puno und das südperuanische Hochland im Austausch mit benachbarten Regionen Boliviens.",
+              "evolution": "Traditionelle Praktiken bestehen neben Blaskapellen, Streichensembles, Aufnahmen und Migrantenszenen fort. Die regionale Verbreitung brachte neue Arrangements hervor, ohne die lokale Vielfalt aufzuheben.",
+              "characteristics": "Huayno-Melodien und Rhythmusmuster, angepasst an Hochlandrepertoires; Gesang und Gesellschaftstanz; Klangfarben und Formen variieren zwischen den Gemeinschaften.",
+              "instruments": "Charango, Gitarre, Violine, Quena, Siku und Bombo sowie bei Festen Blasinstrumente.",
+              "roots": "Quechua- und Aymara-Traditionen, Festpraktiken des Hochlands und andine musikalische Wandlungsprozesse."
+            }
+          }
         },
         {
           "id": "huayno-ancashino",
@@ -5705,7 +6035,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://clas.osu.edu/andean-music-teacher-guide"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "Regional huayno variant from Ancash, with repertoires and timbres associated with the north-central Peruvian Andes.",
+              "history": "Ancash huayno is a regional expression of huayno developed in the Andes of Ancash. It belongs to a tradition of music and dance combining singing, local memory and festive repertoires. Its timbres and arrangements have changed over time and should not be reduced to a fixed instrumentation.",
+              "origin": "Department of Ancash in the north-central Peruvian Andes.",
+              "evolution": "Community transmission and circulation through urban stages, radio and recordings have helped sustain and renew the repertoire.",
+              "characteristics": "Vocal and dance melodies, regional phrasing, lyrics about affection and community life, and variations among localities and ensembles.",
+              "instruments": "Guitar, violin, harp, quena and percussion; contemporary formats may include electric instruments.",
+              "roots": "Local Andean traditions, Quechua repertoires and historical processes of cultural exchange."
+            },
+            "it": {
+              "description": "Variante regionale di huayno di Ancash, con repertori e timbri propri delle Ande centro-settentrionali del Perù.",
+              "history": "L’huayno ancashino è un’espressione regionale dell’huayno sviluppata nelle Ande di Ancash. Fa parte di una tradizione di musica e danza che unisce canto, memoria locale e repertori festivi. Timbri e arrangiamenti sono cambiati nel tempo e non vanno ridotti a una strumentazione fissa.",
+              "origin": "Dipartimento di Ancash, nelle Ande centro-settentrionali del Perù.",
+              "evolution": "La trasmissione comunitaria e la circolazione attraverso palchi urbani, radio e registrazioni hanno contribuito alla continuità e al rinnovamento del repertorio.",
+              "characteristics": "Melodie vocali e danzanti, fraseggio regionale, testi su affetti e vita comunitaria e variazioni secondo località e gruppi.",
+              "instruments": "Chitarra, violino, arpa, quena e percussioni; i formati contemporanei possono includere strumenti elettrici.",
+              "roots": "Tradizioni andine locali, repertori quechua e processi storici di scambio culturale."
+            },
+            "fr": {
+              "description": "Variante régionale du huayno d’Ancash, avec des répertoires et des timbres propres aux Andes du centre-nord du Pérou.",
+              "history": "Le huayno ancashino est une expression régionale du huayno développée dans les Andes d’Ancash. Il appartient à une tradition musicale et dansée qui associe chant, mémoire locale et répertoires festifs. Ses timbres et arrangements ont évolué au fil du temps et ne doivent pas être réduits à une instrumentation fixe.",
+              "origin": "Département d’Ancash, dans les Andes du centre-nord du Pérou.",
+              "evolution": "La transmission communautaire et la circulation sur les scènes urbaines, à la radio et dans les enregistrements ont contribué à la continuité et au renouvellement du répertoire.",
+              "characteristics": "Mélodies vocales et dansantes, phrasé régional, paroles sur les sentiments et la vie communautaire, avec des variations selon les localités et les ensembles.",
+              "instruments": "Guitare, violon, harpe, quena et percussions ; les formations contemporaines peuvent intégrer des instruments électriques.",
+              "roots": "Traditions andines locales, répertoires quechuas et processus historiques d’échanges culturels."
+            },
+            "pt-BR": {
+              "description": "Variante regional de huayno de Ancash, com repertórios e timbres próprios dos Andes centro-norte do Peru.",
+              "history": "O huayno ancashino é uma expressão regional do huayno desenvolvida nos Andes de Ancash. Faz parte de uma tradição de música e dança que combina canto, memória local e repertórios festivos. Seus timbres e arranjos mudaram ao longo do tempo e não devem ser reduzidos a uma instrumentação fixa.",
+              "origin": "Departamento de Ancash, nos Andes centro-norte do Peru.",
+              "evolution": "A transmissão comunitária e a circulação por palcos urbanos, rádio e gravações contribuíram para a continuidade e renovação do repertório.",
+              "characteristics": "Melodias vocais e dançantes, fraseado regional, letras sobre afetos e vida comunitária e variações conforme localidades e conjuntos.",
+              "instruments": "Violão, violino, harpa, quena e percussão; formatos contemporâneos podem incluir instrumentos elétricos.",
+              "roots": "Tradições andinas locais, repertórios quéchuas e processos históricos de intercâmbio cultural."
+            },
+            "de": {
+              "description": "Regionale Huayno-Variante aus Ancash mit Repertoires und Klangfarben der nordzentralen peruanischen Anden.",
+              "history": "Ancash-Huayno ist eine regionale Huayno-Ausprägung aus den Anden von Ancash. Er gehört zu einer Musik- und Tanztradition, die Gesang, lokales Gedächtnis und festliche Repertoires verbindet. Klangfarben und Arrangements haben sich im Laufe der Zeit verändert und lassen sich nicht auf eine feste Besetzung reduzieren.",
+              "origin": "Departement Ancash in den nordzentralen peruanischen Anden.",
+              "evolution": "Gemeinschaftliche Weitergabe und Verbreitung über urbane Bühnen, Radio und Aufnahmen haben zur Kontinuität und Erneuerung des Repertoires beigetragen.",
+              "characteristics": "Gesangs- und Tanzmelodien, regionale Phrasierung, Texte über Gefühle und Gemeinschaftsleben sowie Unterschiede zwischen Orten und Ensembles.",
+              "instruments": "Gitarre, Violine, Harfe, Quena und Percussion; zeitgenössische Formationen können elektrische Instrumente einbeziehen.",
+              "roots": "Lokale andine Traditionen, Quechua-Repertoires und historische Prozesse des kulturellen Austauschs."
+            }
+          }
         }
       ],
       "sources": [
@@ -5728,7 +6105,55 @@ window.OPENPLAY_SOUND_ATLAS = {
       "editorialStatus": "documented-first-pass",
       "history": "El huayno es una familia de músicas y danzas andinas de gran diversidad regional, con presencia en Perú, Bolivia y zonas de Argentina, Chile y Ecuador. Sus formas se desarrollaron en comunidades quechuas y aymaras y en contextos mestizos, integrando lenguas indígenas, instrumentos locales y aportes de instrumentos europeos. Sus canciones expresan afectos, memoria, vida cotidiana y relación con el territorio.",
       "evolution": "El huayno se mantuvo en fiestas, celebraciones, bodas y reuniones comunitarias, y también migró hacia ciudades como Lima. La radio, los estudios de grabación y la industria discográfica hicieron circular estilos regionales que conservaron sus identidades locales. Existen versiones campesinas, mestizas, urbanas y escénicas, con instrumentaciones diversas.",
-      "characteristics": "Melodías cantables, ritmos de danza en pareja, alternancia de frases vocales e instrumentales y letras en quechua, aimara o español. Los patrones y timbres cambian entre regiones y no existe un único modelo de huayno."
+      "characteristics": "Melodías cantables, ritmos de danza en pareja, alternancia de frases vocales e instrumentales y letras en quechua, aimara o español. Los patrones y timbres cambian entre regiones y no existe un único modelo de huayno.",
+      "description": "Familia diversa de músicas y danzas andinas presente en Perú, Bolivia y regiones de Argentina, Chile y Ecuador, con expresiones quechuas, aimaras y mestizas.",
+      "translations": {
+        "en": {
+          "description": "A diverse family of Andean music and dance found in Peru, Bolivia and parts of Argentina, Chile and Ecuador, with Quechua, Aymara and mestizo expressions.",
+          "history": "Huayno is a highly diverse family of Andean music and dance found in Peru, Bolivia and parts of Argentina, Chile and Ecuador. Its forms developed in Quechua and Aymara communities as well as mestizo contexts, combining Indigenous languages, local instruments and instruments of European origin. Its songs express affection, memory, everyday life and relationships with the land.",
+          "origin": "The Andean region, with local variants in several countries.",
+          "evolution": "Huayno has remained part of festivals, celebrations, weddings and community gatherings, while also moving into cities such as Lima. Radio, recording studios and the record industry circulated regional styles that retained local identities. Rural, mestizo, urban and staged versions exist, with varied instrumentation.",
+          "characteristics": "Singable melodies, partner-dance rhythms, alternation of vocal and instrumental phrases, and lyrics in Quechua, Aymara or Spanish. Patterns and timbres vary by region; there is no single huayno model.",
+          "instruments": "Quena, charango, guitar, harp, violin and accordion, depending on the region.",
+          "roots": "Indigenous Andean traditions and regional processes of cultural mixing."
+        },
+        "it": {
+          "description": "Famiglia diversificata di musiche e danze andine presente in Perù, Bolivia e in aree di Argentina, Cile ed Ecuador, con espressioni quechua, aymara e meticce.",
+          "history": "Il huayno è una famiglia di musiche e danze andine molto diversificata a livello regionale, presente in Perù, Bolivia e in alcune zone di Argentina, Cile ed Ecuador. Le sue forme si sono sviluppate nelle comunità quechua e aymara e in contesti meticci, integrando lingue indigene, strumenti locali e contributi di strumenti europei. I brani esprimono affetti, memoria, vita quotidiana e rapporto con il territorio.",
+          "origin": "Regione andina, con varianti locali in diversi paesi.",
+          "evolution": "Il huayno è rimasto presente in feste, celebrazioni, matrimoni e incontri comunitari, ma è arrivato anche in città come Lima. Radio, studi di registrazione e industria discografica hanno diffuso stili regionali che conservano identità locali. Esistono versioni contadine, meticce, urbane e sceniche, con strumentazioni diverse.",
+          "characteristics": "Melodie cantabili, ritmi di danza di coppia, alternanza di frasi vocali e strumentali e testi in quechua, aymara o spagnolo. Pattern e timbri cambiano da regione a regione: non esiste un unico modello di huayno.",
+          "instruments": "Quena, charango, chitarra, arpa, violino e fisarmonica, secondo la regione.",
+          "roots": "Tradizioni indigene andine e processi regionali di meticciato culturale."
+        },
+        "fr": {
+          "description": "Famille diverse de musiques et de danses andines présente au Pérou, en Bolivie et dans certaines régions d’Argentine, du Chili et de l’Équateur, avec des expressions quechuas, aymaras et métisses.",
+          "history": "Le huayno est une famille de musiques et de danses andines d’une grande diversité régionale, présente au Pérou, en Bolivie et dans certaines régions d’Argentine, du Chili et de l’Équateur. Ses formes se sont développées dans les communautés quechuas et aymaras ainsi que dans des contextes métis, en intégrant langues autochtones, instruments locaux et apports d’instruments européens. Ses chansons expriment les sentiments, la mémoire, la vie quotidienne et le rapport au territoire.",
+          "origin": "Région andine, avec des variantes locales dans plusieurs pays.",
+          "evolution": "Le huayno demeure présent dans les fêtes, célébrations, mariages et réunions communautaires, tout en ayant gagné des villes comme Lima. La radio, les studios d’enregistrement et l’industrie du disque ont diffusé des styles régionaux qui conservent leurs identités locales. Il existe des versions paysannes, métisses, urbaines et scéniques, avec des instrumentations diverses.",
+          "characteristics": "Mélodies chantantes, rythmes de danse en couple, alternance de phrases vocales et instrumentales et paroles en quechua, aymara ou espagnol. Les motifs et les timbres varient selon les régions ; il n’existe pas un modèle unique de huayno.",
+          "instruments": "Quena, charango, guitare, harpe, violon et accordéon selon la région.",
+          "roots": "Traditions autochtones andines et processus régionaux de métissage culturel."
+        },
+        "pt-BR": {
+          "description": "Família diversa de músicas e danças andinas presente no Peru, na Bolívia e em regiões da Argentina, do Chile e do Equador, com expressões quéchuas, aimarás e mestiças.",
+          "history": "Huayno é uma família de músicas e danças andinas de grande diversidade regional, presente no Peru, na Bolívia e em áreas da Argentina, do Chile e do Equador. Suas formas se desenvolveram em comunidades quéchuas e aimarás e em contextos mestiços, integrando línguas indígenas, instrumentos locais e contribuições de instrumentos europeus. Suas canções expressam afetos, memória, vida cotidiana e relação com o território.",
+          "origin": "Região andina, com variantes locais em vários países.",
+          "evolution": "O huayno permanece em festas, celebrações, casamentos e encontros comunitários, e também migrou para cidades como Lima. Rádio, estúdios de gravação e indústria fonográfica fizeram circular estilos regionais que mantiveram suas identidades locais. Existem versões camponesas, mestiças, urbanas e cênicas, com instrumentações diversas.",
+          "characteristics": "Melodias cantáveis, ritmos de dança a dois, alternância de frases vocais e instrumentais e letras em quéchua, aimará ou espanhol. Padrões e timbres mudam entre regiões; não existe um único modelo de huayno.",
+          "instruments": "Quena, charango, violão, harpa, violino e acordeão, conforme a região.",
+          "roots": "Tradições indígenas andinas e processos regionais de mestiçagem cultural."
+        },
+        "de": {
+          "description": "Vielfältige Familie andiner Musik- und Tanzformen aus Peru, Bolivien sowie Teilen Argentiniens, Chiles und Ecuadors mit Quechua-, Aymara- und Mestizen-Ausprägungen.",
+          "history": "Huayno ist eine regional sehr vielfältige Familie andiner Musik- und Tanzformen, die in Peru, Bolivien und Teilen Argentiniens, Chiles und Ecuadors verbreitet ist. Ihre Formen entwickelten sich in Quechua- und Aymara-Gemeinschaften sowie in mestizischen Kontexten und verbinden indigene Sprachen, lokale Instrumente und europäische Instrumenteneinflüsse. Die Lieder handeln von Gefühlen, Erinnerung, Alltag und der Beziehung zum Land.",
+          "origin": "Andenregion mit lokalen Varianten in mehreren Ländern.",
+          "evolution": "Huayno blieb bei Festen, Feiern, Hochzeiten und Gemeinschaftstreffen präsent und gelangte zugleich in Städte wie Lima. Radio, Tonstudios und Schallplattenindustrie verbreiteten regionale Stile, die ihre lokalen Identitäten bewahrten. Es gibt bäuerliche, mestizische, urbane und inszenierte Formen mit unterschiedlicher Besetzung.",
+          "characteristics": "Eingängige Melodien, Paartanzrhythmen, Wechsel von Gesangs- und Instrumentalpassagen sowie Texte auf Quechua, Aymara oder Spanisch. Muster und Klangfarben variieren regional; ein einziges Huayno-Modell gibt es nicht.",
+          "instruments": "Quena, Charango, Gitarre, Harfe, Violine und Akkordeon, je nach Region.",
+          "roots": "Indigene andine Traditionen und regionale Prozesse kultureller Vermischung."
+        }
+      }
     },
     {
       "id": "sanjuanito",
