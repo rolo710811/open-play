@@ -2711,10 +2711,10 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "La historia de un amor",
-              "artist": "Carlos Eleta Almarán",
-              "youtubeId": "S7nPVPGgPX4",
-              "sourceUrl": "https://www.youtube.com/watch?v=S7nPVPGgPX4",
-              "source": "Carlos Eleta Almarán · video enlazado por VocalStudio",
+              "artist": "Lucho Gatica",
+              "youtubeId": "qJiYlH_tdhs",
+              "sourceUrl": "https://www.youtube.com/watch?v=qJiYlH_tdhs",
+              "source": "Lucho Gatica · interpretación de 1955, referencia discográfica citada por proyecto académico de bolero",
               "language": "es"
             }
           ],
@@ -2828,9 +2828,9 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "Miénteme",
               "artist": "Olga Guillot",
-              "youtubeId": "FLJmb8lNOyE",
-              "sourceUrl": "https://www.youtube.com/watch?v=FLJmb8lNOyE",
-              "source": "Olga Guillot · interpretación del bolero Miénteme, de Chamaco Domínguez",
+              "youtubeId": "Z35VFdxJV6I",
+              "sourceUrl": "https://www.youtube.com/watch?v=Z35VFdxJV6I",
+              "source": "Olga Guillot · Miénteme, bolero de Chamaco Domínguez; enlace de referencia de Ruiz Healy Times",
               "language": "es"
             },
             {
