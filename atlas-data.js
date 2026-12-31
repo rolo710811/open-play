@@ -37,8 +37,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Trío Matamoros",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=gsKQalDu4VU",
-              "youtubeId": "gsKQalDu4VU"
+              "sourceUrl": "https://www.youtube.com/watch?v=LfdwBDo2jqA",
+              "youtubeId": "LfdwBDo2jqA"
             },
             {
               "title": "Suavecito",
@@ -46,15 +46,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es",
               "youtubeId": "XUM3tidsX4M",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Suavecito%20Septeto%20Nacional%20de%20Ignacio%20Pi%C3%B1eiro"
+              "sourceUrl": "https://www.youtube.com/watch?v=XUM3tidsX4M"
             },
             {
               "title": "Chan Chan",
-              "artist": "Compay Segundo",
+              "artist": "Compay Segundo / Playing For Change",
               "language": "es",
               "youtubeId": "WAjRmHODjyQ",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Chan%20Chan%20Compay%20Segundo"
+              "sourceUrl": "https://www.youtube.com/watch?v=WAjRmHODjyQ"
             },
             {
               "title": "El cuarto de Tula",
@@ -77,7 +77,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es",
               "youtubeId": "2OKm4jcdPV0",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Yiri%20yiri%20bon%20Eliades%20Ochoa"
+              "sourceUrl": "https://www.youtube.com/watch?v=2OKm4jcdPV0"
             },
             {
               "title": "El paralítico",
@@ -92,7 +92,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es",
               "youtubeId": "i0jdm7zfdqY",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Buscando%20la%20melod%C3%ADa%20Marcelino%20Guerra"
+              "sourceUrl": "https://www.youtube.com/watch?v=i0jdm7zfdqY"
             },
             {
               "title": "Échale salsita",
@@ -108,7 +108,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es",
               "youtubeId": "9R9sXgNa2m0",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20adi%C3%B3s%20de%20este%20momento%20Septeto%20Nacional%20de%20Ignacio%20Pi%C3%B1eiro"
+              "sourceUrl": "https://www.youtube.com/watch?v=9R9sXgNa2m0"
             }
           ],
           "playlistStatus": "curated-tracklist-video-verification-in-progress"
@@ -173,8 +173,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Orquesta Aragón",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=0ENsA4xyzI0",
-              "youtubeId": "0ENsA4xyzI0"
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20bodeguero%20Orquesta%20Arag%C3%B3n"
             },
             {
               "title": "Cachita",
@@ -449,11 +448,11 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es",
               "youtubeId": "UEa_vtYNf3Q",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=La%20piragua%20Gabriel%20Romero%20y%20Los%20Black%20Stars"
+              "sourceUrl": "https://www.youtube.com/watch?v=UEa_vtYNf3Q"
             },
             {
               "title": "La pollera colorá",
-              "artist": "Wilson Choperena y Juan Bautista Madera",
+              "artist": "Orquesta de Lucho Bermúdez",
               "language": "es",
               "source": "YouTube",
               "sourceUrl": "https://www.youtube.com/watch?v=ePsvyjinsJg",
@@ -608,8 +607,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Pete Rodríguez",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=DGuViX8X0aE",
-              "youtubeId": "DGuViX8X0aE"
+              "sourceUrl": "https://www.youtube.com/results?search_query=I%20Like%20It%20Like%20That%20Pete%20Rodr%C3%ADguez"
             },
             {
               "title": "Micaela",
