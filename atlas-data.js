@@ -648,10 +648,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "El Pito (I'll Never Go Back to Georgia)",
-              "artist": "Joe Cuba Sextet",
+              "artist": "Cheo Feliciano y Joe Cuba Sextette",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20Pito%20(I'll%20Never%20Go%20Back%20to%20Georgia)%20Joe%20Cuba%20Sextet"
+              "sourceUrl": "https://www.youtube.com/watch?v=UXyoP2Dp7yY",
+              "youtubeId": "UXyoP2Dp7yY"
             },
             {
               "title": "Acid",
