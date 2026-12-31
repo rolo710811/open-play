@@ -2259,11 +2259,74 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Music of Cuba and Cuban music in the United States, 1900–1960",
               "publisher": "University of Southern California",
               "url": "https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.72"
+            },
+            {
+              "title": "La Guajira de Salón: son, punto guajiro y repertorios campesinos",
+              "publisher": "Estudio de investigación musical",
+              "url": "https://www.academia.edu/59146244/La_Guajira_de_Sal%C3%B3n"
             }
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página."
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página.",
+          "classificationNote": "«Son oriental» se utiliza aquí como una categoría editorial para agrupar prácticas y repertorios soneros del este de Cuba; no debe entenderse como un género único, uniforme o cerrado.",
+          "translations": {
+            "en": {
+              "name": "Eastern Cuban son",
+              "description": "Son traditions from eastern Cuba, a key region in the historical formation of son, with local repertoires and styles centred on tres, guitar and singing.",
+              "history": "The term eastern Cuban son refers to son practices in the east of the island, a key territory in the genre’s historical formation. The region developed repertoires, performance practices and ensembles closely connected to tres, guitar, singing and community celebrations. It is not one fixed formula: expressions vary between localities and generations.",
+              "origin": "Eastern Cuba, with important references in Santiago de Cuba, Guantánamo and other communities in the region.",
+              "evolution": "From rural and community settings, eastern son circulated through cities and national and international stages. Septets and contemporary ensembles continue to recreate the repertoire and its ways of transmission.",
+              "characteristics": "Vocal melodies, exchange between soloist and chorus, clave patterns, tres and guitar accompaniment, and repertoires connected to everyday life and local memory.",
+              "instruments": "Cuban tres, guitar, bongos, maracas, claves, double bass or marímbula and voices; instrumentation depends on the ensemble.",
+              "roots": "Afro-descendant and Spanish musical traditions in Cuba; rural and urban repertoires from the island’s east.",
+              "classificationNote": "“Eastern Cuban son” is used here as an editorial category for son practices and repertoires from eastern Cuba; it should not be understood as one uniform or closed genre."
+            },
+            "it": {
+              "name": "Son orientale cubano",
+              "description": "Tradizioni sonere dell’est di Cuba, territorio fondamentale nella formazione storica del son, con repertori e stili locali incentrati su tres, chitarra e canto.",
+              "history": "Il termine son orientale cubano rimanda alle pratiche sonere dell’est dell’isola, territorio fondamentale nella formazione storica del genere. In questa regione si sono sviluppati repertori, forme interpretative e gruppi strettamente legati al tres, alla chitarra, al canto e alle celebrazioni comunitarie. Non è una formula unica e chiusa: le espressioni variano tra località e generazioni.",
+              "origin": "Oriente di Cuba, con riferimenti importanti a Santiago de Cuba, Guantánamo e altre comunità della regione.",
+              "evolution": "Dai contesti rurali e comunitari, il son orientale circolò nelle città e sui palcoscenici nazionali e internazionali. Settetti e gruppi contemporanei continuano a ricreare il repertorio e le sue forme di trasmissione.",
+              "characteristics": "Melodie vocali, dialogo tra solista e coro, schemi di clave, accompagnamento di tres e chitarra e repertori legati alla vita quotidiana e alla memoria locale.",
+              "instruments": "Tres cubano, chitarra, bonghi, maracas, claves, contrabbasso o marímbula e voci; la strumentazione dipende dal gruppo.",
+              "roots": "Tradizioni musicali afrodiscendenti e spagnole a Cuba; repertori rurali e urbani dell’oriente dell’isola.",
+              "classificationNote": "«Son orientale» è usato qui come categoria editoriale per raggruppare pratiche e repertori soneri dell’est di Cuba; non indica un genere unico, uniforme o chiuso."
+            },
+            "fr": {
+              "name": "Son oriental cubain",
+              "description": "Traditions de son de l’est de Cuba, région essentielle dans la formation historique du son, avec des répertoires et styles locaux centrés sur le tres, la guitare et le chant.",
+              "history": "L’expression son oriental cubain renvoie aux pratiques du son dans l’est de l’île, territoire essentiel à la formation historique du genre. La région a développé des répertoires, des façons d’interpréter et des ensembles étroitement liés au tres, à la guitare, au chant et aux fêtes communautaires. Il ne s’agit pas d’une formule unique et fixe : les expressions varient selon les localités et les générations.",
+              "origin": "Est de Cuba, avec des références importantes à Santiago de Cuba, Guantánamo et d’autres communautés de la région.",
+              "evolution": "Des contextes ruraux et communautaires, le son oriental a circulé dans les villes et sur les scènes nationales et internationales. Des septets et ensembles contemporains continuent de recréer le répertoire et ses modes de transmission.",
+              "characteristics": "Mélodies vocales, dialogue entre soliste et chœur, motifs de clave, accompagnement de tres et de guitare et répertoires liés à la vie quotidienne et à la mémoire locale.",
+              "instruments": "Tres cubain, guitare, bongos, maracas, claves, contrebasse ou marímbula et voix ; l’instrumentation dépend de l’ensemble.",
+              "roots": "Traditions musicales afro-descendantes et espagnoles de Cuba ; répertoires ruraux et urbains de l’est de l’île.",
+              "classificationNote": "« Son oriental » est utilisé ici comme catégorie éditoriale regroupant des pratiques et répertoires de son de l’est de Cuba ; il ne désigne pas un genre unique, uniforme ou fermé."
+            },
+            "pt-BR": {
+              "name": "Son oriental cubano",
+              "description": "Tradições soneras do leste de Cuba, território fundamental na formação histórica do son, com repertórios e estilos locais centrados no tres, no violão e no canto.",
+              "history": "A expressão son oriental cubano remete às práticas soneras do leste da ilha, território fundamental na formação histórica do gênero. A região desenvolveu repertórios, formas de interpretação e agrupações estreitamente ligadas ao tres, ao violão, ao canto e às celebrações comunitárias. Não constitui uma fórmula única e fechada: suas expressões variam entre localidades e gerações.",
+              "origin": "Leste de Cuba, com referências importantes em Santiago de Cuba, Guantánamo e outras comunidades da região.",
+              "evolution": "De seus contextos rurais e comunitários, o son oriental circulou por cidades e palcos nacionais e internacionais. Septetos e agrupações contemporâneas continuam recriando o repertório e suas formas de transmissão.",
+              "characteristics": "Melodias vocais, diálogo entre solista e coro, padrões de clave, acompanhamento de tres e violão e repertórios ligados à vida cotidiana e à memória local.",
+              "instruments": "Tres cubano, violão, bongôs, maracas, claves, contrabaixo ou marímbula e vozes; a instrumentação depende do conjunto.",
+              "roots": "Tradições musicais afrodescendentes e espanholas de Cuba; repertórios rurais e urbanos do leste da ilha.",
+              "classificationNote": "«Son oriental» é usado aqui como categoria editorial para agrupar práticas e repertórios soneros do leste de Cuba; não deve ser entendido como um gênero único, uniforme ou fechado."
+            },
+            "de": {
+              "name": "Son aus Ostkuba",
+              "description": "Son-Traditionen aus dem Osten Kubas, einer Schlüsselregion der historischen Entstehung des Son, mit lokalen Repertoires und Stilen rund um Tres, Gitarre und Gesang.",
+              "history": "Der Begriff Son aus Ostkuba verweist auf Son-Praktiken im Osten der Insel, einer Schlüsselregion für die historische Entstehung des Genres. Dort entwickelten sich Repertoires, Aufführungsweisen und Ensembles, die eng mit Tres, Gitarre, Gesang und gemeinschaftlichen Festen verbunden sind. Es handelt sich nicht um eine einheitliche feste Formel: Die Ausdrucksformen unterscheiden sich zwischen Orten und Generationen.",
+              "origin": "Ostkubas, mit wichtigen Bezügen zu Santiago de Cuba, Guantánamo und weiteren Gemeinden der Region.",
+              "evolution": "Aus ländlichen und gemeinschaftlichen Kontexten verbreitete sich der Son aus Ostkuba in Städte sowie auf nationale und internationale Bühnen. Septette und zeitgenössische Ensembles gestalten das Repertoire und seine Weitergabe weiterhin neu.",
+              "characteristics": "Gesangsmelodien, Wechselspiel zwischen Solist und Chor, Clave-Muster, Tres- und Gitarrenbegleitung sowie Repertoires mit Bezug zum Alltag und zum lokalen Gedächtnis.",
+              "instruments": "Kubanischer Tres, Gitarre, Bongos, Maracas, Claves, Kontrabass oder Marímbula und Gesang; die Besetzung hängt vom Ensemble ab.",
+              "roots": "Afro-kubanische und spanische Musiktraditionen; ländliche und städtische Repertoires aus dem Osten der Insel.",
+              "classificationNote": "„Son aus Ostkuba“ dient hier als redaktionelle Kategorie für Son-Praktiken und Repertoires aus dem Osten Kubas; es ist kein einheitliches, abgeschlossenes Genre."
+            }
+          }
         },
         {
           "id": "son-de-conjunto",
@@ -2369,11 +2432,79 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Music of Cuba and Cuban music in the United States, 1900–1960",
               "publisher": "University of Southern California",
               "url": "https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.72"
+            },
+            {
+              "title": "Conjunto Chapottín: an old Cuban musical group that still maintains its popularity",
+              "publisher": "The History, Culture and Legacy of the People of Cuba",
+              "url": "https://www.thecubanhistory.com/2021/02/conjunto-chapottin-an-old-cuban-musical-group-that-still-maintains-its-popularity-el-conjunto-chapottin-un-viejo-grupo-musical-que-todavia-conserva-su-popularidad-photosvideos/"
+            },
+            {
+              "title": "Septeto Santiaguero · Electronic Press Kit",
+              "publisher": "Agora Bookings",
+              "url": "https://agorabookings.com/landing/pdfs/EPK-Septeto-Santiaguero.pdf"
             }
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página."
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página.",
+          "classificationNote": "«Son de conjunto» describe principalmente un formato de agrupación y una estética de arreglos ampliados, no un subgénero con límites universalmente fijos.",
+          "translations": {
+            "en": {
+              "name": "Son conjunto format",
+              "description": "An expanded Cuban son ensemble format, with piano, bass and brass, allowing denser arrangements and more instrumental interaction than the sextet or septet.",
+              "history": "Son de conjunto describes an ensemble format and performance aesthetic that developed as groups expanded beyond the sextet or septet. The addition of piano, bass and brass sections allowed greater harmonic density and more elaborate arrangements. It is a category of musical format, so its boundaries vary by source and period.",
+              "origin": "Cuba, with particular development in twentieth-century urban ensembles.",
+              "evolution": "Expanded conjuntos consolidated a sound that became decisive for Cuban dance music and left a deep mark on salsa orchestras and ensembles.",
+              "characteristics": "Collective arrangements, instrumental sections, solos, extended montunos, dialogue between voices and brass, and a son rhythmic foundation.",
+              "instruments": "Piano, bass, tres, bongos, congas, claves, maracas, trumpets and voices; instrumentation depends on the ensemble.",
+              "roots": "Cuban son, traditional sextets and septets, improvisational practices and arrangements from urban popular music.",
+              "classificationNote": "“Son de conjunto” mainly describes an ensemble format and an expanded-arrangement aesthetic, not a subgenre with universally fixed boundaries."
+            },
+            "it": {
+              "name": "Son in formato conjunto",
+              "description": "Formato ampliato del son cubano, con pianoforte, basso e fiati, che permette arrangiamenti più densi e una maggiore interazione strumentale rispetto al sestetto o al settetto.",
+              "history": "Son de conjunto descrive un formato di gruppo e un’estetica interpretativa sviluppati quando le formazioni ampliarono il sestetto o il settetto. L’aggiunta di pianoforte, basso e sezioni di fiati permise maggiore densità armonica e arrangiamenti più elaborati. È una categoria di formato musicale, quindi i suoi confini variano secondo le fonti e il periodo.",
+              "origin": "Cuba, con particolare sviluppo nei conjuntos urbani del XX secolo.",
+              "evolution": "I conjuntos ampliati consolidarono un suono decisivo per la musica da ballo cubana e lasciarono un’impronta profonda nelle orchestre e nei gruppi di salsa.",
+              "characteristics": "Arrangiamenti collettivi, sezioni strumentali, assoli, montunos estesi, dialogo tra voci e fiati e una base ritmica di son.",
+              "instruments": "Pianoforte, basso, tres, bonghi, congas, claves, maracas, trombe e voci; il numero di strumenti dipende dal gruppo.",
+              "roots": "Son cubano, sestetti e settetti tradizionali, pratiche di improvvisazione e arrangiamenti della musica popolare urbana.",
+              "classificationNote": "«Son de conjunto» descrive soprattutto un formato di gruppo e un’estetica di arrangiamenti ampliati, non un sottogenere con confini universalmente fissi."
+            },
+            "fr": {
+              "name": "Son en format de conjunto",
+              "description": "Format élargi du son cubain, avec piano, basse et cuivres, permettant des arrangements plus denses et davantage d’interaction instrumentale que le sextet ou le septet.",
+              "history": "Son de conjunto décrit un format d’ensemble et une esthétique d’interprétation développés lorsque les groupes ont dépassé le sextet ou le septet. L’ajout du piano, de la basse et de sections de cuivres a permis une plus grande densité harmonique et des arrangements plus élaborés. Il s’agit d’une catégorie de formation musicale dont les limites varient selon les sources et les périodes.",
+              "origin": "Cuba, avec un développement particulier dans les conjuntos urbains du XXe siècle.",
+              "evolution": "Les conjuntos élargis ont consolidé un son décisif pour la musique dansante cubaine et ont profondément marqué les orchestres et ensembles de salsa.",
+              "characteristics": "Arrangements collectifs, sections instrumentales, solos, montunos prolongés, dialogue entre voix et cuivres et base rythmique du son.",
+              "instruments": "Piano, basse, tres, bongos, congas, claves, maracas, trompettes et voix ; le nombre d’instruments dépend de l’ensemble.",
+              "roots": "Son cubain, sextets et septets traditionnels, pratiques d’improvisation et arrangements de la musique populaire urbaine.",
+              "classificationNote": "« Son de conjunto » désigne surtout un format d’ensemble et une esthétique d’arrangements élargis, et non un sous-genre aux frontières universellement fixes."
+            },
+            "pt-BR": {
+              "name": "Son em formato de conjunto",
+              "description": "Formato ampliado do son cubano, com piano, baixo e metais, que permite arranjos mais densos e maior interação instrumental do que no sexteto ou septeto.",
+              "history": "Son de conjunto descreve um formato de agrupação e uma estética de interpretação desenvolvidos quando os grupos ampliaram o sexteto ou o septeto. A inclusão de piano, baixo e seções de metais permitiu maior densidade harmônica e arranjos mais elaborados. É uma categoria de formato musical, portanto seus limites variam conforme a fonte e o período.",
+              "origin": "Cuba, com desenvolvimento especial nos conjuntos urbanos do século XX.",
+              "evolution": "Os conjuntos ampliados consolidaram um som decisivo para a música dançante cubana e deixaram marca profunda nas orquestras e agrupações de salsa.",
+              "characteristics": "Arranjos coletivos, seções instrumentais, solos, montunos extensos, diálogo entre vozes e metais e uma base rítmica de son.",
+              "instruments": "Piano, baixo, tres, bongôs, congas, claves, maracas, trompetes e vozes; o número de instrumentos depende da agrupação.",
+              "roots": "Son cubano, sextetos e septetos tradicionais, práticas de improvisação e arranjos da música popular urbana.",
+              "classificationNote": "«Son de conjunto» descreve principalmente um formato de agrupação e uma estética de arranjos ampliados, não um subgênero com limites universalmente fixos."
+            },
+            "de": {
+              "name": "Son im Conjunto-Format",
+              "description": "Erweitertes kubanisches Son-Ensembleformat mit Klavier, Bass und Bläsern, das dichtere Arrangements und mehr instrumentales Zusammenspiel als Sextett oder Septett ermöglicht.",
+              "history": "Son de conjunto beschreibt ein Ensembleformat und eine Aufführungsästhetik, die entstand, als Gruppen über Sextett und Septett hinaus erweitert wurden. Klavier, Bass und Bläsersätze ermöglichten größere harmonische Dichte und aufwendigere Arrangements. Es ist eine Kategorie der Besetzung; ihre Grenzen variieren je nach Quelle und Epoche.",
+              "origin": "Kuba, mit besonderer Entwicklung in den städtischen Ensembles des 20. Jahrhunderts.",
+              "evolution": "Erweiterte Conjuntos festigten einen Klang, der für kubanische Tanzmusik entscheidend wurde und Salsa-Orchester und -Ensembles nachhaltig prägte.",
+              "characteristics": "Gemeinschaftliche Arrangements, Instrumentalabschnitte, Soli, ausgedehnte Montunos, Dialog zwischen Stimmen und Bläsern sowie ein Son-Rhythmusfundament.",
+              "instruments": "Klavier, Bass, Tres, Bongos, Congas, Claves, Maracas, Trompeten und Gesang; die Besetzung hängt vom Ensemble ab.",
+              "roots": "Kubanischer Son, traditionelle Sextette und Septette, Improvisationspraktiken und Arrangements urbaner Popularmusik.",
+              "classificationNote": "„Son de conjunto“ bezeichnet vor allem ein Ensembleformat und eine Ästhetik erweiterter Arrangements, kein Subgenre mit allgemein festgelegten Grenzen."
+            }
+          }
         }
       ],
       "sources": [
