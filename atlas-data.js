@@ -3964,7 +3964,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Folk Ecuador",
               "youtubeId": "vwermAaQnz4",
               "source": "Referencia de repertorio de ritmos musicales del Ecuador.",
-              "sourceUrl": "https://www.balletdeecuador.com/pdf/ritmos-musicales-ecuador.pdf",
+              "sourceUrl": "https://www.youtube.com/watch?v=vwermAaQnz4",
               "language": "es"
             }
           ],
@@ -5161,7 +5161,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Musical examples · Sones of Latin America",
               "youtubeId": "-CcvRKB7mIs",
               "source": "Programa de historia musical de mariachi y sones latinoamericanos.",
-              "sourceUrl": "https://www.wphsorchestra.org/uploads/5/4/1/3/54130443/2020_summit_-_performances-history_videos.pdf",
+              "sourceUrl": "https://www.youtube.com/watch?v=-CcvRKB7mIs",
               "language": "en"
             }
           ],
@@ -5242,7 +5242,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "vjawF3kQwow",
               "startSeconds": 1265,
               "source": "El Colás es identificado como son de pareja en el estudio académico de Carlos Cuestas sobre son jarocho.",
-              "sourceUrl": "https://cuny.manifoldapp.org/read/open-music-commons/section/c5ef7a1d-d1cf-4eb0-85fb-b508acd083c0",
+              "sourceUrl": "https://www.youtube.com/watch?v=vjawF3kQwow",
               "language": "es"
             }
           ],
@@ -5681,7 +5681,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Puerto Rican Folkloric Dance",
               "youtubeId": "F68huZvsAdg",
               "source": "Archivo de videos históricos de música y danza puertorriqueña.",
-              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
+              "sourceUrl": "https://www.youtube.com/watch?v=F68huZvsAdg",
               "language": "es"
             },
             {
@@ -5689,7 +5689,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Puerto Rican Folkloric Dance",
               "youtubeId": "uT9yPnvz_Pw",
               "source": "Archivo de videos históricos de música y danza puertorriqueña.",
-              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
+              "sourceUrl": "https://www.youtube.com/watch?v=uT9yPnvz_Pw",
               "language": "es"
             },
             {
@@ -5697,7 +5697,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Puerto Rican Folkloric Dance",
               "youtubeId": "gj6xHggPs0o",
               "source": "Archivo de videos históricos de música y danza puertorriqueña.",
-              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
+              "sourceUrl": "https://www.youtube.com/watch?v=gj6xHggPs0o",
               "language": "es"
             },
             {
@@ -5705,7 +5705,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Puerto Rican Folkloric Dance",
               "youtubeId": "-EfGR4IrPrE",
               "source": "Archivo de videos históricos de música y danza puertorriqueña.",
-              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
+              "sourceUrl": "https://www.youtube.com/watch?v=-EfGR4IrPrE",
               "language": "es"
             }
           ],
@@ -5775,7 +5775,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Puerto Rican Folkloric Dance",
               "youtubeId": "273hMdR-Xvg",
               "source": "Archivo de videos históricos de música y danza puertorriqueña.",
-              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
+              "sourceUrl": "https://www.youtube.com/watch?v=273hMdR-Xvg",
               "language": "es"
             },
             {
@@ -5783,7 +5783,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Puerto Rican Folkloric Dance",
               "youtubeId": "2U6JWegEqn0",
               "source": "Archivo de videos históricos de música y danza puertorriqueña.",
-              "sourceUrl": "https://www.prfdance.org/videosfolklore.htm",
+              "sourceUrl": "https://www.youtube.com/watch?v=2U6JWegEqn0",
               "language": "es"
             }
           ],
@@ -5888,7 +5888,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Gemini All Stars de Ti Manno",
               "youtubeId": "eyp41VW6O3k",
               "source": "Selección de canciones de konpa haitiano documentada por Saida Dance.",
-              "sourceUrl": "https://saidadance.com/konpa-influence-outside-of-haiti-part-3-3-of-the-konpa-series/",
+              "sourceUrl": "https://www.youtube.com/watch?v=eyp41VW6O3k",
               "language": "fr"
             },
             {
@@ -5896,7 +5896,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Tabou Combo",
               "youtubeId": "2loEu5EMEkE",
               "source": "Selección de konpa haitiano documentada por Saida Dance.",
-              "sourceUrl": "https://saidadance.com/konpa-influence-outside-of-haiti-part-3-3-of-the-konpa-series/",
+              "sourceUrl": "https://www.youtube.com/watch?v=2loEu5EMEkE",
               "language": "fr"
             }
           ],
@@ -6095,7 +6095,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "VintageMusicFm",
               "youtubeId": "8IfeWdzF7DE",
               "source": "Material académico sobre la décima y el punto cubano.",
-              "sourceUrl": "https://cher.unistra.fr/websites/lge/Recherche/CHER/Documents/Colloques-Seminaires-Journees_d_etudes/PPT_Decimas.pdf",
+              "sourceUrl": "https://www.youtube.com/watch?v=8IfeWdzF7DE",
               "language": "es"
             }
           ],
@@ -6657,7 +6657,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "I Love Bullerengue",
               "youtubeId": "kMELJ55uKJw",
               "source": "Registro de una agrupación dedicada al bullerengue tradicional.",
-              "sourceUrl": "https://www.regioncaribe.org/post/punta-candela-encuentro-ancestral-con-el-bullerengue-en-mangle-festival",
+              "sourceUrl": "https://www.youtube.com/watch?v=kMELJ55uKJw",
               "language": "es"
             },
             {
@@ -6982,7 +6982,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "CULTURA DEL TAMBOR",
               "youtubeId": "q_JNHULexyA",
               "source": "Referencia de repertorio regional panameño.",
-              "sourceUrl": "https://www.salsavida.com/es/dancepedia/tamborito/",
+              "sourceUrl": "https://www.youtube.com/watch?v=q_JNHULexyA",
               "language": "es"
             }
           ],
@@ -7022,7 +7022,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Registro didáctico de ritmos panameños",
               "youtubeId": "_OCZiVIgXt8",
               "source": "Ejemplo identificado como Tambor Norte en material didáctico sobre ritmos y danzas de Panamá.",
-              "sourceUrl": "https://pdfcoffee.com/ritmos-latinoamericanospdf-5-pdf-free.html",
+              "sourceUrl": "https://www.youtube.com/watch?v=_OCZiVIgXt8",
               "language": "es"
             }
           ],
@@ -7062,7 +7062,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "CumbieroPanama",
               "youtubeId": "4g7tITdznrQ",
               "source": "Folclore panameño · Provincia de Darién.",
-              "sourceUrl": "https://www.salsavida.com/es/dancepedia/tamborito/",
+              "sourceUrl": "https://www.youtube.com/watch?v=4g7tITdznrQ",
               "language": "es"
             }
           ],
@@ -7102,7 +7102,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "FILMACIONES ALBERTO",
               "youtubeId": "j1i-AGTRcT4",
               "source": "Registro de fiesta tradicional en Santiago de Veraguas.",
-              "sourceUrl": "https://www.salsavida.com/es/dancepedia/tamborito/",
+              "sourceUrl": "https://www.youtube.com/watch?v=j1i-AGTRcT4",
               "language": "es"
             }
           ],
@@ -8995,7 +8995,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Silvan Galvão",
               "youtubeId": "a-NdeTWT93Q",
               "source": "Selección educativa de carimbós del Pará. La clasificación específica como praieiro queda sujeta a validación regional.",
-              "sourceUrl": "https://fruturos.museudoamanha.org.br/wp-content/uploads/2022/07/FRUTUROS-EDUCATIVO_3a6.pdf",
+              "sourceUrl": "https://www.youtube.com/watch?v=a-NdeTWT93Q",
               "language": "pt-BR"
             },
             {
@@ -9003,7 +9003,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Suraras do Tapajós",
               "youtubeId": "r8xQjqCG-c8",
               "source": "Selección educativa de carimbós del Pará; agrupación de mujeres indígenas del Tapajós.",
-              "sourceUrl": "https://fruturos.museudoamanha.org.br/wp-content/uploads/2022/07/FRUTUROS-EDUCATIVO_3a6.pdf",
+              "sourceUrl": "https://www.youtube.com/watch?v=r8xQjqCG-c8",
               "language": "pt-BR"
             }
           ],
@@ -9043,7 +9043,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Registro educativo de la Universidade Federal de Minas Gerais",
               "youtubeId": "x1hEInd4nhE",
               "source": "Material pedagógico que identifica el carimbó pastoril como expresión de Soure, isla de Marajó.",
-              "sourceUrl": "https://repositorio.ufmg.br/server/api/core/bitstreams/addb2781-05ad-42a6-af13-af34cc0d6818/content",
+              "sourceUrl": "https://www.youtube.com/watch?v=x1hEInd4nhE",
               "language": "pt-BR"
             }
           ],
@@ -9264,7 +9264,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Jongo da Serrinha",
               "youtubeId": "aSxf99pcZxQ",
               "source": "Recurso educativo de la Prefeitura do Rio sobre las tradiciones del jongo.",
-              "sourceUrl": "https://educacao.prefeitura.rio/wp-content/uploads/sites/42/2022/06/Circular-E_SUBE_CPI_N_02_2022.pdf",
+              "sourceUrl": "https://www.youtube.com/watch?v=aSxf99pcZxQ",
               "language": "pt-BR"
             }
           ],
@@ -9380,7 +9380,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Mestre Assis Calixto",
               "youtubeId": "Za4uXhkvcAI",
               "source": "Catálogo de Patrimônio Vivo de Pernambuco.",
-              "sourceUrl": "https://fliphtml5.com/rabfh/haku/Catalogo_PV_2016-2021/",
+              "sourceUrl": "https://www.youtube.com/watch?v=Za4uXhkvcAI",
               "language": "pt-BR"
             }
           ],
@@ -9480,7 +9480,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "channel": "Lia de Itamaracá Oficial",
               "youtubeId": "8QlYLKAUmKA",
               "source": "Referencia educativa y documental sobre la tradición de ciranda de Pernambuco.",
-              "sourceUrl": "https://embed-rech-01.dialog.cm/editoraftd/docs/a_conquista_arte_volume_2",
+              "sourceUrl": "https://www.youtube.com/watch?v=8QlYLKAUmKA",
               "language": "pt-BR"
             }
           ],
