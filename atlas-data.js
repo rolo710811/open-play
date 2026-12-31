@@ -7191,7 +7191,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Cultura · Argentina.gob.ar",
               "url": "https://cultura.gob.ar/que-conocemos-acerca-de-nuestras-danzas-8433/"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A chacarera variant with a shorter musical and choreographic structure than the double form, performed at gatherings and Argentine folk peñas.",
+              "history": "Chacarera simple is one of the most widespread forms of the Santiago del Estero repertoire. Its compact structure alternates introduction, verses, refrain and dance sections, leaving room for zapateo and zarandeo.",
+              "origin": "Santiago del Estero and northwestern Argentina, within the regional criollo tradition.",
+              "evolution": "It spread from rural gatherings and local festivals to peñas, festivals and national recordings. Modern composers and ensembles have expanded its arrangements while retaining its dance pattern.",
+              "characteristics": "Shorter form, alternating instrumental and sung sections, chacarera rhythm, turns and footwork by an independent couple.",
+              "instruments": "Guitar, bombo legüero, voice and, in contemporary arrangements, violin, bass and piano.",
+              "roots": "Criollo dances of northwestern Argentina, copla and rural song, zapateo and zarandeo practices."
+            },
+            "it": {
+              "description": "Variante della chacarera con struttura musicale e coreografica più breve rispetto alla forma doppia, eseguita in incontri e peñas folkloriche argentine.",
+              "history": "La chacarera simple è una delle forme più diffuse del repertorio santiagueño. La sua struttura breve alterna introduzione, strofe, ritornello e sezioni di danza, lasciando spazio a zapateo e zarandeo.",
+              "origin": "Santiago del Estero e nord-ovest argentino, nella tradizione criolla regionale.",
+              "evolution": "Si diffuse dagli incontri rurali e dalle feste locali a peñas, festival e registrazioni nazionali. Compositori e gruppi moderni hanno ampliato gli arrangiamenti senza abbandonare il suo schema di danza.",
+              "characteristics": "Forma più breve, alternanza di sezioni strumentali e cantate, ritmo di chacarera, giri e zapateo di coppia indipendente.",
+              "instruments": "Chitarra, bombo legüero, voce e, negli arrangiamenti contemporanei, violino, basso e pianoforte.",
+              "roots": "Danze criollas del nord-ovest argentino, copla e canto contadino, pratiche di zapateo e zarandeo."
+            },
+            "fr": {
+              "description": "Variante de chacarera à structure musicale et chorégraphique plus courte que la forme double, jouée lors de réunions et de peñas folkloriques argentines.",
+              "history": "La chacarera simple est l’une des formes les plus répandues du répertoire de Santiago del Estero. Sa structure brève alterne introduction, couplets, refrain et sections de danse, avec un espace pour le zapateo et le zarandeo.",
+              "origin": "Santiago del Estero et nord-ouest de l’Argentine, dans la tradition criolla régionale.",
+              "evolution": "Elle s’est diffusée des réunions rurales et fêtes locales vers les peñas, festivals et enregistrements nationaux. Les compositeurs et ensembles modernes ont élargi les arrangements sans abandonner son motif de danse.",
+              "characteristics": "Forme plus courte, alternance de sections instrumentales et chantées, rythme de chacarera, tours et zapateo d’un couple indépendant.",
+              "instruments": "Guitare, bombo legüero, voix et, dans les arrangements contemporains, violon, basse et piano.",
+              "roots": "Danses criollas du nord-ouest argentin, copla et chant rural, pratiques de zapateo et zarandeo."
+            },
+            "pt-BR": {
+              "description": "Variante de chacarera com estrutura musical e coreográfica mais curta que a forma dupla, executada em encontros e peñas folclóricas argentinas.",
+              "history": "A chacarera simple é uma das formas mais difundidas do repertório de Santiago del Estero. Sua estrutura breve alterna introdução, estrofes, refrão e seções de dança, com espaço para zapateo e zarandeo.",
+              "origin": "Santiago del Estero e noroeste argentino, dentro da tradição criolla regional.",
+              "evolution": "Difundiu-se de encontros rurais e festas locais para peñas, festivais e gravações nacionais. Compositores e conjuntos modernos ampliaram os arranjos sem abandonar seu padrão de dança.",
+              "characteristics": "Forma mais curta, alternância de seções instrumentais e cantadas, ritmo de chacarera, voltas e zapateo de casal independente.",
+              "instruments": "Violão, bombo legüero, voz e, em arranjos contemporâneos, violino, baixo e piano.",
+              "roots": "Danças criollas do noroeste argentino, copla e canção rural, práticas de zapateo e zarandeo."
+            },
+            "de": {
+              "description": "Chacarera-Variante mit kürzerer musikalischer und tänzerischer Struktur als die doppelte Form, gespielt bei Treffen und argentinischen Folklore-Peñas.",
+              "history": "Chacarera simple ist eine der am weitesten verbreiteten Formen des Repertoires von Santiago del Estero. Ihre kompakte Struktur wechselt zwischen Einleitung, Strophen, Refrain und Tanzabschnitten und lässt Raum für Zapateo und Zarandeo.",
+              "origin": "Santiago del Estero und Nordwestargentinien innerhalb der regionalen Criollo-Tradition.",
+              "evolution": "Sie verbreitete sich von ländlichen Treffen und lokalen Festen zu Peñas, Festivals und landesweiten Aufnahmen. Moderne Komponisten und Ensembles erweiterten die Arrangements, ohne das Tanzmuster aufzugeben.",
+              "characteristics": "Kürzere Form, Wechsel von Instrumental- und Gesangsabschnitten, Chacarera-Rhythmus, Drehungen und Zapateo eines eigenständigen Tanzpaares.",
+              "instruments": "Gitarre, Bombo legüero, Gesang und in zeitgenössischen Arrangements Violine, Bass und Klavier.",
+              "roots": "Criollo-Tänze Nordwestargentiniens, Copla und ländliches Lied sowie Zapateo- und Zarandeo-Praktiken."
+            }
+          }
         },
         {
           "id": "chacarera-doble",
@@ -7226,7 +7273,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Cultura · Argentina.gob.ar",
               "url": "https://cultura.gob.ar/que-conocemos-acerca-de-nuestras-danzas-8433/"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A longer chacarera form than the simple variant, with repeated and expanded musical and choreographic sections.",
+              "history": "Chacarera doble preserves the rhythmic pattern and dance logic of the simple form but extends the musical journey through repetitions and longer sections. Its structure allows more instrumental and choreographic development.",
+              "origin": "Santiago del Estero and Argentine northwestern folk circuits.",
+              "evolution": "Chacarera doble became established in ensemble repertoires, peñas and festivals during the twentieth century. Arrangements may add instrumental introductions, solos and variations while retaining its dance character.",
+              "characteristics": "Longer than the simple form, with repeated parts, expanded refrains and instrumental sections, plus turns, zapateo and zarandeo.",
+              "instruments": "Guitar, bombo legüero, violin and voices; modern versions may add bass, piano and other instruments.",
+              "roots": "Traditional chacarera, criollo dances of northwestern Argentina and rural dance repertoires."
+            },
+            "it": {
+              "description": "Forma di chacarera più estesa rispetto alla variante simple, con ripetizioni e sviluppo ampliato delle sezioni musicali e coreografiche.",
+              "history": "La chacarera doble conserva il pattern ritmico e la logica di danza della forma simple, ma amplia il percorso musicale attraverso ripetizioni e sezioni più lunghe. La struttura consente un maggiore sviluppo strumentale e coreografico.",
+              "origin": "Santiago del Estero e circuiti folklorici del nord-ovest argentino.",
+              "evolution": "La chacarera doble si consolidò nei repertori dei gruppi, nelle peñas e nei festival durante il XX secolo. Gli arrangiamenti possono includere introduzioni strumentali, assoli e variazioni senza alterare il carattere di danza.",
+              "characteristics": "Durata maggiore rispetto alla simple, ripetizione delle parti, sviluppo dei ritornelli e sezioni strumentali, con giri, zapateo e zarandeo.",
+              "instruments": "Chitarra, bombo legüero, violino e voci; le versioni moderne aggiungono basso, pianoforte e altri strumenti.",
+              "roots": "Chacarera tradizionale, danze criollas del nord-ovest argentino e repertori di ballo contadino."
+            },
+            "fr": {
+              "description": "Forme de chacarera plus longue que la variante simple, avec répétition et développement élargi des sections musicales et chorégraphiques.",
+              "history": "La chacarera doble conserve le motif rythmique et la logique de danse de la forme simple, mais prolonge le parcours musical par des répétitions et des sections plus longues. Sa structure permet un développement instrumental et chorégraphique plus important.",
+              "origin": "Santiago del Estero et circuits folkloriques du nord-ouest argentin.",
+              "evolution": "La chacarera doble s’est consolidée dans les répertoires des ensembles, les peñas et les festivals au XXe siècle. Les arrangements peuvent intégrer introductions instrumentales, solos et variations sans modifier son caractère dansant.",
+              "characteristics": "Durée supérieure à la forme simple, répétition des parties, refrains et sections instrumentales développés, avec tours, zapateo et zarandeo.",
+              "instruments": "Guitare, bombo legüero, violon et voix ; les versions modernes ajoutent basse, piano et autres instruments.",
+              "roots": "Chacarera traditionnelle, danses criollas du nord-ouest argentin et répertoires de danse rurale."
+            },
+            "pt-BR": {
+              "description": "Forma de chacarera mais extensa que a variante simple, com repetição e desenvolvimento ampliado de suas seções musicais e coreográficas.",
+              "history": "A chacarera doble preserva o padrão rítmico e a lógica de dança da forma simple, mas amplia o percurso musical por meio de repetições e seções mais longas. Sua forma permite maior desenvolvimento instrumental e coreográfico.",
+              "origin": "Santiago del Estero e circuitos folclóricos do noroeste argentino.",
+              "evolution": "A chacarera doble consolidou-se nos repertórios de conjuntos, peñas e festivais durante o século XX. Seus arranjos podem incluir introduções instrumentais, solos e variações sem alterar o caráter de dança.",
+              "characteristics": "Duração maior que a forma simple, repetição de partes, desenvolvimento de refrões e seções instrumentais, com voltas, zapateo e zarandeo.",
+              "instruments": "Violão, bombo legüero, violino e vozes; versões modernas podem acrescentar baixo, piano e outros instrumentos.",
+              "roots": "Chacarera tradicional, danças criollas do noroeste argentino e repertórios de dança rural."
+            },
+            "de": {
+              "description": "Längere Chacarera-Form als die einfache Variante, mit Wiederholungen und erweiterten musikalischen und tänzerischen Abschnitten.",
+              "history": "Chacarera doble bewahrt das Rhythmusmuster und die Tanzlogik der einfachen Form, erweitert den musikalischen Ablauf jedoch durch Wiederholungen und längere Abschnitte. Die Struktur ermöglicht eine stärkere instrumentale und tänzerische Entwicklung.",
+              "origin": "Santiago del Estero und argentinische Folklorekreise des Nordwestens.",
+              "evolution": "Chacarera doble etablierte sich im 20. Jahrhundert in Ensemble-Repertoires, Peñas und Festivals. Arrangements können instrumentale Einleitungen, Soli und Variationen enthalten, ohne den Tanzcharakter aufzugeben.",
+              "characteristics": "Länger als die einfache Form, mit wiederholten Teilen, erweiterten Refrains und Instrumentalabschnitten sowie Drehungen, Zapateo und Zarandeo.",
+              "instruments": "Gitarre, Bombo legüero, Violine und Gesang; moderne Fassungen ergänzen Bass, Klavier und weitere Instrumente.",
+              "roots": "Traditionelle Chacarera, Criollo-Tänze Nordwestargentiniens und ländliche Tanzrepertoires."
+            }
+          }
         },
         {
           "id": "gato-argentino",
@@ -7269,12 +7363,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Cultura · Argentina.gob.ar",
               "url": "https://cultura.gob.ar/que-conocemos-acerca-de-nuestras-danzas-8433/"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A lively criollo partner dance found in different regions of Argentina and related to chacarera through rhythmic patterns and choreography.",
+              "history": "Gato argentino belongs to the family of independent partner dances that circulated throughout Argentina during the nineteenth and twentieth centuries. It is related to chacarera through rhythmic patterns and choreography involving turns, zapateo and zarandeo, while retaining its own form.",
+              "origin": "Criollo traditions of central and northwestern Argentina, with regional variants.",
+              "evolution": "Gato spread through rural settings, popular dance halls, peñas and folk stages. Regional variants retain differences in tempo, coplas and dance figures.",
+              "characteristics": "Lively independent partner dance with turns, spins, zapateo and zarandeo; short, repetitive musical structure.",
+              "instruments": "Guitar, bombo legüero, violin and voice.",
+              "roots": "Criollo dances of the Río de la Plata and Argentina’s interior, guitar repertoire and rural copla."
+            },
+            "it": {
+              "description": "Danza criolla vivace di coppia sciolta, diffusa in diverse regioni dell’Argentina e imparentata con la chacarera per pattern ritmici e coreografia.",
+              "history": "Il gato argentino appartiene alla famiglia delle danze criollas di coppia sciolta che circolarono in Argentina nel XIX e XX secolo. È collegato alla chacarera per i pattern ritmici e la coreografia con giri, zapateo e zarandeo, pur mantenendo una forma propria.",
+              "origin": "Tradizione criolla dell’Argentina centrale e nord-occidentale, con varianti regionali.",
+              "evolution": "Il gato si diffuse in ambiti rurali, sale popolari, peñas e palchi folklorici. Le varianti regionali mantengono differenze di tempo, coplas e figure di danza.",
+              "characteristics": "Danza vivace di coppia sciolta, con giri, rotazioni, zapateo e zarandeo; struttura musicale breve e ripetitiva.",
+              "instruments": "Chitarra, bombo legüero, violino e voce.",
+              "roots": "Danze criollas rioplatensi e dell’interno argentino, repertorio chitarristico e copla contadina."
+            },
+            "fr": {
+              "description": "Danse criolla vive en couple indépendant, répandue dans différentes régions d’Argentine et apparentée à la chacarera par ses motifs rythmiques et sa chorégraphie.",
+              "history": "Le gato argentino appartient à la famille des danses criollas en couple indépendant qui ont circulé en Argentine aux XIXe et XXe siècles. Il est lié à la chacarera par ses motifs rythmiques et sa chorégraphie de tours, zapateo et zarandeo, tout en conservant une forme propre.",
+              "origin": "Tradition criolla du centre et du nord-ouest de l’Argentine, avec des variantes régionales.",
+              "evolution": "Le gato s’est diffusé dans les milieux ruraux, les salles populaires, les peñas et les scènes folkloriques. Ses variantes régionales conservent des différences de tempo, de coplas et de figures de danse.",
+              "characteristics": "Danse vive en couple indépendant, avec tours, rotations, zapateo et zarandeo ; structure musicale brève et répétitive.",
+              "instruments": "Guitare, bombo legüero, violon et voix.",
+              "roots": "Danses criollas du Río de la Plata et de l’intérieur argentin, répertoire de guitare et copla rurale."
+            },
+            "pt-BR": {
+              "description": "Dança criolla animada de casal solto, difundida por diferentes regiões da Argentina e aparentada à chacarera por seus padrões rítmicos e sua coreografia.",
+              "history": "O gato argentino pertence à família de danças criollas de casal solto que circularam pela Argentina durante os séculos XIX e XX. Relaciona-se à chacarera por padrões rítmicos e coreografia com voltas, zapateo e zarandeo, mas mantém forma própria.",
+              "origin": "Tradição criolla do centro e noroeste argentino, com variantes regionais.",
+              "evolution": "O gato difundiu-se em ambientes rurais, salões populares, peñas e palcos folclóricos. Suas variantes regionais mantêm diferenças de andamento, coplas e figuras de dança.",
+              "characteristics": "Dança vivaz de casal solto, com voltas, giros, zapateo e zarandeo; estrutura musical curta e repetitiva.",
+              "instruments": "Violão, bombo legüero, violino e voz.",
+              "roots": "Danças criollas do Rio da Prata e do interior argentino, repertório de violão e copla rural."
+            },
+            "de": {
+              "description": "Lebhafter Criollo-Paartanz, der in verschiedenen Regionen Argentiniens verbreitet ist und durch Rhythmusmuster und Choreografie mit Chacarera verwandt ist.",
+              "history": "Gato argentino gehört zur Familie eigenständiger Criollo-Paartänze, die im 19. und 20. Jahrhundert in Argentinien verbreitet waren. Er ist durch Rhythmusmuster und eine Choreografie mit Drehungen, Zapateo und Zarandeo mit Chacarera verbunden, besitzt jedoch eine eigene Form.",
+              "origin": "Criollo-Tradition Zentral- und Nordwestargentiniens mit regionalen Varianten.",
+              "evolution": "Gato verbreitete sich in ländlichen Milieus, populären Tanzsälen, Peñas und Folkloreveranstaltungen. Regionale Varianten bewahren Unterschiede bei Tempo, Coplas und Tanzfiguren.",
+              "characteristics": "Lebhafter eigenständiger Paartanz mit Drehungen, Zapateo und Zarandeo; kurze, wiederholende Musikstruktur.",
+              "instruments": "Gitarre, Bombo legüero, Violine und Gesang.",
+              "roots": "Criollo-Tänze des Río de la Plata und des argentinischen Binnenlands, Gitarrenrepertoire und ländliche Copla."
+            }
+          }
         }
       ],
       "history": "La chacarera es una danza, un ritmo y una forma de canción folclórica asociada especialmente a Santiago del Estero y al noroeste argentino. Su historia se transmite en prácticas comunitarias, peñas, reuniones familiares y festividades. Sus orígenes exactos no están completamente establecidos; la tradición combina elementos criollos y regionales y forma parte de la identidad cultural santiagueña.",
       "evolution": "La chacarera se difundió desde ámbitos locales hacia escenarios nacionales durante el siglo XX, con recopiladores, músicos y compañías folclóricas como las de Andrés Chazarreta. Se desarrollaron formas simples, dobles, truncas y otras variantes coreográficas y musicales, además de repertorios de concierto y nuevas composiciones.",
-      "characteristics": "Danza de pareja suelta e independiente, con vueltas, giros, zapateo y zarandeo. La música alterna secciones instrumentales y cantadas, con acentos rítmicos característicos y espacio para el diálogo entre guitarra, bombo y voz.",
+      "characteristics": "Danza de pareja suelta e independiente, con vueltas, giros, zapateo y zarandeo. La música alterna secciones instrumentales y cantadas, con acentos rítmicos característicos y diálogo entre guitarra, bombo y voz.",
       "sources": [
         {
           "title": "Chacarera",
@@ -7286,7 +7427,55 @@ window.OPENPLAY_SOUND_ATLAS = {
           "publisher": "Cultura · Argentina.gob.ar",
           "url": "https://cultura.gob.ar/que-conocemos-acerca-de-nuestras-danzas-8433/"
         }
-      ]
+      ],
+      "description": "Danza, ritmo y forma de canción folklórica del centro-norte argentino, especialmente vinculada a Santiago del Estero y a la vida comunitaria de peñas y festividades.",
+      "translations": {
+        "en": {
+          "description": "A folk dance, rhythm and song form from north-central Argentina, especially associated with Santiago del Estero and community gatherings, peñas and festivals.",
+          "history": "Chacarera is a dance, rhythm and folk-song form especially associated with Santiago del Estero and northwestern Argentina. Its history is carried through community practices, peñas, family gatherings and festivals. Its exact origins are not fully established; the tradition combines criollo and regional elements and is part of Santiago del Estero’s cultural identity.",
+          "origin": "Northwestern and north-central Argentina.",
+          "evolution": "During the twentieth century, chacarera moved from local settings to national stages through collectors, musicians and folk companies such as those led by Andrés Chazarreta. Simple, double, truncated and other choreographic and musical forms developed, alongside concert repertoires and new compositions.",
+          "characteristics": "An independent partner dance with turns, spins, zapateo footwork and zarandeo movements. Music alternates instrumental and sung sections, with characteristic rhythmic accents and dialogue among guitar, bombo and voice.",
+          "instruments": "Guitar, bombo legüero and violin.",
+          "roots": "Criollo and mestizo traditions of Argentine folklore."
+        },
+        "it": {
+          "description": "Danza, ritmo e forma di canzone folklorica dell’Argentina centro-settentrionale, legata soprattutto a Santiago del Estero e agli incontri comunitari, alle peñas e alle feste.",
+          "history": "La chacarera è una danza, un ritmo e una forma di canzone folklorica associata soprattutto a Santiago del Estero e al nord-ovest argentino. La sua storia si trasmette attraverso pratiche comunitarie, peñas, riunioni familiari e festività. Le origini esatte non sono del tutto definite; la tradizione combina elementi criollos e regionali e fa parte dell’identità culturale santiagueña.",
+          "origin": "Nord-ovest e centro-nord dell’Argentina.",
+          "evolution": "Nel XX secolo la chacarera passò dagli ambiti locali ai palchi nazionali grazie a raccoglitori, musicisti e compagnie folkloriche come quelle di Andrés Chazarreta. Si svilupparono forme semplici, doppie, troncate e altre varianti coreografiche e musicali, oltre a repertori da concerto e nuove composizioni.",
+          "characteristics": "Danza di coppia sciolta e indipendente, con giri, rotazioni, zapateo e zarandeo. La musica alterna sezioni strumentali e cantate, con accenti ritmici caratteristici e dialogo tra chitarra, bombo e voce.",
+          "instruments": "Chitarra, bombo legüero e violino.",
+          "roots": "Tradizioni criollas e meticce del folklore argentino."
+        },
+        "fr": {
+          "description": "Danse, rythme et forme de chanson folklorique du centre-nord de l’Argentine, particulièrement liés à Santiago del Estero et aux rencontres communautaires, peñas et fêtes.",
+          "history": "La chacarera est une danse, un rythme et une forme de chanson folklorique associés surtout à Santiago del Estero et au nord-ouest de l’Argentine. Son histoire se transmet par les pratiques communautaires, les peñas, les réunions familiales et les fêtes. Ses origines exactes ne sont pas entièrement établies ; la tradition associe des éléments criollos et régionaux et fait partie de l’identité culturelle de Santiago del Estero.",
+          "origin": "Nord-ouest et centre-nord de l’Argentine.",
+          "evolution": "Au XXe siècle, la chacarera est passée des contextes locaux aux scènes nationales grâce aux collecteurs, musiciens et compagnies folkloriques comme celles d’Andrés Chazarreta. Des formes simples, doubles, tronquées et d’autres variantes chorégraphiques et musicales se sont développées, ainsi que des répertoires de concert et de nouvelles compositions.",
+          "characteristics": "Danse de couple indépendante, avec tours, rotations, zapateo et zarandeo. La musique alterne sections instrumentales et chantées, avec des accents rythmiques caractéristiques et un dialogue entre guitare, bombo et voix.",
+          "instruments": "Guitare, bombo legüero et violon.",
+          "roots": "Traditions criollas et métisses du folklore argentin."
+        },
+        "pt-BR": {
+          "description": "Dança, ritmo e forma de canção folclórica do centro-norte argentino, especialmente ligada a Santiago del Estero e a encontros comunitários, peñas e festividades.",
+          "history": "A chacarera é uma dança, um ritmo e uma forma de canção folclórica associada especialmente a Santiago del Estero e ao noroeste argentino. Sua história é transmitida em práticas comunitárias, peñas, reuniões familiares e festividades. Suas origens exatas não estão totalmente estabelecidas; a tradição combina elementos criollos e regionais e faz parte da identidade cultural de Santiago del Estero.",
+          "origin": "Noroeste e centro-norte da Argentina.",
+          "evolution": "Durante o século XX, a chacarera passou de contextos locais aos palcos nacionais por meio de pesquisadores, músicos e companhias folclóricas como as de Andrés Chazarreta. Desenvolveram-se formas simples, duplas, truncas e outras variantes coreográficas e musicais, além de repertórios de concerto e novas composições.",
+          "characteristics": "Dança de casal solto e independente, com voltas, giros, zapateo e zarandeo. A música alterna seções instrumentais e cantadas, com acentos rítmicos característicos e diálogo entre violão, bombo e voz.",
+          "instruments": "Violão, bombo legüero e violino.",
+          "roots": "Tradições criollas e mestiças do folclore argentino."
+        },
+        "de": {
+          "description": "Volkstanz, Rhythmus und Liedform aus dem zentralen Norden Argentiniens, besonders verbunden mit Santiago del Estero sowie gemeinschaftlichen Treffen, Peñas und Festen.",
+          "history": "Chacarera ist Tanz, Rhythmus und Volksliedform, die besonders mit Santiago del Estero und dem Nordwesten Argentiniens verbunden ist. Ihre Geschichte wird durch gemeinschaftliche Praktiken, Peñas, Familientreffen und Feste weitergegeben. Die genauen Ursprünge sind nicht vollständig geklärt; die Tradition verbindet Criollo- und regionale Elemente und gehört zur kulturellen Identität von Santiago del Estero.",
+          "origin": "Nordwesten und zentraler Norden Argentiniens.",
+          "evolution": "Im 20. Jahrhundert gelangte Chacarera durch Sammler, Musiker und Folkloregruppen wie jene von Andrés Chazarreta aus lokalen Zusammenhängen auf nationale Bühnen. Es entwickelten sich einfache, doppelte, verkürzte und weitere choreografische und musikalische Formen sowie Konzertrepertoires und neue Kompositionen.",
+          "characteristics": "Eigenständiger Paartanz mit Drehungen, Wendungen, Zapateo und Zarandeo. Die Musik wechselt zwischen Instrumental- und Gesangsabschnitten, mit charakteristischen rhythmischen Akzenten und Dialog zwischen Gitarre, Bombo und Stimme.",
+          "instruments": "Gitarre, Bombo legüero und Violine.",
+          "roots": "Criollo- und Mestizen-Traditionen der argentinischen Folklore."
+        }
+      }
     },
     {
       "id": "candombe",
