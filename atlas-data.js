@@ -146,10 +146,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Mambo Inn",
-              "artist": "Mario Bauzá",
+              "artist": "Machito (composición de Mario Bauzá)",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Mambo%20Inn%20Mario%20Bauz%C3%A1"
+              "sourceUrl": "https://www.youtube.com/watch?v=z2CqMPwmOqc",
+              "youtubeId": "z2CqMPwmOqc"
             },
             {
               "title": "Mambo Mucho Mambo",
@@ -228,11 +229,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/results?search_query=La%20pol%C3%A9mica%20Los%20Papines"
             },
             {
-              "title": "Yambú",
-              "artist": "Grupo Yoruba Andabo",
+              "title": "María Belén (yambú)",
+              "artist": "Yoruba Andabo",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Yamb%C3%BA%20Grupo%20Yoruba%20Andabo"
+              "sourceUrl": "https://www.youtube.com/watch?v=c1wEZrV-qjg",
+              "youtubeId": "c1wEZrV-qjg"
             },
             {
               "title": "Congo yambumba",
@@ -379,11 +381,12 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Aportan patrones de percusión, canto responsorial y expresiones rítmicas vinculadas a la identidad musical puertorriqueña.",
           "videos": [
             {
-              "title": "Bámbulae sea allá",
-              "artist": "Tradicional puertorriqueña",
+              "title": "Bámbulae",
+              "artist": "Plena Libre",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=B%C3%A1mbulae%20sea%20all%C3%A1%20Tradicional%20puertorrique%C3%B1a"
+              "sourceUrl": "https://www.youtube.com/watch?v=0B9u7FDv-jc",
+              "youtubeId": "0B9u7FDv-jc"
             },
             {
               "title": "Ola de la mar",
