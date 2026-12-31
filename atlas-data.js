@@ -9334,6 +9334,33 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Canal oficial del artista; versión de un clásico vallenato de aire paseo.",
               "sourceUrl": "https://www.youtube.com/watch?v=Nmb80HXWsFQ",
               "language": "es"
+            },
+            {
+              "title": "Cabellos largos",
+              "artist": "Vallenato tradicional",
+              "channel": "The Orchard Enterprises / repertorio educativo de aires vallenatos",
+              "youtubeId": "LIoatkTosIc",
+              "source": "Repertorio pedagógico que identifica esta grabación dentro del aire paseo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=LIoatkTosIc",
+              "language": "es"
+            },
+            {
+              "title": "Corazón abandonado",
+              "artist": "Vallenato tradicional",
+              "channel": "The Orchard Enterprises / repertorio educativo de aires vallenatos",
+              "youtubeId": "xwpYKiRzA2M",
+              "source": "Repertorio pedagógico que identifica esta grabación dentro del aire paseo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=xwpYKiRzA2M",
+              "language": "es"
+            },
+            {
+              "title": "La yerbita",
+              "artist": "Vallenato tradicional",
+              "channel": "The Orchard Enterprises / repertorio educativo de aires vallenatos",
+              "youtubeId": "fSzuReD23OU",
+              "source": "Repertorio pedagógico que identifica esta grabación dentro del aire paseo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=fSzuReD23OU",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -9534,6 +9561,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "KZDDaAy88DM",
               "source": "Canal verificado de Discos Fuentes; la descripción identifica la obra como son vallenato.",
               "sourceUrl": "https://www.youtube.com/watch?v=KZDDaAy88DM",
+              "language": "es"
+            },
+            {
+              "title": "Ojos verdes",
+              "artist": "Vallenato tradicional",
+              "channel": "The Orchard Enterprises / repertorio educativo de aires vallenatos",
+              "youtubeId": "tcUdGDaZgoA",
+              "source": "Repertorio pedagógico que identifica esta grabación dentro del aire son.",
+              "sourceUrl": "https://www.youtube.com/watch?v=tcUdGDaZgoA",
+              "language": "es"
+            },
+            {
+              "title": "Jaime Molina",
+              "artist": "Carlos Vives",
+              "channel": "The Orchard Enterprises / repertorio educativo de aires vallenatos",
+              "youtubeId": "1PLU4rDLV88",
+              "source": "Repertorio pedagógico que identifica esta interpretación como ejemplo del aire son.",
+              "sourceUrl": "https://www.youtube.com/watch?v=1PLU4rDLV88",
               "language": "es"
             }
           ],
