@@ -37,7 +37,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Trío Matamoros",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Son%20de%20la%20loma%20Tr%C3%ADo%20Matamoros"
+              "sourceUrl": "https://www.youtube.com/watch?v=gsKQalDu4VU",
+              "youtubeId": "gsKQalDu4VU"
             },
             {
               "title": "Suavecito",
@@ -97,7 +98,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Septeto Nacional de Ignacio Piñeiro",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=%C3%89chale%20salsita%20Septeto%20Nacional%20de%20Ignacio%20Pi%C3%B1eiro"
+              "sourceUrl": "https://www.youtube.com/watch?v=PwqxsKgi5j0",
+              "youtubeId": "PwqxsKgi5j0"
             },
             {
               "title": "El adiós de este momento",
@@ -279,49 +281,56 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Joe Quijano",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=La%20pachanga%20se%20baila%20as%C3%AD%20Joe%20Quijano"
+              "sourceUrl": "https://www.youtube.com/watch?v=XDwqnvU_RvA",
+              "youtubeId": "XDwqnvU_RvA"
             },
             {
               "title": "El güiro de Macorina",
               "artist": "Johnny Pacheco y su Charanga",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20g%C3%BCiro%20de%20Macorina%20Johnny%20Pacheco%20y%20su%20Charanga"
+              "sourceUrl": "https://www.youtube.com/watch?v=EYX-XHsNGVc",
+              "youtubeId": "EYX-XHsNGVc"
             },
             {
               "title": "El chéchere",
               "artist": "Johnny Pacheco y Pete Conde Rodríguez",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20ch%C3%A9chere%20Johnny%20Pacheco%20y%20Pete%20Conde%20Rodr%C3%ADguez"
+              "sourceUrl": "https://www.youtube.com/watch?v=BQbD5W_4n0o",
+              "youtubeId": "BQbD5W_4n0o"
             },
             {
               "title": "Con su bataola",
               "artist": "Johnny Pacheco y su Charanga",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Con%20su%20bataola%20Johnny%20Pacheco%20y%20su%20Charanga"
+              "sourceUrl": "https://www.youtube.com/watch?v=ir-sM9GozL0",
+              "youtubeId": "ir-sM9GozL0"
             },
             {
               "title": "Sabroso como el guarapo",
               "artist": "Johnny Pacheco y Elliot Romero",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Sabroso%20como%20el%20guarapo%20Johnny%20Pacheco%20y%20Elliot%20Romero"
+              "sourceUrl": "https://www.youtube.com/watch?v=YyJXazYR5-k",
+              "youtubeId": "YyJXazYR5-k"
             },
             {
               "title": "La rueda",
               "artist": "Manolín Morel",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=La%20rueda%20Manol%C3%ADn%20Morel"
+              "sourceUrl": "https://www.youtube.com/watch?v=Cl-xrJfP4n8",
+              "youtubeId": "Cl-xrJfP4n8"
             },
             {
               "title": "Ponte en la bola",
               "artist": "Manolín Morel",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Ponte%20en%20la%20bola%20Manol%C3%ADn%20Morel"
+              "sourceUrl": "https://www.youtube.com/watch?v=1LqsLN8AGYg",
+              "youtubeId": "1LqsLN8AGYg"
             },
             {
               "title": "Vuelvo a vivir, vuelvo a cantar",
@@ -445,7 +454,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Wilson Choperena y Juan Bautista Madera",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=La%20pollera%20color%C3%A1%20Wilson%20Choperena%20y%20Juan%20Bautista%20Madera"
+              "sourceUrl": "https://www.youtube.com/watch?v=ePsvyjinsJg",
+              "youtubeId": "ePsvyjinsJg"
             },
             {
               "title": "La múcura",
@@ -596,7 +606,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Pete Rodríguez",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=I%20Like%20It%20Like%20That%20Pete%20Rodr%C3%ADguez"
+              "sourceUrl": "https://www.youtube.com/watch?v=DGuViX8X0aE",
+              "youtubeId": "DGuViX8X0aE"
             },
             {
               "title": "Micaela",
