@@ -158,6 +158,7 @@ jobs:
             passed: results.length - failed.length,
             failed: failed.length,
             metadataTitleMismatches: mismatches.length,
+            metadataEndpointIssues: results.filter(result => result.oembedStatus !== 200).length,
             failures: failed,
             mismatches
           };
