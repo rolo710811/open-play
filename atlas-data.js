@@ -1221,6 +1221,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Video oficial de ChocQuibTown con Ñejo; Sony Music describe su fusión de salsa, rumba y sonido urbano del Pacífico.",
               "sourceUrl": "https://www.youtube.com/watch?v=q6sPuZkLlHk",
               "language": "es"
+            },
+            {
+              "title": "El Semáforo",
+              "artist": "3D Corazones ft. Casanova",
+              "channel": "Luis Fernando Castaño Arias",
+              "youtubeId": "xOSsDJ4STd0",
+              "source": "Video de 3D Corazones con Casanova; tema documentado en repertorios tempranos de salsa choke.",
+              "sourceUrl": "https://www.youtube.com/watch?v=xOSsDJ4STd0",
+              "language": "es"
+            },
+            {
+              "title": "Cucha Cucha",
+              "artist": "La Gente Pesada",
+              "channel": "Dj Sammy Barbosa",
+              "youtubeId": "jAdQk9cxXWc",
+              "source": "Video de salsa choke de La Gente Pesada.",
+              "sourceUrl": "https://www.youtube.com/watch?v=jAdQk9cxXWc",
+              "language": "es"
             }
           ],
           "curationStatus": "8 canciones identificadas en fuentes musicales; faltan 2 selecciones verificadas para alcanzar la meta editorial de 10.",
@@ -1237,7 +1255,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://www.nps.gov/articles/000/salsa-is-more-than-salsa.htm"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "youtube-links-verified"
         }
       ],
       "sources": [
