@@ -229,12 +229,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/results?search_query=La%20pol%C3%A9mica%20Los%20Papines"
             },
             {
-              "title": "María Belén (yambú)",
-              "artist": "Yoruba Andabo",
+              "title": "Yambú",
+              "artist": "Los Muñequitos de Matanzas",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=c1wEZrV-qjg",
-              "youtubeId": "c1wEZrV-qjg"
+              "sourceUrl": "https://www.youtube.com/watch?v=pCilnTcXKk8",
+              "youtubeId": "pCilnTcXKk8"
             },
             {
               "title": "Congo yambumba",
@@ -523,10 +523,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "A bailar merengue",
-              "artist": "Joseíto Mateo",
+              "artist": "Xavier Cugat and His Orchestra",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=A%20bailar%20merengue%20Jose%C3%ADto%20Mateo"
+              "sourceUrl": "https://www.youtube.com/watch?v=LBurKF9rlRs",
+              "youtubeId": "LBurKF9rlRs"
             },
             {
               "title": "Caña brava",
