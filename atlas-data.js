@@ -122,11 +122,12 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Contribuyen energía bailable, síncopas, recursos de metales y distintos modelos de arreglo que dialogaron con el desarrollo de la salsa.",
           "videos": [
             {
-              "title": "La flauta mágica",
-              "artist": "Enrique Jorrín",
+              "title": "Mambo No. 5",
+              "artist": "Pérez Prado",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=La%20flauta%20m%C3%A1gica%20Enrique%20Jorr%C3%ADn"
+              "sourceUrl": "https://www.youtube.com/watch?v=G9f5-KhgCsk",
+              "youtubeId": "G9f5-KhgCsk"
             },
             {
               "title": "Patricia",
@@ -161,11 +162,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "mUFI07hwqQA"
             },
             {
-              "title": "Cuban Fantasy",
-              "artist": "Bebo Valdés",
+              "title": "Los marcianos llegaron ya",
+              "artist": "Orquesta Aragón",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Cuban%20Fantasy%20Bebo%20Vald%C3%A9s"
+              "sourceUrl": "https://www.youtube.com/watch?v=lV3yvAmRze0",
+              "youtubeId": "lV3yvAmRze0"
             },
             {
               "title": "Rico Vacilón",
