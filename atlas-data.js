@@ -4173,38 +4173,82 @@ window.OPENPLAY_SOUND_ATLAS = {
           "videos": [
             {
               "title": "La Pava Congona",
-              "channel": "elturpial76",
+              "artist": "Carmelo Torres y su conjunto",
               "youtubeId": "-AyRTmUTyfM",
-              "source": "Grabación de Carmelo Torres y su conjunto en San Jacinto, Bolívar.",
               "sourceUrl": "https://www.youtube.com/watch?v=-AyRTmUTyfM",
-              "language": "es",
-              "artist": "Carmelo Torres y su conjunto"
+              "source": "Carmelo Torres · registro de cumbia sabanera en San Jacinto",
+              "language": "es"
             },
             {
               "title": "Virgen de la Candelaria",
               "artist": "Carmelo Torres y su Cumbia Sabanera",
-              "channel": "Sonidos Enraizados",
               "youtubeId": "Hc55AeN_Jck",
-              "source": "Video oficial producido por Sonidos Enraizados; documenta la relación de la cumbia con las fiestas patronales de San Jacinto y los Montes de María.",
               "sourceUrl": "https://www.youtube.com/watch?v=Hc55AeN_Jck",
+              "source": "Sonidos Enraizados · video documental y musical",
               "language": "es"
             },
             {
               "title": "La muerte de Eduardo Lora",
               "artist": "Andrés Landero",
-              "channel": "caucasianito",
               "youtubeId": "ArvJD3EJtXQ",
-              "source": "Registro audiovisual de una composición de Andrés Landero, vinculada al repertorio sabanero de San Jacinto.",
               "sourceUrl": "https://www.youtube.com/watch?v=ArvJD3EJtXQ",
+              "source": "Andrés Landero · repertorio sabanero de San Jacinto",
               "language": "es"
             },
             {
-              "title": "Rosa y Mayo (en vivo)",
-              "artist": "Carmelo Torres y su Cumbia Sabanera",
-              "channel": "Sonidos Enraizados",
-              "youtubeId": "4hPhulGR88o",
-              "source": "Presentación en el festival Medellín Vive La Música, grabada en noviembre de 2015.",
-              "sourceUrl": "https://www.youtube.com/watch?v=4hPhulGR88o",
+              "title": "Fuego de Cumbia",
+              "artist": "Los Gaiteros de San Jacinto",
+              "youtubeId": "pb6p-guBOu4",
+              "sourceUrl": "https://www.youtube.com/watch?v=pb6p-guBOu4",
+              "source": "Smithsonian Folkways · audio oficial del álbum Un Fuego de Sangre Pura",
+              "language": "es"
+            },
+            {
+              "title": "Cumbia sampuesana",
+              "artist": "Aniceto Molina",
+              "youtubeId": "z-moPjEOsV4",
+              "sourceUrl": "https://www.youtube.com/watch?v=z-moPjEOsV4",
+              "source": "Aniceto Molina - Topic · audio auto-generado por YouTube",
+              "language": "es"
+            },
+            {
+              "title": "La Burrita",
+              "artist": "Los Corraleros de Majagual",
+              "youtubeId": "2iImZjCHRfc",
+              "sourceUrl": "https://www.youtube.com/watch?v=2iImZjCHRfc",
+              "source": "Discos Fuentes Edimúsica · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "El Pescador",
+              "artist": "Totó la Momposina",
+              "youtubeId": "3wN5YcDTx0Y",
+              "sourceUrl": "https://www.youtube.com/watch?v=3wN5YcDTx0Y",
+              "source": "Real World Records · presentación en vivo en Real World Studios",
+              "language": "es"
+            },
+            {
+              "title": "La Pollera Colorá",
+              "artist": "Pedro Salcedo y su Orquesta (canta Wilson Choperena)",
+              "youtubeId": "66L3dd1Sf2U",
+              "sourceUrl": "https://www.youtube.com/watch?v=66L3dd1Sf2U",
+              "source": "Registro discográfico y audiovisual citado en investigación de la Universidad Distrital",
+              "language": "es"
+            },
+            {
+              "title": "La Piragua",
+              "artist": "Gabriel Romero y Los Black Stars",
+              "youtubeId": "ZkVbkPX0EIs",
+              "sourceUrl": "https://www.youtube.com/watch?v=ZkVbkPX0EIs",
+              "source": "Registro histórico de la primera grabación popular de La Piragua",
+              "language": "es"
+            },
+            {
+              "title": "Amaneciendo",
+              "artist": "Adolfo Echeverría y su Orquesta",
+              "youtubeId": "ENmhz9eGhHc",
+              "sourceUrl": "https://www.youtube.com/watch?v=ENmhz9eGhHc",
+              "source": "Discos Fuentes Edimúsica · video oficial",
               "language": "es"
             }
           ],
@@ -4228,8 +4272,8 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "playlistStatus": "youtube-links-partially-verified",
-          "verificationNote": "Se han comprobado mediante YouTube oEmbed y respuesta HTTP del endpoint /embed los enlaces añadidos en esta revisión. La respuesta HTTP 200 no garantiza reproducción en todos los países ni que el propietario permita la inserción; falta probar cada vídeo dentro de la página publicada.",
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez canciones de intérpretes y agrupaciones variados. Enlaces directos añadidos; pendiente auditoría automática de metadatos y endpoint de inserción y prueba manual de reproducción dentro de OPEN PLAY.",
           "translations": {
             "en": {
               "description": "A regional form of Colombian Caribbean cumbia associated with the savannas of Córdoba, Sucre and neighboring territories, and with local festivals and musical practices.",
@@ -4285,11 +4329,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Escena mexicana de cumbia ligada a los sonideros, sus fiestas de barrio, mezclas, dedicatorias por micrófono y circuitos populares de baile.",
           "videos": [
             {
-              "title": "Alberto Pedraza y su Cumbia Sonidera — Mosaico de 45 Aniversario en vivo",
-              "channel": "Baila Mi Rey",
-              "youtubeId": "d3eNkMNEZcA",
-              "source": "Presentación en vivo con sonido sonidero en Ciudad de México.",
-              "sourceUrl": "https://www.youtube.com/watch?v=d3eNkMNEZcA",
+              "title": "Cumbia de las Estrellas",
+              "artist": "Alberto Pedraza y Big Javy",
+              "youtubeId": "0Ob2s7XIRts",
+              "sourceUrl": "https://www.youtube.com/watch?v=0Ob2s7XIRts",
+              "source": "Alberto Pedraza Oficial · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "El Listón de Tu Pelo",
+              "artist": "Los Ángeles Azules y Denise Gutiérrez",
+              "youtubeId": "daL7_QWYdkk",
+              "sourceUrl": "https://www.youtube.com/watch?v=daL7_QWYdkk",
+              "source": "Los Ángeles Azules · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Cómo te voy a olvidar",
+              "artist": "Los Ángeles Azules",
+              "youtubeId": "nxXvOEPsE0s",
+              "sourceUrl": "https://www.youtube.com/watch?v=nxXvOEPsE0s",
+              "source": "Los Ángeles Azules · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Nunca es suficiente",
+              "artist": "Los Ángeles Azules y Natalia Lafourcade",
+              "youtubeId": "k76BgIb89-s",
+              "sourceUrl": "https://www.youtube.com/watch?v=k76BgIb89-s",
+              "source": "Los Ángeles Azules · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Muchachita consentida",
+              "artist": "Rayito Colombiano",
+              "youtubeId": "MpnvTX7C1z4",
+              "sourceUrl": "https://www.youtube.com/watch?v=MpnvTX7C1z4",
+              "source": "Rayito Colombiano · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Vienes y te vas",
+              "artist": "Los Askis",
+              "youtubeId": "VHwYxCoYsFs",
+              "sourceUrl": "https://www.youtube.com/watch?v=VHwYxCoYsFs",
+              "source": "Los Askis Official Site · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Cumbia mexicana",
+              "artist": "Los Askis",
+              "youtubeId": "3ikonM_BESw",
+              "sourceUrl": "https://www.youtube.com/watch?v=3ikonM_BESw",
+              "source": "Los Askis · video musical",
+              "language": "es"
+            },
+            {
+              "title": "Mi Cucú",
+              "artist": "La Sonora Dinamita y Banda El Recodo",
+              "youtubeId": "Nk99QO-KU6k",
+              "sourceUrl": "https://www.youtube.com/watch?v=Nk99QO-KU6k",
+              "source": "La Sonora Dinamita · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Echarme al olvido",
+              "artist": "Grupo Cañaveral de Humberto Pabón y La Joaqui",
+              "youtubeId": "EM0W8CSKdXs",
+              "sourceUrl": "https://www.youtube.com/watch?v=EM0W8CSKdXs",
+              "source": "Grupo Cañaveral · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Tiene espinas el rosal",
+              "artist": "Grupo Cañaveral de Humberto Pabón",
+              "youtubeId": "Zjlw7vOhPwo",
+              "sourceUrl": "https://www.youtube.com/watch?v=Zjlw7vOhPwo",
+              "source": "Grupo Cañaveral de Humberto Pabón - Topic · audio auto-generado por YouTube",
               "language": "es"
             }
           ],
@@ -4364,7 +4480,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Die Sonidero-Praxis nutzt Plattenspieler oder Player, Mischpulte, Mikrofone, Verstärkung und Beleuchtung. Aufnahmen können Akkordeon, Keyboards, Bass, Percussion, Gitarre und weitere Instrumente enthalten.",
               "roots": "Kolumbianische Cumbia, karibische Tanzmusik, DJ-Kultur sowie Nachbarschafts- und Migrantentanzpraktiken in Mexiko."
             }
-          }
+          },
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez canciones de intérpretes y agrupaciones variados. Enlaces directos añadidos; pendiente auditoría automática de metadatos y endpoint de inserción y prueba manual de reproducción dentro de OPEN PLAY."
         },
         {
           "id": "cumbia-peruana",
@@ -4373,19 +4491,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Conjunto de estilos peruanos surgidos de la apropiación local de la cumbia colombiana, con influencias andinas, amazónicas, costeñas y eléctricas.",
           "videos": [
             {
-              "title": "Los Shapis — Lado B completo (vinilo)",
-              "channel": "Zona de Vinilos",
-              "youtubeId": "4ALpOUKTrRg",
-              "source": "Registro de repertorio de Los Shapis, grupo clave en la difusión de la chicha peruana.",
-              "sourceUrl": "https://www.youtube.com/watch?v=4ALpOUKTrRg",
+              "title": "En el mundo de los pobres",
+              "artist": "Los Shapis",
+              "youtubeId": "baZgxvWs9iI",
+              "sourceUrl": "https://www.youtube.com/watch?v=baZgxvWs9iI",
+              "source": "Los Shapis · cumbia andina / chicha peruana",
               "language": "es"
             },
             {
-              "title": "Los Shapis — En el mundo de los pobres (1986)",
-              "channel": "CORNELIO",
-              "youtubeId": "baZgxvWs9iI",
-              "source": "Álbum de cumbia andina / chicha peruana.",
-              "sourceUrl": "https://www.youtube.com/watch?v=baZgxvWs9iI",
+              "title": "El Aguajal",
+              "artist": "Los Shapis",
+              "youtubeId": "R_orjzzFzas",
+              "sourceUrl": "https://www.youtube.com/watch?v=R_orjzzFzas",
+              "source": "Los Shapis · presentación de la canción en la película Los Shapis en el mundo de los pobres",
+              "language": "es"
+            },
+            {
+              "title": "La Danza de los Mirlos",
+              "artist": "Los Mirlos",
+              "youtubeId": "E27_S7aRb24",
+              "sourceUrl": "https://www.youtube.com/watch?v=E27_S7aRb24",
+              "source": "Los Mirlos - Topic · audio auto-generado por YouTube",
+              "language": "es"
+            },
+            {
+              "title": "Sonido Amazónico",
+              "artist": "Los Mirlos",
+              "youtubeId": "tLLxpu6e6Bo",
+              "sourceUrl": "https://www.youtube.com/watch?v=tLLxpu6e6Bo",
+              "source": "Infopesa · video musical oficial",
+              "language": "es"
+            },
+            {
+              "title": "Mujer Hilandera",
+              "artist": "Juaneco y su Combo",
+              "youtubeId": "Ocym9HVyMP0",
+              "sourceUrl": "https://www.youtube.com/watch?v=Ocym9HVyMP0",
+              "source": "Registro histórico de Juaneco y su Combo",
+              "language": "es"
+            },
+            {
+              "title": "Ya se ha muerto mi abuelo",
+              "artist": "Juaneco y su Combo",
+              "youtubeId": "-9l0mK5bt8U",
+              "sourceUrl": "https://www.youtube.com/watch?v=-9l0mK5bt8U",
+              "source": "Infopesa · audio auto-generado por YouTube",
+              "language": "es"
+            },
+            {
+              "title": "Elsa",
+              "artist": "Los Destellos",
+              "youtubeId": "5WmckGCocto",
+              "sourceUrl": "https://www.youtube.com/watch?v=5WmckGCocto",
+              "source": "Exploring Traditions · homenaje a Enrique Delgado",
+              "language": "es"
+            },
+            {
+              "title": "La Danza del Petrolero",
+              "artist": "Los Wembler's de Iquitos",
+              "youtubeId": "0Z1L9kythWo",
+              "sourceUrl": "https://www.youtube.com/watch?v=0Z1L9kythWo",
+              "source": "Smithsonian Folklife · video de campo de la cumbia amazónica",
+              "language": "es"
+            },
+            {
+              "title": "Cariñito",
+              "artist": "Los Hijos del Sol",
+              "youtubeId": "A82Fp83x6gw",
+              "sourceUrl": "https://www.youtube.com/watch?v=A82Fp83x6gw",
+              "source": "Los Hijos del Sol - Topic · audio auto-generado por YouTube",
+              "language": "es"
+            },
+            {
+              "title": "Soy provinciano",
+              "artist": "Chacalón y La Nueva Crema",
+              "youtubeId": "OY8VC87djVg",
+              "sourceUrl": "https://www.youtube.com/watch?v=OY8VC87djVg",
+              "source": "Chacalón y La Nueva Crema · registro histórico del tema de 1978",
               "language": "es"
             }
           ],
@@ -4455,7 +4637,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "E-Gitarre, Bass, Schlagzeug und Percussion; Akkordeon, Farfisa-Orgel, Keyboards, Saxophon und Klarinette in verschiedenen Szenen und Epochen.",
               "roots": "Kolumbianische Cumbia, peruanische Musiktraditionen, Huayno, amazonische Repertoires sowie Elemente aus Rock und internationaler Populärmusik."
             }
-          }
+          },
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez canciones de intérpretes y agrupaciones variados. Enlaces directos añadidos; pendiente auditoría automática de metadatos y endpoint de inserción y prueba manual de reproducción dentro de OPEN PLAY."
         }
       ],
       "sources": [
