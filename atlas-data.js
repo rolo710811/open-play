@@ -2365,10 +2365,10 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Que le den candela",
-              "artist": "Septeto Santiaguero feat. Edwin Colón Zayas",
+              "artist": "Septeto Santiaguero feat. Pancho Amat",
               "youtubeId": "25mlkfZFNlA",
               "sourceUrl": "https://www.youtube.com/watch?v=25mlkfZFNlA",
-              "source": "Septeto Santiaguero · video oficial",
+              "source": "Septeto Santiaguero · video oficial en directo",
               "language": "es"
             },
             {
