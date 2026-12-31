@@ -458,7 +458,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UNESCO en español",
               "url": "https://ich.unesco.org/es/RL/la-rumba-cubana-mezcla-festiva-de-baile-y-musica-y-todas-las-practicas-culturales-inherentes-01185"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Rumba (including guaguancó) and bolero",
+              "description": "Rumba and guaguancó enrich salsa’s percussive language and Afro-Cuban expression; bolero contributes melodic and sentimental resources.",
+              "history": "This entry brings together two different Cuban expressions. Rumba developed in Afro-descendant communities of Havana and Matanzas, especially in working-class neighbourhoods, ports and workplaces, during the nineteenth century. It combines singing, percussion, handclaps, dance and improvisation; its best-known forms include yambú, guaguancó and columbia. Cuban bolero, in turn, consolidated as an urban, sentimental song in the late nineteenth and early twentieth centuries, with a tradition of guitar, voice and love poetry.",
+              "origin": "Rumba: popular neighbourhoods and Afro-descendant communities of Havana and Matanzas. Bolero: Cuban trova tradition, with early centres in Santiago de Cuba and Havana.",
+              "evolution": "Rumba was transmitted through families, neighbourhoods and solares and became an emblem of identity and cultural resistance; since 2016 it has been on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity. Bolero moved from trova and guitar duos to trios, conjuntos, large orchestras and pan-Latin repertoires, influencing romantic song and salsa.",
+              "characteristics": "Rumba: interaction among quinto, tumbadoras, claves, handclaps, call-and-response singing and dance; guaguancó includes a partner-play and vacunao. Bolero: lyrical melody, expressive phrasing, tonal harmony and narrative or love lyrics.",
+              "instruments": "Rumba: tumbadoras or cajones, primo/subidor drum, buleador, catá, claves, handclaps and voice. Bolero: guitar, tres, double bass, piano, light percussion and voice; instrumentation varies by period.",
+              "roots": "Rumba: Afro-Cuban musical traditions, cabildos, port communities and collective singing. Bolero: Cuban trova, Hispanic song, love poetry and serenade practices."
+            },
+            "it": {
+              "name": "Rumba (incluso il guaguancó) e bolero",
+              "description": "La rumba e il guaguancó arricchiscono il linguaggio percussivo e l’espressione afro-cubana della salsa; il bolero apporta risorse melodiche e sentimentali.",
+              "history": "Questa scheda riunisce due espressioni cubane diverse. La rumba si sviluppò nelle comunità afrodiscendenti dell’Avana e di Matanzas, soprattutto nei quartieri popolari, nei porti e nei luoghi di lavoro, nel XIX secolo. Unisce canto, percussioni, battiti di mani, danza e improvvisazione; tra le forme più note figurano yambú, guaguancó e columbia. Il bolero cubano si consolidò invece come canzone urbana e sentimentale tra la fine del XIX e l’inizio del XX secolo, con una tradizione di chitarra, voce e poesia amorosa.",
+              "origin": "Rumba: quartieri popolari e comunità afrodiscendenti dell’Avana e di Matanzas. Bolero: tradizione della trova cubana, con primi centri a Santiago de Cuba e all’Avana.",
+              "evolution": "La rumba si è trasmessa nelle famiglie, nei quartieri e nei solares, diventando emblema di identità e resistenza culturale; dal 2016 è nella Lista rappresentativa del patrimonio culturale immateriale dell’UNESCO. Il bolero è passato dalla trova e dai duetti di chitarra a trii, conjuntos, grandi orchestre e repertori panlatini, influenzando la canzone romantica e la salsa.",
+              "characteristics": "Rumba: interazione tra quinto, tumbadoras, claves, palmas, canto responsoriale e danza; il guaguancó include il gioco di coppia e il vacunao. Bolero: melodia lirica, fraseggio espressivo, armonia tonale e testi narrativi o amorosi.",
+              "instruments": "Rumba: tumbadoras o cajones, tamburo primo/subidor, buleador, catá, claves, palmas e voce. Bolero: chitarra, tres, contrabbasso, pianoforte, percussioni leggere e voce; la strumentazione varia secondo l’epoca.",
+              "roots": "Rumba: tradizioni musicali afro-cubane, cabildos, comunità portuali e canto collettivo. Bolero: trova cubana, canzone ispanica, poesia amorosa e serenate."
+            },
+            "fr": {
+              "name": "Rumba (y compris le guaguancó) et boléro",
+              "description": "La rumba et le guaguancó enrichissent le langage percussif et l’expression afro-cubaine de la salsa ; le boléro apporte des ressources mélodiques et sentimentales.",
+              "history": "Cette fiche réunit deux expressions cubaines distinctes. La rumba s’est développée au XIXe siècle dans les communautés afro-descendantes de La Havane et de Matanzas, notamment dans les quartiers populaires, les ports et les lieux de travail. Elle associe chant, percussions, battements de mains, danse et improvisation ; ses formes les plus connues sont le yambú, le guaguancó et la columbia. Le boléro cubain s’est quant à lui affirmé comme chanson urbaine et sentimentale à la fin du XIXe et au début du XXe siècle, dans une tradition de guitare, de voix et de poésie amoureuse.",
+              "origin": "Rumba : quartiers populaires et communautés afro-descendantes de La Havane et Matanzas. Boléro : tradition de la trova cubaine, avec des premiers centres à Santiago de Cuba et La Havane.",
+              "evolution": "La rumba s’est transmise dans les familles, les quartiers et les solares et est devenue un symbole d’identité et de résistance culturelle ; depuis 2016, elle figure sur la Liste représentative du patrimoine culturel immatériel de l’UNESCO. Le boléro est passé de la trova et des duos de guitare aux trios, conjuntos, grands orchestres et répertoires panlatins, influençant la chanson romantique et la salsa.",
+              "characteristics": "Rumba : interaction entre quinto, tumbadoras, claves, battements de mains, chant responsorial et danse ; le guaguancó inclut le jeu du couple et le vacunao. Boléro : mélodie lyrique, phrasé expressif, harmonie tonale et textes narratifs ou amoureux.",
+              "instruments": "Rumba : tumbadoras ou cajones, tambour primo/subidor, buleador, catá, claves, battements de mains et voix. Boléro : guitare, tres, contrebasse, piano, percussions légères et voix ; l’instrumentation varie selon l’époque.",
+              "roots": "Rumba : traditions musicales afro-cubaines, cabildos, communautés portuaires et chant collectif. Boléro : trova cubaine, chanson hispanique, poésie amoureuse et sérénades."
+            },
+            "pt-BR": {
+              "name": "Rumba (incluindo o guaguancó) e bolero",
+              "description": "A rumba e o guaguancó enriquecem a linguagem percussiva e a expressão afro-cubana da salsa; o bolero acrescenta recursos melódicos e sentimentais.",
+              "history": "Esta ficha reúne duas expressões cubanas distintas. A rumba se desenvolveu no século XIX em comunidades afrodescendentes de Havana e Matanzas, especialmente em bairros populares, portos e locais de trabalho. Combina canto, percussão, palmas, dança e improvisação; entre suas formas mais conhecidas estão yambú, guaguancó e columbia. O bolero cubano, por sua vez, se consolidou como canção urbana e sentimental no fim do século XIX e início do XX, com tradição de violão, voz e poesia amorosa.",
+              "origin": "Rumba: bairros populares e comunidades afrodescendentes de Havana e Matanzas. Bolero: tradição da trova cubana, com centros iniciais em Santiago de Cuba e Havana.",
+              "evolution": "A rumba foi transmitida por famílias, bairros e solares e tornou-se símbolo de identidade e resistência cultural; desde 2016 integra a Lista Representativa do Patrimônio Cultural Imaterial da UNESCO. O bolero passou da trova e dos duos de violão para trios, conjuntos, grandes orquestras e repertórios pan-latinos, influenciando a canção romântica e a salsa.",
+              "characteristics": "Rumba: interação entre quinto, tumbadoras, claves, palmas, canto responsorial e dança; o guaguancó inclui o jogo de casal e o vacunao. Bolero: melodia lírica, fraseado expressivo, harmonia tonal e letras narrativas ou amorosas.",
+              "instruments": "Rumba: tumbadoras ou cajones, tambor primo/subidor, buleador, catá, claves, palmas e voz. Bolero: violão, tres, contrabaixo, piano, percussão leve e voz; a instrumentação varia conforme a época.",
+              "roots": "Rumba: tradições musicais afro-cubanas, cabildos, comunidades portuárias e canto coletivo. Bolero: trova cubana, canção hispânica, poesia amorosa e serenatas."
+            },
+            "de": {
+              "name": "Rumba (einschließlich Guaguancó) und Bolero",
+              "description": "Rumba und Guaguancó bereichern die perkussive Sprache und den afro-kubanischen Ausdruck der Salsa; Bolero steuert melodische und gefühlvolle Elemente bei.",
+              "history": "Dieser Eintrag vereint zwei unterschiedliche kubanische Ausdrucksformen. Rumba entwickelte sich im 19. Jahrhundert in afro-kubanischen Gemeinschaften Havannas und Matanzas, besonders in Arbeitervierteln, Häfen und an Arbeitsorten. Sie verbindet Gesang, Perkussion, Händeklatschen, Tanz und Improvisation; bekannte Formen sind Yambú, Guaguancó und Columbia. Der kubanische Bolero festigte sich dagegen Ende des 19. und Anfang des 20. Jahrhunderts als urbanes, gefühlvolles Lied mit Gitarre, Gesang und Liebespoesie.",
+              "origin": "Rumba: Arbeiterviertel und afro-kubanische Gemeinschaften in Havanna und Matanzas. Bolero: kubanische Trova-Tradition mit frühen Zentren in Santiago de Cuba und Havanna.",
+              "evolution": "Rumba wurde in Familien, Vierteln und Solares weitergegeben und zum Symbol kultureller Identität und Widerstands; seit 2016 steht sie auf der UNESCO-Liste des immateriellen Kulturerbes. Bolero entwickelte sich von Trova und Gitarrenduos zu Trios, Conjuntos, großen Orchestern und panlateinamerikanischen Repertoires und beeinflusste romantische Lieder und Salsa.",
+              "characteristics": "Rumba: Zusammenspiel von Quinto, Tumbadoras, Claves, Händeklatschen, Wechselgesang und Tanz; Guaguancó umfasst das Paarduell und den Vacunao. Bolero: lyrische Melodie, ausdrucksvolle Phrasierung, tonale Harmonik und erzählende oder romantische Texte.",
+              "instruments": "Rumba: Tumbadoras oder Cajones, Primo-/Subidor-Trommel, Buleador, Catá, Claves, Händeklatschen und Gesang. Bolero: Gitarre, Tres, Kontrabass, Klavier, leichte Perkussion und Gesang; die Besetzung variiert je nach Epoche.",
+              "roots": "Rumba: afro-kubanische Musiktraditionen, Cabildos, Hafengemeinschaften und gemeinschaftlicher Gesang. Bolero: kubanische Trova, hispanisches Lied, Liebespoesie und Serenaden."
+            }
+          }
         },
         {
           "id": "pachanga",
@@ -567,7 +619,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "National Museum of the American Latino · Smithsonian",
               "url": "https://latino.si.edu/exposiciones/puro-ritmo/qr/60s-generation-case"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Pachanga",
+              "description": "Its festive, fast pulse strongly influenced New York’s Latino scene and the musical environment from which salsa emerged.",
+              "history": "Pachanga was a Cuban music and dance craze that became highly popular in the late 1950s and early 1960s. It is associated with the charanga, flutes, violins and a light, skipping pulse. Its international spread was closely linked to New York’s Latino scene: Johnny Pacheco helped popularise it among the city’s audiences, and its success preceded salsa’s commercial consolidation.",
+              "origin": "Cuba, within Havana’s charanga and dance-music environment; early expansion in New York and Latino communities in the United States.",
+              "evolution": "In Cuba it developed as a dance craze in the late 1950s. In New York it was adapted by Latin ensembles and club scenes, contributing to the musical environment of the 1960s. Its patterns, flute and violin arrangements and dance energy remained in later salsa and charanga repertoires.",
+              "characteristics": "Lively, skipping pulse, syncopated accents, flute melodies, violin phrases and a dance built around alternating steps and bouncing movement.",
+              "instruments": "Flute, violins, piano, double bass, güiro, timbales and charanga percussion; formats vary by ensemble.",
+              "roots": "Cuban charanga, danzón, son, mambo and urban popular-dance traditions."
+            },
+            "it": {
+              "name": "Pachanga",
+              "description": "Il suo ritmo festoso e veloce influenzò profondamente la scena latina di New York e l’ambiente musicale da cui emerse la salsa.",
+              "history": "La pachanga fu una musica e una danza cubane molto popolari tra la fine degli anni Cinquanta e l’inizio dei Sessanta. È associata alla charanga, ai flauti, ai violini e a un ritmo leggero e saltellante. La sua diffusione internazionale fu legata alla scena latina di New York: Johnny Pacheco contribuì a renderla popolare e il suo successo precedette la consacrazione commerciale della salsa.",
+              "origin": "Cuba, nell’ambiente delle charangas e della musica da ballo dell’Avana; prima espansione a New York e nelle comunità latine degli Stati Uniti.",
+              "evolution": "A Cuba si sviluppò come moda da ballo alla fine degli anni Cinquanta. A New York fu adattata dai gruppi latini e dalla scena dei club, contribuendo all’ambiente musicale degli anni Sessanta. I suoi schemi, gli arrangiamenti di flauti e violini e l’energia danzante rimasero nei repertori successivi di salsa e charanga.",
+              "characteristics": "Ritmo vivace e saltellante, accenti sincopati, melodie di flauto, frasi di violino e danza con passi alternati e rimbalzi.",
+              "instruments": "Flauto, violini, pianoforte, contrabbasso, güiro, timbales e percussioni da charanga; i formati variano secondo il gruppo.",
+              "roots": "Charanga cubana, danzón, son, mambo e tradizioni urbane di ballo popolare."
+            },
+            "fr": {
+              "name": "Pachanga",
+              "description": "Son rythme festif et rapide a fortement influencé la scène latino de New York et l’environnement musical dont est issue la salsa.",
+              "history": "La pachanga est une musique et une danse cubaines devenues très populaires à la fin des années 1950 et au début des années 1960. Elle est associée à la charanga, aux flûtes, aux violons et à une pulsation légère et sautillante. Sa diffusion internationale est étroitement liée à la scène latino de New York : Johnny Pacheco a contribué à la populariser auprès du public de la ville, avant la consécration commerciale de la salsa.",
+              "origin": "Cuba, dans l’univers des charangas et de la musique dansante de La Havane ; première expansion à New York et dans les communautés latinos des États-Unis.",
+              "evolution": "À Cuba, elle s’est développée comme une mode dansante à la fin des années 1950. À New York, elle a été adaptée par les ensembles latins et les clubs, contribuant au paysage musical des années 1960. Ses motifs, ses arrangements de flûte et de violon et son énergie dansante ont perduré dans les répertoires ultérieurs de salsa et de charanga.",
+              "characteristics": "Pulsation vive et sautillante, accents syncopés, mélodies de flûte, phrases de violon et danse fondée sur l’alternance des pas et le rebond.",
+              "instruments": "Flûte, violons, piano, contrebasse, güiro, timbales et percussions de charanga ; les formations varient selon les ensembles.",
+              "roots": "Charanga cubaine, danzón, son, mambo et traditions urbaines de danse populaire."
+            },
+            "pt-BR": {
+              "name": "Pachanga",
+              "description": "Seu pulso festivo e acelerado influenciou fortemente a cena latina de Nova York e o ambiente musical do qual surgiu a salsa.",
+              "history": "A pachanga foi uma música e dança cubanas que ganharam grande popularidade no fim dos anos 1950 e início dos anos 1960. Está associada à charanga, às flautas, aos violinos e a um pulso leve e saltitante. Sua difusão internacional esteve ligada à cena latina de Nova York: Johnny Pacheco ajudou a popularizá-la entre o público da cidade, antes da consolidação comercial da salsa.",
+              "origin": "Cuba, no ambiente das charangas e da música dançante de Havana; expansão inicial em Nova York e nas comunidades latinas dos Estados Unidos.",
+              "evolution": "Em Cuba, desenvolveu-se como moda de dança no fim dos anos 1950. Em Nova York, foi adaptada por conjuntos latinos e pela cena dos clubes, contribuindo para o ambiente musical dos anos 1960. Seus padrões, arranjos de flauta e violino e energia dançante permaneceram nos repertórios posteriores de salsa e charanga.",
+              "characteristics": "Pulso vivo e saltitante, acentos sincopados, melodias de flauta, frases de violino e dança baseada em passos alternados e pequenos saltos.",
+              "instruments": "Flauta, violinos, piano, contrabaixo, güiro, timbales e percussão de charanga; os formatos variam conforme o conjunto.",
+              "roots": "Charanga cubana, danzón, son, mambo e tradições urbanas de dança popular."
+            },
+            "de": {
+              "name": "Pachanga",
+              "description": "Ihr festlicher, schneller Puls beeinflusste New Yorks Latino-Szene und das musikalische Umfeld, aus dem Salsa hervorging, maßgeblich.",
+              "history": "Pachanga war eine kubanische Musik- und Tanzmode, die Ende der 1950er- und Anfang der 1960er-Jahre sehr populär wurde. Sie ist mit Charanga, Flöten, Geigen und einem leichten, hüpfenden Puls verbunden. Ihre internationale Verbreitung hing eng mit New Yorks Latino-Szene zusammen: Johnny Pacheco machte sie beim Publikum der Stadt populär; ihr Erfolg ging der kommerziellen Festigung der Salsa voraus.",
+              "origin": "Kuba, im Umfeld der Charangas und der Tanzmusik Havannas; frühe Ausbreitung nach New York und in Latino-Gemeinschaften der Vereinigten Staaten.",
+              "evolution": "In Kuba entwickelte sie sich Ende der 1950er-Jahre als Tanzmode. In New York wurde sie von lateinamerikanischen Ensembles und der Clubszene angepasst und prägte das Musikleben der 1960er-Jahre. Ihre Muster, Flöten- und Geigenarrangements und Tanzenergie blieben in späteren Salsa- und Charanga-Repertoires erhalten.",
+              "characteristics": "Lebhafter, hüpfender Puls, synkopierte Akzente, Flötenmelodien, Geigenphrasen und ein Tanz mit wechselnden Schritten und federnder Bewegung.",
+              "instruments": "Flöte, Geigen, Klavier, Kontrabass, Güiro, Timbales und Charanga-Perkussion; die Besetzung variiert je nach Ensemble.",
+              "roots": "Kubanische Charanga, Danzón, Son, Mambo und urbane Volkstanztraditionen."
+            }
+          }
         },
         {
           "id": "bomba-plena",
