@@ -663,14 +663,16 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Ray Barretto",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Soul%20Drummers%20Ray%20Barretto"
+              "sourceUrl": "https://www.youtube.com/watch?v=b70zwphgcFs",
+              "youtubeId": "b70zwphgcFs"
             },
             {
               "title": "Boogaloo Blues",
-              "artist": "Johnny Colón",
+              "artist": "Johnny Colón & Orchestra",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Boogaloo%20Blues%20Johnny%20Col%C3%B3n"
+              "sourceUrl": "https://www.youtube.com/watch?v=58LWf6NS0bw",
+              "youtubeId": "58LWf6NS0bw"
             },
             {
               "title": "Fuego",
