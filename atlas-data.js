@@ -1439,22 +1439,6 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Tradición bailable dominicana también conocida como merengue cibaeño o perico ripiao. Su sonido característico combina acordeón, tambora y güira, con variantes regionales y aportes de otros instrumentos.",
           "videos": [
             {
-              "title": "TIPICO LIVE VOL.2 | Merengue Típico / Clásicos del merengue en vivo",
-              "channel": "DJ NIETO",
-              "youtubeId": "VNyeaMfhBwU",
-              "source": "Canal del creador; selección de merengue típico.",
-              "language": "es",
-              "sourceUrl": "https://www.youtube.com/watch?v=VNyeaMfhBwU"
-            },
-            {
-              "title": "Merengue TIPICO Mix Vol 1. en vivo",
-              "channel": "DJ ADONI",
-              "youtubeId": "lSBkfKaV94w",
-              "source": "Canal del creador; repertorio de merengue típico.",
-              "language": "es",
-              "sourceUrl": "https://www.youtube.com/watch?v=lSBkfKaV94w"
-            },
-            {
               "title": "La Chiflera",
               "artist": "Fefita La Grande",
               "channel": "Fefita La Grande - Topic",
@@ -1470,6 +1454,87 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "TDjXUv_BUK0",
               "source": "Grabación distribuida por Symphonic Distribution; repertorio de merengue típico contemporáneo.",
               "sourceUrl": "https://www.youtube.com/watch?v=TDjXUv_BUK0",
+              "language": "es"
+            },
+            {
+              "title": "Amor Divino",
+              "artist": "Yovanny Polanco",
+              "channel": "Yovanny Polanco",
+              "youtubeId": "18K-7GU4mtQ",
+              "source": "Video oficial publicado en el canal del acordeonista y cantante dominicano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=18K-7GU4mtQ",
+              "language": "es"
+            },
+            {
+              "title": "Ven",
+              "artist": "El Prodigio",
+              "channel": "El Prodigio Oficial",
+              "youtubeId": "6asvef3zXeQ",
+              "source": "Video oficial de la producción Soy de Aquí; canal oficial del intérprete.",
+              "sourceUrl": "https://www.youtube.com/watch?v=6asvef3zXeQ",
+              "language": "es"
+            },
+            {
+              "title": "Ella me vivía",
+              "artist": "El Prodigio",
+              "channel": "El Prodigio Oficial",
+              "youtubeId": "n7sNXy6a2is",
+              "source": "Video oficial de Soy de Aquí, publicado por el canal oficial del artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=n7sNXy6a2is",
+              "language": "es"
+            },
+            {
+              "title": "Perico con mambo",
+              "artist": "El Prodigio",
+              "channel": "El Prodigio Oficial",
+              "youtubeId": "3fvXzW8MIvI",
+              "source": "Video oficial del proyecto Soy de Aquí; ejemplo de la evolución contemporánea del perico ripiao.",
+              "sourceUrl": "https://www.youtube.com/watch?v=3fvXzW8MIvI",
+              "language": "es"
+            },
+            {
+              "title": "La Pimienta es la que Pica",
+              "artist": "Milly Quezada ft. Fefita La Grande y Maridalia Hernández",
+              "channel": "MillyQuezada",
+              "youtubeId": "qPin2plyRvk",
+              "source": "Video oficial de la colaboración entre tres intérpretes dominicanas.",
+              "sourceUrl": "https://www.youtube.com/watch?v=qPin2plyRvk",
+              "language": "es"
+            },
+            {
+              "title": "Soy la Original",
+              "artist": "Fefita La Grande",
+              "channel": "ElViralata.com",
+              "youtubeId": "I6XfEukoQvI",
+              "source": "Presentación en vivo de Fefita La Grande interpretando merengue típico.",
+              "sourceUrl": "https://www.youtube.com/watch?v=I6XfEukoQvI",
+              "language": "es"
+            },
+            {
+              "title": "Sacando la Yuca",
+              "artist": "Tatico Henríquez",
+              "channel": "JR BACHATA Y MERENGUE",
+              "youtubeId": "CXrp5068nRo",
+              "source": "Registro audiovisual de uno de los grandes referentes históricos del merengue típico.",
+              "sourceUrl": "https://www.youtube.com/watch?v=CXrp5068nRo",
+              "language": "es"
+            },
+            {
+              "title": "Homenaje a Santiago",
+              "artist": "Francisco Ulloa y su Conjunto Típico Dominicano",
+              "channel": "Merengue Tipico",
+              "youtubeId": "WfQ215_ME4s",
+              "source": "Grabación de Francisco Ulloa y su conjunto; homenaje musical a Santiago.",
+              "sourceUrl": "https://www.youtube.com/watch?v=WfQ215_ME4s",
+              "language": "es"
+            },
+            {
+              "title": "Que Cosita",
+              "artist": "Francisco Ulloa",
+              "channel": "Francisco Ulloa - Topic",
+              "youtubeId": "Wtf2w0didUQ",
+              "source": "Audio distribuido por Catapult Reservatory; grabación del álbum Merengue Típico.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Wtf2w0didUQ",
               "language": "es"
             }
           ],
@@ -1498,8 +1563,8 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "playlistStatus": "youtube-links-partially-verified",
-          "verificationNote": "Los enlaces añadidos en esta revisión devolvieron metadatos válidos de YouTube oEmbed y HTTP 200 en el endpoint /embed. Esto no garantiza reproducción en todos los países ni autorización de inserción; queda pendiente la prueba real dentro de la página."
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Lista de diez canciones individuales y enlaces directos. En la revisión técnica, los diez identificadores devolvieron metadatos mediante YouTube oEmbed y respuesta HTTP 200 en /embed. La prueba no garantiza reproducción ni permisos de inserción en todos los países o navegadores; falta probar manualmente cada reproducción dentro de la página."
         },
         {
           "id": "merengue-de-orquesta",
