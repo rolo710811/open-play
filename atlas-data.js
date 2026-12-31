@@ -1484,15 +1484,6 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "Perico con mambo",
-              "artist": "El Prodigio",
-              "channel": "El Prodigio Oficial",
-              "youtubeId": "3fvXzW8MIvI",
-              "source": "Video oficial del proyecto Soy de Aquí; ejemplo de la evolución contemporánea del perico ripiao.",
-              "sourceUrl": "https://www.youtube.com/watch?v=3fvXzW8MIvI",
-              "language": "es"
-            },
-            {
               "title": "La Pimienta es la que Pica",
               "artist": "Milly Quezada ft. Fefita La Grande y Maridalia Hernández",
               "channel": "MillyQuezada",
