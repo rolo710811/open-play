@@ -639,7 +639,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Ray Barretto",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Acid%20Ray%20Barretto"
+              "sourceUrl": "https://www.youtube.com/watch?v=Mhq5cmJG61Y",
+              "youtubeId": "Mhq5cmJG61Y"
             },
             {
               "title": "Soul Drummers",
