@@ -6200,7 +6200,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Discos Fénix · grabación histórica",
               "url": "https://www.youtube.com/watch?v=IJH5GnFsdVE"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "Community form of sanjuanito performed at Indigenous festivals and celebrations in the Andean calendar, especially Inti Raymi and Saint John.",
+              "history": "Traditional sanjuanito is closely linked to Indigenous communities in Imbabura and Otavalo and to agricultural and ceremonial festivals. Its short, repetitive melodies accompany collective circle or spiral dances and express community continuity and ties to place.",
+              "origin": "Indigenous communities of Imbabura and Otavalo in the northern Ecuadorian highlands.",
+              "evolution": "It has been transmitted orally at festivals and community gatherings. The practice coexists with staged and recorded versions, while retaining local flute-and-drum formats that should not be confused with modern folkloric arrangements.",
+              "characteristics": "Short, often heterophonic melodies, duple patterns, circular group dancing and repeated phrases that invite the whole community to participate.",
+              "instruments": "Male and female cane flutes, drum and, depending on the community, rondín, guitar or accordion.",
+              "roots": "Indigenous Andean traditions, agricultural-calendar festivals, Inti Raymi and local processes of cultural mixing."
+            },
+            "it": {
+              "description": "Forma comunitaria del sanjuanito eseguita nelle feste indigene e nelle celebrazioni del calendario andino, soprattutto Inti Raymi e San Juan.",
+              "history": "Il sanjuanito tradizionale è legato alle comunità indigene di Imbabura e Otavalo e alle feste agricole e cerimoniali. Le sue melodie brevi e ripetitive accompagnano danze collettive in cerchio o a spirale ed esprimono continuità comunitaria e rapporto con il territorio.",
+              "origin": "Comunità indigene di Imbabura e Otavalo, nella Sierra settentrionale dell’Ecuador.",
+              "evolution": "Si trasmette oralmente nelle feste e negli incontri comunitari. La pratica convive con versioni sceniche e registrate, ma conserva formati locali di flauti e tamburo che non vanno confusi con gli arrangiamenti folklorici moderni.",
+              "characteristics": "Melodie brevi e spesso eterofoniche, pattern binari, danza collettiva circolare e frasi ripetute che facilitano la partecipazione dell’intera comunità.",
+              "instruments": "Flauti di canna maschili e femminili, tamburo e, secondo la comunità, rondín, chitarra o fisarmonica.",
+              "roots": "Tradizioni indigene andine, feste del calendario agricolo, Inti Raymi e processi locali di meticciato."
+            },
+            "fr": {
+              "description": "Forme communautaire du sanjuanito jouée lors des fêtes autochtones et des célébrations du calendrier andin, notamment l’Inti Raymi et la Saint-Jean.",
+              "history": "Le sanjuanito traditionnel est lié aux communautés autochtones d’Imbabura et d’Otavalo ainsi qu’aux fêtes agricoles et cérémonielles. Ses mélodies brèves et répétitives accompagnent des danses collectives en cercle ou en spirale et expriment la continuité communautaire et le lien au territoire.",
+              "origin": "Communautés autochtones d’Imbabura et d’Otavalo, dans la Sierra du nord de l’Équateur.",
+              "evolution": "Il se transmet oralement lors des fêtes et des réunions communautaires. La pratique coexiste avec des versions scéniques et enregistrées, tout en conservant des formations locales de flûtes et de tambour qu’il ne faut pas confondre avec les arrangements folkloriques modernes.",
+              "characteristics": "Mélodies courtes, souvent hétérophoniques, motifs binaires, danse collective circulaire et phrases répétées qui favorisent la participation de toute la communauté.",
+              "instruments": "Flûtes de roseau mâle et femelle, tambour et, selon la communauté, rondín, guitare ou accordéon.",
+              "roots": "Traditions autochtones andines, fêtes du calendrier agricole, Inti Raymi et processus locaux de métissage."
+            },
+            "pt-BR": {
+              "description": "Forma comunitária do sanjuanito executada em festas indígenas e celebrações do calendário andino, especialmente Inti Raymi e São João.",
+              "history": "O sanjuanito tradicional está ligado às comunidades indígenas de Imbabura e Otavalo e a festas agrícolas e cerimoniais. Suas melodias curtas e repetitivas acompanham danças coletivas em círculo ou espiral e expressam continuidade comunitária e relação com o território.",
+              "origin": "Comunidades indígenas de Imbabura e Otavalo, na Serra norte do Equador.",
+              "evolution": "É transmitido oralmente em festas e encontros comunitários. A prática convive com versões cênicas e gravadas, mas mantém formações locais de flautas e tambor que não devem ser confundidas com arranjos folclóricos modernos.",
+              "characteristics": "Melodias curtas e muitas vezes heterofônicas, padrões binários, dança coletiva circular e frases repetidas que facilitam a participação de toda a comunidade.",
+              "instruments": "Flautas de caniço masculina e feminina, tambor e, conforme a comunidade, rondín, guitarra ou acordeão.",
+              "roots": "Tradições indígenas andinas, festas do calendário agrícola, Inti Raymi e processos locais de mestiçagem."
+            },
+            "de": {
+              "description": "Gemeinschaftliche Form des Sanjuanito, die bei indigenen Festen und Feiern des andinen Kalenders aufgeführt wird, besonders zu Inti Raymi und Johannistag.",
+              "history": "Traditioneller Sanjuanito ist eng mit indigenen Gemeinschaften in Imbabura und Otavalo sowie mit landwirtschaftlichen und zeremoniellen Festen verbunden. Seine kurzen, wiederholenden Melodien begleiten gemeinschaftliche Kreis- oder Spiraltänze und drücken Kontinuität der Gemeinschaft und Verbundenheit mit dem Ort aus.",
+              "origin": "Indigene Gemeinschaften von Imbabura und Otavalo in der nördlichen ecuadorianischen Sierra.",
+              "evolution": "Die Tradition wird bei Festen und Gemeinschaftstreffen mündlich weitergegeben. Sie besteht neben Bühnen- und Aufnahmeversionen fort und bewahrt lokale Flöten-und-Trommel-Besetzungen, die nicht mit modernen Folklorearrangements verwechselt werden sollten.",
+              "characteristics": "Kurze, oft heterophone Melodien, Zweiertaktmuster, gemeinschaftlicher Kreistanz und wiederholte Phrasen, die alle zur Teilnahme einladen.",
+              "instruments": "Männliche und weibliche Rohrflöten, Trommel und je nach Gemeinschaft Rondín, Gitarre oder Akkordeon.",
+              "roots": "Indigene andine Traditionen, Feste des landwirtschaftlichen Kalenders, Inti Raymi und lokale Prozesse kultureller Vermischung."
+            }
+          }
         },
         {
           "id": "sanjuanito-de-banda",
@@ -6235,12 +6282,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Discos Fénix · grabación histórica",
               "url": "https://www.youtube.com/watch?v=IJH5GnFsdVE"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "An adaptation of sanjuanito for popular wind bands, with instrumental arrangements and repertoire for public festivals.",
+              "history": "Sanjuanito de banda emerged as community melodies and patterns were adapted for wind bands and dance ensembles. This adaptation reflects dialogue among Indigenous communities, urban festivals and municipal and popular bands.",
+              "origin": "The Ecuadorian highlands, especially Imbabura and other Andean provinces where bands accompany festivals and processions.",
+              "evolution": "Band arrangements expanded volume, instrumentation and the reach of the repertoire, adding brass and percussion sections. Band versions coexist with traditional flute-and-drum sanjuanito.",
+              "characteristics": "Recognizable repetitive melodies, dance meter, brass arrangements and instrumental sections designed for collective dancing and parades.",
+              "instruments": "Trumpets, trombones, clarinets, saxophones, tubas, bass drum, cymbals and snare drum.",
+              "roots": "Indigenous sanjuanito, municipal and village band practices, Saint John festivals and Inti Raymi."
+            },
+            "it": {
+              "description": "Adattamento del sanjuanito per bande popolari di fiati, con arrangiamenti strumentali e repertorio per feste pubbliche.",
+              "history": "Il sanjuanito de banda nacque quando melodie e pattern comunitari furono adattati a bande di fiati e gruppi da ballo. L’adattamento riflette il dialogo tra comunità indigene, feste urbane e bande municipali e popolari.",
+              "origin": "Sierra ecuadoriana, soprattutto Imbabura e altre province andine dove le bande accompagnano feste e processioni.",
+              "evolution": "La banda ampliò volume, strumentazione e diffusione del repertorio, incorporando arrangiamenti per ottoni e percussioni. Le versioni bandistiche convivono con il sanjuanito tradizionale di flauti e tamburo.",
+              "characteristics": "Melodie riconoscibili e ripetitive, metro di danza, arrangiamenti di ottoni e sezioni strumentali pensate per il ballo collettivo e le sfilate.",
+              "instruments": "Trombe, tromboni, clarinetti, sassofoni, tube, grancassa, piatti e rullante.",
+              "roots": "Sanjuanito indigeno, pratiche delle bande municipali e di paese, feste di San Juan e Inti Raymi."
+            },
+            "fr": {
+              "description": "Adaptation du sanjuanito pour les fanfares populaires, avec arrangements instrumentaux et répertoire destiné aux fêtes publiques.",
+              "history": "Le sanjuanito de banda est apparu lorsque des mélodies et motifs communautaires ont été adaptés aux fanfares et aux ensembles de danse. Cette adaptation reflète le dialogue entre communautés autochtones, fêtes urbaines et fanfares municipales et populaires.",
+              "origin": "Sierra équatorienne, notamment Imbabura et d’autres provinces andines où les fanfares accompagnent fêtes et processions.",
+              "evolution": "La fanfare a élargi le volume, l’instrumentation et la diffusion du répertoire, en ajoutant des arrangements de cuivres et de percussions. Les versions pour fanfare coexistent avec le sanjuanito traditionnel de flûtes et de tambour.",
+              "characteristics": "Mélodies reconnaissables et répétitives, mesure de danse, arrangements de cuivres et sections instrumentales conçues pour la danse collective et les défilés.",
+              "instruments": "Trompettes, trombones, clarinettes, saxophones, tubas, grosse caisse, cymbales et caisse claire.",
+              "roots": "Sanjuanito autochtone, pratiques des fanfares municipales et villageoises, fêtes de la Saint-Jean et Inti Raymi."
+            },
+            "pt-BR": {
+              "description": "Adaptação do sanjuanito para bandas populares de sopros, com arranjos instrumentais e repertório para festas públicas.",
+              "history": "O sanjuanito de banda surgiu quando melodias e padrões comunitários foram adaptados para bandas de sopros e conjuntos de dança. Essa adaptação reflete o diálogo entre comunidades indígenas, festas urbanas e bandas municipais e populares.",
+              "origin": "Serra equatoriana, especialmente Imbabura e outras províncias andinas onde bandas acompanham festas e procissões.",
+              "evolution": "A banda ampliou o volume, a instrumentação e o alcance do repertório, incorporando arranjos para metais e percussão. As versões de banda convivem com o sanjuanito tradicional de flautas e tambor.",
+              "characteristics": "Melodias reconhecíveis e repetitivas, compasso de dança, arranjos de metais e seções instrumentais pensadas para a dança coletiva e os desfiles.",
+              "instruments": "Trompetes, trombones, clarinetes, saxofones, tubas, bumbo, pratos e caixa.",
+              "roots": "Sanjuanito indígena, práticas de bandas municipais e de vilarejo, festas de São João e Inti Raymi."
+            },
+            "de": {
+              "description": "Anpassung des Sanjuanito für populäre Blaskapellen mit Instrumentalarrangements und Repertoire für öffentliche Feste.",
+              "history": "Sanjuanito de banda entstand, als gemeinschaftliche Melodien und Muster für Blaskapellen und Tanzensembles eingerichtet wurden. Diese Anpassung spiegelt den Austausch zwischen indigenen Gemeinschaften, Stadtfesten sowie kommunalen und populären Kapellen wider.",
+              "origin": "Ecuadorianische Sierra, besonders Imbabura und weitere Andenprovinzen, in denen Kapellen Feste und Prozessionen begleiten.",
+              "evolution": "Die Kapelle erweiterte Lautstärke, Besetzung und Reichweite des Repertoires und ergänzte Bläser- und Percussionarrangements. Kapellenversionen bestehen neben traditionellem Flöten-und-Trommel-Sanjuanito fort.",
+              "characteristics": "Wiedererkennbare, wiederholende Melodien, Tanzmetrum, Bläserarrangements und Instrumentalpassagen für gemeinschaftlichen Tanz und Umzüge.",
+              "instruments": "Trompeten, Posaunen, Klarinetten, Saxophone, Tuben, Basstrommel, Becken und kleine Trommel.",
+              "roots": "Indigener Sanjuanito, Praktiken kommunaler und dörflicher Kapellen, Johannisfeste und Inti Raymi."
+            }
+          }
         }
       ],
       "history": "El sanjuanito es una tradición musical y de danza del Ecuador andino, estrechamente vinculada a comunidades indígenas, especialmente de Imbabura y Otavalo. Se practica en fiestas del calendario agrícola y ceremonial, entre ellas el Inti Raymi y las celebraciones de San Juan. Sus melodías y danzas reflejan procesos históricos de continuidad indígena y mestizaje; por eso existen repertorios y estilos diferentes según comunidad, contexto y músicos.",
       "evolution": "Los formatos comunitarios de flautas de carrizo y tambor conviven con agrupaciones que incorporan guitarra, rondín, acordeón y otros instrumentos. La música tradicional se ha trasladado a escenarios, festivales y grabaciones, y los grupos folklóricos han creado arreglos de concierto sin sustituir las prácticas comunitarias que la mantienen viva.",
-      "characteristics": "Melodías breves y repetitivas, a menudo heterofónicas, patrones de danza en compás binario y baile colectivo en círculo o espiral. El estilo varía entre las comunidades indígenas, los conjuntos mestizos y las agrupaciones escénicas.",
+      "characteristics": "Melodías breves y repetitivas, a menudo heterofónicas, patrones de danza en compás binario y baile colectivo en círculo o espiral. El estilo varía entre comunidades indígenas, conjuntos mestizos y agrupaciones escénicas.",
       "sources": [
         {
           "title": "La música nacional en el Ecuador",
@@ -6252,7 +6346,55 @@ window.OPENPLAY_SOUND_ATLAS = {
           "publisher": "Discos Fénix · grabación histórica",
           "url": "https://www.youtube.com/watch?v=IJH5GnFsdVE"
         }
-      ]
+      ],
+      "description": "Tradición musical y de danza de la Sierra ecuatoriana, especialmente vinculada a comunidades indígenas de Imbabura y Otavalo y a fiestas del calendario andino.",
+      "translations": {
+        "en": {
+          "description": "A musical and dance tradition from the Ecuadorian highlands, especially associated with Indigenous communities in Imbabura and Otavalo and with the Andean ceremonial calendar.",
+          "history": "Sanjuanito is a musical and dance tradition of the Ecuadorian Andes, closely linked to Indigenous communities, especially in Imbabura and Otavalo. It is performed during agricultural and ceremonial-calendar festivals, including Inti Raymi and Saint John celebrations. Its melodies and dances reflect Indigenous continuity and historical processes of cultural mixing; repertoires and styles therefore vary by community, context and musicians.",
+          "origin": "The Ecuadorian Sierra.",
+          "evolution": "Community formats featuring cane flutes and drum coexist with groups using guitar, rondín, accordion and other instruments. Traditional music has also moved to stages, festivals and recordings; folkloric groups have created concert arrangements without replacing the community practices that keep it alive.",
+          "characteristics": "Short, repetitive, often heterophonic melodies; duple dance patterns; and collective circle or spiral dancing. Styles vary among Indigenous communities, mestizo ensembles and staged groups.",
+          "instruments": "Rondador, pingullo, bombo, guitar and bandolín.",
+          "roots": "Indigenous Andean traditions and community celebrations."
+        },
+        "it": {
+          "description": "Tradizione musicale e di danza della Sierra ecuadoriana, legata soprattutto alle comunità indigene di Imbabura e Otavalo e al calendario cerimoniale andino.",
+          "history": "Il sanjuanito è una tradizione musicale e coreutica delle Ande ecuadoriane, strettamente legata alle comunità indigene, in particolare di Imbabura e Otavalo. Si pratica nelle feste del calendario agricolo e cerimoniale, tra cui Inti Raymi e le celebrazioni di San Juan. Melodie e danze riflettono continuità indigena e processi storici di meticciato; repertori e stili variano quindi secondo comunità, contesto e musicisti.",
+          "origin": "Sierra ecuadoriana.",
+          "evolution": "I formati comunitari con flauti di canna e tamburo convivono con gruppi che incorporano chitarra, rondín, fisarmonica e altri strumenti. La musica tradizionale è arrivata anche su palchi, festival e registrazioni; i gruppi folklorici hanno creato arrangiamenti da concerto senza sostituire le pratiche comunitarie che la mantengono viva.",
+          "characteristics": "Melodie brevi e ripetitive, spesso eterofoniche, pattern di danza binari e ballo collettivo in cerchio o spirale. Lo stile varia tra comunità indigene, gruppi meticci e formazioni sceniche.",
+          "instruments": "Rondador, pingullo, bombo, chitarra e bandolín.",
+          "roots": "Tradizioni indigene andine e celebrazioni comunitarie."
+        },
+        "fr": {
+          "description": "Tradition musicale et dansée de la Sierra équatorienne, particulièrement liée aux communautés autochtones d’Imbabura et d’Otavalo et au calendrier cérémoniel andin.",
+          "history": "Le sanjuanito est une tradition musicale et dansée des Andes équatoriennes, étroitement liée aux communautés autochtones, notamment d’Imbabura et d’Otavalo. Il est pratiqué lors des fêtes du calendrier agricole et cérémoniel, dont l’Inti Raymi et les célébrations de la Saint-Jean. Ses mélodies et ses danses reflètent la continuité autochtone et des processus historiques de métissage ; les répertoires et les styles varient donc selon les communautés, les contextes et les musiciens.",
+          "origin": "Sierra équatorienne.",
+          "evolution": "Les formations communautaires de flûtes de roseau et de tambour coexistent avec des groupes intégrant guitare, rondín, accordéon et d’autres instruments. La musique traditionnelle est aussi passée sur les scènes, dans les festivals et les enregistrements ; les groupes folkloriques ont créé des arrangements de concert sans remplacer les pratiques communautaires qui la maintiennent vivante.",
+          "characteristics": "Mélodies brèves et répétitives, souvent hétérophoniques, motifs de danse binaires et danse collective en cercle ou en spirale. Le style varie entre communautés autochtones, ensembles métis et groupes scéniques.",
+          "instruments": "Rondador, pingullo, bombo, guitare et bandolín.",
+          "roots": "Traditions autochtones andines et célébrations communautaires."
+        },
+        "pt-BR": {
+          "description": "Tradição musical e de dança da Serra equatoriana, especialmente ligada às comunidades indígenas de Imbabura e Otavalo e ao calendário cerimonial andino.",
+          "history": "O sanjuanito é uma tradição musical e de dança dos Andes equatorianos, estreitamente ligada a comunidades indígenas, especialmente de Imbabura e Otavalo. É praticado em festas do calendário agrícola e cerimonial, entre elas o Inti Raymi e as celebrações de São João. Suas melodias e danças refletem continuidade indígena e processos históricos de mestiçagem; por isso, repertórios e estilos variam conforme a comunidade, o contexto e os músicos.",
+          "origin": "Serra equatoriana.",
+          "evolution": "Os formatos comunitários de flautas de caniço e tambor convivem com grupos que incorporam guitarra, rondín, acordeão e outros instrumentos. A música tradicional também chegou a palcos, festivais e gravações; grupos folclóricos criaram arranjos de concerto sem substituir as práticas comunitárias que a mantêm viva.",
+          "characteristics": "Melodias curtas e repetitivas, muitas vezes heterofônicas, padrões de dança em compasso binário e dança coletiva em círculo ou espiral. O estilo varia entre comunidades indígenas, conjuntos mestiços e grupos cênicos.",
+          "instruments": "Rondador, pingullo, bombo, guitarra e bandolim.",
+          "roots": "Tradições indígenas andinas e celebrações comunitárias."
+        },
+        "de": {
+          "description": "Musik- und Tanztradition aus der ecuadorianischen Sierra, besonders verbunden mit indigenen Gemeinschaften in Imbabura und Otavalo und dem andinen Festkalender.",
+          "history": "Sanjuanito ist eine Musik- und Tanztradition der ecuadorianischen Anden, die eng mit indigenen Gemeinschaften verbunden ist, besonders in Imbabura und Otavalo. Sie wird bei Festen des landwirtschaftlichen und zeremoniellen Kalenders aufgeführt, darunter Inti Raymi und Feiern zum Johannistag. Melodien und Tänze spiegeln indigene Kontinuität und historische Prozesse kultureller Vermischung wider; Repertoires und Stile unterscheiden sich daher je nach Gemeinschaft, Anlass und Musikern.",
+          "origin": "Ecuadorianische Sierra.",
+          "evolution": "Gemeinschaftliche Formationen mit Rohrflöten und Trommel bestehen neben Gruppen mit Gitarre, Rondín, Akkordeon und weiteren Instrumenten. Traditionelle Musik gelangte auch auf Bühnen, Festivals und Aufnahmen; Folkloregruppen entwickelten Konzertarrangements, ohne die gemeinschaftlichen Praktiken zu ersetzen, die sie lebendig halten.",
+          "characteristics": "Kurze, wiederholende, oft heterophone Melodien; Tanzmuster im Zweiertakt; gemeinschaftlicher Kreis- oder Spiraltanz. Der Stil variiert zwischen indigenen Gemeinschaften, mestizischen Ensembles und Bühnenformationen.",
+          "instruments": "Rondador, Pingullo, Bombo, Gitarre und Bandolín.",
+          "roots": "Indigene andine Traditionen und gemeinschaftliche Feiern."
+        }
+      }
     },
     {
       "id": "tango",
