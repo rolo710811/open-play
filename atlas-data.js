@@ -8204,6 +8204,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Interpretación en vivo de folklore de Santiago del Estero.",
               "sourceUrl": "https://www.youtube.com/watch?v=-etK1StHYcI",
               "language": "es"
+            },
+            {
+              "title": "Coplas de Chacarera",
+              "artist": "Los Manseros Santiagueños",
+              "channel": "Los Manseros Santiagueños",
+              "youtubeId": "MFn82FKKH4I",
+              "source": "Audio oficial publicado por el canal oficial del conjunto.",
+              "sourceUrl": "https://www.youtube.com/watch?v=MFn82FKKH4I",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -8285,6 +8294,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "xeIlPoFIfFs",
               "source": "Registro coreográfico de chacarera doble con música de Los Manseros Santiagueños.",
               "sourceUrl": "https://www.youtube.com/watch?v=xeIlPoFIfFs",
+              "language": "es"
+            },
+            {
+              "title": "La Sachapera",
+              "artist": "Los del Portezuelo",
+              "channel": "Los del Portezuelo",
+              "youtubeId": "VVK6um0IRgw",
+              "source": "Video oficial publicado por el canal oficial del grupo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=VVK6um0IRgw",
+              "language": "es"
+            },
+            {
+              "title": "La Sachapera",
+              "artist": "El Secreto (versión de Bruno Galarraga)",
+              "channel": "Bruno Galarraga",
+              "youtubeId": "ypYBslk77MY",
+              "source": "Interpretación de chacarera doble identificada como tal en la descripción del video.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ypYBslk77MY",
               "language": "es"
             }
           ],
@@ -8535,6 +8562,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Documental sobre los tambores chico, repique y piano y las llamadas de Montevideo.",
               "sourceUrl": "https://www.youtube.com/watch?v=geb2nc6u7lE",
               "language": "en"
+            },
+            {
+              "title": "Desfile de Llamadas 2018 — Parte 19",
+              "artist": "Comparsas de candombe",
+              "channel": "Tenfield",
+              "youtubeId": "NjokmvxGPkA",
+              "source": "Registro audiovisual de una llamada de candombe en Montevideo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=NjokmvxGPkA",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -8689,6 +8725,33 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "MuuBd2vHHrs",
               "source": "Grabación de candombe publicada por The Orchard Enterprises.",
               "sourceUrl": "https://www.youtube.com/watch?v=MuuBd2vHHrs",
+              "language": "es"
+            },
+            {
+              "title": "Candombe — Obubsiwe (Paso de los Toros, Tacuarembó)",
+              "artist": "Comparsa Obubsiwe",
+              "channel": "Proyecto de documentación de candombe",
+              "youtubeId": "Aw06hZtFd_A",
+              "source": "Registro audiovisual de documentación cultural de la cuerda y el toque.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Aw06hZtFd_A",
+              "language": "es"
+            },
+            {
+              "title": "Candombe — Sandombé (San Gregorio de Polanco)",
+              "artist": "Agrupación Sandombé",
+              "channel": "Proyecto de documentación de candombe",
+              "youtubeId": "QU9Wf7OdS7k",
+              "source": "Registro audiovisual de documentación cultural de la cuerda y el toque.",
+              "sourceUrl": "https://www.youtube.com/watch?v=QU9Wf7OdS7k",
+              "language": "es"
+            },
+            {
+              "title": "Candombe — Escuela de Candombe (Melo)",
+              "artist": "Escuela de Candombe de Melo",
+              "channel": "Proyecto de documentación de candombe",
+              "youtubeId": "ADTHjJza_WE",
+              "source": "Registro audiovisual de aprendizaje y práctica de candombe.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ADTHjJza_WE",
               "language": "es"
             }
           ],
