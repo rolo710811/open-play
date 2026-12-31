@@ -4849,8 +4849,8 @@ window.OPENPLAY_SOUND_ATLAS = {
         "Brasil"
       ],
       "origin": "Brasil, con centros históricos fundamentales en Bahía y Río de Janeiro.",
-      "roots": "Tradiciones afrobrasileñas y formas musicales urbanas.",
-      "instruments": "Pandeiro, surdo, cavaquinho, tamborim y cuíca.",
+      "roots": "Tradiciones afrobrasileñas, prácticas comunitarias y formas musicales urbanas de Brasil.",
+      "instruments": "Pandeiro, surdo, cavaquinho, tamborim y cuíca, con variaciones según el estilo.",
       "subgenres": [
         {
           "id": "samba-de-roda",
@@ -4899,7 +4899,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://bcr.iphan.gov.br/acoes-de-salvaguarda/reconhecimento-do-samba-de-roda-do-estado-da-bahia-pela-unesco-como-obra-prima-do-patrimonio-oral-e-imaterial-da-humanidade-e-posterior-incorporacao-a-lista-representativa/"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "A musical, choreographic and poetic tradition from Bahia’s Recôncavo, organized around a roda. It combines call-and-response singing, clapping, improvised dance and percussion; regional forms include samba chula and samba corrido.",
+              "history": "Samba de roda developed in Bahia’s Recôncavo from the seventeenth century through traditions of enslaved Africans and their descendants, in dialogue with Portuguese elements such as language, poetry and some instruments. Musicians, sambadeiras and sambadores gather in a circle where singing, clapping and dancing are inseparable. The umbigada and miudinho step are part of its dance vocabulary. Migration from Bahia to Rio de Janeiro helped shape the later development of urban samba.",
+              "origin": "The Recôncavo of Bahia, around the Bay of All Saints, with related practices throughout the state of Bahia.",
+              "evolution": "Passed down through popular festivals and Afro-Brazilian religious celebrations, samba de roda was recognized as Brazilian heritage and by UNESCO. Its safeguarding today depends on community groups, sambadeiras, sambadores and instrument makers who maintain repertoires and instruments.",
+              "characteristics": "Circular roda; call-and-response singing; clapping; improvised dance; umbigada; miudinho step; and forms such as samba chula and samba corrido. Collective participation is essential.",
+              "instruments": "Atabaques, viola machete, pandeiro, ganzá, reco-reco, agogô and chocalho; instrumentation varies by locality.",
+              "roots": "African heritages, especially Bantu, in dialogue with Portuguese language, poetry and instruments and with Afro-Brazilian religious and festive practices."
+            },
+            "it": {
+              "description": "Manifestazione musicale, coreografica e poetica del Recôncavo di Bahia, organizzata attorno a una roda. Unisce canto responsoriale, battiti di mani, danza improvvisata e percussioni; tra le varianti regionali vi sono samba chula e samba corrido.",
+              "history": "Il samba de roda si sviluppò nel Recôncavo di Bahia dal XVII secolo, a partire dalle tradizioni delle comunità africane schiavizzate e dei loro discendenti, in dialogo con elementi portoghesi come lingua, poesia e alcuni strumenti. Musicisti, sambadeiras e sambadores si riuniscono in cerchio, dove canto, mani e danza sono inseparabili. L’umbigada e il passo miudinho fanno parte del suo vocabolario coreografico. Le migrazioni dei baiani verso Rio de Janeiro contribuirono all’evoluzione del samba urbano.",
+              "origin": "Recôncavo di Bahia, intorno alla Baía de Todos os Santos, con presenza in tutto lo stato di Bahia.",
+              "evolution": "Trasmesso nelle feste popolari e nelle celebrazioni religiose afro-brasiliane, il samba de roda è stato riconosciuto come patrimonio brasiliano e dall’UNESCO. La sua salvaguardia dipende oggi da gruppi comunitari, sambadeiras, sambadores e artigiani che mantengono repertori e strumenti.",
+              "characteristics": "Roda circolare; canto responsoriale; battiti di mani; danza improvvisata; umbigada; passo miudinho; varianti come samba chula e samba corrido. La partecipazione collettiva è centrale.",
+              "instruments": "Atabaques, viola machete, pandeiro, ganzá, reco-reco, agogô e chocalho; la dotazione varia secondo la località.",
+              "roots": "Eredità africane, soprattutto bantu, in dialogo con lingua, poesia e strumenti portoghesi e con pratiche religiose e festive afro-brasiliane."
+            },
+            "fr": {
+              "description": "Manifestation musicale, chorégraphique et poétique du Recôncavo de Bahia, organisée autour d’une roda. Elle associe chant responsorial, battements de mains, danse improvisée et percussions ; ses formes régionales comprennent la samba chula et la samba corrido.",
+              "history": "La samba de roda s’est développée dans le Recôncavo de Bahia à partir du XVIIe siècle, à partir des traditions des Africains réduits en esclavage et de leurs descendants, en dialogue avec des éléments portugais tels que la langue, la poésie et certains instruments. Musiciens, sambadeiras et sambadores se réunissent en cercle où chant, mains et danse sont indissociables. L’umbigada et le pas miudinho font partie de son vocabulaire chorégraphique. Les migrations de Bahia vers Rio de Janeiro ont contribué à l’évolution de la samba urbaine.",
+              "origin": "Recôncavo de Bahia, autour de la baie de Tous les Saints, avec une présence dans tout l’État de Bahia.",
+              "evolution": "Transmise lors des fêtes populaires et des célébrations religieuses afro-brésiliennes, la samba de roda a été reconnue comme patrimoine brésilien et par l’UNESCO. Sa sauvegarde dépend aujourd’hui des groupes communautaires, des sambadeiras, des sambadores et des artisans qui préservent répertoires et instruments.",
+              "characteristics": "Roda circulaire ; chant responsorial ; battements de mains ; danse improvisée ; umbigada ; pas miudinho ; formes telles que samba chula et samba corrido. La participation collective est essentielle.",
+              "instruments": "Atabaques, viola machete, pandeiro, ganzá, reco-reco, agogô et chocalho ; l’instrumentation varie selon les localités.",
+              "roots": "Héritages africains, notamment bantous, en dialogue avec la langue, la poésie et les instruments portugais ainsi qu’avec les pratiques religieuses et festives afro-brésiliennes."
+            },
+            "pt-BR": {
+              "description": "Manifestação musical, coreográfica e poética do Recôncavo Baiano, organizada em torno de uma roda. Integra canto responsorial, palmas, dança improvisada e percussão; entre as variantes regionais estão o samba chula e o samba corrido.",
+              "history": "O samba de roda desenvolveu-se no Recôncavo Baiano a partir do século XVII, com base em tradições de africanos escravizados e seus descendentes, em diálogo com elementos portugueses como língua, poesia e alguns instrumentos. Músicos, sambadeiras e sambadores se reúnem em roda, onde canto, palmas e dança são inseparáveis. A umbigada e o passo miudinho fazem parte de seu vocabulário coreográfico. A migração de baianos para o Rio de Janeiro contribuiu para a evolução do samba urbano.",
+              "origin": "Recôncavo Baiano, ao redor da Baía de Todos-os-Santos, com presença em diferentes regiões da Bahia.",
+              "evolution": "Transmitido em festas populares e celebrações religiosas afro-brasileiras, o samba de roda foi reconhecido como patrimônio brasileiro e pela UNESCO. Sua salvaguarda depende hoje de grupos comunitários, sambadeiras, sambadores e artesãos que mantêm repertórios e instrumentos.",
+              "characteristics": "Roda circular; canto responsorial; palmas; dança improvisada; umbigada; passo miudinho; variantes como samba chula e samba corrido. A participação coletiva é essencial.",
+              "instruments": "Atabaques, viola machete, pandeiro, ganzá, reco-reco, agogô e chocalho; a formação varia conforme a localidade.",
+              "roots": "Heranças africanas, especialmente bantas, em diálogo com língua, poesia e instrumentos portugueses e com práticas religiosas e festivas afro-brasileiras."
+            },
+            "de": {
+              "description": "Musikalische, tänzerische und poetische Tradition aus dem Recôncavo von Bahia, die um eine roda organisiert ist. Sie verbindet Wechselgesang, Händeklatschen, improvisierten Tanz und Percussion; regionale Formen sind Samba chula und Samba corrido.",
+              "history": "Samba de roda entwickelte sich seit dem 17. Jahrhundert im Recôncavo von Bahia aus Traditionen versklavter Afrikaner und ihrer Nachkommen im Austausch mit portugiesischen Elementen wie Sprache, Poesie und bestimmten Instrumenten. Musikerinnen und Musiker, Sambadeiras und Sambadores versammeln sich im Kreis, in dem Gesang, Klatschen und Tanz untrennbar verbunden sind. Umbigada und der Schritt Miudinho gehören zum tänzerischen Vokabular. Die Migration aus Bahia nach Rio de Janeiro beeinflusste die Entwicklung des urbanen Samba.",
+              "origin": "Recôncavo von Bahia rund um die Allerheiligenbucht, mit verwandten Praktiken im gesamten Bundesstaat Bahia.",
+              "evolution": "Samba de roda wurde bei Volksfesten und afrobrasilianischen religiösen Feiern weitergegeben und als brasilianisches Kulturerbe sowie von der UNESCO anerkannt. Sein Erhalt hängt heute von Gemeinschaftsgruppen, Sambadeiras, Sambadores und Instrumentenbauern ab, die Repertoires und Instrumente bewahren.",
+              "characteristics": "Kreisförmige roda; Wechselgesang; Händeklatschen; improvisierter Tanz; Umbigada; Miudinho-Schritt; Formen wie Samba chula und Samba corrido. Gemeinschaftliche Teilnahme ist zentral.",
+              "instruments": "Atabaques, Viola machete, Pandeiro, Ganzá, Reco-reco, Agogô und Chocalho; die Besetzung variiert je nach Ort.",
+              "roots": "Afrikanische, besonders bantusprachige Erbschaften im Dialog mit portugiesischer Sprache, Poesie und Instrumenten sowie afrobrasilianischen religiösen und festlichen Praktiken."
+            }
+          }
         },
         {
           "id": "samba-enredo",
@@ -4935,7 +4982,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://portal.iphan.gov.br/uploads/publicacao/DossieSambaWeb.pdf"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "A Rio de Janeiro samba form created to narrate a samba school’s annual theme during Carnival parades. Its lyrics and cadence organize collective singing and accompany the school’s procession.",
+              "history": "Samba-enredo developed in the 1920s and 1930s as Rio de Janeiro’s samba schools and Carnival parades took shape. Its compositions tell stories selected by each school: historical episodes, figures, Afro-Brazilian memories, religious traditions and popular-culture themes. The form became central to each school’s identity and is a collective creation involving composers, singers, musicians, dancers and communities.",
+              "origin": "Rio de Janeiro, especially neighborhoods and communities linked to the first samba schools and the Estácio de Sá area.",
+              "evolution": "As parades grew, samba-enredo became more professional and its arrangements adapted to large percussion sections and massed choruses. It nevertheless retains its connection to the territories, schools and communities that create it.",
+              "characteristics": "Narrative lyrics linked to an annual theme; memorable refrains; melody and cadence designed for the parade; collective singing; and integration with percussion, dance, costumes and visual arts.",
+              "instruments": "Samba-school bateria: surdos, caixas, repiques, tamborins, cuícas, agogôs, chocalhos and pandeiros; cavaquinho and other harmonic instruments may accompany composition and rehearsals.",
+              "roots": "Carioca samba, Afro-Brazilian traditions, community singing and the cultural practices of samba schools."
+            },
+            "it": {
+              "description": "Forma di samba carioca creata per raccontare il tema annuale di una scuola di samba durante le sfilate di Carnevale. Testo e cadenza organizzano il canto collettivo e accompagnano la sfilata.",
+              "history": "Il samba-enredo si sviluppò tra gli anni Venti e Trenta, durante il consolidamento delle scuole di samba di Rio de Janeiro e delle sfilate carnevalesche. Le composizioni narrano storie scelte da ogni scuola: episodi storici, personaggi, memorie afro-brasiliane, religiosità e temi della cultura popolare. La forma divenne centrale per l’identità delle agremiações ed è una creazione collettiva che coinvolge compositori, interpreti, musicisti, ballerini e comunità.",
+              "origin": "Rio de Janeiro, soprattutto i quartieri e le comunità legati alle prime scuole di samba e all’area di Estácio de Sá.",
+              "evolution": "Con la crescita delle sfilate, il samba-enredo si professionalizzò e gli arrangiamenti si adattarono a grandi sezioni di percussioni e cori. Conserva tuttavia il legame con territori, scuole e comunità che lo creano.",
+              "characteristics": "Testo narrativo legato a un tema annuale; ritornelli memorabili; melodia e cadenza pensate per la sfilata; canto collettivo; integrazione con percussioni, danza, costumi e arti visive.",
+              "instruments": "Bateria della scuola di samba: surdos, caixas, repiques, tamborins, cuícas, agogôs, chocalhos e pandeiros; cavaquinho e altri strumenti armonici possono accompagnare composizione e prove.",
+              "roots": "Samba carioca, tradizioni afro-brasiliane, canto comunitario e pratiche culturali delle scuole di samba."
+            },
+            "fr": {
+              "description": "Forme de samba carioca créée pour raconter le thème annuel d’une école de samba pendant les défilés du carnaval. Ses paroles et sa cadence organisent le chant collectif et accompagnent le défilé.",
+              "history": "La samba-enredo s’est développée dans les années 1920 et 1930, au moment de la consolidation des écoles de samba de Rio de Janeiro et de leurs défilés carnavalesques. Les compositions racontent des histoires choisies par chaque école : épisodes historiques, personnages, mémoires afro-brésiliennes, religions et thèmes de la culture populaire. Cette forme est devenue centrale dans l’identité des agremiações et constitue une création collective réunissant compositeurs, interprètes, musiciens, danseurs et communautés.",
+              "origin": "Rio de Janeiro, notamment les quartiers et communautés liés aux premières écoles de samba et au secteur d’Estácio de Sá.",
+              "evolution": "Avec l’essor des défilés, la samba-enredo s’est professionnalisée et ses arrangements se sont adaptés à de grandes sections de percussions et à des chœurs nombreux. Elle conserve néanmoins son lien avec les territoires, les écoles et les communautés qui la créent.",
+              "characteristics": "Paroles narratives liées à un thème annuel ; refrains mémorables ; mélodie et cadence conçues pour le défilé ; chant collectif ; articulation avec percussions, danse, costumes et arts visuels.",
+              "instruments": "Bateria d’école de samba : surdos, caixas, repiques, tamborins, cuícas, agogôs, chocalhos et pandeiros ; cavaquinho et autres instruments harmoniques accompagnent parfois la composition et les répétitions.",
+              "roots": "Samba carioca, traditions afro-brésiliennes, chant communautaire et pratiques culturelles des écoles de samba."
+            },
+            "pt-BR": {
+              "description": "Forma de samba carioca criada para narrar o enredo anual de uma escola de samba durante os desfiles de Carnaval. Sua letra e cadência organizam o canto coletivo e acompanham a agremiação na avenida.",
+              "history": "O samba-enredo desenvolveu-se entre as décadas de 1920 e 1930, durante a consolidação das escolas de samba do Rio de Janeiro e de seus desfiles carnavalescos. As composições contam histórias escolhidas por cada escola: episódios históricos, personagens, memórias afro-brasileiras, religiosidades e temas da cultura popular. A forma tornou-se central para a identidade das agremiações e é uma criação coletiva que reúne compositores, intérpretes, músicos, dançarinos e comunidades.",
+              "origin": "Rio de Janeiro, especialmente bairros e comunidades ligados às primeiras escolas de samba e ao entorno de Estácio de Sá.",
+              "evolution": "Com o crescimento dos desfiles, o samba-enredo se profissionalizou e seus arranjos foram adaptados a grandes baterias e coros numerosos. Ainda assim, mantém sua ligação com os territórios, escolas e comunidades que o criam.",
+              "characteristics": "Letra narrativa ligada a um tema anual; refrões marcantes; melodia e cadência pensadas para o desfile; canto coletivo; articulação com percussão, dança, figurinos e artes visuais.",
+              "instruments": "Bateria de escola de samba: surdos, caixas, repiques, tamborins, cuícas, agogôs, chocalhos e pandeiros; cavaquinho e outros instrumentos harmônicos podem acompanhar a composição e os ensaios.",
+              "roots": "Samba carioca, tradições afro-brasileiras, canto comunitário e práticas culturais das escolas de samba."
+            },
+            "de": {
+              "description": "Sambaform aus Rio de Janeiro, die das jährliche Thema einer Sambaschule während der Karnevalsumzüge erzählt. Text und Kadenz strukturieren den gemeinsamen Gesang und begleiten den Auftritt der Schule.",
+              "history": "Samba-enredo entwickelte sich in den 1920er- und 1930er-Jahren, als sich die Sambaschulen und Karnevalsumzüge in Rio de Janeiro festigten. Die Kompositionen erzählen von jeder Schule ausgewählte Geschichten: historische Ereignisse, Persönlichkeiten, afrobrasilianische Erinnerungen, Religionen und Themen der Populärkultur. Die Form wurde zentral für die Identität der Sambaschulen und ist ein gemeinschaftliches Werk von Komponisten, Sängern, Musikern, Tänzern und Nachbarschaften.",
+              "origin": "Rio de Janeiro, besonders die Viertel und Gemeinschaften der ersten Sambaschulen und das Gebiet um Estácio de Sá.",
+              "evolution": "Mit dem Wachstum der Umzüge professionalisierte sich Samba-enredo; die Arrangements wurden an große Percussiongruppen und Chöre angepasst. Die Verbindung zu den Orten, Schulen und Gemeinschaften, die sie schaffen, blieb jedoch bestehen.",
+              "characteristics": "Erzählende Texte zu einem Jahresthema; einprägsame Refrains; Melodie und Kadenz für den Umzug; gemeinsamer Gesang; Verbindung mit Percussion, Tanz, Kostümen und bildender Kunst.",
+              "instruments": "Bateria der Sambaschule: Surdos, Caixas, Repique, Tamborins, Cuícas, Agogôs, Chocalhos und Pandeiros; Cavaquinho und weitere Harmonieinstrumente begleiten teils Komposition und Proben.",
+              "roots": "Carioca-Samba, afrobrasilianische Traditionen, gemeinschaftlicher Gesang und die Kulturpraktiken der Sambaschulen."
+            }
+          }
         },
         {
           "id": "pagode",
@@ -4966,7 +5060,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://ich.unesco.org/en/RL/samba-de-roda-from-the-reconcavo-of-bahia-00101"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "An urban samba current developed around rodas and popular gatherings, with its own arrangements, repertoire and ensemble formats.",
+              "history": "Pagode first referred to festive gatherings and, from the late twentieth century, also named a current of Brazilian urban samba associated with rodas and groups that developed distinctive arrangements, repertoires and performance styles. The term covers different scenes and should not be treated as a single fixed sound.",
+              "origin": "Brazil, with key development in samba rodas and urban circuits of Rio de Janeiro and São Paulo.",
+              "evolution": "From the 1970s and 1980s, new groups expanded the repertoire and instrumentation; later, commercial and regional branches emerged.",
+              "characteristics": "Danceable samba pulse, collective singing, everyday and romantic lyrics, syncopation and dialogue between soloist and chorus.",
+              "instruments": "Cavaquinho, Brazilian banjo, tantã, repique de mão, pandeiro, surdo, acoustic guitar and voices; the lineup varies by current.",
+              "roots": "Carioca samba, community rodas, partido-alto and Afro-Brazilian musical practices."
+            },
+            "it": {
+              "description": "Corrente urbana del samba sviluppata attorno a rodas e incontri popolari, con arrangiamenti, repertori e formazioni propri.",
+              "history": "Pagode indicava inizialmente incontri festivi e, dalla fine del XX secolo, anche una corrente del samba urbano brasiliano legata a rodas e gruppi che svilupparono arrangiamenti, repertori e modalità interpretative proprie. Il termine comprende scene diverse e non designa un’unica formula sonora.",
+              "origin": "Brasile, con sviluppo decisivo nelle rodas di samba e nei circuiti urbani di Rio de Janeiro e San Paolo.",
+              "evolution": "Dagli anni Settanta e Ottanta nuovi gruppi ampliarono repertorio e strumentazione; in seguito emersero correnti commerciali e regionali.",
+              "characteristics": "Pulsazione di samba ballabile, canto collettivo, testi quotidiani e romantici, sincopi e dialogo tra solista e coro.",
+              "instruments": "Cavaquinho, banjo brasiliano, tantã, repique de mão, pandeiro, surdo, violão e voci; la formazione varia secondo la corrente.",
+              "roots": "Samba carioca, rodas comunitarie, partido-alto e pratiche musicali afro-brasiliane."
+            },
+            "fr": {
+              "description": "Courant de samba urbaine développé autour des rodas et des réunions populaires, avec ses propres arrangements, répertoires et formations.",
+              "history": "Le mot pagode désignait d’abord des réunions festives et, à partir de la fin du XXe siècle, également un courant de samba urbaine brésilienne lié aux rodas et à des groupes ayant développé des arrangements, des répertoires et des styles d’interprétation spécifiques. Le terme recouvre plusieurs scènes et ne désigne pas une formule sonore unique.",
+              "origin": "Brésil, avec un développement décisif dans les rodas de samba et les circuits urbains de Rio de Janeiro et de São Paulo.",
+              "evolution": "À partir des années 1970 et 1980, de nouveaux groupes ont élargi le répertoire et l’instrumentation ; des courants commerciaux et régionaux sont ensuite apparus.",
+              "characteristics": "Pulsation de samba dansante, chant collectif, paroles quotidiennes et romantiques, syncopes et dialogue entre soliste et chœur.",
+              "instruments": "Cavaquinho, banjo brésilien, tantã, repique de mão, pandeiro, surdo, guitare acoustique et voix ; la formation varie selon le courant.",
+              "roots": "Samba carioca, rodas communautaires, partido-alto et pratiques musicales afro-brésiliennes."
+            },
+            "pt-BR": {
+              "description": "Corrente urbana do samba desenvolvida em torno de rodas e encontros populares, com arranjos, repertórios e formatos de conjunto próprios.",
+              "history": "Pagode designava inicialmente reuniões festivas e, a partir do fim do século XX, também uma corrente do samba urbano brasileiro associada a rodas e grupos que desenvolveram arranjos, repertórios e formas de interpretação próprias. O termo abrange cenas diferentes e não deve ser confundido com uma única fórmula sonora.",
+              "origin": "Brasil, com desenvolvimento decisivo nas rodas de samba e nos circuitos urbanos do Rio de Janeiro e de São Paulo.",
+              "evolution": "A partir das décadas de 1970 e 1980, novos grupos ampliaram o repertório e a instrumentação; depois surgiram vertentes comerciais e regionais.",
+              "characteristics": "Pulso dançante do samba, canto coletivo, letras cotidianas e românticas, síncopes e diálogo entre solista e coro.",
+              "instruments": "Cavaquinho, banjo brasileiro, tantã, repique de mão, pandeiro, surdo, violão e vozes; a formação varia conforme a corrente.",
+              "roots": "Samba carioca, rodas comunitárias, partido-alto e práticas musicais afro-brasileiras."
+            },
+            "de": {
+              "description": "Urbane Strömung des Samba, die sich um Rodas und populäre Zusammenkünfte entwickelte und eigene Arrangements, Repertoires und Ensembleformen hervorbrachte.",
+              "history": "Pagode bezeichnete zunächst festliche Zusammenkünfte und seit dem späten 20. Jahrhundert auch eine Strömung des brasilianischen urbanen Samba. Sie ist mit Rodas und Gruppen verbunden, die eigene Arrangements, Repertoires und Aufführungsweisen entwickelten. Der Begriff umfasst verschiedene Szenen und steht nicht für ein einziges festes Klangmodell.",
+              "origin": "Brasilien, mit wichtigen Entwicklungen in Samba-Rodas und urbanen Musikkreisen von Rio de Janeiro und São Paulo.",
+              "evolution": "Seit den 1970er- und 1980er-Jahren erweiterten neue Gruppen Repertoire und Instrumentierung; später entstanden kommerzielle und regionale Richtungen.",
+              "characteristics": "Tanzbarer Samba-Puls, gemeinsamer Gesang, Texte über Alltag und Liebe, Synkopen und Wechselspiel zwischen Solist und Chor.",
+              "instruments": "Cavaquinho, brasilianisches Banjo, Tantã, Repique de mão, Pandeiro, Surdo, Akustikgitarre und Gesang; die Besetzung variiert je nach Richtung.",
+              "roots": "Carioca-Samba, gemeinschaftliche Rodas, Partido-alto und afrobrasilianische Musikpraktiken."
+            }
+          }
         }
       ],
       "sources": [
@@ -4979,7 +5120,55 @@ window.OPENPLAY_SOUND_ATLAS = {
       "editorialStatus": "documented-first-pass",
       "history": "La samba reúne una familia de prácticas musicales y de danza afrobrasileñas. Una de sus expresiones históricas, la samba de roda, se desarrolló en el Recôncavo de Bahía desde el siglo XVII y combina canto, poesía, percusión, palmas y baile en círculo. Migraciones internas llevaron estas prácticas a Río de Janeiro, donde se transformaron en la samba urbana que se convirtió en símbolo de la cultura brasileña.",
       "evolution": "La samba urbana se expandió en Río durante el siglo XX a través de compositores, rodas, grabaciones, escuelas de samba, carnaval y radio. Se diversificó en samba-enredo, partido-alto, samba-canção, pagode y otras corrientes. La samba de roda de Bahía conserva formas comunitarias y rituales propias, por lo que no debe confundirse con todas las variantes urbanas.",
-      "characteristics": "Ciclos rítmicos sincopados, polirritmia, canto responsorial, percusión de conjunto y relación estrecha con el baile y la reunión comunitaria. Los patrones y arreglos cambian entre samba de roda, samba urbana y escuelas de samba."
+      "characteristics": "Ciclos rítmicos sincopados, polirritmia, canto responsorial, percusión de conjunto y relación estrecha con el baile y la reunión comunitaria. Los patrones y arreglos cambian entre samba de roda, samba urbana y escuelas de samba.",
+      "description": "Familia de expresiones musicales, cantadas y bailadas afrobrasileñas, con tradiciones comunitarias y urbanas que ocupan un lugar central en la cultura de Brasil.",
+      "translations": {
+        "en": {
+          "description": "A family of Afro-Brazilian musical, singing and dance traditions, with community and urban forms that hold a central place in Brazilian culture.",
+          "history": "Samba brings together a family of Afro-Brazilian musical and dance practices. One historic expression, samba de roda, developed in Bahia’s Recôncavo from the seventeenth century and combines singing, poetry, percussion, handclaps and circle dancing. Internal migration carried these practices to Rio de Janeiro, where they evolved into urban samba and became a symbol of Brazilian culture.",
+          "origin": "Brazil, with major historical centers in Bahia and Rio de Janeiro.",
+          "evolution": "Urban samba expanded in Rio during the twentieth century through composers, rodas, recordings, samba schools, Carnival and radio. It diversified into samba-enredo, partido-alto, samba-canção, pagode and other currents. Bahia’s samba de roda retains distinct community and ritual forms and should not be confused with every urban variant.",
+          "characteristics": "Syncopated rhythmic cycles, polyrhythm, call-and-response singing, ensemble percussion and a close relationship with dance and community gatherings. Patterns and arrangements differ among samba de roda, urban samba and samba schools.",
+          "instruments": "Pandeiro, surdo, cavaquinho, tamborim and cuíca, with variations by style.",
+          "roots": "Afro-Brazilian traditions, community practices and urban musical forms in Brazil."
+        },
+        "it": {
+          "description": "Famiglia di espressioni musicali, vocali e di danza afro-brasiliane, con tradizioni comunitarie e urbane centrali nella cultura del Brasile.",
+          "history": "Il samba riunisce una famiglia di pratiche musicali e di danza afro-brasiliane. Una delle sue espressioni storiche, il samba de roda, si sviluppò nel Recôncavo di Bahia dal XVII secolo e combina canto, poesia, percussioni, battiti di mani e danza in cerchio. Le migrazioni interne portarono queste pratiche a Rio de Janeiro, dove si trasformarono nel samba urbano, divenuto simbolo della cultura brasiliana.",
+          "origin": "Brasile, con importanti centri storici a Bahia e Rio de Janeiro.",
+          "evolution": "Il samba urbano si espanse a Rio nel XX secolo attraverso compositori, rodas, registrazioni, scuole di samba, carnevale e radio. Si diversificò in samba-enredo, partido-alto, samba-canção, pagode e altre correnti. Il samba de roda di Bahia conserva forme comunitarie e rituali proprie e non va confuso con tutte le varianti urbane.",
+          "characteristics": "Cicli ritmici sincopati, poliritmia, canto responsoriale, percussioni d’insieme e stretto legame con il ballo e gli incontri comunitari. Pattern e arrangiamenti cambiano tra samba de roda, samba urbano e scuole di samba.",
+          "instruments": "Pandeiro, surdo, cavaquinho, tamborim e cuíca, con variazioni secondo lo stile.",
+          "roots": "Tradizioni afro-brasiliane, pratiche comunitarie e forme musicali urbane del Brasile."
+        },
+        "fr": {
+          "description": "Famille d’expressions musicales, chantées et dansées afro-brésiliennes, comprenant des traditions communautaires et urbaines centrales dans la culture du Brésil.",
+          "history": "La samba rassemble une famille de pratiques musicales et chorégraphiques afro-brésiliennes. L’une de ses expressions historiques, la samba de roda, s’est développée dans le Recôncavo de Bahia à partir du XVIIe siècle et associe chant, poésie, percussions, battements de mains et danse en cercle. Les migrations internes ont porté ces pratiques à Rio de Janeiro, où elles se sont transformées en samba urbaine, devenue un symbole de la culture brésilienne.",
+          "origin": "Brésil, avec des centres historiques majeurs à Bahia et à Rio de Janeiro.",
+          "evolution": "La samba urbaine s’est développée à Rio au XXe siècle grâce aux compositeurs, aux rodas, aux enregistrements, aux écoles de samba, au carnaval et à la radio. Elle s’est diversifiée en samba-enredo, partido-alto, samba-canção, pagode et autres courants. La samba de roda de Bahia conserve des formes communautaires et rituelles propres et ne doit pas être confondue avec toutes les variantes urbaines.",
+          "characteristics": "Cycles rythmiques syncopés, polyrythmie, chant responsorial, percussions d’ensemble et lien étroit avec la danse et les rassemblements communautaires. Les motifs et arrangements varient entre samba de roda, samba urbaine et écoles de samba.",
+          "instruments": "Pandeiro, surdo, cavaquinho, tamborim et cuíca, avec des variations selon le style.",
+          "roots": "Traditions afro-brésiliennes, pratiques communautaires et formes musicales urbaines du Brésil."
+        },
+        "pt-BR": {
+          "description": "Família de expressões musicais, cantadas e dançadas afro-brasileiras, com tradições comunitárias e urbanas centrais na cultura do Brasil.",
+          "history": "O samba reúne uma família de práticas musicais e de dança afro-brasileiras. Uma de suas expressões históricas, o samba de roda, desenvolveu-se no Recôncavo Baiano a partir do século XVII e combina canto, poesia, percussão, palmas e dança em círculo. Migrações internas levaram essas práticas ao Rio de Janeiro, onde se transformaram no samba urbano, que se tornou símbolo da cultura brasileira.",
+          "origin": "Brasil, com centros históricos fundamentais na Bahia e no Rio de Janeiro.",
+          "evolution": "O samba urbano expandiu-se no Rio durante o século XX por meio de compositores, rodas, gravações, escolas de samba, carnaval e rádio. Diversificou-se em samba-enredo, partido-alto, samba-canção, pagode e outras correntes. O samba de roda da Bahia preserva formas comunitárias e rituais próprias e não deve ser confundido com todas as variantes urbanas.",
+          "characteristics": "Ciclos rítmicos sincopados, polirritmia, canto responsorial, percussão de conjunto e relação estreita com a dança e os encontros comunitários. Padrões e arranjos mudam entre samba de roda, samba urbano e escolas de samba.",
+          "instruments": "Pandeiro, surdo, cavaquinho, tamborim e cuíca, com variações conforme o estilo.",
+          "roots": "Tradições afro-brasileiras, práticas comunitárias e formas musicais urbanas do Brasil."
+        },
+        "de": {
+          "description": "Familie afrobrasilianischer Musik-, Gesangs- und Tanzformen mit gemeinschaftlichen und urbanen Traditionen, die einen zentralen Platz in der brasilianischen Kultur einnehmen.",
+          "history": "Samba umfasst eine Familie afrobrasilianischer Musik- und Tanzpraktiken. Eine historische Ausdrucksform, Samba de roda, entwickelte sich seit dem 17. Jahrhundert im Recôncavo von Bahia und verbindet Gesang, Poesie, Percussion, Händeklatschen und Kreistanz. Binnenmigration brachte diese Praktiken nach Rio de Janeiro, wo sie sich zum urbanen Samba wandelten und zu einem Symbol brasilianischer Kultur wurden.",
+          "origin": "Brasilien, mit bedeutenden historischen Zentren in Bahia und Rio de Janeiro.",
+          "evolution": "Urbaner Samba verbreitete sich im 20. Jahrhundert in Rio durch Komponisten, Rodas, Aufnahmen, Sambaschulen, Karneval und Radio. Er differenzierte sich in Samba-enredo, Partido-alto, Samba-canção, Pagode und weitere Strömungen. Bahias Samba de roda bewahrt eigene gemeinschaftliche und rituelle Formen und darf nicht mit allen urbanen Varianten gleichgesetzt werden.",
+          "characteristics": "Synkopierte Rhythmuszyklen, Polyrhythmik, Wechselgesang, Ensemble-Percussion und eine enge Verbindung zu Tanz und gemeinschaftlichen Zusammenkünften. Muster und Arrangements unterscheiden sich zwischen Samba de roda, urbanem Samba und Sambaschulen.",
+          "instruments": "Pandeiro, Surdo, Cavaquinho, Tamborim und Cuíca, je nach Stil in unterschiedlicher Besetzung.",
+          "roots": "Afrobrasilianische Traditionen, gemeinschaftliche Praktiken und urbane Musikformen Brasiliens."
+        }
+      }
     },
     {
       "id": "forro",
