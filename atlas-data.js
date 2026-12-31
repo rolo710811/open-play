@@ -162,7 +162,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es",
               "source": "YouTube",
               "youtubeId": "IkNZEzFatpU",
-              "sourceUrl": "https://youtu.be/IkNZEzFatpU"
+              "sourceUrl": "https://www.youtube.com/watch?v=IkNZEzFatpU"
             },
             {
               "title": "Mambo Inn",
@@ -218,7 +218,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es",
               "source": "YouTube",
               "youtubeId": "hX7wlk9wLcs",
-              "sourceUrl": "https://youtu.be/hX7wlk9wLcs"
+              "sourceUrl": "https://www.youtube.com/watch?v=hX7wlk9wLcs"
             }
           ],
           "playlistStatus": "youtube-links-verified",
@@ -433,7 +433,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es",
               "source": "YouTube",
               "youtubeId": "vFXnSQkxivU",
-              "sourceUrl": "https://youtu.be/vFXnSQkxivU"
+              "sourceUrl": "https://www.youtube.com/watch?v=vFXnSQkxivU"
             },
             {
               "title": "Baila la charanga",
@@ -775,7 +775,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es",
               "source": "YouTube",
               "youtubeId": "XoZ-xOzn4aM",
-              "sourceUrl": "https://youtu.be/XoZ-xOzn4aM"
+              "sourceUrl": "https://www.youtube.com/watch?v=XoZ-xOzn4aM"
             }
           ],
           "playlistStatus": "youtube-links-verified",
