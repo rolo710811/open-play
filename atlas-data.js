@@ -4511,9 +4511,9 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "El Aguajal",
               "artist": "Los Shapis",
-              "youtubeId": "R_orjzzFzas",
-              "sourceUrl": "https://www.youtube.com/watch?v=R_orjzzFzas",
-              "source": "Los Shapis · presentación de la canción en la película Los Shapis en el mundo de los pobres",
+              "youtubeId": "Tzs8LeT0io0",
+              "sourceUrl": "https://www.youtube.com/watch?v=Tzs8LeT0io0",
+              "source": "Los Shapis · audio auto-generado por YouTube / ONErpm · grabación de 1985",
               "language": "es"
             },
             {
@@ -4575,9 +4575,9 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "Soy provinciano",
               "artist": "Chacalón y La Nueva Crema",
-              "youtubeId": "OY8VC87djVg",
-              "sourceUrl": "https://www.youtube.com/watch?v=OY8VC87djVg",
-              "source": "Chacalón y La Nueva Crema · registro histórico del tema de 1978",
+              "youtubeId": "r6zQPhjKmiM",
+              "sourceUrl": "https://www.youtube.com/watch?v=r6zQPhjKmiM",
+              "source": "Deivi Producciones · presentación en vivo de Chacalón, 2016",
               "language": "es"
             }
           ],
