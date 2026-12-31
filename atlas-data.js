@@ -2092,11 +2092,68 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Music of Cuba and Cuban music in the United States, 1900–1960",
               "publisher": "University of Southern California",
               "url": "https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.72"
+            },
+            {
+              "title": "El que siembra su maíz — Trío Matamoros",
+              "publisher": "Strachwitz Frontera Collection · UCLA",
+              "url": "https://frontera.library.ucla.edu/recordings/el-que-siembra-su-ma%C3%ADz-2"
             }
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página."
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página.",
+          "translations": {
+            "en": {
+              "name": "Son montuno",
+              "description": "A development of Cuban son in which the montuno—the section of exchange between chorus and soloist—becomes central to structure and improvisation.",
+              "history": "Son montuno is a development of Cuban son in which the montuno, a section built around exchange between chorus and soloist, takes on a central structural and expressive role. Its history is linked to the evolution of son ensembles and the incorporation of improvisation, piano and brass during the twentieth century. The term is not a uniform label for every scene; it also describes a section and a set of performance practices.",
+              "origin": "Cuba, within the son tradition that developed in the east of the island and spread to Havana and other musical centres.",
+              "evolution": "The sextet and septet formats, followed by expanded conjuntos, transformed the sound of son. The montuno influenced Cuban dance music and later currents of salsa.",
+              "characteristics": "Alternation between verse and chorus; singer’s calls; improvisation; repeating bass and percussion patterns; dialogue among piano, tres and voices.",
+              "instruments": "Cuban tres, bongos, claves, maracas, guitar or double bass; later formats may add piano and trumpet.",
+              "roots": "African and Spanish traditions in Cuba; responsorial singing; regional son forms and rural and urban instrumental practices."
+            },
+            "it": {
+              "name": "Son montuno",
+              "description": "Sviluppo del son cubano in cui il montuno —sezione di scambio tra coro e solista— diventa centrale nella struttura e nell’improvvisazione.",
+              "history": "Il son montuno è uno sviluppo del son cubano in cui il montuno, sezione basata sul dialogo tra coro e solista, assume un ruolo strutturale ed espressivo centrale. La sua storia è legata all’evoluzione dei conjuntos soneros e all’introduzione di improvvisazione, pianoforte e fiati nel XX secolo. Il termine non è un’etichetta uniforme per tutte le scene: descrive anche una sezione e pratiche interpretative.",
+              "origin": "Cuba, all’interno della tradizione sonera sviluppatasi nell’est dell’isola e diffusasi all’Avana e in altri centri musicali.",
+              "evolution": "I formati di sestetto e settetto, e successivamente i conjuntos ampliati, trasformarono il suono del son. Il montuno influenzò la musica da ballo cubana e le correnti successive della salsa.",
+              "characteristics": "Alternanza tra strofa e coro; richiami del cantante; improvvisazione; pattern ripetitivo di basso e percussioni; dialogo tra pianoforte, tres e voci.",
+              "instruments": "Tres cubano, bonghi, claves, maracas, chitarra o contrabbasso; nei formati successivi, pianoforte e tromba.",
+              "roots": "Tradizioni africane e spagnole a Cuba; canto responsoriale; son regionali e pratiche strumentali rurali e urbane."
+            },
+            "fr": {
+              "name": "Son montuno",
+              "description": "Développement du son cubain dans lequel le montuno —section d’échange entre le chœur et le soliste— devient central dans la structure et l’improvisation.",
+              "history": "Le son montuno est un développement du son cubain dans lequel le montuno, section fondée sur l’échange entre le chœur et le soliste, joue un rôle structurel et expressif central. Son histoire est liée à l’évolution des ensembles de son et à l’intégration de l’improvisation, du piano et des cuivres au XXe siècle. Le terme ne désigne pas uniformément toutes les scènes : il décrit aussi une section et des pratiques d’interprétation.",
+              "origin": "Cuba, au sein de la tradition du son développée dans l’est de l’île puis diffusée à La Havane et dans d’autres centres musicaux.",
+              "evolution": "Les formations en sextet et septet, puis les conjuntos élargis, ont transformé le son. Le montuno a influencé la musique dansante cubaine et les courants ultérieurs de la salsa.",
+              "characteristics": "Alternance entre couplet et chœur ; appels du chanteur ; improvisation ; motif répétitif de basse et de percussion ; dialogue entre piano, tres et voix.",
+              "instruments": "Tres cubain, bongos, claves, maracas, guitare ou contrebasse ; les formations ultérieures peuvent ajouter piano et trompette.",
+              "roots": "Traditions africaines et espagnoles à Cuba ; chant responsorial ; sons régionaux et pratiques instrumentales rurales et urbaines."
+            },
+            "pt-BR": {
+              "name": "Son montuno",
+              "description": "Desenvolvimento do son cubano em que o montuno —seção de diálogo entre coro e solista— se torna central para a estrutura e a improvisação.",
+              "history": "O son montuno é um desenvolvimento do son cubano em que o montuno, seção construída pelo diálogo entre coro e solista, assume papel estrutural e expressivo central. Sua história está ligada à evolução dos conjuntos soneros e à incorporação de improvisação, piano e metais durante o século XX. O termo não é um rótulo uniforme para todas as cenas: também descreve uma seção e práticas de interpretação.",
+              "origin": "Cuba, dentro da tradição sonera desenvolvida no leste da ilha e difundida para Havana e outros centros musicais.",
+              "evolution": "Os formatos de sexteto e septeto, e depois os conjuntos ampliados, transformaram o som do son. O montuno influenciou a música dançante cubana e correntes posteriores da salsa.",
+              "characteristics": "Alternância entre verso e coro; chamadas do cantor; improvisação; padrão repetitivo de baixo e percussão; diálogo entre piano, tres e vozes.",
+              "instruments": "Tres cubano, bongôs, claves, maracas, violão ou contrabaixo; formatos posteriores podem acrescentar piano e trompete.",
+              "roots": "Tradições africanas e espanholas em Cuba; canto responsorial; sones regionais e práticas instrumentais rurais e urbanas."
+            },
+            "de": {
+              "name": "Son Montuno",
+              "description": "Eine Entwicklung des kubanischen Son, bei der das Montuno —der Wechsel zwischen Chor und Solist— zum Zentrum von Struktur und Improvisation wird.",
+              "history": "Son Montuno ist eine Entwicklung des kubanischen Son, bei der das Montuno, ein Abschnitt mit Wechselspiel zwischen Chor und Solist, eine zentrale strukturelle und expressive Rolle übernimmt. Seine Geschichte hängt mit der Entwicklung der Son-Ensembles und der Einbindung von Improvisation, Klavier und Bläsern im 20. Jahrhundert zusammen. Der Begriff ist keine einheitliche Bezeichnung für alle Szenen; er beschreibt auch einen Abschnitt und bestimmte Aufführungspraktiken.",
+              "origin": "Kuba, innerhalb der Son-Tradition, die sich im Osten der Insel entwickelte und nach Havanna und in andere Musikzentren verbreitete.",
+              "evolution": "Sextett und Septett sowie später erweiterte Conjuntos veränderten den Klang des Son. Das Montuno beeinflusste kubanische Tanzmusik und spätere Salsa-Strömungen.",
+              "characteristics": "Wechsel zwischen Strophe und Chor; Zurufe des Sängers; Improvisation; wiederholte Bass- und Perkussionsmuster; Dialog zwischen Klavier, Tres und Stimmen.",
+              "instruments": "Kubanischer Tres, Bongos, Claves, Maracas, Gitarre oder Kontrabass; spätere Formationen ergänzen Klavier und Trompete.",
+              "roots": "Afrikanische und spanische Traditionen in Kuba; Wechselgesang; regionale Son-Formen und ländliche sowie städtische Instrumentalpraktiken."
+            }
+          }
         },
         {
           "id": "son-oriental",
@@ -2329,12 +2386,70 @@ window.OPENPLAY_SOUND_ATLAS = {
           "title": "Cuban Son: Roots and Development",
           "publisher": "Smithsonian Folkways",
           "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW04064.pdf"
+        },
+        {
+          "title": "The Practice of Cuban Son",
+          "publisher": "UNESCO · Representative List of the Intangible Cultural Heritage of Humanity (2025)",
+          "url": "https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299"
         }
       ],
       "editorialStatus": "documented-first-pass",
       "history": "El son cubano tomó forma en el oriente de Cuba durante el siglo XIX, en el encuentro de tradiciones campesinas de cuerda y poesía con patrones rítmicos, percusión y canto responsorial de raíz africana. Se extendió hacia La Habana a comienzos del siglo XX y se convirtió en una de las bases de la música popular cubana y de numerosos géneros posteriores.",
       "evolution": "Los primeros formatos incorporaron tres, guitarra, bongó, claves, maracas y bajos como botija o marímbula. La consolidación del sexteto y el septeto en La Habana, y luego los conjuntos ampliados por Arsenio Rodríguez, transformó el sonido. Su difusión internacional y su desarrollo en el son montuno influyeron decisivamente en la salsa y otras músicas del Caribe.",
-      "characteristics": "Síncopa y clave; alternancia entre coplas y montuno; llamada y respuesta entre solista y coro; guajeos de tres o piano; bajo anticipado y espacio para la improvisación del sonero."
+      "characteristics": "Síncopa y clave; alternancia entre coplas y montuno; llamada y respuesta entre solista y coro; guajeos de tres o piano; bajo anticipado y espacio para la improvisación del sonero.",
+      "description": "Tradición musical cubana nacida de intercambios culturales en el oriente de la isla durante el siglo XIX, que integra canto, tres, percusión y formas de llamada y respuesta. Su práctica fue inscrita por la UNESCO en 2025 en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad.",
+      "translations": {
+        "en": {
+          "name": "Cuban son",
+          "description": "A Cuban musical tradition formed through cultural exchange in the island’s east during the nineteenth century. It brings together singing, tres, percussion and call-and-response forms. UNESCO inscribed the practice of Cuban son on its Representative List of the Intangible Cultural Heritage of Humanity in 2025.",
+          "history": "Cuban son took shape in eastern Cuba during the nineteenth century through encounters between rural string and poetic traditions and African-rooted rhythmic patterns, percussion and responsorial singing. It spread to Havana in the early twentieth century and became one of the foundations of Cuban popular music and many later genres.",
+          "origin": "Cuba, with diverse regional roots and developments; eastern Cuba is central to its historical formation.",
+          "evolution": "Early formats used tres, guitar, bongos, claves, maracas and bass instruments such as the botija or marímbula. The sextet and septet in Havana, followed by expanded conjuntos associated with Arsenio Rodríguez, transformed its sound. International circulation and son montuno influenced salsa and other Caribbean musics.",
+          "characteristics": "Syncopation and clave; alternation between verses and montuno; call-and-response between soloist and chorus; tres or piano guajeos; anticipatory bass and room for sonero improvisation.",
+          "instruments": "Cuban tres, bongos, marímbula, guitar, claves and voice; later ensembles may add piano, bass and brass.",
+          "roots": "African and Spanish musical traditions in Cuba, rural and urban repertories, responsorial singing and regional son practices."
+        },
+        "it": {
+          "name": "Son cubano",
+          "description": "Tradizione musicale cubana formatasi attraverso scambi culturali nell’est dell’isola durante il XIX secolo. Riunisce canto, tres, percussioni e forme di chiamata e risposta. Nel 2025 la pratica del son cubano è stata iscritta dall’UNESCO nella Lista rappresentativa del patrimonio culturale immateriale dell’umanità.",
+          "history": "Il son cubano prese forma nella parte orientale dell’isola nel XIX secolo, dall’incontro tra tradizioni rurali di strumenti a corda e poesia e schemi ritmici, percussioni e canto responsoriale di radice africana. Si diffuse all’Avana all’inizio del XX secolo e divenne una delle basi della musica popolare cubana e di numerosi generi successivi.",
+          "origin": "Cuba, con radici e sviluppi regionali diversi; l’oriente dell’isola è centrale nella sua formazione storica.",
+          "evolution": "I primi formati utilizzavano tres, chitarra, bonghi, claves, maracas e bassi come botija o marímbula. Il sestetto e il settetto all’Avana, seguiti dai conjuntos ampliati associati ad Arsenio Rodríguez, trasformarono il suono. La diffusione internazionale e il son montuno influenzarono la salsa e altre musiche caraibiche.",
+          "characteristics": "Sincopi e clave; alternanza tra strofe e montuno; chiamata e risposta tra solista e coro; guajeo del tres o del pianoforte; basso anticipato e spazio per l’improvvisazione del sonero.",
+          "instruments": "Tres cubano, bonghi, marímbula, chitarra, claves e voce; le formazioni successive possono aggiungere pianoforte, basso e fiati.",
+          "roots": "Tradizioni musicali africane e spagnole a Cuba, repertori rurali e urbani, canto responsoriale e pratiche sonere regionali."
+        },
+        "fr": {
+          "name": "Son cubain",
+          "description": "Tradition musicale cubaine formée par des échanges culturels dans l’est de l’île au XIXe siècle. Elle réunit chant, tres, percussions et formes d’appel-réponse. En 2025, la pratique du son cubain a été inscrite par l’UNESCO sur sa Liste représentative du patrimoine culturel immatériel de l’humanité.",
+          "history": "Le son cubain a pris forme dans l’est de Cuba au XIXe siècle, à la rencontre des traditions rurales de cordes et de poésie avec des motifs rythmiques, des percussions et un chant responsorial d’origine africaine. Il s’est diffusé à La Havane au début du XXe siècle et est devenu l’un des fondements de la musique populaire cubaine et de nombreux genres ultérieurs.",
+          "origin": "Cuba, avec des racines et des développements régionaux divers ; l’est de l’île est central dans sa formation historique.",
+          "evolution": "Les premières formations utilisaient tres, guitare, bongos, claves, maracas et des basses comme la botija ou la marímbula. Le sextet et le septet à La Havane, puis les conjuntos élargis associés à Arsenio Rodríguez, ont transformé le son. Sa diffusion internationale et le son montuno ont influencé la salsa et d’autres musiques caribéennes.",
+          "characteristics": "Syncope et clave ; alternance entre couplets et montuno ; appel-réponse entre soliste et chœur ; guajeos de tres ou de piano ; basse anticipée et espace pour l’improvisation du sonero.",
+          "instruments": "Tres cubain, bongos, marímbula, guitare, claves et voix ; les formations ultérieures peuvent ajouter piano, basse et cuivres.",
+          "roots": "Traditions musicales africaines et espagnoles à Cuba, répertoires ruraux et urbains, chant responsorial et pratiques régionales du son."
+        },
+        "pt-BR": {
+          "name": "Son cubano",
+          "description": "Tradição musical cubana formada por intercâmbios culturais no leste da ilha durante o século XIX. Reúne canto, tres, percussão e formas de chamada e resposta. Em 2025, a prática do son cubano foi inscrita pela UNESCO na Lista Representativa do Patrimônio Cultural Imaterial da Humanidade.",
+          "history": "O son cubano tomou forma no leste de Cuba durante o século XIX, no encontro entre tradições rurais de cordas e poesia e padrões rítmicos, percussão e canto responsorial de matriz africana. Espalhou-se para Havana no início do século XX e tornou-se uma das bases da música popular cubana e de muitos gêneros posteriores.",
+          "origin": "Cuba, com raízes e desenvolvimentos regionais diversos; o leste da ilha é central em sua formação histórica.",
+          "evolution": "Os primeiros formatos usavam tres, violão, bongôs, claves, maracas e baixos como botija ou marímbula. O sexteto e o septeto em Havana, seguidos pelos conjuntos ampliados associados a Arsenio Rodríguez, transformaram o som. A circulação internacional e o son montuno influenciaram a salsa e outras músicas caribenhas.",
+          "characteristics": "Síncope e clave; alternância entre versos e montuno; chamada e resposta entre solista e coro; guajeos de tres ou piano; baixo antecipado e espaço para a improvisação do sonero.",
+          "instruments": "Tres cubano, bongôs, marímbula, violão, claves e voz; formações posteriores podem acrescentar piano, baixo e metais.",
+          "roots": "Tradições musicais africanas e espanholas em Cuba, repertórios rurais e urbanos, canto responsorial e práticas regionais do son."
+        },
+        "de": {
+          "name": "Kubanischer Son",
+          "description": "Eine kubanische Musiktradition, die im 19. Jahrhundert durch kulturellen Austausch im Osten der Insel entstand. Sie verbindet Gesang, Tres, Perkussion und Wechselgesang. 2025 nahm die UNESCO die Praxis des kubanischen Son in die Repräsentative Liste des immateriellen Kulturerbes der Menschheit auf.",
+          "history": "Kubanischer Son entwickelte sich im 19. Jahrhundert im Osten Kubas aus Begegnungen ländlicher Saiten- und Dichtungstraditionen mit afrikanisch geprägten Rhythmen, Perkussion und Wechselgesang. Anfang des 20. Jahrhunderts verbreitete er sich nach Havanna und wurde zu einer Grundlage kubanischer Popularmusik und vieler späterer Genres.",
+          "origin": "Kuba mit vielfältigen regionalen Wurzeln und Entwicklungen; der Osten der Insel ist für die historische Entstehung zentral.",
+          "evolution": "Frühe Formationen nutzten Tres, Gitarre, Bongos, Claves, Maracas und Bassinstrumente wie Botija oder Marímbula. Sextett und Septett in Havanna sowie später erweiterte Conjuntos im Umfeld von Arsenio Rodríguez veränderten den Klang. Die internationale Verbreitung und Son Montuno beeinflussten Salsa und andere karibische Musikformen.",
+          "characteristics": "Synkopen und Clave; Wechsel zwischen Strophe und Montuno; Ruf und Antwort zwischen Solist und Chor; Guajeos auf Tres oder Klavier; vorgezogener Bass und Raum für Sonero-Improvisation.",
+          "instruments": "Kubanischer Tres, Bongos, Marímbula, Gitarre, Claves und Gesang; spätere Ensembles ergänzen Klavier, Bass und Bläser.",
+          "roots": "Afrikanische und spanische Musiktraditionen in Kuba, ländliche und städtische Repertoires, Wechselgesang und regionale Son-Praktiken."
+        }
+      }
     },
     {
       "id": "merengue",
