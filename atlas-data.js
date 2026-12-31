@@ -2826,11 +2826,93 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Canción de autor asociada al movimiento de la Nueva Trova cubana. La categoría destaca la escritura personal y la centralidad de la voz y la guitarra, pero no constituye un género musical cerrado.",
           "videos": [
             {
-              "title": "Ojalá — Silvio Rodríguez (concierto en La Habana)",
-              "channel": "Silvio Rodríguez · Official Artist Channel",
+              "title": "Ojalá",
+              "artist": "Silvio Rodríguez",
+              "channel": "YouTube",
               "youtubeId": "52gWgxvqUic",
-              "source": "Interpretación en concierto del cantautor cubano, grabada en el Teatro Martí.",
+              "source": "Canal oficial del cantautor; interpretación en concierto en el Teatro Martí.",
               "sourceUrl": "https://www.youtube.com/watch?v=52gWgxvqUic",
+              "language": "es"
+            },
+            {
+              "title": "La maza",
+              "artist": "Silvio Rodríguez",
+              "channel": "YouTube",
+              "youtubeId": "EIvmWTMIp3w",
+              "source": "Canal oficial del cantautor; interpretación en concierto en La Habana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=EIvmWTMIp3w",
+              "language": "es"
+            },
+            {
+              "title": "Yolanda",
+              "artist": "Pablo Milanés",
+              "channel": "YouTube",
+              "youtubeId": "D9boMSaKN-A",
+              "source": "Audio distribuido por Universal Music Group.",
+              "sourceUrl": "https://www.youtube.com/watch?v=D9boMSaKN-A",
+              "language": "es"
+            },
+            {
+              "title": "Para vivir",
+              "artist": "Pablo Milanés",
+              "channel": "YouTube",
+              "youtubeId": "pa7ilwAcecw",
+              "source": "Audio distribuido por Universal Music Group.",
+              "sourceUrl": "https://www.youtube.com/watch?v=pa7ilwAcecw",
+              "language": "es"
+            },
+            {
+              "title": "El breve espacio en que no estás",
+              "artist": "Pablo Milanés",
+              "channel": "YouTube",
+              "youtubeId": "ijIfPabCBoI",
+              "source": "Interpretación de Pablo Milanés.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ijIfPabCBoI",
+              "language": "es"
+            },
+            {
+              "title": "Comienzo el día",
+              "artist": "Noel Nicola",
+              "channel": "YouTube",
+              "youtubeId": "E4NGmdjubhk",
+              "source": "Interpretación de Noel Nicola en concierto junto a Silvio Rodríguez.",
+              "sourceUrl": "https://www.youtube.com/watch?v=E4NGmdjubhk",
+              "language": "es"
+            },
+            {
+              "title": "Es más, te perdono",
+              "artist": "Noel Nicola",
+              "channel": "YouTube",
+              "youtubeId": "cGt5VmB4U-o",
+              "source": "Grabación de la canción compuesta por Noel Nicola.",
+              "sourceUrl": "https://www.youtube.com/watch?v=cGt5VmB4U-o",
+              "language": "es"
+            },
+            {
+              "title": "Encuentros",
+              "artist": "Amaury Pérez",
+              "channel": "YouTube",
+              "youtubeId": "8zSey6nY9kQ",
+              "source": "Videoclip de una canción de Amaury Pérez.",
+              "sourceUrl": "https://www.youtube.com/watch?v=8zSey6nY9kQ",
+              "language": "es"
+            },
+            {
+              "title": "Veinte años / Amor de millones",
+              "artist": "Sara González",
+              "channel": "YouTube",
+              "youtubeId": "RKTq3HmQ8IY",
+              "source": "Audio oficial de Fonarte Latino; incluye la interpretación de Sara González.",
+              "sourceUrl": "https://www.youtube.com/watch?v=RKTq3HmQ8IY",
+              "language": "es"
+            },
+            {
+              "title": "Créeme",
+              "artist": "Vicente Feliú con Silvio Rodríguez",
+              "channel": "YouTube",
+              "youtubeId": "BcnArkaNQLY",
+              "source": "Interpretación conjunta de los dos cantautores.",
+              "sourceUrl": "https://www.youtube.com/watch?v=BcnArkaNQLY",
               "language": "es"
             }
           ],
@@ -2849,24 +2931,132 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "classificationNote": "La Nueva Trova es un movimiento de canción de autor, no un género definido por un patrón rítmico único. Esta ficha describe una práctica creativa dentro del movimiento."
+          "classificationNote": "La Nueva Trova es un movimiento de canción de autor, no un género definido por un patrón rítmico único. Esta ficha describe una práctica creativa dentro del movimiento.",
+          "playlistStatus": "youtube-links-verification-pending"
         },
         {
           "id": "cancion-social",
-          "name": "Canción social",
+          "name": "Canción social y testimonial",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Nueva Trova. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Canciones que expresan memoria histórica, conciencia colectiva, solidaridad y compromiso social. Es una línea temática de la Nueva Trova, no un subgénero rítmico cerrado.",
           "videos": [
             {
-              "title": "La era está pariendo un corazón — Silvio Rodríguez",
-              "channel": "Silvio Rodríguez · Official Artist Channel",
+              "title": "La era está pariendo un corazón",
+              "artist": "Silvio Rodríguez",
+              "channel": "YouTube",
               "youtubeId": "XY-7l6GhGbY",
-              "source": "Interpretación en concierto de una canción de contenido social del repertorio de la Nueva Trova.",
+              "source": "Interpretación en concierto en Madrid; canal oficial.",
               "sourceUrl": "https://www.youtube.com/watch?v=XY-7l6GhGbY",
+              "language": "es"
+            },
+            {
+              "title": "Playa Girón",
+              "artist": "Silvio Rodríguez",
+              "channel": "YouTube",
+              "youtubeId": "jfe_gzBfrfU",
+              "source": "Videoclip oficial de Ojalá.",
+              "sourceUrl": "https://www.youtube.com/watch?v=jfe_gzBfrfU",
+              "language": "es"
+            },
+            {
+              "title": "El Mayor",
+              "artist": "Silvio Rodríguez",
+              "channel": "YouTube",
+              "youtubeId": "sAnUF0OR528",
+              "source": "Videoclip oficial con escenas de la película El Mayor.",
+              "sourceUrl": "https://www.youtube.com/watch?v=sAnUF0OR528",
+              "language": "es"
+            },
+            {
+              "title": "Canción del elegido",
+              "artist": "Silvio Rodríguez",
+              "channel": "YouTube",
+              "youtubeId": "9ghjkUeyROc",
+              "source": "Audio distribuido por The Orchard.",
+              "sourceUrl": "https://www.youtube.com/watch?v=9ghjkUeyROc",
+              "language": "es"
+            },
+            {
+              "title": "Cuba va",
+              "artist": "Pablo Milanés, Noel Nicola y Silvio Rodríguez",
+              "channel": "YouTube",
+              "youtubeId": "v1Zl19Ccaec",
+              "source": "Interpretación colectiva de los tres fundadores.",
+              "sourceUrl": "https://www.youtube.com/watch?v=v1Zl19Ccaec",
+              "language": "es"
+            },
+            {
+              "title": "Girón, la victoria",
+              "artist": "Sara González",
+              "channel": "YouTube",
+              "youtubeId": "Dh2Tz7vPTKg",
+              "source": "Registro difundido por Cubadebate.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Dh2Tz7vPTKg",
+              "language": "es"
+            },
+            {
+              "title": "El programa del Moncada",
+              "artist": "Sara González",
+              "channel": "YouTube",
+              "youtubeId": "xma-UTVIkas",
+              "source": "Audio oficial publicado por EGREM.",
+              "sourceUrl": "https://www.youtube.com/watch?v=xma-UTVIkas",
+              "language": "es"
+            },
+            {
+              "title": "Su nombre es pueblo",
+              "artist": "Sara González",
+              "channel": "YouTube",
+              "youtubeId": "3BSoHEj3vjo",
+              "source": "Grabación difundida por la Asamblea Nacional de Cuba.",
+              "sourceUrl": "https://www.youtube.com/watch?v=3BSoHEj3vjo",
+              "language": "es"
+            },
+            {
+              "title": "Yo pisaré las calles nuevamente",
+              "artist": "Pablo Milanés",
+              "channel": "YouTube",
+              "youtubeId": "e92-HUbGBSo",
+              "source": "Interpretación de Pablo Milanés en homenaje a Miguel Enríquez.",
+              "sourceUrl": "https://www.youtube.com/watch?v=e92-HUbGBSo",
+              "language": "es"
+            },
+            {
+              "title": "La vida no vale nada",
+              "artist": "Pablo Milanés",
+              "channel": "YouTube",
+              "youtubeId": "duYAO45Zqr8",
+              "source": "Audio distribuido por Universal Music Group.",
+              "sourceUrl": "https://www.youtube.com/watch?v=duYAO45Zqr8",
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "playlistStatus": "youtube-links-verification-pending",
+          "history": "La canción social fue una de las vertientes más visibles de la Nueva Trova cubana. Sus autores combinaron la crónica, la memoria histórica, la reflexión política y la solidaridad latinoamericana con lenguajes poéticos y formas musicales diversas. Obras como «Playa Girón», «Girón, la victoria», «Cuba va» y «Yo pisaré las calles nuevamente» muestran cómo la canción de autor se convirtió en vehículo de testimonio y diálogo público.",
+          "origin": "Cuba, desde finales de los años sesenta y durante la consolidación del Movimiento de la Nueva Trova en 1972. Sus canciones dialogaron con los movimientos de la Nueva Canción latinoamericana.",
+          "evolution": "La vertiente social evolucionó desde canciones vinculadas a acontecimientos históricos y transformaciones sociales hacia repertorios más amplios de memoria, derechos, identidad, solidaridad internacional y reflexión crítica. Sus autores mantuvieron diversidad de enfoques y estilos.",
+          "characteristics": "Textos narrativos y poéticos; referencias históricas; memoria colectiva; solidaridad y conciencia social; voz de autor; acompañamientos acústicos o arreglos de conjunto; libertad rítmica y melódica.",
+          "instruments": "Voz, guitarra, tres, piano, bajo, percusión, cuerdas y conjuntos de cámara o formatos eléctricos según la obra.",
+          "roots": "Trova cubana, canción de protesta, canción latinoamericana, poesía musicalizada y tradiciones populares cubanas.",
+          "sources": [
+            {
+              "title": "Nueva Trova Cubana",
+              "publisher": "Memoria Chilena, Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-96427.html"
+            },
+            {
+              "title": "Movimiento de la Nueva Trova: 20 años de canción",
+              "publisher": "IPS Cuba",
+              "url": "https://www.ipscuba.net/ipscuba-net/hemeroteca/ck3-cultura-y-sociedad/movimiento-de-la-nueva-trova-20-anos-de-cancion/"
+            },
+            {
+              "title": "La Nueva Trova Cubana celebra el aniversario 50 de su fundación",
+              "publisher": "Cubahora",
+              "url": "https://www.cubainformacion.tv/cuba/20220524/97312/97312-movimiento-de-la-nueva-trova-celebra-el-aniversario-50-de-su-fundacion"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
       ]
     },
