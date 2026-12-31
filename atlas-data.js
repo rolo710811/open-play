@@ -6824,6 +6824,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "El video identifica la obra como huayño pandillero emblemático de Puno, compuesto por Víctor Cuentas Ampuero.",
               "sourceUrl": "https://www.youtube.com/watch?v=_r20yxSRxXo",
               "language": "es"
+            },
+            {
+              "title": "No creas que lloraré",
+              "artist": "Estudiantina Nueva Generación Caracoto",
+              "channel": "Luis Javier",
+              "youtubeId": "Cq3imDtj1gI",
+              "source": "El video identifica expresamente la interpretación como huayño puneño de Caracoto, Juliaca, Puno.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Cq3imDtj1gI",
+              "language": "es"
+            },
+            {
+              "title": "Cerrito de Huajsapata (Huayno)",
+              "artist": "Estudiantina Cuerdas del Lago",
+              "channel": "Cuerdas del Lago Perú · ONErpm",
+              "youtubeId": "EmOTzLjYdpE",
+              "source": "Audio distribuido por ONErpm; la ficha identifica a Estudiantina Cuerdas del Lago y el álbum Puno.",
+              "sourceUrl": "https://www.youtube.com/watch?v=EmOTzLjYdpE",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -6893,8 +6911,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Quechua- und Aymara-Traditionen, Festpraktiken des Hochlands und andine musikalische Wandlungsprozesse."
             }
           },
-          "playlistStatus": "4 videos directos identificados; faltan 6 para completar la lista y queda pendiente la verificación técnica automatizada",
-          "verificationNote": "Selección inicial de huayño pandillero y repertorio puneño con atribuciones de autor e intérprete apoyadas en las descripciones de los videos. No se marca completa hasta alcanzar diez pistas individuales y comprobar inserción."
+          "playlistStatus": "6 videos directos identificados; faltan 4 para completar la lista y queda pendiente la verificación técnica automatizada",
+          "verificationNote": "Se incorporaron huayños pandilleros y repertorio puneño documentado, incluidos registros de Caracoto y Estudiantina Cuerdas del Lago. No se cuentan mezclas largas como pistas individuales."
         },
         {
           "id": "huayno-ancashino",
