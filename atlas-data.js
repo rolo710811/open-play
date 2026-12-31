@@ -114,7 +114,25 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "history": "El son se formó en el oriente de Cuba durante el siglo XIX, a partir del encuentro entre tradiciones campesinas de cuerda y poesía hispánica con patrones rítmicos, formas de llamada y respuesta y prácticas de percusión de raíz africana. Se difundió hacia La Habana a comienzos del siglo XX. La consolidación del sexteto y luego del septeto —con tres, guitarra, bongó, claves, maracas, contrabajo y trompeta— ayudó a convertirlo en una de las músicas populares cubanas de mayor alcance. El son montuno desarrolló una sección de coro y respuesta con improvisación vocal, que se volvió decisiva para la música bailable cubana y para la salsa.",
+          "origin": "Oriente cubano, especialmente las zonas rurales y urbanas de Santiago de Cuba y sus alrededores; expansión a La Habana durante las primeras décadas del siglo XX.",
+          "evolution": "De formatos tempranos con tres, guitarra, botija o marímbula y bongó pasó a sextetos y septetos. Arsenio Rodríguez amplió el formato de conjunto y profundizó el son montuno. Sus estructuras, tumbaos y diálogos de coro y solista viajaron a Nueva York y al Caribe y permanecen en la salsa contemporánea.",
+          "characteristics": "Síncopa, clave, bajo anticipado, guajeo del tres o piano, alternancia entre coplas y montuno, llamada y respuesta e improvisación del sonero.",
+          "instruments": "Tres cubano, guitarra, bongó, claves, maracas, güiro, contrabajo; en los septetos, trompeta. En formatos posteriores, piano, tumbadoras y metales.",
+          "roots": "Tradiciones campesinas del oriente cubano, décima y copla hispánicas, prácticas rítmicas y vocales afrocaribeñas, trova oriental y rumba.",
+          "sources": [
+            {
+              "title": "Sextetos Cubanos: An Introduction to the Son",
+              "publisher": "Smithsonian Folkways Recordings",
+              "url": "https://folkways-media.si.edu/docs/folkways/artwork/ARH07006.pdf"
+            },
+            {
+              "title": "Cuban Son: Roots and Development",
+              "publisher": "Smithsonian Folkways Recordings",
+              "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW04064.pdf"
+            }
+          ]
         },
         {
           "id": "guaracha-mambo-cha-cha-cha",
@@ -204,7 +222,30 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "history": "Esta ficha reúne tres tradiciones distintas que dialogaron con la música bailable cubana y con la salsa. La guaracha, de raíces populares cubanas y antecedentes teatrales y urbanos, se caracteriza por textos ágiles, humorísticos y de actualidad. El mambo se desarrolló a partir de innovaciones del danzón y de la música afrocubana durante las décadas de 1930 y 1940; alcanzó proyección internacional en los años cincuenta. El cha-cha-chá fue desarrollado por Enrique Jorrín y la Orquesta América a comienzos de los años cincuenta, con un pulso más regular que facilitaba el baile social.",
+          "origin": "Cuba, con centros de desarrollo en La Habana y redes de difusión hacia México, Estados Unidos y el Caribe.",
+          "evolution": "La guaracha pasó de escenarios teatrales y conjuntos populares a repertorios de son y conjuntos. El mambo incorporó arreglos de metales, percusión y recursos del jazz; el cha-cha-chá se difundió mediante charangas y orquestas. Los tres aportaron repertorio, arreglos y vocabulario rítmico a las escenas latinas de Nueva York y a la salsa.",
+          "characteristics": "Guaracha: texto picaresco, tempo vivo y fraseo ágil. Mambo: síncopas, cortes y secciones instrumentales de gran energía. Cha-cha-chá: pulso regular, fraseo melódico y patrón de baile reconocible de cinco pasos.",
+          "instruments": "Según el estilo: tres, guitarra, piano, contrabajo, bongó, congas, timbales, güiro, maracas, trompetas, trombones, saxofones, flauta y violines en las charangas.",
+          "roots": "Son, danzón, contradanza cubana, rumba, prácticas de teatro musical, jazz y arreglos de orquesta bailable.",
+          "sources": [
+            {
+              "title": "El mambo y el chachachá",
+              "publisher": "The Wolfsonian–FIU",
+              "url": "https://wolfsonian.org/_assets/docs/2022_spanish_labels_el-mambo.pdf"
+            },
+            {
+              "title": "Cha-Cha-Chá",
+              "publisher": "Cubans in America · Cuban Institute",
+              "url": "https://cubansinamerica.cubaninstitute.org/cuban-music/cha-cha-cha/"
+            },
+            {
+              "title": "Everybody Does the Cha-Cha-Cha",
+              "publisher": "UCLA Frontera Collection",
+              "url": "https://frontera.library.ucla.edu/blog/2016/10/genre-history-everybody-does-cha-cha-cha"
+            }
+          ]
         },
         {
           "id": "rumba-bolero",
@@ -294,7 +335,25 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "history": "La ficha agrupa dos expresiones cubanas diferentes. La rumba se desarrolló en comunidades afrodescendientes de La Habana y Matanzas, especialmente en barrios populares, puertos y espacios de trabajo, durante el siglo XIX. Reúne canto, percusión, palmas, baile e improvisación; entre sus formas más conocidas están el yambú, el guaguancó y la columbia. El bolero cubano, por su parte, se consolidó como canción urbana y sentimental a fines del siglo XIX y comienzos del XX, con una tradición de guitarra, voz y poesía amorosa.",
+          "origin": "Rumba: barrios populares y comunidades afrodescendientes de La Habana y Matanzas. Bolero: tradición trovadoresca cubana, con tempranos centros en Santiago de Cuba y La Habana.",
+          "evolution": "La rumba se transmitió en familias, barrios y solares y se convirtió en emblema de identidad y resistencia cultural; desde 2016 integra la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad de UNESCO. El bolero pasó de la trova y los dúos de guitarra a tríos, conjuntos, grandes orquestas y repertorios panlatinos, influyendo en la canción romántica y en la salsa.",
+          "characteristics": "Rumba: interacción entre quinto, tumbadoras, claves, palmas, canto responsorial y baile; el guaguancó incorpora el juego de pareja y vacunao. Bolero: melodía lírica, fraseo expresivo, armonía tonal y textos narrativos o amorosos.",
+          "instruments": "Rumba: tumbadoras o cajones, claves, catá, palmas y voz. Bolero: guitarra, tres, contrabajo, piano, percusión ligera y voz; la instrumentación varía por época.",
+          "roots": "Rumba: tradiciones musicales afro-cubanas, cabildos, comunidades portuarias y formas de canto colectivo. Bolero: trova cubana, canción hispánica, poesía amorosa y prácticas de serenata.",
+          "sources": [
+            {
+              "title": "Rumba in Cuba",
+              "publisher": "UNESCO · Intangible Cultural Heritage",
+              "url": "https://ich.unesco.org/en/RL/rumba-in-cuba-01185"
+            },
+            {
+              "title": "La rumba cubana",
+              "publisher": "UNESCO en español",
+              "url": "https://ich.unesco.org/es/RL/la-rumba-cubana-mezcla-festiva-de-baile-y-musica-y-todas-las-practicas-culturales-inherentes-01185"
+            }
+          ]
         },
         {
           "id": "pachanga",
@@ -384,7 +443,25 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "history": "La pachanga fue una música y un baile cubanos de gran popularidad a finales de los años cincuenta y comienzos de los sesenta. Se asocia con la charanga, las flautas, los violines y un pulso ligero y saltado. Su expansión internacional estuvo estrechamente ligada a la escena latina de Nueva York: Johnny Pacheco ayudó a popularizarla entre el público de la ciudad y su éxito precedió a la consolidación comercial de la salsa.",
+          "origin": "Cuba, en el entorno de las charangas y la música bailable de La Habana; expansión temprana en Nueva York y comunidades latinas de Estados Unidos.",
+          "evolution": "En Cuba se desarrolló como una moda bailable a fines de los cincuenta. En Nueva York se adaptó a los conjuntos latinos y a la escena de clubes, contribuyendo al ambiente musical de los años sesenta. Sus patrones, arreglos de flauta y violines y su energía bailable se mantuvieron en repertorios posteriores de salsa y charanga.",
+          "characteristics": "Pulso vivo y saltado, acentos sincopados, melodías de flauta, frases de violín y un baile de pasos alternados y rebotes.",
+          "instruments": "Flauta, violines, piano, contrabajo, güiro, timbales y percusión de charanga; los formatos varían según la agrupación.",
+          "roots": "Charanga cubana, danzón, son, mambo y tradiciones de baile popular urbano.",
+          "sources": [
+            {
+              "title": "Johnny Pacheco",
+              "publisher": "Fania Records",
+              "url": "https://fania.com/artist-essentials/johnny-pacheco/"
+            },
+            {
+              "title": "The 60s Generation Case",
+              "publisher": "National Museum of the American Latino · Smithsonian",
+              "url": "https://latino.si.edu/exposiciones/puro-ritmo/qr/60s-generation-case"
+            }
+          ]
         },
         {
           "id": "bomba-plena",
@@ -474,7 +551,30 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "history": "Bomba y plena son tradiciones afro-puertorriqueñas relacionadas, pero no son el mismo género. La bomba se desarrolló entre comunidades africanas esclavizadas y sus descendientes desde el periodo colonial; combina barriles, canto responsorial y baile en el que el tambor dialoga con los movimientos de la persona bailadora. La plena surgió en el sur de Puerto Rico a comienzos del siglo XX, en barrios obreros y comunidades costeras. Sus letras narran sucesos, comentan la actualidad y han funcionado como crónica popular.",
+          "origin": "Puerto Rico. La bomba tiene centros históricos en Loíza, Santurce, Ponce y otras comunidades afroboricuas; la plena se documenta tempranamente en el sur de la isla, especialmente Ponce.",
+          "evolution": "Ambas tradiciones viajaron con la migración puertorriqueña y se revitalizaron en Nueva York y otras comunidades de la diáspora. Grupos como Los Pleneros de la 21 y Viento de Agua han renovado arreglos y formatos sin abandonar las raíces comunitarias. La bomba conserva múltiples ritmos regionales y la plena mantiene su función narrativa y periodística.",
+          "characteristics": "Bomba: el barril primo o subidor dialoga con el movimiento de la bailadora o bailador; existen patrones regionales y formas de canto responsorial. Plena: narración de hechos, estribillos, panderetas de distintos tamaños y güiro; suele describirse como «el periódico del pueblo».",
+          "instruments": "Bomba: barriles o tambores, primo/subidor, buleador, cuá, maracas y voz. Plena: panderetas o panderos —requinto, segundo y seguidor—, güiro y voces.",
+          "roots": "Herencias africanas occidentales y caribeñas, prácticas comunitarias afroboricuas, intercambios entre islas del Caribe y procesos históricos de trabajo, migración y resistencia.",
+          "sources": [
+            {
+              "title": "Puerto Rican Bomba and Plena: Shared Traditions — Distinct Rhythms",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/puerto-rican-bomba-plena-shared-traditions-distinct-rhythms/latin-world/music/article/smithsonian"
+            },
+            {
+              "title": "Bomba and Plena",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/latino-music-in-the-usa/puerto-ricans/bomba-plena"
+            },
+            {
+              "title": "Plena, the People’s Newspaper",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/plena-peoples-newspaper-puerto-rican-classroom/music/tools-for-teaching/smithsonian"
+            }
+          ]
         },
         {
           "id": "cumbia-merengue-pambiche",
@@ -564,7 +664,30 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "history": "Esta ficha reúne músicas tropicales de trayectorias distintas. La cumbia se formó en la región Caribe de Colombia mediante intercambios entre comunidades afrodescendientes, indígenas y europeas, y desde mediados del siglo XX se transformó al pasar de formatos tradicionales de gaitas y tambores a orquestas, conjuntos eléctricos y escenas nacionales en numerosos países. El merengue se desarrolló en República Dominicana durante el siglo XIX, primero en formatos rurales y luego como música bailable nacional. El pambiche se reconoce como una modalidad más pausada del merengue, asociada a una forma particular de baile.",
+          "origin": "Cumbia: costa Caribe colombiana, con focos rurales y ribereños. Merengue y pambiche: República Dominicana, con expansión por el Caribe y las diásporas.",
+          "evolution": "La cumbia viajó por América Latina y produjo variantes colombianas, mexicanas, peruanas, argentinas y otras escenas locales; no existe una sola cumbia panregional. El merengue pasó de formatos campesinos con acordeón a conjuntos de güira y tambora y, posteriormente, a orquestas y merengue de guitarra y saxofón. El pambiche permanece dentro de la familia del merengue y no debe tratarse como un género independiente.",
+          "characteristics": "Cumbia: ciclo binario, diálogo entre melodía y percusión y patrones de baile en pareja; la instrumentación cambia según región. Merengue: pulso binario, síncopa y diálogo entre güira, tambora y bajo; el pambiche se ejecuta con un aire más contenido.",
+          "instruments": "Cumbia tradicional: gaitas, flautas, tambores alegre y llamador, tambora y maracas. Cumbia orquestal: acordeón, clarinete, metales, piano, bajo y percusión. Merengue: acordeón o saxofón, güira, tambora, bajo y voces.",
+          "roots": "Cumbia: tradiciones afrocolombianas, indígenas de la costa Caribe y aportes europeos. Merengue: prácticas musicales dominicanas rurales, herencias africanas y europeas y circulación caribeña.",
+          "sources": [
+            {
+              "title": "Cumbia Podcast",
+              "publisher": "Indiana University Libraries",
+              "url": "https://libraries.indiana.edu/cumbia"
+            },
+            {
+              "title": "Cumbia with Gregorio",
+              "publisher": "Carnegie Hall · Musical Explorers",
+              "url": "https://www.carnegiehall.org/Education/Programs/Musical-Explorers/New-York-City/Gregorio"
+            },
+            {
+              "title": "Merengue Alegre",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/joaquin-diaz/merengue-alegre/world/music/album/smithsonian"
+            }
+          ]
         },
         {
           "id": "timba",
@@ -654,7 +777,25 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "history": "La timba se consolidó en Cuba a finales de los años ochenta y alcanzó gran popularidad durante los noventa. Su desarrollo se relaciona con la evolución de la música bailable cubana, el trabajo previo de Los Van Van y la experimentación de músicos vinculados al jazz y a Irakere. La formación de NG La Banda, dirigida por José Luis Cortés, suele señalarse como un momento decisivo en la articulación de su sonido.",
+          "origin": "Cuba, especialmente La Habana, en la transición entre los años ochenta y noventa.",
+          "evolution": "La timba se expandió durante el llamado Período Especial y pasó a dominar buena parte de la escena bailable cubana. Bandas como NG La Banda, La Charanga Habanera, Manolín, Los Van Van y Havana D’Primera desarrollaron enfoques diferentes, incorporando recursos de jazz, funk, rap y música popular cubana.",
+          "characteristics": "Cambios abruptos de dinámica, bloques de metales, breaks, tumbaos de bajo y piano muy activos, polirritmia, improvisación vocal y una relación intensa entre banda, baile y público.",
+          "instruments": "Piano, bajo eléctrico, batería, timbales, congas, bongó, güiro, metales —trompetas, trombones y saxofones—, voces y, según la agrupación, sintetizadores.",
+          "roots": "Son cubano, son montuno, songo, rumba, música popular bailable, jazz afrocubano, funk y otras músicas urbanas.",
+          "sources": [
+            {
+              "title": "Making Meaning by Default: Timba and the Challenges of Escapist Music",
+              "publisher": "TRANS · Revista Transcultural de Música",
+              "url": "https://www.sibetrans.com/trans/article/170/making-meaning-by-default-timba-and-the-challenges-of-escapist-music"
+            },
+            {
+              "title": "Timba Burns in Cuba",
+              "publisher": "Billboard archive",
+              "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1999/BB-1999-01-30.pdf"
+            }
+          ]
         },
         {
           "id": "boogaloo",
@@ -744,7 +885,30 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
+          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "history": "El Latin boogaloo surgió en Nueva York a mediados de los años sesenta entre jóvenes puertorriqueños, cubanos y afroamericanos. Mezcló son montuno y otros ritmos caribeños con soul, rhythm and blues, doo-wop, funk y rock. Fue una expresión urbana bilingüe que reflejó la vida y la identidad de la juventud latina de East Harlem, el South Bronx y Brooklyn.",
+          "origin": "Nueva York, especialmente East Harlem y el South Bronx, durante 1965–1968.",
+          "evolution": "Tuvo un auge breve pero intenso antes de la consolidación de la salsa en los años setenta. Aunque parte de la industria lo desplazó, sus músicos y repertorios sobrevivieron y experimentaron un resurgimiento en el siglo XXI. Su huella permanece en la historia del Latin soul y de la salsa.",
+          "characteristics": "Ritmos latinos sincopados, patrones de son montuno, piano y percusión afrocubana combinados con grooves de soul y R&B; letras frecuentemente bilingües y coros pegadizos.",
+          "instruments": "Piano, órgano, bajo, batería, congas, bongó, timbales, metales, guitarra eléctrica y voces; las combinaciones cambian entre conjuntos.",
+          "roots": "Son montuno, mambo, cha-cha-chá, soul afroamericano, rhythm and blues, doo-wop, funk y cultura juvenil latina de Nueva York.",
+          "sources": [
+            {
+              "title": "We Like It Like That: The Story of Latin Boogaloo",
+              "publisher": "Museum of the City of New York",
+              "url": "https://www.mcny.org/event/we-it-story-latin-boogaloo"
+            },
+            {
+              "title": "A Fusion of Culture and Identity: Joe Bataan’s Latin Boogaloo Music",
+              "publisher": "Smithsonian Education",
+              "url": "https://latinboogaloo.com/about"
+            },
+            {
+              "title": "Boogaloo Soul",
+              "publisher": "Oxford Academic · Juan Flores, Salsa Rising",
+              "url": "https://oup.silverchair-cdn.com/book-minimal/6051/chapter-minimal/149485363"
+            }
+          ]
         }
       ],
       "subgenres": [
@@ -846,37 +1010,22 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "10 videos selected across 7 featured artist acts; diversity update",
-          "history": "La salsa dura tomó forma en el ambiente musical latino de Nueva York durante los años sesenta y setenta, sobre una base afrocaribeña en la que el son cubano, la rumba, el mambo y otras tradiciones dialogaron con el jazz y la experiencia de las comunidades puertorriqueñas y latinoamericanas de la ciudad. El sello Fania, fundado en 1964 por Johnny Pacheco y Jerry Masucci, fue decisivo para reunir músicos, grabaciones y escenarios bajo una identidad musical reconocible. La música también expresó la vida del barrio, la migración, la memoria y la afirmación cultural latina. No nació de una sola ciudad ni de un único sello: Fania amplificó y comercializó una práctica musical con raíces anteriores y múltiples protagonistas.",
-          "origin": "Se consolidó especialmente en Nueva York, en diálogo permanente con Cuba, Puerto Rico y otros territorios del Caribe. Su expansión posterior encontró escenas fundamentales en Colombia, Venezuela y otros países latinoamericanos.",
-          "evolution": "En los años sesenta y setenta se caracterizó por conjuntos de gran energía, solos extensos, coros potentes y una presencia marcada de trombones y trompetas. En las décadas siguientes convivió con arreglos más pulidos, nuevas escenas locales y otras corrientes de salsa. El término salsa dura suele describir una estética de interpretación y arreglo, no una clasificación cerrada con fronteras universales.",
-          "characteristics": "Pulso bailable de raíz afrocaribeña; montuno y llamada-respuesta; improvisación vocal e instrumental; secciones de metales incisivas; percusión de alta intensidad; letras que pueden abordar la vida cotidiana, el barrio, el amor, la identidad y la crítica social.",
-          "instruments": "Voz y coro; piano; bajo; congas; bongó; timbales; campana; clave; trombones y trompetas. La instrumentación concreta varía según la orquesta y el arreglo.",
-          "roots": "Son cubano y otras tradiciones afrocubanas; mambo y jazz latino; prácticas musicales puertorriqueñas y caribeñas; experiencias de las comunidades latinas de Nueva York.",
+          "history": "La salsa dura se consolidó en la escena latina de Nueva York durante los años sesenta y setenta, en diálogo con músicos cubanos y puertorriqueños, la vida de los barrios y los sellos discográficos independientes. Sus orquestas desarrollaron arreglos de gran energía y letras que narraban la vida urbana, la migración, la identidad y las tensiones sociales.",
+          "origin": "Nueva York y el Caribe, con raíces directas en el son montuno, la rumba, el mambo, la guaracha y la tradición de conjuntos puertorriqueños.",
+          "evolution": "Su sonido clásico se expandió mediante Fania Records y las orquestas de Eddie Palmieri, Ray Barretto, Willie Colón, Héctor Lavoe, Ismael Rivera y otros. Aunque la salsa romántica ganó espacio comercial en los ochenta, la salsa dura siguió viva en orquestas, bailadores y nuevas generaciones.",
+          "characteristics": "Arreglos densos, metales incisivos, percusión potente, montuno extendido, soneos improvisados, coros responsoriales y letras urbanas o sociales.",
+          "instruments": "Trombones y trompetas, piano, bajo, congas, bongó, timbales, campana, güiro, maracas y voces.",
+          "roots": "Son montuno cubano, rumba, mambo, bomba y plena puertorriqueñas, jazz latino y experiencias de la diáspora caribeña.",
           "sources": [
             {
-              "title": "Fania Records — Artist Essentials",
-              "publisher": "Fania Records",
-              "url": "https://fania.com/artist-essentials/"
+              "title": "Salsa Is More Than Salsa",
+              "publisher": "U.S. National Park Service",
+              "url": "https://www.nps.gov/articles/000/salsa-is-more-than-salsa.htm"
             },
             {
-              "title": "Fania Records — History Timeline",
-              "publisher": "Fania Records",
-              "url": "https://fania.com/history/"
-            },
-            {
-              "title": "A Guide To Fania Records: Essential Artists, Albums & Eras",
-              "publisher": "The Recording Academy / GRAMMY.com",
-              "url": "https://www.grammy.com/news/guide-to-fania-records-important-artists-albums-genres/"
-            },
-            {
-              "title": "Salsa Dura — Essential recordings and context",
-              "publisher": "Salsa Vida",
-              "url": "https://www.salsavida.com/es/salsa-dance-terms/salsa-dura/"
-            },
-            {
-              "title": "Craft Latino Presents Fania Records: The Latin Sound of New York",
-              "publisher": "Craft Recordings",
-              "url": "https://craftrecordings.com/blogs/news/fania-records-the-latin-sound-of-new-york"
+              "title": "Salsa",
+              "publisher": "Oxford Bibliographies",
+              "url": "https://academic.oup.com/reference/62380/reference-article-abstract/588924432"
             }
           ]
         },
@@ -978,32 +1127,17 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "10 canciones seleccionadas; una grabación por artista; videos enlazados desde la guía de escucha de Salsa Vida.",
-          "history": "La salsa romántica se desarrolló con fuerza durante la década de 1980, especialmente en Puerto Rico y Nueva York, cuando productores y músicos adaptaron baladas populares y nuevas canciones amorosas a arreglos de salsa. El cambio no fue solamente temático: también favoreció voces más melódicas, arreglos de estudio pulidos y una mayor centralidad del cantante. Es una corriente dentro de la historia plural de la salsa, no una sustitución de sus raíces afrocaribeñas.",
-          "origin": "Puerto Rico y Nueva York fueron centros decisivos de su desarrollo y difusión durante los años ochenta; su recepción se extendió rápidamente por América Latina.",
-          "evolution": "A partir de los años noventa convivió con la salsa dura, la salsa sensual y otras escenas nacionales. Sus arreglos y repertorios se han renovado con intérpretes de distintas generaciones.",
-          "characteristics": "Líneas melódicas más suaves; letras centradas con frecuencia en el amor, el desamor y las relaciones; interpretación vocal protagonista; arreglos de metales y percusión generalmente más contenidos que en muchas grabaciones de salsa dura.",
-          "instruments": "Voz principal y coros; piano; bajo; congas; bongó; timbales; campana; trompetas y trombones, con variaciones según la producción.",
-          "roots": "Salsa afrocaribeña y repertorios de son, mambo y guaracha; diálogo comercial y estilístico con la balada romántica latinoamericana.",
+          "history": "La salsa romántica se desarrolló como corriente comercial y radiofónica durante los años ochenta, con especial fuerza en Puerto Rico, Nueva York y otros mercados latinoamericanos. Su aparición coincidió con cambios en la industria discográfica y con una búsqueda de repertorios más centrados en el amor, las relaciones y la interpretación vocal.",
+          "origin": "Escena salsera de Puerto Rico y Nueva York, con circulación intensa por América Latina durante los años ochenta.",
+          "evolution": "En los años ochenta y noventa se convirtió en una de las corrientes más difundidas de la salsa, con cantantes como Frankie Ruiz, Eddie Santiago, Lalo Rodríguez, Gilberto Santa Rosa, Jerry Rivera, Víctor Manuelle y La India. Coexiste con la salsa dura y otras expresiones, aunque difiere en arreglos, repertorio y enfoque lírico.",
+          "characteristics": "Melodías vocales prominentes, letras amorosas, arreglos más suaves, tempos y dinámicas diseñados para el baile social y la escucha radiofónica; mantiene clave, montuno y base afrocubana.",
+          "instruments": "Piano, bajo, congas, bongó, timbales, campana, metales y coros; algunos arreglos incorporan teclados, sintetizadores y producción de estudio más pulida.",
+          "roots": "Salsa clásica, bolero, balada romántica, son montuno y arreglos de orquesta tropical.",
           "sources": [
             {
-              "title": "A Guide to Salsa: Music, History, Popular Artists",
-              "publisher": "Discover Puerto Rico",
-              "url": "https://www.discoverpuertorico.com/article/guide-to-salsa"
-            },
-            {
-              "title": "Salsa and Migration",
-              "publisher": "U.S. National Park Service",
-              "url": "https://www.nps.gov/articles/000/salsa-and-migration.htm"
-            },
-            {
-              "title": "Salsa Choke: una panorámica",
-              "publisher": "Universidad de Antioquia",
-              "url": "https://revistas.udea.edu.co/index.php/boletin/article/view/344649"
-            },
-            {
-              "title": "Salsa Romántica — 10 canciones esenciales, historia y características",
-              "publisher": "Salsa Vida",
-              "url": "https://www.salsavida.com/es/salsa-dance-terms/salsa-romantica/"
+              "title": "Salsa",
+              "publisher": "Oxford Bibliographies in Latino Studies",
+              "url": "https://academic.oup.com/reference/62380/reference-article-abstract/588924432"
             }
           ],
           "editorialStatus": "documented-first-pass"
@@ -1088,32 +1222,17 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "8 canciones identificadas en fuentes musicales; faltan 2 selecciones verificadas para alcanzar la meta editorial de 10.",
-          "history": "La salsa choke surgió en el Pacífico colombiano en los primeros años del siglo XXI. Las investigaciones sitúan sus primeras experimentaciones en Tumaco y otros núcleos del litoral; su configuración como sonido urbano y baile reconocible se consolidó también en Cali, ciudad que amplificó su circulación. Combina recursos de la salsa con hip-hop, ragga, dancehall, reguetón y sonoridades del Pacífico. Su historia está ligada a la creatividad juvenil afrocolombiana y a la vida de los barrios.",
-          "origin": "Pacífico colombiano, con focos de creación en Tumaco y Buenaventura y consolidación, circulación y transformación en Cali.",
-          "evolution": "Las primeras mezclas se desarrollaron aproximadamente entre 2004 y 2008. Durante la década siguiente el género alcanzó visibilidad nacional e internacional y continuó cambiando mediante nuevas producciones y formas de baile.",
-          "characteristics": "Bases rítmicas urbanas y bailables; patrones de salsa mezclados con hip-hop y dancehall; producción digital; estribillos repetitivos; baile colectivo de contacto y choque corporal. Las prácticas varían entre artistas y comunidades.",
-          "instruments": "Secuenciadores y bases electrónicas; percusión; samples de salsa; y, según la producción, marimba, clarinete, guasá y otras referencias tímbricas del Pacífico.",
-          "roots": "Músicas afrocolombianas del Pacífico; salsa; hip-hop; ragga; dancehall y reguetón. No debe confundirse con la salsa clásica ni reducirse a una simple variante de baile.",
+          "history": "La salsa choke surgió en el Pacífico colombiano, especialmente en Cali y Buenaventura, durante la primera década del siglo XXI. Es una expresión urbana y bailable que cruza elementos de salsa, ritmos afro-pacíficos, hip-hop, reguetón y música electrónica, vinculada a las culturas juveniles y a las formas locales de baile.",
+          "origin": "Región del Pacífico colombiano, con epicentros en Cali y Buenaventura.",
+          "evolution": "Se difundió mediante fiestas, videos musicales y redes sociales, y alcanzó una audiencia nacional con agrupaciones como Cali Flow Latino. Sus pasos de baile y su estética audiovisual se convirtieron en parte central de su identidad; su desarrollo sigue siendo cambiante y regional.",
+          "characteristics": "Bases rítmicas electrónicas, samples y referencias salseras, bajos marcados, estructuras breves, coros repetitivos y coreografías grupales.",
+          "instruments": "Producción digital, sintetizadores, cajas de ritmo, samples, bajo electrónico, voces y, según la canción, metales o percusión latina.",
+          "roots": "Salsa y música tropical colombiana, tradiciones afro-pacíficas, hip-hop, reguetón, dancehall y música electrónica.",
           "sources": [
             {
-              "title": "El origen musical de la salsa choke",
-              "publisher": "Señal Colombia",
-              "url": "https://www.senalcolombia.tv/documental/origen-musical-salsa-choke"
-            },
-            {
-              "title": "Salsa Choke: una panorámica",
-              "publisher": "Universidad de Antioquia",
-              "url": "https://revistas.udea.edu.co/index.php/boletin/article/view/344649"
-            },
-            {
-              "title": "Salsa Choke — historia y mejores canciones",
-              "publisher": "Salsa Vida",
-              "url": "https://www.salsavida.com/es/salsa-dance-terms/salsa-choke/"
-            },
-            {
-              "title": "ChocQuibTown presenta el videoclip de Salsa & Choke",
-              "publisher": "Sony Music España",
-              "url": "https://www.sonymusic.es/lanzamientos/chocquibtown-presenta-el-videoclip-de-salsachoke-incluida-en-su-nuevo-disco-el-mismo-salsa/"
+              "title": "Salsa Is More Than Salsa",
+              "publisher": "U.S. National Park Service",
+              "url": "https://www.nps.gov/articles/000/salsa-is-more-than-salsa.htm"
             }
           ],
           "editorialStatus": "documented-first-pass"
@@ -1121,17 +1240,26 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Salsa and Migration",
+          "title": "Salsa Is More Than Salsa",
           "publisher": "U.S. National Park Service",
-          "url": "https://www.nps.gov/articles/000/salsa-and-migration.htm"
+          "url": "https://www.nps.gov/articles/000/salsa-is-more-than-salsa.htm"
         },
         {
-          "title": "Inventing salsa",
-          "publisher": "United States Patent and Trademark Office",
-          "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/inventing-salsa"
+          "title": "Salsa",
+          "publisher": "Oxford Bibliographies in Latino Studies",
+          "url": "https://academic.oup.com/reference/62380/reference-article-abstract/588924432"
+        },
+        {
+          "title": "Tradition and transformation in Latin American music",
+          "publisher": "Cambridge University Press",
+          "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-modern-latin-american-culture/tradition-and-transformation-in-latin-american-music/F98A0F9D9D70F9A396A6AC2C37299291"
         }
       ],
-      "editorialStatus": "documented-first-pass"
+      "editorialStatus": "documented-first-pass",
+      "description": "La salsa es una cultura musical y bailable transcaribeña y panlatina, formada por la circulación y transformación de tradiciones afrocubanas y puertorriqueñas en diálogo con Nueva York y otras ciudades del Caribe y América Latina. No nació de un único ritmo ni en una sola fecha: reúne son, son montuno, rumba, mambo, guaracha, plena, bomba, jazz latino y otras prácticas.",
+      "history": "La genealogía de la salsa se remonta a los encuentros entre tradiciones africanas, indígenas y europeas en el Caribe, con el son cubano, la rumba, el danzón, el mambo y la guaracha como referencias fundamentales. Durante el siglo XX, músicos cubanos y puertorriqueños llevaron esos lenguajes a Nueva York y a otros centros urbanos. En las décadas de 1940 y 1950, los salones y orquestas latinas difundieron mambo, son montuno, cha-cha-chá y jazz afrocubano. En los años sesenta, una nueva generación de músicos latinos de Nueva York mezcló esas bases con soul, jazz y ritmos urbanos. La etiqueta «salsa» se consolidó comercialmente en los años setenta, especialmente alrededor de Fania Records, pero el sonido se había formado durante décadas de intercambios musicales y migratorios.",
+      "evolution": "Desde la escena neoyorquina de los años sesenta y setenta, la salsa se expandió por Puerto Rico, Cuba, Colombia, Venezuela, Panamá, Perú y el resto del continente, desarrollando escenas locales. La salsa dura dio paso a corrientes románticas y comerciales en los años ochenta y noventa; al mismo tiempo, músicos cubanos desarrollaron la timba y en Cali surgieron formas de baile y producción propias. En el siglo XXI conviven la salsa clásica, la salsa romántica, las escenas locales, las fusiones urbanas y los proyectos de recuperación histórica.",
+      "characteristics": "Clave como principio organizador; diálogo entre solista y coro; montuno y soneo; tumbao de bajo y piano; percusión afrocubana; secciones de metales y arreglos para conjuntos o grandes orquestas. La instrumentación y la estructura cambian según la época, la región y la agrupación."
     },
     {
       "id": "son",
@@ -3062,7 +3190,33 @@ window.OPENPLAY_SOUND_ATLAS = {
           "classificationNote": "Se presenta como vertiente temática y de repertorio dentro del movimiento de la Nueva Trova, no como un subgénero musical autónomo."
         }
       ],
-      "classificationNote": "La Nueva Trova Cubana es un movimiento de cantautores y canción de autor, no un género definido por un único patrón rítmico. Sus repertorios incorporan formas y ritmos diversos de la música cubana y latinoamericana."
+      "classificationNote": "La Nueva Trova Cubana es un movimiento de cantautores y canción de autor, no un género definido por un único patrón rítmico. Sus repertorios incorporan formas y ritmos diversos de la música cubana y latinoamericana.",
+      "description": "La Nueva Trova Cubana es un movimiento de canción de autor que transformó la canción popular mediante la poesía, la experimentación musical y la reflexión social. No es un ritmo único: reúne bolero, son, guajira, trova, canción latinoamericana, rock, jazz y otros lenguajes.",
+      "history": "La Nueva Trova comenzó a gestarse a finales de 1967 y comienzos de 1968, cuando jóvenes compositores cubanos empezaron a reconocerse como parte de una nueva sensibilidad de canción. El Encuentro de la Canción Protesta de La Habana en 1967 fue un antecedente importante. En 1969 se creó el Grupo de Experimentación Sonora del ICAIC (GESI), dirigido por Leo Brouwer, que reunió a Silvio Rodríguez, Pablo Milanés, Noel Nicola, Sara González y otros músicos. El grupo compuso y grabó música para el cine cubano, pero también funcionó como espacio de aprendizaje, experimentación y cruce entre canción, jazz, rock, música popular cubana y técnicas de composición. En diciembre de 1972, el Encuentro de Jóvenes Trovadores en Manzanillo impulsó la organización del Movimiento de la Nueva Trova.",
+      "evolution": "Durante los años setenta y ochenta, sus cantautores desarrollaron carreras individuales y ampliaron la circulación de la canción cubana por América Latina. El movimiento dialogó con la Nueva Canción de Chile, Argentina, Uruguay y otros países, aunque mantuvo su historia y sus instituciones propias. Con el tiempo, la Nueva Trova incorporó nuevas generaciones, arreglos más diversos y perspectivas íntimas, sociales y poéticas. Su legado continúa en la canción de autor cubana y latinoamericana.",
+      "characteristics": "Centralidad de la letra y la voz autoral; guitarra y formatos acústicos como punto de partida, sin limitarse a ellos; armonías y arreglos elaborados; diálogo con la poesía, la literatura, el cine y las tradiciones populares; diversidad de ritmos y enfoques temáticos.",
+      "sources": [
+        {
+          "title": "Nueva Trova Cubana",
+          "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-article-96427.html"
+        },
+        {
+          "title": "La Nueva Trova Cubana: Una visión desde sus artistas",
+          "publisher": "UNAM · CARI CEN",
+          "url": "https://investigacion.politicas.unam.mx/caricen/wp-content/uploads/caricen31_35/caricen31_35_08.pdf"
+        },
+        {
+          "title": "El Grupo de Experimentación Sonora del ICAIC: presencia y compromiso",
+          "publisher": "IPS Cuba",
+          "url": "https://www.ipscuba.net/archivo-espacios/nuestra-america/culturas/el-grupo-de-experimentacion-sonora-del-icaic-presencia-y-compromiso/"
+        },
+        {
+          "title": "Movimiento de la Nueva Trova: 20 años de canción",
+          "publisher": "IPS Cuba",
+          "url": "https://www.ipscuba.net/ipscuba-net/hemeroteca/ck3-cultura-y-sociedad/movimiento-de-la-nueva-trova-20-anos-de-cancion/"
+        }
+      ]
     },
     {
       "id": "sonjarocho",
