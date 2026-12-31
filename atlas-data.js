@@ -3047,7 +3047,59 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "translations": {
+            "en": {
+              "name": "Bolero ranchero",
+              "description": "A Mexican fusion of bolero and ranchera song, known for expressive singing and mariachi accompaniment.",
+              "history": "Bolero ranchero consolidated in Mexico during the 1940s and 1950s, when urban boleros began to be performed with mariachi accompaniment and the expressive style of ranchera singing. The fusion brought together two traditions that had coexisted in radio and cinema: the sentimental trio song and ranchera song. Pedro Infante, Javier Solís, Jorge Negrete, Lucha Villa and Vicente Fernández became key figures in its popularization.",
+              "origin": "Mexico, especially the radio, film and popular-music circuits of Mexico City and Jalisco in the mid-twentieth century.",
+              "evolution": "Bolero ranchero spread through films, recordings and mariachi performances. Its repertoire blended boleros adapted to ranchera instruments with ranchera songs performed using bolero rhythm and phrasing.",
+              "characteristics": "Expressive solo voice, sentimental melodies, moderate tempo, broad phrasing and mariachi accompaniment with strings and brass.",
+              "instruments": "Voice, violins, trumpets, guitarrón, vihuela, guitar and, depending on the arrangement, harp.",
+              "roots": "Cuban and Mexican bolero, ranchera song, mariachi and Mexican musical cinema."
+            },
+            "it": {
+              "name": "Bolero ranchero",
+              "description": "Fusione messicana tra bolero e canzone ranchera, caratterizzata da canto espressivo e accompagnamento mariachi.",
+              "history": "Il bolero ranchero si consolidò in Messico negli anni Quaranta e Cinquanta, quando i boleri urbani iniziarono a essere eseguiti con accompagnamento mariachi e con l’espressività del canto ranchero. La fusione avvicinò due tradizioni che avevano convissuto alla radio e nel cinema: la canzone sentimentale dei trii e la canzone ranchera. Pedro Infante, Javier Solís, Jorge Negrete, Lucha Villa e Vicente Fernández furono figure fondamentali della sua diffusione.",
+              "origin": "Messico, soprattutto i circuiti radiofonici, cinematografici e musicali di Città del Messico e Jalisco a metà del XX secolo.",
+              "evolution": "Il bolero ranchero si diffuse attraverso film, dischi ed esibizioni con mariachi. I repertori unirono boleri adattati agli strumenti rancheri e canzoni rancheras interpretate con ritmo e fraseggio di bolero.",
+              "characteristics": "Voce solista molto espressiva, melodie sentimentali, tempo moderato, fraseggio ampio e accompagnamento mariachi con archi e ottoni.",
+              "instruments": "Voce, violini, trombe, guitarrón, vihuela, chitarra e, secondo l’arrangiamento, arpa.",
+              "roots": "Bolero cubano e messicano, canzone ranchera, mariachi e cinema musicale messicano."
+            },
+            "fr": {
+              "name": "Boléro ranchero",
+              "description": "Fusion mexicaine du boléro et de la chanson ranchera, caractérisée par un chant expressif et un accompagnement mariachi.",
+              "history": "Le boléro ranchero s’est consolidé au Mexique dans les années 1940 et 1950, lorsque des boléros urbains ont commencé à être interprétés avec accompagnement mariachi et l’expressivité du chant ranchero. Cette fusion a rapproché deux traditions qui coexistaient à la radio et au cinéma : la chanson sentimentale des trios et la chanson ranchera. Pedro Infante, Javier Solís, Jorge Negrete, Lucha Villa et Vicente Fernández sont devenus des figures essentielles de sa diffusion.",
+              "origin": "Mexique, notamment les circuits de la radio, du cinéma et de la musique populaire de Mexico et du Jalisco au milieu du XXe siècle.",
+              "evolution": "Le boléro ranchero s’est diffusé par les films, les enregistrements et les prestations avec mariachi. Son répertoire a mêlé des boléros adaptés aux instruments rancheros et des chansons rancheras interprétées avec le rythme et le phrasé du boléro.",
+              "characteristics": "Voix soliste expressive, mélodies sentimentales, tempo modéré, phrasé ample et accompagnement mariachi avec cordes et cuivres.",
+              "instruments": "Voix, violons, trompettes, guitarrón, vihuela, guitare et, selon l’arrangement, harpe.",
+              "roots": "Boléro cubain et mexicain, chanson ranchera, mariachi et cinéma musical mexicain."
+            },
+            "pt-BR": {
+              "name": "Bolero ranchero",
+              "description": "Fusão mexicana de bolero e canção ranchera, marcada por canto expressivo e acompanhamento de mariachi.",
+              "history": "O bolero ranchero se consolidou no México durante as décadas de 1940 e 1950, quando boleros urbanos passaram a ser interpretados com acompanhamento de mariachi e a expressividade do canto ranchero. A fusão aproximou duas tradições que conviviam no rádio e no cinema: a canção sentimental de trio e a canção ranchera. Pedro Infante, Javier Solís, Jorge Negrete, Lucha Villa e Vicente Fernández tornaram-se figuras fundamentais de sua difusão.",
+              "origin": "México, especialmente os circuitos de rádio, cinema e música popular da Cidade do México e de Jalisco em meados do século XX.",
+              "evolution": "O bolero ranchero se espalhou por filmes, gravações e apresentações com mariachi. Seu repertório misturou boleros adaptados aos instrumentos rancheros e canções rancheras interpretadas com ritmo e fraseado de bolero.",
+              "characteristics": "Voz solo expressiva, melodias sentimentais, andamento moderado, fraseado amplo e acompanhamento de mariachi com cordas e metais.",
+              "instruments": "Voz, violinos, trompetes, guitarrón, vihuela, violão e, conforme o arranjo, harpa.",
+              "roots": "Bolero cubano e mexicano, canção ranchera, mariachi e cinema musical mexicano."
+            },
+            "de": {
+              "name": "Bolero Ranchero",
+              "description": "Eine mexikanische Verbindung von Bolero und Ranchera-Lied, geprägt von ausdrucksvollem Gesang und Mariachi-Begleitung.",
+              "history": "Bolero Ranchero festigte sich in Mexiko in den 1940er- und 1950er-Jahren, als urbane Boleros mit Mariachi-Begleitung und der Ausdruckskraft des Ranchera-Gesangs aufgeführt wurden. Die Fusion verband zwei Traditionen, die in Radio und Kino nebeneinander bestanden hatten: das sentimentale Trio-Lied und das Ranchera-Lied. Pedro Infante, Javier Solís, Jorge Negrete, Lucha Villa und Vicente Fernández wurden zu wichtigen Figuren seiner Verbreitung.",
+              "origin": "Mexiko, besonders die Radio-, Film- und Popularmusikszene von Mexiko-Stadt und Jalisco in der Mitte des 20. Jahrhunderts.",
+              "evolution": "Bolero Ranchero verbreitete sich durch Filme, Aufnahmen und Auftritte mit Mariachi. Das Repertoire verband Boleros in Ranchera-Instrumentierung mit Ranchera-Liedern, die im Rhythmus und Phrasierungsstil des Bolero gesungen wurden.",
+              "characteristics": "Ausdrucksstarke Solostimme, gefühlvolle Melodien, mäßiges Tempo, weite Phrasierung und Mariachi-Begleitung mit Streichern und Blechbläsern.",
+              "instruments": "Gesang, Violinen, Trompeten, Guitarrón, Vihuela, Gitarre und je nach Arrangement Harfe.",
+              "roots": "Kubanischer und mexikanischer Bolero, Ranchera-Lied, Mariachi und mexikanisches Musikfilm-Kino."
+            }
+          }
         },
         {
           "id": "bolero-romantico",
@@ -3155,7 +3207,64 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "translations": {
+            "en": {
+              "name": "Romantic bolero",
+              "description": "A broad family of sentimental bolero repertoire developed during the twentieth century and renewed by Latin American composers and performers across generations.",
+              "history": "Romantic bolero spread during the twentieth century through radio, cinema, vocal trios, orchestras and popular recordings. In Mexico, composers such as Armando Manzanero renewed its language with modern melodies and harmonies; elsewhere, performers such as Lucho Gatica, Chico Novarro, Javier Solís and Julio Jaramillo widened its reach. Rather than one formal school, the term describes a broad category of sentimental repertoire and its reinterpretations.",
+              "origin": "Cuba, Mexico and other musical centres in the Caribbean and Latin America, with international expansion during the twentieth century.",
+              "evolution": "From trio and orchestral bolero, the repertoire moved into modern arrangements, orchestral ballads and new versions for successive generations. Its language remains present in contemporary popular music.",
+              "characteristics": "Expansive melodies, lyrics of love and heartbreak, rich harmonies, expressive vocal performance and arrangements ranging from intimate to orchestral and contemporary.",
+              "instruments": "Voice, guitar, requinto, piano, double bass, strings, light percussion and orchestra.",
+              "roots": "Cuban and Mexican bolero, filin, Latin American romantic song and the vocal-trio tradition.",
+              "classificationNote": "“Romantic bolero” is used here as an editorial category for sentimental repertoire from different periods; it does not identify one school with rigid boundaries."
+            },
+            "it": {
+              "name": "Bolero romantico",
+              "description": "Ampia famiglia di repertori sentimentali del bolero sviluppatasi nel XX secolo e rinnovata da compositori e interpreti latinoamericani di diverse generazioni.",
+              "history": "Il bolero romantico si diffuse nel XX secolo attraverso radio, cinema, trii vocali, orchestre e registrazioni popolari. In Messico, compositori come Armando Manzanero rinnovarono il linguaggio con melodie e armonie moderne; in altri paesi, interpreti come Lucho Gatica, Chico Novarro, Javier Solís e Julio Jaramillo ne ampliarono la diffusione. Più che una scuola formale, il termine descrive un’ampia categoria di repertori sentimentali e le loro reinterpretazioni.",
+              "origin": "Cuba, Messico e altri centri musicali dei Caraibi e dell’America Latina, con espansione internazionale nel XX secolo.",
+              "evolution": "Dal bolero per trio e orchestra, il repertorio passò ad arrangiamenti moderni, ballate orchestrali e nuove versioni per generazioni successive. Il suo linguaggio è ancora presente nella musica popolare contemporanea.",
+              "characteristics": "Melodie ampie, testi d’amore e disamore, armonie ricche, interpretazione vocale espressiva e arrangiamenti che vanno dall’intimo all’orchestrale e al contemporaneo.",
+              "instruments": "Voce, chitarra, requinto, pianoforte, contrabbasso, archi, percussioni leggere e orchestra.",
+              "roots": "Bolero cubano e messicano, filin, canzone romantica latinoamericana e tradizione dei trii vocali.",
+              "classificationNote": "«Bolero romantico» è usato qui come categoria editoriale per repertori sentimentali di epoche diverse; non identifica una scuola unica con confini rigidi."
+            },
+            "fr": {
+              "name": "Boléro romantique",
+              "description": "Large famille de répertoires sentimentaux du boléro développée au XXe siècle et renouvelée par des compositeurs et interprètes latino-américains de plusieurs générations.",
+              "history": "Le boléro romantique s’est diffusé au XXe siècle grâce à la radio, au cinéma, aux trios vocaux, aux orchestres et aux enregistrements populaires. Au Mexique, des compositeurs comme Armando Manzanero ont renouvelé son langage avec des mélodies et harmonies modernes ; ailleurs, des interprètes comme Lucho Gatica, Chico Novarro, Javier Solís et Julio Jaramillo ont élargi sa portée. Plus qu’une école formelle, le terme désigne une vaste catégorie de répertoires sentimentaux et leurs réinterprétations.",
+              "origin": "Cuba, le Mexique et d’autres centres musicaux des Caraïbes et d’Amérique latine, avec une expansion internationale au XXe siècle.",
+              "evolution": "Des trios et orchestres de boléro, le répertoire est passé aux arrangements modernes, aux ballades orchestrales et à de nouvelles versions pour les générations suivantes. Son langage reste présent dans la musique populaire contemporaine.",
+              "characteristics": "Mélodies amples, paroles d’amour et de chagrin, harmonies riches, interprétation vocale expressive et arrangements allant de l’intime à l’orchestral et au contemporain.",
+              "instruments": "Voix, guitare, requinto, piano, contrebasse, cordes, percussions légères et orchestre.",
+              "roots": "Boléro cubain et mexicain, filin, chanson romantique latino-américaine et tradition des trios vocaux.",
+              "classificationNote": "« Boléro romantique » est utilisé ici comme catégorie éditoriale regroupant des répertoires sentimentaux de différentes époques ; il ne désigne pas une école unique aux limites rigides."
+            },
+            "pt-BR": {
+              "name": "Bolero romântico",
+              "description": "Ampla família de repertórios sentimentais do bolero desenvolvida no século XX e renovada por compositores e intérpretes latino-americanos de várias gerações.",
+              "history": "O bolero romântico se difundiu no século XX por meio do rádio, do cinema, dos trios vocais, das orquestras e das gravações populares. No México, compositores como Armando Manzanero renovaram sua linguagem com melodias e harmonias modernas; em outros países, intérpretes como Lucho Gatica, Chico Novarro, Javier Solís e Julio Jaramillo ampliaram seu alcance. Mais do que uma escola formal, o termo descreve uma ampla categoria de repertórios sentimentais e suas releituras.",
+              "origin": "Cuba, México e outros centros musicais do Caribe e da América Latina, com expansão internacional durante o século XX.",
+              "evolution": "Do bolero de trio e de orquestra, o repertório passou a arranjos modernos, baladas orquestrais e novas versões para gerações sucessivas. Sua linguagem permanece presente na música popular contemporânea.",
+              "characteristics": "Melodias amplas, letras de amor e desamor, harmonias ricas, interpretação vocal expressiva e arranjos que vão do intimista ao orquestral e contemporâneo.",
+              "instruments": "Voz, violão, requinto, piano, contrabaixo, cordas, percussão leve e orquestra.",
+              "roots": "Bolero cubano e mexicano, filin, canção romântica latino-americana e tradição dos trios vocais.",
+              "classificationNote": "«Bolero romântico» é usado aqui como categoria editorial para repertórios sentimentais de diferentes épocas; não identifica uma escola única com limites rígidos."
+            },
+            "de": {
+              "name": "Romantischer Bolero",
+              "description": "Eine breite Familie gefühlvoller Bolero-Repertoires, die sich im 20. Jahrhundert entwickelte und von lateinamerikanischen Komponisten und Interpreten verschiedener Generationen erneuert wurde.",
+              "history": "Romantischer Bolero verbreitete sich im 20. Jahrhundert durch Radio, Kino, Vokaltrios, Orchester und populäre Aufnahmen. In Mexiko erneuerten Komponisten wie Armando Manzanero die Sprache mit modernen Melodien und Harmonien; andernorts erweiterten Interpreten wie Lucho Gatica, Chico Novarro, Javier Solís und Julio Jaramillo seine Reichweite. Der Begriff bezeichnet weniger eine formale Schule als eine breite Kategorie gefühlvoller Repertoires und ihrer Neuinterpretationen.",
+              "origin": "Kuba, Mexiko und weitere Musikzentren der Karibik und Lateinamerikas, mit internationaler Verbreitung im 20. Jahrhundert.",
+              "evolution": "Aus Trio- und Orchesterbolero entwickelte sich das Repertoire zu modernen Arrangements, Orchesterballaden und neuen Versionen für nachfolgende Generationen. Seine Sprache bleibt in der zeitgenössischen Popularmusik präsent.",
+              "characteristics": "Weit gespannte Melodien, Texte über Liebe und Liebeskummer, reiche Harmonien, ausdrucksvoller Gesang und Arrangements von intim bis orchestrale und zeitgenössische Formen.",
+              "instruments": "Gesang, Gitarre, Requinto, Klavier, Kontrabass, Streicher, leichte Perkussion und Orchester.",
+              "roots": "Kubanischer und mexikanischer Bolero, Filin, lateinamerikanisches Liebeslied und die Vokaltrio-Tradition.",
+              "classificationNote": "„Romantischer Bolero“ dient hier als redaktionelle Kategorie für gefühlvolle Repertoires verschiedener Epochen; er bezeichnet keine einzelne Schule mit festen Grenzen."
+            }
+          }
         }
       ],
       "editorialStatus": "en desarrollo",
