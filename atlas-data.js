@@ -6842,6 +6842,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Audio distribuido por ONErpm; la ficha identifica a Estudiantina Cuerdas del Lago y el álbum Puno.",
               "sourceUrl": "https://www.youtube.com/watch?v=EmOTzLjYdpE",
               "language": "es"
+            },
+            {
+              "title": "Puno Pandillero",
+              "artist": "Interpretación instrumental de pandilla puneña",
+              "channel": "Bryan Mora",
+              "youtubeId": "4ss--8FHyi4",
+              "source": "El video identifica la pieza como huayno pandillero y acredita la música a C. A. Rosendo Huirse.",
+              "sourceUrl": "https://www.youtube.com/watch?v=4ss--8FHyi4",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -6911,8 +6920,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Quechua- und Aymara-Traditionen, Festpraktiken des Hochlands und andine musikalische Wandlungsprozesse."
             }
           },
-          "playlistStatus": "6 videos directos identificados; faltan 4 para completar la lista y queda pendiente la verificación técnica automatizada",
-          "verificationNote": "Se incorporaron huayños pandilleros y repertorio puneño documentado, incluidos registros de Caracoto y Estudiantina Cuerdas del Lago. No se cuentan mezclas largas como pistas individuales."
+          "playlistStatus": "7 videos directos identificados; faltan 3 para completar la lista y queda pendiente la verificación técnica automatizada",
+          "verificationNote": "Incluye huayños pandilleros documentados y grabaciones contemporáneas. Se excluyen recopilaciones largas que no permiten abrir cada canción como pista independiente."
         },
         {
           "id": "huayno-ancashino",
