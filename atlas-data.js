@@ -6791,10 +6791,38 @@ window.OPENPLAY_SOUND_ATLAS = {
           "videos": [
             {
               "title": "Mamita Candelaria — Huayño tradicional puneño",
+              "artist": "Intérpretes de la grabación conmemorativa SUNARP-Puno",
               "channel": "CUARZO Studios",
               "youtubeId": "kwEndxNTj4c",
-              "source": "Grabación de huayño pandillero tradicional de Puno.",
+              "source": "Grabación publicada como huayño pandillero tradicional, realizada para el aniversario de SUNARP-Puno.",
               "sourceUrl": "https://www.youtube.com/watch?v=kwEndxNTj4c",
+              "language": "es"
+            },
+            {
+              "title": "Nieve en los Andes (Sollozos del Ande)",
+              "artist": "Los de la Noche",
+              "channel": "Giro Studios",
+              "youtubeId": "I4hdPITGLpU",
+              "source": "El video identifica a Emilio Loza como autor y documenta la versión de Los de la Noche grabada en Puno.",
+              "sourceUrl": "https://www.youtube.com/watch?v=I4hdPITGLpU",
+              "language": "es"
+            },
+            {
+              "title": "Huajchapuquito",
+              "artist": "Emperatriz del Perú",
+              "channel": "Emperatriz del Perú",
+              "youtubeId": "yOU6V9Wu45U",
+              "source": "Canal de la intérprete; la descripción acredita la composición a Zacarías Puntaca Farfán, músico puneño.",
+              "sourceUrl": "https://www.youtube.com/watch?v=yOU6V9Wu45U",
+              "language": "es"
+            },
+            {
+              "title": "Cholitas Puneñas",
+              "artist": "Coro Freude Freunde",
+              "channel": "Freude Freunde",
+              "youtubeId": "_r20yxSRxXo",
+              "source": "El video identifica la obra como huayño pandillero emblemático de Puno, compuesto por Víctor Cuentas Ampuero.",
+              "sourceUrl": "https://www.youtube.com/watch?v=_r20yxSRxXo",
               "language": "es"
             }
           ],
@@ -6864,7 +6892,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Charango, Gitarre, Violine, Quena, Siku und Bombo sowie bei Festen Blasinstrumente.",
               "roots": "Quechua- und Aymara-Traditionen, Festpraktiken des Hochlands und andine musikalische Wandlungsprozesse."
             }
-          }
+          },
+          "playlistStatus": "4 videos directos identificados; faltan 6 para completar la lista y queda pendiente la verificación técnica automatizada",
+          "verificationNote": "Selección inicial de huayño pandillero y repertorio puneño con atribuciones de autor e intérprete apoyadas en las descripciones de los videos. No se marca completa hasta alcanzar diez pistas individuales y comprobar inserción."
         },
         {
           "id": "huayno-ancashino",
@@ -6873,11 +6903,75 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Variante regional de huayno de Áncash, con repertorios y timbres propios de los Andes centrales del Perú.",
           "videos": [
             {
-              "title": "Pastorita Huaracina — Río Santa (Áncash)",
-              "channel": "Juan Alberto Alcalá Torres",
-              "youtubeId": "vJYOXKtOop0",
-              "source": "Interpretación de un huayno tradicional ancashino.",
-              "sourceUrl": "https://www.youtube.com/watch?v=vJYOXKtOop0",
+              "title": "Río Santa",
+              "artist": "La Pastorita Huaracina",
+              "channel": "Iempsa",
+              "youtubeId": "11hDYmcDtOQ",
+              "source": "Audio oficial distribuido por Iempsa en el álbum Cantares Huaracinos.",
+              "sourceUrl": "https://www.youtube.com/watch?v=11hDYmcDtOQ",
+              "language": "es"
+            },
+            {
+              "title": "A los filos de un cuchillo",
+              "artist": "Pastorita Huaracina",
+              "channel": "La República / archivo de video",
+              "youtubeId": "-dPIUame26A",
+              "source": "La República identifica expresamente la pieza como chuscada o huayno ancashino.",
+              "sourceUrl": "https://www.youtube.com/watch?v=-dPIUame26A",
+              "language": "es"
+            },
+            {
+              "title": "Tu boda",
+              "artist": "Pastorita Huaracina",
+              "channel": "Éxitos de Oro · The Orchard",
+              "youtubeId": "m-mwiysX9vw",
+              "source": "Audio distribuido por The Orchard; la ficha acredita a Pastorita Huaracina y el lanzamiento de 1975.",
+              "sourceUrl": "https://www.youtube.com/watch?v=m-mwiysX9vw",
+              "language": "es"
+            },
+            {
+              "title": "Quisiera quererte",
+              "artist": "Pastorita Huaracina",
+              "channel": "Archivo audiovisual citado por La República",
+              "youtubeId": "2TSRxojCBbI",
+              "source": "Video enlazado por La República en su reseña del repertorio de Pastorita Huaracina.",
+              "sourceUrl": "https://www.youtube.com/watch?v=2TSRxojCBbI",
+              "language": "es"
+            },
+            {
+              "title": "Malvacina",
+              "artist": "La Pastorita Huaracina",
+              "channel": "Iempsa",
+              "youtubeId": "ZoZx23EeMKY",
+              "source": "Audio oficial distribuido por Iempsa; composición acreditada a María Alvarado Trujillo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ZoZx23EeMKY",
+              "language": "es"
+            },
+            {
+              "title": "Benditas las madres",
+              "artist": "El Jilguero del Huascarán",
+              "channel": "Conchucano",
+              "youtubeId": "ILeSyG8ORzU",
+              "source": "Registro audiovisual de 1982; la descripción identifica al intérprete y al conjunto Aires Ancashinos.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ILeSyG8ORzU",
+              "language": "es"
+            },
+            {
+              "title": "Marujita",
+              "artist": "El Jilguero del Huascarán",
+              "channel": "Odeon del Perú · Sonosuite",
+              "youtubeId": "GzsTHCJhw3Q",
+              "source": "Audio distribuido por Sonosuite para Odeon del Perú; composición acreditada a Ernesto Sánchez.",
+              "sourceUrl": "https://www.youtube.com/watch?v=GzsTHCJhw3Q",
+              "language": "es"
+            },
+            {
+              "title": "Soy Ancashino",
+              "artist": "El Jilguero del Huascarán",
+              "channel": "Conchucano",
+              "youtubeId": "zsJV0uSVveE",
+              "source": "Registro audiovisual que acredita autoría e interpretación a Ernesto Sánchez Fajardo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=zsJV0uSVveE",
               "language": "es"
             }
           ],
@@ -6947,7 +7041,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Gitarre, Violine, Harfe, Quena und Percussion; zeitgenössische Formationen können elektrische Instrumente einbeziehen.",
               "roots": "Lokale andine Traditionen, Quechua-Repertoires und historische Prozesse des kulturellen Austauschs."
             }
-          }
+          },
+          "playlistStatus": "8 videos directos identificados; faltan 2 para completar la lista y queda pendiente la verificación técnica automatizada",
+          "verificationNote": "Selección que combina repertorio de Pastorita Huaracina y El Jilguero del Huascarán, con referencias editoriales y audios distribuidos por Iempsa/Odeon. Se completará con dos pistas adicionales antes de marcarla como lista."
         }
       ],
       "sources": [
