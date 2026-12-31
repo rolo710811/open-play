@@ -430,18 +430,20 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "5Sz2JvQYaT8"
             },
             {
-              "title": "Ahora sí",
-              "artist": "Plena Libre",
-              "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Ahora%20s%C3%AD%20Plena%20Libre"
-            },
-            {
-              "title": "Mayelá",
+              "title": "Viento de Agua llegó",
               "artist": "Viento de Agua",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Mayel%C3%A1%20Viento%20de%20Agua"
+              "sourceUrl": "https://www.youtube.com/watch?v=EhGC_XWdPHg",
+              "youtubeId": "EhGC_XWdPHg"
+            },
+            {
+              "title": "Pa' un plenero",
+              "artist": "Viento de Agua",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/watch?v=glYhH2qcduU",
+              "youtubeId": "glYhH2qcduU"
             },
             {
               "title": "Siré y Siré",
