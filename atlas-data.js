@@ -150,10 +150,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Mambo Mucho Mambo",
-              "artist": "Machito",
+              "artist": "Machito & His Afro-Cuban Orchestra",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Mambo%20Mucho%20Mambo%20Machito"
+              "sourceUrl": "https://www.youtube.com/watch?v=mUFI07hwqQA",
+              "youtubeId": "mUFI07hwqQA"
             },
             {
               "title": "Cuban Fantasy",
