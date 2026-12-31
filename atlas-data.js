@@ -1835,6 +1835,33 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=-AyRTmUTyfM",
               "language": "es",
               "artist": "Carmelo Torres y su conjunto"
+            },
+            {
+              "title": "Virgen de la Candelaria",
+              "artist": "Carmelo Torres y su Cumbia Sabanera",
+              "channel": "Sonidos Enraizados",
+              "youtubeId": "Hc55AeN_Jck",
+              "source": "Video oficial producido por Sonidos Enraizados; documenta la relación de la cumbia con las fiestas patronales de San Jacinto y los Montes de María.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Hc55AeN_Jck",
+              "language": "es"
+            },
+            {
+              "title": "La muerte de Eduardo Lora",
+              "artist": "Andrés Landero",
+              "channel": "caucasianito",
+              "youtubeId": "ArvJD3EJtXQ",
+              "source": "Registro audiovisual de una composición de Andrés Landero, vinculada al repertorio sabanero de San Jacinto.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ArvJD3EJtXQ",
+              "language": "es"
+            },
+            {
+              "title": "Rosa y Mayo (en vivo)",
+              "artist": "Carmelo Torres y su Cumbia Sabanera",
+              "channel": "Sonidos Enraizados",
+              "youtubeId": "4hPhulGR88o",
+              "source": "Presentación en el festival Medellín Vive La Música, grabada en noviembre de 2015.",
+              "sourceUrl": "https://www.youtube.com/watch?v=4hPhulGR88o",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -1856,7 +1883,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://colombia.co/en/colombia-country/colombia-culture/music/everything-you-need-to-know-about-cumbia"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "youtube-links-partially-verified",
+          "verificationNote": "Se han comprobado mediante YouTube oEmbed y respuesta HTTP del endpoint /embed los enlaces añadidos en esta revisión. La respuesta HTTP 200 no garantiza reproducción en todos los países ni que el propietario permita la inserción; falta probar cada vídeo dentro de la página publicada."
         },
         {
           "id": "cumbia-sonidera",
