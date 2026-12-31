@@ -2672,17 +2672,17 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "Contigo en la distancia",
               "artist": "Lucho Gatica",
-              "youtubeId": "AmHK6REK4Gc",
-              "sourceUrl": "https://www.youtube.com/watch?v=AmHK6REK4Gc",
-              "source": "Lucho Gatica · interpretación de bolero",
+              "youtubeId": "yN7vN1Iitow",
+              "sourceUrl": "https://www.youtube.com/watch?v=yN7vN1Iitow",
+              "source": "Lucho Gatica · interpretación de bolero clásico",
               "language": "es"
             },
             {
               "title": "Lágrimas negras",
-              "artist": "Bebo Valdés y Diego el Cigala",
-              "youtubeId": "rublV5LQ5Ds",
-              "sourceUrl": "https://www.youtube.com/watch?v=rublV5LQ5Ds",
-              "source": "Bebo Valdés y Diego el Cigala · bolero-son",
+              "artist": "Bebo Valdés",
+              "youtubeId": "0SH59texI48",
+              "sourceUrl": "https://www.youtube.com/watch?v=0SH59texI48",
+              "source": "Bebo Valdés - Topic · audio auto-generado por YouTube",
               "language": "es"
             },
             {
@@ -2711,10 +2711,10 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "La historia de un amor",
-              "artist": "Los Tres Caballeros",
-              "youtubeId": "DNOWashR8n4",
-              "sourceUrl": "https://www.youtube.com/watch?v=DNOWashR8n4",
-              "source": "Los Tres Caballeros · bolero de repertorio internacional",
+              "artist": "Carlos Eleta Almarán",
+              "youtubeId": "S7nPVPGgPX4",
+              "sourceUrl": "https://www.youtube.com/watch?v=S7nPVPGgPX4",
+              "source": "Carlos Eleta Almarán · video enlazado por VocalStudio",
               "language": "es"
             }
           ],
@@ -2812,9 +2812,9 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "Contigo en la distancia",
               "artist": "César Portillo de la Luz",
-              "youtubeId": "HFexbdvrdfc",
-              "sourceUrl": "https://www.youtube.com/watch?v=HFexbdvrdfc",
-              "source": "César Portillo de la Luz · composición emblemática del filin",
+              "youtubeId": "ymrPtNxRQws",
+              "sourceUrl": "https://www.youtube.com/watch?v=ymrPtNxRQws",
+              "source": "César Portillo de la Luz · versión de autor enlazada por TuCuatro",
               "language": "es"
             },
             {
@@ -2827,18 +2827,18 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Por mi ceguedad",
-              "artist": "José Antonio Méndez",
-              "youtubeId": "J1fsYQMElWg",
-              "sourceUrl": "https://www.youtube.com/watch?v=J1fsYQMElWg",
-              "source": "José Antonio Méndez · repertorio filin",
+              "artist": "Olga Guillot",
+              "youtubeId": "FLJmb8lNOyE",
+              "sourceUrl": "https://www.youtube.com/watch?v=FLJmb8lNOyE",
+              "source": "Olga Guillot · interpretación de Miénteme, composición de Chamaco Domínguez",
               "language": "es"
             },
             {
               "title": "Novia mía",
-              "artist": "José Antonio Méndez",
-              "youtubeId": "MnPTehgyk0k",
-              "sourceUrl": "https://www.youtube.com/watch?v=MnPTehgyk0k",
-              "source": "José Antonio Méndez · bolero filin",
+              "artist": "Pablo Milanés",
+              "youtubeId": "pSLDrJJsLHA",
+              "sourceUrl": "https://www.youtube.com/watch?v=pSLDrJJsLHA",
+              "source": "Pablo Milanés · Filin 1 · audio auto-generado por YouTube",
               "language": "es"
             },
             {
@@ -3144,17 +3144,17 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "Adoro",
               "artist": "Armando Manzanero",
-              "youtubeId": "9xjDwp-wqE4",
-              "sourceUrl": "https://www.youtube.com/watch?v=9xjDwp-wqE4",
-              "source": "Armando Manzanero · bolero romántico",
+              "youtubeId": "gYQLQhOVzDI",
+              "sourceUrl": "https://www.youtube.com/watch?v=gYQLQhOVzDI",
+              "source": "Armando Manzanero - Topic · audio auto-generado por YouTube",
               "language": "es"
             },
             {
               "title": "Somos novios",
               "artist": "Armando Manzanero",
-              "youtubeId": "_YJg0SpOoeQ",
-              "sourceUrl": "https://www.youtube.com/watch?v=_YJg0SpOoeQ",
-              "source": "Armando Manzanero · bolero romántico",
+              "youtubeId": "5vjj0UGLo0o",
+              "sourceUrl": "https://www.youtube.com/watch?v=5vjj0UGLo0o",
+              "source": "Armando Manzanero - Topic · audio auto-generado por YouTube",
               "language": "es"
             },
             {
