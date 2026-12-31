@@ -543,7 +543,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "NG La Banda",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=La%20bruja%20NG%20La%20Banda"
+              "sourceUrl": "https://www.youtube.com/watch?v=BWvqBH7buts",
+              "youtubeId": "BWvqBH7buts"
             },
             {
               "title": "Santa palabra",
