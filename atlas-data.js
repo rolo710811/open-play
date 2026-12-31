@@ -7517,7 +7517,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
               "url": "https://ich.unesco.org/es/RL/el-candombe-y-su-espacio-sociocultural-una-practica-comunitaria-00182"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A collective candombe parade in which drum ensembles move through neighborhoods and interact with dance and singing.",
+              "history": "Llamadas grew from Afro-Uruguayan community practices in Montevideo, where drums and comparsas gathered neighbors and families. The parades became a form of memory, neighborhood identity and public presence for Afro-descendant communities.",
+              "origin": "Sur, Palermo and Cordón neighborhoods of Montevideo, Uruguay.",
+              "evolution": "Llamadas moved from neighborhood gatherings and community celebrations to organized parades and public competitions. Comparsas maintain their own playing styles and signals, and the tradition has spread to other cities and the diaspora.",
+              "characteristics": "Chico, repique and piano drum ensembles, collective procession, dancers, banners and traditional characters; each neighborhood retains its own phrasing and character.",
+              "instruments": "Chico, repique and piano drums, as well as banners, standards and comparsa accessories.",
+              "roots": "Afro-Uruguayan traditions, sociedades de negros y lubolos, neighborhood memory and community drum practices."
+            },
+            "it": {
+              "description": "Sfilata collettiva del candombe in cui i gruppi di tamburi attraversano i quartieri dialogando con danza e canto.",
+              "history": "Le llamadas nacquero dalle pratiche comunitarie afro-uruguaiane di Montevideo, dove tamburi e comparsas riunivano vicini e famiglie. Le sfilate divennero una forma di memoria, identità di quartiere e presenza pubblica delle comunità afrodiscendenti.",
+              "origin": "Quartieri Sur, Palermo e Cordón di Montevideo, Uruguay.",
+              "evolution": "Le llamadas passarono dagli incontri di quartiere e dalle celebrazioni comunitarie a sfilate organizzate e concorsi pubblici. Le comparsas mantengono stili di tocco e segnali propri; la tradizione si è diffusa in altre città e nella diaspora.",
+              "characteristics": "Gruppi di tamburi chico, repique e piano, marcia collettiva, ballerini, stendardi e personaggi tradizionali; ogni quartiere conserva fraseggio e carattere propri.",
+              "instruments": "Tamburi chico, repique e piano, oltre a bandiere, stendardi e accessori della comparsa.",
+              "roots": "Tradizioni afro-uruguaiane, sociedades de negros y lubolos, memoria dei quartieri e pratiche comunitarie del tamburo."
+            },
+            "fr": {
+              "description": "Défilé collectif de candombe où les ensembles de tambours parcourent les quartiers en dialogue avec la danse et le chant.",
+              "history": "Les llamadas sont issues des pratiques communautaires afro-uruguayennes de Montevideo, où tambours et comparsas rassemblaient voisins et familles. Les défilés sont devenus une forme de mémoire, d’identité de quartier et de présence publique des communautés afro-descendantes.",
+              "origin": "Quartiers Sur, Palermo et Cordón de Montevideo, Uruguay.",
+              "evolution": "Les llamadas sont passées des réunions de quartier et célébrations communautaires aux défilés organisés et concours publics. Les comparsas conservent leurs styles de jeu et leurs signes propres ; la tradition s’est étendue à d’autres villes et à la diaspora.",
+              "characteristics": "Ensembles de tambours chico, repique et piano, marche collective, danseurs, étendards et personnages traditionnels ; chaque quartier conserve son phrasé et son caractère.",
+              "instruments": "Tambours chico, repique et piano, ainsi que drapeaux, étendards et accessoires de comparsa.",
+              "roots": "Traditions afro-uruguayennes, sociedades de negros y lubolos, mémoire des quartiers et pratiques communautaires du tambour."
+            },
+            "pt-BR": {
+              "description": "Desfile coletivo de candombe em que conjuntos de tambores percorrem os bairros em diálogo com a dança e o canto.",
+              "history": "As chamadas surgiram de práticas comunitárias afro-uruguaias em Montevidéu, onde tambores e comparsas reuniam vizinhos e famílias. Os desfiles tornaram-se uma forma de memória, identidade de bairro e presença pública das comunidades afrodescendentes.",
+              "origin": "Bairros Sur, Palermo e Cordón, em Montevidéu, Uruguai.",
+              "evolution": "As chamadas passaram de encontros de bairro e celebrações comunitárias a desfiles organizados e concursos públicos. As comparsas mantêm estilos de toque e sinais próprios, e a tradição se expandiu para outras cidades e para a diáspora.",
+              "characteristics": "Conjuntos de tambores chico, repique e piano, marcha coletiva, dançarinos, estandartes e personagens tradicionais; cada bairro conserva seu fraseado e caráter.",
+              "instruments": "Tambores chico, repique e piano, além de bandeiras, estandartes e acessórios de comparsa.",
+              "roots": "Tradições afro-uruguaias, sociedades de negros e lubolos, memória dos bairros e práticas comunitárias de tambor."
+            },
+            "de": {
+              "description": "Gemeinschaftlicher Candombe-Umzug, bei dem Trommelgruppen durch die Viertel ziehen und mit Tanz und Gesang in Dialog treten.",
+              "history": "Llamadas entstanden aus afro-uruguayischen Gemeinschaftspraktiken in Montevideo, wo Trommeln und Comparsas Nachbarn und Familien zusammenbrachten. Die Umzüge wurden zu einer Form des Erinnerns, der Viertelidentität und der öffentlichen Präsenz afro-abstammender Gemeinschaften.",
+              "origin": "Die Viertel Sur, Palermo und Cordón in Montevideo, Uruguay.",
+              "evolution": "Llamadas entwickelten sich von Nachbarschaftstreffen und gemeinschaftlichen Feiern zu organisierten Umzügen und öffentlichen Wettbewerben. Comparsas bewahren eigene Spielweisen und Signale; die Tradition verbreitete sich in andere Städte und in die Diaspora.",
+              "characteristics": "Trommelgruppen aus Chico, Repique und Piano, gemeinschaftlicher Zug, Tänzer, Banner und traditionelle Figuren; jedes Viertel bewahrt seine eigene Phrasierung und seinen Charakter.",
+              "instruments": "Chico-, Repique- und Piano-Trommeln sowie Fahnen, Standarten und Comparsa-Zubehör.",
+              "roots": "Afro-uruguayische Traditionen, sociedades de negros y lubolos, Nachbarschaftsgedächtnis und gemeinschaftliche Trommelpraktiken."
+            }
+          }
         },
         {
           "id": "comparsa",
@@ -7548,7 +7595,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
               "url": "https://ich.unesco.org/es/RL/el-candombe-y-su-espacio-sociocultural-una-practica-comunitaria-00182"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A community group organizing a candombe parade with drums, dancers, characters, banners and musical direction.",
+              "history": "Comparsas became associations for Afro-Uruguayan sociability and representation. They bring together families, neighborhoods, musicians and dancers and transmit repertoires, parade forms, costumes and drum styles.",
+              "origin": "Montevideo and Afro-Uruguayan communities throughout Uruguay.",
+              "evolution": "Comparsas developed from neighborhood associations into groups recognized in llamadas and Carnival. Their organization and repertoire are passed between generations and have adapted to new urban spaces.",
+              "characteristics": "Parade with drum ensemble, dancers, gramilleros, escoberos, mama vieja, standards and flags; a comparsa is a social and musical unit, not merely a band.",
+              "instruments": "Chico, repique and piano drums; standards, flags and choreographic elements.",
+              "roots": "Afro-Uruguayan association, neighborhood candombe, llamadas and community memory."
+            },
+            "it": {
+              "description": "Gruppo comunitario che organizza la sfilata di candombe con tamburi, ballerini, personaggi, stendardi e direzione musicale.",
+              "history": "Le comparsas si consolidarono come associazioni di socialità e rappresentanza afro-uruguaiana. Riuniscono famiglie, quartieri, musicisti e ballerini e trasmettono repertori, forme di sfilata, costumi e stili di tamburo.",
+              "origin": "Montevideo e comunità afro-uruguaiane dell’Uruguay.",
+              "evolution": "Le comparsas passarono da associazioni di quartiere a gruppi riconosciuti nelle llamadas e nel carnevale. Organizzazione e repertorio si trasmettono tra generazioni e si sono adattati a nuovi spazi urbani.",
+              "characteristics": "Sfilata con gruppo di tamburi, ballerini, gramilleros, escoberos, mama vieja, stendardi e bandiere; la comparsa è un’unità sociale e musicale, non soltanto una banda.",
+              "instruments": "Tamburi chico, repique e piano; stendardi, bandiere ed elementi coreografici.",
+              "roots": "Associazionismo afro-uruguaiano, candombe di quartiere, llamadas e memoria comunitaria."
+            },
+            "fr": {
+              "description": "Groupe communautaire qui organise le défilé de candombe avec tambours, danseurs, personnages, étendards et direction musicale.",
+              "history": "Les comparsas se sont consolidées comme associations de sociabilité et de représentation afro-uruguayennes. Elles réunissent familles, quartiers, musiciens et danseurs et transmettent répertoires, formes de défilé, costumes et styles de tambour.",
+              "origin": "Montevideo et communautés afro-uruguayennes de l’Uruguay.",
+              "evolution": "Les comparsas sont passées d’associations de quartier à des groupes reconnus dans les llamadas et le carnaval. Leur organisation et leur répertoire se transmettent entre générations et se sont adaptés à de nouveaux espaces urbains.",
+              "characteristics": "Défilé avec ensemble de tambours, danseurs, gramilleros, escoberos, mama vieja, étendards et drapeaux ; la comparsa est une unité sociale et musicale, pas seulement un orchestre.",
+              "instruments": "Tambours chico, repique et piano ; étendards, drapeaux et éléments chorégraphiques.",
+              "roots": "Associations afro-uruguayennes, candombe de quartier, llamadas et mémoire communautaire."
+            },
+            "pt-BR": {
+              "description": "Agrupação comunitária que organiza o desfile de candombe com tambores, dançarinos, personagens, estandartes e direção musical.",
+              "history": "As comparsas consolidaram-se como agrupações de sociabilidade e representação afro-uruguaia. Reúnem famílias, bairros, músicos e dançarinos e transmitem repertórios, formas de desfile, figurinos e estilos de tambor.",
+              "origin": "Montevidéu e comunidades afro-uruguaias do Uruguai.",
+              "evolution": "As comparsas passaram de associações de bairro a agrupações reconhecidas nas chamadas e no carnaval. Sua organização e repertório são transmitidos entre gerações e se adaptaram a novos espaços urbanos.",
+              "characteristics": "Desfile com conjunto de tambores, dançarinos, gramilleros, escoberos, mama vieja, estandartes e bandeiras; a comparsa é uma unidade social e musical, não apenas uma banda.",
+              "instruments": "Tambores chico, repique e piano; estandartes, bandeiras e elementos coreográficos.",
+              "roots": "Associativismo afro-uruguaio, candombe de bairro, chamadas e memória comunitária."
+            },
+            "de": {
+              "description": "Gemeinschaftsgruppe, die einen Candombe-Umzug mit Trommeln, Tänzern, Figuren, Bannern und musikalischer Leitung organisiert.",
+              "history": "Comparsas festigten sich als Vereinigungen afro-uruguayischer Geselligkeit und Repräsentation. Sie bringen Familien, Viertel, Musiker und Tänzer zusammen und geben Repertoires, Umzugsformen, Kostüme und Trommelstile weiter.",
+              "origin": "Montevideo und afro-uruguayische Gemeinschaften in ganz Uruguay.",
+              "evolution": "Comparsas entwickelten sich von Nachbarschaftsvereinen zu anerkannten Gruppen der Llamadas und des Karnevals. Organisation und Repertoire werden zwischen Generationen weitergegeben und an neue urbane Räume angepasst.",
+              "characteristics": "Umzug mit Trommelgruppe, Tänzern, Gramilleros, Escoberos, Mama vieja, Standarten und Fahnen; eine Comparsa ist eine soziale und musikalische Einheit, nicht nur eine Band.",
+              "instruments": "Chico-, Repique- und Piano-Trommeln; Standarten, Fahnen und choreografische Elemente.",
+              "roots": "Afro-uruguayische Vereinigungen, Candombe der Viertel, Llamadas und gemeinschaftliches Gedächtnis."
+            }
+          }
         },
         {
           "id": "cuerda-de-tambores",
@@ -7578,7 +7672,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
               "url": "https://ich.unesco.org/es/RL/el-candombe-y-su-espacio-sociocultural-una-practica-comunitaria-00182"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A candombe drum ensemble performing complementary patterns and defining the sound of llamadas and neighborhood gatherings.",
+              "history": "The cuerda de tambores is the musical core of candombe. Its three drums have distinct roles and combine in a polyrhythmic fabric that accompanies movement, dance and improvisation.",
+              "origin": "Afro-Uruguayan communities in Montevideo, with neighborhood styles developed in Sur, Palermo and Cordón.",
+              "evolution": "The cuerda grew from small drum groups into large comparsa formations. Playing styles have been transmitted by families and teachers, with differences among neighborhoods and generations.",
+              "characteristics": "Interaction among chico, repique and piano; steady patterns, calls, responses and repique improvisation. Tuning and phrasing vary by neighborhood.",
+              "instruments": "Chico, repique and piano drums, traditionally made of wood and hide.",
+              "roots": "African and Afro-Río de la Plata traditions, community percussion and call-and-response practices."
+            },
+            "it": {
+              "description": "Gruppo di tamburi del candombe che esegue pattern complementari e definisce il suono delle llamadas e degli incontri di quartiere.",
+              "history": "La cuerda de tambores è il nucleo musicale del candombe. I suoi tre tamburi svolgono funzioni diverse e si combinano in una trama poliritmica che accompagna movimento, danza e improvvisazione.",
+              "origin": "Comunità afro-uruguaiane di Montevideo, con stili di quartiere sviluppati a Sur, Palermo e Cordón.",
+              "evolution": "La cuerda passò da piccoli gruppi di tamburi a grandi formazioni di comparsa. Gli stili di tocco sono trasmessi da famiglie e maestri, con differenze tra quartieri e generazioni.",
+              "characteristics": "Interazione tra chico, repique e piano; pattern costante, chiamate, risposte e improvvisazione del repique. Accordatura e fraseggio cambiano secondo il quartiere.",
+              "instruments": "Tamburi chico, repique e piano, tradizionalmente costruiti in legno e pelle.",
+              "roots": "Tradizioni africane e afro-rioplatensi, percussione comunitaria e pratiche di chiamata e risposta."
+            },
+            "fr": {
+              "description": "Ensemble de tambours du candombe qui joue des motifs complémentaires et définit le son des llamadas et des réunions de quartier.",
+              "history": "La cuerda de tambores est le noyau musical du candombe. Ses trois tambours remplissent des fonctions différentes et se combinent dans une trame polyrythmique qui accompagne le déplacement, la danse et l’improvisation.",
+              "origin": "Communautés afro-uruguayennes de Montevideo, avec des styles de quartier développés à Sur, Palermo et Cordón.",
+              "evolution": "La cuerda est passée de petits groupes de tambours à de grandes formations de comparsa. Les styles de jeu sont transmis par les familles et les maîtres, avec des différences entre quartiers et générations.",
+              "characteristics": "Interaction entre chico, repique et piano ; motif régulier, appels, réponses et improvisation du repique. L’accordage et le phrasé varient selon le quartier.",
+              "instruments": "Tambours chico, repique et piano, traditionnellement fabriqués en bois et en peau.",
+              "roots": "Traditions africaines et afro-río-platenses, percussions communautaires et pratiques d’appel-réponse."
+            },
+            "pt-BR": {
+              "description": "Conjunto de tambores do candombe que executa padrões complementares e define o som das chamadas e dos encontros de bairro.",
+              "history": "A cuerda de tambores é o núcleo musical do candombe. Seus três tambores cumprem funções diferentes e se combinam em uma trama polirrítmica que acompanha o deslocamento, a dança e a improvisação.",
+              "origin": "Comunidades afro-uruguaias de Montevidéu, com estilos de bairro desenvolvidos em Sur, Palermo e Cordón.",
+              "evolution": "A cuerda passou de pequenos grupos de tambores a grandes formações de comparsa. Os estilos de toque são transmitidos por famílias e mestres, com diferenças entre bairros e gerações.",
+              "characteristics": "Interação entre chico, repique e piano; padrão constante, chamadas, respostas e improvisação do repique. Afinação e fraseado variam conforme o bairro.",
+              "instruments": "Tambores chico, repique e piano, tradicionalmente construídos em madeira e couro.",
+              "roots": "Tradições africanas e afro-rio-platenses, percussão comunitária e práticas de chamada e resposta."
+            },
+            "de": {
+              "description": "Candombe-Trommelgruppe mit ergänzenden Mustern, die den Klang der Llamadas und der Nachbarschaftstreffen prägt.",
+              "history": "Die cuerda de tambores ist der musikalische Kern des Candombe. Ihre drei Trommeln haben unterschiedliche Funktionen und verbinden sich zu einem polyrhythmischen Geflecht, das Bewegung, Tanz und Improvisation begleitet.",
+              "origin": "Afro-uruguayische Gemeinschaften in Montevideo mit Viertelstilen aus Sur, Palermo und Cordón.",
+              "evolution": "Die cuerda entwickelte sich von kleinen Trommelgruppen zu großen Comparsa-Formationen. Spielweisen werden von Familien und Lehrern weitergegeben und unterscheiden sich zwischen Vierteln und Generationen.",
+              "characteristics": "Zusammenspiel von Chico, Repique und Piano; gleichmäßige Muster, Rufe, Antworten und Improvisation des Repique. Stimmung und Phrasierung variieren je nach Viertel.",
+              "instruments": "Chico-, Repique- und Piano-Trommeln, traditionell aus Holz und Fell gefertigt.",
+              "roots": "Afrikanische und afro-río-platensische Traditionen, gemeinschaftliche Percussion und Ruf-Antwort-Praktiken."
+            }
+          }
         }
       ],
       "sources": [
@@ -7590,7 +7731,55 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "history": "El candombe es una práctica musical, coreográfica y comunitaria de las poblaciones afrodescendientes de Uruguay. Se desarrolló en Montevideo y otras localidades a partir de tradiciones africanas mantenidas y transformadas por generaciones. Las llamadas de tambores en barrios como Sur, Palermo y Cordón constituyen espacios de memoria, pertenencia, resistencia y celebración.",
       "evolution": "Transmitido dentro de familias y comunidades, el candombe pasó de prácticas barriales y celebraciones afro-uruguayas a comparsas y desfiles públicos. Las llamadas mantienen diferencias de toque e identidad entre barrios. La práctica se expandió por Uruguay y la diáspora, y fue inscrita por UNESCO en 2009 como patrimonio cultural inmaterial.",
-      "characteristics": "Cuerdas de tambores organizadas en diálogo y llamada-respuesta; marcha colectiva, baile, comparsa y transmisión comunitaria. El toque de cada barrio expresa una identidad local propia."
+      "characteristics": "Cuerdas de tambores organizadas en diálogo y llamada-respuesta; marcha colectiva, baile, comparsa y transmisión comunitaria. El toque de cada barrio expresa una identidad local propia.",
+      "description": "Práctica musical, coreográfica y comunitaria afro-uruguaya basada en las cuerdas de tambores, las llamadas y la memoria de los barrios.",
+      "translations": {
+        "en": {
+          "description": "An Afro-Uruguayan musical, choreographic and community practice based on drum ensembles, llamadas and the memory of neighborhood communities.",
+          "history": "Candombe is a musical, choreographic and community practice of Uruguay’s Afro-descendant populations. It developed in Montevideo and other localities from African traditions maintained and transformed across generations. Drum llamadas in neighborhoods such as Sur, Palermo and Cordón are spaces of memory, belonging, resistance and celebration.",
+          "origin": "Afro-Uruguayan communities, especially in Montevideo.",
+          "evolution": "Passed down within families and communities, candombe moved from neighborhood practices and Afro-Uruguayan celebrations to comparsas and public parades. Llamadas retain differences in playing style and identity between neighborhoods. The practice spread across Uruguay and the diaspora and was inscribed by UNESCO as intangible cultural heritage in 2009.",
+          "characteristics": "Drum ensembles organized through dialogue and call-and-response; collective procession, dance, comparsa and community transmission. Each neighborhood’s toque expresses a distinct local identity.",
+          "instruments": "Drum ensemble: chico, repique and piano.",
+          "roots": "African heritages and Afro-Uruguayan community practices."
+        },
+        "it": {
+          "description": "Pratica musicale, coreografica e comunitaria afro-uruguaiana basata su gruppi di tamburi, llamadas e memoria dei quartieri.",
+          "history": "Il candombe è una pratica musicale, coreografica e comunitaria delle popolazioni afrodiscendenti dell’Uruguay. Si sviluppò a Montevideo e in altre località a partire da tradizioni africane mantenute e trasformate attraverso le generazioni. Le llamadas di tamburi in quartieri come Sur, Palermo e Cordón sono spazi di memoria, appartenenza, resistenza e celebrazione.",
+          "origin": "Comunità afro-uruguaiane, soprattutto a Montevideo.",
+          "evolution": "Trasmetto all’interno di famiglie e comunità, il candombe passò dalle pratiche di quartiere e dalle celebrazioni afro-uruguaiane alle comparsas e alle sfilate pubbliche. Le llamadas conservano differenze di tocco e identità tra i quartieri. La pratica si diffuse in Uruguay e nella diaspora e nel 2009 fu iscritta dall’UNESCO come patrimonio culturale immateriale.",
+          "characteristics": "Gruppi di tamburi organizzati in dialogo e chiamata-risposta; marcia collettiva, danza, comparsa e trasmissione comunitaria. Il toque di ogni quartiere esprime una propria identità locale.",
+          "instruments": "Gruppi di tamburi: chico, repique e piano.",
+          "roots": "Eredità africane e pratiche comunitarie afro-uruguaiane."
+        },
+        "fr": {
+          "description": "Pratique musicale, chorégraphique et communautaire afro-uruguayenne fondée sur les ensembles de tambours, les llamadas et la mémoire des quartiers.",
+          "history": "Le candombe est une pratique musicale, chorégraphique et communautaire des populations afro-descendantes de l’Uruguay. Il s’est développé à Montevideo et dans d’autres localités à partir de traditions africaines maintenues et transformées au fil des générations. Les llamadas de tambours dans des quartiers comme Sur, Palermo et Cordón sont des espaces de mémoire, d’appartenance, de résistance et de célébration.",
+          "origin": "Communautés afro-uruguayennes, particulièrement à Montevideo.",
+          "evolution": "Transmis au sein des familles et des communautés, le candombe est passé des pratiques de quartier et des célébrations afro-uruguayennes aux comparsas et défilés publics. Les llamadas conservent des différences de jeu et d’identité entre quartiers. La pratique s’est étendue à l’Uruguay et à la diaspora et a été inscrite par l’UNESCO au patrimoine culturel immatériel en 2009.",
+          "characteristics": "Ensembles de tambours organisés en dialogue et en appel-réponse ; marche collective, danse, comparsa et transmission communautaire. Le toque de chaque quartier exprime une identité locale particulière.",
+          "instruments": "Ensemble de tambours : chico, repique et piano.",
+          "roots": "Héritages africains et pratiques communautaires afro-uruguayennes."
+        },
+        "pt-BR": {
+          "description": "Prática musical, coreográfica e comunitária afro-uruguaia baseada em conjuntos de tambores, chamadas e memória dos bairros.",
+          "history": "O candombe é uma prática musical, coreográfica e comunitária das populações afrodescendentes do Uruguai. Desenvolveu-se em Montevidéu e em outras localidades a partir de tradições africanas mantidas e transformadas ao longo das gerações. As chamadas de tambores em bairros como Sur, Palermo e Cordón são espaços de memória, pertencimento, resistência e celebração.",
+          "origin": "Comunidades afro-uruguaias, especialmente em Montevidéu.",
+          "evolution": "Transmitido dentro de famílias e comunidades, o candombe passou de práticas de bairro e celebrações afro-uruguaias a comparsas e desfiles públicos. As chamadas preservam diferenças de toque e identidade entre os bairros. A prática se expandiu pelo Uruguai e pela diáspora e foi inscrita pela UNESCO em 2009 como patrimônio cultural imaterial.",
+          "characteristics": "Conjuntos de tambores organizados em diálogo e chamada e resposta; marcha coletiva, dança, comparsa e transmissão comunitária. O toque de cada bairro expressa uma identidade local própria.",
+          "instruments": "Conjuntos de tambores: chico, repique e piano.",
+          "roots": "Heranças africanas e práticas comunitárias afro-uruguaias."
+        },
+        "de": {
+          "description": "Afro-uruguayische Musik-, Tanz- und Gemeinschaftspraxis auf Grundlage von Trommelgruppen, Llamadas und dem Gedächtnis der Stadtviertel.",
+          "history": "Candombe ist eine Musik-, Tanz- und Gemeinschaftspraxis der afro-abstammenden Bevölkerung Uruguays. Sie entwickelte sich in Montevideo und anderen Orten aus afrikanischen Traditionen, die über Generationen bewahrt und verändert wurden. Trommel-Llamadas in Vierteln wie Sur, Palermo und Cordón sind Orte der Erinnerung, Zugehörigkeit, des Widerstands und des Feierns.",
+          "origin": "Afro-uruguayische Gemeinschaften, besonders in Montevideo.",
+          "evolution": "Innerhalb von Familien und Gemeinschaften weitergegeben, entwickelte sich Candombe von Nachbarschaftspraktiken und afro-uruguayischen Feiern zu Comparsas und öffentlichen Umzügen. Llamadas bewahren Unterschiede im Spielstil und in der Identität der Viertel. Die Praxis verbreitete sich in Uruguay und der Diaspora und wurde 2009 von der UNESCO als immaterielles Kulturerbe anerkannt.",
+          "characteristics": "Trommelgruppen im Dialog und Wechselruf; gemeinschaftlicher Zug, Tanz, Comparsa und Weitergabe innerhalb der Gemeinschaft. Der Toque jedes Viertels drückt eine eigene lokale Identität aus.",
+          "instruments": "Trommelgruppen: Chico, Repique und Piano.",
+          "roots": "Afrikanische Erbschaften und afro-uruguayische Gemeinschaftspraktiken."
+        }
+      }
     },
     {
       "id": "joropo",
