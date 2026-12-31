@@ -4778,6 +4778,26 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "La punta garífuna es una de las expresiones musicales y coreográficas más reconocidas del pueblo garífuna, comunidad afroindígena asentada en la costa caribeña de Belice, Guatemala, Honduras y Nicaragua. Sus raíces se relacionan con la historia de desplazamiento desde San Vicente hacia Centroamérica a fines del siglo XVIII y con la continuidad de lenguas, cantos, danzas y conocimientos comunitarios. La punta acompaña celebraciones, reuniones familiares, bodas y velorios.",
+      "evolution": "La tradición se transmitió en comunidades y celebraciones, y desde finales del siglo XX dio lugar a nuevas formas urbanas, especialmente la punta rock, que incorporó guitarra eléctrica, bajo y producción moderna. Estas formas ampliaron la circulación internacional sin reemplazar la punta tradicional.",
+      "characteristics": "Ritmo rápido y polirrítmico, diálogo entre tambores primero y segundo, canto responsorial, maracas y danza de pareja o de grupo. La participación colectiva y la improvisación corporal son esenciales.",
+      "sources": [
+        {
+          "title": "Language, Dance and Music of the Garifuna",
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+          "url": "https://ich.unesco.org/en/RL/language-dance-and-music-of-the-garifuna-00001"
+        },
+        {
+          "title": "Traditional Music of the Garifuna (Black Carib) of Belize",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/traditional-music-of-the-garifuna-of-belize/american-indian-world/album/smithsonian"
+        },
+        {
+          "title": "The Rhythms of Garifuna Music in Belize",
+          "publisher": "Travel Belize",
+          "url": "https://www.travelbelize.org/blog/the-rhythms-of-garifuna-music-in-belize/"
+        }
       ]
     },
     {
@@ -4835,6 +4855,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La parranda garífuna es una forma de canción narrativa y acompañamiento acústico del pueblo garífuna, especialmente documentada en Honduras y Belice. Sus canciones cuentan historias personales y comunitarias, expresan amor, pérdida, trabajo, migración y comentarios sociales. Se vincula a la figura del parrandero, que visita casas y espacios comunitarios llevando música y relatos.",
+      "evolution": "La parranda se mantuvo en repertorios de guitarristas y cantores, y fue documentada en grabaciones de campo y producciones discográficas. En el siglo XX músicos como Aurelio Martínez y Andy Palacio contribuyeron a su difusión y a los diálogos entre la tradición y la música popular contemporánea.",
+      "characteristics": "Canción de relato, voz solista, guitarra acústica y patrones rítmicos moderados; a diferencia de la punta, suele ser menos centrada en el baile y más en la narración y la escucha.",
+      "sources": [
+        {
+          "title": "Traditional Music of the Garifuna (Black Carib) of Belize",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/traditional-music-of-the-garifuna-of-belize/american-indian-world/album/smithsonian"
+        },
+        {
+          "title": "The Rhythms of Garifuna Music in Belize",
+          "publisher": "Travel Belize",
+          "url": "https://www.travelbelize.org/blog/the-rhythms-of-garifuna-music-in-belize/"
         }
       ]
     },
@@ -4900,6 +4935,26 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "El son huasteco, también llamado huapango huasteco, es una tradición musical y bailable del noreste de México, en la región cultural de La Huasteca, que abarca zonas de Veracruz, San Luis Potosí, Hidalgo, Tamaulipas, Querétaro y Puebla. Su desarrollo combina tradiciones indígenas y españolas y está ligado a fiestas comunitarias, fandangos y bailes sobre tarima.",
+      "evolution": "El son huasteco se transmitió en tríos familiares y comunitarios y fue difundido por radio, grabaciones y festivales. En el siglo XX, músicos como Los Camperos de Valles y otros tríos huastecos llevaron el repertorio a escenarios nacionales e internacionales, conservando el diálogo entre violín, voces y guitarras regionales.",
+      "characteristics": "Trío huasteco de violín, jarana huasteca y huapanguera; coplas compartidas entre cantores, falsete agudo, improvisación instrumental y zapateado sobre tarima. Los sones pueden alternar secciones cantadas e instrumentales.",
+      "sources": [
+        {
+          "title": "Music of Mexico, Vol. 3: La Huasteca: Huapangos y Sones Huastecos",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/los-caimanes-los-caporales-de-panuco/huapangos-y-sones-huastecos/latin/music/album/smithsonian"
+        },
+        {
+          "title": "Los Camperos de Valles Demonstrate Techniques of Son Huasteco",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/son-huasteco/latin-world/music/video/smithsonian"
+        },
+        {
+          "title": "Lírica del son huasteco",
+          "publisher": "Enciclopedia de la Literatura en México",
+          "url": "https://www.elem.mx/genero/datos/19"
+        }
       ]
     },
     {
@@ -4947,6 +5002,26 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "El son istmeño es la tradición musical más extendida del Istmo de Tehuantepec, en Oaxaca, México. Se comparte entre comunidades zapotecas, huaves, mixes, chontales y zoques y constituye una forma importante de identidad, memoria y pertenencia regional. Sus repertorios incluyen sones para fiestas, celebraciones y bailes, con letras en zapoteco y español.",
+      "evolution": "La tradición ha circulado entre localidades, músicos, bandas de viento, marimbas, tríos y trovadores. Los procesos de migración, festivales y grabaciones han ampliado su alcance, mientras la música continúa transformándose en relación con las lenguas, economías y relaciones culturales del Istmo.",
+      "characteristics": "Melodías que pueden comenzar de manera pausada y acelerar hacia el zapateado; instrumentaciones de banda de viento, marimba, conjuntos de cuerdas y formatos tradicionales de flauta, caparazón de tortuga y tambor. El canto en zapoteco es una de sus expresiones distintivas.",
+      "sources": [
+        {
+          "title": "Una visita audiovisual a la etnografía de las culturas musicales en Oaxaca",
+          "publisher": "Encartes · investigación académica",
+          "url": "https://encartes.mx/navarrete-musica-archivos-audiovisuales-oaxaca/"
+        },
+        {
+          "title": "Sones del Istmo 1",
+          "publisher": "Fonoteca · Secretaría de Cultura de México",
+          "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-en-linea-fonoteca/sones-del-istmo-1/"
+        },
+        {
+          "title": "Sones del Istmo 2",
+          "publisher": "Fonoteca · Secretaría de Cultura de México",
+          "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-en-linea-fonoteca/sones-del-istmo-2/"
         }
       ]
     },
@@ -5004,6 +5079,26 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "El jarabe tapatío es una danza de pareja originaria de Jalisco y construida a partir de una sucesión de sones y aires regionales. Sus antecedentes se relacionan con los jarabes y bailes populares de los siglos XVIII y XIX. Su forma escénica moderna fue organizada y difundida durante las primeras décadas del siglo XX, en el contexto de la construcción de símbolos culturales nacionales después de la Revolución mexicana.",
+      "evolution": "Durante la década de 1920, instituciones educativas y culturales promovieron versiones estandarizadas del jarabe para escuelas y espectáculos folclóricos. La danza se convirtió en emblema nacional, con el charro y la china poblana como figuras visuales reconocibles. Las versiones locales y las interpretaciones musicales, sin embargo, han seguido variando.",
+      "characteristics": "Danza de cortejo con zapateado, vueltas y movimientos alrededor del sombrero del charro; combina aires y melodías de distintas tradiciones regionales. La música puede interpretarse con mariachi y conjuntos de cuerdas.",
+      "sources": [
+        {
+          "title": "Danzas y Andanzas Tapatías",
+          "publisher": "Gaceta Municipal de Guadalajara",
+          "url": "https://transparencia.guadalajara.gob.mx/sites/default/files/GacetaAgosto2018_0.pdf"
+        },
+        {
+          "title": "Band 4: Jarabe Tapatío",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW08870.pdf"
+        },
+        {
+          "title": "Bodily Renderings of the Jarabe Tapatio in Early Twentieth-Century Mexico",
+          "publisher": "University of California eScholarship",
+          "url": "https://escholarship.org/uc/item/8c47k3gm"
+        }
       ]
     },
     {
@@ -5051,6 +5146,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La chilena de la Costa Chica es una música y danza de pareja de Guerrero y Oaxaca, México. Su genealogía se relaciona con la cueca chilena y la zamacueca peruana, que llegaron a las costas mexicanas mediante rutas marítimas del Pacífico durante el siglo XIX. En la Costa Chica se transformó a través del encuentro con pueblos mixtecos, amuzgos y comunidades afromexicanas.",
+      "evolution": "La chilena se asentó como una tradición regional, transmitida en fiestas, fandangos y encuentros de músicos. Sus letras, coplas y bailes se adaptaron a la historia local y a la vida de pueblos costeros. Encuentros de chileneros y proyectos de documentación han contribuido a mantenerla vigente.",
+      "characteristics": "Baile de pareja con pañuelos, zapateado y movimientos de cortejo; coplas alegres y picarescas, improvisación y acompañamiento de cuerdas, percusión y conjuntos regionales según la localidad.",
+      "sources": [
+        {
+          "title": "Fonograma La Otra Chilena. Música de la Costa Chica",
+          "publisher": "INPI · Instituto Nacional de los Pueblos Indígenas",
+          "url": "https://www.gob.mx/inpi/articulos/la-otra-chilena-musica-de-la-costa-chica"
+        },
+        {
+          "title": "Chilenas de la Costa Chica",
+          "publisher": "Secretaría de Cultura de México · Sistema de Información Cultural",
+          "url": "https://sic.cultura.gob.mx/ficha.php?table=discografica_dgcpi&table_id=23"
         }
       ]
     },
@@ -5118,6 +5228,16 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "La sikuriada es una práctica musical colectiva de los Andes centrales, especialmente de comunidades aymaras del altiplano de Perú, Bolivia y el norte de Chile. Su base es el siku o flauta de pan, organizado en pares complementarios llamados ira y arka, cuyas notas se alternan para construir melodías. La práctica tiene raíces prehispánicas y continúa vinculada a fiestas, rituales y formas de organización comunitaria.",
+      "evolution": "Las tropas de sikuris se transmitieron en comunidades rurales y celebraciones patronales, y también se adaptaron a contextos urbanos, festivales, marchas y movimientos sociales. El número de músicos y los tamaños de los instrumentos varían según la región y el conjunto.",
+      "characteristics": "Interpretación colectiva por pares de flautas complementarias, melodías intercaladas, repetición de patrones y acompañamiento de bombos, cajas y platillos. La música se organiza como una experiencia de cooperación, donde cada instrumento aporta parte de la melodía.",
+      "sources": [
+        {
+          "title": "Siku ch’uli ira",
+          "publisher": "MAPA · Universidad de Chile",
+          "url": "https://instrumentosmapa.uchile.cl/siku-chuli-ira-3867/"
+        }
       ]
     },
     {
@@ -5165,6 +5285,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La saya afroboliviana es una expresión musical, coreográfica y comunitaria del pueblo afroboliviano, con centros históricos en los Yungas de La Paz, especialmente Tocaña. La tradición combina canto, copla, tambores y danza y conserva memoria de la diáspora africana y de la historia de trabajo y resistencia de las comunidades afrodescendientes en Bolivia.",
+      "evolution": "La saya acompañó procesos de organización, visibilización y reivindicación política del pueblo afroboliviano. En el siglo XX y XXI se difundió en ciudades, festivales y movimientos culturales, y también fue confundida en ocasiones con el caporal, que es una expresión escénica distinta. Las comunidades continúan transmitiendo la saya como construcción colectiva.",
+      "characteristics": "Canto responsorial, coplas, coro, tambores y danza colectiva. La estructura musical acompaña la marcha y la interacción comunitaria; sus letras pueden narrar historia, identidad, vida cotidiana y demandas sociales.",
+      "sources": [
+        {
+          "title": "Música, canto y danza de la saya afroboliviana",
+          "publisher": "CRESPIAL · Centro Regional para la Salvaguardia del Patrimonio Cultural Inmaterial",
+          "url": "https://crespial.org/wp-content/uploads/2020/03/Compilatorio-videos-Afrodescendientes-America-Latina.pdf"
+        },
+        {
+          "title": "La voz de los sin voz — Afrobolivianos",
+          "publisher": "Cancillería Argentina · Programa UNESCO",
+          "url": "https://www.youtube.com/watch?v=EHMH04oMsxM"
         }
       ]
     },
@@ -5233,6 +5368,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La cueca chilena es una danza y música de pareja con presencia en todo Chile y numerosas variantes regionales. Su genealogía se relaciona con la zamacueca y con intercambios musicales entre Perú, Chile, Bolivia y Argentina durante el siglo XIX. Las teorías sobre su origen son diversas; la investigación histórica reconoce influencias criollas, afroamericanas y arábigo-andaluzas, sin reducirla a una sola fuente.",
+      "evolution": "Durante el siglo XIX se difundió por salones, chinganas y espacios populares. En el siglo XX se consolidó como símbolo nacional y fue declarada baile nacional en 1979. Se desarrollaron formas nortinas, chilotas, largas y urbanas, con diferencias de instrumentación, métrica, coreografía y temática.",
+      "characteristics": "Baile de pareja con pañuelo, desplazamientos circulares y figuras de cortejo; el canto suele organizarse en estrofas y estribillos. La instrumentación puede incluir guitarra, arpa, acordeón, piano, pandero y percusión según la región.",
+      "sources": [
+        {
+          "title": "La cueca",
+          "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-article-3510.html"
+        },
+        {
+          "title": "Origen de la cueca",
+          "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-article-93131.html"
         }
       ]
     },
@@ -6023,6 +6173,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La cueca brava, también llamada cueca chora, se desarrolló en ambientes urbanos populares de Chile durante la primera mitad del siglo XX, especialmente en cantinas, prostíbulos, restaurantes y antiguos espacios de chingana. Su sonido y repertorio dialogan con el tango, el vals peruano, el flamenco, el jazz y otras músicas urbanas, y sus letras narran la vida de barrios y sectores populares.",
+      "evolution": "El nombre cueca brava se difundió en los años sesenta para distinguir esta corriente urbana de otras formas de cueca. Roberto Parra y Los Chileneros fueron figuras centrales de su documentación y difusión. Desde fines del siglo XX, nuevas agrupaciones y músicos la revitalizaron, llevándola a festivales, teatros y públicos jóvenes.",
+      "characteristics": "Interpretación vocal directa, letras picarescas y narrativas, ritmo marcado y acompañamientos de guitarra, piano, contrabajo, pandero y otros instrumentos urbanos. El baile conserva el pañuelo y el cortejo de la cueca, con un carácter más callejero y expresivo.",
+      "sources": [
+        {
+          "title": "Cueca brava",
+          "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-article-93128.html"
+        },
+        {
+          "title": "La cueca",
+          "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-article-3510.html"
         }
       ]
     },
