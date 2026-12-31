@@ -6,6 +6,7 @@ on:
       - feature/mapa-sonoro-latinoamericano
     paths:
       - .github/workflows/atlas-video-check.yml
+      - atlas-data.js
   workflow_dispatch:
 
 permissions:
