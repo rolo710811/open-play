@@ -6851,6 +6851,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "El video identifica la pieza como huayno pandillero y acredita la música a C. A. Rosendo Huirse.",
               "sourceUrl": "https://www.youtube.com/watch?v=4ss--8FHyi4",
               "language": "es"
+            },
+            {
+              "title": "Cholitas Puneñas",
+              "artist": "Miriam Echarri",
+              "channel": "Miriam Echarri",
+              "youtubeId": "1dSUXRQeATM",
+              "source": "Interpretación documentada de este huayño tradicional del folclor puneño, presentada en la reinauguración del Teatro Municipal de Puno.",
+              "sourceUrl": "https://www.youtube.com/watch?v=1dSUXRQeATM",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -6920,8 +6929,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Quechua- und Aymara-Traditionen, Festpraktiken des Hochlands und andine musikalische Wandlungsprozesse."
             }
           },
-          "playlistStatus": "7 videos directos identificados; faltan 3 para completar la lista y queda pendiente la verificación técnica automatizada",
-          "verificationNote": "Incluye huayños pandilleros documentados y grabaciones contemporáneas. Se excluyen recopilaciones largas que no permiten abrir cada canción como pista independiente."
+          "playlistStatus": "8 videos directos identificados; faltan 2 para completar la lista y queda pendiente la verificación técnica automatizada",
+          "verificationNote": "Se añadió Cholitas Puneñas en la interpretación de Miriam Echarri, además de las grabaciones ya catalogadas. Se priorizan canciones identificables y se evitan mezclas que impiden separar cada pista."
         },
         {
           "id": "huayno-ancashino",
@@ -7000,6 +7009,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Registro audiovisual que acredita autoría e interpretación a Ernesto Sánchez Fajardo.",
               "sourceUrl": "https://www.youtube.com/watch?v=zsJV0uSVveE",
               "language": "es"
+            },
+            {
+              "title": "Zorzalito negro",
+              "artist": "El Jilguero del Huascarán",
+              "channel": "Shanti R. H.",
+              "youtubeId": "K7-DhFjJ2Yo",
+              "source": "Interpretación del repertorio ancashino del Jilguero del Huascarán, documentada en una publicación audiovisual dedicada al artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=K7-DhFjJ2Yo",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -7069,8 +7087,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Lokale andine Traditionen, Quechua-Repertoires und historische Prozesse des kulturellen Austauschs."
             }
           },
-          "playlistStatus": "8 videos directos identificados; faltan 2 para completar la lista y queda pendiente la verificación técnica automatizada",
-          "verificationNote": "Selección que combina repertorio de Pastorita Huaracina y El Jilguero del Huascarán, con referencias editoriales y audios distribuidos por Iempsa/Odeon. Se completará con dos pistas adicionales antes de marcarla como lista."
+          "playlistStatus": "9 videos directos identificados; falta 1 para completar la lista y queda pendiente la verificación técnica automatizada",
+          "verificationNote": "Se añadió Zorzalito negro, interpretado por El Jilguero del Huascarán. La lista combina repertorio de Pastorita Huaracina y del Jilguero; queda una pista para completar diez."
         }
       ],
       "sources": [
