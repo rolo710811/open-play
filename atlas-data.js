@@ -2588,6 +2588,475 @@ window.OPENPLAY_SOUND_ATLAS = {
       }
     },
     {
+      "id": "bolero",
+      "name": "Bolero",
+      "family": "Caribe y afrocaribeña",
+      "region": "Caribe",
+      "countries": [
+        "Cuba",
+        "México",
+        "Puerto Rico",
+        "República Dominicana",
+        "Colombia",
+        "Venezuela"
+      ],
+      "description": "Género de canción sentimental y baile nacido en el Caribe hispano, con una tradición decisiva en Cuba y México. Se expandió por América Latina y dio lugar a formas como el filin, el bolero ranchero y el bolero romántico.",
+      "history": "El bolero latinoamericano tomó forma en Cuba durante el siglo XIX y se consolidó en Santiago de Cuba con la canción Tristezas, compuesta por José «Pepe» Sánchez en 1885. Desde finales del siglo XIX llegó a México, especialmente por Yucatán, donde desarrolló una tradición propia. La radio, el disco, el cine y los tríos vocales difundieron el género por el Caribe y el resto de América Latina. En 2023, Cuba y México inscribieron conjuntamente el bolero en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad de la UNESCO.",
+      "origin": "Cuba, especialmente Santiago de Cuba, con una temprana expansión hacia México por la península de Yucatán y posterior circulación por el Caribe y América Latina.",
+      "evolution": "Del bolero trovadoresco cubano surgieron repertorios de tríos, bolero-son, bolero filin y formas mexicanas como el bolero ranchero. La radio, las grabaciones y el cine consolidaron su presencia internacional; el bolero romántico continúa renovándose en la música popular contemporánea.",
+      "characteristics": "Melodías líricas, compás generalmente binario, fraseo expresivo, letras narrativas y sentimentales, y acompañamientos que varían desde guitarra y tres hasta piano, contrabajo, percusión y mariachi.",
+      "instruments": "Guitarra, tres cubano, requinto, piano, contrabajo, bongó, maracas, voz y, en el bolero ranchero, violines, trompetas, vihuela y guitarrón.",
+      "roots": "Canción trovadoresca cubana, tradiciones hispánicas, ritmos afrocaribeños, habanera y prácticas musicales populares del Caribe.",
+      "sources": [],
+      "subgenres": [
+        {
+          "id": "bolero-tradicional",
+          "name": "Bolero tradicional",
+          "description": "Repertorio clásico cubano y mexicano, desde la trova de Santiago de Cuba hasta los tríos vocales y las grandes interpretaciones del siglo XX.",
+          "history": "El bolero tradicional se formó en Cuba a finales del siglo XIX, ligado a trovadores que cantaban con guitarra y a una poesía íntima y sentimental. Tristezas, de Pepe Sánchez, se reconoce ampliamente como una obra fundacional. El género se difundió hacia México y el Caribe, donde los tríos vocales, las emisoras de radio y la industria discográfica consolidaron un repertorio compartido.",
+          "origin": "Santiago de Cuba y otras ciudades del oriente cubano; posteriormente La Habana, Yucatán y otros centros musicales del Caribe.",
+          "evolution": "Pasó de la trova y la guitarra a los tríos de voces, requinto y guitarras, y a arreglos con piano y orquesta. Su repertorio fue reinterpretado por cantantes de Cuba, México, Puerto Rico y otros países latinoamericanos.",
+          "characteristics": "Melodía cantabile, compás binario, armonías claras, letras de amor y desamor, y arreglos que privilegian la voz y el diálogo entre guitarras.",
+          "instruments": "Voz, guitarra, tres, requinto, contrabajo, bongó y maracas; en arreglos posteriores también piano y cuerdas.",
+          "roots": "Trova cubana, canción criolla, habanera, poesía hispánica y ritmos afrocaribeños.",
+          "sources": [
+            {
+              "title": "Bolero: identidad, emoción y poesía hecho canción",
+              "publisher": "UNESCO",
+              "url": "https://ich.unesco.org/es/RL/bolero-identidad-emocion-y-poesia-hecho-cancion-01990"
+            },
+            {
+              "title": "Historia del bolero",
+              "publisher": "Radio Educación · Secretaría de Cultura de México",
+              "url": "https://catalogoradioeducacion.cultura.gob.mx/series/historia-del-bolero/"
+            },
+            {
+              "title": "Bolero",
+              "publisher": "Cubans in America · Cuban Institute",
+              "url": "https://cubansinamerica.cubaninstitute.org/cuban-music/bolero/"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Tristezas",
+              "artist": "Dueto Ábrego y Picazo",
+              "youtubeId": "57ToEy_jmm0",
+              "sourceUrl": "https://www.youtube.com/watch?v=57ToEy_jmm0",
+              "source": "Grabación histórica del primer bolero atribuido a Pepe Sánchez",
+              "language": "es"
+            },
+            {
+              "title": "Dos gardenias",
+              "artist": "Buena Vista Social Club · Ibrahim Ferrer",
+              "youtubeId": "fugRvM6s5fc",
+              "sourceUrl": "https://www.youtube.com/watch?v=fugRvM6s5fc",
+              "source": "Buena Vista Social Club · interpretación de Ibrahim Ferrer",
+              "language": "es"
+            },
+            {
+              "title": "Sabor a mí",
+              "artist": "Eydie Gormé y Los Panchos",
+              "youtubeId": "Gb1FrnjlXoo",
+              "sourceUrl": "https://www.youtube.com/watch?v=Gb1FrnjlXoo",
+              "source": "Eydie Gormé y Los Panchos · bolero clásico",
+              "language": "es"
+            },
+            {
+              "title": "Bésame mucho",
+              "artist": "Trío Los Panchos",
+              "youtubeId": "pwRiKDcrjz0",
+              "sourceUrl": "https://www.youtube.com/watch?v=pwRiKDcrjz0",
+              "source": "Trío Los Panchos · interpretación clásica",
+              "language": "es"
+            },
+            {
+              "title": "Contigo en la distancia",
+              "artist": "Lucho Gatica",
+              "youtubeId": "AmHK6REK4Gc",
+              "sourceUrl": "https://www.youtube.com/watch?v=AmHK6REK4Gc",
+              "source": "Lucho Gatica · interpretación de bolero",
+              "language": "es"
+            },
+            {
+              "title": "Lágrimas negras",
+              "artist": "Bebo Valdés y Diego el Cigala",
+              "youtubeId": "rublV5LQ5Ds",
+              "sourceUrl": "https://www.youtube.com/watch?v=rublV5LQ5Ds",
+              "source": "Bebo Valdés y Diego el Cigala · bolero-son",
+              "language": "es"
+            },
+            {
+              "title": "Nosotros",
+              "artist": "Los Panchos",
+              "youtubeId": "S9UJ5AKhW1Q",
+              "sourceUrl": "https://www.youtube.com/watch?v=S9UJ5AKhW1Q",
+              "source": "Los Panchos · trío romántico",
+              "language": "es"
+            },
+            {
+              "title": "Solamente una vez",
+              "artist": "Javier Solís",
+              "youtubeId": "7cP4KO8R9VE",
+              "sourceUrl": "https://www.youtube.com/watch?v=7cP4KO8R9VE",
+              "source": "Javier Solís · bolero mexicano",
+              "language": "es"
+            },
+            {
+              "title": "Piel canela",
+              "artist": "Bobby Capó",
+              "youtubeId": "1wA4Tim43g0",
+              "sourceUrl": "https://www.youtube.com/watch?v=1wA4Tim43g0",
+              "source": "Bobby Capó · bolero puertorriqueño",
+              "language": "es"
+            },
+            {
+              "title": "La historia de un amor",
+              "artist": "Los Tres Caballeros",
+              "youtubeId": "DNOWashR8n4",
+              "sourceUrl": "https://www.youtube.com/watch?v=DNOWashR8n4",
+              "source": "Los Tres Caballeros · bolero de repertorio internacional",
+              "language": "es"
+            }
+          ],
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+        },
+        {
+          "id": "bolero-filin",
+          "name": "Bolero filin",
+          "description": "Corriente cubana surgida a finales de los años cuarenta, con interpretación íntima, armonías ampliadas e influencias del jazz.",
+          "history": "El filin —del inglés feeling— surgió en La Habana a finales de los años cuarenta como una renovación íntima del bolero. Compositores y guitarristas como César Portillo de la Luz, José Antonio Méndez y Frank Domínguez buscaron mayor libertad armónica, una expresión vocal personal y letras de gran elaboración poética. El movimiento se desarrolló en reuniones, cafés y pequeños espacios musicales, y más tarde influyó en generaciones de cantantes y compositores cubanos.",
+          "origin": "La Habana, Cuba, especialmente los círculos de jóvenes compositores, guitarristas y cantantes de finales de los años cuarenta y los años cincuenta.",
+          "evolution": "El filin se difundió mediante intérpretes como Elena Burke, Omara Portuondo y Lucho Gatica, y sus recursos armónicos y expresivos influyeron en la nueva canción cubana y en la nueva trova.",
+          "characteristics": "Tempo frecuentemente pausado, armonías ricas, modulaciones, acordes extendidos, fraseo íntimo, libertad interpretativa y letras introspectivas.",
+          "instruments": "Voz, guitarra, piano, contrabajo, percusión ligera y, en arreglos posteriores, saxofón y otros instrumentos de jazz.",
+          "roots": "Bolero cubano, canción trovadoresca, jazz y armonía de la música popular estadounidense y europea del siglo XX.",
+          "sources": [
+            {
+              "title": "Musiques de Cuba · Le filin",
+              "publisher": "Philharmonie de Paris",
+              "url": "https://pad.philharmoniedeparis.fr/download.ashx?id=CMTN20021022102557&typedoc=CMTN#page=17"
+            },
+            {
+              "title": "Bolero",
+              "publisher": "Cubans in America · Cuban Institute",
+              "url": "https://cubansinamerica.cubaninstitute.org/cuban-music/bolero/"
+            },
+            {
+              "title": "Apuntes Históricos sobre el Bolero",
+              "publisher": "MEC-EDUPAZ · UNAM",
+              "url": "https://www.mec-edupaz.unam.mx/index.php/mecedupaz/article/view/57191"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Tú me acostumbraste",
+              "artist": "Olga Guillot",
+              "youtubeId": "_k-WJS-7dXI",
+              "sourceUrl": "https://www.youtube.com/watch?v=_k-WJS-7dXI",
+              "source": "Olga Guillot · bolero de Frank Domínguez",
+              "language": "es"
+            },
+            {
+              "title": "Contigo en la distancia",
+              "artist": "César Portillo de la Luz",
+              "youtubeId": "HFexbdvrdfc",
+              "sourceUrl": "https://www.youtube.com/watch?v=HFexbdvrdfc",
+              "source": "César Portillo de la Luz · composición emblemática del filin",
+              "language": "es"
+            },
+            {
+              "title": "La gloria eres tú",
+              "artist": "José Antonio Méndez",
+              "youtubeId": "3HIw4NfyVGM",
+              "sourceUrl": "https://www.youtube.com/watch?v=3HIw4NfyVGM",
+              "source": "José Antonio Méndez · bolero filin",
+              "language": "es"
+            },
+            {
+              "title": "Por mi ceguedad",
+              "artist": "José Antonio Méndez",
+              "youtubeId": "J1fsYQMElWg",
+              "sourceUrl": "https://www.youtube.com/watch?v=J1fsYQMElWg",
+              "source": "José Antonio Méndez · repertorio filin",
+              "language": "es"
+            },
+            {
+              "title": "Novia mía",
+              "artist": "José Antonio Méndez",
+              "youtubeId": "MnPTehgyk0k",
+              "sourceUrl": "https://www.youtube.com/watch?v=MnPTehgyk0k",
+              "source": "José Antonio Méndez · bolero filin",
+              "language": "es"
+            },
+            {
+              "title": "Imágenes",
+              "artist": "Frank Domínguez",
+              "youtubeId": "jlATpIMpdFQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=jlATpIMpdFQ",
+              "source": "Frank Domínguez - audio auto-generado por YouTube",
+              "language": "es"
+            },
+            {
+              "title": "No me platiques más",
+              "artist": "Lucho Gatica",
+              "youtubeId": "TiIWSOSiXe0",
+              "sourceUrl": "https://www.youtube.com/watch?v=TiIWSOSiXe0",
+              "source": "Lucho Gatica · interpretación de bolero",
+              "language": "es"
+            },
+            {
+              "title": "La hiedra",
+              "artist": "Los Panchos",
+              "youtubeId": "8ABRJ3watTI",
+              "sourceUrl": "https://www.youtube.com/watch?v=8ABRJ3watTI",
+              "source": "Los Panchos · trío vocal",
+              "language": "es"
+            },
+            {
+              "title": "Somos",
+              "artist": "Lucho Gatica",
+              "youtubeId": "Bc2y40_sdgY",
+              "sourceUrl": "https://www.youtube.com/watch?v=Bc2y40_sdgY",
+              "source": "Lucho Gatica · bolero romántico",
+              "language": "es"
+            },
+            {
+              "title": "Algo contigo",
+              "artist": "Chico Novarro",
+              "youtubeId": "uhoHr3sPjME",
+              "sourceUrl": "https://www.youtube.com/watch?v=uhoHr3sPjME",
+              "source": "Chico Novarro · bolero contemporáneo",
+              "language": "es"
+            }
+          ],
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+        },
+        {
+          "id": "bolero-ranchero",
+          "name": "Bolero ranchero",
+          "description": "Fusión mexicana de bolero y canción ranchera, caracterizada por la interpretación vocal expresiva y el acompañamiento de mariachi.",
+          "history": "El bolero ranchero se consolidó en México durante los años cuarenta y cincuenta, cuando boleros urbanos comenzaron a interpretarse con el acompañamiento y la expresividad del mariachi. La fusión acercó dos tradiciones que habían convivido en la radio y el cine: la canción sentimental de trío y la canción ranchera. Pedro Infante, Javier Solís, Jorge Negrete, Lucha Villa y Vicente Fernández se convirtieron en figuras fundamentales de su difusión.",
+          "origin": "México, especialmente los circuitos de radio, cine y música popular de Ciudad de México y Jalisco durante mediados del siglo XX.",
+          "evolution": "El bolero ranchero se expandió a través de películas, discos y actuaciones con mariachi. Sus repertorios mezclaron boleros adaptados a instrumentos rancheros y canciones rancheras interpretadas con ritmo y fraseo de bolero.",
+          "characteristics": "Voz solista de gran expresividad, melodías sentimentales, tempo moderado, fraseo amplio y acompañamiento de mariachi con arreglos de cuerdas y metales.",
+          "instruments": "Voz, violines, trompetas, guitarrón, vihuela, guitarra y, según el arreglo, arpa.",
+          "roots": "Bolero cubano y mexicano, canción ranchera, mariachi y cine musical mexicano.",
+          "sources": [
+            {
+              "title": "El Bolero Ranchero",
+              "publisher": "Música en México",
+              "url": "https://musicaenmexico.com.mx/musica-mexicana/el-bolero-ranchero/"
+            },
+            {
+              "title": "Musical Ritual in Mexico City: From the Aztec to NAFTA",
+              "publisher": "University of Texas Press · capítulo sobre ranchera y bolero ranchero",
+              "url": "https://ndl.ethernet.edu.et/bitstream/123456789/27669/1/80.pdf#page=240"
+            },
+            {
+              "title": "El mariachi, referente de la música tradicional mexicana",
+              "publisher": "Secretaría de Cultura de México",
+              "url": "https://www.gob.mx/cultura/prensa/el-mariachi-referente-de-la-musica-tradicional-mexicana?idiom=es-MX"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Sombras",
+              "artist": "Javier Solís",
+              "youtubeId": "UasiMOoMz1o",
+              "sourceUrl": "https://www.youtube.com/watch?v=UasiMOoMz1o",
+              "source": "Javier Solís · bolero ranchero",
+              "language": "es"
+            },
+            {
+              "title": "Amanecí en tus brazos",
+              "artist": "Lucha Villa",
+              "youtubeId": "fEHCk3Qac5s",
+              "sourceUrl": "https://www.youtube.com/watch?v=fEHCk3Qac5s",
+              "source": "Lucha Villa · interpretación ranchera",
+              "language": "es"
+            },
+            {
+              "title": "De qué manera te olvido",
+              "artist": "Vicente Fernández",
+              "youtubeId": "NT0hlSpma90",
+              "sourceUrl": "https://www.youtube.com/watch?v=NT0hlSpma90",
+              "source": "Vicente Fernández · bolero ranchero",
+              "language": "es"
+            },
+            {
+              "title": "Si nos dejan",
+              "artist": "Luis Miguel",
+              "youtubeId": "AMaTurchASI",
+              "sourceUrl": "https://www.youtube.com/watch?v=AMaTurchASI",
+              "source": "Luis Miguel · versión con mariachi",
+              "language": "es"
+            },
+            {
+              "title": "Amorcito corazón",
+              "artist": "Pedro Infante",
+              "youtubeId": "h1r96B1MHmc",
+              "sourceUrl": "https://www.youtube.com/watch?v=h1r96B1MHmc",
+              "source": "Pedro Infante · bolero con mariachi",
+              "language": "es"
+            },
+            {
+              "title": "Volver, volver",
+              "artist": "Vicente Fernández",
+              "youtubeId": "ugNQ5uIN09Q",
+              "sourceUrl": "https://www.youtube.com/watch?v=ugNQ5uIN09Q",
+              "source": "Vicente Fernández · canción ranchera de tono bolerístico",
+              "language": "es"
+            },
+            {
+              "title": "Si Dios me quita la vida",
+              "artist": "Javier Solís",
+              "youtubeId": "ztuogxNz2W0",
+              "sourceUrl": "https://www.youtube.com/watch?v=ztuogxNz2W0",
+              "source": "Javier Solís · bolero ranchero",
+              "language": "es"
+            },
+            {
+              "title": "La barca de oro",
+              "artist": "Pedro Infante",
+              "youtubeId": "k3JEx8-vXWw",
+              "sourceUrl": "https://www.youtube.com/watch?v=k3JEx8-vXWw",
+              "source": "Pedro Infante · repertorio ranchero",
+              "language": "es"
+            },
+            {
+              "title": "Se te olvida",
+              "artist": "Javier Solís",
+              "youtubeId": "xlocV47cR2g",
+              "sourceUrl": "https://www.youtube.com/watch?v=xlocV47cR2g",
+              "source": "Javier Solís · bolero ranchero",
+              "language": "es"
+            },
+            {
+              "title": "Paloma querida",
+              "artist": "Jorge Negrete",
+              "youtubeId": "zU1c-Z9UrUY",
+              "sourceUrl": "https://www.youtube.com/watch?v=zU1c-Z9UrUY",
+              "source": "Jorge Negrete · canción ranchera sentimental",
+              "language": "es"
+            }
+          ],
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+        },
+        {
+          "id": "bolero-romantico",
+          "name": "Bolero romántico",
+          "description": "Repertorio de bolero sentimental desarrollado en el siglo XX y renovado por compositores e intérpretes de distintas generaciones latinoamericanas.",
+          "history": "El bolero romántico se expandió durante el siglo XX a través de la radio, el cine, los tríos vocales, las orquestas y las grabaciones populares. En México, compositores como Armando Manzanero renovaron el lenguaje del bolero con melodías y armonías modernas; en otros países, intérpretes como Lucho Gatica, Chico Novarro, Javier Solís y Julio Jaramillo ampliaron su circulación. Más que una escuela única, es una categoría amplia para repertorios sentimentales y sus reinterpretaciones.",
+          "origin": "Cuba, México y otros centros musicales del Caribe y América Latina, con expansión internacional durante el siglo XX.",
+          "evolution": "Del bolero de trío y de orquesta pasó a arreglos modernos, baladas orquestales y nuevas versiones para públicos de distintas generaciones. Su lenguaje sigue presente en la música popular contemporánea.",
+          "characteristics": "Melodías amplias, letras de amor y desamor, armonías ricas, interpretación vocal expresiva y arreglos que pueden ser íntimos, orquestales o contemporáneos.",
+          "instruments": "Voz, guitarra, requinto, piano, contrabajo, cuerdas, percusión ligera y orquesta.",
+          "roots": "Bolero cubano y mexicano, filin, canción romántica latinoamericana y tradición de tríos vocales.",
+          "classificationNote": "«Bolero romántico» se usa aquí como categoría editorial para agrupar repertorios sentimentales de distintas épocas; no designa una escuela única con límites rígidos.",
+          "sources": [
+            {
+              "title": "El amor romántico en el bolero",
+              "publisher": "Resonancias · Revista de Investigación Musical, Pontificia Universidad Católica de Chile",
+              "url": "https://resonancias.uc.cl/uncategorized/baladas-para-el-fin-del-amor-romantico-analisis-multimodal-de-cien-canciones-de-plancha/?lang=en"
+            },
+            {
+              "title": "Apuntes Históricos sobre el Bolero",
+              "publisher": "MEC-EDUPAZ · UNAM",
+              "url": "https://www.mec-edupaz.unam.mx/index.php/mecedupaz/article/view/57191"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Reloj",
+              "artist": "Lucho Gatica",
+              "youtubeId": "0WHThC5AgCQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=0WHThC5AgCQ",
+              "source": "Lucho Gatica · bolero clásico",
+              "language": "es"
+            },
+            {
+              "title": "Contigo aprendí",
+              "artist": "Armando Manzanero",
+              "youtubeId": "wTaj2HTa6jk",
+              "sourceUrl": "https://www.youtube.com/watch?v=wTaj2HTa6jk",
+              "source": "Armando Manzanero · bolero romántico",
+              "language": "es"
+            },
+            {
+              "title": "Adoro",
+              "artist": "Armando Manzanero",
+              "youtubeId": "9xjDwp-wqE4",
+              "sourceUrl": "https://www.youtube.com/watch?v=9xjDwp-wqE4",
+              "source": "Armando Manzanero · bolero romántico",
+              "language": "es"
+            },
+            {
+              "title": "Somos novios",
+              "artist": "Armando Manzanero",
+              "youtubeId": "_YJg0SpOoeQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=_YJg0SpOoeQ",
+              "source": "Armando Manzanero · bolero romántico",
+              "language": "es"
+            },
+            {
+              "title": "Esta tarde vi llover",
+              "artist": "Armando Manzanero",
+              "youtubeId": "Xxy93UXisaU",
+              "sourceUrl": "https://www.youtube.com/watch?v=Xxy93UXisaU",
+              "source": "Armando Manzanero · bolero romántico",
+              "language": "es"
+            },
+            {
+              "title": "Amor mío",
+              "artist": "Los Panchos",
+              "youtubeId": "lPjvwxy2Th0",
+              "sourceUrl": "https://www.youtube.com/watch?v=lPjvwxy2Th0",
+              "source": "Los Panchos · bolero de trío",
+              "language": "es"
+            },
+            {
+              "title": "Toda una vida",
+              "artist": "Antonio Machín",
+              "youtubeId": "isKqhA76QTk",
+              "sourceUrl": "https://www.youtube.com/watch?v=isKqhA76QTk",
+              "source": "Antonio Machín · bolero clásico",
+              "language": "es"
+            },
+            {
+              "title": "Perfidia",
+              "artist": "Javier Solís",
+              "youtubeId": "up6Y-VCd1c8",
+              "sourceUrl": "https://www.youtube.com/watch?v=up6Y-VCd1c8",
+              "source": "Javier Solís · bolero",
+              "language": "es"
+            },
+            {
+              "title": "Frenesí",
+              "artist": "Guadalupe Pineda",
+              "youtubeId": "1Mhh8qqM-Tw",
+              "sourceUrl": "https://www.youtube.com/watch?v=1Mhh8qqM-Tw",
+              "source": "Guadalupe Pineda · interpretación contemporánea",
+              "language": "es"
+            },
+            {
+              "title": "Nuestro juramento",
+              "artist": "Julio Jaramillo",
+              "youtubeId": "pQRRnGYwQ04",
+              "sourceUrl": "https://www.youtube.com/watch?v=pQRRnGYwQ04",
+              "source": "Julio Jaramillo · bolero ecuatoriano",
+              "language": "es"
+            }
+          ],
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+        }
+      ],
+      "editorialStatus": "en desarrollo"
+    },
+    {
       "id": "merengue",
       "name": "Merengue",
       "family": "Caribe y afrocaribeña",
