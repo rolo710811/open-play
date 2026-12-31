@@ -4824,11 +4824,93 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma brasileña de canción sentimental vinculada a la samba, anterior a la bossa nova e influyente en su desarrollo melódico y armónico.",
           "videos": [
             {
-              "title": "Nora Ney — Ninguém me Ama (Samba-canção)",
+              "title": "Nora Ney — Ninguém me Ama",
+              "artist": "Nora Ney",
               "channel": "Cinegrar",
               "youtubeId": "-jpgKBbNmN0",
-              "source": "Registro histórico de samba-canção de 1952.",
+              "source": "Registro histórico de 1952.",
               "sourceUrl": "https://www.youtube.com/watch?v=-jpgKBbNmN0",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Dolores Duran — A Noite do Meu Bem",
+              "artist": "Dolores Duran",
+              "channel": "Dolores Duran - Topic",
+              "youtubeId": "UXih2FjKOUk",
+              "source": "Fonograma distribuido por The Orchard Enterprises.",
+              "sourceUrl": "https://www.youtube.com/watch?v=UXih2FjKOUk",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Nana Caymmi — Fim de Caso",
+              "artist": "Nana Caymmi",
+              "channel": "Nana Caymmi - Topic",
+              "youtubeId": "3Mo1OfOunoM",
+              "source": "Grabación de la composición de Dolores Duran, distribuida por Universal Music Group.",
+              "sourceUrl": "https://www.youtube.com/watch?v=3Mo1OfOunoM",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Dolores Duran — Por Causa de Você",
+              "artist": "Dolores Duran",
+              "channel": "Dolores Duran - Topic",
+              "youtubeId": "B-A9TMzQaWk",
+              "source": "Grabación histórica distribuida por Universal Music Group.",
+              "sourceUrl": "https://www.youtube.com/watch?v=B-A9TMzQaWk",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Maysa — Eu Sei Que Vou Te Amar",
+              "artist": "Maysa",
+              "channel": "Estúdio Térreo",
+              "youtubeId": "N7vwwOCrAso",
+              "source": "Interpretación audiovisual de Maysa.",
+              "sourceUrl": "https://www.youtube.com/watch?v=N7vwwOCrAso",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Maysa — Meu Mundo Caiu",
+              "artist": "Maysa",
+              "channel": "Programa Ensaio",
+              "youtubeId": "_lfGflPniF8",
+              "source": "Interpretación de Maysa en el programa Ensaio.",
+              "sourceUrl": "https://www.youtube.com/watch?v=_lfGflPniF8",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Linda Batista — Vingança",
+              "artist": "Linda Batista",
+              "channel": "RCA Records Label",
+              "youtubeId": "QNHc4fzxSog",
+              "source": "Fonograma de 1951 distribuido por RCA Records / Sony Music.",
+              "sourceUrl": "https://www.youtube.com/watch?v=QNHc4fzxSog",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Elizeth Cardoso — Canção de Amor",
+              "artist": "Elizeth Cardoso",
+              "channel": "Universal Music Group",
+              "youtubeId": "EfaZ0ORhjyU",
+              "source": "Grabación de 1962 distribuida por Universal Music Group.",
+              "sourceUrl": "https://www.youtube.com/watch?v=EfaZ0ORhjyU",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Nelson Gonçalves — A Volta do Boêmio",
+              "artist": "Nelson Gonçalves",
+              "channel": "RCA Records Label",
+              "youtubeId": "FM7LE7-R9UA",
+              "source": "Fonograma de 1956 distribuido por RCA Records / Sony Music.",
+              "sourceUrl": "https://www.youtube.com/watch?v=FM7LE7-R9UA",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Elizeth Cardoso — Nossos Momentos",
+              "artist": "Elizeth Cardoso",
+              "channel": "Universal Music Group",
+              "youtubeId": "3t2xwYdmT7Y",
+              "source": "Fonograma de 1962 distribuido por Universal Music Group.",
+              "sourceUrl": "https://www.youtube.com/watch?v=3t2xwYdmT7Y",
               "language": "pt-BR"
             }
           ],
@@ -4893,7 +4975,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Gesang, Gitarre, Klavier, Kontrabass, leichte Percussion und bei vielen Aufnahmen Streicher und Bläser.",
               "roots": "Urbaner Samba, Modinha, Bolero und brasilianisches populäres Lied."
             }
-          }
+          },
+          "playlistStatus": "10 canciones seleccionadas; verificación técnica automatizada pendiente",
+          "verificationNote": "Lista ampliada con distintas voces y grabaciones históricas. Se ejecutará la comprobación automática de metadatos y disponibilidad de inserción; la prueba manual de reproducción en página sigue siendo necesaria."
         },
         {
           "id": "bossa-nova-cancion",
