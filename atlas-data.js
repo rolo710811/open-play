@@ -9931,6 +9931,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Registro educativo de bunde y juga del litoral Pacífico colombiano; describe sus usos comunitarios e instrumentos.",
               "sourceUrl": "https://www.youtube.com/watch?v=RHypQUd7jGs",
               "language": "es"
+            },
+            {
+              "title": "Bunde del Pacífico",
+              "artist": "Interpretación folclórica colombiana",
+              "channel": "Carlos Alberto Londoño",
+              "youtubeId": "hcxS2Ruqgx4",
+              "source": "Registro del evento Huellas, Folkloriada Colombiana, Medellín 2013.",
+              "sourceUrl": "https://www.youtube.com/watch?v=hcxS2Ruqgx4",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -10403,6 +10412,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Grabación del repertorio Veracruz Son y Huapango.",
               "sourceUrl": "https://www.youtube.com/watch?v=hZb4s-2i9FQ",
               "language": "es"
+            },
+            {
+              "title": "La Bamba (en vivo, Smithsonian Folklife Festival 2004)",
+              "artist": "José Gutiérrez & Los Hermanos Ochoa",
+              "channel": "Smithsonian Folkways",
+              "youtubeId": "57vZ1XMzNuc",
+              "source": "Registro audiovisual del Smithsonian Folkways; interpretación documentada de son jarocho.",
+              "sourceUrl": "https://www.youtube.com/watch?v=57vZ1XMzNuc",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -10443,6 +10461,42 @@ window.OPENPLAY_SOUND_ATLAS = {
               "startSeconds": 1265,
               "source": "El Colás es identificado como son de pareja en el estudio académico de Carlos Cuestas sobre son jarocho.",
               "sourceUrl": "https://www.youtube.com/watch?v=vjawF3kQwow",
+              "language": "es"
+            },
+            {
+              "title": "El Cascabel",
+              "artist": "Tlen Huicani",
+              "channel": "Universidad Veracruzana",
+              "youtubeId": "BUhk43SL7C8",
+              "source": "Referencia audiovisual incluida en el programa académico de la Universidad Veracruzana sobre sones jarochos.",
+              "sourceUrl": "https://www.youtube.com/watch?v=BUhk43SL7C8",
+              "language": "es"
+            },
+            {
+              "title": "El Buscapiés",
+              "artist": "Los Cojolites",
+              "channel": "Universidad Veracruzana",
+              "youtubeId": "eJwo5II7APg",
+              "source": "Referencia audiovisual incluida en el programa académico de la Universidad Veracruzana sobre sones jarochos.",
+              "sourceUrl": "https://www.youtube.com/watch?v=eJwo5II7APg",
+              "language": "es"
+            },
+            {
+              "title": "El Butaquito",
+              "artist": "Los Utrera",
+              "channel": "Universidad Veracruzana",
+              "youtubeId": "kCJoQ9dRaxI",
+              "source": "Referencia audiovisual incluida en el programa académico de la Universidad Veracruzana sobre sones jarochos.",
+              "sourceUrl": "https://www.youtube.com/watch?v=kCJoQ9dRaxI",
+              "language": "es"
+            },
+            {
+              "title": "El Pájaro Carpintero",
+              "artist": "Ramón Gutiérrez Hernández",
+              "channel": "Universidad Veracruzana",
+              "youtubeId": "4Y5NUkXvwPI",
+              "source": "Referencia audiovisual incluida en el programa académico de la Universidad Veracruzana sobre sones jarochos.",
+              "sourceUrl": "https://www.youtube.com/watch?v=4Y5NUkXvwPI",
               "language": "es"
             }
           ],
@@ -10519,6 +10573,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=bbK3tNVgdPg",
               "language": "en",
               "artist": "Músicos tradicionales de Cocula"
+            },
+            {
+              "title": "Sones Jaliscienses (en vivo)",
+              "artist": "Mariachi Vargas de Tecalitlán",
+              "channel": "Viva Music Group Oficial",
+              "youtubeId": "gN2d7sGm9aU",
+              "source": "Presentación en vivo identificada como repertorio de sones jaliscienses.",
+              "sourceUrl": "https://www.youtube.com/watch?v=gN2d7sGm9aU",
+              "language": "es"
+            },
+            {
+              "title": "El son de la negra",
+              "artist": "Mariachi Vargas de Tecalitlán",
+              "channel": "MCM México / WMI",
+              "youtubeId": "Yu5uGB7wb-Q",
+              "source": "Audio oficial distribuido por MCM México/WMI; son tradicional del repertorio jalisciense.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Yu5uGB7wb-Q",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
