@@ -1514,6 +1514,87 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Grabación de Juan Luis Guerra 4.40 del álbum Bachata Rosa (1990).",
               "sourceUrl": "https://www.youtube.com/watch?v=BF3yLhIgkXU",
               "language": "es"
+            },
+            {
+              "title": "La Ventanita",
+              "artist": "Sergio Vargas",
+              "channel": "Sergio Vargas",
+              "youtubeId": "95Wcl9ucitM",
+              "source": "Video publicado en el canal oficial del artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=95Wcl9ucitM",
+              "language": "es"
+            },
+            {
+              "title": "El Baile del Perrito",
+              "artist": "Wilfrido Vargas",
+              "channel": "Wilfrido Vargas",
+              "youtubeId": "fs1Fg07CsQs",
+              "source": "Videoclip oficial publicado en el canal del artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=fs1Fg07CsQs",
+              "language": "es"
+            },
+            {
+              "title": "Abusadora",
+              "artist": "Wilfrido Vargas",
+              "channel": "Raul De la torre",
+              "youtubeId": "QweFe4CeAJg",
+              "source": "Registro audiovisual del clásico merenguero de 1981.",
+              "sourceUrl": "https://www.youtube.com/watch?v=QweFe4CeAJg",
+              "language": "es"
+            },
+            {
+              "title": "Porque Me Amaste",
+              "artist": "Milly Quezada",
+              "channel": "MillyQuezada",
+              "youtubeId": "LRVT6fPIRjg",
+              "source": "Video oficial publicado en el canal de la artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=LRVT6fPIRjg",
+              "language": "es"
+            },
+            {
+              "title": "Rompecintura",
+              "artist": "Los Hermanos Rosario",
+              "channel": "Karen Records",
+              "youtubeId": "dgbOIiCN07g",
+              "source": "Video publicado por Karen Records, sello vinculado al repertorio tropical dominicano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=dgbOIiCN07g",
+              "language": "es"
+            },
+            {
+              "title": "La Dueña del Swing",
+              "artist": "Los Hermanos Rosario",
+              "channel": "Karen Records",
+              "youtubeId": "QCcBiAwp9nc",
+              "source": "Video publicado por Karen Records.",
+              "sourceUrl": "https://www.youtube.com/watch?v=QCcBiAwp9nc",
+              "language": "es"
+            },
+            {
+              "title": "La Quiero a Morir",
+              "artist": "Sergio Vargas",
+              "channel": "Sergio Vargas - Topic",
+              "youtubeId": "Jn1OIkMqpbo",
+              "source": "Audio distribuido por The Orchard Enterprises; grabación del álbum Los Hijos del Rey.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Jn1OIkMqpbo",
+              "language": "es"
+            },
+            {
+              "title": "Morena Ven",
+              "artist": "Los Hermanos Rosario",
+              "channel": "Karen Records",
+              "youtubeId": "NakaWu2BXa4",
+              "source": "Video oficial publicado por Karen Records; éxito lanzado en 1993.",
+              "sourceUrl": "https://www.youtube.com/watch?v=NakaWu2BXa4",
+              "language": "es"
+            },
+            {
+              "title": "Juliana",
+              "artist": "Cuco Valoy",
+              "channel": "Severo2007",
+              "youtubeId": "P0BOa_zOSic",
+              "source": "Registro audiovisual de la canción de Cuco Valoy, publicada originalmente en el álbum Sonero (1987).",
+              "sourceUrl": "https://www.youtube.com/watch?v=P0BOa_zOSic",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -1535,7 +1616,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Diez enlaces directos. En esta revisión, los diez identificadores devolvieron metadatos mediante YouTube oEmbed y respuesta HTTP 200 en el endpoint /embed. Esto comprueba la respuesta técnica de los enlaces, no garantiza reproducción ni permisos de inserción en todos los países o navegadores; falta la prueba manual dentro de la página."
         }
       ],
       "sources": [
