@@ -9916,6 +9916,33 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Video publicado por el canal oficial de Grupo Bahía; repertorio de música del Pacífico colombiano.",
               "sourceUrl": "https://www.youtube.com/watch?v=xq3M_h8LD_I",
               "language": "es"
+            },
+            {
+              "title": "¿Lo que suena, qué será?",
+              "artist": "Grupo Naidy",
+              "channel": "Smithsonian Folkways Recordings / The Orchard Enterprises",
+              "youtubeId": "aSy_VeJMME0",
+              "source": "Pista distribuida por Smithsonian Folkways Recordings del álbum ¡Arriba Suena Marimba! Currulao Marimba Music from Colombia (2006).",
+              "sourceUrl": "https://www.youtube.com/watch?v=aSy_VeJMME0",
+              "language": "es"
+            },
+            {
+              "title": "Lo que me trajo el Niño Dios",
+              "artist": "Grupo Naidy",
+              "channel": "Smithsonian Folkways Recordings / The Orchard Enterprises",
+              "youtubeId": "uDTEWFWoWIc",
+              "source": "Pista distribuida por Smithsonian Folkways Recordings del álbum ¡Arriba Suena Marimba! (2006).",
+              "sourceUrl": "https://www.youtube.com/watch?v=uDTEWFWoWIc",
+              "language": "es"
+            },
+            {
+              "title": "Mi gallo corococó",
+              "artist": "Grupo Naidy y Ana Hernández",
+              "channel": "Smithsonian Folkways Recordings / The Orchard Enterprises",
+              "youtubeId": "gqtP7_vG6tY",
+              "source": "Pista oficial distribuida por The Orchard Enterprises; álbum ¡Arriba Suena Marimba!, Smithsonian Folkways Recordings.",
+              "sourceUrl": "https://www.youtube.com/watch?v=gqtP7_vG6tY",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -10862,6 +10889,33 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "UNESCO · Patrimonio Cultural Inmaterial (2015).",
               "language": "en",
               "sourceUrl": "https://www.youtube.com/watch?v=MIS71R5rOsk"
+            },
+            {
+              "title": "¿Lo que suena, qué será?",
+              "artist": "Grupo Naidy",
+              "channel": "Smithsonian Folkways Recordings / The Orchard Enterprises",
+              "youtubeId": "aSy_VeJMME0",
+              "source": "Pista oficial del álbum de currulao con marimba de chonta publicado por Smithsonian Folkways.",
+              "sourceUrl": "https://www.youtube.com/watch?v=aSy_VeJMME0",
+              "language": "es"
+            },
+            {
+              "title": "Lo que me trajo el Niño Dios",
+              "artist": "Grupo Naidy",
+              "channel": "Smithsonian Folkways Recordings / The Orchard Enterprises",
+              "youtubeId": "uDTEWFWoWIc",
+              "source": "Pista oficial del álbum ¡Arriba Suena Marimba! de Grupo Naidy, publicado por Smithsonian Folkways.",
+              "sourceUrl": "https://www.youtube.com/watch?v=uDTEWFWoWIc",
+              "language": "es"
+            },
+            {
+              "title": "Mi gallo corococó",
+              "artist": "Grupo Naidy y Ana Hernández",
+              "channel": "Smithsonian Folkways Recordings / The Orchard Enterprises",
+              "youtubeId": "gqtP7_vG6tY",
+              "source": "Pista oficial del repertorio de marimba del Pacífico colombiano; álbum Smithsonian Folkways.",
+              "sourceUrl": "https://www.youtube.com/watch?v=gqtP7_vG6tY",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
