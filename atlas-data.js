@@ -141,7 +141,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Ran Kan Kan",
               "artist": "Tito Puente",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "IkNZEzFatpU",
+              "sourceUrl": "https://youtu.be/IkNZEzFatpU"
             },
             {
               "title": "Mambo Inn",
@@ -193,9 +195,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "La engañadora",
-              "artist": "Enrique Jorrín",
+              "artist": "Orquesta América (composición de Enrique Jorrín)",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "hX7wlk9wLcs",
+              "sourceUrl": "https://youtu.be/hX7wlk9wLcs"
             }
           ],
           "playlistStatus": "editorial-diversification-video-verification-in-progress"
@@ -232,7 +236,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Yambú",
               "artist": "Yoruba Andabo",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "03I4bz-NWHI",
+              "sourceUrl": "https://youtu.be/03I4bz-NWHI"
             },
             {
               "title": "Congo yambumba",
@@ -618,7 +624,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "La bomba soy yo",
               "artist": "Pupy y Los Que Son Son",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "XoZ-xOzn4aM",
+              "sourceUrl": "https://youtu.be/XoZ-xOzn4aM"
             }
           ],
           "playlistStatus": "editorial-diversification-video-verification-in-progress"
