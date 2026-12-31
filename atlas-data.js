@@ -137,11 +137,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "pJAXpHpMoEY"
             },
             {
-              "title": "Mambo No. 5",
-              "artist": "Pérez Prado",
+              "title": "Qué rico el mambo",
+              "artist": "Pérez Prado y Su Orquesta",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Mambo%20No.%205%20P%C3%A9rez%20Prado"
+              "sourceUrl": "https://www.youtube.com/watch?v=vRfeeJ7hfG0",
+              "youtubeId": "vRfeeJ7hfG0"
             },
             {
               "title": "Mambo Inn",
