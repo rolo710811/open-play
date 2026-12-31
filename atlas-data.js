@@ -478,10 +478,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "La múcura",
-              "artist": "Carmen Rivero",
+              "artist": "La Integración con La India Meliyará",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=La%20m%C3%BAcura%20Carmen%20Rivero"
+              "sourceUrl": "https://www.youtube.com/watch?v=qcX7NswQBas",
+              "youtubeId": "qcX7NswQBas"
             },
             {
               "title": "Curura",
