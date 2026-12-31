@@ -8045,7 +8045,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
               "url": "https://ich.unesco.org/es/RL/el-joropo-en-venezuela-02092"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A rhythmic form of Llanero joropo with defined accompaniment patterns, coplas and energetic zapateo footwork.",
+              "history": "Golpe llanero is one of the central forms of joropo in the Colombian-Venezuelan Llanos. Its rhythmic patterns organize harp, cuatro and maracas accompaniment and provide a basis for singing, improvisation and dance.",
+              "origin": "The Llanos of Venezuela and Colombia, especially Apure, Barinas, Meta and Casanare.",
+              "evolution": "Golpes were passed on at parrandos and Llanero festivals and later spread through radio, recordings and festivals. Each golpe retains a recognizable pattern, although musicians add interpretive and arranging variations.",
+              "characteristics": "Strong, energetic rhythm, harp bass patterns, syncopated cuatro strumming, maracas and zapateo; the voice may narrate or improvise coplas.",
+              "instruments": "Llanero harp, cuatro, maracas and voice; some variants add bass.",
+              "roots": "Llanero music, work songs, criollo copla and Indigenous, African and European practices of the Plains."
+            },
+            "it": {
+              "description": "Forma ritmica del joropo llanero con pattern di accompagnamento definiti, coplas e zapateo energico.",
+              "history": "Il golpe llanero è una delle forme centrali del joropo dei Llanos colombiani e venezuelani. I suoi pattern ritmici organizzano l’accompagnamento di arpa, cuatro e maracas e offrono una base per canto, improvvisazione e danza.",
+              "origin": "Llanos del Venezuela e della Colombia, soprattutto Apure, Barinas, Meta e Casanare.",
+              "evolution": "I golpes si trasmisero nei parrandos e nelle feste llaneras e poi si diffusero tramite radio, registrazioni e festival. Ogni golpe conserva un pattern riconoscibile, pur consentendo variazioni interpretative e di arrangiamento.",
+              "characteristics": "Ritmo marcato ed energico, bassi d’arpa, rasgueo sincopato del cuatro, maracas e zapateo; la voce può narrare o improvvisare coplas.",
+              "instruments": "Arpa llanera, cuatro, maracas e voce; alcune varianti includono il basso.",
+              "roots": "Musica llanera, canti di lavoro, copla criolla e pratiche indigene, africane ed europee dei Llanos."
+            },
+            "fr": {
+              "description": "Forme rythmique du joropo llanero avec motifs d’accompagnement définis, coplas et zapateo énergique.",
+              "history": "Le golpe llanero est l’une des formes centrales du joropo des Llanos colombiens et vénézuéliens. Ses motifs rythmiques organisent l’accompagnement de la harpe, du cuatro et des maracas et servent de base au chant, à l’improvisation et à la danse.",
+              "origin": "Llanos du Venezuela et de la Colombie, notamment Apure, Barinas, Meta et Casanare.",
+              "evolution": "Les golpes ont été transmis lors des parrandos et fêtes llaneras, puis diffusés par la radio, les enregistrements et les festivals. Chaque golpe conserve un motif reconnaissable, malgré les variations d’interprétation et d’arrangement.",
+              "characteristics": "Rythme marqué et énergique, basses de harpe, rasgueo syncopé du cuatro, maracas et zapateo ; la voix peut raconter ou improviser des coplas.",
+              "instruments": "Harpe llanera, cuatro, maracas et voix ; certaines variantes ajoutent la basse.",
+              "roots": "Musique llanera, chants de travail, copla criolla et pratiques autochtones, africaines et européennes des Llanos."
+            },
+            "pt-BR": {
+              "description": "Forma rítmica do joropo llanero com padrões definidos de acompanhamento, coplas e zapateo enérgico.",
+              "history": "O golpe llanero é uma das formas centrais do joropo dos Llanos colombo-venezuelanos. Seus padrões rítmicos organizam o acompanhamento de harpa, cuatro e maracas e oferecem uma base para canto, improvisação e dança.",
+              "origin": "Llanos da Venezuela e da Colômbia, especialmente Apure, Barinas, Meta e Casanare.",
+              "evolution": "Os golpes foram transmitidos em parrandos e festas llaneras e depois se difundiram pelo rádio, gravações e festivais. Cada golpe conserva um padrão reconhecível, embora os músicos introduzam variações de interpretação e arranjo.",
+              "characteristics": "Ritmo marcado e enérgico, baixos de harpa, rasgueado sincopado do cuatro, maracas e zapateo; a voz pode narrar ou improvisar coplas.",
+              "instruments": "Harpa llanera, cuatro, maracas e voz; algumas variantes incorporam baixo.",
+              "roots": "Música llanera, cantos de trabalho, copla criolla e práticas indígenas, africanas e europeias dos Llanos."
+            },
+            "de": {
+              "description": "Rhythmische Form des Llanero-Joropo mit festgelegten Begleitmustern, Coplas und kraftvollem Zapateo.",
+              "history": "Golpe llanero ist eine der zentralen Formen des Joropo in den kolumbianisch-venezolanischen Llanos. Seine Rhythmusmuster strukturieren die Begleitung von Harfe, Cuatro und Maracas und bilden die Grundlage für Gesang, Improvisation und Tanz.",
+              "origin": "Llanos Venezuelas und Kolumbiens, besonders Apure, Barinas, Meta und Casanare.",
+              "evolution": "Golpes wurden bei Parrandos und Llanero-Festen weitergegeben und später durch Radio, Aufnahmen und Festivals verbreitet. Jeder Golpe bewahrt ein erkennbares Muster, erlaubt aber interpretatorische und arrangierte Variationen.",
+              "characteristics": "Markanter, energiegeladener Rhythmus, Harfenbass, synkopiertes Cuatro-Strumming, Maracas und Zapateo; die Stimme erzählt oder improvisiert Coplas.",
+              "instruments": "Llanero-Harfe, Cuatro, Maracas und Gesang; manche Varianten ergänzen Bass.",
+              "roots": "Llanero-Musik, Arbeitslieder, Criollo-Copla sowie indigene, afrikanische und europäische Praktiken der Llanos."
+            }
+          }
         },
         {
           "id": "pasaje",
@@ -8076,7 +8123,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
               "url": "https://ich.unesco.org/es/RL/el-joropo-en-venezuela-02092"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A lyrical, slower joropo variant centered on singable melodies and lyrics about love, landscape and Llanero memory.",
+              "history": "Pasaje developed as a more contemplative form within the Llanero repertoire. Unlike fast golpes, it emphasizes melody and storytelling and often accompanies lyrics about love, nostalgia and landscape.",
+              "origin": "The Llanos of Venezuela and Colombia.",
+              "evolution": "Pasaje gained popularity through twentieth-century singers and composers and spread through radio, records and festivals. Its format adapted to studio arrangements and new generations of Llanero music.",
+              "characteristics": "Moderate tempo, lyrical melody, broad vocal phrasing and accompaniment by harp, cuatro and maracas; it may retain joropo’s duple pattern with a less explosive character.",
+              "instruments": "Llanero harp, cuatro, maracas, bass and voice.",
+              "roots": "Llanero joropo, criollo song, copla and poetry of the Plains."
+            },
+            "it": {
+              "description": "Variante lirica e più lenta del joropo, centrata su melodie cantabili e testi d’amore, paesaggio e memoria llanera.",
+              "history": "Il pasaje si sviluppò come forma più contemplativa del repertorio llanero. A differenza dei golpes veloci, privilegia melodia e narrazione e accompagna spesso testi d’amore, nostalgia e paesaggio.",
+              "origin": "Llanos del Venezuela e della Colombia.",
+              "evolution": "Il pasaje guadagnò popolarità grazie a cantanti e compositori del XX secolo e si diffuse tramite radio, dischi e festival. Il formato si adattò agli arrangiamenti in studio e alle nuove generazioni della musica llanera.",
+              "characteristics": "Tempo moderato, melodia lirica, fraseggio vocale ampio e accompagnamento di arpa, cuatro e maracas; può conservare il pattern binario del joropo con carattere meno esplosivo.",
+              "instruments": "Arpa llanera, cuatro, maracas, basso e voce.",
+              "roots": "Joropo llanero, canzone criolla, copla e poesia dei Llanos."
+            },
+            "fr": {
+              "description": "Variante lyrique et plus lente du joropo, centrée sur des mélodies chantantes et des textes d’amour, de paysage et de mémoire llanera.",
+              "history": "Le pasaje s’est développé comme une forme plus contemplative du répertoire llanero. Contrairement aux golpes rapides, il privilégie la mélodie et le récit et accompagne souvent des paroles sur l’amour, la nostalgie et le paysage.",
+              "origin": "Llanos du Venezuela et de la Colombie.",
+              "evolution": "Le pasaje a gagné en popularité grâce aux chanteurs et compositeurs du XXe siècle et s’est diffusé par la radio, les disques et les festivals. Son format s’est adapté aux arrangements de studio et aux nouvelles générations de musique llanera.",
+              "characteristics": "Tempo modéré, mélodie lyrique, phrasé vocal ample et accompagnement de harpe, cuatro et maracas ; il peut conserver le motif binaire du joropo avec un caractère moins explosif.",
+              "instruments": "Harpe llanera, cuatro, maracas, basse et voix.",
+              "roots": "Joropo llanero, chanson criolla, copla et poésie des Llanos."
+            },
+            "pt-BR": {
+              "description": "Variante lírica e mais pausada do joropo, centrada em melodias cantáveis e letras sobre amor, paisagem e memória llanera.",
+              "history": "O pasaje desenvolveu-se como uma forma mais contemplativa do repertório llanero. Diferentemente dos golpes rápidos, privilegia a melodia e a narrativa e costuma acompanhar letras sobre amor, nostalgia e paisagem.",
+              "origin": "Llanos da Venezuela e da Colômbia.",
+              "evolution": "O pasaje ganhou popularidade por meio de cantores e compositores do século XX e se difundiu pelo rádio, discos e festivais. Seu formato adaptou-se a arranjos de estúdio e a novas gerações da música llanera.",
+              "characteristics": "Andamento moderado, melodia lírica, fraseado vocal amplo e acompanhamento de harpa, cuatro e maracas; pode conservar o padrão binário do joropo com caráter menos explosivo.",
+              "instruments": "Harpa llanera, cuatro, maracas, baixo e voz.",
+              "roots": "Joropo llanero, canção criolla, copla e poesia dos Llanos."
+            },
+            "de": {
+              "description": "Lyrische, langsamere Joropo-Variante mit eingängigen Melodien und Texten über Liebe, Landschaft und Llanero-Erinnerung.",
+              "history": "Pasaje entwickelte sich als kontemplativere Form des Llanero-Repertoires. Anders als schnelle Golpes betont es Melodie und Erzählung und begleitet oft Texte über Liebe, Nostalgie und Landschaft.",
+              "origin": "Llanos Venezuelas und Kolumbiens.",
+              "evolution": "Pasaje gewann durch Sänger und Komponisten des 20. Jahrhunderts an Popularität und verbreitete sich über Radio, Schallplatten und Festivals. Das Format passte sich Studioarrangements und neuen Generationen der Llanero-Musik an.",
+              "characteristics": "Mäßiges Tempo, lyrische Melodie, weite Gesangsphrasen und Begleitung durch Harfe, Cuatro und Maracas; das binäre Joropo-Muster bleibt oft erhalten, jedoch mit weniger explosivem Charakter.",
+              "instruments": "Llanero-Harfe, Cuatro, Maracas, Bass und Gesang.",
+              "roots": "Llanero-Joropo, Criollo-Lied, Copla und Poesie der Llanos."
+            }
+          }
         },
         {
           "id": "joropo-recio",
@@ -8106,7 +8200,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
               "url": "https://ich.unesco.org/es/RL/el-joropo-en-venezuela-02092"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A high-energy vocal and instrumental performance style featuring powerful singing, improvisation and virtuosic playing.",
+              "history": "Joropo recio is associated with the vocal force and virtuosity of Llanero performers. It appears in contrapunteos, improvised coplas and dance repertoires, where the singer interacts with musicians and audience.",
+              "origin": "The Llanos of Venezuela and Colombia, especially gatherings of singers and Llanero festivals.",
+              "evolution": "Radio, festivals and contrapunteo competitions broadened its reach and established renowned singers and virtuoso musicians. Modern recordings added bass and studio production without removing improvisation.",
+              "characteristics": "Powerful singing, melodic agility, improvised coplas, fast golpes and highly energetic instrumental accompaniment.",
+              "instruments": "Harp, cuatro, maracas, bass and lead voice.",
+              "roots": "Llanero contrapunteo, copla, work songs and oral traditions of the Plains."
+            },
+            "it": {
+              "description": "Stile interpretativo vocale e strumentale di grande energia, con canto potente, improvvisazione ed esecuzione virtuosistica.",
+              "history": "Il joropo recio è associato alla forza vocale e al virtuosismo degli interpreti llaneros. Si esprime in contrapunteos, coplas improvvisate e repertori da ballo, nei quali il cantante dialoga con musicisti e pubblico.",
+              "origin": "Llanos del Venezuela e della Colombia, soprattutto negli incontri di cantadores e nelle feste llaneras.",
+              "evolution": "Radio, festival e concorsi di contrapunteo ne ampliarono la diffusione e consolidarono figure di cantadores e musicisti virtuosi. Le registrazioni moderne hanno incorporato basso e produzione in studio senza eliminare l’improvvisazione.",
+              "characteristics": "Canto potente, agilità melodica, improvvisazione di coplas, golpes rapidi e accompagnamento strumentale intenso.",
+              "instruments": "Arpa, cuatro, maracas, basso e voce solista.",
+              "roots": "Contrapunteo llanero, copla, canto di lavoro e tradizioni orali dei Llanos."
+            },
+            "fr": {
+              "description": "Style d’interprétation vocale et instrumentale très énergique, avec chant puissant, improvisation et jeu virtuose.",
+              "history": "Le joropo recio est associé à la puissance vocale et à la virtuosité des interprètes llaneros. Il s’exprime dans les contrapunteos, les coplas improvisées et les répertoires de danse, où le chanteur dialogue avec les musiciens et le public.",
+              "origin": "Llanos du Venezuela et de la Colombie, notamment lors des rencontres de chanteurs et des fêtes llaneras.",
+              "evolution": "La radio, les festivals et les concours de contrapunteo ont élargi sa diffusion et consacré des chanteurs et musiciens virtuoses. Les enregistrements modernes ont ajouté basse et production studio sans supprimer l’improvisation.",
+              "characteristics": "Chant puissant, agilité mélodique, improvisation de coplas, golpes rapides et accompagnement instrumental intense.",
+              "instruments": "Harpe, cuatro, maracas, basse et voix soliste.",
+              "roots": "Contrapunteo llanero, copla, chants de travail et traditions orales des Llanos."
+            },
+            "pt-BR": {
+              "description": "Estilo de interpretação vocal e instrumental de grande energia, com canto potente, improvisação e execução virtuosa.",
+              "history": "O joropo recio está associado à força vocal e ao virtuosismo dos intérpretes llaneros. Aparece em contrapunteos, coplas improvisadas e repertórios de dança, nos quais o cantor dialoga com músicos e público.",
+              "origin": "Llanos da Venezuela e da Colômbia, especialmente em encontros de cantadores e festas llaneras.",
+              "evolution": "Rádio, festivais e concursos de contrapunteo ampliaram seu alcance e consolidaram cantadores e músicos virtuosos. Gravações modernas incorporaram baixo e produção de estúdio sem eliminar a improvisação.",
+              "characteristics": "Canto potente, agilidade melódica, improvisação de coplas, golpes rápidos e acompanhamento instrumental intenso.",
+              "instruments": "Harpa, cuatro, maracas, baixo e voz solista.",
+              "roots": "Contrapunteo llanero, copla, canto de trabalho e tradições orais dos Llanos."
+            },
+            "de": {
+              "description": "Kraftvoller vokaler und instrumentaler Vortragsstil mit starkem Gesang, Improvisation und virtuosem Spiel.",
+              "history": "Joropo recio ist mit der stimmlichen Kraft und Virtuosität der Llanero-Künstler verbunden. Er zeigt sich in Contrapunteos, improvisierten Coplas und Tanzrepertoires, in denen Sänger mit Musikern und Publikum in Dialog treten.",
+              "origin": "Llanos Venezuelas und Kolumbiens, besonders bei Treffen von Sängern und Llanero-Festen.",
+              "evolution": "Radio, Festivals und Contrapunteo-Wettbewerbe erweiterten seine Reichweite und machten Sänger und virtuose Musiker bekannt. Moderne Aufnahmen ergänzten Bass und Studioproduktion, ohne die Improvisation zu verdrängen.",
+              "characteristics": "Kraftvoller Gesang, melodische Beweglichkeit, improvisierte Coplas, schnelle Golpes und intensive instrumentale Begleitung.",
+              "instruments": "Harfe, Cuatro, Maracas, Bass und Leadgesang.",
+              "roots": "Llanero-Contrapunteo, Copla, Arbeitslieder und mündliche Traditionen der Llanos."
+            }
+          }
         }
       ],
       "sources": [
@@ -8118,7 +8259,55 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "history": "El joropo es una tradición festiva de los Llanos y otras regiones de Venezuela y Colombia. Surgió del encuentro histórico entre pueblos indígenas, africanos y europeos y articula música, poesía, canto, baile y celebración. Sus formas varían ampliamente entre los llanos, el oriente, Guayana, los Andes y otras regiones; no existe una única versión uniforme.",
       "evolution": "Se transmite en reuniones familiares, fiestas, festivales y encuentros comunitarios. Las tradiciones llaneras desarrollaron repertorios de contrapunteo, pasaje y golpe, junto a estilos regionales con instrumentaciones distintas. En 2025, el joropo venezolano fue inscrito por UNESCO en la Lista Representativa del Patrimonio Cultural Inmaterial.",
-      "characteristics": "Compases y patrones de acompañamiento que cambian según el golpe o pasaje, canto narrativo o improvisado, zapateo y escobillao en el baile, y diálogo entre arpa, cuatro y maracas."
+      "characteristics": "Compases y patrones de acompañamiento que cambian según el golpe o pasaje, canto narrativo o improvisado, zapateo y escobillao en el baile, y diálogo entre arpa, cuatro y maracas.",
+      "description": "Tradición musical, poética y danzaria de los Llanos y otras regiones de Venezuela y Colombia, con variantes regionales y repertorios comunitarios.",
+      "translations": {
+        "en": {
+          "description": "A musical, poetic and dance tradition of the Llanos and other regions of Venezuela and Colombia, with regional variants and community repertoires.",
+          "history": "Joropo is a festive tradition of the Llanos and other regions of Venezuela and Colombia. It emerged from historical encounters among Indigenous, African and European peoples and brings together music, poetry, singing, dance and celebration. Its forms vary widely across the Llanos, the east, Guayana, the Andes and other regions; there is no single uniform version.",
+          "origin": "The Colombian-Venezuelan Llanos.",
+          "evolution": "It is passed on at family gatherings, festivals and community events. Llanero traditions developed contrapunteo, pasaje and golpe repertoires alongside regional styles with different instrumentation. In 2025, Venezuelan joropo was inscribed by UNESCO on the Representative List of the Intangible Cultural Heritage of Humanity.",
+          "characteristics": "Meters and accompaniment patterns vary by golpe or pasaje; singing may be narrative or improvised; dance includes zapateo and escobillao, with dialogue among harp, cuatro and maracas.",
+          "instruments": "Llanero harp, cuatro, maracas and bandola.",
+          "roots": "Llanero traditions and Indigenous, African and European influences."
+        },
+        "it": {
+          "description": "Tradizione musicale, poetica e coreutica dei Llanos e di altre regioni del Venezuela e della Colombia, con varianti regionali e repertori comunitari.",
+          "history": "Il joropo è una tradizione festiva dei Llanos e di altre regioni del Venezuela e della Colombia. Nacque dall’incontro storico tra popoli indigeni, africani ed europei e unisce musica, poesia, canto, danza e celebrazione. Le sue forme variano ampiamente tra Llanos, Oriente, Guayana, Ande e altre regioni: non esiste un’unica versione uniforme.",
+          "origin": "Llanos colombiani e venezuelani.",
+          "evolution": "Si trasmette in incontri familiari, feste, festival ed eventi comunitari. Le tradizioni llaneras hanno sviluppato repertori di contrapunteo, pasaje e golpe, insieme a stili regionali con strumentazioni diverse. Nel 2025 il joropo venezuelano è stato iscritto dall’UNESCO nella Lista rappresentativa del patrimonio culturale immateriale.",
+          "characteristics": "Metro e pattern di accompagnamento cambiano secondo il golpe o il pasaje; il canto può essere narrativo o improvvisato; la danza include zapateo ed escobillao e il dialogo tra arpa, cuatro e maracas.",
+          "instruments": "Arpa llanera, cuatro, maracas e bandola.",
+          "roots": "Tradizioni llaneras e influenze indigene, africane ed europee."
+        },
+        "fr": {
+          "description": "Tradition musicale, poétique et dansée des Llanos et d’autres régions du Venezuela et de la Colombie, avec des variantes régionales et des répertoires communautaires.",
+          "history": "Le joropo est une tradition festive des Llanos et d’autres régions du Venezuela et de la Colombie. Il est issu de rencontres historiques entre peuples autochtones, africains et européens et associe musique, poésie, chant, danse et célébration. Ses formes varient fortement entre les Llanos, l’est, la Guayana, les Andes et d’autres régions ; il n’existe pas une version unique et uniforme.",
+          "origin": "Llanos colombiens et vénézuéliens.",
+          "evolution": "Il se transmet lors de réunions familiales, fêtes, festivals et rencontres communautaires. Les traditions llaneras ont développé les répertoires de contrapunteo, pasaje et golpe, ainsi que des styles régionaux aux instrumentations variées. En 2025, le joropo vénézuélien a été inscrit par l’UNESCO sur la Liste représentative du patrimoine culturel immatériel.",
+          "characteristics": "Les mesures et motifs d’accompagnement varient selon le golpe ou le pasaje ; le chant peut être narratif ou improvisé ; la danse comprend zapateo et escobillao, avec un dialogue entre harpe, cuatro et maracas.",
+          "instruments": "Harpe llanera, cuatro, maracas et bandola.",
+          "roots": "Traditions llaneras et influences autochtones, africaines et européennes."
+        },
+        "pt-BR": {
+          "description": "Tradição musical, poética e de dança dos Llanos e de outras regiões da Venezuela e da Colômbia, com variantes regionais e repertórios comunitários.",
+          "history": "O joropo é uma tradição festiva dos Llanos e de outras regiões da Venezuela e da Colômbia. Surgiu do encontro histórico entre povos indígenas, africanos e europeus e articula música, poesia, canto, dança e celebração. Suas formas variam amplamente entre os Llanos, o oriente, a Guayana, os Andes e outras regiões; não existe uma única versão uniforme.",
+          "origin": "Llanos colombo-venezuelanos.",
+          "evolution": "É transmitido em reuniões familiares, festas, festivais e encontros comunitários. As tradições llaneras desenvolveram repertórios de contrapunteo, pasaje e golpe, além de estilos regionais com instrumentações distintas. Em 2025, o joropo venezuelano foi inscrito pela UNESCO na Lista Representativa do Patrimônio Cultural Imaterial da Humanidade.",
+          "characteristics": "Compassos e padrões de acompanhamento mudam conforme o golpe ou pasaje; o canto pode ser narrativo ou improvisado; a dança inclui zapateo e escobillao e o diálogo entre harpa, cuatro e maracas.",
+          "instruments": "Harpa llanera, cuatro, maracas e bandola.",
+          "roots": "Tradições llaneras e influências indígenas, africanas e europeias."
+        },
+        "de": {
+          "description": "Musik-, Poesie- und Tanztradition der Llanos und weiterer Regionen Venezuelas und Kolumbiens mit regionalen Varianten und gemeinschaftlichen Repertoires.",
+          "history": "Joropo ist eine festliche Tradition der Llanos und weiterer Regionen Venezuelas und Kolumbiens. Sie entstand aus historischen Begegnungen indigener, afrikanischer und europäischer Bevölkerungen und verbindet Musik, Poesie, Gesang, Tanz und Feiern. Die Formen unterscheiden sich stark zwischen Llanos, Osten, Guayana, Anden und anderen Regionen; eine einheitliche Version gibt es nicht.",
+          "origin": "Kolumbianisch-venezolanische Llanos.",
+          "evolution": "Joropo wird bei Familientreffen, Festen, Festivals und Gemeinschaftsveranstaltungen weitergegeben. Llanero-Traditionen entwickelten Repertoires von Contrapunteo, Pasaje und Golpe sowie regionale Stile mit unterschiedlicher Besetzung. 2025 wurde der venezolanische Joropo von der UNESCO in die Repräsentative Liste des immateriellen Kulturerbes aufgenommen.",
+          "characteristics": "Taktarten und Begleitmuster variieren je nach Golpe oder Pasaje; Gesang kann erzählend oder improvisiert sein; der Tanz umfasst Zapateo und Escobillao im Zusammenspiel von Harfe, Cuatro und Maracas.",
+          "instruments": "Llanero-Harfe, Cuatro, Maracas und Bandola.",
+          "roots": "Llanero-Traditionen sowie indigene, afrikanische und europäische Einflüsse."
+        }
+      }
     },
     {
       "id": "vallenato",
