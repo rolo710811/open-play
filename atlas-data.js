@@ -294,12 +294,13 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=tF89ZCuLahc"
             },
             {
-              "title": "Drume negrita",
-              "artist": "Bola de Nieve",
+              "title": "Drume Negrita",
+              "artist": "Chucho Valdés",
               "language": "es",
-              "source": "YouTube",
-              "youtubeId": "jrcgow6hXs0",
-              "sourceUrl": "https://www.youtube.com/watch?v=jrcgow6hXs0"
+              "source": "Versión instrumental de Chucho Valdés; composición de Emilio Grenet.",
+              "youtubeId": "xZOCp0LqIus",
+              "sourceUrl": "https://www.youtube.com/watch?v=xZOCp0LqIus",
+              "channel": "Chucho Valdés - Topic"
             },
             {
               "title": "Dos gardenias",
@@ -410,12 +411,13 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=Ev1EU8BRkfg"
             },
             {
-              "title": "Pachangueando mi son",
+              "title": "Pachangueado mi son",
               "artist": "Lou Pérez y su Charanga",
               "language": "es",
               "source": "YouTube",
               "youtubeId": "a6vQef1xqjU",
-              "sourceUrl": "https://www.youtube.com/watch?v=a6vQef1xqjU"
+              "sourceUrl": "https://www.youtube.com/watch?v=a6vQef1xqjU",
+              "channel": "Lou Pérez y su Charanga Orchestra"
             },
             {
               "title": "Brava Pachanga",
@@ -1187,10 +1189,10 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "Trake Que Tra",
               "artist": "La Gente Pesada",
-              "channel": "Salsa Vida · selección editorial",
-              "youtubeId": "TtY_U7yjoxo",
-              "source": "Tema recomendado en la guía de salsa choke de Salsa Vida.",
-              "sourceUrl": "https://www.youtube.com/watch?v=TtY_U7yjoxo",
+              "channel": "La Gente Pesada",
+              "youtubeId": "4f0TAhMKi2U",
+              "source": "Video oficial del artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=4f0TAhMKi2U",
               "language": "es"
             },
             {
@@ -1631,12 +1633,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Cumbia. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Carmelo Torres y su Cumbia Sabanera — La Pava Congona",
-              "channel": "Carmelo Torres",
-              "youtubeId": "h8IK6rKEgu8",
-              "source": "Referencia editorial sobre cumbia sabanera.",
-              "sourceUrl": "https://mytriptocolombia.com/cumbia-music-of-colombia-caribbean/",
-              "language": "es"
+              "title": "La Pava Congona",
+              "channel": "elturpial76",
+              "youtubeId": "-AyRTmUTyfM",
+              "source": "Grabación de Carmelo Torres y su conjunto en San Jacinto, Bolívar.",
+              "sourceUrl": "https://www.youtube.com/watch?v=-AyRTmUTyfM",
+              "language": "es",
+              "artist": "Carmelo Torres y su conjunto"
             }
           ],
           "curationStatus": "curated",
@@ -2679,12 +2682,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Candombe. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Desfile de comparsas 2024 — Candombe y tradición, Montevideo",
-              "channel": "Vita sin Guion",
-              "youtubeId": "Z1Ey_yIj3VQ",
-              "source": "Registro del Desfile de Comparsas de Movida Joven, Montevideo.",
-              "sourceUrl": "https://www.youtube.com/watch?v=Z1Ey_yIj3VQ",
-              "language": "es"
+              "title": "La Melaza — Llamadas por el Día del Candombe 2015",
+              "channel": "Candombe TV Oficial",
+              "youtubeId": "iY7ZER3y1pY",
+              "source": "Registro de la comparsa La Melaza en las Llamadas de Montevideo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=iY7ZER3y1pY",
+              "language": "es",
+              "artist": "Comparsa La Melaza"
             }
           ],
           "curationStatus": "curated"
@@ -2746,12 +2750,13 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             },
             {
-              "title": "Venezuela Son (Joropo)",
-              "channel": "Musical examples · Sones of Latin America",
-              "youtubeId": "1gb5L5cgsil",
-              "source": "Programa de historia musical de mariachi y sones latinoamericanos.",
-              "sourceUrl": "https://www.wphsorchestra.org/uploads/5/4/1/3/54130443/2020_summit_-_performances-history_videos.pdf",
-              "language": "en"
+              "title": "Joropo in Venezuela",
+              "channel": "UNESCO",
+              "youtubeId": "BtIM5YLJ9gs",
+              "source": "Video oficial de UNESCO sobre el joropo venezolano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=BtIM5YLJ9gs",
+              "language": "en",
+              "artist": "Tradición del joropo venezolano"
             }
           ],
           "curationStatus": "curated"
@@ -2763,12 +2768,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Pasaje Brisas de Achaguas — Instrumental llanero para baile",
-              "channel": "Baila Joropo",
-              "youtubeId": "8OKpIh7pij4",
-              "source": "El canal identifica expresamente el ritmo como pasaje y pajarillo, con arpa llanera.",
-              "sourceUrl": "https://www.youtube.com/watch?v=8OKpIh7pij4",
-              "language": "es"
+              "title": "La revuelta: pasaje y golpe — Joropo central",
+              "channel": "Yoegon",
+              "youtubeId": "jSzv1KFi0Jg",
+              "source": "Demostración de las secciones pasaje y golpe del joropo central.",
+              "sourceUrl": "https://www.youtube.com/watch?v=jSzv1KFi0Jg",
+              "language": "es",
+              "artist": "Músicos tradicionales del joropo central"
             }
           ],
           "curationStatus": "curated"
@@ -2821,12 +2827,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Paseo vallenato — ejemplo musical",
-              "channel": "Ejemplo académico de los cuatro aires vallenatos",
-              "youtubeId": "1BB5tzbfkvM",
-              "source": "Artículo académico sobre los aires vallenatos.",
-              "sourceUrl": "https://www.hechoxnosotros.org/_files/ugd/0fbe27_a29713635ae94835ac74ed71cceae62c.pdf",
-              "language": "es"
+              "title": "El Testamento",
+              "channel": "Discos Fuentes Edimusica",
+              "youtubeId": "_zSe2zIxgJc",
+              "source": "Video oficial de Discos Fuentes; paseo compuesto por Rafael Escalona.",
+              "sourceUrl": "https://www.youtube.com/watch?v=_zSe2zIxgJc",
+              "language": "es",
+              "artist": "Bovea y sus Vallenatos"
             }
           ],
           "curationStatus": "curated"
@@ -2838,12 +2845,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Merengue vallenato — ejemplo musical",
-              "channel": "Ejemplo académico de los cuatro aires vallenatos",
-              "youtubeId": "6aAKarIov7c",
-              "source": "Artículo académico sobre los aires vallenatos.",
-              "sourceUrl": "https://www.hechoxnosotros.org/_files/ugd/0fbe27_a29713635ae94835ac74ed71cceae62c.pdf",
-              "language": "es"
+              "title": "La Brasilera",
+              "channel": "Rafael Escalona - Topic",
+              "youtubeId": "H_AOtasBxqY",
+              "source": "Audio distribuido por The Orchard; merengue vallenato compuesto por Rafael Escalona.",
+              "sourceUrl": "https://www.youtube.com/watch?v=H_AOtasBxqY",
+              "language": "es",
+              "artist": "Rafael Escalona"
             }
           ],
           "curationStatus": "curated"
@@ -2855,12 +2863,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Son vallenato — ejemplo musical",
-              "channel": "Ejemplo académico de los cuatro aires vallenatos",
-              "youtubeId": "qHDEj9eYbyQ",
-              "source": "Artículo académico sobre los cuatro aires vallenatos.",
-              "sourceUrl": "https://www.hechoxnosotros.org/_files/ugd/0fbe27_a29713635ae94835ac74ed71cceae62c.pdf",
-              "language": "es"
+              "title": "Alicia Adorada",
+              "channel": "Carlos Vives - Topic",
+              "youtubeId": "9j3oCUtylw4",
+              "source": "Versión de Carlos Vives de la canción de Juancho Polo Valencia.",
+              "sourceUrl": "https://www.youtube.com/watch?v=9j3oCUtylw4",
+              "language": "es",
+              "artist": "Carlos Vives y Juancho Polo Valencia"
             }
           ],
           "curationStatus": "curated"
@@ -2872,12 +2881,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Puya vallenata — ejemplo musical",
-              "channel": "Ejemplo académico de los cuatro aires vallenatos",
-              "youtubeId": "0rMx1iGTm6E",
-              "source": "Artículo académico sobre los cuatro aires vallenatos.",
-              "sourceUrl": "https://www.hechoxnosotros.org/_files/ugd/0fbe27_a29713635ae94835ac74ed71cceae62c.pdf",
-              "language": "es"
+              "title": "La Puya Puya",
+              "channel": "SONOLUX OFICIAL",
+              "youtubeId": "0e-ag88Cocw",
+              "source": "Grabación remasterizada de una puya vallenata.",
+              "sourceUrl": "https://www.youtube.com/watch?v=0e-ag88Cocw",
+              "language": "es",
+              "artist": "Raúl Brito y Egidio Cuadrado"
             }
           ],
           "curationStatus": "curated"
@@ -3383,12 +3393,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Mariachi. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Traditional Mariachi Son",
-              "channel": "Musical examples · Sones of Latin America",
-              "youtubeId": "97Ez0ZZx6iY",
-              "source": "Programa de historia musical de mariachi y sones latinoamericanos.",
-              "sourceUrl": "https://www.wphsorchestra.org/uploads/5/4/1/3/54130443/2020_summit_-_performances-history_videos.pdf",
-              "language": "en"
+              "title": "El llano grande — son jalisciense tradicional",
+              "channel": "Jose Gabriel",
+              "youtubeId": "bbK3tNVgdPg",
+              "source": "Registro de son jalisciense con violín, guitarra de golpe, arpa, vihuela y guitarrón.",
+              "sourceUrl": "https://www.youtube.com/watch?v=bbK3tNVgdPg",
+              "language": "en",
+              "artist": "Músicos tradicionales de Cocula"
             }
           ],
           "curationStatus": "curated"
@@ -3846,12 +3857,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Méringue haitiana. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Haïti Chérie — Méringue",
+              "title": "Haïtí Chérie",
               "channel": "Ti Band L'avenir",
               "youtubeId": "21SbauKy_fA",
-              "source": "Grabación identificada por el distribuidor como méringue haitiana.",
+              "source": "Grabación de méringue haitiana.",
               "sourceUrl": "https://www.youtube.com/watch?v=21SbauKy_fA",
-              "language": "fr"
+              "language": "fr",
+              "artist": "Ti Band L'avenir"
             }
           ],
           "curationStatus": "curated"
@@ -3930,12 +3942,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Variante del punto cubano basada en una melodía de compás estable. Puede presentarse en clave o cruzado y sostiene el canto de décimas aprendidas o improvisadas.",
           "videos": [
             {
-              "title": "El Indio Naborí — Punto cubano",
+              "title": "El Indio Naborí — Cuba (Punto cubano)",
               "channel": "VintageMusicFm",
-              "youtubeId": "UI2NFbGnsqU",
-              "source": "Ejemplo de punto cubano y canto guajiro referenciado en material académico sobre la décima.",
-              "sourceUrl": "https://cher.unistra.fr/websites/lge/Recherche/CHER/Documents/Colloques-Seminaires-Journees_d_etudes/PPT_Decimas.pdf",
-              "language": "es"
+              "youtubeId": "8IfeWdzF7DE",
+              "source": "Grabación de punto cubano documentada en material académico sobre la décima.",
+              "sourceUrl": "https://www.youtube.com/watch?v=8IfeWdzF7DE",
+              "language": "es",
+              "artist": "El Indio Naborí"
             }
           ],
           "curationStatus": "curated",
@@ -4375,12 +4388,13 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "A pila el arroz — María Mulata",
-              "channel": "María Mulata",
-              "youtubeId": "yj2IPMXfe08",
-              "source": "Material pedagógico colombiano sobre músicas tradicionales.",
-              "sourceUrl": "https://colombiaaprende.edu.co/sites/default/files/files_public/2021-08/Cartilla_Pedagoogica_Maria_Mulata.pdf",
-              "language": "es"
+              "title": "Bullerengue para sanar",
+              "channel": "Ministerio de las Culturas, las Artes y los Saberes",
+              "youtubeId": "e3uwekDGczA",
+              "source": "Registro institucional sobre bullerengue sentao y su función comunitaria.",
+              "sourceUrl": "https://www.youtube.com/watch?v=e3uwekDGczA",
+              "language": "es",
+              "artist": "Pabla Flores"
             }
           ],
           "curationStatus": "curated"
@@ -5675,12 +5689,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Coco. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Roda de ritmos — O Coco de Roda",
-              "channel": "Secult PE",
-              "youtubeId": "wv9v8xmfBY4",
-              "source": "Catálogo de Patrimônio Vivo de Pernambuco; registro de mestres e mestras do coco.",
-              "sourceUrl": "https://fliphtml5.com/rabfh/haku/Catalogo_PV_2016-2021/",
-              "language": "pt-BR"
+              "title": "Samba de Coco — Mestra Severina Lopes",
+              "channel": "Samba de Coco Irmãs Lopes OFICIAL",
+              "youtubeId": "HjpaTZmQztI",
+              "source": "Registro del grupo tradicional de Mestra Severina Lopes.",
+              "sourceUrl": "https://www.youtube.com/watch?v=HjpaTZmQztI",
+              "language": "pt-BR",
+              "artist": "Samba de Coco Irmãs Lopes"
             },
             {
               "title": "Mestre Assis Calixto — Coco de Roda",
@@ -5700,12 +5715,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Coco. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Northeastern poets — Improvised impromptu poetry (Coco de Embolada)",
+              "title": "Geovane e Pena Branca na praça",
               "channel": "Amigos da Embolada",
               "youtubeId": "VFiY4ceKmOg",
-              "source": "Explicación y demostración de coco de embolada, improvisación poética acompañada por pandeiro.",
+              "source": "Demostración de coco de embolada e improvisación poética.",
               "sourceUrl": "https://www.youtube.com/watch?v=VFiY4ceKmOg",
-              "language": "en"
+              "language": "en",
+              "artist": "Geovane e Pena Branca"
             }
           ],
           "curationStatus": "curated"
