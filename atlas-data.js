@@ -2826,11 +2826,11 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "Por mi ceguedad",
+              "title": "Miénteme",
               "artist": "Olga Guillot",
               "youtubeId": "FLJmb8lNOyE",
               "sourceUrl": "https://www.youtube.com/watch?v=FLJmb8lNOyE",
-              "source": "Olga Guillot · interpretación de Miénteme, composición de Chamaco Domínguez",
+              "source": "Olga Guillot · interpretación del bolero Miénteme, de Chamaco Domínguez",
               "language": "es"
             },
             {
