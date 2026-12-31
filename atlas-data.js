@@ -4323,7 +4323,59 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "translations": {
+            "en": {
+              "name": "Instrumental tango",
+              "description": "An instrumental branch of tango centred on the dialogue among bandoneon, piano, violins and double bass, for both dancing and attentive listening.",
+              "history": "Instrumental tango foregrounds the dialogue among bandoneon, piano, violins and double bass. Its development is linked to the small ensembles and typical orchestras that defined different periods of Rioplatense tango. Instrumental music also sustains social dancing and concert listening.",
+              "origin": "Buenos Aires and Montevideo, in the Río de la Plata basin.",
+              "evolution": "Early ensembles evolved into sextets and typical orchestras; during the twentieth century, concert arrangements and instrumental renewals expanded tango’s language.",
+              "characteristics": "Marked rhythms and rubato, dynamic contrasts, instrumental melodies, syncopation and tempo changes according to dance or listening style.",
+              "instruments": "Bandoneon, violin, piano, double bass and guitar; some projects add viola, cello and other instruments.",
+              "roots": "Milonga, habanera, Afro-Rioplatense traditions and urban immigrant music."
+            },
+            "it": {
+              "name": "Tango strumentale",
+              "description": "Una corrente strumentale del tango, incentrata sul dialogo tra bandoneón, pianoforte, violini e contrabbasso, sia per il ballo sia per l’ascolto.",
+              "history": "Il tango strumentale mette in primo piano il dialogo tra bandoneón, pianoforte, violini e contrabbasso. Il suo sviluppo è legato ai piccoli gruppi e alle orchestre tipiche che hanno definito le diverse epoche del tango rioplatense. La musica strumentale sostiene sia il ballo sociale sia l’ascolto da concerto.",
+              "origin": "Buenos Aires e Montevideo, nel bacino del Río de la Plata.",
+              "evolution": "I primi gruppi si evolsero in sestetti e orchestre tipiche; nel XX secolo gli arrangiamenti da concerto e i rinnovamenti strumentali ampliarono il linguaggio del tango.",
+              "characteristics": "Ritmi marcati e rubato, contrasti dinamici, melodie strumentali, sincopi e variazioni di tempo secondo lo stile e la funzione di ballo o ascolto.",
+              "instruments": "Bandoneón, violino, pianoforte, contrabbasso e chitarra; alcune proposte aggiungono viola, violoncello e altri strumenti.",
+              "roots": "Milonga, habanera, tradizioni afro-rioplatensi e musiche urbane dell’immigrazione."
+            },
+            "fr": {
+              "name": "Tango instrumental",
+              "description": "Une branche instrumentale du tango, centrée sur le dialogue entre bandonéon, piano, violons et contrebasse, pour la danse comme pour l’écoute.",
+              "history": "Le tango instrumental met au premier plan le dialogue entre bandonéon, piano, violons et contrebasse. Son développement est lié aux petits ensembles et aux orchestres typiques qui ont défini les différentes périodes du tango rioplatense. La musique instrumentale accompagne aussi bien la danse sociale que l’écoute de concert.",
+              "origin": "Buenos Aires et Montevideo, dans le bassin du Río de la Plata.",
+              "evolution": "Les premiers ensembles ont évolué vers des sextets et des orchestres typiques ; au XXe siècle, les arrangements de concert et les renouvellements instrumentaux ont élargi le langage du tango.",
+              "characteristics": "Rythmes marqués et rubato, contrastes dynamiques, mélodies instrumentales, syncopes et variations de tempo selon la danse ou l’écoute.",
+              "instruments": "Bandonéon, violon, piano, contrebasse et guitare ; certains projets ajoutent alto, violoncelle et d’autres instruments.",
+              "roots": "Milonga, habanera, traditions afro-rioplatenses et musiques urbaines de l’immigration."
+            },
+            "pt-BR": {
+              "name": "Tango instrumental",
+              "description": "Vertente instrumental do tango, centrada no diálogo entre bandoneón, piano, violinos e contrabaixo, tanto para dançar quanto para ouvir atentamente.",
+              "history": "O tango instrumental coloca em primeiro plano o diálogo entre bandoneón, piano, violinos e contrabaixo. Seu desenvolvimento está ligado aos pequenos conjuntos e às orquestras típicas que definiram diferentes épocas do tango rioplatense. A música instrumental também sustenta a dança social e a escuta em concerto.",
+              "origin": "Buenos Aires e Montevidéu, na bacia do Río de la Plata.",
+              "evolution": "Os primeiros conjuntos evoluíram para sextetos e orquestras típicas; durante o século XX, arranjos de concerto e renovações instrumentais ampliaram a linguagem do tango.",
+              "characteristics": "Ritmos marcados e rubato, contrastes dinâmicos, melodias instrumentais, síncopes e mudanças de andamento conforme a função de dança ou escuta.",
+              "instruments": "Bandoneón, violino, piano, contrabaixo e violão; alguns projetos acrescentam viola, violoncelo e outros instrumentos.",
+              "roots": "Milonga, habanera, tradições afro-rioplatenses e músicas urbanas de imigração."
+            },
+            "de": {
+              "name": "Instrumentaler Tango",
+              "description": "Ein instrumentaler Zweig des Tango, der den Dialog zwischen Bandoneon, Klavier, Violinen und Kontrabass in den Mittelpunkt stellt – zum Tanzen und zum konzentrierten Zuhören.",
+              "history": "Instrumentaler Tango stellt das Zusammenspiel von Bandoneon, Klavier, Violinen und Kontrabass in den Vordergrund. Seine Entwicklung hängt mit kleinen Ensembles und typischen Orchestern zusammen, die verschiedene Epochen des Río-de-la-Plata-Tango prägten. Instrumentalmusik trägt sowohl den Gesellschaftstanz als auch das Konzert-Hören.",
+              "origin": "Buenos Aires und Montevideo im Río-de-la-Plata-Becken.",
+              "evolution": "Frühe Ensembles entwickelten sich zu Sextetten und typischen Orchestern; im 20. Jahrhundert erweiterten Konzertarrangements und instrumentale Erneuerungen die Sprache des Tango.",
+              "characteristics": "Markante Rhythmen und Rubato, dynamische Kontraste, instrumentale Melodien, Synkopen und Tempowechsel je nach Tanz- oder Hörfunktion.",
+              "instruments": "Bandoneon, Violine, Klavier, Kontrabass und Gitarre; manche Projekte ergänzen Viola, Cello und weitere Instrumente.",
+              "roots": "Milonga, Habanera, afro-rioplatensische Traditionen und urbane Einwanderungsmusik."
+            }
+          }
         },
         {
           "id": "milonga-rioplatense",
@@ -4433,7 +4485,59 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "translations": {
+            "en": {
+              "name": "Rioplatense milonga",
+              "description": "A musical and dance family from the Río de la Plata, linked to payada, criollo song and the historical development of tango.",
+              "history": "Rioplatense milonga is a musical and dance tradition connected to the popular culture of Argentina and Uruguay. It shares a cultural territory with tango while retaining its own forms of singing, accompaniment and dance. In everyday usage, milonga also names the social gathering where tango and milonga are danced.",
+              "origin": "The Río de la Plata region, especially rural and urban areas of Argentina and Uruguay.",
+              "evolution": "Milonga preceded and interacted with tango; its rural and urban forms evolved through guitar, singing and dance repertoires and remain present in contemporary milongas.",
+              "characteristics": "A lively or measured pulse depending on the variant; guitar or ensemble accompaniment; décimas and other poetic forms in sung milonga; dance patterns of its own.",
+              "instruments": "Guitar, voice, piano, bandoneon, violin and double bass, depending on the tradition and arrangement.",
+              "roots": "Payada, criollo song, habanera and Afro-Rioplatense musical practices; exact origins and relationships remain subjects of historical debate."
+            },
+            "it": {
+              "name": "Milonga rioplatense",
+              "description": "Famiglia musicale e di danza del Río de la Plata, legata alla payada, al canto criollo e allo sviluppo storico del tango.",
+              "history": "La milonga rioplatense è una tradizione musicale e di danza legata alla cultura popolare di Argentina e Uruguay. Condivide un territorio culturale con il tango ma conserva forme proprie di canto, accompagnamento e danza. Nell’uso quotidiano, milonga indica anche l’incontro sociale in cui si ballano tango e milonga.",
+              "origin": "Regione del Río de la Plata, soprattutto le aree rurali e urbane di Argentina e Uruguay.",
+              "evolution": "La milonga precedette e dialogò con il tango; le sue forme rurali e urbane si svilupparono in repertori di chitarra, canto e danza e sono ancora presenti nelle milonghe contemporanee.",
+              "characteristics": "Pulsazione vivace o misurata secondo la variante; accompagnamento di chitarra o gruppo; décimas e altre forme poetiche nella milonga cantata; schemi di danza propri.",
+              "instruments": "Chitarra, voce, pianoforte, bandoneón, violino e contrabbasso secondo la tradizione e l’arrangiamento.",
+              "roots": "Payada, canto criollo, habanera e pratiche musicali afro-rioplatensi; origini e relazioni precise sono ancora oggetto di dibattito storico."
+            },
+            "fr": {
+              "name": "Milonga rioplatense",
+              "description": "Famille musicale et dansée du Río de la Plata, liée à la payada, au chant criollo et au développement historique du tango.",
+              "history": "La milonga rioplatense est une tradition musicale et dansée liée à la culture populaire de l’Argentine et de l’Uruguay. Elle partage un territoire culturel avec le tango tout en conservant ses propres formes de chant, d’accompagnement et de danse. Dans l’usage courant, milonga désigne aussi la rencontre sociale où l’on danse le tango et la milonga.",
+              "origin": "Région du Río de la Plata, notamment les zones rurales et urbaines d’Argentine et d’Uruguay.",
+              "evolution": "La milonga a précédé le tango et a dialogué avec lui ; ses formes rurales et urbaines ont évolué dans des répertoires de guitare, de chant et de danse, toujours présents dans les milongas contemporaines.",
+              "characteristics": "Pulsation vive ou mesurée selon la variante ; accompagnement de guitare ou d’ensemble ; décimas et autres formes poétiques dans la milonga chantée ; pas de danse propres.",
+              "instruments": "Guitare, voix, piano, bandonéon, violon et contrebasse selon la tradition et l’arrangement.",
+              "roots": "Payada, chanson criolla, habanera et pratiques musicales afro-rioplatenses ; les origines et relations exactes restent débattues par les historiens."
+            },
+            "pt-BR": {
+              "name": "Milonga rioplatense",
+              "description": "Família musical e de dança do Río de la Plata, ligada à payada, ao canto criollo e ao desenvolvimento histórico do tango.",
+              "history": "A milonga rioplatense é uma tradição musical e de dança ligada à cultura popular da Argentina e do Uruguai. Compartilha um território cultural com o tango, mas mantém formas próprias de canto, acompanhamento e dança. No uso cotidiano, milonga também nomeia o encontro social em que se dança tango e milonga.",
+              "origin": "Região do Río de la Plata, especialmente as áreas rurais e urbanas da Argentina e do Uruguai.",
+              "evolution": "A milonga antecedeu e dialogou com o tango; suas formas rurais e urbanas evoluíram em repertórios de violão, canto e dança e continuam presentes nas milongas contemporâneas.",
+              "characteristics": "Pulso vivo ou moderado conforme a variante; acompanhamento de violão ou conjunto; décimas e outras formas poéticas na milonga cantada; padrões próprios de dança.",
+              "instruments": "Violão, voz, piano, bandoneón, violino e contrabaixo, conforme a tradição e o arranjo.",
+              "roots": "Payada, canção criolla, habanera e práticas musicais afro-rioplatenses; as origens e relações exatas continuam em debate histórico."
+            },
+            "de": {
+              "name": "Rioplatensische Milonga",
+              "description": "Eine Musik- und Tanzfamilie aus dem Río de la Plata, verbunden mit Payada, Criollo-Lied und der historischen Entwicklung des Tango.",
+              "history": "Rioplatensische Milonga ist eine Musik- und Tanztradition der populären Kultur Argentiniens und Uruguays. Sie teilt einen Kulturraum mit dem Tango, bewahrt aber eigene Formen des Gesangs, der Begleitung und des Tanzes. Im alltäglichen Sprachgebrauch bezeichnet Milonga auch das gesellschaftliche Treffen, bei dem Tango und Milonga getanzt werden.",
+              "origin": "Die Río-de-la-Plata-Region, besonders ländliche und städtische Gebiete Argentiniens und Uruguays.",
+              "evolution": "Milonga ging dem Tango voraus und stand mit ihm im Austausch; ihre ländlichen und städtischen Formen entwickelten sich in Gitarren-, Gesangs- und Tanzrepertoires weiter und sind in heutigen Milongas präsent.",
+              "characteristics": "Je nach Variante lebhafter oder gemessener Puls; Gitarren- oder Ensemblebegleitung; Décimas und andere poetische Formen in der gesungenen Milonga; eigene Tanzmuster.",
+              "instruments": "Gitarre, Gesang, Klavier, Bandoneon, Violine und Kontrabass je nach Tradition und Arrangement.",
+              "roots": "Payada, Criollo-Lied, Habanera und afro-rioplatensische Musikpraktiken; genaue Ursprünge und Beziehungen bleiben Gegenstand historischer Debatten."
+            }
+          }
         },
         {
           "id": "tango-nuevo",
