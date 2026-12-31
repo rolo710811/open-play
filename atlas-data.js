@@ -1453,6 +1453,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Canal del creador; repertorio de merengue típico.",
               "language": "es",
               "sourceUrl": "https://www.youtube.com/watch?v=lSBkfKaV94w"
+            },
+            {
+              "title": "La Chiflera",
+              "artist": "Fefita La Grande",
+              "channel": "Fefita La Grande - Topic",
+              "youtubeId": "CJ9PlSR4EYQ",
+              "source": "Grabación distribuida por The Orchard Enterprises; pieza emblemática del repertorio de Fefita La Grande.",
+              "sourceUrl": "https://www.youtube.com/watch?v=CJ9PlSR4EYQ",
+              "language": "es"
+            },
+            {
+              "title": "Pero Dime",
+              "artist": "Yovanny Polanco",
+              "channel": "Geovanny Polanco - Topic",
+              "youtubeId": "TDjXUv_BUK0",
+              "source": "Grabación distribuida por Symphonic Distribution; repertorio de merengue típico contemporáneo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=TDjXUv_BUK0",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -1479,7 +1497,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://folkways.si.edu/merengue-tipico-from-the-dominican-republic/world/music/album/smithsonian"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "youtube-links-partially-verified",
+          "verificationNote": "Los enlaces añadidos en esta revisión devolvieron metadatos válidos de YouTube oEmbed y HTTP 200 en el endpoint /embed. Esto no garantiza reproducción en todos los países ni autorización de inserción; queda pendiente la prueba real dentro de la página."
         },
         {
           "id": "merengue-de-orquesta",
