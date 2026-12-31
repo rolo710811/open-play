@@ -336,34 +336,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=1LqsLN8AGYg"
             },
             {
-              "title": "Pachanga en Changa",
+              "title": "Son de pachanga",
               "artist": "Charlie Palmieri",
               "language": "es",
               "source": "YouTube",
               "youtubeId": "hVgFLSzBJwk",
-              "sourceUrl": "https://www.youtube.com/watch?v=hVgFLSzBJwk"
+              "sourceUrl": "https://youtu.be/hVgFLSzBJwk"
             },
             {
-              "title": "Pachanga with Joe Cuba",
+              "title": "Pachanga brava",
               "artist": "Joe Cuba Sextet",
               "language": "es",
               "source": "YouTube",
               "youtubeId": "fDJ1ApJDk9U",
-              "sourceUrl": "https://www.youtube.com/watch?v=fDJ1ApJDk9U"
+              "sourceUrl": "https://youtu.be/fDJ1ApJDk9U"
             },
             {
-              "title": "Pachanga a la charanga",
+              "title": "Portero, suba y dígale",
               "artist": "Orquesta Aragón",
               "language": "es",
               "source": "YouTube",
               "youtubeId": "vFXnSQkxivU",
-              "sourceUrl": "https://www.youtube.com/watch?v=vFXnSQkxivU"
+              "sourceUrl": "https://youtu.be/vFXnSQkxivU"
             },
             {
-              "title": "Pachanga",
-              "artist": "Alegre All-Stars",
+              "title": "A bailar pachanga",
+              "artist": "Tito Rodríguez y La Playa Sextet",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "2UJaifXgeQI",
+              "sourceUrl": "https://youtu.be/2UJaifXgeQI"
             }
           ],
           "playlistStatus": "editorial-diversification-video-verification-in-progress"
