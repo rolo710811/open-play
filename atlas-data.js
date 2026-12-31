@@ -594,10 +594,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Locos por mi Habana",
-              "artist": "Manolito Simonet y su Trabuco",
+              "artist": "Manolito Simonet y Su Trabuco",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Locos%20por%20mi%20Habana%20Manolito%20Simonet%20y%20su%20Trabuco"
+              "sourceUrl": "https://www.youtube.com/watch?v=882EIKDUQE4",
+              "youtubeId": "882EIKDUQE4"
             },
             {
               "title": "La bomba soy yo",
