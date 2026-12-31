@@ -2415,7 +2415,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "sanjuanito-tradicional",
           "name": "Sanjuanito tradicional",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Sanjuanito. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma comunitaria del sanjuanito interpretada en fiestas indígenas y celebraciones del calendario andino, especialmente Inti Raymi y San Juan.",
           "videos": [
             {
               "title": "Sanjuanito ecuatoriano — Baile tradicional",
@@ -2426,13 +2426,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El sanjuanito tradicional está ligado a comunidades indígenas de Imbabura y Otavalo y a fiestas agrícolas y ceremoniales. Sus melodías breves y repetitivas acompañan bailes colectivos en círculo o espiral y expresan continuidad comunitaria y relación con el territorio.",
+          "origin": "Comunidades indígenas de Imbabura y Otavalo, en la Sierra norte del Ecuador.",
+          "evolution": "Se ha transmitido oralmente en fiestas y reuniones comunitarias. La práctica convive con versiones escénicas y grabadas, pero mantiene formatos locales de flautas y tambor que no deben confundirse con arreglos folklóricos modernos.",
+          "characteristics": "Melodías cortas y heterofónicas, patrones binarios, baile colectivo circular y frases repetidas que facilitan la participación de toda la comunidad.",
+          "instruments": "Flautas de carrizo macho y hembra, tambor y, según la comunidad, rondín, guitarra o acordeón.",
+          "roots": "Tradiciones indígenas andinas, fiestas del calendario agrícola, Inti Raymi y procesos locales de mestizaje.",
+          "sources": [
+            {
+              "title": "La música nacional en el Ecuador",
+              "publisher": "Ketty Wong · Universidad Nacional de Loja",
+              "url": "https://unl.edu.ec/sites/default/files/archivo/2021-02/MEMORIAS%20JOIM%202020%20%28a%29.pdf"
+            },
+            {
+              "title": "Sanjuanitos tradicionales del Ecuador",
+              "publisher": "Discos Fénix · grabación histórica",
+              "url": "https://www.youtube.com/watch?v=IJH5GnFsdVE"
+            }
+          ]
         },
         {
           "id": "sanjuanito-de-banda",
           "name": "Sanjuanito de banda",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Sanjuanito. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Adaptación del sanjuanito a bandas populares y formatos de viento, con arreglos instrumentales y repertorio de fiestas públicas.",
           "videos": [
             {
               "title": "Sanjuanitos y pasacalles — Banda La Otra Dimensión, Diablada Pillareña 2026",
@@ -2443,7 +2461,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El sanjuanito de banda surgió al trasladarse melodías y patrones comunitarios a bandas de viento y agrupaciones de baile. La adaptación refleja el diálogo entre las comunidades indígenas, las fiestas urbanas y las bandas municipales y populares.",
+          "origin": "Sierra ecuatoriana, especialmente Imbabura y otras provincias andinas donde las bandas acompañan fiestas y procesiones.",
+          "evolution": "La banda amplió el volumen, la instrumentación y el alcance del repertorio, incorporando arreglos para metales y percusión. Las versiones de banda conviven con el sanjuanito tradicional de flautas y tambor.",
+          "characteristics": "Melodías reconocibles y repetitivas, compás de danza, arreglos de metales y secciones instrumentales pensadas para el baile colectivo y los desfiles.",
+          "instruments": "Trompetas, trombones, clarinetes, saxofones, tubas, bombo, platillos y redoblante.",
+          "roots": "Sanjuanito indígena, prácticas de banda municipal y de pueblo, fiestas de San Juan e Inti Raymi.",
+          "sources": [
+            {
+              "title": "La música nacional en el Ecuador",
+              "publisher": "Ketty Wong · Universidad Nacional de Loja",
+              "url": "https://unl.edu.ec/sites/default/files/archivo/2021-02/MEMORIAS%20JOIM%202020%20%28a%29.pdf"
+            },
+            {
+              "title": "Sanjuanitos tradicionales del Ecuador",
+              "publisher": "Discos Fénix · grabación histórica",
+              "url": "https://www.youtube.com/watch?v=IJH5GnFsdVE"
+            }
+          ]
         }
       ],
       "history": "El sanjuanito es una tradición musical y de danza del Ecuador andino, estrechamente vinculada a comunidades indígenas, especialmente de Imbabura y Otavalo. Se practica en fiestas del calendario agrícola y ceremonial, entre ellas el Inti Raymi y las celebraciones de San Juan. Sus melodías y danzas reflejan procesos históricos de continuidad indígena y mestizaje; por eso existen repertorios y estilos diferentes según comunidad, contexto y músicos.",
@@ -2610,7 +2646,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "chacarera-simple",
           "name": "Chacarera simple",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Chacarera. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante de chacarera con una estructura coreográfica y musical más breve que la doble, interpretada en reuniones y peñas del folclore argentino.",
           "videos": [
             {
               "title": "Horacio Banegas — Mensaje de Chacarera (Live)",
@@ -2621,13 +2657,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La chacarera simple es una de las formas tradicionales más difundidas del repertorio santiagueño. Su estructura breve permite alternar introducción, estrofas, estribillo y secciones de danza, con espacio para zapateo y zarandeo.",
+          "origin": "Santiago del Estero y el noroeste argentino, dentro de la tradición criolla regional.",
+          "evolution": "Se difundió desde reuniones rurales y fiestas locales a peñas, festivales y grabaciones nacionales. Compositores y conjuntos modernos han ampliado los arreglos sin abandonar su patrón de danza.",
+          "characteristics": "Forma más breve, secciones instrumentales y cantadas alternadas, ritmo de chacarera, vueltas y zapateo de pareja suelta.",
+          "instruments": "Guitarra, bombo legüero, voz y, en arreglos contemporáneos, violín, bajo y piano.",
+          "roots": "Danzas criollas del noroeste argentino, copla y canción campesina, prácticas de zapateo y zarandeo.",
+          "sources": [
+            {
+              "title": "Chacarera",
+              "publisher": "Argentina.gob.ar · Patrimonio Cultural Inmaterial",
+              "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/santiago-del-estero/chacarera"
+            },
+            {
+              "title": "¿Cuáles son las danzas típicas de la Argentina?",
+              "publisher": "Cultura · Argentina.gob.ar",
+              "url": "https://cultura.gob.ar/que-conocemos-acerca-de-nuestras-danzas-8433/"
+            }
+          ]
         },
         {
           "id": "chacarera-doble",
           "name": "Chacarera doble",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Chacarera. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante de mayor extensión que la chacarera simple, con repetición y desarrollo ampliado de sus secciones musicales y coreográficas.",
           "videos": [
             {
               "title": "Chacarera doble — Semilla de Chacarera",
@@ -2638,13 +2692,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La chacarera doble conserva el patrón rítmico y la lógica de baile de la simple, pero amplía el recorrido musical mediante repeticiones y secciones más extensas. Su forma permite mayor desarrollo instrumental y coreográfico.",
+          "origin": "Santiago del Estero y circuitos folclóricos del noroeste argentino.",
+          "evolution": "La chacarera doble se consolidó en repertorios de conjuntos, peñas y festivales durante el siglo XX. Sus arreglos pueden incorporar introducciones instrumentales, solos y variaciones sin alterar el carácter de danza.",
+          "characteristics": "Mayor duración que la simple, repetición de partes, desarrollo de estribillos y secciones instrumentales, con vueltas, zapateo y zarandeo.",
+          "instruments": "Guitarra, bombo legüero, violín y voces; en versiones modernas se añaden bajo, piano y otros instrumentos.",
+          "roots": "Chacarera tradicional, danzas criollas del noroeste argentino y repertorios de baile campesino.",
+          "sources": [
+            {
+              "title": "Chacarera",
+              "publisher": "Argentina.gob.ar · Patrimonio Cultural Inmaterial",
+              "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/santiago-del-estero/chacarera"
+            },
+            {
+              "title": "¿Cuáles son las danzas típicas de la Argentina?",
+              "publisher": "Cultura · Argentina.gob.ar",
+              "url": "https://cultura.gob.ar/que-conocemos-acerca-de-nuestras-danzas-8433/"
+            }
+          ]
         },
         {
           "id": "gato-argentino",
           "name": "Gato argentino",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Chacarera. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Danza criolla de pareja suelta y ágil, emparentada con la chacarera y extendida por distintas regiones de Argentina.",
           "videos": [
             {
               "title": "Gato — Danza folklórica argentina",
@@ -2663,7 +2735,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El gato argentino pertenece a la familia de danzas criollas de pareja suelta que circularon por el territorio argentino durante los siglos XIX y XX. Se relaciona con la chacarera por su patrón rítmico y su coreografía de vueltas, zapateo y zarandeo, aunque mantiene una forma propia.",
+          "origin": "Tradición criolla del centro y noroeste argentino, con variantes regionales.",
+          "evolution": "El gato se difundió en ámbitos rurales, salones populares, peñas y escenarios folklóricos. Sus variantes regionales mantienen diferencias de tempo, coplas y figuras de baile.",
+          "characteristics": "Danza vivaz de pareja suelta, con vueltas, giros, zapateo y zarandeo; estructura musical breve y repetitiva.",
+          "instruments": "Guitarra, bombo legüero, violín y voz.",
+          "roots": "Danzas criollas rioplatenses y del interior argentino, repertorio de guitarra y copla campesina.",
+          "sources": [
+            {
+              "title": "Chacarera",
+              "publisher": "Argentina.gob.ar · Patrimonio Cultural Inmaterial",
+              "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/santiago-del-estero/chacarera"
+            },
+            {
+              "title": "¿Cuáles son las danzas típicas de la Argentina?",
+              "publisher": "Cultura · Argentina.gob.ar",
+              "url": "https://cultura.gob.ar/que-conocemos-acerca-de-nuestras-danzas-8433/"
+            }
+          ]
         }
       ],
       "history": "La chacarera es una danza, un ritmo y una forma de canción folclórica asociada especialmente a Santiago del Estero y al noroeste argentino. Su historia se transmite en prácticas comunitarias, peñas, reuniones familiares y festividades. Sus orígenes exactos no están completamente establecidos; la tradición combina elementos criollos y regionales y forma parte de la identidad cultural santiagueña.",
@@ -2698,7 +2788,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "llamadas",
           "name": "Llamadas",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Candombe. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Desfile colectivo de comparsas de candombe en el que las cuerdas de tambores recorren los barrios y dialogan con el baile y el canto.",
           "videos": [
             {
               "title": "Uruguayan Candombe: History, neighborhood rhythms, and the art of the drum",
@@ -2709,13 +2799,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "Las llamadas surgieron de prácticas comunitarias afro-uruguayas en Montevideo, donde los tambores y las comparsas convocaban a vecinos y familias. Los desfiles se convirtieron en una forma de memoria, identidad barrial y presencia pública de las comunidades afrodescendientes.",
+          "origin": "Barrios Sur, Palermo y Cordón de Montevideo, Uruguay.",
+          "evolution": "Las llamadas pasaron de reuniones barriales y celebraciones comunitarias a desfiles organizados y concursos públicos. Las comparsas mantienen estilos de toque y señas propias, y la tradición se ha expandido a otras ciudades y a la diáspora.",
+          "characteristics": "Cuerdas de tambores chico, repique y piano, marcha colectiva, bailarines, estandartes y personajes tradicionales; cada barrio conserva su fraseo y carácter.",
+          "instruments": "Tambor chico, repique y piano, además de banderas, estandartes y accesorios de comparsa.",
+          "roots": "Tradiciones afro-uruguayas, sociedades de negros y lubolos, memoria de los barrios y prácticas comunitarias de tambor.",
+          "sources": [
+            {
+              "title": "El candombe y su espacio sociocultural: una práctica comunitaria",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/el-candombe-y-su-espacio-sociocultural-una-practica-comunitaria-00182"
+            }
+          ]
         },
         {
           "id": "comparsa",
           "name": "Comparsa",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Candombe. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Agrupación comunitaria que organiza el desfile de candombe con tambores, bailarines, personajes, estandartes y dirección musical.",
           "videos": [
             {
               "title": "La Melaza — Llamadas por el Día del Candombe 2015",
@@ -2727,13 +2830,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Comparsa La Melaza"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "Las comparsas se consolidaron como agrupaciones de sociabilidad y representación afro-uruguaya. Articulan familias, barrios, músicos y bailarines y transmiten repertorios, formas de desfile, vestuario y estilos de tambor.",
+          "origin": "Montevideo y comunidades afro-uruguayas de Uruguay.",
+          "evolution": "Las comparsas pasaron de asociaciones barriales a agrupaciones reconocidas en las llamadas y en el carnaval. Su organización y repertorio se transmiten entre generaciones y se han adaptado a nuevos espacios urbanos.",
+          "characteristics": "Desfile con cuerda de tambores, bailarines, gramilleros, escoberos, mama vieja, estandartes y banderas; la comparsa es una unidad social y musical, no solo una banda.",
+          "instruments": "Tambores chico, repique y piano; estandartes, banderas y elementos coreográficos.",
+          "roots": "Asociacionismo afro-uruguayo, candombe barrial, llamadas y memoria comunitaria.",
+          "sources": [
+            {
+              "title": "El candombe y su espacio sociocultural: una práctica comunitaria",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/el-candombe-y-su-espacio-sociocultural-una-practica-comunitaria-00182"
+            }
+          ]
         },
         {
           "id": "cuerda-de-tambores",
           "name": "Cuerda de tambores",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Candombe. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Conjunto de tambores de candombe que ejecuta patrones complementarios y define el sonido de las llamadas y las reuniones barriales.",
           "videos": [
             {
               "title": "Cuerda de Tambores — Alejandro Luzardo & La Candombera",
@@ -2744,7 +2860,20 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La cuerda de tambores es el núcleo musical del candombe. Sus tres tambores cumplen funciones diferentes y se combinan en un tejido polirrítmico que acompaña el desplazamiento, el baile y la improvisación.",
+          "origin": "Comunidades afro-uruguayas de Montevideo, con estilos barriales desarrollados en Sur, Palermo y Cordón.",
+          "evolution": "La cuerda pasó de pequeños grupos de tambor a grandes formaciones de comparsa. Los estilos de toque se han transmitido por familias y maestros, con diferencias entre barrios y generaciones.",
+          "characteristics": "Interacción de chico, repique y piano; patrón constante, llamadas, respuestas e improvisación del repique. La afinación y el fraseo cambian según el barrio.",
+          "instruments": "Tambor chico, tambor repique y tambor piano, construidos tradicionalmente en madera y cuero.",
+          "roots": "Tradiciones africanas y afro-rioplatenses, percusión comunitaria y prácticas de llamada y respuesta.",
+          "sources": [
+            {
+              "title": "El candombe y su espacio sociocultural: una práctica comunitaria",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/el-candombe-y-su-espacio-sociocultural-una-practica-comunitaria-00182"
+            }
+          ]
         }
       ],
       "sources": [
@@ -2775,7 +2904,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "golpe-llanero",
           "name": "Golpe llanero",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma rítmica del joropo llanero con patrones de acompañamiento definidos, coplas y zapateo de gran energía.",
           "videos": [
             {
               "title": "Joropo in Venezuela",
@@ -2795,13 +2924,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Músicos llaneros de Venezuela"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El golpe llanero es una de las formas centrales del joropo de los Llanos colombo-venezolanos. Sus patrones rítmicos organizan el acompañamiento de arpa, cuatro y maracas y ofrecen una base para el canto, la improvisación y el baile.",
+          "origin": "Llanos de Venezuela y Colombia, especialmente Apure, Barinas, Meta y Casanare.",
+          "evolution": "Los golpes se transmitieron en parrandos y fiestas llaneras y luego se difundieron por radio, grabaciones y festivales. Cada golpe conserva un patrón reconocible, aunque los músicos introducen variaciones de interpretación y arreglos.",
+          "characteristics": "Ritmo marcado y enérgico, bajo de arpa, rasgueo sincopado de cuatro, maracas y zapateo; la voz puede narrar o improvisar coplas.",
+          "instruments": "Arpa llanera, cuatro, maracas y voz; en algunas variantes se incorpora bajo.",
+          "roots": "Música llanera, canto de trabajo, copla criolla y prácticas indígenas, africanas y europeas de los Llanos.",
+          "sources": [
+            {
+              "title": "El joropo en Venezuela",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/el-joropo-en-venezuela-02092"
+            }
+          ]
         },
         {
           "id": "pasaje",
           "name": "Pasaje",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante lírica y más pausada del joropo, centrada en melodías cantables y textos de amor, paisaje y memoria llanera.",
           "videos": [
             {
               "title": "La revuelta: pasaje y golpe — Joropo central",
@@ -2813,13 +2955,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Músicos tradicionales del joropo central"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El pasaje se desarrolló como una forma más contemplativa dentro del repertorio llanero. A diferencia de los golpes rápidos, privilegia la melodía y la narración, y suele acompañar letras de amor, nostalgia y paisaje.",
+          "origin": "Llanos de Venezuela y Colombia.",
+          "evolution": "El pasaje ganó popularidad mediante cantantes y compositores del siglo XX y se difundió en radio, discos y festivales. Su formato se adaptó a arreglos de estudio y a nuevas generaciones de música llanera.",
+          "characteristics": "Tempo moderado, melodía lírica, fraseo vocal amplio y acompañamiento de arpa, cuatro y maracas; puede conservar el patrón binario del joropo con un carácter menos explosivo.",
+          "instruments": "Arpa llanera, cuatro, maracas, bajo y voz.",
+          "roots": "Joropo llanero, canción criolla, copla y poesía de los Llanos.",
+          "sources": [
+            {
+              "title": "El joropo en Venezuela",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/el-joropo-en-venezuela-02092"
+            }
+          ]
         },
         {
           "id": "joropo-recio",
           "name": "Joropo recio",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Joropo. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Estilo de interpretación vocal e instrumental de gran energía, con canto potente, improvisación y ejecución virtuosa.",
           "videos": [
             {
               "title": "Recias Llaneras — Joropo venezolano",
@@ -2830,7 +2985,20 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El joropo recio se asocia a la fuerza vocal y al virtuosismo de los intérpretes llaneros. Se expresa en contrapunteos, coplas improvisadas y repertorios de baile, donde el cantante dialoga con músicos y público.",
+          "origin": "Llanos de Venezuela y Colombia, especialmente en encuentros de cantadores y fiestas llaneras.",
+          "evolution": "La radio, los festivales y los concursos de contrapunteo ampliaron su alcance y consolidaron figuras de cantadores y músicos virtuosos. Las grabaciones modernas incorporaron bajo y producción de estudio sin eliminar la improvisación.",
+          "characteristics": "Canto potente, agilidad melódica, improvisación de coplas, golpes rápidos y acompañamiento instrumental de gran intensidad.",
+          "instruments": "Arpa, cuatro, maracas, bajo y voz solista.",
+          "roots": "Contrapunteo llanero, copla, canto de trabajo y tradiciones orales de los Llanos.",
+          "sources": [
+            {
+              "title": "El joropo en Venezuela",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/el-joropo-en-venezuela-02092"
+            }
+          ]
         }
       ],
       "sources": [
@@ -2860,7 +3028,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "paseo-vallenato",
           "name": "Paseo vallenato",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Aire vallenato de carácter narrativo y amplio repertorio, con melodías y patrones de acordeón que acompañan relatos de vida, amor y memoria.",
           "videos": [
             {
               "title": "El Testamento",
@@ -2872,13 +3040,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Bovea y sus Vallenatos"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El paseo es uno de los cuatro aires tradicionales del vallenato y se convirtió en una forma central para narrar historias y experiencias de la región del Magdalena Grande. Su carácter flexible permitió composiciones extensas, relatos de personajes y crónicas de la vida cotidiana.",
+          "origin": "Magdalena Grande, especialmente Cesar, La Guajira y Magdalena, Colombia.",
+          "evolution": "El paseo pasó de parrandas y transmisiones orales a grabaciones comerciales, festivales y repertorios nacionales. Con el acordeón, la caja y la guacharaca se convirtió en el aire más difundido del vallenato tradicional.",
+          "characteristics": "Compás binario, fraseo melódico amplio, canto narrativo y estructura flexible; el acordeón desarrolla melodías mientras caja y guacharaca sostienen el pulso.",
+          "instruments": "Acordeón diatónico, caja vallenata, guacharaca y voz.",
+          "roots": "Cantos de vaquería, relato oral campesino, poesía popular, sones y tradiciones musicales del Caribe colombiano.",
+          "sources": [
+            {
+              "title": "El vallenato, música tradicional de la región del Magdalena Grande",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/musica-vallenata-tradicional-del-caribe-colombiano-01095"
+            }
+          ]
         },
         {
           "id": "merengue-vallenato",
           "name": "Merengue vallenato",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Aire vallenato de ritmo vivo y acentuación marcada, diferente del merengue dominicano pese a compartir el nombre.",
           "videos": [
             {
               "title": "La Brasilera",
@@ -2890,13 +3071,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Rafael Escalona"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El merengue vallenato es uno de los cuatro aires tradicionales del género. Su patrón rítmico y su forma de baile se desarrollaron en el Caribe colombiano y acompañan canciones narrativas, festivas y de parranda.",
+          "origin": "Magdalena Grande, Colombia.",
+          "evolution": "Se transmitió en parrandas y reuniones campesinas y se difundió mediante acordeoneros, grabaciones y festivales. Sus arreglos han cambiado con la evolución del conjunto vallenato, pero conserva su patrón característico.",
+          "characteristics": "Aire rápido y bailable, con acentuación sincopada y frases de acordeón de gran movimiento; no es equivalente al merengue dominicano.",
+          "instruments": "Acordeón diatónico, caja vallenata, guacharaca, bajo y voz.",
+          "roots": "Aires tradicionales del vallenato, canto campesino y repertorio de parranda del Caribe colombiano.",
+          "sources": [
+            {
+              "title": "El vallenato, música tradicional de la región del Magdalena Grande",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/musica-vallenata-tradicional-del-caribe-colombiano-01095"
+            }
+          ]
         },
         {
           "id": "son-vallenato",
           "name": "Son vallenato",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Aire tradicional vallenato de tempo más reposado y carácter melódico, con vínculos con el son y las formas narrativas del Caribe colombiano.",
           "videos": [
             {
               "title": "Alicia Adorada",
@@ -2908,13 +3102,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Carlos Vives y Juancho Polo Valencia"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El son vallenato es uno de los cuatro aires históricos del género. Su carácter pausado y su fraseo melódico permiten relatos de memoria, amor y vida rural. Se diferencia del son cubano y mantiene una identidad propia dentro del repertorio del Magdalena Grande.",
+          "origin": "Caribe colombiano, especialmente Cesar, La Guajira y Magdalena.",
+          "evolution": "El son vallenato se transmitió en repertorios de acordeoneros tradicionales y se incorporó a grabaciones y festivales. Su presencia comercial fue menor que la del paseo, pero continúa siendo un componente esencial de la memoria del vallenato.",
+          "characteristics": "Tempo moderado, melodías amplias, canto narrativo y acompañamiento de acordeón con patrones de caja y guacharaca.",
+          "instruments": "Acordeón diatónico, caja, guacharaca y voz.",
+          "roots": "Tradiciones narrativas del Caribe colombiano, repertorio campesino y los cuatro aires históricos del vallenato.",
+          "sources": [
+            {
+              "title": "El vallenato, música tradicional de la región del Magdalena Grande",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/musica-vallenata-tradicional-del-caribe-colombiano-01095"
+            }
+          ]
         },
         {
           "id": "puya",
           "name": "Puya",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Vallenato. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Aire tradicional vallenato de tempo rápido y gran exigencia técnica para el acordeonero y el conjunto.",
           "videos": [
             {
               "title": "La Puya Puya",
@@ -2926,7 +3133,20 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Raúl Brito y Egidio Cuadrado"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La puya es el aire más rápido y virtuoso de los cuatro aires tradicionales del vallenato. Se caracteriza por el despliegue técnico del acordeón y por la energía de la percusión, y suele aparecer en competencias, parrandas y repertorios de lucimiento instrumental.",
+          "origin": "Región del Magdalena Grande, Colombia.",
+          "evolution": "La puya se ha mantenido como prueba de virtuosismo en festivales y concursos de acordeoneros. Los intérpretes han ampliado sus recursos técnicos y arreglos, pero la rapidez y la precisión rítmica siguen siendo su sello.",
+          "characteristics": "Tempo muy rápido, frases cortas y virtuosas de acordeón, acentos marcados de caja y guacharaca y canto de carácter festivo.",
+          "instruments": "Acordeón diatónico, caja vallenata, guacharaca y voz.",
+          "roots": "Aires tradicionales del vallenato, destreza de acordeoneros y música de parranda.",
+          "sources": [
+            {
+              "title": "El vallenato, música tradicional de la región del Magdalena Grande",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/musica-vallenata-tradicional-del-caribe-colombiano-01095"
+            }
+          ]
         }
       ],
       "history": "El vallenato tradicional surgió en la región del Magdalena Grande, en el Caribe colombiano, a partir del encuentro entre cantos de vaquería, relatos de comunidades rurales, tradiciones indígenas de la Sierra Nevada, herencias africanas y poesía española. Sus músicos recorrían pueblos y caminos llevando noticias, historias, sucesos y comentarios de la vida cotidiana.",
@@ -2957,7 +3177,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "currulao",
           "name": "Currulao",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Expresión central del complejo de marimba del Pacífico sur colombiano, con canto responsorial, percusión, baile y marimba de chonta.",
           "videos": [
             {
               "title": "Con el corazón — Grupo Bahía (Currulao)",
@@ -2968,13 +3188,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El currulao es una de las expresiones más representativas de las comunidades afrodescendientes del Pacífico sur colombiano. Su práctica integra marimba de chonta, tambores, guasá, canto y baile en contextos festivos y comunitarios.",
+          "origin": "Litoral Pacífico de Colombia, especialmente Valle del Cauca, Cauca y Nariño.",
+          "evolution": "El currulao se transmitió en fiestas y reuniones comunitarias y se difundió a través de grupos de marimba, festivales y proyectos de salvaguardia. La tradición de marimba y cantos del Pacífico sur fue reconocida por UNESCO junto con Esmeraldas, Ecuador.",
+          "characteristics": "Ritmo de marimba y tambores, canto de llamada y respuesta, guasá y baile de pareja; combina patrones rítmicos repetitivos con improvisación melódica.",
+          "instruments": "Marimba de chonta, cununos macho y hembra, bombo, guasá y voces.",
+          "roots": "Tradiciones afro-pacíficas, herencias africanas, cantos comunitarios y prácticas rituales y festivas.",
+          "sources": [
+            {
+              "title": "Músicas de marimba y cantos tradicionales del Pacífico sur de Colombia y Esmeraldas",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/musica-de-marimba-y-cantos-tradicionales-del-pacifico-sur-de-colombia-y-de-la-provincia-ecuatoriana-de-esmeraldas-01099"
+            }
+          ]
         },
         {
           "id": "juga",
           "name": "Juga",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma de canto y baile del Pacífico colombiano relacionada con el complejo de marimba y con celebraciones religiosas y comunitarias.",
           "videos": [
             {
               "title": "El currulao me llama — Grupo Bahía (Juga)",
@@ -2985,13 +3218,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La juga pertenece al repertorio afro-pacífico de cantos y bailes colectivos. Se asocia a prácticas festivas y devocionales y puede presentar melodías y textos que dialogan con el currulao y otros géneros de marimba.",
+          "origin": "Comunidades afrodescendientes del litoral Pacífico colombiano, especialmente Cauca y Nariño.",
+          "evolution": "La juga se mantiene en repertorios de marimba y en celebraciones comunitarias; grupos tradicionales y nuevos conjuntos han contribuido a su documentación y difusión.",
+          "characteristics": "Canto responsorial, estribillos colectivos y patrones de percusión de marimba; puede tener un carácter más cantado y ceremonial que el currulao bailable.",
+          "instruments": "Marimba de chonta, cununos, bombo, guasá y voces.",
+          "roots": "Músicas afro-pacíficas, cantos religiosos y festivos, repertorios de marimba.",
+          "sources": [
+            {
+              "title": "Músicas de marimba y cantos tradicionales del Pacífico sur de Colombia y Esmeraldas",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/musica-de-marimba-y-cantos-tradicionales-del-pacifico-sur-de-colombia-y-de-la-provincia-ecuatoriana-de-esmeraldas-01099"
+            }
+          ]
         },
         {
           "id": "bunde",
           "name": "Bunde",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Canto y baile tradicional del Pacífico colombiano, con formas infantiles, festivas y rituales según la comunidad.",
           "videos": [
             {
               "title": "Bunde — Juga, propuesta coreográfica",
@@ -3002,13 +3248,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El bunde es una forma de canto y danza del Pacífico colombiano que puede aparecer en contextos comunitarios, rituales y festivos. Su repertorio incluye canciones de rueda, cantos infantiles y expresiones relacionadas con el ciclo de vida y la memoria local.",
+          "origin": "Comunidades afrodescendientes del litoral Pacífico colombiano.",
+          "evolution": "El bunde se ha transmitido oralmente en comunidades y grupos de marimba. Sus usos y formas varían entre localidades y se integran a repertorios más amplios del complejo musical del Pacífico.",
+          "characteristics": "Canto colectivo, repetición de estribillos, patrones de percusión y baile en rueda; la función social puede ser lúdica, ritual o comunitaria.",
+          "instruments": "Voces, cununos, bombo, guasá y, según la comunidad, marimba.",
+          "roots": "Tradiciones afro-pacíficas, canto responsorial, música de marimba y prácticas comunitarias.",
+          "sources": [
+            {
+              "title": "Músicas de marimba y cantos tradicionales del Pacífico sur de Colombia y Esmeraldas",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/musica-de-marimba-y-cantos-tradicionales-del-pacifico-sur-de-colombia-y-de-la-provincia-ecuatoriana-de-esmeraldas-01099"
+            }
+          ]
         },
         {
           "id": "arrullo",
           "name": "Arrullo",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Currulao. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Canto de tradición afro-pacífica asociado a celebraciones religiosas, velorios y arrullos a santos y al Niño Dios.",
           "videos": [
             {
               "title": "Marimba music and traditional chants from Colombia's South Pacific region",
@@ -3019,7 +3278,20 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El arrullo es una práctica vocal y musical de comunidades afrodescendientes del Pacífico, en la que cantadoras y coros acompañan celebraciones religiosas y comunitarias. Sus repertorios combinan devoción católica con memorias y formas musicales afro-pacíficas.",
+          "origin": "Litoral Pacífico colombiano y comunidades afrodescendientes de Esmeraldas, Ecuador.",
+          "evolution": "Los arrullos se han transmitido en familias y comunidades, especialmente por cantadoras. Se mantienen en fiestas patronales, novenas y celebraciones del ciclo navideño, y han sido documentados por proyectos de patrimonio cultural.",
+          "characteristics": "Canto responsorial, voz líder femenina, coros colectivos, repetición de versos y acompañamiento de percusión suave; la función principal es devocional y comunitaria.",
+          "instruments": "Voces, guasá, cununos, bombo y, según la localidad, marimba.",
+          "roots": "Cantos afro-pacíficos, devoción popular, oralidad y prácticas comunitarias de celebración y duelo.",
+          "sources": [
+            {
+              "title": "Músicas de marimba y cantos tradicionales del Pacífico sur de Colombia y Esmeraldas",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/musica-de-marimba-y-cantos-tradicionales-del-pacifico-sur-de-colombia-y-de-la-provincia-ecuatoriana-de-esmeraldas-01099"
+            }
+          ]
         }
       ],
       "history": "El currulao es una expresión musical y de danza del litoral Pacífico colombiano, vinculada a comunidades afrodescendientes y a la tradición de marimba. Forma parte de un universo cultural que incluye cantos, arrullos, bundes, alabaos y chigualos. La música articula vida familiar, rituales religiosos, celebraciones y memoria territorial.",
@@ -3332,7 +3604,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "sones-de-tarima",
           "name": "Sones de tarima",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Son jarocho. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Sones jarochos interpretados para el fandango, donde la tarima y el zapateado se integran como parte de la percusión musical.",
           "videos": [
             {
               "title": "El Son Jarocho | La Tienda. Son Veracruzano",
@@ -3351,13 +3623,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "Los sones de tarima son el núcleo del fandango jarocho. La tarima de madera funciona como instrumento y espacio de baile: el zapateado de los participantes añade patrones rítmicos al conjunto de jarana, requinto, arpa y voces.",
+          "origin": "Región del Sotavento veracruzano, México.",
+          "evolution": "La práctica se mantuvo en fandangos rurales y se revitalizó en encuentros urbanos y festivales desde finales del siglo XX. La recuperación de tarimas, versos y técnicas de zapateado forma parte de la revitalización del son jarocho.",
+          "characteristics": "Patrones de zapateado, coplas, improvisación, llamada y respuesta y cambios de intensidad que coordinan músicos y bailadores.",
+          "instruments": "Jarana jarocha, requinto, arpa en algunas regiones, leona, voces y tarima de madera.",
+          "roots": "Fandango comunitario, tradiciones indígenas, africanas e hispánicas de Veracruz y poesía popular.",
+          "sources": [
+            {
+              "title": "Son jarocho",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/genre/son-jarocho"
+            },
+            {
+              "title": "The Fandango in Son Jarocho",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/fandango-son-jarocho-community-tradition-improvisation/music/tools-for-teaching/smithsonian"
+            },
+            {
+              "title": "José Gutiérrez and Los Hermanos Ochoa: Sones jarochos from Veracruz",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/jose-gutierrez-los-hermanos-ochoa-sones-jarochos-veracruz/latin-world/music/article/smithsonian"
+            }
+          ]
         },
         {
           "id": "fandango-jarocho",
           "name": "Fandango jarocho",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Son jarocho. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Reunión festiva comunitaria del son jarocho, en la que músicos, cantadores y bailadores participan alrededor de la tarima.",
           "videos": [
             {
               "title": "Fandango Jarocho — Tlen Huicani & Lino Chávez",
@@ -3368,13 +3663,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El fandango es el contexto social central del son jarocho. No es solamente un concierto, sino una reunión abierta donde se alternan sones, coplas, zapateado, improvisación y convivencia. La participación de la comunidad y el aprendizaje entre generaciones son esenciales.",
+          "origin": "Comunidades rurales y costeras del Sotavento veracruzano, México.",
+          "evolution": "El fandango se mantuvo en fiestas familiares y comunitarias y fue revitalizado por colectivos y talleres de son jarocho. Hoy se realiza en pueblos, ciudades y festivales internacionales, conservando el carácter participativo.",
+          "characteristics": "Rueda alrededor de la tarima, alternancia de músicos y bailadores, versos improvisados y repertorio compartido; no existe una separación rígida entre intérpretes y público.",
+          "instruments": "Jaranas, requintos, arpa, leona, voces, tarima y zapateado.",
+          "roots": "Fiestas comunitarias, fandangos hispánicos, tradiciones afroindígenas y música de cuerda veracruzana.",
+          "sources": [
+            {
+              "title": "Son jarocho",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/genre/son-jarocho"
+            },
+            {
+              "title": "The Fandango in Son Jarocho",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/fandango-son-jarocho-community-tradition-improvisation/music/tools-for-teaching/smithsonian"
+            },
+            {
+              "title": "José Gutiérrez and Los Hermanos Ochoa: Sones jarochos from Veracruz",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/jose-gutierrez-los-hermanos-ochoa-sones-jarochos-veracruz/latin-world/music/article/smithsonian"
+            }
+          ]
         },
         {
           "id": "sones-de-pareja",
           "name": "Sones de pareja",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Son jarocho. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Sones jarochos cuyo baile se realiza principalmente en pareja sobre la tarima, con zapateado y figuras de cortejo.",
           "videos": [
             {
               "title": "El Colás — Son jarocho (extracto del álbum Fandango Jarocho)",
@@ -3386,7 +3704,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "Los sones de pareja forman parte del repertorio bailable del fandango jarocho. Sus melodías y coplas acompañan figuras coreográficas de pareja y permiten alternar el zapateado con momentos de escucha y canto.",
+          "origin": "Sotavento veracruzano y comunidades de la costa del Golfo de México.",
+          "evolution": "El repertorio pasó de fandangos rurales a grabaciones y escenarios, y continúa siendo cultivado por músicos tradicionales y jóvenes jaraneros. Las versiones regionales mantienen diferentes patrones de baile y acompañamiento.",
+          "characteristics": "Baile de pareja, zapateado en tarima, versos y estribillos, acompañamiento sincopado de jarana y requinto.",
+          "instruments": "Jarana jarocha, requinto, arpa, leona, voces y tarima.",
+          "roots": "Fandango, son jarocho tradicional, copla popular y danzas de pareja.",
+          "sources": [
+            {
+              "title": "Son jarocho",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/genre/son-jarocho"
+            },
+            {
+              "title": "The Fandango in Son Jarocho",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/fandango-son-jarocho-community-tradition-improvisation/music/tools-for-teaching/smithsonian"
+            },
+            {
+              "title": "José Gutiérrez and Los Hermanos Ochoa: Sones jarochos from Veracruz",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/jose-gutierrez-los-hermanos-ochoa-sones-jarochos-veracruz/latin-world/music/article/smithsonian"
+            }
+          ]
         }
       ],
       "history": "El son jarocho es la música tradicional rural de Veracruz y de la región del Sotavento, en el Golfo de México. Se formó durante varios siglos mediante el encuentro de culturas musicales españolas, indígenas y africanas. Sus sones reúnen coplas cantadas, instrumentos de cuerda regionales, zapateado y participación comunitaria. El fandango es su contexto festivo central: una reunión en torno a la tarima donde se toca, canta, improvisa y baila.",
@@ -3426,7 +3767,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "son-jalisciense",
           "name": "Son jalisciense",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Mariachi. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Son tradicional de Jalisco que forma parte del repertorio histórico del mariachi y de las músicas regionales del occidente mexicano.",
           "videos": [
             {
               "title": "El llano grande — son jalisciense tradicional",
@@ -3438,13 +3779,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Músicos tradicionales de Cocula"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El son jalisciense reúne sones de baile y canto vinculados a Jalisco y regiones vecinas. Es una de las matrices del repertorio mariachi, con melodías para zapateado y estructuras que alternan secciones instrumentales y cantadas.",
+          "origin": "Jalisco y occidente de México, especialmente pueblos de la región de Cocula y áreas cercanas.",
+          "evolution": "Los sones jalisciences pasaron de conjuntos rurales de cuerdas a repertorios de mariachi moderno, con violines, trompetas, vihuela y guitarrón. La radio y el cine contribuyeron a su difusión nacional.",
+          "characteristics": "Ritmos de baile, melodías de violín, secciones de zapateado, canto de coplas y arreglos para conjunto de cuerdas y metales.",
+          "instruments": "Violines, guitarras, vihuela, guitarrón, arpa y trompetas según el formato.",
+          "roots": "Sones regionales de Jalisco, fandango, música de cuerda criolla y bailes de tarima.",
+          "sources": [
+            {
+              "title": "El Mariachi, Música de Cuerdas, Canto y Trompetas",
+              "publisher": "UNESCO · Archivo de patrimonio cultural",
+              "url": "https://www.unesco.org/archives/multimedia/document-2185"
+            }
+          ]
         },
         {
           "id": "cancion-ranchera",
           "name": "Canción ranchera",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Mariachi. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Canción popular mexicana de temática amorosa, rural, familiar o patriótica, interpretada frecuentemente por mariachi.",
           "videos": [
             {
               "title": "México Lindo — Canción Ranchera",
@@ -3455,13 +3809,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La canción ranchera se consolidó en el siglo XX a través de compositores, intérpretes, radio y cine mexicano. Sus letras construyeron un imaginario de vida rural, amor, pérdida, orgullo y pertenencia nacional, y encontraron en el mariachi un formato de acompañamiento emblemático.",
+          "origin": "México, con raíces en la canción rural y popular de distintas regiones y una fuerte consolidación en Ciudad de México y Jalisco durante el siglo XX.",
+          "evolution": "La ranchera se difundió mediante la radio, las películas y las grabaciones de intérpretes como Lucha Reyes, Jorge Negrete, Pedro Infante, José Alfredo Jiménez y Lola Beltrán. Se diversificó en baladas rancheras y arreglos modernos.",
+          "characteristics": "Melodía vocal protagonista, textos narrativos y emocionales, frases amplias, gritos y adornos vocales; el acompañamiento puede ser de mariachi, guitarra o conjunto norteño.",
+          "instruments": "Voz, violines, trompetas, vihuela, guitarrón y guitarra; en algunas versiones, acordeón y bajo.",
+          "roots": "Canción ranchera, sones regionales, corrido, vals y repertorio popular mexicano.",
+          "sources": [
+            {
+              "title": "El Mariachi, Música de Cuerdas, Canto y Trompetas",
+              "publisher": "UNESCO · Archivo de patrimonio cultural",
+              "url": "https://www.unesco.org/archives/multimedia/document-2185"
+            }
+          ]
         },
         {
           "id": "son-de-mariachi",
           "name": "Son de mariachi",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Mariachi. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma de son regional interpretada por conjunto mariachi, con repertorio de baile y canto propio del occidente de México.",
           "videos": [
             {
               "title": "El Son de la Negra — Mariachi Vargas de Tecalitlán",
@@ -3472,7 +3839,20 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El son de mariachi es parte del repertorio tradicional de los conjuntos del occidente mexicano. Sus piezas combinan melodías instrumentales, coplas y ritmos de baile que se adaptan al conjunto de cuerdas y metales.",
+          "origin": "Jalisco, Michoacán, Colima y regiones vecinas del occidente de México.",
+          "evolution": "Los sones se adaptaron a los formatos de mariachi moderno y se difundieron por el cine, la radio y las fiestas nacionales. Los grupos contemporáneos mantienen repertorios tradicionales junto a arreglos nuevos.",
+          "characteristics": "Melodías instrumentales, coplas y estribillos, ritmos de baile y alternancia entre secciones de cuerda y metales.",
+          "instruments": "Violines, trompetas, vihuela, guitarrón, guitarra y, en algunos conjuntos, arpa.",
+          "roots": "Sones de Jalisco y occidente mexicano, fandango, música criolla y bailes regionales.",
+          "sources": [
+            {
+              "title": "El Mariachi, Música de Cuerdas, Canto y Trompetas",
+              "publisher": "UNESCO · Archivo de patrimonio cultural",
+              "url": "https://www.unesco.org/archives/multimedia/document-2185"
+            }
+          ]
         }
       ],
       "sources": [
