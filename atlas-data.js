@@ -9880,6 +9880,42 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Presentación del Grupo Bahía en el Festival Petronio Álvarez; la publicación destaca la marimba de chonta y el currulao.",
               "sourceUrl": "https://www.youtube.com/watch?v=H3q07JgFKwg",
               "language": "es"
+            },
+            {
+              "title": "Mirando (en vivo, Smithsonian Folklife Festival 2009)",
+              "artist": "Cantadoras del Pacífico",
+              "channel": "Smithsonian Folkways",
+              "youtubeId": "a4Twz5Vigxk",
+              "source": "Grabación oficial del Smithsonian; la ficha identifica expresamente la interpretación como currulao del Pacífico colombiano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=a4Twz5Vigxk",
+              "language": "es"
+            },
+            {
+              "title": "El Birimbí",
+              "artist": "Grupo Bahía",
+              "channel": "Grupo Bahía · canal oficial",
+              "youtubeId": "O9KpKPRkIQ0",
+              "source": "Video publicado por el canal oficial de Grupo Bahía; repertorio de música del Pacífico colombiano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=O9KpKPRkIQ0",
+              "language": "es"
+            },
+            {
+              "title": "Kilele",
+              "artist": "Grupo Bahía",
+              "channel": "Grupo Bahía · canal oficial",
+              "youtubeId": "ZIEjW_l0fs4",
+              "source": "Video publicado por el canal oficial de Grupo Bahía; repertorio del Pacífico colombiano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ZIEjW_l0fs4",
+              "language": "es"
+            },
+            {
+              "title": "Te vengo a cantar",
+              "artist": "Grupo Bahía",
+              "channel": "Grupo Bahía · canal oficial",
+              "youtubeId": "xq3M_h8LD_I",
+              "source": "Video publicado por el canal oficial de Grupo Bahía; repertorio de música del Pacífico colombiano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=xq3M_h8LD_I",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -9918,6 +9954,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "M2yYd8YFzfo",
               "source": "El canal oficial acredita explícitamente esta grabación al ritmo de juga.",
               "sourceUrl": "https://www.youtube.com/watch?v=M2yYd8YFzfo",
+              "language": "es"
+            },
+            {
+              "title": "El currulao me llama (Petronio 2018)",
+              "artist": "Grupo Bahía",
+              "channel": "Grupo Bahía · canal oficial",
+              "youtubeId": "H3q07JgFKwg",
+              "source": "Presentación oficial en el Festival Petronio Álvarez; marimba de chonta y repertorio del Pacífico.",
+              "sourceUrl": "https://www.youtube.com/watch?v=H3q07JgFKwg",
               "language": "es"
             }
           ],
