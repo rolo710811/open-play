@@ -4746,12 +4746,94 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Vertiente instrumental de la bossa nova, en la que guitarra, piano, bajo y percusión desarrollan sus armonías y síncopas sin depender de la voz.",
           "videos": [
             {
-              "title": "Tom Jobim — Bossa Nova Instrumental (39 músicas)",
-              "channel": "Guilherme Santini | Açúcar do Pão",
-              "youtubeId": "wR__3bqwsRQ",
-              "source": "Homenaje musical a Antônio Carlos Jobim, grabado en Río de Janeiro.",
-              "sourceUrl": "https://www.youtube.com/watch?v=wR__3bqwsRQ",
+              "title": "Antônio Carlos Jobim — Wave",
+              "artist": "Antônio Carlos Jobim",
+              "channel": "Verve Records",
+              "youtubeId": "c1a1imMYO6g",
+              "source": "Visualizador oficial de Verve Records.",
+              "sourceUrl": "https://www.youtube.com/watch?v=c1a1imMYO6g",
+              "language": "en"
+            },
+            {
+              "title": "Luiz Bonfá — Manhã de Carnaval",
+              "artist": "Luiz Bonfá",
+              "channel": "Smithsonian Folkways Recordings",
+              "youtubeId": "FNK-OaWhwGU",
+              "source": "Grabación de Solo in Rio 1959, distribuida por Smithsonian Folkways.",
+              "sourceUrl": "https://www.youtube.com/watch?v=FNK-OaWhwGU",
               "language": "pt-BR"
+            },
+            {
+              "title": "Stan Getz feat. João Gilberto — Desafinado",
+              "artist": "Stan Getz y João Gilberto",
+              "channel": "Verve Records",
+              "youtubeId": "fE4Ks8Aj934",
+              "source": "Visualizador oficial de Verve Records.",
+              "sourceUrl": "https://www.youtube.com/watch?v=fE4Ks8Aj934",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Stan Getz & Charlie Byrd — Samba de Uma Nota Só",
+              "artist": "Stan Getz y Charlie Byrd",
+              "channel": "Verve Records",
+              "youtubeId": "d3uWyvo0XGs",
+              "source": "Visualizador oficial de Verve Records.",
+              "sourceUrl": "https://www.youtube.com/watch?v=d3uWyvo0XGs",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Tom Jobim — Samba do Avião",
+              "artist": "Antônio Carlos Jobim",
+              "channel": "Jobim Biscoito Fino · The Orchard",
+              "youtubeId": "_PQ0HxBnUWs",
+              "source": "Fonograma distribuido por The Orchard Enterprises.",
+              "sourceUrl": "https://www.youtube.com/watch?v=_PQ0HxBnUWs",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Tom Jobim — Insensatez (instrumental)",
+              "artist": "Tigran Abgaryan y Andrey Grigoryev",
+              "channel": "Tigran Abgaryan",
+              "youtubeId": "2p3dubBmkeg",
+              "source": "Arreglo instrumental de la composición de Antônio Carlos Jobim.",
+              "sourceUrl": "https://www.youtube.com/watch?v=2p3dubBmkeg",
+              "language": "en"
+            },
+            {
+              "title": "Tom Jobim — Triste (instrumental)",
+              "artist": "Raphael Isah y conjunto",
+              "channel": "Raphael Isah",
+              "youtubeId": "GDdhKOhppDA",
+              "source": "Arreglo instrumental grabado en Studio Thema.",
+              "sourceUrl": "https://www.youtube.com/watch?v=GDdhKOhppDA",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Marcos Valle — Samba de Verão (instrumental)",
+              "artist": "Marcos Valle",
+              "channel": "Instrumental SESC Brasil",
+              "youtubeId": "DAza_bmDxkY",
+              "source": "Presentación instrumental en SESC Consolação.",
+              "sourceUrl": "https://www.youtube.com/watch?v=DAza_bmDxkY",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Roberto Menescal — Samba de Verão (instrumental)",
+              "artist": "Roberto Menescal",
+              "channel": "Instrumental SESC Brasil",
+              "youtubeId": "p4hPRPakacU",
+              "source": "Presentación instrumental en SESC Consolação.",
+              "sourceUrl": "https://www.youtube.com/watch?v=p4hPRPakacU",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Stan Getz feat. Astrud Gilberto — Corcovado (Quiet Nights of Quiet Stars)",
+              "artist": "Stan Getz, João Gilberto y Astrud Gilberto",
+              "channel": "UMG / Verve Records",
+              "youtubeId": "s3nfZ_aRRV0",
+              "source": "Audio oficial distribuido por UMG.",
+              "sourceUrl": "https://www.youtube.com/watch?v=s3nfZ_aRRV0",
+              "language": "en"
             }
           ],
           "curationStatus": "curated",
@@ -4815,7 +4897,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Nylonsaitengitarre, Klavier, Kontrabass, leichtes Schlagzeug, Percussion sowie je nach Arrangement Flöte, Saxophon und Streicher.",
               "roots": "Urbaner Samba, Choro, Jazzharmonik und brasilianisches populäres Lied."
             }
-          }
+          },
+          "playlistStatus": "10 canciones instrumentales seleccionadas; verificación técnica automatizada pendiente",
+          "verificationNote": "Selección instrumental ampliada con compositores e intérpretes diversos. La comprobación automática de metadatos y disponibilidad de inserción se ejecuta al actualizar la rama."
         },
         {
           "id": "samba-cancao",
