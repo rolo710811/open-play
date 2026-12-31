@@ -6703,6 +6703,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Repertorio ayacuchano recomendado por PROMPERÚ.",
               "sourceUrl": "https://www.youtube.com/watch?v=M3BX9fcbOu4",
               "language": "es"
+            },
+            {
+              "title": "Ofrenda — Wayno de Ayacucho",
+              "artist": "Carlos Falconí y Otoniel Ccayanchira",
+              "channel": "Chalena Vásquez",
+              "youtubeId": "HZbKR5pK1mA",
+              "source": "Interpretación documentada de la composición testimonial de Carlos Falconí, presentada en el Congreso IASPM-AL en la PUCP.",
+              "sourceUrl": "https://www.youtube.com/watch?v=HZbKR5pK1mA",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -6772,8 +6781,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Quechua- und andine Musiktraditionen, regionaler Gesang und Prozesse musikalischer Vermischung."
             }
           },
-          "playlistStatus": "9 videos directos seleccionados; falta 1 enlace comprobado",
-          "verificationNote": "Selección basada en repertorios documentados por PROMPERÚ, Biblioteca Nacional del Perú, referencias académicas y registros históricos. Los nueve IDs se someterán a comprobación automática de metadatos y endpoint de inserción antes de considerarse finalizados."
+          "playlistStatus": "10 videos directos seleccionados; verificación técnica automatizada pendiente",
+          "verificationNote": "La selección combina repertorio contemporáneo, registros tradicionales y grabaciones históricas. Los diez IDs se comprobarán mediante el flujo automatizado de metadatos y endpoint de inserción."
         },
         {
           "id": "huayno-puneno",
