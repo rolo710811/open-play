@@ -440,7 +440,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Mayelá",
               "artist": "Viento de Agua",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "sourceUrl": "https://folkways.si.edu/viento-de-agua/mayela-bomba/latin-world/music/track/smithsonian"
             },
             {
               "title": "Siré y Siré",
