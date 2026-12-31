@@ -549,10 +549,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Santa palabra",
-              "artist": "NG La Banda",
+              "artist": "NG La Banda (en vivo, Montreux Jazz Festival)",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Santa%20palabra%20NG%20La%20Banda"
+              "sourceUrl": "https://www.youtube.com/watch?v=G0Gbm-5MVds",
+              "youtubeId": "G0Gbm-5MVds"
             },
             {
               "title": "El baile del buey cansao",
@@ -638,7 +639,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Pete Rodríguez",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Micaela%20Pete%20Rodr%C3%ADguez"
+              "sourceUrl": "https://www.youtube.com/watch?v=1pVu3qFjFGk",
+              "youtubeId": "1pVu3qFjFGk"
             },
             {
               "title": "Bang Bang",
