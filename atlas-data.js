@@ -556,7 +556,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Alexander Abreu y Havana D' Primera",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Me%20dicen%20Cuba%20Alexander%20Abreu%20y%20Havana%20D'%20Primera"
+              "sourceUrl": "https://www.youtube.com/watch?v=jBNgDYJjZP8",
+              "youtubeId": "jBNgDYJjZP8"
             },
             {
               "title": "Pasaporte",
