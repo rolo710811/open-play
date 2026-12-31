@@ -66,10 +66,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Qué bueno baila usted",
-              "artist": "Benny Moré y su Banda Gigante",
+              "artist": "Oscar D'León (composición de Benny Moré)",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Qu%C3%A9%20bueno%20baila%20usted%20Benny%20Mor%C3%A9%20y%20su%20Banda%20Gigante"
+              "sourceUrl": "https://www.youtube.com/watch?v=-h1DoGnVl2U",
+              "youtubeId": "-h1DoGnVl2U"
             },
             {
               "title": "Yiri yiri bon",
@@ -177,7 +178,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Orquesta Aragón",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20bodeguero%20Orquesta%20Arag%C3%B3n"
+              "sourceUrl": "https://www.youtube.com/watch?v=0ENsA4xyzI0",
+              "youtubeId": "0ENsA4xyzI0"
             },
             {
               "title": "Cachita",
