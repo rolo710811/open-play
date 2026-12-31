@@ -424,7 +424,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Siré y Siré",
               "artist": "Viento de Agua",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "JGunBjC0lSM",
+              "sourceUrl": "https://www.youtube.com/watch?v=JGunBjC0lSM"
             },
             {
               "title": "Ahora sí",
