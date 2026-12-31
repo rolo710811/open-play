@@ -4160,8 +4160,8 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Auditoría automática completada: los 40 enlaces de esta sección usan URL canónica directa y sus endpoints de inserción respondieron HTTP 200. Los títulos y artistas no presentaron diferencias en la comparación automática. La disponibilidad de metadatos oEmbed se registra por separado; queda pendiente la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "translations": {
             "en": {
               "name": "Tango canción",
@@ -4322,8 +4322,8 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Auditoría automática completada: los 40 enlaces de esta sección usan URL canónica directa y sus endpoints de inserción respondieron HTTP 200. Los títulos y artistas no presentaron diferencias en la comparación automática. La disponibilidad de metadatos oEmbed se registra por separado; queda pendiente la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "translations": {
             "en": {
               "name": "Instrumental tango",
@@ -4484,8 +4484,8 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Auditoría automática completada: los 40 enlaces de esta sección usan URL canónica directa y sus endpoints de inserción respondieron HTTP 200. Los títulos y artistas no presentaron diferencias en la comparación automática. La disponibilidad de metadatos oEmbed se registra por separado; queda pendiente la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "translations": {
             "en": {
               "name": "Rioplatense milonga",
@@ -4649,8 +4649,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Auditoría automática completada: los 40 enlaces de esta sección usan URL canónica directa y sus endpoints de inserción respondieron HTTP 200. Los títulos y artistas no presentaron diferencias en la comparación automática. La disponibilidad de metadatos oEmbed se registra por separado; queda pendiente la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "translations": {
             "en": {
               "name": "Tango nuevo",
