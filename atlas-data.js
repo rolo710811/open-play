@@ -66,11 +66,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Qué bueno baila usted",
-              "artist": "Oscar D'León (composición de Benny Moré)",
+              "artist": "Ibrahim Ferrer",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=-h1DoGnVl2U",
-              "youtubeId": "-h1DoGnVl2U"
+              "sourceUrl": "https://www.youtube.com/watch?v=PBLwaj_8Akg",
+              "youtubeId": "PBLwaj_8Akg"
             },
             {
               "title": "Yiri yiri bon",
@@ -405,10 +405,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "El león",
-              "artist": "Catalino Tite Curet Alonso",
+              "artist": "Richard Martínez (composición de Tite Curet Alonso)",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20le%C3%B3n%20Catalino%20Tite%20Curet%20Alonso"
+              "sourceUrl": "https://www.youtube.com/watch?v=Wpi1FPDKY6E",
+              "youtubeId": "Wpi1FPDKY6E"
             },
             {
               "title": "Somos Boricuas",
