@@ -2719,7 +2719,59 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "translations": {
+            "en": {
+              "name": "Traditional bolero",
+              "description": "Classic Cuban and Mexican repertoire, from the troubadour tradition of Santiago de Cuba to vocal trios and major twentieth-century interpreters.",
+              "history": "Traditional bolero formed in Cuba at the end of the nineteenth century, linked to troubadours who sang with guitar and to intimate, sentimental poetry. Tristezas, by Pepe Sánchez, is widely recognized as a foundational work. The genre spread to Mexico and the Caribbean, where vocal trios, radio stations and the recording industry established a shared repertoire.",
+              "origin": "Santiago de Cuba and other cities in eastern Cuba; later Havana, Yucatán and other Caribbean music centres.",
+              "evolution": "It moved from trova and guitar to vocal trios with requinto and guitars, and to arrangements with piano and orchestra. Its repertoire was reinterpreted by singers in Cuba, Mexico, Puerto Rico and other Latin American countries.",
+              "characteristics": "Singable melody, duple metre, clear harmonies, lyrics about love and heartbreak, and arrangements that foreground the voice and the interplay of guitars.",
+              "instruments": "Voice, guitar, tres, requinto, double bass, bongos and maracas; later arrangements also use piano and strings.",
+              "roots": "Cuban trova, criollo song, habanera, Hispanic poetry and Afro-Caribbean rhythms."
+            },
+            "it": {
+              "name": "Bolero tradizionale",
+              "description": "Repertorio classico cubano e messicano, dalla tradizione dei trovatori di Santiago de Cuba ai trii vocali e ai grandi interpreti del XX secolo.",
+              "history": "Il bolero tradizionale si formò a Cuba alla fine del XIX secolo, legato ai trovatori che cantavano accompagnandosi con la chitarra e a una poesia intima e sentimentale. Tristezas, di Pepe Sánchez, è ampiamente riconosciuta come opera fondativa. Il genere si diffuse in Messico e nei Caraibi, dove trii vocali, radio e industria discografica consolidarono un repertorio condiviso.",
+              "origin": "Santiago de Cuba e altre città dell’oriente cubano; successivamente L’Avana, lo Yucatán e altri centri musicali caraibici.",
+              "evolution": "Passò dalla trova e dalla chitarra ai trii vocali con requinto e chitarre e ad arrangiamenti con pianoforte e orchestra. Il repertorio fu reinterpretato da cantanti di Cuba, Messico, Porto Rico e altri paesi latinoamericani.",
+              "characteristics": "Melodia cantabile, metro binario, armonie chiare, testi d’amore e disamore e arrangiamenti che privilegiano la voce e il dialogo tra le chitarre.",
+              "instruments": "Voce, chitarra, tres, requinto, contrabbasso, bonghi e maracas; gli arrangiamenti successivi includono anche pianoforte e archi.",
+              "roots": "Trova cubana, canzone criolla, habanera, poesia ispanica e ritmi afro-caraibici."
+            },
+            "fr": {
+              "name": "Boléro traditionnel",
+              "description": "Répertoire classique cubain et mexicain, de la tradition des trovadores de Santiago de Cuba aux trios vocaux et aux grands interprètes du XXe siècle.",
+              "history": "Le boléro traditionnel s’est formé à Cuba à la fin du XIXe siècle, lié aux trovadores qui chantaient en s’accompagnant à la guitare et à une poésie intime et sentimentale. Tristezas, de Pepe Sánchez, est largement reconnue comme une œuvre fondatrice. Le genre s’est diffusé au Mexique et dans les Caraïbes, où les trios vocaux, la radio et l’industrie du disque ont établi un répertoire commun.",
+              "origin": "Santiago de Cuba et d’autres villes de l’est cubain ; puis La Havane, le Yucatán et d’autres centres musicaux des Caraïbes.",
+              "evolution": "Il est passé de la trova et de la guitare aux trios vocaux avec requinto et guitares, puis aux arrangements avec piano et orchestre. Son répertoire a été réinterprété par des chanteurs de Cuba, du Mexique, de Porto Rico et d’autres pays latino-américains.",
+              "characteristics": "Mélodie chantante, mesure binaire, harmonies claires, paroles d’amour et de chagrin et arrangements privilégiant la voix et le dialogue des guitares.",
+              "instruments": "Voix, guitare, tres, requinto, contrebasse, bongos et maracas ; les arrangements ultérieurs utilisent aussi piano et cordes.",
+              "roots": "Trova cubaine, chanson criolla, habanera, poésie hispanique et rythmes afro-caribéens."
+            },
+            "pt-BR": {
+              "name": "Bolero tradicional",
+              "description": "Repertório clássico cubano e mexicano, da tradição dos trovadores de Santiago de Cuba aos trios vocais e aos grandes intérpretes do século XX.",
+              "history": "O bolero tradicional se formou em Cuba no fim do século XIX, ligado aos trovadores que cantavam acompanhados pelo violão e a uma poesia íntima e sentimental. Tristezas, de Pepe Sánchez, é amplamente reconhecida como obra fundadora. O gênero se difundiu pelo México e pelo Caribe, onde trios vocais, emissoras de rádio e a indústria fonográfica consolidaram um repertório compartilhado.",
+              "origin": "Santiago de Cuba e outras cidades do leste cubano; depois Havana, Yucatán e outros centros musicais caribenhos.",
+              "evolution": "Passou da trova e do violão aos trios vocais com requinto e violões e a arranjos com piano e orquestra. Seu repertório foi reinterpretado por cantores de Cuba, México, Porto Rico e outros países latino-americanos.",
+              "characteristics": "Melodia cantável, compasso binário, harmonias claras, letras de amor e desamor e arranjos que valorizam a voz e o diálogo entre violões.",
+              "instruments": "Voz, violão, tres, requinto, contrabaixo, bongôs e maracas; arranjos posteriores também usam piano e cordas.",
+              "roots": "Trova cubana, canção criolla, habanera, poesia hispânica e ritmos afro-caribenhos."
+            },
+            "de": {
+              "name": "Traditioneller Bolero",
+              "description": "Klassisches kubanisches und mexikanisches Repertoire – von der Troubadourtradition Santiago de Cubas bis zu Vokaltrios und bedeutenden Interpreten des 20. Jahrhunderts.",
+              "history": "Der traditionelle Bolero entstand Ende des 19. Jahrhunderts in Kuba, verbunden mit Troubadouren, die sich auf der Gitarre begleiteten, und mit intimer, gefühlvoller Poesie. Tristezas von Pepe Sánchez gilt weithin als grundlegendes Werk. Das Genre verbreitete sich nach Mexiko und in die Karibik, wo Vokaltrios, Rundfunk und Schallplattenindustrie ein gemeinsames Repertoire etablierten.",
+              "origin": "Santiago de Cuba und andere Städte im Osten Kubas; später Havanna, Yucatán und weitere Musikzentren der Karibik.",
+              "evolution": "Aus Trova und Gitarre entwickelte er sich zu Vokaltrios mit Requinto und Gitarren sowie zu Arrangements mit Klavier und Orchester. Sänger aus Kuba, Mexiko, Puerto Rico und anderen lateinamerikanischen Ländern interpretierten das Repertoire neu.",
+              "characteristics": "Sangliche Melodie, gerader Takt, klare Harmonien, Texte über Liebe und Liebeskummer sowie Arrangements, die Stimme und Gitarrendialog hervorheben.",
+              "instruments": "Gesang, Gitarre, Tres, Requinto, Kontrabass, Bongos und Maracas; spätere Arrangements nutzen auch Klavier und Streicher.",
+              "roots": "Kubanische Trova, Criollo-Lied, Habanera, hispanische Poesie und afrokaribische Rhythmen."
+            }
+          }
         },
         {
           "id": "bolero-filin",
@@ -3054,7 +3106,59 @@ window.OPENPLAY_SOUND_ATLAS = {
           "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
         }
       ],
-      "editorialStatus": "en desarrollo"
+      "editorialStatus": "en desarrollo",
+      "translations": {
+        "en": {
+          "name": "Bolero",
+          "description": "A sentimental song and dance genre born in the Hispanic Caribbean, with a defining tradition in Cuba and Mexico. It spread throughout Latin America and developed forms such as filin, bolero ranchero and romantic bolero.",
+          "history": "The Latin American bolero took shape in Cuba during the nineteenth century and became established in Santiago de Cuba with Tristezas, composed by José “Pepe” Sánchez in 1885. From the late nineteenth century it reached Mexico, especially through Yucatán, where it developed a distinctive tradition. Radio, recordings, cinema and vocal trios spread the genre across the Caribbean and Latin America. In 2023, Cuba and Mexico jointly inscribed bolero on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity.",
+          "origin": "Cuba, especially Santiago de Cuba, followed by early expansion into Mexico through the Yucatán Peninsula and later circulation throughout the Caribbean and Latin America.",
+          "evolution": "Cuban trova bolero gave rise to trio repertoires, bolero-son, filin and Mexican forms such as bolero ranchero. Radio, recordings and cinema established its international presence; romantic bolero continues to evolve in contemporary popular music.",
+          "characteristics": "Lyrical melodies, usually a duple metre, expressive phrasing, narrative and sentimental lyrics, and accompaniment ranging from guitar and tres to piano, bass, percussion and mariachi.",
+          "instruments": "Guitar, Cuban tres, requinto, piano, double bass, bongos, maracas, voice and, in bolero ranchero, violins, trumpets, vihuela and guitarrón.",
+          "roots": "Cuban troubadour song, Hispanic traditions, Afro-Caribbean rhythms, habanera and popular musical practices of the Caribbean."
+        },
+        "it": {
+          "name": "Bolero",
+          "description": "Genere di canzone sentimentale e danza nato nei Caraibi ispanofoni, con una tradizione fondamentale a Cuba e in Messico. Si è diffuso in tutta l’America Latina e ha sviluppato forme come filin, bolero ranchero e bolero romantico.",
+          "history": "Il bolero latinoamericano prese forma a Cuba nel XIX secolo e si consolidò a Santiago de Cuba con Tristezas, composta da José «Pepe» Sánchez nel 1885. Dalla fine del secolo raggiunse il Messico, soprattutto attraverso lo Yucatán, dove sviluppò una tradizione propria. Radio, dischi, cinema e trii vocali diffusero il genere nei Caraibi e in America Latina. Nel 2023 Cuba e Messico hanno iscritto congiuntamente il bolero nella Lista rappresentativa del patrimonio culturale immateriale dell’UNESCO.",
+          "origin": "Cuba, soprattutto Santiago de Cuba, con una prima espansione in Messico attraverso la penisola dello Yucatán e una successiva diffusione nei Caraibi e in America Latina.",
+          "evolution": "Dal bolero della trova cubana nacquero repertori per trio, bolero-son, filin e forme messicane come il bolero ranchero. Radio, registrazioni e cinema ne consolidarono la presenza internazionale; il bolero romantico continua a rinnovarsi nella musica popolare contemporanea.",
+          "characteristics": "Melodie liriche, metro generalmente binario, fraseggio espressivo, testi narrativi e sentimentali e accompagnamenti che vanno da chitarra e tres a pianoforte, contrabbasso, percussioni e mariachi.",
+          "instruments": "Chitarra, tres cubano, requinto, pianoforte, contrabbasso, bonghi, maracas, voce e, nel bolero ranchero, violini, trombe, vihuela e guitarrón.",
+          "roots": "Canzone dei trovatori cubani, tradizioni ispaniche, ritmi afro-caraibici, habanera e pratiche musicali popolari dei Caraibi."
+        },
+        "fr": {
+          "name": "Boléro",
+          "description": "Genre de chanson sentimentale et de danse né dans les Caraïbes hispanophones, avec une tradition majeure à Cuba et au Mexique. Il s’est diffusé dans toute l’Amérique latine et a donné naissance à des formes comme le filin, le boléro ranchero et le boléro romantique.",
+          "history": "Le boléro latino-américain a pris forme à Cuba au XIXe siècle et s’est consolidé à Santiago de Cuba avec Tristezas, composé par José « Pepe » Sánchez en 1885. À partir de la fin du siècle, il a gagné le Mexique, notamment par le Yucatán, où il a développé une tradition propre. La radio, les enregistrements, le cinéma et les trios vocaux ont diffusé le genre dans les Caraïbes et en Amérique latine. En 2023, Cuba et le Mexique ont inscrit conjointement le boléro sur la Liste représentative du patrimoine culturel immatériel de l’UNESCO.",
+          "origin": "Cuba, en particulier Santiago de Cuba, puis une première expansion au Mexique par la péninsule du Yucatán et une diffusion ultérieure dans les Caraïbes et en Amérique latine.",
+          "evolution": "Du boléro des trovadores cubains sont issus les répertoires pour trio, le boléro-son, le filin et des formes mexicaines comme le boléro ranchero. La radio, les enregistrements et le cinéma ont établi sa présence internationale ; le boléro romantique continue d’évoluer dans la musique populaire contemporaine.",
+          "characteristics": "Mélodies lyriques, mesure généralement binaire, phrasé expressif, paroles narratives et sentimentales et accompagnements allant de la guitare et du tres au piano, à la contrebasse, aux percussions et au mariachi.",
+          "instruments": "Guitare, tres cubain, requinto, piano, contrebasse, bongos, maracas, voix et, dans le boléro ranchero, violons, trompettes, vihuela et guitarrón.",
+          "roots": "Chanson des trovadores cubains, traditions hispaniques, rythmes afro-caribéens, habanera et pratiques musicales populaires des Caraïbes."
+        },
+        "pt-BR": {
+          "name": "Bolero",
+          "description": "Gênero de canção sentimental e dança nascido no Caribe hispânico, com uma tradição fundamental em Cuba e no México. Espalhou-se pela América Latina e desenvolveu formas como filin, bolero ranchero e bolero romântico.",
+          "history": "O bolero latino-americano tomou forma em Cuba durante o século XIX e se consolidou em Santiago de Cuba com Tristezas, composta por José «Pepe» Sánchez em 1885. A partir do fim do século chegou ao México, especialmente pela península de Yucatán, onde desenvolveu uma tradição própria. Rádio, discos, cinema e trios vocais difundiram o gênero pelo Caribe e pela América Latina. Em 2023, Cuba e México inscreveram conjuntamente o bolero na Lista Representativa do Patrimônio Cultural Imaterial da UNESCO.",
+          "origin": "Cuba, especialmente Santiago de Cuba, seguida pela expansão inicial ao México via península de Yucatán e posterior circulação pelo Caribe e pela América Latina.",
+          "evolution": "Do bolero trovadoresco cubano surgiram repertórios de trios, bolero-son, filin e formas mexicanas como o bolero ranchero. Rádio, gravações e cinema consolidaram sua presença internacional; o bolero romântico continua se renovando na música popular contemporânea.",
+          "characteristics": "Melodias líricas, compasso geralmente binário, fraseado expressivo, letras narrativas e sentimentais e acompanhamentos que vão do violão e tres ao piano, contrabaixo, percussão e mariachi.",
+          "instruments": "Violão, tres cubano, requinto, piano, contrabaixo, bongôs, maracas, voz e, no bolero ranchero, violinos, trompetes, vihuela e guitarrón.",
+          "roots": "Canção trovadoresca cubana, tradições hispânicas, ritmos afro-caribenhos, habanera e práticas musicais populares do Caribe."
+        },
+        "de": {
+          "name": "Bolero",
+          "description": "Ein sentimentales Lied- und Tanzgenre aus der hispanischen Karibik mit einer prägenden Tradition in Kuba und Mexiko. Es verbreitete sich in ganz Lateinamerika und entwickelte Formen wie Filin, Bolero Ranchero und romantischen Bolero.",
+          "history": "Der lateinamerikanische Bolero nahm im 19. Jahrhundert in Kuba Gestalt an und festigte sich in Santiago de Cuba mit Tristezas, komponiert von José „Pepe“ Sánchez im Jahr 1885. Ab dem späten 19. Jahrhundert gelangte er nach Mexiko, besonders über Yucatán, wo eine eigene Tradition entstand. Radio, Tonaufnahmen, Kino und Vokaltrios verbreiteten das Genre in der Karibik und in Lateinamerika. 2023 nahmen Kuba und Mexiko den Bolero gemeinsam in die Repräsentative Liste des immateriellen Kulturerbes der UNESCO auf.",
+          "origin": "Kuba, besonders Santiago de Cuba, gefolgt von der frühen Ausbreitung nach Mexiko über die Halbinsel Yucatán und der späteren Verbreitung in der Karibik und Lateinamerika.",
+          "evolution": "Aus dem kubanischen Trova-Bolero entstanden Trio-Repertoires, Bolero-Son, Filin und mexikanische Formen wie Bolero Ranchero. Radio, Aufnahmen und Kino festigten seine internationale Präsenz; romantischer Bolero entwickelt sich in der zeitgenössischen Popmusik weiter.",
+          "characteristics": "Lyrische Melodien, meist gerader Takt, ausdrucksvolle Phrasierung, erzählende und gefühlvolle Texte sowie Begleitungen von Gitarre und Tres bis Klavier, Bass, Perkussion und Mariachi.",
+          "instruments": "Gitarre, kubanischer Tres, Requinto, Klavier, Kontrabass, Bongos, Maracas, Gesang und beim Bolero Ranchero Violinen, Trompeten, Vihuela und Guitarrón.",
+          "roots": "Kubanisches Troubadourlied, hispanische Traditionen, afrokaribische Rhythmen, Habanera und populäre Musikpraktiken der Karibik."
+        }
+      }
     },
     {
       "id": "merengue",
