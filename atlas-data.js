@@ -8360,7 +8360,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
               "url": "https://ich.unesco.org/es/RL/musica-vallenata-tradicional-del-caribe-colombiano-01095"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A vallenato air with a narrative character and broad repertoire, using accordion melodies and patterns to tell stories of life, love and memory.",
+              "history": "Paseo is one of the four traditional vallenato airs and became a central form for telling stories and experiences from the Magdalena Grande region. Its flexible character allowed extended compositions, accounts of people and chronicles of everyday life.",
+              "origin": "Magdalena Grande, especially Cesar, La Guajira and Magdalena, Colombia.",
+              "evolution": "Paseo moved from parrandas and oral transmission to commercial recordings, festivals and national repertoires. With accordion, caja and guacharaca it became the most widely circulated air of traditional vallenato.",
+              "characteristics": "Binary meter, broad melodic phrasing, narrative singing and flexible structure; the accordion develops melodies while caja and guacharaca maintain the pulse.",
+              "instruments": "Diatonic accordion, vallenato caja, guacharaca and voice.",
+              "roots": "Cattle-herding songs, rural oral storytelling, popular poetry, sones and musical traditions of the Colombian Caribbean."
+            },
+            "it": {
+              "description": "Aire vallenato di carattere narrativo e repertorio ampio, con melodie e pattern di fisarmonica che accompagnano racconti di vita, amore e memoria.",
+              "history": "Il paseo è uno dei quattro aires tradizionali del vallenato e divenne una forma centrale per raccontare storie ed esperienze della regione del Magdalena Grande. Il suo carattere flessibile permise composizioni estese, racconti di personaggi e cronache della vita quotidiana.",
+              "origin": "Magdalena Grande, soprattutto Cesar, La Guajira e Magdalena, Colombia.",
+              "evolution": "Il paseo passò dalle parrandas e dalla trasmissione orale alle registrazioni commerciali, ai festival e ai repertori nazionali. Con fisarmonica, caja e guacharaca divenne l’aire più diffuso del vallenato tradizionale.",
+              "characteristics": "Metro binario, fraseggio melodico ampio, canto narrativo e struttura flessibile; la fisarmonica sviluppa le melodie mentre caja e guacharaca sostengono il ritmo.",
+              "instruments": "Fisarmonica diatonica, caja vallenata, guacharaca e voce.",
+              "roots": "Canti dei mandriani, racconto orale contadino, poesia popolare, sones e tradizioni musicali dei Caraibi colombiani."
+            },
+            "fr": {
+              "description": "Aire vallenato de caractère narratif et de vaste répertoire, avec des mélodies et motifs d’accordéon qui accompagnent des récits de vie, d’amour et de mémoire.",
+              "history": "Le paseo est l’un des quatre aires traditionnels du vallenato et est devenu une forme centrale pour raconter les histoires et expériences du Magdalena Grande. Son caractère souple a permis des compositions longues, des récits de personnages et des chroniques de la vie quotidienne.",
+              "origin": "Magdalena Grande, notamment Cesar, La Guajira et Magdalena, en Colombie.",
+              "evolution": "Le paseo est passé des parrandas et de la transmission orale aux enregistrements commerciaux, aux festivals et aux répertoires nationaux. Avec l’accordéon, la caja et la guacharaca, il est devenu l’aire le plus diffusé du vallenato traditionnel.",
+              "characteristics": "Mesure binaire, phrasé mélodique ample, chant narratif et structure flexible ; l’accordéon développe les mélodies tandis que caja et guacharaca maintiennent la pulsation.",
+              "instruments": "Accordéon diatonique, caja vallenata, guacharaca et voix.",
+              "roots": "Chants de vaquería, récit oral paysan, poésie populaire, sones et traditions musicales des Caraïbes colombiennes."
+            },
+            "pt-BR": {
+              "description": "Aire vallenato de caráter narrativo e repertório amplo, com melodias e padrões de acordeão que acompanham relatos de vida, amor e memória.",
+              "history": "O paseo é um dos quatro aires tradicionais do vallenato e tornou-se uma forma central de narrar histórias e experiências da região do Magdalena Grande. Seu caráter flexível permitiu composições extensas, relatos de personagens e crônicas do cotidiano.",
+              "origin": "Magdalena Grande, especialmente Cesar, La Guajira e Magdalena, Colômbia.",
+              "evolution": "O paseo passou das parrandas e da transmissão oral às gravações comerciais, festivais e repertórios nacionais. Com acordeão, caja e guacharaca, tornou-se o aire mais difundido do vallenato tradicional.",
+              "characteristics": "Compasso binário, fraseado melódico amplo, canto narrativo e estrutura flexível; o acordeão desenvolve as melodias enquanto caja e guacharaca sustentam o pulso.",
+              "instruments": "Acordeão diatônico, caja vallenata, guacharaca e voz.",
+              "roots": "Cantos de vaqueiros, narrativa oral camponesa, poesia popular, sones e tradições musicais do Caribe colombiano."
+            },
+            "de": {
+              "description": "Vallenato-Aire mit erzählerischem Charakter und breitem Repertoire, dessen Akkordeonmelodien Geschichten über Leben, Liebe und Erinnerung begleiten.",
+              "history": "Paseo ist einer der vier traditionellen Vallenato-Airi und wurde zu einer zentralen Form, um Geschichten und Erfahrungen aus der Region Magdalena Grande zu erzählen. Sein flexibler Charakter ermöglichte längere Kompositionen, Figurenporträts und Chroniken des Alltags.",
+              "origin": "Magdalena Grande, besonders Cesar, La Guajira und Magdalena in Kolumbien.",
+              "evolution": "Paseo entwickelte sich von Parrandas und mündlicher Weitergabe zu kommerziellen Aufnahmen, Festivals und nationalen Repertoires. Mit Akkordeon, Caja und Guacharaca wurde er zum meistverbreiteten Aire des traditionellen Vallenato.",
+              "characteristics": "Binäres Metrum, weite melodische Phrasierung, erzählerischer Gesang und flexible Struktur; das Akkordeon entfaltet die Melodie, während Caja und Guacharaca den Puls halten.",
+              "instruments": "Diatonisches Akkordeon, Vallenato-Caja, Guacharaca und Gesang.",
+              "roots": "Viehhirtenlieder, bäuerliche mündliche Erzählkunst, populäre Poesie, Sones und Musiktraditionen der kolumbianischen Karibik."
+            }
+          }
         },
         {
           "id": "merengue-vallenato",
@@ -8391,7 +8438,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
               "url": "https://ich.unesco.org/es/RL/musica-vallenata-tradicional-del-caribe-colombiano-01095"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A vallenato air with a lively rhythm and strong accents; it is distinct from Dominican merengue despite sharing the name.",
+              "history": "Merengue vallenato is one of the genre’s four traditional airs. Its rhythmic pattern and dance form developed in the Colombian Caribbean and accompany narrative, festive and parranda songs.",
+              "origin": "Magdalena Grande, Colombia.",
+              "evolution": "It was passed on at parrandas and rural gatherings and spread through accordion players, recordings and festivals. Its arrangements changed as vallenato ensembles evolved, while retaining its characteristic pattern.",
+              "characteristics": "Fast, danceable air with syncopated accents and highly mobile accordion phrases; it is not equivalent to Dominican merengue.",
+              "instruments": "Diatonic accordion, vallenato caja, guacharaca, bass and voice.",
+              "roots": "Traditional vallenato airs, rural song and parranda repertoire of the Colombian Caribbean."
+            },
+            "it": {
+              "description": "Aire vallenato dal ritmo vivace e dall’accentuazione marcata, diverso dal merengue dominicano nonostante il nome condiviso.",
+              "history": "Il merengue vallenato è uno dei quattro aires tradizionali del genere. Il suo pattern ritmico e la forma di danza si svilupparono nei Caraibi colombiani e accompagnano canzoni narrative, festive e da parranda.",
+              "origin": "Magdalena Grande, Colombia.",
+              "evolution": "Si trasmise nelle parrandas e negli incontri contadini e si diffuse grazie agli accordéoneros, alle registrazioni e ai festival. Gli arrangiamenti cambiarono con l’evoluzione dei gruppi vallenato, conservando però il pattern caratteristico.",
+              "characteristics": "Aire rapido e ballabile, con accenti sincopati e frasi di fisarmonica molto mobili; non equivale al merengue dominicano.",
+              "instruments": "Fisarmonica diatonica, caja vallenata, guacharaca, basso e voce.",
+              "roots": "Aires tradizionali del vallenato, canto contadino e repertorio da parranda dei Caraibi colombiani."
+            },
+            "fr": {
+              "description": "Aire vallenato au rythme vif et aux accents marqués, différent du merengue dominicain malgré le nom commun.",
+              "history": "Le merengue vallenato est l’un des quatre aires traditionnels du genre. Son motif rythmique et sa forme dansée se sont développés dans les Caraïbes colombiennes et accompagnent des chansons narratives, festives et de parranda.",
+              "origin": "Magdalena Grande, Colombie.",
+              "evolution": "Il s’est transmis lors des parrandas et réunions paysannes, puis s’est diffusé grâce aux accordéonistes, aux enregistrements et aux festivals. Ses arrangements ont évolué avec les ensembles vallenatos tout en conservant son motif caractéristique.",
+              "characteristics": "Aire rapide et dansant, avec accents syncopés et phrases d’accordéon très mobiles ; il n’est pas équivalent au merengue dominicain.",
+              "instruments": "Accordéon diatonique, caja vallenata, guacharaca, basse et voix.",
+              "roots": "Aires traditionnels du vallenato, chant paysan et répertoire de parranda des Caraïbes colombiennes."
+            },
+            "pt-BR": {
+              "description": "Aire vallenato de ritmo vivo e acentuação marcada, diferente do merengue dominicano apesar de compartilhar o nome.",
+              "history": "O merengue vallenato é um dos quatro aires tradicionais do gênero. Seu padrão rítmico e sua forma de dança desenvolveram-se no Caribe colombiano e acompanham canções narrativas, festivas e de parranda.",
+              "origin": "Magdalena Grande, Colômbia.",
+              "evolution": "Foi transmitido em parrandas e encontros camponeses e difundido por acordeonistas, gravações e festivais. Seus arranjos mudaram com a evolução dos conjuntos vallenatos, mas mantiveram seu padrão característico.",
+              "characteristics": "Aire rápido e dançante, com acentos sincopados e frases de acordeão muito móveis; não equivale ao merengue dominicano.",
+              "instruments": "Acordeão diatônico, caja vallenata, guacharaca, baixo e voz.",
+              "roots": "Aires tradicionais do vallenato, canto camponês e repertório de parranda do Caribe colombiano."
+            },
+            "de": {
+              "description": "Vallenato-Aire mit lebhaftem Rhythmus und markanten Akzenten; trotz des gemeinsamen Namens unterscheidet er sich vom dominikanischen Merengue.",
+              "history": "Merengue vallenato ist einer der vier traditionellen Airi des Genres. Sein Rhythmusmuster und seine Tanzform entwickelten sich in der kolumbianischen Karibik und begleiten erzählerische, festliche und Parranda-Lieder.",
+              "origin": "Magdalena Grande, Kolumbien.",
+              "evolution": "Er wurde bei Parrandas und ländlichen Treffen weitergegeben und durch Akkordeonspieler, Aufnahmen und Festivals verbreitet. Die Arrangements veränderten sich mit den Vallenato-Ensembles, behielten aber das charakteristische Muster bei.",
+              "characteristics": "Schneller, tanzbarer Aire mit synkopierten Akzenten und beweglichen Akkordeonphrasen; nicht gleichzusetzen mit dominikanischem Merengue.",
+              "instruments": "Diatonisches Akkordeon, Vallenato-Caja, Guacharaca, Bass und Gesang.",
+              "roots": "Traditionelle Vallenato-Airi, bäuerlicher Gesang und Parranda-Repertoire der kolumbianischen Karibik."
+            }
+          }
         },
         {
           "id": "son-vallenato",
@@ -8422,7 +8516,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
               "url": "https://ich.unesco.org/es/RL/musica-vallenata-tradicional-del-caribe-colombiano-01095"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A traditional vallenato air with a more measured tempo and melodic character, distinct from Cuban son.",
+              "history": "Son vallenato is one of the genre’s four historic airs. Its measured character and melodic phrasing support stories of memory, love and rural life. It differs from Cuban son and maintains its own identity within the Magdalena Grande repertoire.",
+              "origin": "Colombian Caribbean, especially Cesar, La Guajira and Magdalena.",
+              "evolution": "Son vallenato was passed on through traditional accordion players and entered recordings and festivals. It became less commercially prominent than paseo but remains essential to vallenato’s memory.",
+              "characteristics": "Moderate tempo, broad melodies, narrative singing and accordion accompaniment over caja and guacharaca patterns.",
+              "instruments": "Diatonic accordion, caja, guacharaca and voice.",
+              "roots": "Narrative traditions of the Colombian Caribbean, rural repertoire and the four historic airs of vallenato."
+            },
+            "it": {
+              "description": "Aire tradizionale del vallenato dal tempo più moderato e carattere melodico, distinto dal son cubano.",
+              "history": "Il son vallenato è uno dei quattro aires storici del genere. Il suo carattere pacato e il fraseggio melodico consentono racconti di memoria, amore e vita rurale. Si distingue dal son cubano e mantiene un’identità propria nel repertorio del Magdalena Grande.",
+              "origin": "Caraibi colombiani, soprattutto Cesar, La Guajira e Magdalena.",
+              "evolution": "Il son vallenato si trasmise nei repertori degli accordéoneros tradizionali e fu incluso in registrazioni e festival. Ebbe minore presenza commerciale rispetto al paseo, ma resta essenziale per la memoria del vallenato.",
+              "characteristics": "Tempo moderato, melodie ampie, canto narrativo e accompagnamento di fisarmonica con pattern di caja e guacharaca.",
+              "instruments": "Fisarmonica diatonica, caja, guacharaca e voce.",
+              "roots": "Tradizioni narrative dei Caraibi colombiani, repertorio contadino e i quattro aires storici del vallenato."
+            },
+            "fr": {
+              "description": "Aire traditionnel du vallenato au tempo plus posé et au caractère mélodique, distinct du son cubain.",
+              "history": "Le son vallenato est l’un des quatre aires historiques du genre. Son caractère posé et son phrasé mélodique permettent des récits de mémoire, d’amour et de vie rurale. Il se distingue du son cubain et conserve une identité propre dans le répertoire du Magdalena Grande.",
+              "origin": "Caraïbes colombiennes, notamment Cesar, La Guajira et Magdalena.",
+              "evolution": "Le son vallenato s’est transmis dans les répertoires des accordéonistes traditionnels et a rejoint les enregistrements et festivals. Sa présence commerciale est restée moindre que celle du paseo, mais il demeure essentiel à la mémoire du vallenato.",
+              "characteristics": "Tempo modéré, mélodies amples, chant narratif et accompagnement d’accordéon sur des motifs de caja et de guacharaca.",
+              "instruments": "Accordéon diatonique, caja, guacharaca et voix.",
+              "roots": "Traditions narratives des Caraïbes colombiennes, répertoire paysan et quatre aires historiques du vallenato."
+            },
+            "pt-BR": {
+              "description": "Aire tradicional do vallenato de andamento mais pausado e caráter melódico, distinto do son cubano.",
+              "history": "O son vallenato é um dos quatro aires históricos do gênero. Seu caráter mais tranquilo e fraseado melódico permitem relatos de memória, amor e vida rural. Diferencia-se do son cubano e mantém identidade própria no repertório do Magdalena Grande.",
+              "origin": "Caribe colombiano, especialmente Cesar, La Guajira e Magdalena.",
+              "evolution": "O son vallenato foi transmitido nos repertórios de acordeonistas tradicionais e incorporado a gravações e festivais. Teve presença comercial menor que o paseo, mas continua essencial para a memória do vallenato.",
+              "characteristics": "Andamento moderado, melodias amplas, canto narrativo e acompanhamento de acordeão com padrões de caja e guacharaca.",
+              "instruments": "Acordeão diatônico, caja, guacharaca e voz.",
+              "roots": "Tradições narrativas do Caribe colombiano, repertório camponês e os quatro aires históricos do vallenato."
+            },
+            "de": {
+              "description": "Traditioneller Vallenato-Aire mit ruhigerem Tempo und melodischem Charakter, der sich vom kubanischen Son unterscheidet.",
+              "history": "Son vallenato ist einer der vier historischen Airi des Genres. Sein ruhiger Charakter und seine melodische Phrasierung ermöglichen Erzählungen über Erinnerung, Liebe und ländliches Leben. Er unterscheidet sich vom kubanischen Son und bewahrt eine eigene Identität im Repertoire von Magdalena Grande.",
+              "origin": "Kolumbianische Karibik, besonders Cesar, La Guajira und Magdalena.",
+              "evolution": "Son vallenato wurde durch traditionelle Akkordeonspieler weitergegeben und in Aufnahmen und Festivals aufgenommen. Kommerziell war er weniger präsent als Paseo, bleibt aber für das Gedächtnis des Vallenato wesentlich.",
+              "characteristics": "Mäßiges Tempo, weite Melodien, erzählerischer Gesang und Akkordeonbegleitung über Caja- und Guacharaca-Muster.",
+              "instruments": "Diatonisches Akkordeon, Caja, Guacharaca und Gesang.",
+              "roots": "Erzähltraditionen der kolumbianischen Karibik, bäuerliches Repertoire und die vier historischen Vallenato-Airi."
+            }
+          }
         },
         {
           "id": "puya",
@@ -8453,11 +8594,58 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
               "url": "https://ich.unesco.org/es/RL/musica-vallenata-tradicional-del-caribe-colombiano-01095"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "description": "A traditional vallenato air with a fast tempo and demanding technique for accordionist and ensemble.",
+              "history": "Puya is the fastest and most virtuosic of the four traditional vallenato airs. It is characterized by technical accordion display and energetic percussion and often appears in competitions, parrandas and instrumental showcases.",
+              "origin": "The Magdalena Grande region of Colombia.",
+              "evolution": "Puya has remained a test of virtuosity at festivals and accordion competitions. Performers have expanded technical resources and arrangements, while speed and rhythmic precision remain its hallmarks.",
+              "characteristics": "Very fast tempo, short virtuosic accordion phrases, strong caja and guacharaca accents and festive singing.",
+              "instruments": "Diatonic accordion, vallenato caja, guacharaca and voice.",
+              "roots": "Traditional vallenato airs, accordion virtuosity and parranda music."
+            },
+            "it": {
+              "description": "Aire tradizionale del vallenato dal tempo rapido e di grande difficoltà tecnica per fisarmonicista e gruppo.",
+              "history": "La puya è il più veloce e virtuosistico dei quattro aires tradizionali del vallenato. Si distingue per l’esibizione tecnica della fisarmonica e per l’energia delle percussioni; compare spesso in competizioni, parrandas e repertori di virtuosismo strumentale.",
+              "origin": "Regione del Magdalena Grande, Colombia.",
+              "evolution": "La puya è rimasta una prova di virtuosismo nei festival e nei concorsi di fisarmonica. Gli interpreti hanno ampliato le risorse tecniche e gli arrangiamenti, ma velocità e precisione ritmica restano il suo segno distintivo.",
+              "characteristics": "Tempo molto rapido, frasi brevi e virtuosistiche di fisarmonica, accenti marcati di caja e guacharaca e canto festivo.",
+              "instruments": "Fisarmonica diatonica, caja vallenata, guacharaca e voce.",
+              "roots": "Aires tradizionali del vallenato, virtuosismo degli accordéoneros e musica da parranda."
+            },
+            "fr": {
+              "description": "Aire traditionnel du vallenato au tempo rapide et exigeant une grande virtuosité de l’accordéoniste et de l’ensemble.",
+              "history": "La puya est le plus rapide et le plus virtuose des quatre aires traditionnels du vallenato. Elle se caractérise par la démonstration technique à l’accordéon et l’énergie des percussions ; elle apparaît souvent dans les concours, parrandas et répertoires de virtuosité instrumentale.",
+              "origin": "Région du Magdalena Grande, Colombie.",
+              "evolution": "La puya demeure une épreuve de virtuosité dans les festivals et concours d’accordéon. Les interprètes ont élargi leurs ressources techniques et leurs arrangements, mais vitesse et précision rythmique restent sa signature.",
+              "characteristics": "Tempo très rapide, phrases d’accordéon courtes et virtuoses, accents marqués de caja et guacharaca et chant festif.",
+              "instruments": "Accordéon diatonique, caja vallenata, guacharaca et voix.",
+              "roots": "Aires traditionnels du vallenato, virtuosité des accordéonistes et musique de parranda."
+            },
+            "pt-BR": {
+              "description": "Aire tradicional do vallenato de andamento rápido e grande exigência técnica para o acordeonista e o conjunto.",
+              "history": "A puya é o mais rápido e virtuosístico dos quatro aires tradicionais do vallenato. Caracteriza-se pela demonstração técnica do acordeão e pela energia da percussão, aparecendo com frequência em competições, parrandas e repertórios de exibição instrumental.",
+              "origin": "Região do Magdalena Grande, Colômbia.",
+              "evolution": "A puya continua sendo uma prova de virtuosismo em festivais e concursos de acordeonistas. Os intérpretes ampliaram recursos técnicos e arranjos, mas velocidade e precisão rítmica seguem como sua marca.",
+              "characteristics": "Andamento muito rápido, frases curtas e virtuosas de acordeão, acentos marcados de caja e guacharaca e canto festivo.",
+              "instruments": "Acordeão diatônico, caja vallenata, guacharaca e voz.",
+              "roots": "Aires tradicionais do vallenato, virtuosismo dos acordeonistas e música de parranda."
+            },
+            "de": {
+              "description": "Traditioneller Vallenato-Aire mit schnellem Tempo und hohen technischen Anforderungen an Akkordeonspieler und Ensemble.",
+              "history": "Puya ist der schnellste und virtuoseste der vier traditionellen Vallenato-Airi. Er zeichnet sich durch technische Akkordeonpassagen und energiegeladene Percussion aus und erscheint häufig bei Wettbewerben, Parrandas und instrumentalen Vorführungen.",
+              "origin": "Region Magdalena Grande in Kolumbien.",
+              "evolution": "Puya ist bei Festivals und Akkordeonwettbewerben ein Maßstab für Virtuosität geblieben. Musiker erweiterten technische Mittel und Arrangements, doch Tempo und rhythmische Präzision bleiben kennzeichnend.",
+              "characteristics": "Sehr schnelles Tempo, kurze virtuose Akkordeonphrasen, markante Akzente von Caja und Guacharaca sowie festlicher Gesang.",
+              "instruments": "Diatonisches Akkordeon, Vallenato-Caja, Guacharaca und Gesang.",
+              "roots": "Traditionelle Vallenato-Airi, Akkordeonvirtuosität und Parranda-Musik."
+            }
+          }
         }
       ],
       "history": "El vallenato tradicional surgió en la región del Magdalena Grande, en el Caribe colombiano, a partir del encuentro entre cantos de vaquería, relatos de comunidades rurales, tradiciones indígenas de la Sierra Nevada, herencias africanas y poesía española. Sus músicos recorrían pueblos y caminos llevando noticias, historias, sucesos y comentarios de la vida cotidiana.",
-      "evolution": "El acordeón diatónico se convirtió en un instrumento emblemático junto con la caja y la guacharaca. Las parrandas, festivales, grabaciones y la radio ampliaron su difusión. Se consolidaron cuatro aires tradicionales —paseo, merengue, son y puya— y el género desarrolló corrientes comerciales y contemporáneas. UNESCO inscribió la música vallenata tradicional del Magdalena Grande en 2015 en la Lista de Patrimonio que requiere medidas urgentes de salvaguardia.",
+      "evolution": "El acordeón diatónico se convirtió en instrumento emblemático junto con la caja y la guacharaca. Parrandas, festivales, grabaciones y radio ampliaron su difusión. Se consolidaron cuatro aires tradicionales —paseo, merengue, son y puya— y el género desarrolló corrientes comerciales y contemporáneas. UNESCO inscribió la música vallenata tradicional del Magdalena Grande en 2015 en la Lista de Patrimonio que requiere medidas urgentes de salvaguardia.",
       "characteristics": "Narración cantada, melodías de acordeón, acompañamiento de caja y guacharaca y cuatro aires con patrones y velocidades diferentes. La improvisación, la memoria oral y el relato local son componentes fundamentales.",
       "sources": [
         {
@@ -8465,7 +8653,55 @@ window.OPENPLAY_SOUND_ATLAS = {
           "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
           "url": "https://ich.unesco.org/es/RL/musica-vallenata-tradicional-del-caribe-colombiano-01095"
         }
-      ]
+      ],
+      "description": "Tradición musical narrativa del Caribe colombiano, nacida en el Magdalena Grande y articulada alrededor del acordeón, la caja y la guacharaca.",
+      "translations": {
+        "en": {
+          "description": "A narrative musical tradition from the Colombian Caribbean, born in the Magdalena Grande region and centered on accordion, caja drum and guacharaca.",
+          "history": "Traditional vallenato emerged in the Magdalena Grande region of the Colombian Caribbean through encounters among cattle-herding songs, rural community stories, Indigenous traditions of the Sierra Nevada, African heritages and Spanish poetry. Its musicians traveled between towns and along roads carrying news, stories, events and comments on everyday life.",
+          "origin": "Colombia’s Caribbean region, especially the historic Magdalena Grande.",
+          "evolution": "The diatonic accordion became emblematic alongside the caja drum and guacharaca. Parrandas, festivals, recordings and radio expanded its reach. Four traditional airs took shape—paseo, merengue, son and puya—and the genre developed commercial and contemporary currents. In 2015, UNESCO inscribed traditional vallenato music of the Magdalena Grande on the List of Intangible Cultural Heritage in Need of Urgent Safeguarding.",
+          "characteristics": "Sung storytelling, accordion melodies, caja and guacharaca accompaniment, and four airs with distinct patterns and tempos. Improvisation, oral memory and local narrative are essential.",
+          "instruments": "Diatonic accordion, vallenato caja drum and guacharaca.",
+          "roots": "Popular storytelling, rural traditions and regional cultural encounters."
+        },
+        "it": {
+          "description": "Tradizione musicale narrativa dei Caraibi colombiani, nata nella regione del Magdalena Grande e basata su fisarmonica, caja e guacharaca.",
+          "history": "Il vallenato tradizionale nacque nella regione del Magdalena Grande, nei Caraibi colombiani, dall’incontro tra canti dei mandriani, racconti delle comunità rurali, tradizioni indigene della Sierra Nevada, eredità africane e poesia spagnola. I musicisti percorrevano paesi e strade portando notizie, storie, avvenimenti e commenti sulla vita quotidiana.",
+          "origin": "Regione caraibica della Colombia, soprattutto l’antico Magdalena Grande.",
+          "evolution": "La fisarmonica diatonica divenne emblematica insieme alla caja e alla guacharaca. Parrandas, festival, registrazioni e radio ne ampliarono la diffusione. Si consolidarono quattro aires tradizionali —paseo, merengue, son e puya— e il genere sviluppò correnti commerciali e contemporanee. Nel 2015 l’UNESCO iscrisse la musica vallenata tradizionale del Magdalena Grande nella Lista del patrimonio immateriale che necessita di salvaguardia urgente.",
+          "characteristics": "Narrazione cantata, melodie di fisarmonica, accompagnamento di caja e guacharaca e quattro aires con pattern e velocità differenti. Improvvisazione, memoria orale e racconto locale sono elementi fondamentali.",
+          "instruments": "Fisarmonica diatonica, caja vallenata e guacharaca.",
+          "roots": "Narrazione popolare, tradizioni contadine e incontri culturali regionali."
+        },
+        "fr": {
+          "description": "Tradition musicale narrative des Caraïbes colombiennes, née dans la région du Magdalena Grande et articulée autour de l’accordéon, de la caja et de la guacharaca.",
+          "history": "Le vallenato traditionnel est né dans la région du Magdalena Grande, dans les Caraïbes colombiennes, de la rencontre entre chants de vaquería, récits des communautés rurales, traditions autochtones de la Sierra Nevada, héritages africains et poésie espagnole. Ses musiciens parcouraient les villages et les routes en diffusant nouvelles, histoires, événements et commentaires sur la vie quotidienne.",
+          "origin": "Région caraïbe de la Colombie, notamment l’ancien Magdalena Grande.",
+          "evolution": "L’accordéon diatonique est devenu emblématique aux côtés de la caja et de la guacharaca. Parrandas, festivals, enregistrements et radio ont élargi sa diffusion. Quatre aires traditionnelles se sont consolidées —paseo, merengue, son et puya— et le genre a développé des courants commerciaux et contemporains. En 2015, l’UNESCO a inscrit la musique vallenata traditionnelle du Magdalena Grande sur la Liste du patrimoine immatériel nécessitant une sauvegarde urgente.",
+          "characteristics": "Récit chanté, mélodies d’accordéon, accompagnement de caja et de guacharaca et quatre aires aux motifs et tempos différents. Improvisation, mémoire orale et récit local sont essentiels.",
+          "instruments": "Accordéon diatonique, caja vallenata et guacharaca.",
+          "roots": "Récit populaire, traditions paysannes et rencontres culturelles régionales."
+        },
+        "pt-BR": {
+          "description": "Tradição musical narrativa do Caribe colombiano, nascida na região do Magdalena Grande e estruturada em torno do acordeão, da caja e da guacharaca.",
+          "history": "O vallenato tradicional surgiu na região do Magdalena Grande, no Caribe colombiano, a partir do encontro entre cantos de vaqueiros, relatos de comunidades rurais, tradições indígenas da Sierra Nevada, heranças africanas e poesia espanhola. Seus músicos percorriam povoados e caminhos levando notícias, histórias, acontecimentos e comentários sobre a vida cotidiana.",
+          "origin": "Região caribenha da Colômbia, especialmente o antigo Magdalena Grande.",
+          "evolution": "O acordeão diatônico tornou-se emblemático junto com a caja e a guacharaca. Parrandas, festivais, gravações e rádio ampliaram sua difusão. Consolidaram-se quatro aires tradicionais —paseo, merengue, son e puya— e o gênero desenvolveu correntes comerciais e contemporâneas. Em 2015, a UNESCO inscreveu a música vallenata tradicional do Magdalena Grande na Lista do Patrimônio Cultural Imaterial que necessita de salvaguarda urgente.",
+          "characteristics": "Narrativa cantada, melodias de acordeão, acompanhamento de caja e guacharaca e quatro aires com padrões e velocidades diferentes. Improvisação, memória oral e relato local são componentes fundamentais.",
+          "instruments": "Acordeão diatônico, caja vallenata e guacharaca.",
+          "roots": "Narrativa popular, tradições camponesas e encontros culturais regionais."
+        },
+        "de": {
+          "description": "Erzählerische Musiktradition der kolumbianischen Karibik, entstanden in der Region Magdalena Grande und geprägt von Akkordeon, Caja-Trommel und Guacharaca.",
+          "history": "Traditioneller Vallenato entstand in der Region Magdalena Grande an der kolumbianischen Karibikküste aus Begegnungen von Viehhirtenliedern, Erzählungen ländlicher Gemeinschaften, indigenen Traditionen der Sierra Nevada, afrikanischen Erbschaften und spanischer Poesie. Musiker zogen durch Dörfer und über Landstraßen und verbreiteten Nachrichten, Geschichten, Ereignisse und Kommentare zum Alltag.",
+          "origin": "Karibikregion Kolumbiens, besonders das historische Magdalena Grande.",
+          "evolution": "Das diatonische Akkordeon wurde neben Caja und Guacharaca zum Markenzeichen. Parrandas, Festivals, Aufnahmen und Radio verbreiteten die Musik. Vier traditionelle Airi etablierten sich—Paseo, Merengue, Son und Puya—und das Genre entwickelte kommerzielle und zeitgenössische Strömungen. 2015 nahm die UNESCO den traditionellen Vallenato des Magdalena Grande in die Liste des dringend zu schützenden immateriellen Kulturerbes auf.",
+          "characteristics": "Gesungene Erzählungen, Akkordeonmelodien, Begleitung durch Caja und Guacharaca sowie vier Airi mit unterschiedlichen Mustern und Tempi. Improvisation, mündliche Erinnerung und lokale Erzählkunst sind wesentlich.",
+          "instruments": "Diatonisches Akkordeon, Vallenato-Caja und Guacharaca.",
+          "roots": "Populäres Erzählen, bäuerliche Traditionen und regionale kulturelle Begegnungen."
+        }
+      }
     },
     {
       "id": "currulao",
