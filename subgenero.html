@@ -76,7 +76,8 @@ function youtubeIdFor(video){if(video?.youtubeId)return String(video.youtubeId);
 function setPlayer(video){const id=youtubeIdFor(video);if(!id)return;const player=$("youtube-player"),frame=$("player-frame");frame.innerHTML="";const iframe=document.createElement("iframe");iframe.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id)+"?autoplay=1&rel=0";iframe.title=video.title||"Video musical de YouTube";iframe.loading="lazy";iframe.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";iframe.allowFullscreen=true;iframe.referrerPolicy="strict-origin-when-cross-origin";frame.appendChild(iframe);$("player-title").textContent=video.title||"Video de YouTube";player.hidden=false;player.scrollIntoView({behavior:"smooth",block:"start"})}
 function render(){
  if(!genre||!sub){$("subgenre-name").textContent=t().missing;$("subgenre-description").textContent=t().missing;return}
- const localized=sub.translations?.[lang]||{};const genreLocalized=genre.translations?.[lang]||{};const subName=localized.name||sub.name;const genreName=genreLocalized.name||genre.name;\n document.title=subName+" · "+genreName+" | OPEN PLAY";
+ const localized=sub.translations?.[lang]||{};const genreLocalized=genre.translations?.[lang]||{};const subName=localized.name||sub.name;const genreName=genreLocalized.name||genre.name;
+ document.title=subName+" · "+genreName+" | OPEN PLAY";
  document.querySelector('link[rel="canonical"]').href="https://openplayculture.com/subgenero.html?g="+encodeURIComponent(genre.id)+"&s="+encodeURIComponent(sub.id);
  document.querySelector('meta[name="description"]').content=sub.name+" — historia, variantes y videos en OPEN PLAY.";
  $("genre-back").href="genero.html?g="+encodeURIComponent(genre.id);$("genre-back").textContent=t().back+genreName;
