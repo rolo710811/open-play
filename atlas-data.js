@@ -1557,7 +1557,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Posaunen und Trompeten, Klavier, Bass, Congas, Bongos, Timbales, Kuhglocke, Güiro, Maracas und Gesang.",
               "roots": "Kubanischer Son Montuno, Rumba, puerto-ricanische Bomba und Plena, Mambo, Latin Jazz und Erfahrungen der karibischen Diaspora."
             }
-          }
+          },
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Diez canciones seleccionadas con enlaces directos a videos concretos de YouTube. Los destinos están normalizados; falta repetir la comprobación técnica de metadatos y endpoint de inserción para esta lista y probar la reproducción dentro de la página."
         },
         {
           "id": "salsa-romantica",
@@ -1722,7 +1724,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Klavier, Bass, Congas, Bongos, Timbales, Kuhglocke, Bläser und Chöre; manche Arrangements ergänzen Keyboards, Synthesizer und eine ausgefeiltere Studioproduktion.",
               "roots": "Klassische Salsa, Bolero, romantische Ballade, Son Montuno und Arrangements tropischer Orchester."
             }
-          }
+          },
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Diez canciones seleccionadas con enlaces directos a videos concretos de YouTube. Los destinos están normalizados; falta repetir la comprobación técnica de metadatos y endpoint de inserción para esta lista y probar la reproducción dentro de la página."
         },
         {
           "id": "salsa-choke",
@@ -1846,7 +1850,7 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "playlistStatus": "youtube-links-verified",
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
           "translations": {
             "en": {
               "name": "Salsa choke",
@@ -1898,7 +1902,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Digitale Produktion, Synthesizer, Drumcomputer, Samples, elektronischer Bass und Gesang; je nach Produktion kommen Marimba, Klarinette, Guasá, Bläser oder lateinamerikanische Perkussion hinzu.",
               "roots": "Klassische Salsa und kolumbianische Tropical-Musik, afro-pazifische Traditionen, Rap/Hip-Hop, Ragga, Dancehall, Reggaeton und elektronische Produktion."
             }
-          }
+          },
+          "verificationNote": "Diez canciones seleccionadas con enlaces directos a videos concretos de YouTube. Los destinos están normalizados; falta repetir la comprobación técnica de metadatos y endpoint de inserción para esta lista y probar la reproducción dentro de la página."
         }
       ],
       "sources": [
