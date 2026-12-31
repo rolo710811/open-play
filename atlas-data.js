@@ -25,6 +25,56 @@ window.OPENPLAY_SOUND_ATLAS = {
       "origin": "Cuba y el Caribe; desarrollo urbano decisivo en Nueva York y expansión continental.",
       "roots": "Son cubano, mambo, jazz latino y tradiciones afrocubanas.",
       "instruments": "Clave, congas, bongó, timbales, piano, bajo y metales.",
+      "relatedStyles": [
+        {
+          "id": "son-cubano-son-montuno",
+          "name": "Son cubano y son montuno",
+          "relationship": "Raíz estructural",
+          "description": "Aportan la estructura de verso y montuno, el bajo anticipado y una base rítmica fundamental para gran parte del lenguaje salsero."
+        },
+        {
+          "id": "guaracha-mambo-cha-cha-cha",
+          "name": "Guaracha, mambo y cha-cha-chá",
+          "relationship": "Antecedentes e influencias",
+          "description": "Contribuyen energía bailable, síncopas, recursos de metales y distintos modelos de arreglo que dialogaron con el desarrollo de la salsa."
+        },
+        {
+          "id": "rumba-bolero",
+          "name": "Rumba (incluido el guaguancó) y bolero",
+          "relationship": "Raíces rítmicas y melódicas",
+          "description": "La rumba y el guaguancó enriquecen el lenguaje percusivo y la expresión afrocubana; el bolero aporta recursos melódicos y sentimentales."
+        },
+        {
+          "id": "pachanga",
+          "name": "Pachanga",
+          "relationship": "Corriente bailable relacionada",
+          "description": "Su pulso festivo y rápido tuvo una influencia importante en la escena latina de Nueva York y en el ambiente musical del que emergió la salsa."
+        },
+        {
+          "id": "bomba-plena",
+          "name": "Bomba y plena (Puerto Rico)",
+          "relationship": "Tradiciones afro-puertorriqueñas",
+          "description": "Aportan patrones de percusión, canto responsorial y expresiones rítmicas vinculadas a la identidad musical puertorriqueña."
+        },
+        {
+          "id": "cumbia-merengue-pambiche",
+          "name": "Cumbia y merengue (incluido el pambiche)",
+          "relationship": "Diálogo e intercambio tropical regional",
+          "description": "La cumbia colombiana y el merengue dominicano ampliaron el diálogo de la salsa con otras escenas tropicales latinoamericanas; el pambiche es una modalidad de merengue dominicano."
+        },
+        {
+          "id": "timba",
+          "name": "Timba",
+          "relationship": "Desarrollo cubano relacionado",
+          "description": "Corriente cubana contemporánea que dialoga con la salsa y combina alta complejidad rítmica, cambios de dinámica, breaks, improvisación y solos."
+        },
+        {
+          "id": "boogaloo",
+          "name": "Boogaloo",
+          "relationship": "Fusión afrocaribeña y neoyorquina",
+          "description": "Fusión surgida en el ambiente latino de Nueva York que combina elementos afrocubanos y caribeños con soul y rhythm and blues."
+        }
+      ],
       "subgenres": [
         {
           "id": "salsa-dura",
