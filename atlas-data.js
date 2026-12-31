@@ -5433,7 +5433,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "tamborito-santeno",
           "name": "Tamborito santeño",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tamborito. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante del tamborito de la provincia de Los Santos, con influencia hispánica marcada y baile de pareja de ritmo mesurado.",
           "videos": [
             {
               "title": "Tamborito Panameño — Los Santos",
@@ -5444,13 +5444,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El tamborito santeño es una de las variantes regionales más reconocidas de Panamá. Su repertorio combina canto, palmas, caja y tambor con una forma de baile de pareja y un estilo de vestuario asociado a la pollera. Su carácter refleja los intercambios culturales del interior de la península de Azuero.",
+          "origin": "Provincia de Los Santos, península de Azuero, Panamá.",
+          "evolution": "Se mantiene en fiestas patronales, tunas, festivales y celebraciones nacionales. La tradición ha sido transmitida por cantalantes, tamboreros y bailadores, y se ha adaptado a presentaciones escénicas.",
+          "characteristics": "Ritmo mesurado, melodía de cantalante, respuesta coral femenina, palmas y baile de pareja con figuras y zapateo.",
+          "instruments": "Caja santeña, tambor pujador, repicador, voces y palmas.",
+          "roots": "Tradiciones afrocoloniales y españolas del interior panameño, canto responsorial y baile de tambor.",
+          "sources": [
+            {
+              "title": "El Canto y Baile de Tamborito",
+              "publisher": "Educa Panamá · Ministerio de Educación",
+              "url": "https://www.educapanama.edu.pa/?q=articulos-educativos%2Farticulos%2Fel-canto-y-baile-de-tamborito"
+            },
+            {
+              "title": "Historia del Tamborito panameño, Capítulo 1",
+              "publisher": "CumbieroPanama · documental",
+              "url": "https://www.youtube.com/watch?v=aLqXLvumjiM"
+            },
+            {
+              "title": "Tamborito",
+              "publisher": "Diccionario histórico de la lengua española · RAE",
+              "url": "https://temporalraeweb.rae.es/dhle/tamborito"
+            }
+          ]
         },
         {
           "id": "tamborito-norteno",
           "name": "Tamborito norteño",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tamborito. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante regional del tamborito panameño de las provincias centrales y zonas del norte, con patrones propios de tambor y canto.",
           "videos": [
             {
               "title": "Tambor Norte — ejemplo de la modalidad norteña del tamborito",
@@ -5461,13 +5484,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El tamborito norteño refleja las diferencias locales de afinación, patrones de percusión y forma de baile que se desarrollaron en las comunidades panameñas. Su repertorio forma parte de las fiestas y celebraciones de la región y se transmite entre cantalantes y tamboreros.",
+          "origin": "Provincias centrales y regiones norteñas de Panamá, con variaciones entre localidades.",
+          "evolution": "La variante se mantiene en celebraciones comunitarias y repertorios regionales, y ha sido documentada en materiales educativos y registros audiovisuales sobre el tambor panameño.",
+          "characteristics": "Canto de solista y coro, patrones de caja y tambores con diferencias locales de acento y afinación, y baile de pareja o rueda.",
+          "instruments": "Caja, tambores regionales, palmas y voces.",
+          "roots": "Tamborito panameño, prácticas afrocoloniales, tradiciones de canto y baile regional.",
+          "sources": [
+            {
+              "title": "El Canto y Baile de Tamborito",
+              "publisher": "Educa Panamá · Ministerio de Educación",
+              "url": "https://www.educapanama.edu.pa/?q=articulos-educativos%2Farticulos%2Fel-canto-y-baile-de-tamborito"
+            },
+            {
+              "title": "Historia del Tamborito panameño, Capítulo 1",
+              "publisher": "CumbieroPanama · documental",
+              "url": "https://www.youtube.com/watch?v=aLqXLvumjiM"
+            },
+            {
+              "title": "Tamborito",
+              "publisher": "Diccionario histórico de la lengua española · RAE",
+              "url": "https://temporalraeweb.rae.es/dhle/tamborito"
+            }
+          ]
         },
         {
           "id": "tamborito-darienita",
           "name": "Tamborito darienita",
           "kind": "variant",
-          "description": "Forma o variante musical asociada a Tamborito; la ficha ampliará su contexto local y sus diferencias regionales.",
+          "description": "Forma de tamborito del Darién, con influencias afrodescendientes y rasgos instrumentales propios de la región oriental de Panamá.",
           "videos": [
             {
               "title": "Tamborito Darienita — Las Olas de La Mar",
@@ -5478,13 +5524,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El tamborito darienita se desarrolla en un territorio de gran diversidad cultural, donde comunidades afrodescendientes, indígenas y mestizas han mantenido repertorios y prácticas de percusión diferenciadas. La música refleja las rutas de intercambio entre el Darién, el Caribe y el Pacífico.",
+          "origin": "Provincia de Darién y comunidades del oriente de Panamá.",
+          "evolution": "La tradición se ha transmitido en celebraciones locales y encuentros comunitarios. El aislamiento geográfico y la diversidad de comunidades han favorecido particularismos en la afinación, los instrumentos y los patrones rítmicos.",
+          "characteristics": "Canto responsorial, palmas y patrones de percusión regionales; puede incorporar instrumentos que no son comunes en otras variantes panameñas.",
+          "instruments": "Tambores, caja, maracas y, según la comunidad, guitarra u otros instrumentos locales.",
+          "roots": "Tradiciones afrodescendientes del Darién, repertorios panameños de tambor y aportes indígenas y criollos.",
+          "sources": [
+            {
+              "title": "El Canto y Baile de Tamborito",
+              "publisher": "Educa Panamá · Ministerio de Educación",
+              "url": "https://www.educapanama.edu.pa/?q=articulos-educativos%2Farticulos%2Fel-canto-y-baile-de-tamborito"
+            },
+            {
+              "title": "Historia del Tamborito panameño, Capítulo 1",
+              "publisher": "CumbieroPanama · documental",
+              "url": "https://www.youtube.com/watch?v=aLqXLvumjiM"
+            },
+            {
+              "title": "Tamborito",
+              "publisher": "Diccionario histórico de la lengua española · RAE",
+              "url": "https://temporalraeweb.rae.es/dhle/tamborito"
+            }
+          ]
         },
         {
           "id": "tamborito-veraguense",
           "name": "Tamborito veragüense",
           "kind": "variant",
-          "description": "Forma o variante musical asociada a Tamborito; la ficha ampliará su contexto local y sus diferencias regionales.",
+          "description": "Variante del tamborito de Veraguas, con rasgos regionales de canto, percusión y baile que la distinguen de los estilos de Azuero y Darién.",
           "videos": [
             {
               "title": "Tamborito Veragüense",
@@ -5495,7 +5564,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El tamborito veragüense forma parte de la diversidad regional del tambor panameño. Su práctica está ligada a fiestas de pueblo y celebraciones comunitarias, donde cantalantes y tamboreros conservan repertorios propios.",
+          "origin": "Provincia de Veraguas, Panamá.",
+          "evolution": "Se mantiene en fiestas locales y presentaciones culturales. La documentación audiovisual y los materiales educativos permiten reconocer su lugar dentro del conjunto de variantes panameñas.",
+          "characteristics": "Canto principal y respuesta coral, palmas, patrones de tambor regionales y baile de pareja o rueda.",
+          "instruments": "Caja y tambores regionales, voces y palmas.",
+          "roots": "Tradición de tamborito panameño, prácticas afrocoloniales y cultura festiva de Veraguas.",
+          "sources": [
+            {
+              "title": "El Canto y Baile de Tamborito",
+              "publisher": "Educa Panamá · Ministerio de Educación",
+              "url": "https://www.educapanama.edu.pa/?q=articulos-educativos%2Farticulos%2Fel-canto-y-baile-de-tamborito"
+            },
+            {
+              "title": "Historia del Tamborito panameño, Capítulo 1",
+              "publisher": "CumbieroPanama · documental",
+              "url": "https://www.youtube.com/watch?v=aLqXLvumjiM"
+            },
+            {
+              "title": "Tamborito",
+              "publisher": "Diccionario histórico de la lengua española · RAE",
+              "url": "https://temporalraeweb.rae.es/dhle/tamborito"
+            }
+          ]
         }
       ],
       "history": "El tamborito es una tradición panameña de canto, percusión y danza en pareja, con presencia en distintas provincias y variantes regionales como los estilos de Los Santos, Herrera, La Chorrera y Veraguas. Su historia se formó mediante procesos de intercambio entre poblaciones africanas, indígenas y españolas desde el periodo colonial. Las formas locales muestran diferencias de ritmo, baile, instrumentos y vestuario.",
@@ -5538,7 +5630,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "punta-tradicional",
           "name": "Punta tradicional",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Punta garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma comunitaria de la punta garífuna, con canto responsorial, tambores y baile de pareja o de grupo.",
           "videos": [
             {
               "title": "La Punta, ritmo garífuna de Honduras",
@@ -5549,13 +5641,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La punta tradicional acompaña celebraciones familiares, bodas, velorios y fiestas comunitarias garífunas. Su música y danza transmiten memoria, humor, relaciones sociales y continuidad cultural en comunidades de Centroamérica.",
+          "origin": "Comunidades garífunas de Belice, Guatemala, Honduras y Nicaragua.",
+          "evolution": "Se ha transmitido oralmente y por aprendizaje comunitario. La punta tradicional continúa conviviendo con variantes urbanas como la punta rock, que incorpora instrumentación eléctrica.",
+          "characteristics": "Ritmo rápido, tambores primero y segundo, canto líder y coro, maracas y baile de cadera en el que el movimiento corporal dialoga con el tambor.",
+          "instruments": "Tambores garífunas primero y segundo, maracas o sisiras, voces y, según la comunidad, concha y otros elementos percusivos.",
+          "roots": "Tradiciones afroindígenas garífunas, memorias de San Vicente y prácticas comunitarias del Caribe centroamericano.",
+          "sources": [
+            {
+              "title": "Language, Dance and Music of the Garifuna",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/en/RL/language-dance-and-music-of-the-garifuna-00001"
+            },
+            {
+              "title": "Traditional Music of the Garifuna (Black Carib) of Belize",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/traditional-music-of-the-garifuna-of-belize/american-indian-world/album/smithsonian"
+            },
+            {
+              "title": "The Rhythms of Garifuna Music in Belize",
+              "publisher": "Travel Belize",
+              "url": "https://www.travelbelize.org/blog/the-rhythms-of-garifuna-music-in-belize/"
+            }
+          ]
         },
         {
           "id": "punta-contemporanea",
           "name": "Punta contemporánea",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Punta garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Desarrollo moderno de la punta garífuna, que incorpora guitarra eléctrica, bajo, teclados y producción popular sin perder patrones rítmicos tradicionales.",
           "videos": [
             {
               "title": "Baila Señor — Punta Rock / Garifuna Roots",
@@ -5566,7 +5681,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La punta contemporánea surgió del diálogo entre la música garífuna y los formatos de música popular urbana. En Belice, Pen Cayetano y Turtle Shell Band impulsaron a finales de los años setenta una versión electrificada conocida como punta rock.",
+          "origin": "Belice y comunidades garífunas de Honduras y Centroamérica, con expansión por la diáspora.",
+          "evolution": "La punta rock y otras formas contemporáneas incorporaron producción de estudio, guitarras eléctricas y nuevos arreglos, ampliando el público internacional. La tradición mantiene vínculos con cantos, ritmos y bailes comunitarios.",
+          "characteristics": "Base de tambores y síncopa garífuna combinada con bajo eléctrico, guitarra, teclados, coros y producción moderna.",
+          "instruments": "Tambores garífunas, guitarra eléctrica, bajo, teclados, batería, maracas y voces.",
+          "roots": "Punta tradicional, músicas afrocaribeñas, rock, reggae y música popular centroamericana.",
+          "sources": [
+            {
+              "title": "Language, Dance and Music of the Garifuna",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/en/RL/language-dance-and-music-of-the-garifuna-00001"
+            },
+            {
+              "title": "Traditional Music of the Garifuna (Black Carib) of Belize",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/traditional-music-of-the-garifuna-of-belize/american-indian-world/album/smithsonian"
+            },
+            {
+              "title": "The Rhythms of Garifuna Music in Belize",
+              "publisher": "Travel Belize",
+              "url": "https://www.travelbelize.org/blog/the-rhythms-of-garifuna-music-in-belize/"
+            }
+          ]
         }
       ],
       "history": "La punta garífuna es una de las expresiones musicales y coreográficas más reconocidas del pueblo garífuna, comunidad afroindígena asentada en la costa caribeña de Belice, Guatemala, Honduras y Nicaragua. Sus raíces se relacionan con la historia de desplazamiento desde San Vicente hacia Centroamérica a fines del siglo XVIII y con la continuidad de lenguas, cantos, danzas y conocimientos comunitarios. La punta acompaña celebraciones, reuniones familiares, bodas y velorios.",
@@ -5608,7 +5746,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "parranda-tradicional",
           "name": "Parranda tradicional",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Parranda garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Canción narrativa garífuna acompañada principalmente por guitarra, con versos sobre la vida, la migración, el amor y la memoria comunitaria.",
           "videos": [
             {
               "title": "Traditional Garifuna drumming — Paranda with Warasa",
@@ -5627,13 +5765,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La parranda tradicional es una forma de canción garífuna centrada en el relato y la interpretación vocal. Los paranderos llevan canciones a reuniones y celebraciones, donde el texto y la guitarra crean un espacio de escucha, memoria y comentario social.",
+          "origin": "Comunidades garífunas de Honduras y Belice, con circulación por la costa caribeña centroamericana.",
+          "evolution": "La parranda se mantuvo en repertorios de cantores y guitarristas y fue difundida por grabaciones y artistas contemporáneos. La tradición ha dialogado con la canción latinoamericana y con arreglos de estudio.",
+          "characteristics": "Voz solista, guitarra acústica, narración cantada y ritmo moderado; puede incorporar percusión ligera y coros.",
+          "instruments": "Guitarra acústica, voz, coros y percusión ligera según el conjunto.",
+          "roots": "Canción garífuna, serenata caribeña, oralidad afroindígena y tradición de relato comunitario.",
+          "sources": [
+            {
+              "title": "Traditional Music of the Garifuna (Black Carib) of Belize",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/traditional-music-of-the-garifuna-of-belize/american-indian-world/album/smithsonian"
+            },
+            {
+              "title": "The Rhythms of Garifuna Music in Belize",
+              "publisher": "Travel Belize",
+              "url": "https://www.travelbelize.org/blog/the-rhythms-of-garifuna-music-in-belize/"
+            }
+          ]
         },
         {
           "id": "hunguhungu",
           "name": "Hunguhungu",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Parranda garífuna. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Ritmo y danza garífuna de carácter ceremonial y comunitario, con patrones de tambor y movimientos circulares.",
           "videos": [
             {
               "title": "Garifuna Fedu — Club de Umadagu & Darawamei",
@@ -5644,7 +5800,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El hunguhungu es una de las formas tradicionales de canto y danza del pueblo garífuna. Se practica en contextos ceremoniales y comunitarios y mantiene vínculos con la memoria ancestral y las formas de celebración colectiva.",
+          "origin": "Comunidades garífunas de Belice, Honduras y Guatemala.",
+          "evolution": "Se ha conservado mediante la transmisión de mayores, músicos y familias. La documentación etnográfica y las presentaciones culturales han contribuido a su difusión, aunque su práctica sigue ligada a contextos comunitarios.",
+          "characteristics": "Patrones repetitivos de tambores, canto responsorial y baile circular o colectivo, con movimientos coordinados y participación del grupo.",
+          "instruments": "Tambores primero y segundo, voces, maracas y palmas.",
+          "roots": "Tradiciones afroindígenas garífunas, cantos ceremoniales y prácticas comunitarias del Caribe centroamericano.",
+          "sources": [
+            {
+              "title": "Traditional Music of the Garifuna (Black Carib) of Belize",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/traditional-music-of-the-garifuna-of-belize/american-indian-world/album/smithsonian"
+            },
+            {
+              "title": "The Rhythms of Garifuna Music in Belize",
+              "publisher": "Travel Belize",
+              "url": "https://www.travelbelize.org/blog/the-rhythms-of-garifuna-music-in-belize/"
+            }
+          ]
         }
       ],
       "history": "La parranda garífuna es una forma de canción narrativa y acompañamiento acústico del pueblo garífuna, especialmente documentada en Honduras y Belice. Sus canciones cuentan historias personales y comunitarias, expresan amor, pérdida, trabajo, migración y comentarios sociales. Se vincula a la figura del parrandero, que visita casas y espacios comunitarios llevando música y relatos.",
@@ -5679,7 +5853,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "huapango-huasteco",
           "name": "Huapango huasteco",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Son huasteco. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Nombre usado para el son huasteco y para la fiesta o reunión donde se toca y baila esta música sobre tarima.",
           "videos": [
             {
               "title": "Trío Tlacuatzin — Son huasteco",
@@ -5698,13 +5872,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El huapango huasteco es la forma musical y festiva del son huasteco. Se interpreta en reuniones comunitarias llamadas huapangos, donde los tríos tocan sones, los cantores improvisan coplas y las parejas zapatean sobre tarimas de madera.",
+          "origin": "La Huasteca, región que comprende partes de Veracruz, San Luis Potosí, Hidalgo, Tamaulipas, Querétaro y Puebla.",
+          "evolution": "Los huapangos se han mantenido en fiestas locales y se han difundido mediante tríos, radio, grabaciones y festivales. La tradición sigue viva en repertorios de comunidades y en grupos profesionales como Los Camperos de Valles.",
+          "characteristics": "Trío de violín, jarana huasteca y huapanguera; canto con falsete, coplas alternadas, improvisación instrumental y zapateado sobre tarima.",
+          "instruments": "Violín huasteco, jarana huasteca, huapanguera y tarima.",
+          "roots": "Sones rurales del noreste de México, fandango, tradiciones indígenas y españolas y poesía cantada.",
+          "sources": [
+            {
+              "title": "Music of Mexico, Vol. 3: La Huasteca: Huapangos y Sones Huastecos",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/los-caimanes-los-caporales-de-panuco/huapangos-y-sones-huastecos/latin/music/album/smithsonian"
+            },
+            {
+              "title": "Los Camperos de Valles Demonstrate Techniques of Son Huasteco",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/son-huasteco/latin-world/music/video/smithsonian"
+            },
+            {
+              "title": "Lírica del son huasteco",
+              "publisher": "Enciclopedia de la Literatura en México",
+              "url": "https://www.elem.mx/genero/datos/19"
+            }
+          ]
         },
         {
           "id": "son-de-costumbre",
           "name": "Son de costumbre",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Son huasteco. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Sones huastecos de función ritual o ceremonial, interpretados en contextos comunitarios y religiosos específicos.",
           "videos": [
             {
               "title": "Son de costumbre Teenek",
@@ -5723,7 +5920,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El son de costumbre forma parte de repertorios ceremoniales de comunidades de La Huasteca. A diferencia del huapango de fiesta, su ejecución puede estar ligada a rituales, promesas, celebraciones del calendario religioso y prácticas de relación con el territorio.",
+          "origin": "Comunidades indígenas y mestizas de La Huasteca, especialmente Veracruz, Hidalgo, San Luis Potosí y regiones vecinas.",
+          "evolution": "La tradición se conserva mediante músicos comunitarios y transmisión familiar. Sus repertorios pueden permanecer ligados a ocasiones concretas y no siempre se interpretan en escenarios comerciales.",
+          "characteristics": "Melodías y patrones específicos de cada ceremonia, función ritual, repetición y relación estrecha entre música, danza y práctica comunitaria.",
+          "instruments": "Violín, jarana, huapanguera, flautas o percusión según la comunidad y el contexto ritual.",
+          "roots": "Tradiciones indígenas huastecas, catolicismo popular, música de son y prácticas ceremoniales locales.",
+          "sources": [
+            {
+              "title": "Music of Mexico, Vol. 3: La Huasteca: Huapangos y Sones Huastecos",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/los-caimanes-los-caporales-de-panuco/huapangos-y-sones-huastecos/latin/music/album/smithsonian"
+            },
+            {
+              "title": "Los Camperos de Valles Demonstrate Techniques of Son Huasteco",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/son-huasteco/latin-world/music/video/smithsonian"
+            },
+            {
+              "title": "Lírica del son huasteco",
+              "publisher": "Enciclopedia de la Literatura en México",
+              "url": "https://www.elem.mx/genero/datos/19"
+            }
+          ]
         }
       ],
       "history": "El son huasteco, también llamado huapango huasteco, es una tradición musical y bailable del noreste de México, en la región cultural de La Huasteca, que abarca zonas de Veracruz, San Luis Potosí, Hidalgo, Tamaulipas, Querétaro y Puebla. Su desarrollo combina tradiciones indígenas y españolas y está ligado a fiestas comunitarias, fandangos y bailes sobre tarima.",
@@ -5763,7 +5983,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "son-istmeno-de-boda",
           "name": "Son istmeño de boda",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Son istmeño. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Repertorio de son istmeño interpretado en bodas y celebraciones matrimoniales del Istmo de Tehuantepec.",
           "videos": [
             {
               "title": "Son istmeño: La San Blaseña",
@@ -5774,13 +5994,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "Los sones de boda acompañan momentos del ciclo matrimonial en comunidades zapotecas y otras poblaciones del Istmo. La música organiza la celebración, acompaña el baile y expresa pertenencia familiar y comunitaria.",
+          "origin": "Istmo de Tehuantepec, Oaxaca, especialmente comunidades zapotecas.",
+          "evolution": "Los repertorios se transmiten entre bandas, marimbas, tríos y trovadores. Las bodas siguen siendo espacios importantes de circulación y renovación de sones tradicionales.",
+          "characteristics": "Melodías festivas, canto en zapoteco o español, baile de pareja y arreglos que pueden crecer en intensidad para acompañar la celebración.",
+          "instruments": "Bandas de viento, marimba, conjuntos de cuerdas y percusión, según la localidad.",
+          "roots": "Son istmeño, repertorios zapotecos, música de banda y prácticas festivas del ciclo de vida.",
+          "sources": [
+            {
+              "title": "Una visita audiovisual a la etnografía de las culturas musicales en Oaxaca",
+              "publisher": "Encartes · investigación académica",
+              "url": "https://encartes.mx/navarrete-musica-archivos-audiovisuales-oaxaca/"
+            },
+            {
+              "title": "Sones del Istmo 1",
+              "publisher": "Fonoteca · Secretaría de Cultura de México",
+              "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-en-linea-fonoteca/sones-del-istmo-1/"
+            },
+            {
+              "title": "Sones del Istmo 2",
+              "publisher": "Fonoteca · Secretaría de Cultura de México",
+              "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-en-linea-fonoteca/sones-del-istmo-2/"
+            }
+          ]
         },
         {
           "id": "son-de-mayordomia",
           "name": "Son de mayordomía",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Son istmeño. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Son interpretado en las mayordomías y fiestas patronales del Istmo, asociado a la organización ritual y comunitaria de las celebraciones.",
           "videos": [
             {
               "title": "La Tortuga — Son istmeño tradicional (1979)",
@@ -5791,7 +6034,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "Los sones de mayordomía forman parte de las fiestas religiosas y comunitarias organizadas por mayordomos y familias. Acompañan procesiones, reuniones, bailes y actos de reciprocidad que sostienen la vida ceremonial del Istmo.",
+          "origin": "Comunidades del Istmo de Tehuantepec, Oaxaca.",
+          "evolution": "La tradición continúa en fiestas patronales y sistemas de mayordomía, donde bandas y conjuntos locales transmiten repertorios de generación en generación.",
+          "characteristics": "Música festiva y ceremonial, con melodías reconocibles, baile comunitario y alternancia entre momentos de procesión y celebración.",
+          "instruments": "Bandas de viento, marimba, conjuntos de cuerdas y percusión local.",
+          "roots": "Son istmeño, fiestas patronales, sistemas comunitarios de mayordomía y tradiciones zapotecas.",
+          "sources": [
+            {
+              "title": "Una visita audiovisual a la etnografía de las culturas musicales en Oaxaca",
+              "publisher": "Encartes · investigación académica",
+              "url": "https://encartes.mx/navarrete-musica-archivos-audiovisuales-oaxaca/"
+            },
+            {
+              "title": "Sones del Istmo 1",
+              "publisher": "Fonoteca · Secretaría de Cultura de México",
+              "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-en-linea-fonoteca/sones-del-istmo-1/"
+            },
+            {
+              "title": "Sones del Istmo 2",
+              "publisher": "Fonoteca · Secretaría de Cultura de México",
+              "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-en-linea-fonoteca/sones-del-istmo-2/"
+            }
+          ]
         }
       ],
       "history": "El son istmeño es la tradición musical más extendida del Istmo de Tehuantepec, en Oaxaca, México. Se comparte entre comunidades zapotecas, huaves, mixes, chontales y zoques y constituye una forma importante de identidad, memoria y pertenencia regional. Sus repertorios incluyen sones para fiestas, celebraciones y bailes, con letras en zapoteco y español.",
@@ -5831,7 +6097,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "jarabe-tapatio",
           "name": "Jarabe tapatío",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Jarabe tapatío. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Danza de cortejo de Jalisco, formada por una sucesión de aires regionales y convertida en uno de los símbolos escénicos de México.",
           "videos": [
             {
               "title": "El Jarabe Tapatío — Baile tradicional",
@@ -5850,13 +6116,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El jarabe tapatío se formó a partir de jarabes y sones de Jalisco y fue organizado en una versión escénica breve durante las primeras décadas del siglo XX. Su coreografía representa el cortejo entre charro y china poblana y fue promovida por instituciones educativas como símbolo de identidad nacional.",
+          "origin": "Jalisco, México, con antecedentes en los jarabes populares de los siglos XVIII y XIX.",
+          "evolution": "La versión escénica se estandarizó y difundió en escuelas, ballets folclóricos y espectáculos nacionales. Las formas locales de jarabe siguen existiendo y muestran diferencias musicales y coreográficas.",
+          "characteristics": "Danza de pareja con zapateado, vueltas, cortejo y juego con el sombrero; la música enlaza varios sones y culmina con la diana.",
+          "instruments": "Mariachi o conjunto de cuerdas con violines, guitarras, vihuela, guitarrón y trompetas.",
+          "roots": "Jarabes jaliscienses, sones regionales, bailes criollos y procesos de construcción cultural nacional.",
+          "sources": [
+            {
+              "title": "Danzas y Andanzas Tapatías",
+              "publisher": "Gaceta Municipal de Guadalajara",
+              "url": "https://transparencia.guadalajara.gob.mx/sites/default/files/GacetaAgosto2018_0.pdf"
+            },
+            {
+              "title": "Band 4: Jarabe Tapatío",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW08870.pdf"
+            },
+            {
+              "title": "Bodily Renderings of the Jarabe Tapatio in Early Twentieth-Century Mexico",
+              "publisher": "University of California eScholarship",
+              "url": "https://escholarship.org/uc/item/8c47k3gm"
+            }
+          ]
         },
         {
           "id": "jarabes-regionales-de-jalisco",
           "name": "Jarabes regionales de Jalisco",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Jarabe tapatío. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Familia de jarabes y sones de Jalisco que antecede y acompaña al jarabe tapatío, con repertorios locales de baile.",
           "videos": [
             {
               "title": "Jalisco — Jarabe Tapatío: música y pasos",
@@ -5867,7 +6156,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "Los jarabes regionales de Jalisco reúnen piezas de baile y música que circularon en fiestas, pueblos y salones. El jarabe tapatío es una de sus expresiones más conocidas, pero el repertorio regional incluye otras melodías y secuencias coreográficas.",
+          "origin": "Jalisco, especialmente Guadalajara, Cocula, Chapala y comunidades del occidente mexicano.",
+          "evolution": "Los jarabes se recopilaron y arreglaron para escenarios y escuelas durante el siglo XX. Algunos repertorios se integraron a la música de mariachi y otros permanecen en prácticas locales de baile.",
+          "characteristics": "Secuencias de sones, melodías de violín, ritmos de zapateado y variaciones regionales de coreografía.",
+          "instruments": "Violines, guitarras, vihuela, guitarrón, arpa y trompetas según el formato.",
+          "roots": "Sones jaliscienses, jarabes criollos, fandango y danzas regionales del occidente mexicano.",
+          "sources": [
+            {
+              "title": "Danzas y Andanzas Tapatías",
+              "publisher": "Gaceta Municipal de Guadalajara",
+              "url": "https://transparencia.guadalajara.gob.mx/sites/default/files/GacetaAgosto2018_0.pdf"
+            },
+            {
+              "title": "Band 4: Jarabe Tapatío",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW08870.pdf"
+            },
+            {
+              "title": "Bodily Renderings of the Jarabe Tapatio in Early Twentieth-Century Mexico",
+              "publisher": "University of California eScholarship",
+              "url": "https://escholarship.org/uc/item/8c47k3gm"
+            }
+          ]
         }
       ],
       "history": "El jarabe tapatío es una danza de pareja originaria de Jalisco y construida a partir de una sucesión de sones y aires regionales. Sus antecedentes se relacionan con los jarabes y bailes populares de los siglos XVIII y XIX. Su forma escénica moderna fue organizada y difundida durante las primeras décadas del siglo XX, en el contexto de la construcción de símbolos culturales nacionales después de la Revolución mexicana.",
@@ -5907,7 +6219,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "chilena-tradicional",
           "name": "Chilena tradicional",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Chilena de la Costa Chica. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma tradicional de la chilena de la Costa Chica, con coplas, baile de pañuelo y zapateado de pareja.",
           "videos": [
             {
               "title": "Arenita Azul — Enrique Ayona (Chilena tradicional)",
@@ -5918,13 +6230,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La chilena tradicional se asentó en pueblos de Guerrero y Oaxaca después de la llegada de repertorios sudamericanos del Pacífico. La música se transformó en contacto con las comunidades mixtecas, amuzgas y afromexicanas y se integró a fiestas, fandangos y celebraciones locales.",
+          "origin": "Costa Chica de Guerrero y Oaxaca, México.",
+          "evolution": "Se transmitió en reuniones comunitarias y festivales de chileneros. Los repertorios se han grabado y documentado por instituciones culturales y radios comunitarias, manteniendo coplas y estilos locales.",
+          "characteristics": "Baile de pareja, pañuelos, zapateado, coplas picarescas y melodías de cuerda con patrones rítmicos de la chilena.",
+          "instruments": "Guitarra, violín, bajo sexto, cajón y percusión local según la agrupación.",
+          "roots": "Cueca chilena, zamacueca peruana, fandango y tradiciones afroindígenas de la Costa Chica.",
+          "sources": [
+            {
+              "title": "Fonograma La Otra Chilena. Música de la Costa Chica",
+              "publisher": "INPI · Instituto Nacional de los Pueblos Indígenas",
+              "url": "https://www.gob.mx/inpi/articulos/la-otra-chilena-musica-de-la-costa-chica"
+            },
+            {
+              "title": "Chilenas de la Costa Chica",
+              "publisher": "Secretaría de Cultura de México · Sistema de Información Cultural",
+              "url": "https://sic.cultura.gob.mx/ficha.php?table=discografica_dgcpi&table_id=23"
+            }
+          ]
         },
         {
           "id": "chilena-costena",
           "name": "Chilena costeña",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Chilena de la Costa Chica. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante de la chilena interpretada en pueblos costeros de Guerrero y Oaxaca, con repertorios y estilos de baile locales.",
           "videos": [
             {
               "title": "Aníbal Pérez y Humberto Clavel — Chilena de Pinotepa Nacional",
@@ -5935,7 +6265,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La chilena costeña refleja la diversidad de las comunidades del litoral de la Costa Chica. Sus letras suelen referirse al mar, el paisaje, el amor y la vida local, y se interpretan en fiestas y encuentros comunitarios.",
+          "origin": "Pueblos costeros de Guerrero y Oaxaca, México.",
+          "evolution": "La variante ha mantenido su presencia en festivales, reuniones y grabaciones regionales. Las agrupaciones locales conservan repertorios propios y adaptan arreglos según sus instrumentos y contextos.",
+          "characteristics": "Coplas narrativas y picarescas, baile con pañuelo, zapateado y melodías de cuerdas; la interpretación puede incluir improvisación.",
+          "instruments": "Guitarras, violines, bajo sexto, cajón y voces.",
+          "roots": "Chilena tradicional, cueca y zamacueca, tradiciones afro-mexicanas e indígenas de la Costa Chica.",
+          "sources": [
+            {
+              "title": "Fonograma La Otra Chilena. Música de la Costa Chica",
+              "publisher": "INPI · Instituto Nacional de los Pueblos Indígenas",
+              "url": "https://www.gob.mx/inpi/articulos/la-otra-chilena-musica-de-la-costa-chica"
+            },
+            {
+              "title": "Chilenas de la Costa Chica",
+              "publisher": "Secretaría de Cultura de México · Sistema de Información Cultural",
+              "url": "https://sic.cultura.gob.mx/ficha.php?table=discografica_dgcpi&table_id=23"
+            }
+          ]
         }
       ],
       "history": "La chilena de la Costa Chica es una música y danza de pareja de Guerrero y Oaxaca, México. Su genealogía se relaciona con la cueca chilena y la zamacueca peruana, que llegaron a las costas mexicanas mediante rutas marítimas del Pacífico durante el siglo XIX. En la Costa Chica se transformó a través del encuentro con pueblos mixtecos, amuzgos y comunidades afromexicanas.",
@@ -5971,7 +6319,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "sikuriada",
           "name": "Sikuriada",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Sikuri / Sikuriada. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Conjunto musical de sikus tocados en pares complementarios, donde cada músico aporta parte de la melodía colectiva.",
           "videos": [
             {
               "title": "Nieve en los Andes — Marco Antonio Oblitas",
@@ -5982,13 +6330,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La sikuriada es una forma de organización musical comunitaria del altiplano andino. Los sikus se dividen en ira y arka, cuyas notas se alternan y se complementan para producir una melodía compartida, reforzando la cooperación del grupo.",
+          "origin": "Altiplano aymara de Perú, Bolivia y norte de Chile.",
+          "evolution": "Las tropas de sikuris se mantienen en fiestas patronales y rituales y también se han extendido a ciudades, universidades y movimientos sociales. Las agrupaciones actuales pueden incluir decenas o cientos de músicos.",
+          "characteristics": "Melodía intercalada entre ira y arka, interpretación en masa, patrones repetitivos y acompañamiento de bombos y percusión.",
+          "instruments": "Sikus de distintos tamaños —ch’uli, malta y sanka—, bombos, cajas y platillos.",
+          "roots": "Tradiciones musicales prehispánicas andinas, cultura aymara, ritualidad comunitaria y fiestas patronales.",
+          "sources": [
+            {
+              "title": "Siku ch’uli ira",
+              "publisher": "MAPA · Universidad de Chile",
+              "url": "https://instrumentosmapa.uchile.cl/siku-chuli-ira-3867/"
+            }
+          ]
         },
         {
           "id": "sikumoreno",
           "name": "Sikumoreno",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Sikuri / Sikuriada. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante de sikuriada con repertorio y estilo de interpretación asociados a conjuntos de sikus del altiplano.",
           "videos": [
             {
               "title": "Tutorial Sikumoreno N°1 — Catálogo de la música tradicional de Puno",
@@ -5999,13 +6360,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El sikumoreno se integra a las tradiciones de tropas de sikus del altiplano y combina melodías colectivas con patrones de percusión y baile. Su denominación y repertorio varían según la localidad y la agrupación.",
+          "origin": "Comunidades andinas del altiplano de Bolivia y Perú, con presencia en circuitos urbanos y festivos.",
+          "evolution": "Se ha transmitido en comunidades y agrupaciones de sikuris, y ha sido adaptado a festivales y presentaciones públicas. Los conjuntos actuales conservan el principio de complementariedad entre flautas.",
+          "characteristics": "Conjunto de flautas de pan, melodías repetitivas, sonido colectivo y acompañamiento de percusión; puede integrarse a danzas y procesiones.",
+          "instruments": "Sikus, bombos, cajas y platillos.",
+          "roots": "Sikuriada aymara, prácticas rituales del altiplano y música comunitaria prehispánica.",
+          "sources": [
+            {
+              "title": "Siku ch’uli ira",
+              "publisher": "MAPA · Universidad de Chile",
+              "url": "https://instrumentosmapa.uchile.cl/siku-chuli-ira-3867/"
+            }
+          ]
         },
         {
           "id": "ayarachi",
           "name": "Ayarachi",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Sikuri / Sikuriada. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Tradición musical y de danza andina asociada a conjuntos de flautas de pan y repertorios ceremoniales del altiplano.",
           "videos": [
             {
               "title": "Llaq'ulla — Música y danza Ayarachi",
@@ -6016,7 +6390,20 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El ayarachi es una forma musical y coreográfica de comunidades andinas, especialmente documentada en el altiplano peruano y boliviano. Su repertorio se relaciona con ceremonias, memoria ancestral y prácticas comunitarias, y utiliza conjuntos de flautas de pan y percusión.",
+          "origin": "Altiplano andino, especialmente regiones aymaras de Puno y áreas vecinas.",
+          "evolution": "La tradición se mantiene en fiestas y rituales locales y ha sido documentada por investigadores y conjuntos folclóricos. Sus formas de ejecución varían según la comunidad y el calendario ceremonial.",
+          "characteristics": "Sonido colectivo de flautas de pan, melodías de carácter ceremonial, percusión y danza procesional.",
+          "instruments": "Sikus o flautas de pan, bombos y percusión local.",
+          "roots": "Tradiciones musicales aymaras, prácticas ceremoniales prehispánicas y cultura comunitaria del altiplano.",
+          "sources": [
+            {
+              "title": "Siku ch’uli ira",
+              "publisher": "MAPA · Universidad de Chile",
+              "url": "https://instrumentosmapa.uchile.cl/siku-chuli-ira-3867/"
+            }
+          ]
         }
       ],
       "history": "La sikuriada es una práctica musical colectiva de los Andes centrales, especialmente de comunidades aymaras del altiplano de Perú, Bolivia y el norte de Chile. Su base es el siku o flauta de pan, organizado en pares complementarios llamados ira y arka, cuyas notas se alternan para construir melodías. La práctica tiene raíces prehispánicas y continúa vinculada a fiestas, rituales y formas de organización comunitaria.",
@@ -6046,7 +6433,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "saya-tradicional",
           "name": "Saya tradicional",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Saya afroboliviana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma comunitaria de la saya afroboliviana, con canto responsorial, coplas, tambores y danza colectiva.",
           "videos": [
             {
               "title": "Suma Qamaña 2014 — Saya Afroboliviana",
@@ -6057,13 +6444,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La saya tradicional se transmite en comunidades afrobolivianas de los Yungas y se vincula a la memoria histórica de la diáspora africana, el trabajo y la resistencia. Sus coplas expresan experiencias comunitarias y su ejecución fortalece la identidad colectiva.",
+          "origin": "Comunidades afrobolivianas de los Yungas, especialmente Tocaña y localidades del departamento de La Paz.",
+          "evolution": "Se ha mantenido mediante familias, comparsas y organizaciones comunitarias. La saya también ha acompañado procesos de reivindicación y visibilidad del pueblo afroboliviano.",
+          "characteristics": "Canto líder y coro, coplas, tambores y danza en desplazamiento colectivo; el ritmo se construye mediante la interacción de varias percusiones.",
+          "instruments": "Tambores de saya, cascabeles, voces y, según el conjunto, otros instrumentos de percusión.",
+          "roots": "Memoria africana, tradiciones afrobolivianas, influencias aymaras y prácticas comunitarias de resistencia.",
+          "sources": [
+            {
+              "title": "Música, canto y danza de la saya afroboliviana",
+              "publisher": "CRESPIAL · Centro Regional para la Salvaguardia del Patrimonio Cultural Inmaterial",
+              "url": "https://crespial.org/wp-content/uploads/2020/03/Compilatorio-videos-Afrodescendientes-America-Latina.pdf"
+            },
+            {
+              "title": "La voz de los sin voz — Afrobolivianos",
+              "publisher": "Cancillería Argentina · Programa UNESCO",
+              "url": "https://www.youtube.com/watch?v=EHMH04oMsxM"
+            }
+          ]
         },
         {
           "id": "saya-contemporanea",
           "name": "Saya contemporánea",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Saya afroboliviana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Desarrollo contemporáneo de la saya afroboliviana en escenarios, grabaciones y espacios de reivindicación cultural.",
           "videos": [
             {
               "title": "AndeSur — Entre Culturas (Saya Afroboliviana)",
@@ -6074,7 +6479,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La saya contemporánea conserva la estructura de canto, copla, tambor y danza, pero adapta arreglos y formatos para nuevos espacios de difusión. Su desarrollo está ligado a movimientos culturales afrobolivianos y a la presencia de la comunidad en ciudades y festivales.",
+          "origin": "Yungas de La Paz y comunidades afrobolivianas de Bolivia, con difusión en centros urbanos.",
+          "evolution": "Las nuevas generaciones han incorporado arreglos modernos y producción de escenario, manteniendo la tradición comunitaria como referencia. Se distingue de la danza caporal, que es una creación escénica posterior y no debe confundirse con la saya.",
+          "characteristics": "Patrones tradicionales de tambor y canto responsorial combinados con arreglos amplificados y formatos de conjunto; mantiene la danza colectiva.",
+          "instruments": "Tambores de saya, voces, bajo y otros instrumentos de acompañamiento en arreglos contemporáneos.",
+          "roots": "Saya tradicional, memoria afroboliviana, activismo cultural y prácticas comunitarias de transmisión.",
+          "sources": [
+            {
+              "title": "Música, canto y danza de la saya afroboliviana",
+              "publisher": "CRESPIAL · Centro Regional para la Salvaguardia del Patrimonio Cultural Inmaterial",
+              "url": "https://crespial.org/wp-content/uploads/2020/03/Compilatorio-videos-Afrodescendientes-America-Latina.pdf"
+            },
+            {
+              "title": "La voz de los sin voz — Afrobolivianos",
+              "publisher": "Cancillería Argentina · Programa UNESCO",
+              "url": "https://www.youtube.com/watch?v=EHMH04oMsxM"
+            }
+          ]
         }
       ],
       "history": "La saya afroboliviana es una expresión musical, coreográfica y comunitaria del pueblo afroboliviano, con centros históricos en los Yungas de La Paz, especialmente Tocaña. La tradición combina canto, copla, tambores y danza y conserva memoria de la diáspora africana y de la historia de trabajo y resistencia de las comunidades afrodescendientes en Bolivia.",
@@ -6112,7 +6535,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "cueca-chilena",
           "name": "Cueca chilena",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Cueca. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante nacional chilena de la cueca, con formas regionales de canto y baile que comparten el uso del pañuelo y el cortejo.",
           "videos": [
             {
               "title": "Cueca Chilena — La Consentida",
@@ -6123,13 +6546,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La cueca chilena se consolidó durante el siglo XIX como una danza de pareja en salones, chinganas y espacios populares. Su historia se relaciona con la zamacueca y con intercambios entre Perú, Chile y Bolivia, y fue declarada baile nacional de Chile en 1979.",
+          "origin": "Chile, con presencia en todo el territorio y variantes regionales.",
+          "evolution": "La cueca se transformó en cueca urbana, cueca larga, cueca nortina, cueca chilota y cueca brava, manteniendo elementos comunes de coreografía y estructura musical.",
+          "characteristics": "Pareja suelta, pañuelo, vueltas, escobillado y zapateo; canto estrófico y acompañamiento de guitarra, arpa, pandero y otros instrumentos.",
+          "instruments": "Guitarra, arpa, pandero, piano, acordeón, contrabajo y voces según la región.",
+          "roots": "Zamacueca, tradiciones criollas, influencias afroamericanas y arábigo-andaluzas.",
+          "sources": [
+            {
+              "title": "La cueca",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-3510.html"
+            },
+            {
+              "title": "Origen de la cueca",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-93131.html"
+            }
+          ]
         },
         {
           "id": "cueca-boliviana",
           "name": "Cueca boliviana",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Cueca. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante de la cueca desarrollada en Bolivia, con diferencias regionales de coreografía, tempo y repertorio.",
           "videos": [
             {
               "title": "Cueca Boliviana — Ballet Tradiciones de Mi Tierra",
@@ -6140,13 +6581,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La cueca boliviana forma parte de las danzas de pareja del país y adquirió estilos locales en departamentos como Chuquisaca, La Paz, Cochabamba y Tarija. Sus formas reflejan la adaptación de la zamacueca y de la cueca chilena a contextos musicales y sociales bolivianos.",
+          "origin": "Bolivia, con variantes regionales en los valles y ciudades del altiplano y del sur.",
+          "evolution": "La cueca se consolidó en fiestas, peñas, repertorios de estudiantinas y música popular urbana. Cada región mantiene diferencias de tempo, pasos y acompañamiento.",
+          "characteristics": "Baile de pareja con pañuelo, vueltas y zapateo; la música alterna secciones instrumentales y cantadas y puede presentar ritmos y acentos regionales.",
+          "instruments": "Guitarra, charango, piano, violín, acordeón y voces según la región.",
+          "roots": "Zamacueca, cueca rioplatense y chilena, tradiciones criollas y músicas regionales bolivianas.",
+          "sources": [
+            {
+              "title": "La cueca",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-3510.html"
+            },
+            {
+              "title": "Origen de la cueca",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-93131.html"
+            }
+          ]
         },
         {
           "id": "cueca-argentina",
           "name": "Cueca argentina",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Cueca. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante de la cueca practicada en regiones del oeste y noroeste argentino, con repertorios y coreografías propias.",
           "videos": [
             {
               "title": "La Arenosa — Cueca argentina (Cuchi Leguizamón)",
@@ -6157,7 +6616,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La cueca argentina se desarrolló en provincias del oeste y noroeste, especialmente Cuyo y áreas vecinas, como parte de la circulación regional de la zamacueca y la cueca durante el siglo XIX. Se vinculó a fiestas populares, peñas y repertorios criollos.",
+          "origin": "Cuyo y noroeste argentino, con presencia en Mendoza, San Juan, La Rioja y provincias cercanas.",
+          "evolution": "La cueca se mantuvo en repertorios folklóricos regionales y fue difundida por conjuntos, festivales y grabaciones. Sus variantes locales conservan diferencias de coreografía, ritmo y acompañamiento.",
+          "characteristics": "Danza de pareja con pañuelo, giros y zapateo; melodías y coplas regionales con acompañamiento de guitarra y percusión.",
+          "instruments": "Guitarra, bombo, violín y voces; según la región se incorporan otros instrumentos.",
+          "roots": "Zamacueca, cueca chilena y boliviana, música criolla y tradiciones de baile cuyano.",
+          "sources": [
+            {
+              "title": "La cueca",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-3510.html"
+            },
+            {
+              "title": "Origen de la cueca",
+              "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+              "url": "https://www.memoriachilena.gob.cl/602/w3-article-93131.html"
+            }
+          ]
         }
       ],
       "history": "La cueca chilena es una danza y música de pareja con presencia en todo Chile y numerosas variantes regionales. Su genealogía se relaciona con la zamacueca y con intercambios musicales entre Perú, Chile, Bolivia y Argentina durante el siglo XIX. Las teorías sobre su origen son diversas; la investigación histórica reconoce influencias criollas, afroamericanas y arábigo-andaluzas, sin reducirla a una sola fuente.",
@@ -6194,7 +6671,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "chamame-cancion",
           "name": "Chamamé canción",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Chamamé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma cantada del chamamé, centrada en la letra, la narración y la expresión poética guaranítica y criolla.",
           "videos": [
             {
               "title": "Kilómetro 11 — Chango Spasiuk en Chamamé Federal 2022",
@@ -6205,13 +6682,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El chamamé canción pone en primer plano la voz y la poesía. Sus letras evocan el paisaje, la memoria, el amor, la vida rural y la identidad guaranítica, y pueden combinar español, guaraní y yopará.",
+          "origin": "Corrientes y región guaranítica del nordeste argentino.",
+          "evolution": "La canción chamamecera se difundió mediante cantores, conjuntos y grabaciones y hoy forma parte de festivales y reuniones familiares. Los arreglos incorporan acordeón, bandoneón, guitarra y violín.",
+          "characteristics": "Melodía vocal expresiva, estrofas narrativas, estribillos y acompañamiento de chamamé con pulso bailable moderado.",
+          "instruments": "Acordeón diatónico, bandoneón, guitarra, violín, contrabajo y voz.",
+          "roots": "Canto guaraní, canción criolla, repertorio devocional y música popular correntina.",
+          "sources": [
+            {
+              "title": "Chamamé",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/chamame-01600"
+            },
+            {
+              "title": "El Chamamé",
+              "publisher": "UNESCO Archives",
+              "url": "https://www.unesco.org/archives/multimedia/document-4781"
+            }
+          ]
         },
         {
           "id": "chamame-maceta",
           "name": "Chamamé maceta",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Chamamé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Estilo de chamamé de carácter fuerte y rítmico, con acentuación marcada y energía de baile.",
           "videos": [
             {
               "title": "El Toro — Conjunto Ivoti (Chamamé bien maceta)",
@@ -6222,13 +6717,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El chamamé maceta se reconoce por su pulso firme y su carácter enérgico dentro de la tradición correntina. La denominación se usa para distinguir interpretaciones de gran fuerza rítmica y baile intenso.",
+          "origin": "Corrientes y localidades del nordeste argentino.",
+          "evolution": "Se ha desarrollado en bailantas, festivales y repertorios de conjuntos tradicionales y modernos, manteniendo el abrazo cerrado y la energía de la danza.",
+          "characteristics": "Acentos marcados, tempo vivo, bajo rítmico firme y fraseo de acordeón o bandoneón que impulsa el baile.",
+          "instruments": "Acordeón diatónico, bandoneón, guitarra, bajo y violín.",
+          "roots": "Chamamé tradicional, música guaranítica y prácticas de baile del nordeste argentino.",
+          "sources": [
+            {
+              "title": "Chamamé",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/chamame-01600"
+            },
+            {
+              "title": "El Chamamé",
+              "publisher": "UNESCO Archives",
+              "url": "https://www.unesco.org/archives/multimedia/document-4781"
+            }
+          ]
         },
         {
           "id": "chamame-orillero",
           "name": "Chamamé orillero",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Chamamé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Estilo de chamamé asociado a ámbitos urbanos y periféricos, con influencias de baile y arreglos de conjunto.",
           "videos": [
             {
               "title": "El Carancho Orillero — El Tirabuzón (extracto)",
@@ -6240,7 +6753,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El chamamé orillero refleja la circulación del género desde ámbitos rurales hacia ciudades y barrios del nordeste argentino. Su interpretación incorpora recursos de baile urbano y arreglos que dialogan con otras músicas populares.",
+          "origin": "Ciudades y periferias de Corrientes y el nordeste argentino.",
+          "evolution": "El chamamé orillero se difundió en bailantas, clubes y grabaciones, y contribuyó a ampliar el público del género más allá de los contextos rurales.",
+          "characteristics": "Ritmo marcado, fraseo bailable, arreglos de acordeón y bandoneón y una relación estrecha con el baile social.",
+          "instruments": "Acordeón, bandoneón, guitarra, bajo, violín y percusión ligera.",
+          "roots": "Chamamé tradicional, cultura urbana del nordeste y repertorios de baile rioplatenses.",
+          "sources": [
+            {
+              "title": "Chamamé",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/chamame-01600"
+            },
+            {
+              "title": "El Chamamé",
+              "publisher": "UNESCO Archives",
+              "url": "https://www.unesco.org/archives/multimedia/document-4781"
+            }
+          ]
         }
       ],
       "history": "El chamamé es una expresión musical y de danza del nordeste argentino, especialmente de la provincia de Corrientes y la región guaranítica. Su identidad se formó a partir del encuentro de tradiciones guaraníes, criollas, hispánicas y europeas. La lengua guaraní, la poesía cantada y el sapukay —grito que expresa emoción— son parte importante de su memoria cultural.",
