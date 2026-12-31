@@ -6860,6 +6860,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Interpretación documentada de este huayño tradicional del folclor puneño, presentada en la reinauguración del Teatro Municipal de Puno.",
               "sourceUrl": "https://www.youtube.com/watch?v=1dSUXRQeATM",
               "language": "es"
+            },
+            {
+              "title": "Luna Serena",
+              "artist": "Unión Puno",
+              "channel": "Aldo Zanabria",
+              "youtubeId": "3uAdDA_DtxY",
+              "source": "Interpretación de la composición de Jorge Huirse, difundida como parte del repertorio musical puneño.",
+              "sourceUrl": "https://www.youtube.com/watch?v=3uAdDA_DtxY",
+              "language": "es"
+            },
+            {
+              "title": "Serpentina Roja",
+              "artist": "Orquesta Sinfónica de los Andes y Hermanas Rodríguez",
+              "channel": "Music MGP",
+              "youtubeId": "cUMxLqSOXtE",
+              "source": "Grabación distribuida por Music MGP; la composición de José Parada Manrique figura entre los huayños pandilleros puneños.",
+              "sourceUrl": "https://www.youtube.com/watch?v=cUMxLqSOXtE",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -6929,8 +6947,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Quechua- und Aymara-Traditionen, Festpraktiken des Hochlands und andine musikalische Wandlungsprozesse."
             }
           },
-          "playlistStatus": "8 videos directos identificados; faltan 2 para completar la lista y queda pendiente la verificación técnica automatizada",
-          "verificationNote": "Se añadió Cholitas Puneñas en la interpretación de Miriam Echarri, además de las grabaciones ya catalogadas. Se priorizan canciones identificables y se evitan mezclas que impiden separar cada pista."
+          "playlistStatus": "10 videos directos identificados; pendiente verificación técnica automatizada y revisión de metadatos",
+          "verificationNote": "Lista ampliada con Cholitas Puneñas (Miriam Echarri), Luna Serena (Unión Puno) y Serpentina Roja (Orquesta Sinfónica de los Andes y Hermanas Rodríguez). Se conservaron canciones individualizadas, no mezclas."
         },
         {
           "id": "huayno-ancashino",
