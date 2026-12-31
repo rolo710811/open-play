@@ -45,8 +45,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Septeto Nacional de Ignacio Piñeiro",
               "language": "es",
               "source": "YouTube",
-              "youtubeId": "XUM3tidsX4M",
-              "sourceUrl": "https://www.youtube.com/watch?v=XUM3tidsX4M"
+              "youtubeId": "9BqROx9jS_Q",
+              "sourceUrl": "https://www.youtube.com/watch?v=9BqROx9jS_Q"
             },
             {
               "title": "Chan Chan",
@@ -74,11 +74,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Yiri yiri bon",
-              "artist": "Eliades Ochoa",
+              "artist": "Eliades Ochoa y El Cuarteto Patria",
               "language": "es",
               "source": "YouTube",
-              "youtubeId": "2OKm4jcdPV0",
-              "sourceUrl": "https://www.youtube.com/watch?v=2OKm4jcdPV0"
+              "youtubeId": "qkTBzVAL2bY",
+              "sourceUrl": "https://www.youtube.com/watch?v=qkTBzVAL2bY"
             },
             {
               "title": "El paralítico",
@@ -90,19 +90,19 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Buscando la melodía",
-              "artist": "Marcelino Guerra",
+              "artist": "Gonzalo Grau & La Clave Secreta (composición de Marcelino Guerra)",
               "language": "es",
               "source": "YouTube",
-              "youtubeId": "i0jdm7zfdqY",
-              "sourceUrl": "https://www.youtube.com/watch?v=i0jdm7zfdqY"
+              "youtubeId": "cViMb20lz_E",
+              "sourceUrl": "https://www.youtube.com/watch?v=cViMb20lz_E"
             },
             {
               "title": "Échale salsita",
               "artist": "Septeto Nacional de Ignacio Piñeiro",
               "language": "es",
               "source": "YouTube",
-              "youtubeId": "PwqxsKgi5j0",
-              "sourceUrl": "https://www.youtube.com/watch?v=PwqxsKgi5j0"
+              "youtubeId": "uWKPQTLfqRY",
+              "sourceUrl": "https://www.youtube.com/watch?v=uWKPQTLfqRY"
             },
             {
               "title": "Bonito y sabroso",
@@ -235,12 +235,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=O2GCAj9uJGs"
             },
             {
-              "title": "Yambú",
+              "title": "El callejón de los rumberos / El breve espacio",
               "artist": "Yoruba Andabo",
               "language": "es",
               "source": "YouTube",
               "youtubeId": "03I4bz-NWHI",
-              "sourceUrl": "https://youtu.be/03I4bz-NWHI"
+              "sourceUrl": "https://www.youtube.com/watch?v=03I4bz-NWHI"
             },
             {
               "title": "Congo Yambumba",
@@ -340,28 +340,28 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=Cl-xrJfP4n8"
             },
             {
-              "title": "Ponte en la bola",
-              "artist": "Manolín Morel",
+              "title": "Pare cochero",
+              "artist": "Manolín Morel y sus Charangueros",
               "language": "es",
               "source": "YouTube",
-              "youtubeId": "1LqsLN8AGYg",
-              "sourceUrl": "https://www.youtube.com/watch?v=1LqsLN8AGYg"
+              "youtubeId": "Ev1EU8BRkfg",
+              "sourceUrl": "https://www.youtube.com/watch?v=Ev1EU8BRkfg"
             },
             {
-              "title": "Son de pachanga",
-              "artist": "Charlie Palmieri",
+              "title": "Pachangueando mi son",
+              "artist": "Lou Pérez y su Charanga",
               "language": "es",
               "source": "YouTube",
-              "youtubeId": "hVgFLSzBJwk",
-              "sourceUrl": "https://youtu.be/hVgFLSzBJwk"
+              "youtubeId": "a6vQef1xqjU",
+              "sourceUrl": "https://www.youtube.com/watch?v=a6vQef1xqjU"
             },
             {
-              "title": "Pachanga brava",
-              "artist": "Joe Cuba Sextet",
+              "title": "Brava Pachanga",
+              "artist": "Joe Cuba",
               "language": "es",
               "source": "YouTube",
-              "youtubeId": "fDJ1ApJDk9U",
-              "sourceUrl": "https://youtu.be/fDJ1ApJDk9U"
+              "youtubeId": "y3j6g-j_35U",
+              "sourceUrl": "https://www.youtube.com/watch?v=y3j6g-j_35U"
             },
             {
               "title": "Portero, suba y dígale",
@@ -372,12 +372,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://youtu.be/vFXnSQkxivU"
             },
             {
-              "title": "A bailar pachanga",
-              "artist": "Tito Rodríguez y La Playa Sextet",
+              "title": "Baila la charanga",
+              "artist": "Tito Rodríguez y su Orquesta",
               "language": "es",
               "source": "YouTube",
-              "youtubeId": "2UJaifXgeQI",
-              "sourceUrl": "https://youtu.be/2UJaifXgeQI"
+              "youtubeId": "N6SPUdtGFWs",
+              "sourceUrl": "https://www.youtube.com/watch?v=N6SPUdtGFWs"
             }
           ],
           "playlistStatus": "editorial-diversification-video-verification-in-progress"
@@ -389,12 +389,12 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Aportan patrones de percusión, canto responsorial y expresiones rítmicas vinculadas a la identidad musical puertorriqueña.",
           "videos": [
             {
-              "title": "El Conde de Loíza / Bambulae Sea Ya",
+              "title": "El Conde de Loíza",
               "artist": "Hermanos Ayala",
               "language": "es",
               "source": "YouTube",
-              "youtubeId": "rKfXI4-D_sc",
-              "sourceUrl": "https://www.youtube.com/watch?v=rKfXI4-D_sc"
+              "youtubeId": "UvFht0g_Ayw",
+              "sourceUrl": "https://www.youtube.com/watch?v=UvFht0g_Ayw"
             },
             {
               "title": "Ola de la mar",
