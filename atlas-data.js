@@ -4060,11 +4060,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Vertiente del tango rioplatense donde la voz y la letra adquieren protagonismo, con relatos urbanos de memoria, amor, pérdida y vida cotidiana.",
           "videos": [
             {
-              "title": "El tango",
-              "channel": "UNESCO en español",
-              "youtubeId": "5zSWuMUhKIk",
-              "source": "UNESCO · Patrimonio Cultural Inmaterial (2009).",
-              "sourceUrl": "https://www.youtube.com/watch?v=5zSWuMUhKIk",
+              "title": "Mi noche triste",
+              "artist": "Carlos Gardel",
+              "youtubeId": "NSrTH41__w8",
+              "sourceUrl": "https://www.youtube.com/watch?v=NSrTH41__w8",
+              "source": "Carlos Gardel · grabación histórica",
+              "language": "es"
+            },
+            {
+              "title": "Por una cabeza",
+              "artist": "Carlos Gardel",
+              "youtubeId": "Gcxv7i02lXc",
+              "sourceUrl": "https://www.youtube.com/watch?v=Gcxv7i02lXc",
+              "source": "Carlos Gardel · tango canción",
+              "language": "es"
+            },
+            {
+              "title": "El día que me quieras",
+              "artist": "Carlos Gardel",
+              "youtubeId": "wq-6zK6cx3s",
+              "sourceUrl": "https://www.youtube.com/watch?v=wq-6zK6cx3s",
+              "source": "Carlos Gardel · tango canción",
+              "language": "es"
+            },
+            {
+              "title": "Cambalache",
+              "artist": "Julio Sosa",
+              "youtubeId": "T0kTiKCC3UI",
+              "sourceUrl": "https://www.youtube.com/watch?v=T0kTiKCC3UI",
+              "source": "Julio Sosa · interpretación vocal",
+              "language": "es"
+            },
+            {
+              "title": "Uno",
+              "artist": "Julio Sosa",
+              "youtubeId": "W6aajfrW4P0",
+              "sourceUrl": "https://www.youtube.com/watch?v=W6aajfrW4P0",
+              "source": "Julio Sosa · interpretación vocal",
+              "language": "es"
+            },
+            {
+              "title": "Barrio de tango",
+              "artist": "Aníbal Troilo y Roberto Goyeneche",
+              "youtubeId": "40gpDWf4JkQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=40gpDWf4JkQ",
+              "source": "Aníbal Troilo y Roberto Goyeneche · tango canción",
+              "language": "es"
+            },
+            {
+              "title": "Garúa",
+              "artist": "Aníbal Troilo y Roberto Goyeneche",
+              "youtubeId": "rGSl_1Qi-Z0",
+              "sourceUrl": "https://www.youtube.com/watch?v=rGSl_1Qi-Z0",
+              "source": "Aníbal Troilo y Roberto Goyeneche · tango canción",
+              "language": "es"
+            },
+            {
+              "title": "Naranjo en flor",
+              "artist": "Aníbal Troilo y Floreal Ruiz",
+              "youtubeId": "oceoQSf_sbA",
+              "sourceUrl": "https://www.youtube.com/watch?v=oceoQSf_sbA",
+              "source": "Aníbal Troilo y Floreal Ruiz · grabación histórica",
+              "language": "es"
+            },
+            {
+              "title": "Sur",
+              "artist": "Aníbal Troilo y Edmundo Rivero",
+              "youtubeId": "I53oD0gUIWA",
+              "sourceUrl": "https://www.youtube.com/watch?v=I53oD0gUIWA",
+              "source": "Aníbal Troilo y Edmundo Rivero · grabación de archivo",
+              "language": "es"
+            },
+            {
+              "title": "Malena",
+              "artist": "Roberto Goyeneche y Orquesta Típica Porteña",
+              "youtubeId": "ySyamRadXyw",
+              "sourceUrl": "https://www.youtube.com/watch?v=ySyamRadXyw",
+              "source": "Roberto Goyeneche y Orquesta Típica Porteña · tango canción",
               "language": "es"
             }
           ],
@@ -4080,9 +4152,16 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "El tango",
               "publisher": "UNESCO",
               "url": "https://ich.unesco.org/es/RL/el-tango-00258"
+            },
+            {
+              "title": "El tango",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/el-tango-00258"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
         },
         {
           "id": "tango-instrumental",
@@ -4091,11 +4170,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Vertiente instrumental del tango, centrada en el diálogo entre bandoneón, piano, violines y contrabajo, tanto para el baile como para la escucha.",
           "videos": [
             {
-              "title": "Astor Piazzolla — Libertango",
-              "channel": "Astor Piazzolla Oficial",
+              "title": "La Cumparsita",
+              "artist": "Juan D'Arienzo y su Orquesta Típica",
+              "youtubeId": "RlJAlla0y9E",
+              "sourceUrl": "https://www.youtube.com/watch?v=RlJAlla0y9E",
+              "source": "Juan D'Arienzo · tango instrumental",
+              "language": "es"
+            },
+            {
+              "title": "El choclo",
+              "artist": "Juan D'Arienzo y su Orquesta Típica",
+              "youtubeId": "XilrsdY9Faw",
+              "sourceUrl": "https://www.youtube.com/watch?v=XilrsdY9Faw",
+              "source": "Juan D'Arienzo - Official Artist Channel · tango instrumental",
+              "language": "es"
+            },
+            {
+              "title": "9 de Julio",
+              "artist": "Juan D'Arienzo y su Orquesta Típica",
+              "youtubeId": "VpnE62RB_Ps",
+              "sourceUrl": "https://www.youtube.com/watch?v=VpnE62RB_Ps",
+              "source": "Juan D'Arienzo · grabación instrumental de 1935",
+              "language": "es"
+            },
+            {
+              "title": "Quejas de bandoneón",
+              "artist": "Aníbal Troilo y su Orquesta",
+              "youtubeId": "bQ9yJYx5QtM",
+              "sourceUrl": "https://www.youtube.com/watch?v=bQ9yJYx5QtM",
+              "source": "Aníbal Troilo y su Orquesta · audio auto-generado por YouTube",
+              "language": "es"
+            },
+            {
+              "title": "Danzarín",
+              "artist": "Aníbal Troilo y su Orquesta",
+              "youtubeId": "Da7Msz_pzM4",
+              "sourceUrl": "https://www.youtube.com/watch?v=Da7Msz_pzM4",
+              "source": "Aníbal Troilo Pichuco Oficial · grabación instrumental de 1963",
+              "language": "es"
+            },
+            {
+              "title": "El amanecer",
+              "artist": "Roberto Firpo y su Orquesta Típica",
+              "youtubeId": "eOZeiB0vbO4",
+              "sourceUrl": "https://www.youtube.com/watch?v=eOZeiB0vbO4",
+              "source": "Roberto Firpo · grabación histórica de 78 rpm",
+              "language": "es"
+            },
+            {
+              "title": "Adiós Nonino",
+              "artist": "Astor Piazzolla",
+              "youtubeId": "lL213ymGLq0",
+              "sourceUrl": "https://www.youtube.com/watch?v=lL213ymGLq0",
+              "source": "Astor Piazzolla · interpretación instrumental",
+              "language": "es"
+            },
+            {
+              "title": "Libertango",
+              "artist": "Astor Piazzolla",
               "youtubeId": "mdGE8gyKB6c",
-              "source": "Video musical oficial publicado por Universal Music Argentina.",
               "sourceUrl": "https://www.youtube.com/watch?v=mdGE8gyKB6c",
+              "source": "Astor Piazzolla Oficial · video musical",
+              "language": "es"
+            },
+            {
+              "title": "Oblivion",
+              "artist": "Astor Piazzolla",
+              "youtubeId": "vg6suv35QnU",
+              "sourceUrl": "https://www.youtube.com/watch?v=vg6suv35QnU",
+              "source": "Astor Piazzolla · interpretación instrumental",
+              "language": "es"
+            },
+            {
+              "title": "Milonga del Ángel",
+              "artist": "Astor Piazzolla",
+              "youtubeId": "SQbPIa1QNec",
+              "sourceUrl": "https://www.youtube.com/watch?v=SQbPIa1QNec",
+              "source": "Astor Piazzolla · interpretación instrumental",
               "language": "es"
             }
           ],
@@ -4111,9 +4262,16 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "El tango",
               "publisher": "UNESCO",
               "url": "https://ich.unesco.org/es/RL/el-tango-00258"
+            },
+            {
+              "title": "Juan D'Arienzo Instrumental Tandas",
+              "publisher": "Tangology 101",
+              "url": "https://www.tangology101.com/main.cfm/id/309"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
         },
         {
           "id": "milonga-rioplatense",
@@ -4122,19 +4280,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Familia musical y de baile del Río de la Plata, vinculada a la payada, el canto criollo y el desarrollo histórico del tango.",
           "videos": [
             {
-              "title": "La Milonga — Historia, características y formas de la milonga rioplatense",
-              "channel": "Pablo Despeyroux",
-              "youtubeId": "NoxCjisOT9c",
-              "source": "Video educativo con historia y ejemplos musicales de la milonga rioplatense.",
-              "sourceUrl": "https://www.youtube.com/watch?v=NoxCjisOT9c",
+              "title": "Milonga sentimental",
+              "artist": "Francisco Canaro y Ernesto Famá",
+              "youtubeId": "TBaVYv4ekB0",
+              "sourceUrl": "https://www.youtube.com/watch?v=TBaVYv4ekB0",
+              "source": "Francisco Canaro y Ernesto Famá · milonga cantada",
               "language": "es"
             },
             {
-              "title": "Miguel Villaboas — Tango, vals y milonga rioplatense",
-              "channel": "argentinatangodj",
-              "youtubeId": "3C49iG-ugwY",
-              "source": "Selección de clásicos rioplatenses interpretados al estilo de Miguel Villaboas.",
-              "sourceUrl": "https://www.youtube.com/watch?v=3C49iG-ugwY",
+              "title": "Milonga del 900",
+              "artist": "Carlos Gardel",
+              "youtubeId": "hv5zI1mM6AY",
+              "sourceUrl": "https://www.youtube.com/watch?v=hv5zI1mM6AY",
+              "source": "Carlos Gardel · milonga rioplatense",
+              "language": "es"
+            },
+            {
+              "title": "Milonga triste",
+              "artist": "Alfredo Zitarrosa",
+              "youtubeId": "1dpZqA6kWU4",
+              "sourceUrl": "https://www.youtube.com/watch?v=1dpZqA6kWU4",
+              "source": "Alfredo Zitarrosa · interpretación vocal",
+              "language": "es"
+            },
+            {
+              "title": "Milonga de mis amores",
+              "artist": "Pedro Laurenz",
+              "youtubeId": "EpjT6G6sJa0",
+              "sourceUrl": "https://www.youtube.com/watch?v=EpjT6G6sJa0",
+              "source": "Pedro Laurenz - Topic · audio auto-generado por YouTube",
+              "language": "es"
+            },
+            {
+              "title": "La puñalada",
+              "artist": "Juan D'Arienzo y su Orquesta Típica",
+              "youtubeId": "cyDlhi2nV-E",
+              "sourceUrl": "https://www.youtube.com/watch?v=cyDlhi2nV-E",
+              "source": "Juan D'Arienzo · milonga para baile",
+              "language": "es"
+            },
+            {
+              "title": "Milonga del peón de campo",
+              "artist": "Atahualpa Yupanqui",
+              "youtubeId": "gb5MxiSNeUQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=gb5MxiSNeUQ",
+              "source": "Atahualpa Yupanqui · repertorio criollo",
+              "language": "es"
+            },
+            {
+              "title": "Milonga del solitario",
+              "artist": "Atahualpa Yupanqui",
+              "youtubeId": "noPUoRgGy0E",
+              "sourceUrl": "https://www.youtube.com/watch?v=noPUoRgGy0E",
+              "source": "Atahualpa Yupanqui · repertorio criollo",
+              "language": "es"
+            },
+            {
+              "title": "Milonga para una niña",
+              "artist": "Alfredo Zitarrosa",
+              "youtubeId": "c0Jf9VLTP_g",
+              "sourceUrl": "https://www.youtube.com/watch?v=c0Jf9VLTP_g",
+              "source": "Alfredo Zitarrosa · milonga cantada",
+              "language": "es"
+            },
+            {
+              "title": "Milonga del trovador",
+              "artist": "Andrés Calamaro",
+              "youtubeId": "oZ61VN6gGnw",
+              "sourceUrl": "https://www.youtube.com/watch?v=oZ61VN6gGnw",
+              "source": "Andrés Calamaro · composición de Piazzolla y Ferrer",
+              "language": "es"
+            },
+            {
+              "title": "Milonga de Buenos Aires",
+              "artist": "Quinteto Pirincho (Francisco Canaro)",
+              "youtubeId": "YFyTwSoAjyI",
+              "sourceUrl": "https://www.youtube.com/watch?v=YFyTwSoAjyI",
+              "source": "Quinteto Pirincho · milonga de salón",
               "language": "es"
             }
           ],
@@ -4150,9 +4372,129 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "El tango",
               "publisher": "UNESCO",
               "url": "https://ich.unesco.org/es/RL/el-tango-00258"
+            },
+            {
+              "title": "La milonga en el tango: el origen, el resurgimiento y la invención de un nuevo género dentro del repertorio tanguístico",
+              "publisher": "Instituto Nacional de Musicología Carlos Vega · Congreso Argentino de Musicología 2023",
+              "url": "https://inmcv.cultura.gob.ar/media/uploads/site-32/multimedia/CAM2023/resumenes_-_cam2023.pdf#page=6"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+        },
+        {
+          "id": "tango-nuevo",
+          "name": "Tango nuevo",
+          "description": "Movimiento de renovación del tango impulsado por Ástor Piazzolla y continuado por compositores e intérpretes que ampliaron su lenguaje armónico, rítmico y tímbrico.",
+          "history": "El tango nuevo se consolidó durante la segunda mitad del siglo XX, especialmente a partir de la obra de Ástor Piazzolla. Su propuesta integró la tradición del tango con recursos del jazz y de la música académica contemporánea: contrapunto, fugas, armonías extendidas, ritmos asimétricos y nuevas combinaciones instrumentales. El movimiento generó debates con sectores tradicionalistas, pero amplió la presencia del tango en salas de concierto y escenarios internacionales. En décadas posteriores, intérpretes como Escalandrum, La Grela y Diego Schissi Quinteto han reimaginado ese repertorio.",
+          "origin": "Buenos Aires y otros centros musicales argentinos, con proyección internacional desde mediados del siglo XX.",
+          "evolution": "Desde el Octeto Buenos Aires y los quintetos de Piazzolla, el tango nuevo incorporó cuerdas, percusión, guitarra eléctrica y nuevas formas de improvisación y composición. Sus ideas influyeron en ensambles de cámara, jazz, tango electrónico y proyectos contemporáneos.",
+          "characteristics": "Contrapunto, fugas, armonías ampliadas, síncopas y acentos desplazados, contrastes dinámicos y diálogo entre bandoneón, cuerdas, piano, guitarra eléctrica y percusión.",
+          "instruments": "Bandoneón, violín, viola, violonchelo, contrabajo, piano, guitarra eléctrica y percusión; las formaciones cambian según el compositor y el arreglo.",
+          "roots": "Tango rioplatense, milonga, jazz, música clásica del siglo XX y experimentación compositiva.",
+          "classificationNote": "«Tango nuevo» identifica un movimiento de renovación y un conjunto de prácticas, no una escuela homogénea ni una ruptura total con la tradición.",
+          "sources": [
+            {
+              "title": "Historia del tango en la Ciudad",
+              "publisher": "Buenos Aires Ciudad · Gobierno de la Ciudad Autónoma de Buenos Aires",
+              "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/historia-del-tango-en-la-ciudad"
+            },
+            {
+              "title": "Repensando a Piazzolla: Versiones de su música por intérpretes populares",
+              "publisher": "Revista de Arquitectura, Investigación y Teoría · Universidad Católica de Chile",
+              "url": "https://analesdearquitectura.uc.cl/index.php/RAIT/article/view/93874"
+            },
+            {
+              "title": "Piazzolla 100. Ensambles Históricos: Conjunto 9",
+              "publisher": "Palacio Libertad · Centro Cultural Kirchner",
+              "url": "https://palaciolibertad.gob.ar/events/piazzolla-100-conjunto-9/"
+            }
+          ],
+          "videos": [
+            {
+              "title": "Libertango",
+              "artist": "Diego Schissi Quinteto",
+              "youtubeId": "wUtgg0NHELg",
+              "sourceUrl": "https://www.youtube.com/watch?v=wUtgg0NHELg",
+              "source": "Diego Schissi Quinteto · versión contemporánea",
+              "language": "es"
+            },
+            {
+              "title": "Adiós Nonino",
+              "artist": "La Grela",
+              "youtubeId": "_fvQpTu3qfk",
+              "sourceUrl": "https://www.youtube.com/watch?v=_fvQpTu3qfk",
+              "source": "La Grela · versión contemporánea",
+              "language": "es"
+            },
+            {
+              "title": "Fuga y misterio",
+              "artist": "Astor Piazzolla y su Orquesta",
+              "youtubeId": "C4_-YPN039s",
+              "sourceUrl": "https://www.youtube.com/watch?v=C4_-YPN039s",
+              "source": "Astor Piazzolla · audio auto-generado por YouTube",
+              "language": "es"
+            },
+            {
+              "title": "Buenos Aires Hora Cero",
+              "artist": "Astor Piazzolla",
+              "youtubeId": "F5gA6rmImb4",
+              "sourceUrl": "https://www.youtube.com/watch?v=F5gA6rmImb4",
+              "source": "Astor Piazzolla · tango nuevo",
+              "language": "es"
+            },
+            {
+              "title": "La muerte del Ángel",
+              "artist": "Astor Piazzolla",
+              "youtubeId": "Wzyk1a3B3bw",
+              "sourceUrl": "https://www.youtube.com/watch?v=Wzyk1a3B3bw",
+              "source": "Astor Piazzolla · interpretación instrumental",
+              "language": "es"
+            },
+            {
+              "title": "Verano Porteño",
+              "artist": "Astor Piazzolla",
+              "youtubeId": "-i1MUHIh3Vs",
+              "sourceUrl": "https://www.youtube.com/watch?v=-i1MUHIh3Vs",
+              "source": "Astor Piazzolla · interpretación instrumental",
+              "language": "es"
+            },
+            {
+              "title": "Violentango",
+              "artist": "Astor Piazzolla",
+              "youtubeId": "_Vjwu96V0OE",
+              "sourceUrl": "https://www.youtube.com/watch?v=_Vjwu96V0OE",
+              "source": "Astor Piazzolla · interpretación instrumental",
+              "language": "es"
+            },
+            {
+              "title": "Escualo",
+              "artist": "Astor Piazzolla",
+              "youtubeId": "T5faw91jMKY",
+              "sourceUrl": "https://www.youtube.com/watch?v=T5faw91jMKY",
+              "source": "Astor Piazzolla · tango nuevo",
+              "language": "es"
+            },
+            {
+              "title": "Vuelvo al sur",
+              "artist": "Gotan Project",
+              "youtubeId": "7u8NBN-llr0",
+              "sourceUrl": "https://www.youtube.com/watch?v=7u8NBN-llr0",
+              "source": "Gotan Project · tango electrónico",
+              "language": "es"
+            },
+            {
+              "title": "Balada para un loco",
+              "artist": "Astor Piazzolla y Amelita Baltar",
+              "youtubeId": "XeY2sMA2bqY",
+              "sourceUrl": "https://www.youtube.com/watch?v=XeY2sMA2bqY",
+              "source": "Astor Piazzolla y Amelita Baltar · tango canción renovado",
+              "language": "es"
+            }
+          ],
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
         }
       ],
       "sources": [
@@ -4165,12 +4507,23 @@ window.OPENPLAY_SOUND_ATLAS = {
           "title": "Tango",
           "publisher": "Comisión UNESCO Uruguay",
           "url": "https://comisionunesco.org.uy/rutas-unesco/tango/"
+        },
+        {
+          "title": "Orígenes del Tango",
+          "publisher": "Buenos Aires Ciudad · Gobierno de la Ciudad Autónoma de Buenos Aires",
+          "url": "https://buenosaires.gob.ar/gcaba_historico/cultura/patrimonio-de-la-ciudad/tango/origenes-del-tango"
+        },
+        {
+          "title": "El tango como identidad nacional",
+          "publisher": "Ministerio de Cultura de Argentina",
+          "url": "https://www.cultura.gob.ar/dia-nacional-del-tango-9897/"
         }
       ],
       "editorialStatus": "documented-first-pass",
       "history": "El tango nació en la cuenca del Río de la Plata, entre sectores populares de Buenos Aires y Montevideo, durante la segunda mitad del siglo XIX. Su formación refleja el encuentro entre criollos, descendientes de africanos esclavizados y comunidades inmigrantes europeas. Música, danza y poesía se desarrollaron juntas en patios, conventillos, cafés, puertos y salones populares.",
       "evolution": "Desde sus primeras formas de baile y conjuntos pequeños, el tango pasó a orquestas típicas, al protagonismo del bandoneón, a la canción urbana y a arreglos de concierto. En el siglo XX se proyectó internacionalmente, atravesó etapas de renovación y experimentación y mantuvo una comunidad viva de músicos, bailarines, letristas, docentes y milongas en ambas orillas del Río de la Plata.",
-      "characteristics": "Ritmo marcado y flexible, fraseo expresivo, síncopa, diálogo entre melodía y acompañamiento, poesía urbana y una relación inseparable entre música, baile y canto. La interpretación puede ser instrumental, cantada o coreográfica."
+      "characteristics": "Ritmo marcado y flexible, fraseo expresivo, síncopa, diálogo entre melodía y acompañamiento, poesía urbana y una relación inseparable entre música, baile y canto. La interpretación puede ser instrumental, cantada o coreográfica.",
+      "description": "Tradición musical, poética y coreográfica nacida en la cuenca del Río de la Plata, compartida por Argentina y Uruguay. Incluye tango cantado e instrumental, milonga y corrientes de renovación como el tango nuevo."
     },
     {
       "id": "chacarera",
