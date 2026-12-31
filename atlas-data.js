@@ -4650,7 +4650,64 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY."
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Pendiente de auditoría automática de metadatos y endpoint de inserción y de prueba manual de reproducción dentro de OPEN PLAY.",
+          "translations": {
+            "en": {
+              "name": "Tango nuevo",
+              "description": "A renewal movement in tango, led by Astor Piazzolla and continued by composers and performers who expanded its harmonic, rhythmic and timbral language.",
+              "history": "Tango nuevo consolidated during the second half of the twentieth century, especially through the work of Astor Piazzolla. His approach joined tango tradition with resources from jazz and contemporary art music: counterpoint, fugues, extended harmonies, asymmetrical rhythms and new instrumental combinations. The movement sparked debate with traditionalist sectors but expanded tango’s presence in concert halls and international venues. Later artists and ensembles, including Escalandrum, La Grela and Diego Schissi Quinteto, have reimagined this repertoire.",
+              "origin": "Buenos Aires and other Argentine music centres, with international reach from the mid-twentieth century.",
+              "evolution": "From the Octeto Buenos Aires and Piazzolla’s quintets, tango nuevo incorporated strings, percussion, electric guitar and new approaches to improvisation and composition. Its ideas influenced chamber ensembles, jazz, electronic tango and contemporary projects.",
+              "characteristics": "Counterpoint, fugues, extended harmonies, syncopation and displaced accents, dynamic contrasts and dialogue among bandoneon, strings, piano, electric guitar and percussion.",
+              "instruments": "Bandoneon, violin, viola, cello, double bass, piano, electric guitar and percussion; ensembles vary by composer and arrangement.",
+              "roots": "Rioplatense tango, milonga, jazz, twentieth-century classical music and compositional experimentation.",
+              "classificationNote": "“Tango nuevo” identifies a renewal movement and a set of practices, not a homogeneous school or a complete break with tradition."
+            },
+            "it": {
+              "name": "Tango nuevo",
+              "description": "Movimento di rinnovamento del tango guidato da Astor Piazzolla e proseguito da compositori e interpreti che ne hanno ampliato il linguaggio armonico, ritmico e timbrico.",
+              "history": "Il tango nuevo si consolidò nella seconda metà del XX secolo, soprattutto grazie all’opera di Astor Piazzolla. La sua proposta unì la tradizione del tango a risorse del jazz e della musica colta contemporanea: contrappunto, fughe, armonie estese, ritmi asimmetrici e nuove combinazioni strumentali. Il movimento suscitò dibattiti con gli ambienti tradizionalisti, ma ampliò la presenza del tango nelle sale da concerto e sui palcoscenici internazionali. In seguito, interpreti e gruppi come Escalandrum, La Grela e Diego Schissi Quinteto hanno riletto questo repertorio.",
+              "origin": "Buenos Aires e altri centri musicali argentini, con proiezione internazionale dalla metà del XX secolo.",
+              "evolution": "Dall’Octeto Buenos Aires e dai quintetti di Piazzolla, il tango nuevo incorporò archi, percussioni, chitarra elettrica e nuovi approcci all’improvvisazione e alla composizione. Le sue idee influenzarono gruppi da camera, jazz, tango elettronico e progetti contemporanei.",
+              "characteristics": "Contrappunto, fughe, armonie estese, sincopi e accenti spostati, contrasti dinamici e dialogo tra bandoneón, archi, pianoforte, chitarra elettrica e percussioni.",
+              "instruments": "Bandoneón, violino, viola, violoncello, contrabbasso, pianoforte, chitarra elettrica e percussioni; le formazioni cambiano secondo il compositore e l’arrangiamento.",
+              "roots": "Tango rioplatense, milonga, jazz, musica classica del XX secolo e sperimentazione compositiva.",
+              "classificationNote": "«Tango nuevo» identifica un movimento di rinnovamento e un insieme di pratiche, non una scuola omogenea né una rottura totale con la tradizione."
+            },
+            "fr": {
+              "name": "Tango nuevo",
+              "description": "Mouvement de renouvellement du tango lancé par Astor Piazzolla et poursuivi par des compositeurs et interprètes qui en ont élargi le langage harmonique, rythmique et timbral.",
+              "history": "Le tango nuevo s’est consolidé dans la seconde moitié du XXe siècle, notamment grâce à l’œuvre d’Astor Piazzolla. Sa proposition a associé la tradition du tango à des ressources du jazz et de la musique savante contemporaine : contrepoint, fugues, harmonies étendues, rythmes asymétriques et nouvelles combinaisons instrumentales. Le mouvement a suscité des débats avec les milieux traditionalistes, mais a élargi la présence du tango dans les salles de concert et sur les scènes internationales. Par la suite, des artistes et ensembles comme Escalandrum, La Grela et Diego Schissi Quinteto ont réinventé ce répertoire.",
+              "origin": "Buenos Aires et d’autres centres musicaux argentins, avec une portée internationale à partir du milieu du XXe siècle.",
+              "evolution": "De l’Octeto Buenos Aires et des quintettes de Piazzolla, le tango nuevo a intégré cordes, percussions, guitare électrique et de nouvelles approches de l’improvisation et de la composition. Ses idées ont influencé les ensembles de chambre, le jazz, le tango électronique et les projets contemporains.",
+              "characteristics": "Contrepoint, fugues, harmonies étendues, syncopes et accents déplacés, contrastes dynamiques et dialogue entre bandonéon, cordes, piano, guitare électrique et percussions.",
+              "instruments": "Bandonéon, violon, alto, violoncelle, contrebasse, piano, guitare électrique et percussions ; les formations varient selon le compositeur et l’arrangement.",
+              "roots": "Tango rioplatense, milonga, jazz, musique classique du XXe siècle et expérimentation compositionnelle.",
+              "classificationNote": "« Tango nuevo » désigne un mouvement de renouvellement et un ensemble de pratiques, et non une école homogène ni une rupture totale avec la tradition."
+            },
+            "pt-BR": {
+              "name": "Tango nuevo",
+              "description": "Movimento de renovação do tango impulsionado por Astor Piazzolla e continuado por compositores e intérpretes que ampliaram sua linguagem harmônica, rítmica e tímbrica.",
+              "history": "O tango nuevo se consolidou durante a segunda metade do século XX, especialmente a partir da obra de Astor Piazzolla. Sua proposta integrou a tradição do tango a recursos do jazz e da música de concerto contemporânea: contraponto, fugas, harmonias expandidas, ritmos assimétricos e novas combinações instrumentais. O movimento gerou debates com setores tradicionalistas, mas ampliou a presença do tango em salas de concerto e palcos internacionais. Nas décadas seguintes, intérpretes e conjuntos como Escalandrum, La Grela e Diego Schissi Quinteto recriaram esse repertório.",
+              "origin": "Buenos Aires e outros centros musicais argentinos, com projeção internacional a partir de meados do século XX.",
+              "evolution": "Do Octeto Buenos Aires e dos quintetos de Piazzolla, o tango nuevo incorporou cordas, percussão, guitarra elétrica e novas formas de improvisação e composição. Suas ideias influenciaram conjuntos de câmara, jazz, tango eletrônico e projetos contemporâneos.",
+              "characteristics": "Contraponto, fugas, harmonias expandidas, síncopes e acentos deslocados, contrastes dinâmicos e diálogo entre bandoneón, cordas, piano, guitarra elétrica e percussão.",
+              "instruments": "Bandoneón, violino, viola, violoncelo, contrabaixo, piano, guitarra elétrica e percussão; as formações variam conforme o compositor e o arranjo.",
+              "roots": "Tango rioplatense, milonga, jazz, música clássica do século XX e experimentação composicional.",
+              "classificationNote": "«Tango nuevo» identifica um movimento de renovação e um conjunto de práticas, não uma escola homogênea nem uma ruptura total com a tradição."
+            },
+            "de": {
+              "name": "Tango Nuevo",
+              "description": "Eine Erneuerungsbewegung des Tango, angestoßen von Astor Piazzolla und fortgeführt von Komponisten und Interpreten, die seine harmonische, rhythmische und klangliche Sprache erweiterten.",
+              "history": "Tango Nuevo festigte sich in der zweiten Hälfte des 20. Jahrhunderts, besonders durch das Werk von Astor Piazzolla. Sein Ansatz verband die Tango-Tradition mit Mitteln des Jazz und der zeitgenössischen Kunstmusik: Kontrapunkt, Fugen, erweiterte Harmonien, asymmetrische Rhythmen und neue Instrumentenkombinationen. Die Bewegung löste Debatten mit traditionalistischen Kreisen aus, erweiterte aber die Präsenz des Tango in Konzertsälen und auf internationalen Bühnen. Später interpretierten Künstler und Ensembles wie Escalandrum, La Grela und Diego Schissi Quinteto dieses Repertoire neu.",
+              "origin": "Buenos Aires und andere argentinische Musikzentren, mit internationaler Ausstrahlung seit der Mitte des 20. Jahrhunderts.",
+              "evolution": "Aus dem Octeto Buenos Aires und Piazzollas Quintetten heraus integrierte Tango Nuevo Streicher, Perkussion, E-Gitarre und neue Formen der Improvisation und Komposition. Seine Ideen beeinflussten Kammerensembles, Jazz, elektronischen Tango und zeitgenössische Projekte.",
+              "characteristics": "Kontrapunkt, Fugen, erweiterte Harmonien, Synkopen und verschobene Akzente, dynamische Kontraste und Dialog zwischen Bandoneon, Streichern, Klavier, E-Gitarre und Perkussion.",
+              "instruments": "Bandoneon, Violine, Viola, Cello, Kontrabass, Klavier, E-Gitarre und Perkussion; die Besetzung variiert je nach Komponist und Arrangement.",
+              "roots": "Río-de-la-Plata-Tango, Milonga, Jazz, klassische Musik des 20. Jahrhunderts und kompositorische Experimente.",
+              "classificationNote": "„Tango Nuevo“ bezeichnet eine Erneuerungsbewegung und eine Reihe von Praktiken, keine homogene Schule und keinen vollständigen Bruch mit der Tradition."
+            }
+          }
         }
       ],
       "sources": [
