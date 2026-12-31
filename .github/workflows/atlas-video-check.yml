@@ -119,13 +119,15 @@ jobs:
               const expected = norm(item.tracks[0]?.title).replace(/\([^)]*\)/g, '').trim();
               const actual = norm(title);
               const titleMatch = !title || !expected || actual.includes(expected) || expected.includes(actual);
-              const ok = canonical && oembedStatus === 200 && embedStatus === 200 &&
+              const metadataEndpointIssue = oembedStatus !== 200;
+              const ok = canonical && embedStatus === 200 &&
                 (!playability || playability === 'OK') && !unavailable && !error;
 
               results[index] = {
                 id: item.id,
                 canonical,
                 oembedStatus,
+                metadataEndpointIssue,
                 embedStatus,
                 playability: playability || 'not exposed by endpoint',
                 title,
@@ -168,6 +170,7 @@ jobs:
             '- Passed metadata/embed endpoint checks: **' + report.passed + '**',
             '- Failed technical checks: **' + report.failed + '**',
             '- Titles requiring editorial review: **' + report.metadataTitleMismatches + '**',
+            '- Metadata endpoint issues (video may still be reachable by direct link): **' + report.metadataEndpointIssues + '**',
             '',
             'A successful HTTP check does not guarantee playback in every browser, country or account. Manual in-page playback testing remains a separate QA step.'
           ];
@@ -203,7 +206,8 @@ jobs:
             uniqueVideos: report.uniqueVideos,
             passed: report.passed,
             failed: report.failed,
-            metadataTitleMismatches: report.metadataTitleMismatches
+            metadataTitleMismatches: report.metadataTitleMismatches,
+            metadataEndpointIssues: report.metadataEndpointIssues
           }, null, 2));
 
           if (failed.length) process.exit(1);
