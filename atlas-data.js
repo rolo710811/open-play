@@ -297,9 +297,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Es ilusión",
-              "artist": "Joe Quijano",
+              "artist": "Joe Quijano y su Conjunto Cachana; canta Paquito Guzmán",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "yqn91W3_LTA",
+              "sourceUrl": "https://www.youtube.com/watch?v=yqn91W3_LTA"
             },
             {
               "title": "El güiro de Macorina",
@@ -337,19 +339,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Pachanga en Changa",
               "artist": "Charlie Palmieri",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "hVgFLSzBJwk",
+              "sourceUrl": "https://www.youtube.com/watch?v=hVgFLSzBJwk"
             },
             {
               "title": "Pachanga with Joe Cuba",
               "artist": "Joe Cuba Sextet",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "fDJ1ApJDk9U",
+              "sourceUrl": "https://www.youtube.com/watch?v=fDJ1ApJDk9U"
             },
             {
               "title": "Pachanga a la charanga",
               "artist": "Orquesta Aragón",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "vFXnSQkxivU",
+              "sourceUrl": "https://www.youtube.com/watch?v=vFXnSQkxivU"
             },
             {
               "title": "Pachanga",
@@ -520,7 +528,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "HkVGJlfP7so"
             }
           ],
-          "playlistStatus": "curated-tracklist-video-verification-in-progress"
+          "playlistStatus": "editorial-diversification-video-verification-in-progress"
         },
         {
           "id": "timba",
@@ -586,7 +594,7 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Temba, tumba, timba",
-              "artist": "Bamboleo",
+              "artist": "Los Van Van con César «Pupy» Pedroso",
               "language": "es",
               "source": "YouTube",
               "youtubeId": "-YsgSED_j88",
@@ -675,7 +683,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Subway Joe",
               "artist": "Joe Bataan",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "ZZlcnKTZBck",
+              "sourceUrl": "https://www.youtube.com/watch?v=ZZlcnKTZBck"
             },
             {
               "title": "Soul Sauce",
