@@ -5063,20 +5063,84 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Manifestación musical, coreográfica y poética del Recôncavo de Bahía, organizada alrededor de una roda. Integra canto responsorial, palmas, danza improvisada y percusión; sus variantes regionales incluyen samba chula y samba corrido.",
           "videos": [
             {
-              "title": "La Samba de Roda de Recôncavo de Bahía",
-              "channel": "UNESCO en español",
-              "youtubeId": "drDF59tvcZ0",
-              "source": "UNESCO · Patrimonio Cultural Inmaterial (2008).",
-              "language": "es",
-              "sourceUrl": "https://www.youtube.com/watch?v=drDF59tvcZ0"
+              "title": "A Maré Encheu, A Maré Vazou",
+              "artist": "Nega Duda",
+              "youtubeId": "jmRtGFL5hdY",
+              "sourceUrl": "https://www.youtube.com/watch?v=jmRtGFL5hdY",
+              "source": "Nega Duda · samba de roda do Recôncavo",
+              "language": "pt-BR"
             },
             {
-              "title": "The Samba de Roda of Recôncavo of Bahia",
-              "channel": "UNESCO",
-              "youtubeId": "lIN-EIs4VzE",
-              "source": "UNESCO · Representative List (2008).",
-              "language": "en",
-              "sourceUrl": "https://www.youtube.com/watch?v=lIN-EIs4VzE"
+              "title": "A Baiana Deu Sinal",
+              "artist": "Nega Duda",
+              "youtubeId": "NQtHqKDvXfQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=NQtHqKDvXfQ",
+              "source": "Nega Duda · samba de roda",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Eu Vou Levar Meu Amor Pro Samba",
+              "artist": "Nega Duda",
+              "youtubeId": "JNOTfyf5k7I",
+              "sourceUrl": "https://www.youtube.com/watch?v=JNOTfyf5k7I",
+              "source": "Nega Duda · repertório de samba de roda",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Balanço do Mar",
+              "artist": "Samba de Roda de Dona Dalva",
+              "youtubeId": "dga0prp9ubY",
+              "sourceUrl": "https://www.youtube.com/watch?v=dga0prp9ubY",
+              "source": "Dona Dalva · Samba de Roda de Cachoeira",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Samba de Roda de D. Dalva",
+              "artist": "Dona Dalva e seu grupo",
+              "youtubeId": "Hju-Tc0PNQk",
+              "sourceUrl": "https://www.youtube.com/watch?v=Hju-Tc0PNQk",
+              "source": "Dona Dalva · apresentação do samba de roda de Cachoeira",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Samba de Nicinha",
+              "artist": "Nicinha e Raízes de Santo Amaro",
+              "youtubeId": "Tjif5GvdmX8",
+              "sourceUrl": "https://www.youtube.com/watch?v=Tjif5GvdmX8",
+              "source": "Nicinha e Raízes de Santo Amaro - Topic · áudio auto-gerado por YouTube",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Samba Chula de São Braz",
+              "artist": "Samba Chula de São Braz",
+              "youtubeId": "Pd9UrChUuZg",
+              "sourceUrl": "https://www.youtube.com/watch?v=Pd9UrChUuZg",
+              "source": "Samba Chula de São Braz · apresentação no WOMEX",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Samba Chula João do Boi",
+              "artist": "João do Boi e grupo",
+              "youtubeId": "oxEZ4P-RYHw",
+              "sourceUrl": "https://www.youtube.com/watch?v=oxEZ4P-RYHw",
+              "source": "João do Boi · videoclipo de samba chula",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Sou da Raiz",
+              "artist": "Samba de Roda do Recôncavo",
+              "youtubeId": "CSlnL67F4Xk",
+              "sourceUrl": "https://www.youtube.com/watch?v=CSlnL67F4Xk",
+              "source": "Samba de Roda · performance no Recôncavo Baiano",
+              "language": "pt-BR"
+            },
+            {
+              "title": "O Samba de Roda na Palma da Mão",
+              "artist": "Samba de Roda do Recôncavo",
+              "youtubeId": "06Ta7QRjrUA",
+              "sourceUrl": "https://www.youtube.com/watch?v=06Ta7QRjrUA",
+              "source": "Registro audiovisual de samba de roda do Recôncavo",
+              "language": "pt-BR"
             }
           ],
           "curationStatus": "curated",
@@ -5150,7 +5214,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Atabaques, Viola machete, Pandeiro, Ganzá, Reco-reco, Agogô und Chocalho; die Besetzung variiert je nach Ort.",
               "roots": "Afrikanische, besonders bantusprachige Erbschaften im Dialog mit portugiesischer Sprache, Poesie und Instrumenten sowie afrobrasilianischen religiösen und festlichen Praktiken."
             }
-          }
+          },
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones y presentaciones de intérpretes y agrupaciones variados. Enlaces directos añadidos; pendiente auditoría automática de metadatos y endpoint de inserción y prueba manual de reproducción dentro de OPEN PLAY."
         },
         {
           "id": "samba-enredo",
@@ -5159,11 +5225,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma de samba carioca criada para narrar el enredo de una escuela de samba durante los desfiles de Carnaval. Su letra y su cadencia organizan el canto colectivo y acompañan la evolución de la agremiação en la avenida.",
           "videos": [
             {
-              "title": "Grande Rio — Ao Vivo Rio Carnaval 2025 · Samba-enredo",
-              "channel": "Rio Carnaval",
-              "youtubeId": "zqJNc51Zwp8",
-              "source": "Registro oficial del samba-enredo de Grande Rio para el Carnaval 2025.",
-              "sourceUrl": "https://www.youtube.com/watch?v=zqJNc51Zwp8",
+              "title": "Aquarela Brasileira",
+              "artist": "Império Serrano",
+              "youtubeId": "PbHE0N_siAs",
+              "sourceUrl": "https://www.youtube.com/watch?v=PbHE0N_siAs",
+              "source": "Império Serrano · samba-enredo de 1964",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Kizomba, Festa da Raça",
+              "artist": "Vila Isabel · Martinho da Vila",
+              "youtubeId": "lFVY0lUu4NI",
+              "sourceUrl": "https://www.youtube.com/watch?v=lFVY0lUu4NI",
+              "source": "Vila Isabel · samba-enredo de 1988",
+              "language": "pt-BR"
+            },
+            {
+              "title": "É Hoje",
+              "artist": "União da Ilha do Governador",
+              "youtubeId": "cysqCruwoeA",
+              "sourceUrl": "https://www.youtube.com/watch?v=cysqCruwoeA",
+              "source": "União da Ilha · samba-enredo de 1982",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Explode Coração (Peguei um Ita no Norte)",
+              "artist": "Acadêmicos do Salgueiro",
+              "youtubeId": "a5vrdpkc9cy",
+              "sourceUrl": "https://www.youtube.com/watch?v=a5vrdpkc9cy",
+              "source": "Salgueiro · samba-enredo de 1993",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Festa para um Rei Negro",
+              "artist": "Acadêmicos do Salgueiro",
+              "youtubeId": "bQ31n9RiKck",
+              "sourceUrl": "https://www.youtube.com/watch?v=bQ31n9RiKck",
+              "source": "Salgueiro · samba-enredo de 1971",
+              "language": "pt-BR"
+            },
+            {
+              "title": "A Lenda das Sereias",
+              "artist": "Império Serrano",
+              "youtubeId": "Gt3_-YlKK_Y",
+              "sourceUrl": "https://www.youtube.com/watch?v=Gt3_-YlKK_Y",
+              "source": "Império Serrano · samba-enredo de 1976",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Ratos e Urubus, Larguem Minha Fantasia",
+              "artist": "Beija-Flor de Nilópolis",
+              "youtubeId": "lZHGNKeLo2o",
+              "sourceUrl": "https://www.youtube.com/watch?v=lZHGNKeLo2o",
+              "source": "Beija-Flor · samba-enredo de 1989",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Liberdade, Liberdade! Abra as Asas sobre Nós",
+              "artist": "Imperatriz Leopoldinense",
+              "youtubeId": "ekln07krQtI",
+              "sourceUrl": "https://www.youtube.com/watch?v=ekln07krQtI",
+              "source": "Imperatriz Leopoldinense · samba-enredo de 1989",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Bum Bum Paticumbum Prugurundum",
+              "artist": "Império Serrano",
+              "youtubeId": "HsR3vUb9Mug",
+              "sourceUrl": "https://www.youtube.com/watch?v=HsR3vUb9Mug",
+              "source": "Império Serrano · samba-enredo de 1982",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Sonhar com Rei dá Leão",
+              "artist": "Beija-Flor de Nilópolis",
+              "youtubeId": "7BmLBndcv9E",
+              "sourceUrl": "https://www.youtube.com/watch?v=7BmLBndcv9E",
+              "source": "Beija-Flor · samba-enredo de 1976",
               "language": "pt-BR"
             }
           ],
@@ -5233,7 +5371,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Bateria der Sambaschule: Surdos, Caixas, Repique, Tamborins, Cuícas, Agogôs, Chocalhos und Pandeiros; Cavaquinho und weitere Harmonieinstrumente begleiten teils Komposition und Proben.",
               "roots": "Carioca-Samba, afrobrasilianische Traditionen, gemeinschaftlicher Gesang und die Kulturpraktiken der Sambaschulen."
             }
-          }
+          },
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones y presentaciones de intérpretes y agrupaciones variados. Enlaces directos añadidos; pendiente auditoría automática de metadatos y endpoint de inserción y prueba manual de reproducción dentro de OPEN PLAY."
         },
         {
           "id": "pagode",
@@ -5242,11 +5382,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Corriente urbana de samba desarrollada alrededor de rodas y reuniones populares, con arreglos, repertorios y formatos de conjunto propios.",
           "videos": [
             {
-              "title": "Turma do Pagode — Deixa a Vida Me Levar (Ao Vivo)",
-              "channel": "Turma do Pagode · Official Artist Channel",
-              "youtubeId": "da6d0chir7g",
-              "source": "Video oficial en vivo del proyecto Turma Canta Zeca Pagodinho.",
-              "sourceUrl": "https://www.youtube.com/watch?v=da6d0chir7g",
+              "title": "A Amizade",
+              "artist": "Fundo de Quintal",
+              "youtubeId": "fbbTJxLFdXw",
+              "sourceUrl": "https://www.youtube.com/watch?v=fbbTJxLFdXw",
+              "source": "Fundo de Quintal · pagode de raiz",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Coisinha do Pai",
+              "artist": "Beth Carvalho",
+              "youtubeId": "ZG37n5p8i7c",
+              "sourceUrl": "https://www.youtube.com/watch?v=ZG37n5p8i7c",
+              "source": "Beth Carvalho - Topic · áudio auto-gerado por YouTube",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Vou Festejar",
+              "artist": "Beth Carvalho",
+              "youtubeId": "JbhXehcpCPI",
+              "sourceUrl": "https://www.youtube.com/watch?v=JbhXehcpCPI",
+              "source": "Beth Carvalho · interpretação clássica",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Deixa a Vida Me Levar",
+              "artist": "Zeca Pagodinho",
+              "youtubeId": "oTREAvZbmME",
+              "sourceUrl": "https://www.youtube.com/watch?v=oTREAvZbmME",
+              "source": "Zeca Pagodinho · vídeo oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Camarão que Dorme a Onda Leva",
+              "artist": "Zeca Pagodinho",
+              "youtubeId": "jyIYZPe4KSY",
+              "sourceUrl": "https://www.youtube.com/watch?v=jyIYZPe4KSY",
+              "source": "Zeca Pagodinho · repertório de pagode",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Tá Escrito",
+              "artist": "Grupo Revelação",
+              "youtubeId": "09_s_Kh8sls",
+              "sourceUrl": "https://www.youtube.com/watch?v=09_s_Kh8sls",
+              "source": "Grupo Revelação · Ao Vivo no Morro, canal Deck",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Deixa Acontecer",
+              "artist": "Grupo Revelação",
+              "youtubeId": "UaNt_bOSltM",
+              "sourceUrl": "https://www.youtube.com/watch?v=UaNt_bOSltM",
+              "source": "Grupo Revelação - Topic · áudio auto-gerado por YouTube",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Cheia de Manias",
+              "artist": "Raça Negra",
+              "youtubeId": "g7_nkn9PPb8",
+              "sourceUrl": "https://www.youtube.com/watch?v=g7_nkn9PPb8",
+              "source": "Raça Negra · vídeo oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Me Apaixonei Pela Pessoa Errada",
+              "artist": "Exaltasamba",
+              "youtubeId": "ObRr7ipQqqA",
+              "sourceUrl": "https://www.youtube.com/watch?v=ObRr7ipQqqA",
+              "source": "Exaltasamba · vídeo oficial",
+              "language": "pt-BR"
+            },
+            {
+              "title": "Pimpolho",
+              "artist": "Art Popular",
+              "youtubeId": "HZXom7NUeBo",
+              "sourceUrl": "https://www.youtube.com/watch?v=HZXom7NUeBo",
+              "source": "Art Popular - Topic · áudio auto-gerado por YouTube",
               "language": "pt-BR"
             }
           ],
@@ -5311,7 +5523,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "instruments": "Cavaquinho, brasilianisches Banjo, Tantã, Repique de mão, Pandeiro, Surdo, Akustikgitarre und Gesang; die Besetzung variiert je nach Richtung.",
               "roots": "Carioca-Samba, gemeinschaftliche Rodas, Partido-alto und afrobrasilianische Musikpraktiken."
             }
-          }
+          },
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones y presentaciones de intérpretes y agrupaciones variados. Enlaces directos añadidos; pendiente auditoría automática de metadatos y endpoint de inserción y prueba manual de reproducción dentro de OPEN PLAY."
         }
       ],
       "sources": [
