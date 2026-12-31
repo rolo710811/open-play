@@ -784,7 +784,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Smithsonian Folkways",
               "url": "https://folkways.si.edu/plena-peoples-newspaper-puerto-rican-classroom/music/tools-for-teaching/smithsonian"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Bomba and plena (Puerto Rico)",
+              "description": "These Afro-Puerto Rican traditions contribute percussion patterns, call-and-response singing and rhythmic expressions tied to Puerto Rican identity.",
+              "history": "Bomba and plena are related Afro-Puerto Rican traditions, but they are not the same genre. Bomba developed among enslaved Africans and their descendants during the colonial period; it combines barrel drums, call-and-response singing and a dance in which the drum responds to the dancer’s movements. Plena emerged in southern Puerto Rico in the early twentieth century, in working-class neighbourhoods and coastal communities. Its lyrics report events and comment on current affairs, making it a form of popular chronicle.",
+              "origin": "Puerto Rico. Bomba has historic centres in Loíza, Santurce, Ponce and other Afro-Puerto Rican communities; plena was documented early in the island’s south, especially Ponce.",
+              "evolution": "Both traditions travelled with Puerto Rican migration and were revitalised in New York and other diaspora communities. Groups such as Los Pleneros de la 21 and Viento de Agua renewed arrangements and formats while retaining community roots. Bomba preserves numerous regional rhythms, while plena maintains its narrative and journalistic role.",
+              "characteristics": "Bomba: the primo or subidor barrel drum responds to the dancer’s movements; regional rhythms and call-and-response forms vary. Plena: accounts of events, refrains, hand drums of different sizes and güiro; it is often called “the people’s newspaper.”",
+              "instruments": "Bomba: barrel drums, primo/subidor, buleador, cuá, maracas and voice. Plena: panderetas or panderos—requinto, segundo and seguidor—güiro and voices.",
+              "roots": "West African and Caribbean heritages, Afro-Puerto Rican community practices, inter-island Caribbean exchange and histories of labour, migration and resistance."
+            },
+            "it": {
+              "name": "Bomba e plena (Porto Rico)",
+              "description": "Queste tradizioni afro-portoricane apportano schemi percussivi, canto responsoriale ed espressioni ritmiche legate all’identità di Porto Rico.",
+              "history": "Bomba e plena sono tradizioni afro-portoricane collegate, ma non sono lo stesso genere. La bomba si sviluppò tra gli africani ridotti in schiavitù e i loro discendenti durante il periodo coloniale; unisce tamburi a botte, canto responsoriale e una danza in cui il tamburo dialoga con i movimenti del danzatore. La plena nacque nel sud di Porto Rico all’inizio del XX secolo, nei quartieri operai e nelle comunità costiere. I suoi testi raccontano fatti e commentano l’attualità, funzionando come cronaca popolare.",
+              "origin": "Porto Rico. La bomba ha centri storici a Loíza, Santurce, Ponce e in altre comunità afro-boricua; la plena è documentata precocemente nel sud dell’isola, soprattutto a Ponce.",
+              "evolution": "Entrambe le tradizioni viaggiarono con la migrazione portoricana e si rinnovarono a New York e in altre comunità della diaspora. Gruppi come Los Pleneros de la 21 e Viento de Agua hanno rinnovato arrangiamenti e formati senza abbandonare le radici comunitarie. La bomba conserva numerosi ritmi regionali e la plena mantiene la sua funzione narrativa e giornalistica.",
+              "characteristics": "Bomba: il barrile primo o subidor dialoga con i movimenti del ballerino; esistono ritmi regionali e forme responsoriali. Plena: narrazione di fatti, ritornelli, panderetas di diverse dimensioni e güiro; è spesso definita «il giornale del popolo».",
+              "instruments": "Bomba: tamburi a botte, primo/subidor, buleador, cuá, maracas e voce. Plena: panderetas o panderos —requinto, segundo e seguidor—, güiro e voci.",
+              "roots": "Eredità dell’Africa occidentale e dei Caraibi, pratiche comunitarie afro-portoricane, scambi tra isole caraibiche e storie di lavoro, migrazione e resistenza."
+            },
+            "fr": {
+              "name": "Bomba et plena (Porto Rico)",
+              "description": "Ces traditions afro-portoricaines apportent des motifs de percussion, le chant responsorial et des expressions rythmiques liées à l’identité portoricaine.",
+              "history": "La bomba et la plena sont deux traditions afro-portoricaines apparentées, mais distinctes. La bomba s’est développée parmi les Africains réduits en esclavage et leurs descendants durant la période coloniale ; elle associe tambours en tonneau, chant responsorial et danse, le tambour dialoguant avec les mouvements de la personne qui danse. La plena est née dans le sud de Porto Rico au début du XXe siècle, dans les quartiers ouvriers et les communautés côtières. Ses paroles racontent des événements et commentent l’actualité, comme une chronique populaire.",
+              "origin": "Porto Rico. La bomba possède des centres historiques à Loíza, Santurce, Ponce et dans d’autres communautés afro-portoricaines ; la plena est attestée tôt dans le sud de l’île, notamment à Ponce.",
+              "evolution": "Les deux traditions ont voyagé avec les migrations portoricaines et ont été revitalisées à New York et dans d’autres communautés de la diaspora. Des groupes comme Los Pleneros de la 21 et Viento de Agua ont renouvelé les arrangements et les formats sans abandonner leurs racines communautaires. La bomba conserve plusieurs rythmes régionaux et la plena garde son rôle narratif et journalistique.",
+              "characteristics": "Bomba : le tambour primo ou subidor dialogue avec les mouvements de la personne qui danse ; les rythmes régionaux et les formes responsoriales varient. Plena : récits d’événements, refrains, tambours à main de tailles différentes et güiro ; on la surnomme souvent « le journal du peuple ». ",
+              "instruments": "Bomba : tambours en tonneau, primo/subidor, buleador, cuá, maracas et voix. Plena : panderetas ou panderos —requinto, segundo et seguidor—, güiro et voix.",
+              "roots": "Héritages d’Afrique de l’Ouest et des Caraïbes, pratiques communautaires afro-portoricaines, échanges entre îles caribéennes et histoires de travail, de migration et de résistance."
+            },
+            "pt-BR": {
+              "name": "Bomba e plena (Porto Rico)",
+              "description": "Essas tradições afro-porto-riquenhas contribuem com padrões de percussão, canto responsorial e expressões rítmicas ligadas à identidade porto-riquenha.",
+              "history": "Bomba e plena são tradições afro-porto-riquenhas relacionadas, mas não são o mesmo gênero. A bomba se desenvolveu entre africanos escravizados e seus descendentes durante o período colonial; combina tambores de barril, canto responsorial e dança em que o tambor dialoga com os movimentos de quem dança. A plena surgiu no sul de Porto Rico no início do século XX, em bairros operários e comunidades costeiras. Suas letras narram acontecimentos e comentam a atualidade, funcionando como crônica popular.",
+              "origin": "Porto Rico. A bomba tem centros históricos em Loíza, Santurce, Ponce e outras comunidades afro-porto-riquenhas; a plena foi documentada cedo no sul da ilha, especialmente em Ponce.",
+              "evolution": "As duas tradições viajaram com a migração porto-riquenha e foram revitalizadas em Nova York e em outras comunidades da diáspora. Grupos como Los Pleneros de la 21 e Viento de Agua renovaram arranjos e formatos sem abandonar as raízes comunitárias. A bomba preserva vários ritmos regionais e a plena mantém sua função narrativa e jornalística.",
+              "characteristics": "Bomba: o tambor primo ou subidor dialoga com os movimentos da pessoa que dança; há ritmos regionais e formas responsoriais. Plena: relatos de acontecimentos, refrões, pandeiros de vários tamanhos e güiro; costuma ser chamada de “o jornal do povo”.",
+              "instruments": "Bomba: tambores de barril, primo/subidor, buleador, cuá, maracas e voz. Plena: panderetas ou panderos —requinto, segundo e seguidor—, güiro e vozes.",
+              "roots": "Heranças da África Ocidental e do Caribe, práticas comunitárias afro-porto-riquenhas, intercâmbios entre ilhas caribenhas e histórias de trabalho, migração e resistência."
+            },
+            "de": {
+              "name": "Bomba und Plena (Puerto Rico)",
+              "description": "Diese afro-puerto-ricanischen Traditionen bringen Perkussionsmuster, Wechselgesang und rhythmische Ausdrucksformen ein, die mit der puerto-ricanischen Identität verbunden sind.",
+              "history": "Bomba und Plena sind verwandte afro-puerto-ricanische Traditionen, aber nicht dasselbe Genre. Bomba entwickelte sich während der Kolonialzeit unter versklavten Afrikanern und ihren Nachkommen; sie verbindet Fasstrommeln, Wechselgesang und einen Tanz, bei dem die Trommel auf die Bewegungen der tanzenden Person reagiert. Plena entstand Anfang des 20. Jahrhunderts im Süden Puerto Ricos, in Arbeitervierteln und Küstengemeinden. Ihre Texte berichten Ereignisse und kommentieren das Tagesgeschehen als volkstümliche Chronik.",
+              "origin": "Puerto Rico. Historische Zentren der Bomba liegen in Loíza, Santurce, Ponce und anderen afro-puerto-ricanischen Gemeinden; Plena ist früh im Süden der Insel, besonders in Ponce, dokumentiert.",
+              "evolution": "Beide Traditionen verbreiteten sich mit der puerto-ricanischen Migration und wurden in New York und anderen Diaspora-Gemeinschaften erneuert. Gruppen wie Los Pleneros de la 21 und Viento de Agua entwickelten Arrangements und Besetzungen weiter, ohne die Gemeinschaftswurzeln aufzugeben. Bomba bewahrt zahlreiche regionale Rhythmen; Plena behält ihre erzählerische und journalistische Funktion.",
+              "characteristics": "Bomba: Die Primo- oder Subidor-Fasstrommel reagiert auf die Bewegungen der tanzenden Person; regionale Rhythmen und Wechselgesangsformen variieren. Plena: Ereigniserzählungen, Refrains, Handtrommeln verschiedener Größen und Güiro; sie wird oft „Zeitung des Volkes“ genannt.",
+              "instruments": "Bomba: Fasstrommeln, Primo/Subidor, Buleador, Cuá, Maracas und Gesang. Plena: Panderetas oder Panderos —Requinto, Segundo und Seguidor—, Güiro und Stimmen.",
+              "roots": "Westafrikanische und karibische Erbschaften, afro-puerto-ricanische Gemeinschaftspraktiken, Austausch zwischen karibischen Inseln sowie Geschichten von Arbeit, Migration und Widerstand."
+            }
+          }
         },
         {
           "id": "cumbia-merengue-pambiche",
@@ -897,7 +949,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Smithsonian Folkways",
               "url": "https://folkways.si.edu/joaquin-diaz/merengue-alegre/world/music/album/smithsonian"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Cumbia and merengue (including pambiche)",
+              "description": "Colombian cumbia and Dominican merengue broadened salsa’s dialogue with other Latin American tropical scenes; pambiche is a Dominican merengue form.",
+              "history": "This entry brings together tropical musics with different histories. Cumbia formed in Colombia’s Caribbean region through exchanges among Afro-descendant, Indigenous and European communities. From the mid-twentieth century it moved from traditional gaita-and-drum formats into orchestras, electric ensembles and national scenes across many countries. Merengue developed in the Dominican Republic during the nineteenth century, first in rural formats and later as a national dance music. Pambiche is recognised as a slower merengue form associated with a particular way of dancing.",
+              "origin": "Cumbia: Colombia’s Caribbean coast, with rural and riverside centres. Merengue and pambiche: the Dominican Republic, with expansion across the Caribbean and its diasporas.",
+              "evolution": "Cumbia travelled through Latin America and generated Colombian, Mexican, Peruvian, Argentine and other local scenes; there is no single pan-regional cumbia. Merengue moved from rural accordion formats to güira-and-tambora ensembles and later to orchestras and guitar- and saxophone-led forms. Pambiche remains within the merengue family and should not be treated as a separate genre.",
+              "characteristics": "Cumbia: a binary cycle, dialogue between melody and percussion, and partner-dance patterns; instrumentation varies by region. Merengue: binary pulse, syncopation and dialogue between güira, tambora and bass; pambiche has a more restrained feel.",
+              "instruments": "Traditional cumbia: gaitas, flutes, alegre and llamador drums, tambora and maracas. Orchestral cumbia: accordion, clarinet, brass, piano, bass and percussion. Merengue: accordion or saxophone, güira, tambora, bass and vocals.",
+              "roots": "Cumbia: Afro-Colombian, Indigenous Caribbean-coast and European traditions. Merengue: rural Dominican musical practices, African and European heritages and Caribbean circulation."
+            },
+            "it": {
+              "name": "Cumbia e merengue (incluso il pambiche)",
+              "description": "La cumbia colombiana e il merengue dominicano hanno ampliato il dialogo della salsa con altre scene tropicali latinoamericane; il pambiche è una modalità del merengue dominicano.",
+              "history": "Questa scheda riunisce musiche tropicali con storie differenti. La cumbia si formò nella regione caraibica della Colombia attraverso scambi tra comunità afrodiscendenti, indigene ed europee. Dalla metà del XX secolo passò dai formati tradizionali di gaitas e tamburi a orchestre, gruppi elettrici e scene nazionali in molti paesi. Il merengue si sviluppò nella Repubblica Dominicana nel XIX secolo, prima in formati rurali e poi come musica da ballo nazionale. Il pambiche è una modalità più lenta del merengue, associata a una particolare forma di danza.",
+              "origin": "Cumbia: costa caraibica colombiana, con centri rurali e fluviali. Merengue e pambiche: Repubblica Dominicana, con diffusione nei Caraibi e nelle diaspore.",
+              "evolution": "La cumbia viaggiò in America Latina generando scene colombiane, messicane, peruviane, argentine e altre varianti locali: non esiste un’unica cumbia panregionale. Il merengue passò dai formati rurali con fisarmonica a gruppi di güira e tambora e poi a orchestre e formazioni con chitarra e sassofono. Il pambiche resta nella famiglia del merengue e non va trattato come genere indipendente.",
+              "characteristics": "Cumbia: ciclo binario, dialogo tra melodia e percussione e schemi di danza in coppia; la strumentazione cambia secondo la regione. Merengue: pulsazione binaria, sincopi e dialogo tra güira, tambora e basso; il pambiche ha un andamento più contenuto.",
+              "instruments": "Cumbia tradizionale: gaitas, flauti, tamburi alegre e llamador, tambora e maracas. Cumbia orchestrale: fisarmonica, clarinetto, fiati, pianoforte, basso e percussioni. Merengue: fisarmonica o sassofono, güira, tambora, basso e voci.",
+              "roots": "Cumbia: tradizioni afrocolombiane, indigene della costa caraibica e apporti europei. Merengue: pratiche musicali rurali dominicane, eredità africane ed europee e circolazione caraibica."
+            },
+            "fr": {
+              "name": "Cumbia et merengue (y compris le pambiche)",
+              "description": "La cumbia colombienne et le merengue dominicain ont élargi le dialogue de la salsa avec d’autres scènes tropicales latino-américaines ; le pambiche est une forme de merengue dominicain.",
+              "history": "Cette fiche réunit des musiques tropicales aux trajectoires différentes. La cumbia s’est formée dans la région caraïbe de la Colombie grâce aux échanges entre communautés afro-descendantes, autochtones et européennes. À partir du milieu du XXe siècle, elle est passée des formations traditionnelles de gaitas et de tambours aux orchestres, ensembles électriques et scènes nationales de nombreux pays. Le merengue s’est développé en République dominicaine au XIXe siècle, d’abord dans des formats ruraux puis comme musique de danse nationale. Le pambiche est une forme plus lente du merengue, associée à une manière particulière de danser.",
+              "origin": "Cumbia : côte caraïbe colombienne, avec des foyers ruraux et riverains. Merengue et pambiche : République dominicaine, avec diffusion dans les Caraïbes et les diasporas.",
+              "evolution": "La cumbia a circulé en Amérique latine et donné naissance à des scènes colombiennes, mexicaines, péruviennes, argentines et autres ; il n’existe pas une seule cumbia panrégionale. Le merengue est passé des formats ruraux à accordéon aux ensembles güira-tambora, puis aux orchestres et formations avec guitare et saxophone. Le pambiche reste une modalité du merengue et non un genre indépendant.",
+              "characteristics": "Cumbia : cycle binaire, dialogue entre mélodie et percussion et pas de danse en couple ; l’instrumentation varie selon la région. Merengue : pulsation binaire, syncope et dialogue entre güira, tambora et basse ; le pambiche a un mouvement plus retenu.",
+              "instruments": "Cumbia traditionnelle : gaitas, flûtes, tambours alegre et llamador, tambora et maracas. Cumbia orchestrale : accordéon, clarinette, cuivres, piano, basse et percussions. Merengue : accordéon ou saxophone, güira, tambora, basse et voix.",
+              "roots": "Cumbia : traditions afro-colombiennes, autochtones de la côte caraïbe et apports européens. Merengue : pratiques musicales rurales dominicaines, héritages africains et européens et circulations caribéennes."
+            },
+            "pt-BR": {
+              "name": "Cumbia e merengue (incluindo o pambiche)",
+              "description": "A cumbia colombiana e o merengue dominicano ampliaram o diálogo da salsa com outras cenas tropicais latino-americanas; o pambiche é uma modalidade do merengue dominicano.",
+              "history": "Esta ficha reúne músicas tropicais com trajetórias distintas. A cumbia se formou na região caribenha da Colômbia por meio de intercâmbios entre comunidades afrodescendentes, indígenas e europeias. A partir de meados do século XX, passou dos formatos tradicionais de gaitas e tambores para orquestras, conjuntos elétricos e cenas nacionais em muitos países. O merengue se desenvolveu na República Dominicana no século XIX, primeiro em formatos rurais e depois como música dançante nacional. O pambiche é reconhecido como uma modalidade mais lenta do merengue, associada a uma forma particular de dançar.",
+              "origin": "Cumbia: costa caribenha colombiana, com focos rurais e ribeirinhos. Merengue e pambiche: República Dominicana, com expansão pelo Caribe e pelas diásporas.",
+              "evolution": "A cumbia percorreu a América Latina e gerou cenas colombianas, mexicanas, peruanas, argentinas e outras variantes locais; não existe uma única cumbia pan-regional. O merengue passou de formatos rurais com acordeão para conjuntos de güira e tambora e, depois, para orquestras e formações com guitarra e saxofone. O pambiche permanece na família do merengue e não deve ser tratado como gênero independente.",
+              "characteristics": "Cumbia: ciclo binário, diálogo entre melodia e percussão e padrões de dança em par; a instrumentação varia conforme a região. Merengue: pulso binário, síncope e diálogo entre güira, tambora e baixo; o pambiche tem andamento mais contido.",
+              "instruments": "Cumbia tradicional: gaitas, flautas, tambores alegre e llamador, tambora e maracas. Cumbia orquestral: acordeão, clarinete, metais, piano, baixo e percussão. Merengue: acordeão ou saxofone, güira, tambora, baixo e vozes.",
+              "roots": "Cumbia: tradições afro-colombianas, indígenas da costa caribenha e contribuições europeias. Merengue: práticas musicais rurais dominicanas, heranças africanas e europeias e circulação caribenha."
+            },
+            "de": {
+              "name": "Cumbia und Merengue (einschließlich Pambiche)",
+              "description": "Kolumbianische Cumbia und dominikanischer Merengue erweiterten den Austausch der Salsa mit anderen tropischen Szenen Lateinamerikas; Pambiche ist eine Form des dominikanischen Merengue.",
+              "history": "Dieser Eintrag vereint tropische Musikformen mit unterschiedlichen Geschichten. Cumbia entstand in Kolumbiens Karibikregion durch Austausch zwischen afro-kolumbianischen, indigenen und europäischen Gemeinschaften. Ab Mitte des 20. Jahrhunderts entwickelte sie sich von traditionellen Gaita- und Trommelformationen zu Orchestern, elektrischen Ensembles und nationalen Szenen in vielen Ländern. Merengue entwickelte sich im 19. Jahrhundert in der Dominikanischen Republik zunächst in ländlichen Besetzungen und später als nationale Tanzmusik. Pambiche gilt als langsamere Merengue-Form, die mit einer bestimmten Tanzweise verbunden ist.",
+              "origin": "Cumbia: Kolumbiens Karibikküste mit ländlichen und flussnahen Zentren. Merengue und Pambiche: Dominikanische Republik, mit Ausbreitung in der Karibik und ihren Diasporas.",
+              "evolution": "Cumbia verbreitete sich in Lateinamerika und entwickelte kolumbianische, mexikanische, peruanische, argentinische und weitere lokale Szenen; eine einheitliche panregionale Cumbia gibt es nicht. Merengue wandelte sich von ländlichen Akkordeonformaten zu Güira-Tambora-Ensembles und später zu Orchestern sowie Gitarren- und Saxophonformationen. Pambiche bleibt Teil der Merengue-Familie und ist kein eigenständiges Genre.",
+              "characteristics": "Cumbia: binärer Zyklus, Dialog zwischen Melodie und Perkussion und Paartanzmuster; die Besetzung variiert regional. Merengue: binärer Puls, Synkopen und Zusammenspiel von Güira, Tambora und Bass; Pambiche wirkt zurückhaltender.",
+              "instruments": "Traditionelle Cumbia: Gaitas, Flöten, Alegre- und Llamador-Trommeln, Tambora und Maracas. Orchester-Cumbia: Akkordeon, Klarinette, Bläser, Klavier, Bass und Perkussion. Merengue: Akkordeon oder Saxophon, Güira, Tambora, Bass und Gesang.",
+              "roots": "Cumbia: afro-kolumbianische, indigene Traditionen der Karibikküste und europäische Einflüsse. Merengue: ländliche dominikanische Musikpraktiken, afrikanische und europäische Erbschaften und karibischer Austausch."
+            }
+          }
         },
         {
           "id": "timba",
@@ -1005,7 +1109,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Billboard archive",
               "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/90s/1999/BB-1999-01-30.pdf"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Timba",
+              "description": "A contemporary Cuban current that dialogues with salsa and combines rhythmic complexity, dynamic shifts, breaks, improvisation and solos.",
+              "history": "Timba consolidated in Cuba in the late 1980s and became widely popular during the 1990s. Its development is linked to Cuban dance music, the earlier work of Los Van Van and experimentation by musicians associated with jazz and Irakere. The formation of NG La Banda, led by José Luis Cortés, is often identified as a decisive moment in shaping its sound.",
+              "origin": "Cuba, especially Havana, during the transition from the 1980s to the 1990s.",
+              "evolution": "Timba expanded during the Special Period and came to dominate much of Cuba’s dance-music scene. Bands such as NG La Banda, La Charanga Habanera, Manolín, Los Van Van and Havana D’Primera developed different approaches, incorporating jazz, funk, rap and Cuban popular music.",
+              "characteristics": "Abrupt dynamic changes, brass blocks, breaks, highly active bass and piano tumbaos, polyrhythm, vocal improvisation and an intense relationship between band, dancers and audience.",
+              "instruments": "Piano, electric bass, drums, timbales, congas, bongos, güiro, brass—trumpets, trombones and saxophones—voices and, depending on the group, synthesizers.",
+              "roots": "Cuban son, son montuno, songo, rumba, Cuban dance music, Afro-Cuban jazz, funk and other urban musics."
+            },
+            "it": {
+              "name": "Timba",
+              "description": "Corrente cubana contemporanea in dialogo con la salsa, caratterizzata da grande complessità ritmica, cambi di dinamica, breaks, improvvisazione e assoli.",
+              "history": "La timba si consolidò a Cuba alla fine degli anni Ottanta e raggiunse grande popolarità negli anni Novanta. Il suo sviluppo è legato all’evoluzione della musica da ballo cubana, al lavoro precedente di Los Van Van e alla sperimentazione di musicisti vicini al jazz e a Irakere. La nascita di NG La Banda, diretta da José Luis Cortés, è spesso considerata un momento decisivo nella definizione del suo suono.",
+              "origin": "Cuba, soprattutto L’Avana, nella transizione tra gli anni Ottanta e Novanta.",
+              "evolution": "La timba si espanse durante il Periodo Speciale e arrivò a dominare gran parte della scena cubana da ballo. Gruppi come NG La Banda, La Charanga Habanera, Manolín, Los Van Van e Havana D’Primera svilupparono approcci diversi, integrando jazz, funk, rap e musica popolare cubana.",
+              "characteristics": "Cambi improvvisi di dinamica, blocchi di fiati, breaks, tumbaos di basso e pianoforte molto attivi, poliritmia, improvvisazione vocale e rapporto intenso tra band, ballerini e pubblico.",
+              "instruments": "Pianoforte, basso elettrico, batteria, timbales, congas, bonghi, güiro, fiati —trombe, tromboni e sassofoni—, voci e, secondo il gruppo, sintetizzatori.",
+              "roots": "Son cubano, son montuno, songo, rumba, musica popolare da ballo cubana, jazz afro-cubano, funk e altre musiche urbane."
+            },
+            "fr": {
+              "name": "Timba",
+              "description": "Courant cubain contemporain en dialogue avec la salsa, qui associe grande complexité rythmique, changements de dynamique, breaks, improvisation et solos.",
+              "history": "La timba s’est consolidée à Cuba à la fin des années 1980 et a connu une grande popularité dans les années 1990. Son développement est lié à l’évolution de la musique dansante cubaine, au travail antérieur de Los Van Van et aux expérimentations de musiciens associés au jazz et à Irakere. La création de NG La Banda, dirigée par José Luis Cortés, est souvent considérée comme un moment décisif dans la définition de son son.",
+              "origin": "Cuba, surtout La Havane, au passage des années 1980 aux années 1990.",
+              "evolution": "La timba s’est développée pendant la Période spéciale et a dominé une grande partie de la scène cubaine de danse. Des groupes comme NG La Banda, La Charanga Habanera, Manolín, Los Van Van et Havana D’Primera ont élaboré des approches différentes, intégrant jazz, funk, rap et musique populaire cubaine.",
+              "characteristics": "Changements brusques de dynamique, blocs de cuivres, breaks, tumbaos de basse et de piano très actifs, polyrythmie, improvisation vocale et relation intense entre groupe, danseurs et public.",
+              "instruments": "Piano, basse électrique, batterie, timbales, congas, bongos, güiro, cuivres —trompettes, trombones et saxophones—, voix et, selon le groupe, synthétiseurs.",
+              "roots": "Son cubain, son montuno, songo, rumba, musique populaire dansante cubaine, jazz afro-cubain, funk et autres musiques urbaines."
+            },
+            "pt-BR": {
+              "name": "Timba",
+              "description": "Vertente cubana contemporânea que dialoga com a salsa e combina grande complexidade rítmica, mudanças de dinâmica, breaks, improvisação e solos.",
+              "history": "A timba se consolidou em Cuba no fim dos anos 1980 e alcançou grande popularidade durante os anos 1990. Seu desenvolvimento está ligado à evolução da música dançante cubana, ao trabalho anterior do Los Van Van e à experimentação de músicos ligados ao jazz e ao Irakere. A formação do NG La Banda, liderada por José Luis Cortés, costuma ser apontada como momento decisivo na definição de seu som.",
+              "origin": "Cuba, especialmente Havana, na transição entre os anos 1980 e 1990.",
+              "evolution": "A timba se expandiu durante o Período Especial e passou a dominar boa parte da cena dançante cubana. Bandas como NG La Banda, La Charanga Habanera, Manolín, Los Van Van e Havana D’Primera desenvolveram abordagens distintas, incorporando jazz, funk, rap e música popular cubana.",
+              "characteristics": "Mudanças bruscas de dinâmica, blocos de metais, breaks, tumbaos muito ativos de baixo e piano, polirritmia, improvisação vocal e relação intensa entre banda, dançarinos e público.",
+              "instruments": "Piano, baixo elétrico, bateria, timbales, congas, bongôs, güiro, metais —trompetes, trombones e saxofones—, vozes e, conforme o grupo, sintetizadores.",
+              "roots": "Son cubano, son montuno, songo, rumba, música popular dançante cubana, jazz afro-cubano, funk e outras músicas urbanas."
+            },
+            "de": {
+              "name": "Timba",
+              "description": "Eine zeitgenössische kubanische Strömung im Dialog mit Salsa, die rhythmische Komplexität, dynamische Wechsel, Breaks, Improvisation und Soli verbindet.",
+              "history": "Timba festigte sich Ende der 1980er-Jahre in Kuba und wurde in den 1990er-Jahren sehr populär. Ihre Entwicklung hängt mit kubanischer Tanzmusik, der früheren Arbeit von Los Van Van und Experimenten von Musikern aus dem Umfeld von Jazz und Irakere zusammen. Die Gründung von NG La Banda unter José Luis Cortés gilt oft als entscheidender Moment für die Ausformung des Klangs.",
+              "origin": "Kuba, besonders Havanna, im Übergang von den 1980er- zu den 1990er-Jahren.",
+              "evolution": "Timba verbreitete sich während der Sonderperiode und prägte einen großen Teil der kubanischen Tanzmusikszene. Bands wie NG La Banda, La Charanga Habanera, Manolín, Los Van Van und Havana D’Primera entwickelten unterschiedliche Ansätze und integrierten Jazz, Funk, Rap und kubanische Popularmusik.",
+              "characteristics": "Abrupte Dynamikwechsel, Bläserblöcke, Breaks, sehr aktive Bass- und Piano-Tumbaos, Polyrhythmik, vokale Improvisation und ein intensives Verhältnis zwischen Band, Tänzern und Publikum.",
+              "instruments": "Klavier, E-Bass, Schlagzeug, Timbales, Congas, Bongos, Güiro, Bläser —Trompeten, Posaunen und Saxophone—, Gesang und je nach Gruppe Synthesizer.",
+              "roots": "Kubanischer Son, Son Montuno, Songo, Rumba, kubanische Tanzmusik, afro-kubanischer Jazz, Funk und andere urbane Musikformen."
+            }
+          }
         },
         {
           "id": "boogaloo",
@@ -1118,7 +1274,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Oxford Academic · Juan Flores, Salsa Rising",
               "url": "https://oup.silverchair-cdn.com/book-minimal/6051/chapter-minimal/149485363"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Boogaloo",
+              "description": "A fusion that emerged in New York’s Latino environment, combining Afro-Cuban and Caribbean elements with soul and rhythm and blues.",
+              "history": "Latin boogaloo emerged in New York in the mid-1960s among young Puerto Rican, Cuban and African American musicians. It blended son montuno and other Caribbean rhythms with soul, rhythm and blues, doo-wop, funk and rock. This bilingual urban expression reflected the life and identity of Latino youth in East Harlem, the South Bronx and Brooklyn.",
+              "origin": "New York, especially East Harlem and the South Bronx, during 1965–1968.",
+              "evolution": "It enjoyed a brief but intense boom before salsa consolidated in the 1970s. Although parts of the music industry moved away from it, its musicians and repertoire survived and it experienced a revival in the twenty-first century. Its legacy remains in the history of Latin soul and salsa.",
+              "characteristics": "Syncopated Latin rhythms, son montuno patterns, piano and Afro-Cuban percussion combined with soul and R&B grooves; often bilingual lyrics and catchy choruses.",
+              "instruments": "Piano, organ, bass, drums, congas, bongos, timbales, brass, electric guitar and vocals; combinations vary by ensemble.",
+              "roots": "Son montuno, mambo, cha-cha-chá, African American soul, rhythm and blues, doo-wop, funk and New York Latino youth culture."
+            },
+            "it": {
+              "name": "Boogaloo",
+              "description": "Fusione nata nell’ambiente latino di New York, che combina elementi afro-cubani e caraibici con soul e rhythm and blues.",
+              "history": "Il Latin boogaloo nacque a New York a metà degli anni Sessanta tra giovani musicisti portoricani, cubani e afroamericani. Unì son montuno e altri ritmi caraibici con soul, rhythm and blues, doo-wop, funk e rock. Fu un’espressione urbana bilingue che rifletteva la vita e l’identità dei giovani latini di East Harlem, South Bronx e Brooklyn.",
+              "origin": "New York, soprattutto East Harlem e South Bronx, tra il 1965 e il 1968.",
+              "evolution": "Conobbe un boom breve ma intenso prima della consolidazione della salsa negli anni Settanta. Sebbene parte dell’industria musicale lo abbia messo da parte, musicisti e repertorio sono sopravvissuti e nel XXI secolo è tornato a suscitare interesse. La sua eredità resta nella storia del Latin soul e della salsa.",
+              "characteristics": "Ritmi latini sincopati, schemi di son montuno, pianoforte e percussioni afro-cubane combinati con groove soul e R&B; testi spesso bilingui e ritornelli orecchiabili.",
+              "instruments": "Pianoforte, organo, basso, batteria, congas, bonghi, timbales, fiati, chitarra elettrica e voci; le combinazioni variano secondo il gruppo.",
+              "roots": "Son montuno, mambo, cha-cha-chá, soul afroamericano, rhythm and blues, doo-wop, funk e cultura giovanile latina di New York."
+            },
+            "fr": {
+              "name": "Boogaloo",
+              "description": "Fusion née dans le milieu latino de New York, qui combine des éléments afro-cubains et caribéens avec la soul et le rhythm and blues.",
+              "history": "Le Latin boogaloo est apparu à New York au milieu des années 1960 parmi de jeunes musiciens portoricains, cubains et afro-américains. Il a mêlé le son montuno et d’autres rythmes caribéens à la soul, au rhythm and blues, au doo-wop, au funk et au rock. Cette expression urbaine bilingue reflétait la vie et l’identité des jeunes Latinos d’East Harlem, du South Bronx et de Brooklyn.",
+              "origin": "New York, notamment East Harlem et le South Bronx, entre 1965 et 1968.",
+              "evolution": "Il a connu un essor bref mais intense avant la consolidation de la salsa dans les années 1970. Malgré son recul dans une partie de l’industrie musicale, ses musiciens et son répertoire ont survécu et ont connu un regain d’intérêt au XXIe siècle. Son héritage demeure dans l’histoire du Latin soul et de la salsa.",
+              "characteristics": "Rythmes latins syncopés, motifs de son montuno, piano et percussions afro-cubaines associés aux grooves de soul et de R&B ; paroles souvent bilingues et refrains accrocheurs.",
+              "instruments": "Piano, orgue, basse, batterie, congas, bongos, timbales, cuivres, guitare électrique et voix ; les combinaisons varient selon les ensembles.",
+              "roots": "Son montuno, mambo, cha-cha-chá, soul afro-américaine, rhythm and blues, doo-wop, funk et culture de la jeunesse latino de New York."
+            },
+            "pt-BR": {
+              "name": "Boogaloo",
+              "description": "Fusão surgida no ambiente latino de Nova York, que combina elementos afro-cubanos e caribenhos com soul e rhythm and blues.",
+              "history": "O Latin boogaloo surgiu em Nova York em meados dos anos 1960 entre jovens músicos porto-riquenhos, cubanos e afro-americanos. Misturou son montuno e outros ritmos caribenhos com soul, rhythm and blues, doo-wop, funk e rock. Foi uma expressão urbana bilíngue que refletiu a vida e a identidade da juventude latina de East Harlem, South Bronx e Brooklyn.",
+              "origin": "Nova York, especialmente East Harlem e South Bronx, entre 1965 e 1968.",
+              "evolution": "Teve um auge breve, mas intenso, antes da consolidação da salsa nos anos 1970. Embora parte da indústria musical tenha se afastado dele, seus músicos e repertório sobreviveram e houve uma retomada de interesse no século XXI. Seu legado permanece na história do Latin soul e da salsa.",
+              "characteristics": "Ritmos latinos sincopados, padrões de son montuno, piano e percussão afro-cubana combinados com grooves de soul e R&B; letras frequentemente bilíngues e refrões marcantes.",
+              "instruments": "Piano, órgão, baixo, bateria, congas, bongôs, timbales, metais, guitarra elétrica e vozes; as combinações variam conforme o conjunto.",
+              "roots": "Son montuno, mambo, cha-cha-chá, soul afro-americano, rhythm and blues, doo-wop, funk e cultura juvenil latina de Nova York."
+            },
+            "de": {
+              "name": "Boogaloo",
+              "description": "Eine Fusion aus New Yorks Latino-Milieu, die afro-kubanische und karibische Elemente mit Soul und Rhythm and Blues verbindet.",
+              "history": "Latin Boogaloo entstand Mitte der 1960er-Jahre in New York unter jungen puerto-ricanischen, kubanischen und afroamerikanischen Musikern. Es verband Son Montuno und andere karibische Rhythmen mit Soul, Rhythm and Blues, Doo-Wop, Funk und Rock. Diese zweisprachige urbane Ausdrucksform spiegelte Leben und Identität der Latino-Jugend in East Harlem, der South Bronx und Brooklyn wider.",
+              "origin": "New York, besonders East Harlem und die South Bronx, in den Jahren 1965 bis 1968.",
+              "evolution": "Vor der Festigung der Salsa in den 1970er-Jahren erlebte Boogaloo einen kurzen, intensiven Aufschwung. Obwohl Teile der Musikindustrie sich davon abwandten, überlebten Musiker und Repertoire; im 21. Jahrhundert kam es zu einer Wiederentdeckung. Das Erbe bleibt in der Geschichte von Latin Soul und Salsa präsent.",
+              "characteristics": "Synkopierte lateinamerikanische Rhythmen, Son-Montuno-Muster, Klavier und afro-kubanische Perkussion treffen auf Soul- und R&B-Grooves; häufig zweisprachige Texte und eingängige Refrains.",
+              "instruments": "Klavier, Orgel, Bass, Schlagzeug, Congas, Bongos, Timbales, Bläser, E-Gitarre und Gesang; die Besetzungen variieren je nach Ensemble.",
+              "roots": "Son Montuno, Mambo, Cha-Cha-Chá, afroamerikanischer Soul, Rhythm and Blues, Doo-Wop, Funk und die Latino-Jugendkultur New Yorks."
+            }
+          }
         }
       ],
       "subgenres": [
