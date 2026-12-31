@@ -3904,6 +3904,21 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "El konpa, también escrito compas o compas direct, es una música de baile moderna de Haití que se consolidó a mediados de la década de 1950. Su figura fundacional es Nemours Jean-Baptiste, quien en 1955 desarrolló un nuevo formato de orquesta y experimentó con ritmos haitianos, repertorios de baile caribeños y arreglos modernos. El género nació en un contexto de intensa circulación de música cubana y dominicana, grabaciones y vida nocturna urbana.",
+      "evolution": "Desde sus primeras orquestas, el konpa se expandió por Haití y la diáspora haitiana, con cambios en instrumentación, arreglos y producción. Surgieron variantes como compas direct, cadence rampa y estilos modernos que incorporaron guitarra eléctrica, teclados, bajo, batería y producción digital. Sigue siendo una música central en fiestas y bailes haitianos y caribeños.",
+      "characteristics": "Pulso bailable regular, bajo y guitarra con patrones sincopados, percusión y teclados, melodías de metales y voz melódica. El compas privilegia el flujo continuo del baile y el diálogo entre la sección rítmica y la melodía.",
+      "sources": [
+        {
+          "title": "History of Compas Direct",
+          "publisher": "Konpa.info · archivo histórico de compas",
+          "url": "https://www.konpa.info/en/histor"
+        },
+        {
+          "title": "Compas Direct – how did the name come about?",
+          "publisher": "Konpa.info",
+          "url": "https://www.konpa.info/en/compas-direct"
+        }
       ]
     },
     {
@@ -4727,6 +4742,26 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "El tamborito es una tradición panameña de canto, percusión y danza en pareja, con presencia en distintas provincias y variantes regionales como los estilos de Los Santos, Herrera, La Chorrera y Veraguas. Su historia se formó mediante procesos de intercambio entre poblaciones africanas, indígenas y españolas desde el periodo colonial. Las formas locales muestran diferencias de ritmo, baile, instrumentos y vestuario.",
+      "evolution": "El tamborito se transmitió en fiestas, tunas, celebraciones patronales y reuniones comunitarias. Se convirtió en uno de los símbolos musicales nacionales de Panamá y continúa practicándose en versiones regionales y escénicas. Las formas de tambor norte, tambor corrido, rueda y tuna reflejan distintas estructuras de ejecución y participación.",
+      "characteristics": "Una cantalante inicia versos y estribillos, acompañada por caja y tambores; un coro de mujeres responde con canto y palmas. La danza se organiza en pareja y puede realizarse en rueda o en recorridos comunitarios. La instrumentación y el patrón cambian según la región.",
+      "sources": [
+        {
+          "title": "El Canto y Baile de Tamborito",
+          "publisher": "Educa Panamá · Ministerio de Educación",
+          "url": "https://www.educapanama.edu.pa/?q=articulos-educativos%2Farticulos%2Fel-canto-y-baile-de-tamborito"
+        },
+        {
+          "title": "Historia del Tamborito panameño, Capítulo 1",
+          "publisher": "CumbieroPanama · documental",
+          "url": "https://www.youtube.com/watch?v=aLqXLvumjiM"
+        },
+        {
+          "title": "Tamborito",
+          "publisher": "Diccionario histórico de la lengua española · RAE",
+          "url": "https://temporalraeweb.rae.es/dhle/tamborito"
+        }
       ]
     },
     {
@@ -5452,6 +5487,21 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "El chamamé es una expresión musical y de danza del nordeste argentino, especialmente de la provincia de Corrientes y la región guaranítica. Su identidad se formó a partir del encuentro de tradiciones guaraníes, criollas, hispánicas y europeas. La lengua guaraní, la poesía cantada y el sapukay —grito que expresa emoción— son parte importante de su memoria cultural.",
+      "evolution": "En sus primeras formas se utilizaban vihuelas y violines; luego se incorporaron guitarra, armónica, acordeón diatónico, bandoneón y contrabajo. El chamamé se difundió en reuniones familiares, musiqueadas, celebraciones religiosas y festivales, y desarrolló una presencia transfronteriza en Paraguay, Brasil y Uruguay. UNESCO lo inscribió en 2020 como patrimonio cultural inmaterial.",
+      "characteristics": "Danza de abrazo estrecho y movimiento libre, sin coreografía fija; melodías cantadas y ornamentadas, sapukay y repertorio que puede ser festivo, nostálgico o devocional.",
+      "sources": [
+        {
+          "title": "Chamamé",
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+          "url": "https://ich.unesco.org/es/RL/chamame-01600"
+        },
+        {
+          "title": "El Chamamé",
+          "publisher": "UNESCO Archives",
+          "url": "https://www.unesco.org/archives/multimedia/document-4781"
+        }
       ]
     },
     {
@@ -5500,6 +5550,26 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "La guarania fue creada en Asunción, Paraguay, por el músico José Asunción Flores en 1925. Flores transformó una polca paraguaya de tempo rápido en una canción más lenta, melancólica y reflexiva, capaz de expresar experiencias, sentimientos e identidad del pueblo paraguayo. El poeta Manuel Ortiz Guerrero fue un colaborador fundamental en algunas de sus obras más conocidas.",
+      "evolution": "Desde sus primeras composiciones —Jejuí, Arribeño resay e India— la guarania se difundió por Paraguay y la diáspora, incorporando arreglos vocales, instrumentales y sinfónicos. Su uso del guaraní y su relación con la memoria colectiva la convirtieron en símbolo nacional. En 2024 fue inscrita por UNESCO en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad.",
+      "characteristics": "Canción lenta, generalmente en compás de 6/8, con síncopas heredadas de la polca paraguaya, melodías expresivas y letras poéticas en guaraní, español o jopara. Suele acompañarse con guitarra y contrabajo, aunque también se interpreta en conjuntos y orquestas.",
+      "sources": [
+        {
+          "title": "Guarania, sonido del alma paraguaya",
+          "publisher": "Secretaría Nacional de Cultura de Paraguay",
+          "url": "https://cultura.gov.py/2025/09/guarania-sonido-del-alma-paraguaya/"
+        },
+        {
+          "title": "Guarania, sonido del alma paraguaya",
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+          "url": "https://ich.unesco.org/es/RL/guarania-sonido-del-alma-paraguaya-02128"
+        },
+        {
+          "title": "Creación de la Guarania: legado universal de José A. Flores",
+          "publisher": "Agencia IP · Paraguay",
+          "url": "https://www.ip.gov.py/ip/2018/08/27/creacion-de-la-guarania-legado-universal-de-jose-a-flores/"
+        }
       ]
     },
     {
@@ -5547,6 +5617,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La polca paraguaya es una música y danza popular que se desarrolló en Paraguay durante el siglo XIX. Aunque comparte nombre con la polka europea, su ritmo, acentuación y práctica social adquirieron características propias en el contexto paraguayo. La tradición combina elementos criollos, indígenas y europeos y se transmite en español, guaraní y jopara.",
+      "evolution": "Durante el siglo XIX se convirtió en una de las músicas centrales de la vida social paraguaya, con repertorios asociados a celebraciones, bailes y memoria histórica. A partir de ella se desarrollaron variantes como polca canción, polca syryry, polca saraki y galopa. La guarania, creada en 1925 por José Asunción Flores, surgió de una experimentación con el tempo y la forma de la polca.",
+      "characteristics": "Compás de 3/4, tempo generalmente vivo y síncopas que desplazan los acentos hacia tiempos débiles. Puede ser instrumental o cantada, con melodías de arpa y guitarra, violín y otros instrumentos; las letras alternan guaraní y español.",
+      "sources": [
+        {
+          "title": "Polka",
+          "publisher": "Secretaría Nacional de Cultura de Paraguay",
+          "url": "https://cultura.gov.py/2025/09/polka/"
+        },
+        {
+          "title": "Simposio de música paraguaya",
+          "publisher": "Secretaría Nacional de Cultura de Paraguay",
+          "url": "https://www.cultura.gov.py/wp-content/uploads/2019/10/Libro_Simposio_Web.pdf"
         }
       ]
     },
@@ -5621,6 +5706,26 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La milonga rioplatense es una familia musical de Argentina y Uruguay con raíces en el repertorio criollo y gauchesco. Se documenta con claridad desde mediados del siglo XIX y se desarrolló tanto en el ámbito rural como en los suburbios urbanos. Su relación con la payada, el canto improvisado y la guitarra es fundamental; con el tiempo, la milonga urbana también dialogó con el tango.",
+      "evolution": "La milonga campera acompañó el canto de payadores y la improvisación en décimas y otras formas estróficas. Hacia fines del siglo XIX surgieron formas urbanas y bailables en Buenos Aires y Montevideo. En 1931, Sebastián Piana creó la milonga ciudadana, que se incorporó al repertorio de orquestas y salones de tango.",
+      "characteristics": "Patrón rítmico sincopado y flexible, acompañamiento de guitarra, canto narrativo o improvisado y formas poéticas octosilábicas. La milonga campera, la milonga ciudadana y la milonga de baile comparten raíces, pero responden a contextos y usos distintos.",
+      "sources": [
+        {
+          "title": "La milonga folklórica",
+          "publisher": "Uruguay Educa · ANEP",
+          "url": "https://uruguayeduca.anep.edu.uy/recursos/primaria-4o/la-milonga-folklorica"
+        },
+        {
+          "title": "La milonga",
+          "publisher": "Centro de Fotografía de Montevideo",
+          "url": "https://cdf.montevideo.gub.uy/fotosexposicion/8793"
+        },
+        {
+          "title": "Arte de la Payada",
+          "publisher": "Argentina.gob.ar",
+          "url": "https://www.argentina.gob.ar/node/463130"
         }
       ]
     },
@@ -5698,11 +5803,19 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Frevo, performing arts of the Carnival of Recife",
+          "title": "Frevo: arte del espectáculo del carnaval de Recife",
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+          "url": "https://ich.unesco.org/es/RL/frevo-performing-arts-of-the-carnival-of-recife-00603"
+        },
+        {
+          "title": "Las ciudades y el patrimonio vivo",
           "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/en/RL/frevo-performing-arts-of-the-carnival-of-recife-00603"
+          "url": "https://www.unesco.org/es/articles/las-ciudades-y-el-patrimonio-vivo"
         }
-      ]
+      ],
+      "history": "El frevo nació en Recife, Pernambuco, a fines del siglo XIX y comienzos del XX, en el contexto de los carnavales urbanos y las bandas de música. Su desarrollo reúne marchas militares, polca, contradanza, tango brasileño y otros repertorios urbanos. La danza passo se relaciona con la agilidad y los movimientos de capoeira y se convirtió en una expresión popular de creatividad y afirmación cultural.",
+      "evolution": "El frevo se diversificó en frevo de rua, frevo-canção y frevo de bloco, con bandas de metales, orquestas y repertorios vocales. Las asociaciones carnavalescas transmiten música, baile, vestuario y conocimientos de generación en generación. UNESCO lo inscribió en 2012 como patrimonio cultural inmaterial.",
+      "characteristics": "Ritmo rápido, intenso y sincopado; bandas de metales y percusión; baile acrobático con saltos, giros y pasos codificados, frecuentemente acompañado por una pequeña sombrilla de colores."
     },
     {
       "id": "maracatu",
@@ -5757,6 +5870,26 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "Maracatu es una familia de manifestaciones afrobrasileñas de Pernambuco, con dos grandes tradiciones: Maracatu Nação o baque virado y Maracatu Rural o baque solto. El Maracatu Nação se relaciona con las coronaciones de reyes y reinas del Congo organizadas por hermandades negras durante el periodo colonial. Sus naciones y comunidades de Recife y alrededores mantienen una dimensión musical, religiosa, ceremonial y festiva.",
+      "evolution": "Las naciones de maracatu conservaron sus prácticas en barrios populares y en el carnaval de Recife. Sus desfiles articulan cortejo real, personajes simbólicos, tambores y cantos. El Maracatu Rural desarrolló una estética y una instrumentación propias en la Zona da Mata. Ambas tradiciones continúan transformándose a través de comunidades, maestros y nuevos grupos.",
+      "characteristics": "Maracatu Nação: cortejo de una corte real, calungas, toadas y batuque de alfaias, gonguê, taróis, caixas, mineiros y ganzás. Maracatu Rural: presencia de caboclos de lança, instrumentos de viento y percusión, y patrones de baque solto.",
+      "sources": [
+        {
+          "title": "Maracatu Nação",
+          "publisher": "Iphan · Bem Brasileiro",
+          "url": "https://bcr.iphan.gov.br/bens-culturais/maracatu-nacao/"
+        },
+        {
+          "title": "Filme Maracatu Nação",
+          "publisher": "Fundarpe · Secretaria de Cultura de Pernambuco",
+          "url": "https://cms.cultura.pe.gov.br/canal/fundarpe/filme-maracatu-nacao/"
+        },
+        {
+          "title": "Maracatu Nação é eleito Patrimônio Cultural Imaterial da Humanidade",
+          "publisher": "Iphan",
+          "url": "https://www.gov.br/iphan/pt-br/assuntos/noticias/maracatu-nacao-e-eleito-patrimonio-cultural-imaterial-da-humanidade"
         }
       ]
     },
@@ -5844,9 +5977,22 @@ window.OPENPLAY_SOUND_ATLAS = {
         {
           "title": "Carimbó é manifestação cultural transmitida entre gerações nas comunidades do Pará",
           "publisher": "Ministério da Cultura do Brasil",
-          "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/carimbo-e-manifestacao-cultural-transmitida-entre-geracoes-nas-comunidades-do-para/"
+          "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/carimbo-e-manifestacao-cultural-transmitida-entre-geracoes-nas-comunidades-do-para"
+        },
+        {
+          "title": "Carimbó",
+          "publisher": "Fundação Joaquim Nabuco",
+          "url": "https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/carimbo/"
+        },
+        {
+          "title": "Pará – Carimbó",
+          "publisher": "Iphan · iPatrimônio",
+          "url": "https://www.ipatrimonio.org/para-carimbo"
         }
-      ]
+      ],
+      "history": "El carimbó es una manifestación musical, dancística y festiva del estado de Pará, en el norte de Brasil. Sus raíces se formaron a partir de influencias indígenas, africanas e ibéricas, y su nombre deriva del curimbó, tambor que conduce la música. La tradición se mantiene en comunidades rurales y costeras, donde acompaña fiestas, celebraciones religiosas, encuentros familiares y actividades cotidianas.",
+      "evolution": "El carimbó se transmitió entre generaciones y se diversificó en estilos regionales. Durante el siglo XX pasó de ruedas comunitarias a escenarios, grabaciones y festivales, y dio lugar a fusiones con guitarras eléctricas y otros sonidos urbanos. Fue reconocido como patrimonio cultural de Brasil en 2014.",
+      "characteristics": "Ritmo marcado por curimbós, maracas, banjo y, en algunas comunidades, flauta y otros instrumentos. La danza se realiza en pareja, con movimientos circulares, giros y faldas amplias; las canciones suelen hablar del paisaje, el trabajo, la pesca y la vida comunitaria."
     },
     {
       "id": "afoxe",
@@ -5893,6 +6039,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "El afoxé es una manifestación afrobrasileña vinculada al candomblé y a los terreiros de Salvador de Bahía. Sus primeros registros en la ciudad datan de finales del siglo XIX, cuando grupos negros organizados comenzaron a desfilar en el carnaval con cantos, ritmos y símbolos religiosos. A menudo se describe como un candomblé de rua, porque lleva a las calles una dimensión ritual y comunitaria.",
+      "evolution": "Los afoxés atravesaron periodos de represión y regulación de las manifestaciones afrobrasileñas, pero se mantuvieron como espacios de afirmación cultural y religiosa. En el siglo XX se consolidaron como parte central del carnaval de Salvador y de los movimientos de valorización de la cultura negra, con grupos emblemáticos como Filhos de Gandhy.",
+      "characteristics": "Ritmo ijexá, cantos en yoruba y portugués, atabaques, agogô y xequerê; cortejo callejero, indumentaria, estandartes y símbolos asociados a orixás y tradiciones de candomblé.",
+      "sources": [
+        {
+          "title": "Desfile de Afoxés",
+          "publisher": "IPAC · Instituto do Patrimônio Artístico e Cultural da Bahia",
+          "url": "https://www.ba.gov.br/ipac/desfile-de-afoxes"
+        },
+        {
+          "title": "The Difference Orùnmilá Makes: The Past as Project",
+          "publisher": "Cornell University · tesis académica",
+          "url": "https://ecommons.cornell.edu/bitstream/1813/14036/1/Da%20Costa%2C%20Alexandre.pdf"
         }
       ]
     },
@@ -5953,11 +6114,19 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Jongo da Serrinha — Sabedoria ancestral",
-          "publisher": "Jongo da Serrinha",
-          "url": "https://jongodaserrinha.org/"
+          "title": "Jongo no Sudeste",
+          "publisher": "Iphan · Bem Brasileiro",
+          "url": "https://bcr.iphan.gov.br/bens-culturais/jongo-no-sudeste/"
+        },
+        {
+          "title": "Jongo no Sudeste",
+          "publisher": "Biblioteca Digital do Iphan",
+          "url": "https://bibliotecadigital.iphan.gov.br/items/5401163f-dfca-47ee-ac7f-2d45ee4d4a90"
         }
-      ]
+      ],
+      "history": "El jongo, también conocido como caxambu, tambu o batuque según la comunidad, es una expresión afrobrasileña del sudeste de Brasil. Se consolidó entre poblaciones africanas de origen bantú y sus descendientes que trabajaban en las plantaciones de café y caña de azúcar, especialmente en el Vale do Paraíba. Sus cantos, llamados pontos, podían comunicar mensajes cifrados, preservar memoria y expresar resistencia en contextos de esclavitud.",
+      "evolution": "El jongo se transmitió en patios, comunidades rurales y periferias urbanas de Río de Janeiro, São Paulo, Minas Gerais y Espírito Santo. Familias y comunidades mantuvieron la práctica, que fue reconocida por Iphan en 2005 como patrimonio cultural inmaterial. Hoy convive con iniciativas comunitarias, educativas y festivales de salvaguardia.",
+      "characteristics": "Roda de baile, tambores, canto responsorial y puntos improvisados o tradicionales. Los tambores caxambu y candongueiro, las palmas y la danza colectiva articulan una práctica que reúne música, poesía, espiritualidad y memoria."
     },
     {
       "id": "coco",
@@ -6018,11 +6187,19 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Iphan aprova registro dos Cocos do Nordeste",
-          "publisher": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN)",
-          "url": "https://www.gov.br/iphan/pt-br/assuntos/noticias/iphan-aprova-registro"
+          "title": "Coco (Dança)",
+          "publisher": "Fundação Joaquim Nabuco",
+          "url": "https://pesquisaescolar.fundaj.gov.br/pt-br/artigo/coco-danca/"
+        },
+        {
+          "title": "Coco de roda e manifestações populares de Pernambuco",
+          "publisher": "Secretaria de Cultura de Pernambuco",
+          "url": "https://www.cultura.pe.gov.br/wp-content/uploads/2025/10/anexo-17-b-conceitos-deste-edital-ciclo-junino-11.pdf"
         }
-      ]
+      ],
+      "history": "Coco es una familia de músicas, cantos y danzas populares del Norte y Nordeste de Brasil, especialmente de Pernambuco, Alagoas y Paraíba. Su origen es objeto de debate: algunas investigaciones lo relacionan con cantos de trabajadores que rompían cocos o trabajaban en ingenios, mientras otras sitúan su desarrollo en comunidades costeras. En todos los casos, la tradición está vinculada a prácticas afrobrasileñas, trabajo colectivo, celebración y sociabilidad.",
+      "evolution": "El coco se diversificó en formas como coco de roda, coco de embolada, samba de coco, coco de umbigada y coco de toré. Se transmite en ruedas comunitarias, fiestas juninas y celebraciones locales. En las últimas décadas, maestros, grupos y políticas de patrimonio han impulsado su documentación y reconocimiento.",
+      "characteristics": "Canto de llamada y respuesta, poesía y rima, improvisación, palmas, zapateado y danza en rueda o filas. Puede acompañarse con ganzá, pandeiro, zabumba, bumbo, zambê, caja y otros tambores; las formas regionales presentan diferencias propias."
     },
     {
       "id": "ciranda",
@@ -6069,6 +6246,21 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La ciranda es una manifestación musical y de danza colectiva del litoral de Pernambuco, especialmente de Olinda e Ilha de Itamaracá. Se caracteriza por una gran rueda de participantes que bailan tomados de las manos mientras cantan versos y refranes. Aunque hay diversas interpretaciones sobre el origen del nombre y de la práctica, su historia está ligada a la sociabilidad popular de las comunidades costeras y a la participación intergeneracional.",
+      "evolution": "La ciranda pasó de reuniones comunitarias y celebraciones locales a festivales y escenarios, sin perder su carácter participativo. Lia de Itamaracá se convirtió en una de sus grandes embajadoras y contribuyó a su difusión nacional e internacional. En la actualidad, la tradición se mantiene en ruedas de barrio, fiestas y proyectos culturales.",
+      "characteristics": "Ritmo cadenciado y repetitivo, canto liderado por mestre o mestra, estribillos colectivos y danza circular. Se acompaña con bombo, ganzá, tarol y otros instrumentos de percusión; la rueda puede crecer con la llegada de nuevos participantes.",
+      "sources": [
+        {
+          "title": "Ciranda",
+          "publisher": "IPCI Maceió · Inventário do Patrimônio Cultural Imaterial",
+          "url": "https://ipcimaceio.com.br/bens_culturais/ciranda/"
+        },
+        {
+          "title": "Ciranda",
+          "publisher": "Fundação Joaquim Nabuco",
+          "url": "https://pesquisaescolar.fundaj.gov.br/es/artigo/ciranda/"
         }
       ]
     },
@@ -6117,6 +6309,26 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "La tonada chilena es una familia de canciones folclóricas, especialmente vinculada al valle central y a las comunidades campesinas. Sus antecedentes se relacionan con formas arábigo-andaluzas y con la canción hispánica, transformadas en América. A diferencia de la cueca, la tonada suele ser una canción para escuchar y cantar, aunque puede acompañar celebraciones y bailes sociales.",
+      "evolution": "Durante el siglo XIX y comienzos del XX, la tonada se practicó en casas de canto, serenatas, rodeos, fiestas y celebraciones religiosas. En la primera mitad del siglo XX pasó con fuerza a la radio y a conjuntos urbanos, incluyendo grupos masculinos de música típica. La tradición de las cantoras campesinas y sus repertorios continúa siendo central para su memoria.",
+      "characteristics": "Canción estrófica, a una o dos voces, con cuartetas octosílabas y alternancia de patrones binarios y ternarios. La guitarra y el arpa son acompañamientos tradicionales; también se incorporan piano, acordeón y otros instrumentos. Según su función puede ser esquinazo, parabién, romance, glosa o villancico.",
+      "sources": [
+        {
+          "title": "Tonadas",
+          "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
+          "url": "https://www.memoriachilena.gob.cl/602/w3-article-91943.html"
+        },
+        {
+          "title": "La tonada",
+          "publisher": "Música de Chile",
+          "url": "https://www.musicadechile.org/biblioteca/historia-de-la-musica-en-Chile/5"
+        },
+        {
+          "title": "The Tonada in Central Chile",
+          "publisher": "CANTALAR · José Ortiz Sepúlveda",
+          "url": "https://www.youtube.com/watch?v=cWk9o5d17IE"
         }
       ]
     },
@@ -6236,6 +6448,26 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "El tambor de crioula es una manifestación afrobrasileña del estado de Maranhão que reúne percusión, canto y danza en rueda. Sus raíces se remontan al periodo colonial y a las comunidades africanas y afrodescendientes que desarrollaron prácticas de celebración, espiritualidad y resistencia. En muchas comunidades se vincula a la devoción a São Benedito y a las fiestas religiosas y populares.",
+      "evolution": "La tradición se extendió por Maranhão y desarrolló diferentes sotaques o estilos de ejecución. Se transmite oralmente en grupos y familias, con aprendizaje por observación y participación. Iphan la reconoció como patrimonio cultural de Brasil en 2007, y las acciones de salvaguardia han documentado repertorios, instrumentos, maestros y comunidades.",
+      "characteristics": "Tres tambores artesanales con funciones y registros diferentes, canto de toadas en diálogo entre solista y coro y danza de las coreiras. La umbigada o punga es un gesto central que invita a otra bailadora a entrar en la rueda. Los patrones cambian según el sotaque.",
+      "sources": [
+        {
+          "title": "Tambor de Crioula do Maranhão",
+          "publisher": "Iphan · Bem Brasileiro",
+          "url": "https://bcr.iphan.gov.br/bens-culturais/tambor-de-crioula-do-maranhao/"
+        },
+        {
+          "title": "Registro do Tambor de crioula do Maranhão como Patrimônio Cultural do Brasil",
+          "publisher": "Iphan",
+          "url": "https://bcr.iphan.gov.br/acoes-de-salvaguarda/registro-do-tambor-de-crioula-do-maranhao-como-patrimonio-cultural-do-brasil/"
+        },
+        {
+          "title": "Tambor de Crioula: 1979",
+          "publisher": "Iphan",
+          "url": "https://bcr.iphan.gov.br/bibliografias/tambor-de-crioula-1979/"
         }
       ]
     }
