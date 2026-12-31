@@ -2819,10 +2819,10 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "La gloria eres tú",
-              "artist": "José Antonio Méndez",
-              "youtubeId": "3HIw4NfyVGM",
-              "sourceUrl": "https://www.youtube.com/watch?v=3HIw4NfyVGM",
-              "source": "José Antonio Méndez · bolero filin",
+              "artist": "Indira Román y Raymundo «Nene» Fernández",
+              "youtubeId": "AdzhQ5TBVYM",
+              "sourceUrl": "https://www.youtube.com/watch?v=AdzhQ5TBVYM",
+              "source": "Nene · Official Artist Channel · interpretación de La gloria eres tú, composición de José Antonio Méndez",
               "language": "es"
             },
             {
