@@ -939,12 +939,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "Acid",
+              "title": "Cocinando",
               "artist": "Ray Barretto",
-              "channel": "Fania Records · Oficial",
-              "youtubeId": "Mhq5cmJG61Y",
-              "source": "Video oficial · álbum Acid (1968).",
-              "sourceUrl": "https://www.youtube.com/watch?v=Mhq5cmJG61Y",
+              "channel": "Ray Barretto - Topic",
+              "youtubeId": "bazUiXXmk64",
+              "source": "Grabación de Ray Barretto y Fania All Stars, del álbum Que Viva la Música.",
+              "sourceUrl": "https://www.youtube.com/watch?v=bazUiXXmk64",
               "language": "es"
             },
             {
@@ -2750,13 +2750,13 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             },
             {
-              "title": "Joropo in Venezuela",
-              "channel": "UNESCO",
-              "youtubeId": "BtIM5YLJ9gs",
-              "source": "Video oficial de UNESCO sobre el joropo venezolano.",
-              "sourceUrl": "https://www.youtube.com/watch?v=BtIM5YLJ9gs",
+              "title": "Joropo Llanero: El Arpa",
+              "channel": "keylamus",
+              "youtubeId": "ROS2IAEkGMg",
+              "source": "Registro de campo de música llanera y arpa tradicional.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ROS2IAEkGMg",
               "language": "en",
-              "artist": "Tradición del joropo venezolano"
+              "artist": "Músicos llaneros de Venezuela"
             }
           ],
           "curationStatus": "curated"
@@ -3490,12 +3490,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Marimba tradicional. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Marimba music and traditional chants from Colombia's South Pacific region",
-              "channel": "UNESCO",
-              "youtubeId": "U545QuH5264",
-              "source": "UNESCO explica el arrullo como ritual de adoración a los santos, dirigido por mujeres y acompañado por cantos y tambores.",
-              "sourceUrl": "https://www.youtube.com/watch?v=U545QuH5264",
-              "language": "en"
+              "title": "Los arrullos del Pacífico acarician el alma",
+              "channel": "Alcaldía de Cali",
+              "youtubeId": "L322siLwK_o",
+              "source": "Registro audiovisual de cantoras del Pacífico colombiano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=L322siLwK_o",
+              "language": "en",
+              "artist": "Cantoras del Pacífico"
             }
           ],
           "curationStatus": "curated"
@@ -3507,12 +3508,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Marimba tradicional. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Marimba music and traditional chants from Colombia's South Pacific region",
-              "channel": "UNESCO",
-              "youtubeId": "U545QuH5264",
-              "source": "UNESCO documenta el currulao o danza de marimba como celebración festiva de comunidades afrodescendientes del Pacífico.",
-              "sourceUrl": "https://www.youtube.com/watch?v=U545QuH5264",
-              "language": "en"
+              "title": "Cantadoras del Pacífico — Colombian Currulao Music",
+              "channel": "Smithsonian Folklife",
+              "youtubeId": "7iT4LghYzp8",
+              "source": "Presentación de Cantadoras del Pacífico en el Smithsonian Folklife Festival.",
+              "sourceUrl": "https://www.youtube.com/watch?v=7iT4LghYzp8",
+              "language": "en",
+              "artist": "Cantadoras del Pacífico"
             }
           ],
           "curationStatus": "curated"
@@ -3942,13 +3944,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Variante del punto cubano basada en una melodía de compás estable. Puede presentarse en clave o cruzado y sostiene el canto de décimas aprendidas o improvisadas.",
           "videos": [
             {
-              "title": "El Indio Naborí — Cuba (Punto cubano)",
-              "channel": "VintageMusicFm",
-              "youtubeId": "8IfeWdzF7DE",
-              "source": "Grabación de punto cubano documentada en material académico sobre la décima.",
-              "sourceUrl": "https://www.youtube.com/watch?v=8IfeWdzF7DE",
+              "title": "Tonada Espirituana",
+              "channel": "La Canturía - Topic",
+              "youtubeId": "1u77U6fLiLo",
+              "source": "Ejemplo de tonada espirituana, modalidad de punto fijo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=1u77U6fLiLo",
               "language": "es",
-              "artist": "El Indio Naborí"
+              "artist": "La Canturía"
             }
           ],
           "curationStatus": "curated",
@@ -4272,12 +4274,13 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Masón es uno de los estilos de canto y danza de la Tumba Francesa cubana. Su carácter paródico dialoga históricamente con los bailes de salón franceses, dentro de una tradición afrohaitiana desarrollada en Cuba.",
           "videos": [
             {
-              "title": "La Tumba Francesa",
-              "channel": "UNESCO",
-              "youtubeId": "wJlzsXOsg6A",
-              "source": "UNESCO · La descripción identifica el masón como uno de los estilos vivos.",
-              "sourceUrl": "https://www.youtube.com/watch?v=wJlzsXOsg6A",
-              "language": "en"
+              "title": "Tumba francesa — masón / yubá / frente (Guantánamo, 2016)",
+              "channel": "D Ritmacuba",
+              "youtubeId": "zT-agQYBUL8",
+              "source": "Registro de campo de la tradición de Tumba Francesa en Guantánamo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=zT-agQYBUL8",
+              "language": "en",
+              "artist": "Conjunto de Tumba Francesa de Guantánamo"
             }
           ],
           "curationStatus": "curated",
