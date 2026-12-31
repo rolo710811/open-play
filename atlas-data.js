@@ -9307,6 +9307,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=_zSe2zIxgJc",
               "language": "es",
               "artist": "Bovea y sus Vallenatos"
+            },
+            {
+              "title": "La Gota Fría — Video oficial",
+              "artist": "Carlos Vives",
+              "channel": "Carlos Vives",
+              "youtubeId": "Nmb80HXWsFQ",
+              "source": "Canal oficial del artista; versión de un clásico vallenato de aire paseo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Nmb80HXWsFQ",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -9463,6 +9472,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=9j3oCUtylw4",
               "language": "es",
               "artist": "Carlos Vives y Juancho Polo Valencia"
+            },
+            {
+              "title": "Alicia Adorada — Video letra",
+              "artist": "Los Embajadores Vallenatos",
+              "channel": "Discos Fuentes Edimusica",
+              "youtubeId": "KZDDaAy88DM",
+              "source": "Canal verificado de Discos Fuentes; la descripción identifica la obra como son vallenato.",
+              "sourceUrl": "https://www.youtube.com/watch?v=KZDDaAy88DM",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
