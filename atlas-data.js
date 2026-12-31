@@ -128,10 +128,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Patricia",
-              "artist": "Pérez Prado",
+              "artist": "Pérez Prado y Su Orquesta",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Patricia%20P%C3%A9rez%20Prado"
+              "sourceUrl": "https://www.youtube.com/watch?v=pJAXpHpMoEY",
+              "youtubeId": "pJAXpHpMoEY"
             },
             {
               "title": "Mambo No. 5",
@@ -340,7 +341,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Joe Quijano",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Vuelvo%20a%20vivir%2C%20vuelvo%20a%20cantar%20Joe%20Quijano"
+              "sourceUrl": "https://www.youtube.com/watch?v=HHn6GSkxCig",
+              "youtubeId": "HHn6GSkxCig"
             },
             {
               "title": "No hace falta papel",
