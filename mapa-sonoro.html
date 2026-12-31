@@ -210,7 +210,7 @@ function drawGraph(list){
    const label=svgEl("text",{x:p.x,y:p.y+45,class:"atlas-node-label"},node);label.textContent=g.name;
    node.addEventListener("mouseenter",()=>highlightGraph(g.id));node.addEventListener("focus",()=>highlightGraph(g.id));
    node.addEventListener("mouseleave",clearGraphHighlight);node.addEventListener("blur",clearGraphHighlight);
-   const select=()=>{active=g.id;render()};
+   const select=()=>{window.location.href="genero.html?g="+encodeURIComponent(g.id)};
    node.addEventListener("click",select);node.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();select()}});
  });
  graphTransform();
