@@ -3886,7 +3886,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "marimba-de-chonta",
           "name": "Marimba de chonta",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Marimba tradicional. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Tradición musical del Pacífico sur basada en la marimba de chonta, instrumento de láminas de palma con resonadores, y en repertorios afrodescendientes.",
           "videos": [
             {
               "title": "Marimba music, traditional chants and dances",
@@ -3897,13 +3897,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=MIS71R5rOsk"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La marimba de chonta es el eje de un complejo musical y ritual de comunidades afrodescendientes de Colombia y Esmeraldas, Ecuador. Su construcción, afinación y ejecución se transmiten entre familias y maestros, y se integra a fiestas, arrullos, currulaos y celebraciones comunitarias.",
+          "origin": "Pacífico sur de Colombia y provincia de Esmeraldas, Ecuador.",
+          "evolution": "La tradición se ha mantenido en comunidades rurales y se ha difundido mediante festivales, grupos de marimba y proyectos de salvaguardia. La inscripción de UNESCO en 2015 reconoció el carácter compartido de las músicas, cantos y danzas de esta región.",
+          "characteristics": "Melodías entrelazadas en marimba, patrones de percusión, canto responsorial y repertorio que varía entre currulao, juga, bunde y arrullo.",
+          "instruments": "Marimba de chonta, cununos, bombo, guasá y voces.",
+          "roots": "Tradiciones musicales afro-pacíficas, herencias africanas, memoria comunitaria y prácticas rituales y festivas.",
+          "sources": [
+            {
+              "title": "Marimba music and traditional chants and dances from Colombia’s South Pacific region and Esmeraldas Province of Ecuador",
+              "publisher": "UNESCO · Intangible Cultural Heritage",
+              "url": "https://ich.unesco.org/en/RL/marimba-music-traditional-chants-and-dances-from-the-colombia-south-pacific-region-and-esmeraldas-province-of-ecuador-01099"
+            }
+          ]
         },
         {
           "id": "arrullo-del-pacifico",
           "name": "Arrullo del Pacífico",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Marimba tradicional. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Cantos devocionales y comunitarios del Pacífico sur, interpretados por cantadoras y coros en celebraciones religiosas y rituales.",
           "videos": [
             {
               "title": "Los arrullos del Pacífico acarician el alma",
@@ -3915,13 +3928,26 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Cantoras del Pacífico"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El arrullo del Pacífico es una práctica vocal de comunidades afrodescendientes que acompaña novenas, fiestas patronales, celebraciones del Niño Dios y otros momentos del calendario comunitario. Las cantadoras guían los versos y el coro responde, transmitiendo memoria, fe y repertorios familiares.",
+          "origin": "Comunidades afrodescendientes de los departamentos de Cauca, Nariño y Valle del Cauca, y de Esmeraldas en Ecuador.",
+          "evolution": "Los arrullos se han transmitido de manera oral, principalmente por mujeres cantadoras. En décadas recientes han sido documentados y difundidos por grupos de marimba y proyectos de patrimonio, manteniendo su función religiosa y comunitaria.",
+          "characteristics": "Canto líder y respuesta coral, versos repetidos, melodías modales y percusión discreta; el foco está en la voz colectiva y el sentido devocional.",
+          "instruments": "Voces, guasá, cununos, bombo y, en algunas comunidades, marimba.",
+          "roots": "Cantos afro-pacíficos, devoción popular católica, tradición oral y prácticas comunitarias de celebración y duelo.",
+          "sources": [
+            {
+              "title": "Marimba music and traditional chants and dances from Colombia’s South Pacific region and Esmeraldas Province of Ecuador",
+              "publisher": "UNESCO · Intangible Cultural Heritage",
+              "url": "https://ich.unesco.org/en/RL/marimba-music-traditional-chants-and-dances-from-the-colombia-south-pacific-region-and-esmeraldas-province-of-ecuador-01099"
+            }
+          ]
         },
         {
           "id": "currulao-de-marimba",
           "name": "Currulao de marimba",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Marimba tradicional. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma del currulao en la que la marimba de chonta conduce el tejido melódico y rítmico junto con tambores, guasá y voces.",
           "videos": [
             {
               "title": "Cantadoras del Pacífico — Colombian Currulao Music",
@@ -3933,7 +3959,20 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Cantadoras del Pacífico"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El currulao de marimba representa una de las formas más conocidas del complejo musical del Pacífico sur. Su repertorio articula la marimba, los cununos, el bombo y el guasá con canto responsorial y baile de pareja, y se transmite en fiestas y reuniones comunitarias.",
+          "origin": "Pacífico sur colombiano y Esmeraldas, Ecuador.",
+          "evolution": "La práctica pasó de celebraciones comunitarias a festivales y escenarios nacionales e internacionales. Grupos tradicionales y jóvenes marimberos han ampliado arreglos y formatos, mientras comunidades mantienen las técnicas de construcción y ejecución.",
+          "characteristics": "Patrones de marimba repetitivos, respuestas melódicas, canto solista y coro, percusión complementaria y baile de pareja.",
+          "instruments": "Marimba de chonta, cununos macho y hembra, bombo, guasá y voces.",
+          "roots": "Currulao afro-pacífico, tradiciones de marimba, cantos responsoriales y memoria comunitaria.",
+          "sources": [
+            {
+              "title": "Marimba music and traditional chants and dances from Colombia’s South Pacific region and Esmeraldas Province of Ecuador",
+              "publisher": "UNESCO · Intangible Cultural Heritage",
+              "url": "https://ich.unesco.org/en/RL/marimba-music-traditional-chants-and-dances-from-the-colombia-south-pacific-region-and-esmeraldas-province-of-ecuador-01099"
+            }
+          ]
         }
       ],
       "sources": [
@@ -3963,7 +4002,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "sica",
           "name": "Sicá",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Bomba puertorriqueña. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Uno de los patrones rítmicos tradicionales de la bomba puertorriqueña, en el que el tambor primo responde al movimiento del bailador.",
           "videos": [
             {
               "title": "Aprende el Sicá — Bomba puertorriqueña",
@@ -3982,7 +4021,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El sicá es uno de los ritmos más difundidos de la bomba puertorriqueña. Se reconoce por un patrón marcado que permite el diálogo entre el subidor y la persona que baila, quien improvisa movimientos y acentos que el tambor responde.",
+          "origin": "Comunidades afroboricuas de Puerto Rico, con fuerte presencia histórica en Loíza, Santurce y Ponce.",
+          "evolution": "El sicá se transmitió en bateyes y celebraciones comunitarias y hoy se enseña en talleres, encuentros y presentaciones de bomba. Los grupos contemporáneos lo interpretan en formatos tradicionales y escénicos.",
+          "characteristics": "Pulso binario, patrón de buleador y repiques del primo, llamada y respuesta y baile de pareja o individual en el batey.",
+          "instruments": "Barriles de bomba primo/subidor y buleador, cuá, maracas y voces.",
+          "roots": "Tradiciones afro-puertorriqueñas, prácticas de tambor africanas y caribeñas y cultura comunitaria de batey.",
+          "sources": [
+            {
+              "title": "Puerto Rican Bomba and Plena: Shared Traditions — Distinct Rhythms",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/puerto-rican-bomba-plena-shared-traditions-distinct-rhythms/latin-world/music/article/smithsonian"
+            },
+            {
+              "title": "Bomba and Plena",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/latino-music-in-the-usa/puerto-ricans/bomba-plena"
+            }
+          ]
         },
         {
           "id": "yuba",
@@ -4032,7 +4089,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "holande",
           "name": "Holandé",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Bomba puertorriqueña. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Ritmo de bomba de carácter pausado y solemne, asociado a una tradición de baile y canto con fraseo amplio.",
           "videos": [
             {
               "title": "Bomba puertorriqueña — Ritmo Holandé",
@@ -4051,7 +4108,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El holandé forma parte de los ritmos históricos de bomba. Su carácter más reposado permite un diálogo expresivo entre el tambor primo y la bailadora o el bailador, con espacio para frases y movimientos de mayor amplitud.",
+          "origin": "Puerto Rico, dentro de las comunidades afroboricuas que preservan los repertorios de bomba.",
+          "evolution": "El holandé se ha conservado mediante transmisión comunitaria y enseñanza de maestros de bomba. Su presencia en talleres y presentaciones ayuda a mantener la diversidad de ritmos regionales frente a la difusión de unos pocos patrones más conocidos.",
+          "characteristics": "Tempo moderado, fraseo amplio, diálogo entre tambor y baile y patrones de percusión diferenciados de sicá y yubá.",
+          "instruments": "Barriles de bomba, primo y buleador, cuá, maracas y voces.",
+          "roots": "Tradiciones afro-puertorriqueñas, repertorios de batey y prácticas comunitarias de tambor y danza.",
+          "sources": [
+            {
+              "title": "Puerto Rican Bomba and Plena: Shared Traditions — Distinct Rhythms",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/puerto-rican-bomba-plena-shared-traditions-distinct-rhythms/latin-world/music/article/smithsonian"
+            },
+            {
+              "title": "Bomba and Plena",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/latino-music-in-the-usa/puerto-ricans/bomba-plena"
+            }
+          ]
         },
         {
           "id": "bomba-tradicional",
@@ -4200,7 +4275,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "plena-moderna",
           "name": "Plena moderna",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Plena. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Desarrollo contemporáneo de la plena puertorriqueña, con arreglos ampliados y diálogo con salsa, jazz y músicas populares urbanas.",
           "videos": [
             {
               "title": "Que Bonita Bandera — Plena Libre",
@@ -4211,7 +4286,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La plena moderna conserva la función narrativa y el canto responsorial de la tradición, pero amplía la instrumentación y los arreglos. Desde mediados del siglo XX, músicos y conjuntos incorporaron bajo, piano, metales y percusión adicional, adaptando la plena a escenarios, grabaciones y bailes urbanos.",
+          "origin": "Puerto Rico, especialmente Ponce, San Juan y comunidades de la diáspora en Nueva York.",
+          "evolution": "La plena moderna se desarrolló en diálogo con la salsa, el jazz latino y las orquestas tropicales. Grupos como Viento de Agua y Plena Libre han renovado el repertorio y promovido nuevas composiciones.",
+          "characteristics": "Panderetas y güiro mantienen el patrón de plena, mientras bajo, piano, metales y arreglos vocales amplían el sonido. Las letras continúan relatando sucesos y experiencias sociales.",
+          "instruments": "Panderetas, güiro, bajo, piano, congas, timbales, metales y voces.",
+          "roots": "Plena tradicional, bomba, son cubano, salsa y música popular puertorriqueña.",
+          "sources": [
+            {
+              "title": "Plena, the People’s Newspaper",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/plena-peoples-newspaper-puerto-rican-classroom/music/tools-for-teaching/smithsonian"
+            },
+            {
+              "title": "Puerto Rican Bomba and Plena: Shared Traditions — Distinct Rhythms",
+              "publisher": "Smithsonian Folkways",
+              "url": "https://folkways.si.edu/puerto-rican-bomba-plena-shared-traditions-distinct-rhythms/latin-world/music/article/smithsonian"
+            }
+          ]
         }
       ],
       "history": "La plena puertorriqueña se desarrolló a comienzos del siglo XX, especialmente en el sur de la isla y en barrios obreros de Ponce. Sus canciones narran sucesos, comentan la actualidad, satirizan a figuras públicas y transmiten noticias y experiencias de la comunidad. Por esa función se la conoce como «el periódico del pueblo». Sus raíces afrocaribeñas reflejan las relaciones entre Puerto Rico y otras islas del Caribe.",
@@ -4246,7 +4339,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "konpa-direk",
           "name": "Konpa dirèk",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Konpa / Compas. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma fundacional del konpa haitiano creada por Nemours Jean-Baptiste en la década de 1950, con patrón rítmico regular y formato de orquesta moderna.",
           "videos": [
             {
               "title": "Gemini All Stars — Mariage d’intérêts",
@@ -4265,13 +4358,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "fr"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El konpa dirèk surgió cuando Nemours Jean-Baptiste formó su propia orquesta en 1955 y desarrolló un patrón de baile que combinaba ritmos haitianos con arreglos modernos y referencias caribeñas. La primera grabación asociada al estilo apareció en 1957 y el término compas direct se difundió a partir de 1958.",
+          "origin": "Puerto Príncipe, Haití, en clubes y salones de baile de mediados de los años cincuenta.",
+          "evolution": "El konpa dirèk se expandió por Haití y las Antillas y dio origen a diferentes escuelas de orquesta y arreglos. Las formaciones incorporaron guitarras eléctricas, teclados, bajo, batería y metales, y el término evolucionó hacia la forma escrita konpa.",
+          "characteristics": "Pulso de baile continuo, bajo sincopado, guitarras y teclados entrelazados, percusión regular y melodías vocales y de metales.",
+          "instruments": "Guitarra eléctrica, bajo, teclados, batería, congas, tambor y metales según el conjunto.",
+          "roots": "Músicas haitianas de baile, twoubadou, ritmos caribeños y orquestas de salón de los años cincuenta.",
+          "sources": [
+            {
+              "title": "History of Compas Direct",
+              "publisher": "Konpa.info · archivo histórico de compas",
+              "url": "https://www.konpa.info/en/histor"
+            },
+            {
+              "title": "Compas Direct – how did the name come about?",
+              "publisher": "Konpa.info",
+              "url": "https://www.konpa.info/en/compas-direct"
+            }
+          ]
         },
         {
           "id": "mini-jazz",
           "name": "Mini-jazz",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Konpa / Compas. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Formato de conjunto haitiano de pequeño tamaño que desarrolló una versión más eléctrica y juvenil del konpa durante los años sesenta.",
           "videos": [
             {
               "title": "Haiti & Shleu Shleu — Mini Jazz",
@@ -4282,7 +4393,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "fr"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El mini-jazz surgió en Haití durante los años sesenta, cuando pequeños conjuntos juveniles adaptaron el konpa a formatos compactos con guitarras eléctricas, bajo, batería y voces. Su sonido reflejó la vida urbana, las bandas de barrio y la circulación de música popular caribeña.",
+          "origin": "Puerto Príncipe y otras ciudades haitianas durante la década de 1960.",
+          "evolution": "Los mini-jazz evolucionaron hacia conjuntos de mayor tamaño y ayudaron a modernizar el konpa, incorporando influencias de rock, funk y músicas antillanas. Varias agrupaciones se convirtieron en referentes de la escena haitiana y de la diáspora.",
+          "characteristics": "Conjunto eléctrico, riffs de guitarra, bajo marcado, batería, teclados y melodías bailables; el formato es más compacto que las grandes orquestas de konpa.",
+          "instruments": "Guitarra eléctrica, bajo, batería, teclados, voz y, según la banda, metales.",
+          "roots": "Konpa dirèk, twoubadou, rock, funk y música popular antillana.",
+          "sources": [
+            {
+              "title": "History of Compas Direct",
+              "publisher": "Konpa.info · archivo histórico de compas",
+              "url": "https://www.konpa.info/en/histor"
+            },
+            {
+              "title": "Compas Direct – how did the name come about?",
+              "publisher": "Konpa.info",
+              "url": "https://www.konpa.info/en/compas-direct"
+            }
+          ]
         }
       ],
       "history": "El konpa, también escrito compas o compas direct, es una música de baile moderna de Haití que se consolidó a mediados de la década de 1950. Su figura fundacional es Nemours Jean-Baptiste, quien en 1955 desarrolló un nuevo formato de orquesta y experimentó con ritmos haitianos, repertorios de baile caribeños y arreglos modernos. El género nació en un contexto de intensa circulación de música cubana y dominicana, grabaciones y vida nocturna urbana.",
@@ -4317,7 +4446,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "meringue-lente",
           "name": "Méringue lente",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Méringue haitiana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Modalidad lenta y elegante de la méringue haitiana, asociada a bailes de salón y conjuntos de piano y cuerdas.",
           "videos": [
             {
               "title": "Haïtí Chérie",
@@ -4329,13 +4458,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Ti Band L'avenir"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La méringue lente se desarrolló como una forma pausada de la música de baile haitiana, apropiada para salones y espacios sociales donde el baile de pareja y la melodía ocupaban el centro. Sus repertorios se relacionaron con músicos de piano, cuerdas y orquestas de salón.",
+          "origin": "Haití, especialmente salones urbanos y espacios de baile de Puerto Príncipe.",
+          "evolution": "La méringue lente convivió con formas más rápidas y con la música de conjuntos populares. Las grabaciones de mediados del siglo XX documentan su diversidad de arreglos y su diálogo con otros estilos caribeños.",
+          "characteristics": "Tempo lento, melodías amplias, fraseo elegante y baile de pareja; la instrumentación puede ser de cámara o de pequeña orquesta.",
+          "instruments": "Piano, violines, guitarra, contrabajo, percusión ligera y voz.",
+          "roots": "Danzas de salón haitianas, karabinyè, tradiciones afrocaribeñas y música criolla.",
+          "sources": [
+            {
+              "title": "Meringues with the Jazz Majestic Orchestra",
+              "publisher": "Smithsonian Folkways · Harold Courlander",
+              "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW06808.pdf"
+            },
+            {
+              "title": "Haití – Músicas latinoamericanas",
+              "publisher": "Universidad de los Andes",
+              "url": "https://blogs.uniandes.edu.co/musicas-latinoamericanas/2025/02/26/__trashed/"
+            }
+          ]
         },
         {
           "id": "meringue-carnavalesca",
           "name": "Méringue carnavalesca",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Méringue haitiana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma festiva de la méringue haitiana interpretada en celebraciones populares y contextos carnavalescos.",
           "videos": [
             {
               "title": "Barikad Crew — Tann Jou Pa w! (Kanaval 2017)",
@@ -4346,7 +4493,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "ht"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La méringue carnavalesca reúne canciones y patrones de baile asociados a fiestas públicas, celebraciones y repertorios populares. Sus textos pueden comentar la actualidad, la vida social y las figuras públicas, manteniendo el carácter participativo de la música haitiana.",
+          "origin": "Haití, en fiestas urbanas y rurales y celebraciones de carnaval.",
+          "evolution": "La méringue festiva circuló en bandas, conjuntos de baile y grabaciones, adaptando instrumentaciones según el contexto. Durante el siglo XX dialogó con el jazz, la música cubana y otros ritmos antillanos.",
+          "characteristics": "Tempo más vivo que la méringue lente, melodías pegadizas, ritmo de baile, coros y arreglos de conjunto.",
+          "instruments": "Percusión, guitarra, piano, metales, cuerdas y voces, según la agrupación.",
+          "roots": "Méringue haitiana, danzas populares caribeñas y tradiciones festivas urbanas.",
+          "sources": [
+            {
+              "title": "Meringues with the Jazz Majestic Orchestra",
+              "publisher": "Smithsonian Folkways · Harold Courlander",
+              "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW06808.pdf"
+            },
+            {
+              "title": "Haití – Músicas latinoamericanas",
+              "publisher": "Universidad de los Andes",
+              "url": "https://blogs.uniandes.edu.co/musicas-latinoamericanas/2025/02/26/__trashed/"
+            }
+          ]
         }
       ],
       "history": "La méringue haitiana es una tradición musical y de baile de pareja desarrollada en Haití durante los siglos XIX y XX. Sus antecedentes se relacionan con danzas de salón europeas transformadas por músicos afrodescendientes y con expresiones locales como el karabinyè. Ha circulado en fiestas rurales, salones, bares populares, celebraciones urbanas y espacios de élite. No debe confundirse con el merengue dominicano, aunque ambos pertenecen a una historia caribeña de intercambios.",
@@ -4520,7 +4685,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "danzon-mexicano",
           "name": "Danzón mexicano",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Danzón. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Tradición del danzón desarrollada en México, especialmente en Veracruz y Yucatán, con repertorios, salones y estilos de baile propios.",
           "videos": [
             {
               "title": "Danzón desde Veracruz — La Playa de Gonzalo Varela en el Zócalo",
@@ -4539,7 +4704,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El danzón llegó de Cuba a México a finales del siglo XIX y encontró una recepción especialmente fuerte en Veracruz y la península de Yucatán. Los salones y danzoneras lo convirtieron en una práctica social duradera, vinculada a la vida urbana, el baile de pareja y la escucha colectiva.",
+          "origin": "Veracruz, Ciudad de México y Yucatán, a partir de la circulación del danzón cubano.",
+          "evolution": "Los conjuntos mexicanos adoptaron y adaptaron el repertorio cubano, formando danzoneras y orquestas con arreglos locales. El danzón se mantuvo en plazas, salones y clubes y hoy convive con prácticas tradicionales y festivales.",
+          "characteristics": "Baile de pareja con pasos medidos, pausas y figuras elegantes; estructura musical por secciones, melodías instrumentales y arreglos de charanga o danzonera.",
+          "instruments": "Flauta, violines, piano, contrabajo, timbales, güiro y, en danzoneras, clarinetes y metales.",
+          "roots": "Danzón cubano, contradanza, charanga, música de salón y cultura urbana mexicana.",
+          "sources": [
+            {
+              "title": "Imágenes del danzón: iconografía del danzón en México",
+              "publisher": "Secretaría de Cultura de México · Centro de Información y Documentación Alberto Beltrán",
+              "url": "https://cid-albertobeltran.cultura.gob.mx/biblioteca-3/imagenes-del-danzon-iconografia-del-danzon-en-mexico/"
+            },
+            {
+              "title": "Danzones mexicanos",
+              "publisher": "Secretaría de Cultura de México · Fonoteca",
+              "url": "https://cid-albertobeltran.cultura.gob.mx/catalogo-en-linea-fonoteca/danzaones-mexicanos/"
+            }
+          ]
         }
       ],
       "history": "El danzón se originó en Matanzas, Cuba, a finales del siglo XIX, a partir de la contradanza criolla y de formas de baile de salón. Se asocia con el compositor y director Miguel Faílde y con la consolidación de una forma instrumental para parejas. Desde Cuba viajó a México, donde encontró una recepción duradera, especialmente en Veracruz y la península de Yucatán.",
@@ -4691,7 +4874,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "tahona",
           "name": "Tahona",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Tumba francesa. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Expresión musical y de danza de raíz afrohaitiana del oriente cubano, relacionada con las sociedades de tumba francesa y sus repertorios de percusión.",
           "videos": [
             {
               "title": "La Tahona — Santiago de Cuba",
@@ -4702,7 +4885,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "fr"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La tahona es una forma de música y baile documentada en comunidades del oriente de Cuba y vinculada a procesos de migración haitiana y afrocaribeña. Su repertorio refleja la diversidad de sociedades y prácticas de tambor que se desarrollaron en la región.",
+          "origin": "Oriente de Cuba, especialmente Santiago de Cuba y Guantánamo.",
+          "evolution": "La tahona se conserva en repertorios de grupos tradicionales y en registros de campo. Su presencia es menos difundida que la tumba francesa, por lo que la documentación comunitaria y etnográfica es importante para comprender sus variantes.",
+          "characteristics": "Percusión de conjunto, canto responsorial y baile colectivo; las formas concretas de ejecución varían según la comunidad y el repertorio.",
+          "instruments": "Tambores, catá, voces y, según la variante local, otros instrumentos de percusión.",
+          "roots": "Herencias afrohaitianas, tradiciones africanas del Caribe, migración haitiana y músicas populares del oriente cubano.",
+          "sources": [
+            {
+              "title": "La Tumba Francesa",
+              "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+              "url": "https://ich.unesco.org/es/RL/la-tumba-francesa-00052"
+            },
+            {
+              "title": "The French Tumba: La Caridad de Oriente",
+              "publisher": "UNESCO Archives",
+              "url": "https://www.unesco.org/archives/multimedia/document-3746"
+            }
+          ]
         },
         {
           "id": "yuba",
@@ -4808,7 +5009,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "mapale-tradicional",
           "name": "Mapalé tradicional",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Mapalé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Práctica comunitaria del mapalé afrocolombiano, con percusión y baile en contextos festivos y de memoria local.",
           "videos": [
             {
               "title": "Mapalé — Danza tradicional colombiana",
@@ -4819,13 +5020,31 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El mapalé tradicional se relaciona con comunidades afrodescendientes de la costa Caribe colombiana y con memorias de trabajo, celebración y resistencia cultural. La tradición oral conserva relatos distintos sobre sus primeros contextos y el origen de su nombre.",
+          "origin": "Costa Caribe colombiana, con fuertes vínculos con comunidades palenqueras y pueblos costeros.",
+          "evolution": "Se ha transmitido en celebraciones comunitarias y pasó a repertorios folclóricos y festivales. Las comunidades conservan sus propias formas de música y baile, que pueden diferir de las coreografías escénicas.",
+          "characteristics": "Percusión de tambores, palmas, canto y baile vigoroso; los movimientos se desarrollan en diálogo con los acentos rítmicos y el grupo.",
+          "instruments": "Tambor alegre, llamador, tambora, palmas y voces.",
+          "roots": "Tradiciones afrocolombianas, memoria palenquera, percusión africana y prácticas comunitarias de baile.",
+          "sources": [
+            {
+              "title": "El calor del Mapalé",
+              "publisher": "Señal Memoria · RTVC",
+              "url": "https://www.senalmemoria.co/piezas/calor-del-mapale"
+            },
+            {
+              "title": "Música palenquera",
+              "publisher": "Fundación BAT Colombia",
+              "url": "https://www.fundacionbat.com.co/site2012/file/Documento/115567.Msicapalenquera.pdf"
+            }
+          ]
         },
         {
           "id": "mapale-escenico",
           "name": "Mapalé escénico",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Mapalé. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Adaptación coreográfica del mapalé para escenarios y ballets folclóricos, con secuencias de danza organizadas para grupos.",
           "videos": [
             {
               "title": "Mapalé Sabroso — Coreografía de mapalé colombiano",
@@ -4836,7 +5055,25 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El mapalé escénico se desarrolló cuando la tradición afrocolombiana fue adaptada a espectáculos y compañías de danza. Sus coreografías resaltan la energía física, la velocidad y el diálogo entre bailarines y percusión, aunque no sustituyen las prácticas comunitarias.",
+          "origin": "Escenarios folclóricos de Colombia, inspirados en tradiciones de la costa Caribe.",
+          "evolution": "Compañías, festivales y escuelas de danza han difundido versiones escénicas del mapalé por Colombia y el extranjero. Las coreografías pueden estilizar vestuario, pasos y formaciones para el público teatral.",
+          "characteristics": "Coreografía grupal, movimientos rápidos y amplios, cambios de formación, acentos de tambor y secuencias de alta intensidad.",
+          "instruments": "Tambores de la costa Caribe, palmas y voces; en escena pueden añadirse arreglos de conjunto.",
+          "roots": "Mapalé tradicional afrocolombiano, danza folclórica escénica y prácticas de percusión del Caribe colombiano.",
+          "sources": [
+            {
+              "title": "El calor del Mapalé",
+              "publisher": "Señal Memoria · RTVC",
+              "url": "https://www.senalmemoria.co/piezas/calor-del-mapale"
+            },
+            {
+              "title": "Música palenquera",
+              "publisher": "Fundación BAT Colombia",
+              "url": "https://www.fundacionbat.com.co/site2012/file/Documento/115567.Msicapalenquera.pdf"
+            }
+          ]
         }
       ],
       "history": "El mapalé es una danza y música afrocolombiana de la región Caribe, asociada especialmente a comunidades palenqueras y a territorios costeros. Sus raíces se relacionan con las poblaciones africanas esclavizadas y con las prácticas de celebración, sociabilidad y resistencia cultural que mantuvieron sus descendientes. Su historia oral no es uniforme y algunas explicaciones sobre el nombre y los orígenes específicos siguen siendo debatidas.",
@@ -4871,7 +5108,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "sentao",
           "name": "Sentao",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Bullerengue. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante de bullerengue de tempo pausado y carácter profundo, con protagonismo de la voz de las cantadoras y el tambor.",
           "videos": [
             {
               "title": "Punta Candela — encuentro ancestral con el Bullerengue",
@@ -4891,13 +5128,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Pabla Flores"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El bullerengue sentao es una de las formas más reconocibles del repertorio bullerenguero. Su tempo reposado y la relación entre voz, tambor y palmas permiten desarrollar versos extensos y una interpretación vocal de gran expresividad.",
+          "origin": "Comunidades afrodescendientes del Caribe colombiano, especialmente Bolívar, Córdoba y Urabá.",
+          "evolution": "El sentao se ha transmitido en patios y celebraciones comunitarias y fue llevado a festivales y grabaciones por cantadoras de distintas generaciones. Su repertorio se ha ampliado con nuevas composiciones sin perder el papel central de la tradición oral.",
+          "characteristics": "Tempo lento o moderado, canto líder, respuesta coral, tambor alegre y palmas; permite soneos y variaciones de la cantadora.",
+          "instruments": "Tambor alegre, llamador, palmas y voces.",
+          "roots": "Cantos afrocolombianos, tradición de cantadoras, rituales comunitarios y repertorios de San Basilio de Palenque.",
+          "sources": [
+            {
+              "title": "Petrona Martínez, reina del bullerengue",
+              "publisher": "Ministerio de las Culturas, las Artes y los Saberes de Colombia",
+              "url": "https://www.mincultura.gov.co/especiales/trayectorias"
+            },
+            {
+              "title": "Bullerengue, Canto del Alma Palenquera",
+              "publisher": "Banco de Contenidos · Ministerio de Cultura de Colombia",
+              "url": "https://bancodecontenidos.mincultura.gov.co/FichaDocumental?id=9020"
+            },
+            {
+              "title": "Música palenquera",
+              "publisher": "Fundación BAT Colombia",
+              "url": "https://www.fundacionbat.com.co/site2012/file/Documento/115567.Msicapalenquera.pdf"
+            }
+          ]
         },
         {
           "id": "chalupa",
           "name": "Chalupa",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Bullerengue. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante más rápida y festiva del bullerengue, con canto responsorial y patrones de percusión que favorecen el baile.",
           "videos": [
             {
               "title": "Bullerengue Chalupa — Vamos pa Venecia",
@@ -4908,13 +5168,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La chalupa es una forma vivaz del bullerengue que acompaña celebraciones y bailes comunitarios. Su ritmo más rápido permite mayor movimiento corporal y alternancia entre versos breves, coros y repiques del tambor.",
+          "origin": "Región Caribe colombiana, especialmente comunidades afrodescendientes de Bolívar, Córdoba y Urabá.",
+          "evolution": "La chalupa se ha difundido mediante grupos de bullerengue, cantadoras y festivales regionales. En escenarios contemporáneos se han ampliado los arreglos, pero el patrón de llamada y respuesta continúa siendo esencial.",
+          "characteristics": "Tempo vivo, frases vocales cortas, coro repetitivo, tambor alegre con repiques y baile en rueda o pareja.",
+          "instruments": "Tambor alegre, llamador, palmas, voces y, según el conjunto, tambora.",
+          "roots": "Bullerengue tradicional, canto responsorial afrocolombiano y prácticas festivas comunitarias.",
+          "sources": [
+            {
+              "title": "Petrona Martínez, reina del bullerengue",
+              "publisher": "Ministerio de las Culturas, las Artes y los Saberes de Colombia",
+              "url": "https://www.mincultura.gov.co/especiales/trayectorias"
+            },
+            {
+              "title": "Bullerengue, Canto del Alma Palenquera",
+              "publisher": "Banco de Contenidos · Ministerio de Cultura de Colombia",
+              "url": "https://bancodecontenidos.mincultura.gov.co/FichaDocumental?id=9020"
+            },
+            {
+              "title": "Música palenquera",
+              "publisher": "Fundación BAT Colombia",
+              "url": "https://www.fundacionbat.com.co/site2012/file/Documento/115567.Msicapalenquera.pdf"
+            }
+          ]
         },
         {
           "id": "fandango-de-lengua",
           "name": "Fandango de lengua",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Bullerengue. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma de bullerengue de canto y baile colectivo, con textos improvisados y un carácter festivo y ceremonial.",
           "videos": [
             {
               "title": "Vámonos caminando — Fandango de lengua",
@@ -4925,7 +5208,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El fandango de lengua es una de las variantes del bullerengue, en la que la palabra cantada, la respuesta del coro y el tambor organizan una celebración comunitaria. Su nombre distingue una forma local de canto y baile dentro del complejo bullerenguero.",
+          "origin": "Comunidades afrodescendientes del Caribe colombiano, especialmente Bolívar y zonas cercanas.",
+          "evolution": "Se ha transmitido oralmente por cantadoras y músicos tradicionales y aparece en repertorios de fiestas y encuentros de bullerengue. Su presencia varía según localidad y agrupación.",
+          "characteristics": "Canto responsorial, versos y soneos, palmas, tambor y baile colectivo; el texto puede narrar hechos, celebrar o improvisar sobre la situación.",
+          "instruments": "Tambor alegre, llamador, palmas y voces.",
+          "roots": "Tradiciones afrocolombianas de canto, baile y percusión, repertorio de bullerengue y memoria oral comunitaria.",
+          "sources": [
+            {
+              "title": "Petrona Martínez, reina del bullerengue",
+              "publisher": "Ministerio de las Culturas, las Artes y los Saberes de Colombia",
+              "url": "https://www.mincultura.gov.co/especiales/trayectorias"
+            },
+            {
+              "title": "Bullerengue, Canto del Alma Palenquera",
+              "publisher": "Banco de Contenidos · Ministerio de Cultura de Colombia",
+              "url": "https://bancodecontenidos.mincultura.gov.co/FichaDocumental?id=9020"
+            },
+            {
+              "title": "Música palenquera",
+              "publisher": "Fundación BAT Colombia",
+              "url": "https://www.fundacionbat.com.co/site2012/file/Documento/115567.Msicapalenquera.pdf"
+            }
+          ]
         }
       ],
       "history": "El bullerengue es una familia de bailes cantados afrocolombianos del Caribe, con fuertes vínculos con San Basilio de Palenque, Bolívar y comunidades de los departamentos de Córdoba, Sucre y Antioquia. Su transmisión ha estado protagonizada por mujeres cantadoras que conservan repertorios, técnicas vocales y memoria comunitaria. Sus cantos acompañan celebraciones, labores, acontecimientos cotidianos y procesos de vida y duelo.",
@@ -4965,7 +5271,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "gaita-de-furro",
           "name": "Gaita de furro",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Gaita zuliana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante urbana de la gaita zuliana, guiada por el furro y asociada a la vida musical de Maracaibo y a la temporada navideña.",
           "videos": [
             {
               "title": "Discovering Gaita from Cabimas, Zulia State, Venezuela",
@@ -4984,13 +5290,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La gaita de furro se desarrolló en barrios de Maracaibo y se convirtió en la forma urbana más difundida de la tradición zuliana. El furro, instrumento de fricción, marca el pulso junto con cuatro, charrasca y maracas, mientras las voces alternan estrofas y estribillos.",
+          "origin": "Maracaibo y comunidades urbanas del estado Zulia, Venezuela.",
+          "evolution": "Desde las reuniones barriales pasó a conjuntos organizados, radio, televisión y grandes grabaciones navideñas. Se incorporaron bajo, piano y metales, y el género se difundió por todo el país.",
+          "characteristics": "Estribillo coral, versos narrativos o satíricos, furro, cuatro, charrasca y maracas; el patrón rítmico sostiene un canto colectivo muy marcado.",
+          "instruments": "Furro, cuatro, charrasca, maracas, tambora, bajo, piano y metales en formatos modernos.",
+          "roots": "Músicas afrovenezolanas, tradiciones religiosas zulianas, canto popular de barrio y repertorio navideño.",
+          "sources": [
+            {
+              "title": "Instruments from the State of Zulia Showcase Venezuela’s Unique Musical Genres",
+              "publisher": "Musical Instrument Museum",
+              "url": "https://mim.org/news/instruments-from-the-state-of-zulia-showcase-venezuelas-unique-musical-genres/"
+            },
+            {
+              "title": "The Unsung Folk Music of Venezuela",
+              "publisher": "UCLA · Strachwitz Frontera Collection",
+              "url": "https://frontera.library.ucla.edu/blog/2018/09/unsung-folk-music-venezuela"
+            },
+            {
+              "title": "La gaita zuliana y su evolución",
+              "publisher": "La Academia de la Gaita · Universidad del Zulia",
+              "url": "https://www.youtube.com/watch?v=RZQqMwhHHnI"
+            }
+          ]
         },
         {
           "id": "gaita-de-tambora",
           "name": "Gaita de tambora",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Gaita zuliana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Variante de la gaita zuliana de raíz afrodescendiente, con protagonismo de tambores y tradiciones comunitarias del sur del Lago de Maracaibo.",
           "videos": [
             {
               "title": "Lección 9 — Gaita de Tambora",
@@ -5001,13 +5330,36 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La gaita de tambora es una de las expresiones más antiguas y afrodescendientes del complejo zuliano. Sus prácticas se vinculan a pueblos de la cuenca del Lago de Maracaibo y a celebraciones religiosas y comunitarias, con patrones de tambor y canto responsorial.",
+          "origin": "Sur del Lago de Maracaibo y comunidades afrodescendientes del Zulia, Venezuela.",
+          "evolution": "Se mantuvo en contextos locales y religiosos, y su repertorio fue documentado junto a otras formas de gaita. La difusión nacional del género urbano no eliminó las prácticas regionales, que siguen siendo importantes para la memoria cultural zuliana.",
+          "characteristics": "Percusión de tambores, canto de llamada y respuesta y patrones rítmicos de raíz afrovenezolana; el formato y la letra cambian según la localidad.",
+          "instruments": "Tambores tradicionales, voces, maracas y otros instrumentos locales.",
+          "roots": "Tradiciones afrovenezolanas, prácticas devocionales, músicas comunitarias del Lago de Maracaibo.",
+          "sources": [
+            {
+              "title": "Instruments from the State of Zulia Showcase Venezuela’s Unique Musical Genres",
+              "publisher": "Musical Instrument Museum",
+              "url": "https://mim.org/news/instruments-from-the-state-of-zulia-showcase-venezuelas-unique-musical-genres/"
+            },
+            {
+              "title": "The Unsung Folk Music of Venezuela",
+              "publisher": "UCLA · Strachwitz Frontera Collection",
+              "url": "https://frontera.library.ucla.edu/blog/2018/09/unsung-folk-music-venezuela"
+            },
+            {
+              "title": "La gaita zuliana y su evolución",
+              "publisher": "La Academia de la Gaita · Universidad del Zulia",
+              "url": "https://www.youtube.com/watch?v=RZQqMwhHHnI"
+            }
+          ]
         },
         {
           "id": "gaita-perijanera",
           "name": "Gaita perijanera",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Gaita zuliana. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Forma regional de gaita y parranda vinculada a la región de Perijá y a celebraciones de San Benito.",
           "videos": [
             {
               "title": "Danzas UNELLEZ — Gaita Perijanera",
@@ -5018,7 +5370,30 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "La gaita perijanera es una de las formas regionales del complejo zuliano. Se relaciona con la parranda de San Benito y con prácticas de música, danza y devoción que integran repertorios comunitarios del occidente del Zulia.",
+          "origin": "Región de Perijá y localidades del occidente del estado Zulia, Venezuela.",
+          "evolution": "La tradición se conserva en fiestas religiosas y celebraciones locales. Sus repertorios y secuencias de baile se transmiten entre generaciones y muestran diferencias respecto a la gaita urbana de furro.",
+          "characteristics": "Canto colectivo, percusión y baile en secuencias festivas; su forma integra música y práctica devocional.",
+          "instruments": "Tambores, cuatro, maracas, charrasca y voces, según la localidad.",
+          "roots": "Tradiciones afrovenezolanas y criollas, devoción a San Benito y prácticas musicales regionales del Zulia.",
+          "sources": [
+            {
+              "title": "Instruments from the State of Zulia Showcase Venezuela’s Unique Musical Genres",
+              "publisher": "Musical Instrument Museum",
+              "url": "https://mim.org/news/instruments-from-the-state-of-zulia-showcase-venezuelas-unique-musical-genres/"
+            },
+            {
+              "title": "The Unsung Folk Music of Venezuela",
+              "publisher": "UCLA · Strachwitz Frontera Collection",
+              "url": "https://frontera.library.ucla.edu/blog/2018/09/unsung-folk-music-venezuela"
+            },
+            {
+              "title": "La gaita zuliana y su evolución",
+              "publisher": "La Academia de la Gaita · Universidad del Zulia",
+              "url": "https://www.youtube.com/watch?v=RZQqMwhHHnI"
+            }
+          ]
         }
       ],
       "history": "La gaita zuliana es una tradición musical del estado Zulia, en el occidente de Venezuela, especialmente de Maracaibo y comunidades de la cuenca del Lago de Maracaibo. Su desarrollo reúne influencias africanas, indígenas y españolas. Algunas formas se vinculan a celebraciones religiosas, especialmente las fiestas de Santa Lucía y la Virgen de Chiquinquirá; otras expresan la vida barrial, la crítica social, el humor y la identidad regional.",
