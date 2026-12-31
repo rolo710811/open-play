@@ -165,10 +165,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Rico Vacilón",
-              "artist": "Rosendo Ruiz Jr.",
+              "artist": "Orquesta América",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Rico%20Vacil%C3%B3n%20Rosendo%20Ruiz%20Jr."
+              "sourceUrl": "https://www.youtube.com/watch?v=dz1wGXoVOkw",
+              "youtubeId": "dz1wGXoVOkw"
             },
             {
               "title": "El bodeguero",
@@ -358,7 +359,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Joe Quijano",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20dulcerito%20Joe%20Quijano"
+              "sourceUrl": "https://www.youtube.com/watch?v=Q0wvDzLQqkE",
+              "youtubeId": "Q0wvDzLQqkE"
             }
           ],
           "playlistStatus": "curated-tracklist-video-verification-in-progress"
