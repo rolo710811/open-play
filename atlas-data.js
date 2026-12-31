@@ -1995,12 +1995,84 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Desarrollo del son cubano en el que el montuno, con coro y respuesta del solista, se convierte en el centro de la estructura y la improvisación.",
           "videos": [
             {
-              "title": "The practice of Cuban Son",
-              "channel": "UNESCO",
-              "youtubeId": "jRMWQRRj-c0",
-              "source": "UNESCO · Representative List of the Intangible Cultural Heritage of Humanity (2025).",
-              "sourceUrl": "https://www.youtube.com/watch?v=jRMWQRRj-c0",
-              "language": "en"
+              "title": "El que siembra su maíz",
+              "artist": "Trío Matamoros",
+              "youtubeId": "zV5QRjmfqcI",
+              "sourceUrl": "https://www.youtube.com/watch?v=zV5QRjmfqcI",
+              "source": "Trío Matamoros · grabación histórica",
+              "language": "es"
+            },
+            {
+              "title": "Suavecito",
+              "artist": "Septeto Nacional de Ignacio Piñeiro",
+              "youtubeId": "9BqROx9jS_Q",
+              "sourceUrl": "https://www.youtube.com/watch?v=9BqROx9jS_Q",
+              "source": "Septeto Nacional · son tradicional",
+              "language": "es"
+            },
+            {
+              "title": "Échale salsita",
+              "artist": "Septeto Nacional de Ignacio Piñeiro",
+              "youtubeId": "uWKPQTLfqRY",
+              "sourceUrl": "https://www.youtube.com/watch?v=uWKPQTLfqRY",
+              "source": "Septeto Nacional · son montuno",
+              "language": "es"
+            },
+            {
+              "title": "Baila mi son montuno",
+              "artist": "Benny Moré",
+              "youtubeId": "wg08I2In5pM",
+              "sourceUrl": "https://www.youtube.com/watch?v=wg08I2In5pM",
+              "source": "Benny Moré · interpretación de son montuno",
+              "language": "es"
+            },
+            {
+              "title": "Bonito y sabroso",
+              "artist": "Benny Moré",
+              "youtubeId": "Br1otx7yxuI",
+              "sourceUrl": "https://www.youtube.com/watch?v=Br1otx7yxuI",
+              "source": "Benny Moré · audio publicado por RCA Records",
+              "language": "es"
+            },
+            {
+              "title": "Yiri Yiri Bon",
+              "artist": "Eliades Ochoa y El Cuarteto Patria",
+              "youtubeId": "qkTBzVAL2bY",
+              "sourceUrl": "https://www.youtube.com/watch?v=qkTBzVAL2bY",
+              "source": "Eliades Ochoa y El Cuarteto Patria · audio publicado por Parlophone Spain",
+              "language": "es"
+            },
+            {
+              "title": "La negra Tomasa",
+              "artist": "Compay Segundo",
+              "youtubeId": "VeoWIzgkx90",
+              "sourceUrl": "https://www.youtube.com/watch?v=VeoWIzgkx90",
+              "source": "Compay Segundo · audio publicado por WM Spain",
+              "language": "es"
+            },
+            {
+              "title": "El cuarto de Tula",
+              "artist": "Buena Vista Social Club",
+              "youtubeId": "CYxv6N_gUhE",
+              "sourceUrl": "https://www.youtube.com/watch?v=CYxv6N_gUhE",
+              "source": "Buena Vista Social Club · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Mata Siguaraya",
+              "artist": "Beny Moré",
+              "youtubeId": "w8gj052VjNI",
+              "sourceUrl": "https://www.youtube.com/watch?v=w8gj052VjNI",
+              "source": "Beny Moré · audio publicado por RCA Records",
+              "language": "es"
+            },
+            {
+              "title": "Que bueno baila usted",
+              "artist": "Beny Moré",
+              "youtubeId": "AqSqJ1a7QiU",
+              "sourceUrl": "https://www.youtube.com/watch?v=AqSqJ1a7QiU",
+              "source": "Beny Moré · audio publicado por RCA Records",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -2022,7 +2094,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.72"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página."
         },
         {
           "id": "son-oriental",
@@ -2031,11 +2105,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Tradiciones soneras del oriente cubano, territorio fundamental en la formación del son, con repertorios y estilos locales de tres, guitarra y canto.",
           "videos": [
             {
-              "title": "Los Compadres — Mi Son Oriental",
-              "channel": "Caribe Music dos",
+              "title": "Mi son oriental",
+              "artist": "Los Compadres",
               "youtubeId": "HIS9eATKJS8",
-              "source": "Grabación de Los Compadres, representantes del son de la región oriental de Cuba.",
               "sourceUrl": "https://www.youtube.com/watch?v=HIS9eATKJS8",
+              "source": "Los Compadres · grabación de son oriental",
+              "language": "es"
+            },
+            {
+              "title": "El Carretero",
+              "artist": "Eliades Ochoa",
+              "youtubeId": "ooo2k_4_m1Q",
+              "sourceUrl": "https://www.youtube.com/watch?v=ooo2k_4_m1Q",
+              "source": "Eliades Ochoa · grabación filmada en Cuba",
+              "language": "es"
+            },
+            {
+              "title": "Guajira ven a gozar",
+              "artist": "Trío Matamoros",
+              "youtubeId": "m2TOzDyd1dk",
+              "sourceUrl": "https://www.youtube.com/watch?v=m2TOzDyd1dk",
+              "source": "Trío Matamoros · grabación histórica",
+              "language": "es"
+            },
+            {
+              "title": "Alma guajira",
+              "artist": "Septeto Nacional de Ignacio Piñeiro",
+              "youtubeId": "iVJEXsBt4YM",
+              "sourceUrl": "https://www.youtube.com/watch?v=iVJEXsBt4YM",
+              "source": "Septeto Nacional · repertorio guajira-son",
+              "language": "es"
+            },
+            {
+              "title": "Guantanamera (Original)",
+              "artist": "Joseíto Fernández",
+              "youtubeId": "YQ42HG9f5CU",
+              "sourceUrl": "https://www.youtube.com/watch?v=YQ42HG9f5CU",
+              "source": "Joseíto Fernández · audio publicado por Paradise Entertainment",
+              "language": "es"
+            },
+            {
+              "title": "Entre preciosos palmares",
+              "artist": "Septeto Nacional de Ignacio Piñeiro",
+              "youtubeId": "vLZkjrA--NE",
+              "sourceUrl": "https://www.youtube.com/watch?v=vLZkjrA--NE",
+              "source": "Septeto Nacional · repertorio guajira",
+              "language": "es"
+            },
+            {
+              "title": "Lejana campiña",
+              "artist": "Septeto Nacional de Ignacio Piñeiro",
+              "youtubeId": "X7WWoIF2unk",
+              "sourceUrl": "https://www.youtube.com/watch?v=X7WWoIF2unk",
+              "source": "Septeto Nacional · repertorio guajira",
+              "language": "es"
+            },
+            {
+              "title": "La alborada guajira",
+              "artist": "Ramón Veloz",
+              "youtubeId": "KzUgXjsvlHA",
+              "sourceUrl": "https://www.youtube.com/watch?v=KzUgXjsvlHA",
+              "source": "Ramón Veloz · grabación de repertorio campesino",
+              "language": "es"
+            },
+            {
+              "title": "Bailaré tu son",
+              "artist": "Eddie Palmieri y su Conjunto La Perfecta",
+              "youtubeId": "Z8tAbGvYQr8",
+              "sourceUrl": "https://www.youtube.com/watch?v=Z8tAbGvYQr8",
+              "source": "Eddie Palmieri y su Conjunto La Perfecta · grabación de 1962",
+              "language": "es"
+            },
+            {
+              "title": "El paralítico",
+              "artist": "Vieja Trova Santiaguera",
+              "youtubeId": "DbBXv3-edrE",
+              "sourceUrl": "https://www.youtube.com/watch?v=DbBXv3-edrE",
+              "source": "Vieja Trova Santiaguera · interpretación en vivo",
               "language": "es"
             }
           ],
@@ -2058,7 +2204,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.72"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página."
         },
         {
           "id": "son-de-conjunto",
@@ -2067,11 +2215,83 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Formato ampliado del son cubano, con piano, bajo y metales, que desarrolla arreglos más densos y una interacción instrumental mayor que el sexteto o septeto.",
           "videos": [
             {
-              "title": "Septeto Santiaguero — Hay un run run",
-              "channel": "Expresión Latina",
-              "youtubeId": "xRECifXcfEw",
-              "source": "Grabación del Septeto Santiaguero, conjunto contemporáneo dedicado al son cubano.",
-              "sourceUrl": "https://www.youtube.com/watch?v=xRECifXcfEw",
+              "title": "El Carbonero",
+              "artist": "Conjunto Chapottín",
+              "youtubeId": "Z22HH_mySrY",
+              "sourceUrl": "https://www.youtube.com/watch?v=Z22HH_mySrY",
+              "source": "Conjunto Chapottín · interpretación del son tradicional",
+              "language": "es"
+            },
+            {
+              "title": "El reloj de Pastora",
+              "artist": "Arsenio Rodríguez y su Conjunto",
+              "youtubeId": "0vSkjoYPIto",
+              "sourceUrl": "https://www.youtube.com/watch?v=0vSkjoYPIto",
+              "source": "Arsenio Rodríguez y su Conjunto · grabación de archivo",
+              "language": "es"
+            },
+            {
+              "title": "Son al son",
+              "artist": "Orquesta Aragón feat. Cheo Feliciano",
+              "youtubeId": "h1CvImS2TXU",
+              "sourceUrl": "https://www.youtube.com/watch?v=h1CvImS2TXU",
+              "source": "Orquesta Aragón Official · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Que le den candela",
+              "artist": "Septeto Santiaguero feat. Edwin Colón Zayas",
+              "youtubeId": "25mlkfZFNlA",
+              "sourceUrl": "https://www.youtube.com/watch?v=25mlkfZFNlA",
+              "source": "Septeto Santiaguero · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Esa familia a mí no me conviene",
+              "artist": "Septeto Santiaguero",
+              "youtubeId": "SWGyna2fXbQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=SWGyna2fXbQ",
+              "source": "Picap · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Hay un runrun",
+              "artist": "José Alberto El Canario y Septeto Santiaguero",
+              "youtubeId": "vfd3US84HmM",
+              "sourceUrl": "https://www.youtube.com/watch?v=vfd3US84HmM",
+              "source": "Video musical difundido por Salserísimo Perú",
+              "language": "es"
+            },
+            {
+              "title": "Santa Isabel de las Lajas",
+              "artist": "Beny Moré",
+              "youtubeId": "BdBh_lkQNKg",
+              "sourceUrl": "https://www.youtube.com/watch?v=BdBh_lkQNKg",
+              "source": "Beny Moré · audio publicado por The Orchard",
+              "language": "es"
+            },
+            {
+              "title": "Maracaibo Oriental",
+              "artist": "Beny Moré",
+              "youtubeId": "bh29_1mqRPU",
+              "sourceUrl": "https://www.youtube.com/watch?v=bh29_1mqRPU",
+              "source": "Beny Moré · audio publicado por Universal Music Group",
+              "language": "es"
+            },
+            {
+              "title": "Sabrosona",
+              "artist": "Orquesta Aragón",
+              "youtubeId": "hvohixL_Woo",
+              "sourceUrl": "https://www.youtube.com/watch?v=hvohixL_Woo",
+              "source": "Orquesta Aragón Official · video oficial",
+              "language": "es"
+            },
+            {
+              "title": "Son de la loma",
+              "artist": "Trío Matamoros",
+              "youtubeId": "LfdwBDo2jqA",
+              "sourceUrl": "https://www.youtube.com/watch?v=LfdwBDo2jqA",
+              "source": "Trío Matamoros · interpretación de su composición emblemática",
               "language": "es"
             }
           ],
@@ -2094,7 +2314,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.72"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página."
         }
       ],
       "sources": [
