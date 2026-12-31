@@ -1029,7 +1029,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Oxford Bibliographies",
               "url": "https://academic.oup.com/reference/62380/reference-article-abstract/588924432"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Salsa dura",
+              "description": "A current within classic salsa associated with the forceful urban sound developed between New York and the Caribbean in the 1960s and 1970s. Its arrangements emphasise rhythmic drive, improvisation and incisive brass.",
+              "history": "Salsa dura took shape in New York’s Latino scene during the 1960s and 1970s, in dialogue with Cuban and Puerto Rican musicians, neighbourhood life and independent record labels. Its orchestras developed high-energy arrangements and lyrics about urban life, migration, identity and social tensions.",
+              "origin": "New York and the Caribbean, with direct roots in son montuno, rumba, mambo, guaracha and Puerto Rican conjunto traditions.",
+              "evolution": "Its classic sound spread through Fania Records and orchestras led by Eddie Palmieri, Ray Barretto, Willie Colón, Héctor Lavoe, Ismael Rivera and others. Although romantic salsa gained commercial ground in the 1980s, salsa dura remained alive among orchestras, dancers and new generations.",
+              "characteristics": "Dense arrangements, incisive brass, powerful percussion, extended montuno sections, improvised soneos, call-and-response choruses and urban or socially engaged lyrics.",
+              "instruments": "Trombones and trumpets, piano, bass, congas, bongos, timbales, cowbell, güiro, maracas and voices.",
+              "roots": "Cuban son montuno, rumba, Puerto Rican bomba and plena, mambo, Latin jazz and the experiences of the Caribbean diaspora."
+            },
+            "it": {
+              "name": "Salsa dura",
+              "description": "Corrente della salsa classica associata al suono urbano e potente sviluppato tra New York e i Caraibi negli anni Sessanta e Settanta. Gli arrangiamenti privilegiano energia ritmica, improvvisazione e una sezione di fiati incisiva.",
+              "history": "La salsa dura si consolidò nella scena latina di New York negli anni Sessanta e Settanta, in dialogo con musicisti cubani e portoricani, la vita dei quartieri e le etichette discografiche indipendenti. Le orchestre svilupparono arrangiamenti energici e testi sulla vita urbana, la migrazione, l’identità e le tensioni sociali.",
+              "origin": "New York e Caraibi, con radici dirette nel son montuno, nella rumba, nel mambo, nella guaracha e nelle tradizioni dei conjuntos portoricani.",
+              "evolution": "Il suo suono classico si diffuse attraverso Fania Records e le orchestre di Eddie Palmieri, Ray Barretto, Willie Colón, Héctor Lavoe, Ismael Rivera e altri. Anche quando negli anni Ottanta la salsa romantica conquistò il mercato, la salsa dura rimase viva nelle orchestre, tra i ballerini e nelle nuove generazioni.",
+              "characteristics": "Arrangiamenti densi, fiati incisivi, percussioni potenti, montuno esteso, soneos improvvisati, cori responsoriali e testi urbani o sociali.",
+              "instruments": "Tromboni e trombe, pianoforte, basso, congas, bonghi, timbales, campana, güiro, maracas e voci.",
+              "roots": "Son montuno cubano, rumba, bomba e plena portoricane, mambo, jazz latino ed esperienze della diaspora caraibica."
+            },
+            "fr": {
+              "name": "Salsa dura",
+              "description": "Courant de la salsa classique associé au son urbain et puissant développé entre New York et les Caraïbes dans les années 1960 et 1970. Les arrangements privilégient l’énergie rythmique, l’improvisation et une section de cuivres incisive.",
+              "history": "La salsa dura s’est consolidée dans la scène latino de New York durant les années 1960 et 1970, en dialogue avec les musiciens cubains et portoricains, la vie des quartiers et les maisons de disques indépendantes. Ses orchestres ont créé des arrangements énergiques et des paroles évoquant la vie urbaine, la migration, l’identité et les tensions sociales.",
+              "origin": "New York et les Caraïbes, avec des racines directes dans le son montuno, la rumba, le mambo, la guaracha et les traditions des conjuntos portoricains.",
+              "evolution": "Son style classique s’est diffusé grâce à Fania Records et aux orchestres d’Eddie Palmieri, Ray Barretto, Willie Colón, Héctor Lavoe, Ismael Rivera et d’autres. Malgré le succès commercial de la salsa romantique dans les années 1980, la salsa dura est restée vivante dans les orchestres, chez les danseurs et parmi les nouvelles générations.",
+              "characteristics": "Arrangements denses, cuivres incisifs, percussions puissantes, montuno prolongé, soneos improvisés, chœurs responsoriaux et paroles urbaines ou sociales.",
+              "instruments": "Trombones et trompettes, piano, basse, congas, bongos, timbales, cloche, güiro, maracas et voix.",
+              "roots": "Son montuno cubain, rumba, bomba et plena portoricaines, mambo, jazz latin et expériences de la diaspora caribéenne."
+            },
+            "pt-BR": {
+              "name": "Salsa dura",
+              "description": "Vertente da salsa clássica associada ao som urbano e vigoroso desenvolvido entre Nova York e o Caribe nas décadas de 1960 e 1970. Os arranjos priorizam força rítmica, improvisação e uma seção de metais incisiva.",
+              "history": "A salsa dura se consolidou na cena latina de Nova York durante os anos 1960 e 1970, em diálogo com músicos cubanos e porto-riquenhos, a vida dos bairros e gravadoras independentes. Suas orquestras criaram arranjos de grande energia e letras sobre vida urbana, migração, identidade e tensões sociais.",
+              "origin": "Nova York e Caribe, com raízes diretas no son montuno, na rumba, no mambo, na guaracha e nas tradições dos conjuntos porto-riquenhos.",
+              "evolution": "Seu som clássico se espalhou por meio da Fania Records e das orquestras de Eddie Palmieri, Ray Barretto, Willie Colón, Héctor Lavoe, Ismael Rivera e outros. Embora a salsa romântica tenha ganhado espaço comercial nos anos 1980, a salsa dura continuou viva em orquestras, entre dançarinos e nas novas gerações.",
+              "characteristics": "Arranjos densos, metais incisivos, percussão potente, montuno prolongado, soneos improvisados, coros responsoriais e letras urbanas ou sociais.",
+              "instruments": "Trombones e trompetes, piano, baixo, congas, bongôs, timbales, campana, güiro, maracas e vozes.",
+              "roots": "Son montuno cubano, rumba, bomba e plena porto-riquenhas, mambo, jazz latino e experiências da diáspora caribenha."
+            },
+            "de": {
+              "name": "Salsa dura",
+              "description": "Eine Strömung der klassischen Salsa, verbunden mit dem kraftvollen urbanen Klang, der sich in den 1960er- und 1970er-Jahren zwischen New York und der Karibik entwickelte. Die Arrangements betonen rhythmische Energie, Improvisation und prägnante Bläsersätze.",
+              "history": "Salsa dura festigte sich in den 1960er- und 1970er-Jahren in New Yorks Latino-Szene, im Austausch mit kubanischen und puerto-ricanischen Musikern, dem Leben der Stadtviertel und unabhängigen Plattenlabels. Die Orchester entwickelten energiegeladene Arrangements und Texte über Stadtleben, Migration, Identität und soziale Spannungen.",
+              "origin": "New York und die Karibik, mit direkten Wurzeln im Son Montuno, in Rumba, Mambo, Guaracha und den puerto-ricanischen Conjunto-Traditionen.",
+              "evolution": "Der klassische Klang verbreitete sich durch Fania Records und Orchester von Eddie Palmieri, Ray Barretto, Willie Colón, Héctor Lavoe, Ismael Rivera und anderen. Obwohl romantische Salsa in den 1980er-Jahren kommerziell an Bedeutung gewann, blieb Salsa dura bei Orchestern, Tänzern und neuen Generationen lebendig.",
+              "characteristics": "Dichte Arrangements, prägnante Bläser, kraftvolle Perkussion, ausgedehnte Montuno-Teile, improvisierte Soneos, Wechselgesang und urbane oder gesellschaftskritische Texte.",
+              "instruments": "Posaunen und Trompeten, Klavier, Bass, Congas, Bongos, Timbales, Kuhglocke, Güiro, Maracas und Gesang.",
+              "roots": "Kubanischer Son Montuno, Rumba, puerto-ricanische Bomba und Plena, Mambo, Latin Jazz und Erfahrungen der karibischen Diaspora."
+            }
+          }
         },
         {
           "id": "salsa-romantica",
@@ -1142,7 +1194,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://academic.oup.com/reference/62380/reference-article-abstract/588924432"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "name": "Romantic salsa",
+              "description": "A salsa current that consolidated in the 1980s, with love-centred lyrics and smoother melodic arrangements while retaining clave, montuno and an Afro-Cuban foundation.",
+              "history": "Romantic salsa developed as a commercial and radio-friendly current during the 1980s, especially in Puerto Rico, New York and other Latin American markets. Its emergence coincided with changes in the recording industry and growing demand for songs centred on love, relationships and vocal interpretation.",
+              "origin": "The salsa scenes of Puerto Rico and New York, with intense circulation throughout Latin America during the 1980s.",
+              "evolution": "During the 1980s and 1990s it became one of salsa’s most widely circulated currents, with singers such as Frankie Ruiz, Eddie Santiago, Lalo Rodríguez, Gilberto Santa Rosa, Jerry Rivera, Víctor Manuelle and La India. It coexists with salsa dura and other expressions, differing in arrangements, repertoire and lyrical focus.",
+              "characteristics": "Prominent vocal melodies, love lyrics, smoother arrangements and tempos and dynamics suited to social dancing and radio listening; clave, montuno and an Afro-Cuban foundation remain.",
+              "instruments": "Piano, bass, congas, bongos, timbales, cowbell, brass and chorus; some arrangements add keyboards, synthesizers and polished studio production.",
+              "roots": "Classic salsa, bolero, romantic ballad, son montuno and tropical orchestra arrangements."
+            },
+            "it": {
+              "name": "Salsa romantica",
+              "description": "Corrente della salsa affermatasi negli anni Ottanta, caratterizzata da testi d’amore e arrangiamenti melodici più morbidi, senza abbandonare clave, montuno e base afro-cubana.",
+              "history": "La salsa romantica si sviluppò come corrente commerciale e radiofonica negli anni Ottanta, soprattutto a Porto Rico, New York e in altri mercati latinoamericani. La sua comparsa coincise con i cambiamenti dell’industria discografica e con la ricerca di repertori incentrati sull’amore, le relazioni e l’interpretazione vocale.",
+              "origin": "Scene salseras di Porto Rico e New York, con intensa diffusione in America Latina negli anni Ottanta.",
+              "evolution": "Negli anni Ottanta e Novanta divenne una delle correnti più diffuse della salsa, con cantanti come Frankie Ruiz, Eddie Santiago, Lalo Rodríguez, Gilberto Santa Rosa, Jerry Rivera, Víctor Manuelle e La India. Convive con la salsa dura e altre espressioni, ma se ne distingue per arrangiamenti, repertorio e temi lirici.",
+              "characteristics": "Melodie vocali in primo piano, testi amorosi, arrangiamenti più morbidi e tempi e dinamiche adatti al ballo sociale e alla radio; conserva clave, montuno e base afro-cubana.",
+              "instruments": "Pianoforte, basso, congas, bonghi, timbales, campana, fiati e cori; alcuni arrangiamenti includono tastiere, sintetizzatori e una produzione di studio più levigata.",
+              "roots": "Salsa classica, bolero, ballata romantica, son montuno e arrangiamenti di orchestra tropicale."
+            },
+            "fr": {
+              "name": "Salsa romantique",
+              "description": "Courant de la salsa qui s’est imposé dans les années 1980, avec des paroles amoureuses et des arrangements mélodiques plus doux, tout en conservant la clave, le montuno et la base afro-cubaine.",
+              "history": "La salsa romantique s’est développée comme courant commercial et radiophonique dans les années 1980, particulièrement à Porto Rico, à New York et sur d’autres marchés latino-américains. Son apparition a coïncidé avec les changements de l’industrie du disque et la demande de répertoires centrés sur l’amour, les relations et l’interprétation vocale.",
+              "origin": "Scènes de salsa de Porto Rico et de New York, avec une forte diffusion en Amérique latine dans les années 1980.",
+              "evolution": "Dans les années 1980 et 1990, elle est devenue l’un des courants les plus diffusés de la salsa, avec des chanteurs tels que Frankie Ruiz, Eddie Santiago, Lalo Rodríguez, Gilberto Santa Rosa, Jerry Rivera, Víctor Manuelle et La India. Elle coexiste avec la salsa dura et d’autres expressions, mais s’en distingue par ses arrangements, son répertoire et ses thèmes.",
+              "characteristics": "Mélodies vocales mises en avant, paroles amoureuses, arrangements plus doux et tempos adaptés à la danse sociale et à la radio ; elle conserve la clave, le montuno et la base afro-cubaine.",
+              "instruments": "Piano, basse, congas, bongos, timbales, cloche, cuivres et chœurs ; certains arrangements ajoutent claviers, synthétiseurs et production studio plus lissée.",
+              "roots": "Salsa classique, boléro, ballade romantique, son montuno et arrangements d’orchestre tropical."
+            },
+            "pt-BR": {
+              "name": "Salsa romântica",
+              "description": "Vertente da salsa que se consolidou nos anos 1980, com letras de amor e arranjos melódicos mais suaves, sem abandonar a clave, o montuno e a base afro-cubana.",
+              "history": "A salsa romântica se desenvolveu como vertente comercial e radiofônica durante os anos 1980, especialmente em Porto Rico, Nova York e outros mercados latino-americanos. Seu surgimento coincidiu com mudanças na indústria fonográfica e com a busca por repertórios centrados no amor, nos relacionamentos e na interpretação vocal.",
+              "origin": "Cenas de salsa de Porto Rico e Nova York, com ampla circulação pela América Latina durante os anos 1980.",
+              "evolution": "Nas décadas de 1980 e 1990 tornou-se uma das vertentes mais difundidas da salsa, com cantores como Frankie Ruiz, Eddie Santiago, Lalo Rodríguez, Gilberto Santa Rosa, Jerry Rivera, Víctor Manuelle e La India. Convive com a salsa dura e outras expressões, mas se diferencia nos arranjos, no repertório e no enfoque das letras.",
+              "characteristics": "Melodias vocais em destaque, letras amorosas, arranjos mais suaves e andamentos e dinâmicas pensados para a dança social e o rádio; mantém clave, montuno e base afro-cubana.",
+              "instruments": "Piano, baixo, congas, bongôs, timbales, campana, metais e coros; alguns arranjos incorporam teclados, sintetizadores e produção de estúdio mais polida.",
+              "roots": "Salsa clássica, bolero, balada romântica, son montuno e arranjos de orquestra tropical."
+            },
+            "de": {
+              "name": "Romantische Salsa",
+              "description": "Eine Salsa-Strömung, die sich in den 1980er-Jahren festigte. Sie verbindet Liebestexte mit weicheren melodischen Arrangements und bewahrt zugleich Clave, Montuno und afro-kubanische Grundlagen.",
+              "history": "Romantische Salsa entwickelte sich in den 1980er-Jahren als kommerzielle und radiotaugliche Strömung, besonders in Puerto Rico, New York und anderen lateinamerikanischen Märkten. Ihr Aufkommen fiel mit Veränderungen der Musikindustrie und einer stärkeren Nachfrage nach Liedern über Liebe, Beziehungen und Gesangsausdruck zusammen.",
+              "origin": "Salsa-Szenen in Puerto Rico und New York, mit intensiver Verbreitung in Lateinamerika während der 1980er-Jahre.",
+              "evolution": "In den 1980er- und 1990er-Jahren wurde sie zu einer der meistverbreiteten Salsa-Strömungen, mit Sängern wie Frankie Ruiz, Eddie Santiago, Lalo Rodríguez, Gilberto Santa Rosa, Jerry Rivera, Víctor Manuelle und La India. Sie besteht neben Salsa dura und anderen Ausdrucksformen, unterscheidet sich aber in Arrangements, Repertoire und Textschwerpunkt.",
+              "characteristics": "Prägnante Gesangsmelodien, Liebestexte, weichere Arrangements sowie Tempi und Dynamik für Gesellschaftstanz und Radio; Clave, Montuno und afro-kubanische Grundlage bleiben erhalten.",
+              "instruments": "Klavier, Bass, Congas, Bongos, Timbales, Kuhglocke, Bläser und Chöre; manche Arrangements ergänzen Keyboards, Synthesizer und eine ausgefeiltere Studioproduktion.",
+              "roots": "Klassische Salsa, Bolero, romantische Ballade, Son Montuno und Arrangements tropischer Orchester."
+            }
+          }
         },
         {
           "id": "salsa-choke",
@@ -1256,7 +1360,59 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "playlistStatus": "youtube-links-verified"
+          "playlistStatus": "youtube-links-verified",
+          "translations": {
+            "en": {
+              "name": "Salsa choke",
+              "description": "An urban expression that emerged in Colombia’s Pacific region, blending salsa references with Afro-Pacific rhythms, hip-hop, reggaeton and electronic production.",
+              "history": "Salsa choke emerged in Colombia’s Pacific region, especially Cali and Buenaventura, during the first decade of the twenty-first century. It is an urban dance expression combining elements of salsa, Afro-Pacific rhythms, hip-hop, reggaeton and electronic music, linked to youth cultures and local dance practices.",
+              "origin": "Colombia’s Pacific region, with centres in Cali and Buenaventura.",
+              "evolution": "It spread through parties, music videos and social networks, reaching a national audience with groups such as Cali Flow Latino. Its dance steps and audiovisual aesthetic became central to its identity; its development remains dynamic and regionally grounded.",
+              "characteristics": "Electronic rhythmic foundations, samples and salsa references, prominent bass, short structures, repetitive choruses and group choreography.",
+              "instruments": "Digital production, synthesizers, drum machines, samples, electronic bass and vocals; some tracks also use brass or Latin percussion.",
+              "roots": "Salsa and Colombian tropical music, Afro-Pacific traditions, hip-hop, reggaeton, dancehall and electronic music."
+            },
+            "it": {
+              "name": "Salsa choke",
+              "description": "Espressione urbana nata nella regione pacifica colombiana, che combina riferimenti alla salsa con ritmi afro-pacifici, hip-hop, reggaeton e produzione elettronica.",
+              "history": "La salsa choke è nata nella regione pacifica colombiana, soprattutto a Cali e Buenaventura, durante il primo decennio del XXI secolo. È un’espressione urbana e da ballo che incrocia elementi della salsa, ritmi afro-pacifici, hip-hop, reggaeton e musica elettronica, legata alle culture giovanili e alle pratiche locali di danza.",
+              "origin": "Regione pacifica della Colombia, con epicentri a Cali e Buenaventura.",
+              "evolution": "Si è diffusa attraverso feste, video musicali e social network, raggiungendo un pubblico nazionale con gruppi come Cali Flow Latino. I passi di danza e l’estetica audiovisiva sono diventati centrali nella sua identità; il suo sviluppo resta dinamico e regionale.",
+              "characteristics": "Basi ritmiche elettroniche, campionamenti e riferimenti alla salsa, bassi marcati, strutture brevi, ritornelli ripetitivi e coreografie di gruppo.",
+              "instruments": "Produzione digitale, sintetizzatori, drum machine, campionamenti, basso elettronico e voci; alcuni brani includono fiati o percussioni latine.",
+              "roots": "Salsa e musica tropicale colombiana, tradizioni afro-pacifiche, hip-hop, reggaeton, dancehall e musica elettronica."
+            },
+            "fr": {
+              "name": "Salsa choke",
+              "description": "Expression urbaine née dans la région pacifique colombienne, qui mêle des références à la salsa aux rythmes afro-pacifiques, au hip-hop, au reggaeton et à la production électronique.",
+              "history": "La salsa choke est apparue dans la région pacifique colombienne, notamment à Cali et Buenaventura, au cours de la première décennie du XXIe siècle. Cette expression urbaine et dansante croise la salsa, les rythmes afro-pacifiques, le hip-hop, le reggaeton et la musique électronique ; elle est liée aux cultures de jeunesse et aux pratiques locales de danse.",
+              "origin": "Région pacifique de la Colombie, avec des centres à Cali et Buenaventura.",
+              "evolution": "Elle s’est diffusée par les fêtes, les clips et les réseaux sociaux, atteignant un public national avec des groupes tels que Cali Flow Latino. Ses pas de danse et son esthétique audiovisuelle sont devenus centraux dans son identité ; son évolution reste dynamique et régionale.",
+              "characteristics": "Bases rythmiques électroniques, échantillons et références à la salsa, basses marquées, structures courtes, refrains répétitifs et chorégraphies collectives.",
+              "instruments": "Production numérique, synthétiseurs, boîtes à rythmes, échantillons, basse électronique et voix ; certains morceaux ajoutent des cuivres ou des percussions latines.",
+              "roots": "Salsa et musique tropicale colombienne, traditions afro-pacifiques, hip-hop, reggaeton, dancehall et musique électronique."
+            },
+            "pt-BR": {
+              "name": "Salsa choke",
+              "description": "Expressão urbana surgida na região do Pacífico colombiano, que mistura referências da salsa com ritmos afro-pacíficos, hip-hop, reggaeton e produção eletrônica.",
+              "history": "A salsa choke surgiu na região do Pacífico colombiano, especialmente em Cali e Buenaventura, durante a primeira década do século XXI. É uma expressão urbana e dançante que cruza elementos da salsa, ritmos afro-pacíficos, hip-hop, reggaeton e música eletrônica, ligada às culturas juvenis e às práticas locais de dança.",
+              "origin": "Região do Pacífico colombiano, com polos em Cali e Buenaventura.",
+              "evolution": "Espalhou-se por festas, videoclipes e redes sociais, alcançando público nacional com grupos como Cali Flow Latino. Seus passos de dança e sua estética audiovisual tornaram-se parte central de sua identidade; seu desenvolvimento continua dinâmico e regional.",
+              "characteristics": "Bases rítmicas eletrônicas, samples e referências à salsa, baixos marcantes, estruturas curtas, refrões repetitivos e coreografias coletivas.",
+              "instruments": "Produção digital, sintetizadores, baterias eletrônicas, samples, baixo eletrônico e vozes; algumas faixas também usam metais ou percussão latina.",
+              "roots": "Salsa e música tropical colombiana, tradições afro-pacíficas, hip-hop, reggaeton, dancehall e música eletrônica."
+            },
+            "de": {
+              "name": "Salsa choke",
+              "description": "Eine urbane Ausdrucksform aus der kolumbianischen Pazifikregion, die Salsa-Bezüge mit afro-pazifischen Rhythmen, Hip-Hop, Reggaeton und elektronischer Produktion verbindet.",
+              "history": "Salsa choke entstand im ersten Jahrzehnt des 21. Jahrhunderts in Kolumbiens Pazifikregion, besonders in Cali und Buenaventura. Die urbane Tanzmusik verbindet Elemente der Salsa mit afro-pazifischen Rhythmen, Hip-Hop, Reggaeton und elektronischer Musik und ist eng mit Jugendkulturen und lokalen Tanzpraktiken verbunden.",
+              "origin": "Kolumbiens Pazifikregion mit Zentren in Cali und Buenaventura.",
+              "evolution": "Über Partys, Musikvideos und soziale Netzwerke verbreitete sich die Musik landesweit; Gruppen wie Cali Flow Latino trugen dazu bei. Tanzschritte und audiovisuelle Ästhetik wurden zu zentralen Bestandteilen ihrer Identität. Die Entwicklung bleibt dynamisch und regional verankert.",
+              "characteristics": "Elektronische Rhythmusgrundlagen, Samples und Salsa-Bezüge, markante Bässe, kurze Formen, wiederholte Refrains und Gruppenchoreografien.",
+              "instruments": "Digitale Produktion, Synthesizer, Drumcomputer, Samples, elektronischer Bass und Gesang; manche Stücke ergänzen Bläser oder lateinamerikanische Perkussion.",
+              "roots": "Salsa und kolumbianische Tropical-Musik, afro-pazifische Traditionen, Hip-Hop, Reggaeton, Dancehall und elektronische Musik."
+            }
+          }
         }
       ],
       "sources": [
@@ -1280,7 +1436,59 @@ window.OPENPLAY_SOUND_ATLAS = {
       "description": "La salsa es una cultura musical y bailable transcaribeña y panlatina, formada por la circulación y transformación de tradiciones afrocubanas y puertorriqueñas en diálogo con Nueva York y otras ciudades del Caribe y América Latina. No nació de un único ritmo ni en una sola fecha: reúne son, son montuno, rumba, mambo, guaracha, plena, bomba, jazz latino y otras prácticas.",
       "history": "La genealogía de la salsa se remonta a los encuentros entre tradiciones africanas, indígenas y europeas en el Caribe, con el son cubano, la rumba, el danzón, el mambo y la guaracha como referencias fundamentales. Durante el siglo XX, músicos cubanos y puertorriqueños llevaron esos lenguajes a Nueva York y a otros centros urbanos. En las décadas de 1940 y 1950, los salones y orquestas latinas difundieron mambo, son montuno, cha-cha-chá y jazz afrocubano. En los años sesenta, una nueva generación de músicos latinos de Nueva York mezcló esas bases con soul, jazz y ritmos urbanos. La etiqueta «salsa» se consolidó comercialmente en los años setenta, especialmente alrededor de Fania Records, pero el sonido se había formado durante décadas de intercambios musicales y migratorios.",
       "evolution": "Desde la escena neoyorquina de los años sesenta y setenta, la salsa se expandió por Puerto Rico, Cuba, Colombia, Venezuela, Panamá, Perú y el resto del continente, desarrollando escenas locales. La salsa dura dio paso a corrientes románticas y comerciales en los años ochenta y noventa; al mismo tiempo, músicos cubanos desarrollaron la timba y en Cali surgieron formas de baile y producción propias. En el siglo XXI conviven la salsa clásica, la salsa romántica, las escenas locales, las fusiones urbanas y los proyectos de recuperación histórica.",
-      "characteristics": "Clave como principio organizador; diálogo entre solista y coro; montuno y soneo; tumbao de bajo y piano; percusión afrocubana; secciones de metales y arreglos para conjuntos o grandes orquestas. La instrumentación y la estructura cambian según la época, la región y la agrupación."
+      "characteristics": "Clave como principio organizador; diálogo entre solista y coro; montuno y soneo; tumbao de bajo y piano; percusión afrocubana; secciones de metales y arreglos para conjuntos o grandes orquestas. La instrumentación y la estructura cambian según la época, la región y la agrupación.",
+      "translations": {
+        "en": {
+          "name": "Salsa",
+          "description": "Salsa is a trans-Caribbean and pan-Latin musical and dance culture. It emerged through the circulation and transformation of Afro-Cuban and Puerto Rican traditions in dialogue with New York and cities across the Caribbean and Latin America. It is not a single rhythm or a style born on one date: it brings together son, son montuno, rumba, mambo, guaracha, plena, bomba, Latin jazz and other practices.",
+          "history": "Salsa's genealogy lies in encounters among African, Indigenous and European traditions in the Caribbean. Cuban son, rumba, danzón, mambo and guaracha became essential references. During the twentieth century, Cuban and Puerto Rican musicians carried these languages to New York and other urban centres. In the 1940s and 1950s, Latin orchestras popularised mambo, son montuno, cha-cha-chá and Afro-Cuban jazz. In the 1960s, a new generation of New York Latino musicians blended these foundations with soul, jazz and urban rhythms. The label “salsa” became commercially established in the 1970s, especially around Fania Records, although its sound had evolved through decades of musical and migratory exchange.",
+          "origin": "Cuba and the Caribbean, with decisive urban development in New York and subsequent expansion across the Americas.",
+          "evolution": "From the New York scene of the 1960s and 1970s, salsa spread through Puerto Rico, Cuba, Colombia, Venezuela, Panama, Peru and the rest of the continent, developing local scenes. Salsa dura was followed by romantic and commercial currents in the 1980s and 1990s; Cuban musicians developed timba, while Cali developed distinctive dance and production styles. In the twenty-first century, classic salsa, romantic salsa, local scenes, urban fusions and historical-revival projects coexist.",
+          "characteristics": "Clave as an organising principle; dialogue between lead singer and chorus; montuno and soneo; bass and piano tumbao; Afro-Cuban percussion; brass sections and arrangements for ensembles or large orchestras. Instrumentation and structure vary by period, region and group.",
+          "instruments": "Clave, congas, bongos, timbales, piano, bass and brass.",
+          "roots": "Cuban son, mambo, Latin jazz and Afro-Cuban traditions."
+        },
+        "it": {
+          "name": "Salsa",
+          "description": "La salsa è una cultura musicale e di danza trans-caraibica e panlatina, nata dalla circolazione e trasformazione delle tradizioni afro-cubane e portoricane in dialogo con New York e altre città dei Caraibi e dell’America Latina. Non deriva da un unico ritmo né da una sola data: riunisce son, son montuno, rumba, mambo, guaracha, plena, bomba, jazz latino e altre pratiche.",
+          "history": "La genealogia della salsa risale agli incontri tra tradizioni africane, indigene ed europee nei Caraibi. Il son cubano, la rumba, il danzón, il mambo e la guaracha furono riferimenti fondamentali. Nel Novecento musicisti cubani e portoricani portarono questi linguaggi a New York e in altri centri urbani. Negli anni Quaranta e Cinquanta le orchestre latine diffusero mambo, son montuno, cha-cha-chá e jazz afro-cubano. Negli anni Sessanta una nuova generazione di musicisti latini di New York li mescolò con soul, jazz e ritmi urbani. L’etichetta «salsa» si affermò commercialmente negli anni Settanta, soprattutto attorno a Fania Records, ma il suono si era formato attraverso decenni di scambi musicali e migratori.",
+          "origin": "Cuba e Caraibi; New York fu un centro urbano decisivo per il suo sviluppo, seguito dall’espansione continentale.",
+          "evolution": "Dalla scena newyorkese degli anni Sessanta e Settanta, la salsa si diffuse a Porto Rico, Cuba, Colombia, Venezuela, Panama, Perù e nel resto del continente, sviluppando scene locali. Negli anni Ottanta e Novanta la salsa dura affiancò correnti romantiche e commerciali; a Cuba si sviluppò la timba e a Cali nacquero stili propri di danza e produzione. Nel XXI secolo convivono salsa classica, romantica, scene locali, fusioni urbane e progetti di recupero storico.",
+          "characteristics": "La clave come principio organizzatore; dialogo tra solista e coro; montuno e soneo; tumbao di basso e pianoforte; percussioni afro-cubane; sezioni di fiati e arrangiamenti per gruppi e grandi orchestre. Strumentazione e struttura variano secondo epoca, regione e formazione.",
+          "instruments": "Clave, congas, bonghi, timbales, pianoforte, basso e fiati.",
+          "roots": "Son cubano, mambo, jazz latino e tradizioni afro-cubane."
+        },
+        "fr": {
+          "name": "Salsa",
+          "description": "La salsa est une culture musicale et dansée transcaribéenne et panlatine, née de la circulation et de la transformation des traditions afro-cubaines et portoricaines en dialogue avec New York et d’autres villes des Caraïbes et d’Amérique latine. Elle ne provient ni d’un rythme unique ni d’une date précise : elle réunit son, son montuno, rumba, mambo, guaracha, plena, bomba, jazz latin et d’autres pratiques.",
+          "history": "La généalogie de la salsa remonte aux rencontres entre traditions africaines, autochtones et européennes dans les Caraïbes. Le son cubain, la rumba, le danzón, le mambo et la guaracha en sont des références essentielles. Au XXe siècle, des musiciens cubains et portoricains ont porté ces langages à New York et dans d’autres centres urbains. Dans les années 1940 et 1950, les orchestres latins ont diffusé le mambo, le son montuno, le cha-cha-chá et le jazz afro-cubain. Dans les années 1960, une nouvelle génération de musiciens latinos new-yorkais les a mêlés à la soul, au jazz et aux rythmes urbains. Le terme « salsa » s’est imposé commercialement dans les années 1970, notamment autour de Fania Records, mais le son s’était construit au fil de décennies d’échanges musicaux et migratoires.",
+          "origin": "Cuba et les Caraïbes, avec un développement urbain décisif à New York puis une diffusion à l’échelle du continent.",
+          "evolution": "Depuis la scène new-yorkaise des années 1960 et 1970, la salsa s’est diffusée à Porto Rico, Cuba, en Colombie, au Venezuela, au Panama, au Pérou et dans le reste du continent, où elle a développé des scènes locales. Dans les années 1980 et 1990, la salsa dura a coexisté avec des courants romantiques et commerciaux ; à Cuba s’est développée la timba et Cali a créé ses propres styles de danse et de production. Au XXIe siècle coexistent salsa classique, salsa romantique, scènes locales, fusions urbaines et projets de redécouverte historique.",
+          "characteristics": "La clave comme principe d’organisation ; dialogue entre soliste et chœur ; montuno et soneo ; tumbao de basse et de piano ; percussions afro-cubaines ; sections de cuivres et arrangements pour ensembles ou grands orchestres. L’instrumentation et la structure varient selon l’époque, la région et le groupe.",
+          "instruments": "Clave, congas, bongos, timbales, piano, basse et cuivres.",
+          "roots": "Son cubain, mambo, jazz latin et traditions afro-cubaines."
+        },
+        "pt-BR": {
+          "name": "Salsa",
+          "description": "A salsa é uma cultura musical e de dança transcaribenha e pan-latina, formada pela circulação e transformação de tradições afro-cubanas e porto-riquenhas em diálogo com Nova York e outras cidades do Caribe e da América Latina. Não nasceu de um único ritmo nem em uma data específica: reúne son, son montuno, rumba, mambo, guaracha, plena, bomba, jazz latino e outras práticas.",
+          "history": "A genealogia da salsa remonta aos encontros entre tradições africanas, indígenas e europeias no Caribe. O son cubano, a rumba, o danzón, o mambo e a guaracha são referências fundamentais. No século XX, músicos cubanos e porto-riquenhos levaram esses repertórios a Nova York e a outros centros urbanos. Nas décadas de 1940 e 1950, orquestras latinas difundiram mambo, son montuno, cha-cha-chá e jazz afro-cubano. Nos anos 1960, uma nova geração de músicos latinos de Nova York misturou essas bases com soul, jazz e ritmos urbanos. O rótulo “salsa” se consolidou comercialmente nos anos 1970, especialmente em torno da Fania Records, embora o som já viesse se formando havia décadas por meio de intercâmbios musicais e migratórios.",
+          "origin": "Cuba e Caribe, com desenvolvimento urbano decisivo em Nova York e posterior expansão continental.",
+          "evolution": "A partir da cena nova-iorquina dos anos 1960 e 1970, a salsa se espalhou por Porto Rico, Cuba, Colômbia, Venezuela, Panamá, Peru e pelo restante do continente, criando cenas locais. A salsa dura passou a conviver com correntes românticas e comerciais nos anos 1980 e 1990; em Cuba desenvolveu-se a timba, enquanto Cali criou estilos próprios de dança e produção. No século XXI convivem salsa clássica, salsa romântica, cenas locais, fusões urbanas e projetos de recuperação histórica.",
+          "characteristics": "A clave como princípio organizador; diálogo entre cantor e coro; montuno e soneo; tumbao de baixo e piano; percussão afro-cubana; seções de metais e arranjos para conjuntos ou grandes orquestras. Instrumentação e estrutura variam conforme época, região e grupo.",
+          "instruments": "Clave, congas, bongôs, timbales, piano, baixo e metais.",
+          "roots": "Son cubano, mambo, jazz latino e tradições afro-cubanas."
+        },
+        "de": {
+          "name": "Salsa",
+          "description": "Salsa ist eine transkaribische und panlateinamerikanische Musik- und Tanzkultur. Sie entstand durch die Verbreitung und Wandlung afro-kubanischer und puerto-ricanischer Traditionen im Austausch mit New York und anderen Städten der Karibik und Lateinamerikas. Sie ist weder ein einzelner Rhythmus noch an einem einzigen Datum entstanden: Zu ihren Bestandteilen gehören Son, Son Montuno, Rumba, Mambo, Guaracha, Plena, Bomba, Latin Jazz und weitere Praktiken.",
+          "history": "Die Genealogie der Salsa geht auf Begegnungen afrikanischer, indigener und europäischer Traditionen in der Karibik zurück. Kubanischer Son, Rumba, Danzón, Mambo und Guaracha wurden zu wichtigen Bezugspunkten. Im 20. Jahrhundert brachten kubanische und puerto-ricanische Musiker diese Sprachen nach New York und in andere Städte. In den 1940er- und 1950er-Jahren verbreiteten lateinamerikanische Orchester Mambo, Son Montuno, Cha-Cha-Chá und afro-kubanischen Jazz. In den 1960er-Jahren verband eine neue Generation lateinamerikanischer Musiker in New York diese Grundlagen mit Soul, Jazz und urbanen Rhythmen. Die Bezeichnung „Salsa“ setzte sich in den 1970er-Jahren kommerziell durch, besonders im Umfeld von Fania Records; der Klang war jedoch über Jahrzehnte musikalischen und migrationsbedingten Austauschs gewachsen.",
+          "origin": "Kuba und die Karibik; New York war ein entscheidendes urbanes Zentrum der Entwicklung, danach folgte die Ausbreitung auf dem amerikanischen Kontinent.",
+          "evolution": "Von der New Yorker Szene der 1960er- und 1970er-Jahre verbreitete sich Salsa nach Puerto Rico, Kuba, Kolumbien, Venezuela, Panama, Peru und in weitere Länder, wo lokale Szenen entstanden. In den 1980er- und 1990er-Jahren entwickelte sich neben Salsa dura auch romantische und kommerzielle Salsa; in Kuba entstand Timba, während Cali eigene Tanz- und Produktionsformen entwickelte. Im 21. Jahrhundert bestehen klassische Salsa, romantische Salsa, lokale Szenen, urbane Fusionen und historische Wiederentdeckungsprojekte nebeneinander.",
+          "characteristics": "Clave als Ordnungsprinzip; Wechselspiel zwischen Solist und Chor; Montuno und Soneo; Bass- und Piano-Tumbao; afro-kubanische Perkussion; Bläsersätze und Arrangements für Ensembles oder große Orchester. Besetzung und Struktur variieren je nach Epoche, Region und Gruppe.",
+          "instruments": "Clave, Congas, Bongos, Timbales, Klavier, Bass und Bläser.",
+          "roots": "Kubanischer Son, Mambo, Latin Jazz und afro-kubanische Traditionen."
+        }
+      }
     },
     {
       "id": "son",
