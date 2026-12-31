@@ -9862,6 +9862,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Composición de Hugo Candelario González; el canal identifica el ritmo como currulao.",
               "sourceUrl": "https://www.youtube.com/watch?v=oMj8pkaledk",
               "language": "es"
+            },
+            {
+              "title": "Con el corazón",
+              "artist": "Grupo Bahía",
+              "channel": "Grupo Bahía · canal oficial",
+              "youtubeId": "DED9d3uM3Mk",
+              "source": "La descripción del canal oficial identifica explícitamente el ritmo como currulao y documenta su participación en el Festival Petronio Álvarez.",
+              "sourceUrl": "https://www.youtube.com/watch?v=DED9d3uM3Mk",
+              "language": "es"
+            },
+            {
+              "title": "El currulao me llama (Petronio 2018)",
+              "artist": "Grupo Bahía",
+              "channel": "Grupo Bahía · canal oficial",
+              "youtubeId": "H3q07JgFKwg",
+              "source": "Presentación del Grupo Bahía en el Festival Petronio Álvarez; la publicación destaca la marimba de chonta y el currulao.",
+              "sourceUrl": "https://www.youtube.com/watch?v=H3q07JgFKwg",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -10789,6 +10807,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=7iT4LghYzp8",
               "language": "en",
               "artist": "Cantadoras del Pacífico"
+            },
+            {
+              "title": "El currulao me llama (Petronio 2018)",
+              "artist": "Grupo Bahía",
+              "channel": "Grupo Bahía · canal oficial",
+              "youtubeId": "H3q07JgFKwg",
+              "source": "Presentación con marimba de chonta; la publicación del artista la identifica con el sonido tradicional del currulao.",
+              "sourceUrl": "https://www.youtube.com/watch?v=H3q07JgFKwg",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
