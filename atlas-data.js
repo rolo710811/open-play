@@ -142,7 +142,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Early formats with tres, guitar, botija or marímbula and bongos evolved into sextets and septets. Arsenio Rodríguez expanded the conjunto and deepened son montuno. Its structures, tumbaos and exchanges between chorus and soloist travelled to New York and the Caribbean and remain in contemporary salsa.",
               "characteristics": "Syncopation, clave, anticipatory bass, tres or piano guajeo, alternation between verses and montuno, call-and-response and sonero improvisation.",
               "instruments": "Cuban tres, guitar, bongos, claves, maracas, güiro and double bass; septets add trumpet. Later formats may include piano, congas and brass.",
-              "roots": "Rural traditions of eastern Cuba, Spanish décima and copla, Afro-Caribbean rhythmic and vocal practices, eastern Cuban trova and rumba."
+              "roots": "Rural traditions of eastern Cuba, Spanish décima and copla, Afro-Caribbean rhythmic and vocal practices, eastern Cuban trova and rumba.",
+              "relationship": "Structural root"
             },
             "it": {
               "name": "Son cubano e son montuno",
@@ -152,7 +153,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "I primi formati con tres, chitarra, botija o marímbula e bonghi passarono a sestetti e settetti. Arsenio Rodríguez ampliò il formato del conjunto e approfondì il son montuno. Le sue strutture, i tumbaos e il dialogo tra coro e solista raggiunsero New York e i Caraibi e restano nella salsa contemporanea.",
               "characteristics": "Sincopi, clave, basso anticipato, guajeo del tres o del pianoforte, alternanza tra copla e montuno, chiamata e risposta e improvvisazione del sonero.",
               "instruments": "Tres cubano, chitarra, bonghi, claves, maracas, güiro e contrabbasso; nei settetti anche tromba. Formati successivi aggiungono pianoforte, congas e fiati.",
-              "roots": "Tradizioni rurali della Cuba orientale, décima e copla ispaniche, pratiche ritmiche e vocali afro-caraibiche, trova orientale e rumba."
+              "roots": "Tradizioni rurali della Cuba orientale, décima e copla ispaniche, pratiche ritmiche e vocali afro-caraibiche, trova orientale e rumba.",
+              "relationship": "Radice strutturale"
             },
             "fr": {
               "name": "Son cubain et son montuno",
@@ -162,7 +164,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Les premières formations avec tres, guitare, botija ou marímbula et bongos ont évolué vers les sextets et septets. Arsenio Rodríguez a élargi le conjunto et approfondi le son montuno. Ses structures, tumbaos et dialogues entre chœur et soliste ont voyagé vers New York et les Caraïbes et restent présents dans la salsa actuelle.",
               "characteristics": "Syncope, clave, basse anticipée, guajeo du tres ou du piano, alternance entre couplets et montuno, appel-réponse et improvisation du sonero.",
               "instruments": "Tres cubain, guitare, bongos, claves, maracas, güiro et contrebasse ; les septets ajoutent la trompette. Les formations ultérieures peuvent intégrer piano, congas et cuivres.",
-              "roots": "Traditions rurales de l’est cubain, décima et copla hispaniques, pratiques rythmiques et vocales afro-caribéennes, trova orientale et rumba."
+              "roots": "Traditions rurales de l’est cubain, décima et copla hispaniques, pratiques rythmiques et vocales afro-caribéennes, trova orientale et rumba.",
+              "relationship": "Racine structurelle"
             },
             "pt-BR": {
               "name": "Son cubano e son montuno",
@@ -172,7 +175,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Os primeiros formatos com tres, violão, botija ou marímbula e bongôs deram lugar a sextetos e septetos. Arsenio Rodríguez ampliou o conjunto e aprofundou o son montuno. Suas estruturas, tumbaos e diálogos entre coro e solista chegaram a Nova York e ao Caribe e permanecem na salsa contemporânea.",
               "characteristics": "Síncope, clave, baixo antecipado, guajeo do tres ou do piano, alternância entre versos e montuno, chamada e resposta e improvisação do sonero.",
               "instruments": "Tres cubano, violão, bongôs, claves, maracas, güiro e contrabaixo; os septetos acrescentam trompete. Formatos posteriores podem incluir piano, congas e metais.",
-              "roots": "Tradições rurais do leste cubano, décima e copla hispânicas, práticas rítmicas e vocais afro-caribenhas, trova oriental e rumba."
+              "roots": "Tradições rurais do leste cubano, décima e copla hispânicas, práticas rítmicas e vocais afro-caribenhas, trova oriental e rumba.",
+              "relationship": "Raiz estrutural"
             },
             "de": {
               "name": "Kubanischer Son und Son Montuno",
@@ -182,7 +186,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Frühe Besetzungen mit Tres, Gitarre, Botija oder Marímbula und Bongos entwickelten sich zu Sextetten und Septetten. Arsenio Rodríguez erweiterte das Conjunto und vertiefte den Son Montuno. Strukturen, Tumbaos und der Dialog zwischen Chor und Solist gelangten nach New York und in die Karibik und leben in der heutigen Salsa fort.",
               "characteristics": "Synkopen, Clave, vorgezogener Bass, Guajeo auf Tres oder Klavier, Wechsel zwischen Strophe und Montuno, Ruf und Antwort sowie Improvisation des Sonero.",
               "instruments": "Kubanischer Tres, Gitarre, Bongos, Claves, Maracas, Güiro und Kontrabass; Septette ergänzen Trompete. Spätere Formate nutzen auch Klavier, Congas und Bläser.",
-              "roots": "Ländliche Traditionen Ostkubas, hispanische Décima und Copla, afrokaribische Rhythmus- und Gesangspraktiken, östliche Trova und Rumba."
+              "roots": "Ländliche Traditionen Ostkubas, hispanische Décima und Copla, afrokaribische Rhythmus- und Gesangspraktiken, östliche Trova und Rumba.",
+              "relationship": "Strukturelle Wurzel"
             }
           }
         },
@@ -307,7 +312,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Guaracha moved from theatre and popular ensembles into son and conjunto repertoires. Mambo incorporated brass arrangements, percussion and jazz resources; cha-cha-chá spread through charangas and orchestras. All three contributed repertoire, arrangements and rhythmic vocabulary to New York’s Latino scenes and to salsa.",
               "characteristics": "Guaracha: witty lyrics, lively tempo and agile phrasing. Mambo: syncopation, breaks and energetic instrumental sections. Cha-cha-chá: steady pulse, melodic phrasing and a recognisable five-step dance pattern.",
               "instruments": "Depending on the style: tres, guitar, piano, double bass, bongos, congas, timbales, güiro, maracas, trumpets, trombones, saxophones, flute and charanga violins.",
-              "roots": "Son, danzón, Cuban contradanza, rumba, musical theatre, jazz and dance-orchestra arrangements."
+              "roots": "Son, danzón, Cuban contradanza, rumba, musical theatre, jazz and dance-orchestra arrangements.",
+              "relationship": "Antecedents and influences"
             },
             "it": {
               "name": "Guaracha, mambo e cha-cha-chá",
@@ -317,7 +323,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "La guaracha passò dal teatro e dai gruppi popolari ai repertori di son e conjunto. Il mambo incorporò fiati, percussioni e risorse del jazz; il cha-cha-chá si diffuse tramite charangas e orchestre. Tutti e tre contribuirono al repertorio, agli arrangiamenti e al vocabolario ritmico delle scene latine di New York e della salsa.",
               "characteristics": "Guaracha: testi vivaci e umoristici, tempo rapido e fraseggio agile. Mambo: sincopi, stacchi e sezioni strumentali energiche. Cha-cha-chá: pulsazione regolare, fraseggio melodico e schema di danza riconoscibile in cinque passi.",
               "instruments": "Secondo lo stile: tres, chitarra, pianoforte, contrabbasso, bonghi, congas, timbales, güiro, maracas, trombe, tromboni, sassofoni, flauto e violini delle charangas.",
-              "roots": "Son, danzón, contradanza cubana, rumba, teatro musicale, jazz e arrangiamenti per orchestre da ballo."
+              "roots": "Son, danzón, contradanza cubana, rumba, teatro musicale, jazz e arrangiamenti per orchestre da ballo.",
+              "relationship": "Antecedenti e influenze"
             },
             "fr": {
               "name": "Guaracha, mambo et cha-cha-chá",
@@ -327,7 +334,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "La guaracha est passée du théâtre et des ensembles populaires aux répertoires de son et de conjunto. Le mambo a intégré les cuivres, les percussions et des ressources du jazz ; le cha-cha-chá s’est diffusé par les charangas et les orchestres. Tous trois ont enrichi le répertoire, les arrangements et le vocabulaire rythmique des scènes latinos de New York et de la salsa.",
               "characteristics": "Guaracha : textes vifs et humoristiques, tempo rapide et phrasé agile. Mambo : syncopes, breaks et sections instrumentales énergiques. Cha-cha-chá : pulsation régulière, phrasé mélodique et pas de danse caractéristique en cinq temps.",
               "instruments": "Selon le style : tres, guitare, piano, contrebasse, bongos, congas, timbales, güiro, maracas, trompettes, trombones, saxophones, flûte et violons de charanga.",
-              "roots": "Son, danzón, contradanza cubaine, rumba, théâtre musical, jazz et arrangements d’orchestres de danse."
+              "roots": "Son, danzón, contradanza cubaine, rumba, théâtre musical, jazz et arrangements d’orchestres de danse.",
+              "relationship": "Antécédents et influences"
             },
             "pt-BR": {
               "name": "Guaracha, mambo e cha-cha-chá",
@@ -337,7 +345,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "A guaracha passou dos palcos teatrais e conjuntos populares para repertórios de son e conjunto. O mambo incorporou arranjos de metais, percussão e recursos do jazz; o cha-cha-chá se difundiu por meio de charangas e orquestras. Os três contribuíram com repertório, arranjos e vocabulário rítmico para as cenas latinas de Nova York e para a salsa.",
               "characteristics": "Guaracha: letras bem-humoradas, andamento vivo e fraseado ágil. Mambo: síncopes, cortes e seções instrumentais enérgicas. Cha-cha-chá: pulso regular, fraseado melódico e padrão de dança reconhecível de cinco passos.",
               "instruments": "Conforme o estilo: tres, violão, piano, contrabaixo, bongôs, congas, timbales, güiro, maracas, trompetes, trombones, saxofones, flauta e violinos de charanga.",
-              "roots": "Son, danzón, contradanza cubana, rumba, teatro musical, jazz e arranjos de orquestras dançantes."
+              "roots": "Son, danzón, contradanza cubana, rumba, teatro musical, jazz e arranjos de orquestras dançantes.",
+              "relationship": "Antecedentes e influências"
             },
             "de": {
               "name": "Guaracha, Mambo und Cha-Cha-Chá",
@@ -347,7 +356,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Guaracha gelangte von Theaterbühnen und populären Ensembles in Son- und Conjunto-Repertoires. Mambo integrierte Bläsersätze, Perkussion und Jazzmittel; Cha-Cha-Chá verbreitete sich durch Charangas und Orchester. Alle drei bereicherten Repertoire, Arrangements und Rhythmussprache der Latino-Szenen New Yorks und der Salsa.",
               "characteristics": "Guaracha: witzige Texte, lebhaftes Tempo und bewegliche Phrasierung. Mambo: Synkopen, Breaks und energiegeladene Instrumentalabschnitte. Cha-Cha-Chá: gleichmäßiger Puls, melodische Phrasierung und ein charakteristisches Tanzmuster aus fünf Schritten.",
               "instruments": "Je nach Stil: Tres, Gitarre, Klavier, Kontrabass, Bongos, Congas, Timbales, Güiro, Maracas, Trompeten, Posaunen, Saxophone, Flöte und Charanga-Geigen.",
-              "roots": "Son, Danzón, kubanische Contradanza, Rumba, Musiktheater, Jazz und Arrangements von Tanzorchestern."
+              "roots": "Son, Danzón, kubanische Contradanza, Rumba, Musiktheater, Jazz und Arrangements von Tanzorchestern.",
+              "relationship": "Vorläufer und Einflüsse"
             }
           }
         },
@@ -468,7 +478,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Rumba was transmitted through families, neighbourhoods and solares and became an emblem of identity and cultural resistance; since 2016 it has been on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity. Bolero moved from trova and guitar duos to trios, conjuntos, large orchestras and pan-Latin repertoires, influencing romantic song and salsa.",
               "characteristics": "Rumba: interaction among quinto, tumbadoras, claves, handclaps, call-and-response singing and dance; guaguancó includes a partner-play and vacunao. Bolero: lyrical melody, expressive phrasing, tonal harmony and narrative or love lyrics.",
               "instruments": "Rumba: tumbadoras or cajones, primo/subidor drum, buleador, catá, claves, handclaps and voice. Bolero: guitar, tres, double bass, piano, light percussion and voice; instrumentation varies by period.",
-              "roots": "Rumba: Afro-Cuban musical traditions, cabildos, port communities and collective singing. Bolero: Cuban trova, Hispanic song, love poetry and serenade practices."
+              "roots": "Rumba: Afro-Cuban musical traditions, cabildos, port communities and collective singing. Bolero: Cuban trova, Hispanic song, love poetry and serenade practices.",
+              "relationship": "Rhythmic and melodic roots"
             },
             "it": {
               "name": "Rumba (incluso il guaguancó) e bolero",
@@ -478,7 +489,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "La rumba si è trasmessa nelle famiglie, nei quartieri e nei solares, diventando emblema di identità e resistenza culturale; dal 2016 è nella Lista rappresentativa del patrimonio culturale immateriale dell’UNESCO. Il bolero è passato dalla trova e dai duetti di chitarra a trii, conjuntos, grandi orchestre e repertori panlatini, influenzando la canzone romantica e la salsa.",
               "characteristics": "Rumba: interazione tra quinto, tumbadoras, claves, palmas, canto responsoriale e danza; il guaguancó include il gioco di coppia e il vacunao. Bolero: melodia lirica, fraseggio espressivo, armonia tonale e testi narrativi o amorosi.",
               "instruments": "Rumba: tumbadoras o cajones, tamburo primo/subidor, buleador, catá, claves, palmas e voce. Bolero: chitarra, tres, contrabbasso, pianoforte, percussioni leggere e voce; la strumentazione varia secondo l’epoca.",
-              "roots": "Rumba: tradizioni musicali afro-cubane, cabildos, comunità portuali e canto collettivo. Bolero: trova cubana, canzone ispanica, poesia amorosa e serenate."
+              "roots": "Rumba: tradizioni musicali afro-cubane, cabildos, comunità portuali e canto collettivo. Bolero: trova cubana, canzone ispanica, poesia amorosa e serenate.",
+              "relationship": "Radici ritmiche e melodiche"
             },
             "fr": {
               "name": "Rumba (y compris le guaguancó) et boléro",
@@ -488,7 +500,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "La rumba s’est transmise dans les familles, les quartiers et les solares et est devenue un symbole d’identité et de résistance culturelle ; depuis 2016, elle figure sur la Liste représentative du patrimoine culturel immatériel de l’UNESCO. Le boléro est passé de la trova et des duos de guitare aux trios, conjuntos, grands orchestres et répertoires panlatins, influençant la chanson romantique et la salsa.",
               "characteristics": "Rumba : interaction entre quinto, tumbadoras, claves, battements de mains, chant responsorial et danse ; le guaguancó inclut le jeu du couple et le vacunao. Boléro : mélodie lyrique, phrasé expressif, harmonie tonale et textes narratifs ou amoureux.",
               "instruments": "Rumba : tumbadoras ou cajones, tambour primo/subidor, buleador, catá, claves, battements de mains et voix. Boléro : guitare, tres, contrebasse, piano, percussions légères et voix ; l’instrumentation varie selon l’époque.",
-              "roots": "Rumba : traditions musicales afro-cubaines, cabildos, communautés portuaires et chant collectif. Boléro : trova cubaine, chanson hispanique, poésie amoureuse et sérénades."
+              "roots": "Rumba : traditions musicales afro-cubaines, cabildos, communautés portuaires et chant collectif. Boléro : trova cubaine, chanson hispanique, poésie amoureuse et sérénades.",
+              "relationship": "Racines rythmiques et mélodiques"
             },
             "pt-BR": {
               "name": "Rumba (incluindo o guaguancó) e bolero",
@@ -498,7 +511,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "A rumba foi transmitida por famílias, bairros e solares e tornou-se símbolo de identidade e resistência cultural; desde 2016 integra a Lista Representativa do Patrimônio Cultural Imaterial da UNESCO. O bolero passou da trova e dos duos de violão para trios, conjuntos, grandes orquestras e repertórios pan-latinos, influenciando a canção romântica e a salsa.",
               "characteristics": "Rumba: interação entre quinto, tumbadoras, claves, palmas, canto responsorial e dança; o guaguancó inclui o jogo de casal e o vacunao. Bolero: melodia lírica, fraseado expressivo, harmonia tonal e letras narrativas ou amorosas.",
               "instruments": "Rumba: tumbadoras ou cajones, tambor primo/subidor, buleador, catá, claves, palmas e voz. Bolero: violão, tres, contrabaixo, piano, percussão leve e voz; a instrumentação varia conforme a época.",
-              "roots": "Rumba: tradições musicais afro-cubanas, cabildos, comunidades portuárias e canto coletivo. Bolero: trova cubana, canção hispânica, poesia amorosa e serenatas."
+              "roots": "Rumba: tradições musicais afro-cubanas, cabildos, comunidades portuárias e canto coletivo. Bolero: trova cubana, canção hispânica, poesia amorosa e serenatas.",
+              "relationship": "Raízes rítmicas e melódicas"
             },
             "de": {
               "name": "Rumba (einschließlich Guaguancó) und Bolero",
@@ -508,7 +522,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Rumba wurde in Familien, Vierteln und Solares weitergegeben und zum Symbol kultureller Identität und Widerstands; seit 2016 steht sie auf der UNESCO-Liste des immateriellen Kulturerbes. Bolero entwickelte sich von Trova und Gitarrenduos zu Trios, Conjuntos, großen Orchestern und panlateinamerikanischen Repertoires und beeinflusste romantische Lieder und Salsa.",
               "characteristics": "Rumba: Zusammenspiel von Quinto, Tumbadoras, Claves, Händeklatschen, Wechselgesang und Tanz; Guaguancó umfasst das Paarduell und den Vacunao. Bolero: lyrische Melodie, ausdrucksvolle Phrasierung, tonale Harmonik und erzählende oder romantische Texte.",
               "instruments": "Rumba: Tumbadoras oder Cajones, Primo-/Subidor-Trommel, Buleador, Catá, Claves, Händeklatschen und Gesang. Bolero: Gitarre, Tres, Kontrabass, Klavier, leichte Perkussion und Gesang; die Besetzung variiert je nach Epoche.",
-              "roots": "Rumba: afro-kubanische Musiktraditionen, Cabildos, Hafengemeinschaften und gemeinschaftlicher Gesang. Bolero: kubanische Trova, hispanisches Lied, Liebespoesie und Serenaden."
+              "roots": "Rumba: afro-kubanische Musiktraditionen, Cabildos, Hafengemeinschaften und gemeinschaftlicher Gesang. Bolero: kubanische Trova, hispanisches Lied, Liebespoesie und Serenaden.",
+              "relationship": "Rhythmische und melodische Wurzeln"
             }
           }
         },
@@ -629,7 +644,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "In Cuba it developed as a dance craze in the late 1950s. In New York it was adapted by Latin ensembles and club scenes, contributing to the musical environment of the 1960s. Its patterns, flute and violin arrangements and dance energy remained in later salsa and charanga repertoires.",
               "characteristics": "Lively, skipping pulse, syncopated accents, flute melodies, violin phrases and a dance built around alternating steps and bouncing movement.",
               "instruments": "Flute, violins, piano, double bass, güiro, timbales and charanga percussion; formats vary by ensemble.",
-              "roots": "Cuban charanga, danzón, son, mambo and urban popular-dance traditions."
+              "roots": "Cuban charanga, danzón, son, mambo and urban popular-dance traditions.",
+              "relationship": "Related dance current"
             },
             "it": {
               "name": "Pachanga",
@@ -639,7 +655,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "A Cuba si sviluppò come moda da ballo alla fine degli anni Cinquanta. A New York fu adattata dai gruppi latini e dalla scena dei club, contribuendo all’ambiente musicale degli anni Sessanta. I suoi schemi, gli arrangiamenti di flauti e violini e l’energia danzante rimasero nei repertori successivi di salsa e charanga.",
               "characteristics": "Ritmo vivace e saltellante, accenti sincopati, melodie di flauto, frasi di violino e danza con passi alternati e rimbalzi.",
               "instruments": "Flauto, violini, pianoforte, contrabbasso, güiro, timbales e percussioni da charanga; i formati variano secondo il gruppo.",
-              "roots": "Charanga cubana, danzón, son, mambo e tradizioni urbane di ballo popolare."
+              "roots": "Charanga cubana, danzón, son, mambo e tradizioni urbane di ballo popolare.",
+              "relationship": "Corrente di danza correlata"
             },
             "fr": {
               "name": "Pachanga",
@@ -649,7 +666,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "À Cuba, elle s’est développée comme une mode dansante à la fin des années 1950. À New York, elle a été adaptée par les ensembles latins et les clubs, contribuant au paysage musical des années 1960. Ses motifs, ses arrangements de flûte et de violon et son énergie dansante ont perduré dans les répertoires ultérieurs de salsa et de charanga.",
               "characteristics": "Pulsation vive et sautillante, accents syncopés, mélodies de flûte, phrases de violon et danse fondée sur l’alternance des pas et le rebond.",
               "instruments": "Flûte, violons, piano, contrebasse, güiro, timbales et percussions de charanga ; les formations varient selon les ensembles.",
-              "roots": "Charanga cubaine, danzón, son, mambo et traditions urbaines de danse populaire."
+              "roots": "Charanga cubaine, danzón, son, mambo et traditions urbaines de danse populaire.",
+              "relationship": "Courant dansant apparenté"
             },
             "pt-BR": {
               "name": "Pachanga",
@@ -659,7 +677,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Em Cuba, desenvolveu-se como moda de dança no fim dos anos 1950. Em Nova York, foi adaptada por conjuntos latinos e pela cena dos clubes, contribuindo para o ambiente musical dos anos 1960. Seus padrões, arranjos de flauta e violino e energia dançante permaneceram nos repertórios posteriores de salsa e charanga.",
               "characteristics": "Pulso vivo e saltitante, acentos sincopados, melodias de flauta, frases de violino e dança baseada em passos alternados e pequenos saltos.",
               "instruments": "Flauta, violinos, piano, contrabaixo, güiro, timbales e percussão de charanga; os formatos variam conforme o conjunto.",
-              "roots": "Charanga cubana, danzón, son, mambo e tradições urbanas de dança popular."
+              "roots": "Charanga cubana, danzón, son, mambo e tradições urbanas de dança popular.",
+              "relationship": "Vertente dançante relacionada"
             },
             "de": {
               "name": "Pachanga",
@@ -669,7 +688,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "In Kuba entwickelte sie sich Ende der 1950er-Jahre als Tanzmode. In New York wurde sie von lateinamerikanischen Ensembles und der Clubszene angepasst und prägte das Musikleben der 1960er-Jahre. Ihre Muster, Flöten- und Geigenarrangements und Tanzenergie blieben in späteren Salsa- und Charanga-Repertoires erhalten.",
               "characteristics": "Lebhafter, hüpfender Puls, synkopierte Akzente, Flötenmelodien, Geigenphrasen und ein Tanz mit wechselnden Schritten und federnder Bewegung.",
               "instruments": "Flöte, Geigen, Klavier, Kontrabass, Güiro, Timbales und Charanga-Perkussion; die Besetzung variiert je nach Ensemble.",
-              "roots": "Kubanische Charanga, Danzón, Son, Mambo und urbane Volkstanztraditionen."
+              "roots": "Kubanische Charanga, Danzón, Son, Mambo und urbane Volkstanztraditionen.",
+              "relationship": "Verwandte Tanzströmung"
             }
           }
         },
@@ -794,7 +814,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Both traditions travelled with Puerto Rican migration and were revitalised in New York and other diaspora communities. Groups such as Los Pleneros de la 21 and Viento de Agua renewed arrangements and formats while retaining community roots. Bomba preserves numerous regional rhythms, while plena maintains its narrative and journalistic role.",
               "characteristics": "Bomba: the primo or subidor barrel drum responds to the dancer’s movements; regional rhythms and call-and-response forms vary. Plena: accounts of events, refrains, hand drums of different sizes and güiro; it is often called “the people’s newspaper.”",
               "instruments": "Bomba: barrel drums, primo/subidor, buleador, cuá, maracas and voice. Plena: panderetas or panderos—requinto, segundo and seguidor—güiro and voices.",
-              "roots": "West African and Caribbean heritages, Afro-Puerto Rican community practices, inter-island Caribbean exchange and histories of labour, migration and resistance."
+              "roots": "West African and Caribbean heritages, Afro-Puerto Rican community practices, inter-island Caribbean exchange and histories of labour, migration and resistance.",
+              "relationship": "Afro-Puerto Rican traditions"
             },
             "it": {
               "name": "Bomba e plena (Porto Rico)",
@@ -804,7 +825,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Entrambe le tradizioni viaggiarono con la migrazione portoricana e si rinnovarono a New York e in altre comunità della diaspora. Gruppi come Los Pleneros de la 21 e Viento de Agua hanno rinnovato arrangiamenti e formati senza abbandonare le radici comunitarie. La bomba conserva numerosi ritmi regionali e la plena mantiene la sua funzione narrativa e giornalistica.",
               "characteristics": "Bomba: il barrile primo o subidor dialoga con i movimenti del ballerino; esistono ritmi regionali e forme responsoriali. Plena: narrazione di fatti, ritornelli, panderetas di diverse dimensioni e güiro; è spesso definita «il giornale del popolo».",
               "instruments": "Bomba: tamburi a botte, primo/subidor, buleador, cuá, maracas e voce. Plena: panderetas o panderos —requinto, segundo e seguidor—, güiro e voci.",
-              "roots": "Eredità dell’Africa occidentale e dei Caraibi, pratiche comunitarie afro-portoricane, scambi tra isole caraibiche e storie di lavoro, migrazione e resistenza."
+              "roots": "Eredità dell’Africa occidentale e dei Caraibi, pratiche comunitarie afro-portoricane, scambi tra isole caraibiche e storie di lavoro, migrazione e resistenza.",
+              "relationship": "Tradizioni afro-portoricane"
             },
             "fr": {
               "name": "Bomba et plena (Porto Rico)",
@@ -814,7 +836,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Les deux traditions ont voyagé avec les migrations portoricaines et ont été revitalisées à New York et dans d’autres communautés de la diaspora. Des groupes comme Los Pleneros de la 21 et Viento de Agua ont renouvelé les arrangements et les formats sans abandonner leurs racines communautaires. La bomba conserve plusieurs rythmes régionaux et la plena garde son rôle narratif et journalistique.",
               "characteristics": "Bomba : le tambour primo ou subidor dialogue avec les mouvements de la personne qui danse ; les rythmes régionaux et les formes responsoriales varient. Plena : récits d’événements, refrains, tambours à main de tailles différentes et güiro ; on la surnomme souvent « le journal du peuple ». ",
               "instruments": "Bomba : tambours en tonneau, primo/subidor, buleador, cuá, maracas et voix. Plena : panderetas ou panderos —requinto, segundo et seguidor—, güiro et voix.",
-              "roots": "Héritages d’Afrique de l’Ouest et des Caraïbes, pratiques communautaires afro-portoricaines, échanges entre îles caribéennes et histoires de travail, de migration et de résistance."
+              "roots": "Héritages d’Afrique de l’Ouest et des Caraïbes, pratiques communautaires afro-portoricaines, échanges entre îles caribéennes et histoires de travail, de migration et de résistance.",
+              "relationship": "Traditions afro-portoricaines"
             },
             "pt-BR": {
               "name": "Bomba e plena (Porto Rico)",
@@ -824,7 +847,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "As duas tradições viajaram com a migração porto-riquenha e foram revitalizadas em Nova York e em outras comunidades da diáspora. Grupos como Los Pleneros de la 21 e Viento de Agua renovaram arranjos e formatos sem abandonar as raízes comunitárias. A bomba preserva vários ritmos regionais e a plena mantém sua função narrativa e jornalística.",
               "characteristics": "Bomba: o tambor primo ou subidor dialoga com os movimentos da pessoa que dança; há ritmos regionais e formas responsoriais. Plena: relatos de acontecimentos, refrões, pandeiros de vários tamanhos e güiro; costuma ser chamada de “o jornal do povo”.",
               "instruments": "Bomba: tambores de barril, primo/subidor, buleador, cuá, maracas e voz. Plena: panderetas ou panderos —requinto, segundo e seguidor—, güiro e vozes.",
-              "roots": "Heranças da África Ocidental e do Caribe, práticas comunitárias afro-porto-riquenhas, intercâmbios entre ilhas caribenhas e histórias de trabalho, migração e resistência."
+              "roots": "Heranças da África Ocidental e do Caribe, práticas comunitárias afro-porto-riquenhas, intercâmbios entre ilhas caribenhas e histórias de trabalho, migração e resistência.",
+              "relationship": "Tradições afro-porto-riquenhas"
             },
             "de": {
               "name": "Bomba und Plena (Puerto Rico)",
@@ -834,7 +858,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Beide Traditionen verbreiteten sich mit der puerto-ricanischen Migration und wurden in New York und anderen Diaspora-Gemeinschaften erneuert. Gruppen wie Los Pleneros de la 21 und Viento de Agua entwickelten Arrangements und Besetzungen weiter, ohne die Gemeinschaftswurzeln aufzugeben. Bomba bewahrt zahlreiche regionale Rhythmen; Plena behält ihre erzählerische und journalistische Funktion.",
               "characteristics": "Bomba: Die Primo- oder Subidor-Fasstrommel reagiert auf die Bewegungen der tanzenden Person; regionale Rhythmen und Wechselgesangsformen variieren. Plena: Ereigniserzählungen, Refrains, Handtrommeln verschiedener Größen und Güiro; sie wird oft „Zeitung des Volkes“ genannt.",
               "instruments": "Bomba: Fasstrommeln, Primo/Subidor, Buleador, Cuá, Maracas und Gesang. Plena: Panderetas oder Panderos —Requinto, Segundo und Seguidor—, Güiro und Stimmen.",
-              "roots": "Westafrikanische und karibische Erbschaften, afro-puerto-ricanische Gemeinschaftspraktiken, Austausch zwischen karibischen Inseln sowie Geschichten von Arbeit, Migration und Widerstand."
+              "roots": "Westafrikanische und karibische Erbschaften, afro-puerto-ricanische Gemeinschaftspraktiken, Austausch zwischen karibischen Inseln sowie Geschichten von Arbeit, Migration und Widerstand.",
+              "relationship": "Afro-puerto-ricanische Traditionen"
             }
           }
         },
@@ -959,7 +984,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Cumbia travelled through Latin America and generated Colombian, Mexican, Peruvian, Argentine and other local scenes; there is no single pan-regional cumbia. Merengue moved from rural accordion formats to güira-and-tambora ensembles and later to orchestras and guitar- and saxophone-led forms. Pambiche remains within the merengue family and should not be treated as a separate genre.",
               "characteristics": "Cumbia: a binary cycle, dialogue between melody and percussion, and partner-dance patterns; instrumentation varies by region. Merengue: binary pulse, syncopation and dialogue between güira, tambora and bass; pambiche has a more restrained feel.",
               "instruments": "Traditional cumbia: gaitas, flutes, alegre and llamador drums, tambora and maracas. Orchestral cumbia: accordion, clarinet, brass, piano, bass and percussion. Merengue: accordion or saxophone, güira, tambora, bass and vocals.",
-              "roots": "Cumbia: Afro-Colombian, Indigenous Caribbean-coast and European traditions. Merengue: rural Dominican musical practices, African and European heritages and Caribbean circulation."
+              "roots": "Cumbia: Afro-Colombian, Indigenous Caribbean-coast and European traditions. Merengue: rural Dominican musical practices, African and European heritages and Caribbean circulation.",
+              "relationship": "Regional tropical dialogue and exchange"
             },
             "it": {
               "name": "Cumbia e merengue (incluso il pambiche)",
@@ -969,7 +995,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "La cumbia viaggiò in America Latina generando scene colombiane, messicane, peruviane, argentine e altre varianti locali: non esiste un’unica cumbia panregionale. Il merengue passò dai formati rurali con fisarmonica a gruppi di güira e tambora e poi a orchestre e formazioni con chitarra e sassofono. Il pambiche resta nella famiglia del merengue e non va trattato come genere indipendente.",
               "characteristics": "Cumbia: ciclo binario, dialogo tra melodia e percussione e schemi di danza in coppia; la strumentazione cambia secondo la regione. Merengue: pulsazione binaria, sincopi e dialogo tra güira, tambora e basso; il pambiche ha un andamento più contenuto.",
               "instruments": "Cumbia tradizionale: gaitas, flauti, tamburi alegre e llamador, tambora e maracas. Cumbia orchestrale: fisarmonica, clarinetto, fiati, pianoforte, basso e percussioni. Merengue: fisarmonica o sassofono, güira, tambora, basso e voci.",
-              "roots": "Cumbia: tradizioni afrocolombiane, indigene della costa caraibica e apporti europei. Merengue: pratiche musicali rurali dominicane, eredità africane ed europee e circolazione caraibica."
+              "roots": "Cumbia: tradizioni afrocolombiane, indigene della costa caraibica e apporti europei. Merengue: pratiche musicali rurali dominicane, eredità africane ed europee e circolazione caraibica.",
+              "relationship": "Dialogo e scambio tropicale regionale"
             },
             "fr": {
               "name": "Cumbia et merengue (y compris le pambiche)",
@@ -979,7 +1006,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "La cumbia a circulé en Amérique latine et donné naissance à des scènes colombiennes, mexicaines, péruviennes, argentines et autres ; il n’existe pas une seule cumbia panrégionale. Le merengue est passé des formats ruraux à accordéon aux ensembles güira-tambora, puis aux orchestres et formations avec guitare et saxophone. Le pambiche reste une modalité du merengue et non un genre indépendant.",
               "characteristics": "Cumbia : cycle binaire, dialogue entre mélodie et percussion et pas de danse en couple ; l’instrumentation varie selon la région. Merengue : pulsation binaire, syncope et dialogue entre güira, tambora et basse ; le pambiche a un mouvement plus retenu.",
               "instruments": "Cumbia traditionnelle : gaitas, flûtes, tambours alegre et llamador, tambora et maracas. Cumbia orchestrale : accordéon, clarinette, cuivres, piano, basse et percussions. Merengue : accordéon ou saxophone, güira, tambora, basse et voix.",
-              "roots": "Cumbia : traditions afro-colombiennes, autochtones de la côte caraïbe et apports européens. Merengue : pratiques musicales rurales dominicaines, héritages africains et européens et circulations caribéennes."
+              "roots": "Cumbia : traditions afro-colombiennes, autochtones de la côte caraïbe et apports européens. Merengue : pratiques musicales rurales dominicaines, héritages africains et européens et circulations caribéennes.",
+              "relationship": "Dialogue et échange tropical régional"
             },
             "pt-BR": {
               "name": "Cumbia e merengue (incluindo o pambiche)",
@@ -989,7 +1017,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "A cumbia percorreu a América Latina e gerou cenas colombianas, mexicanas, peruanas, argentinas e outras variantes locais; não existe uma única cumbia pan-regional. O merengue passou de formatos rurais com acordeão para conjuntos de güira e tambora e, depois, para orquestras e formações com guitarra e saxofone. O pambiche permanece na família do merengue e não deve ser tratado como gênero independente.",
               "characteristics": "Cumbia: ciclo binário, diálogo entre melodia e percussão e padrões de dança em par; a instrumentação varia conforme a região. Merengue: pulso binário, síncope e diálogo entre güira, tambora e baixo; o pambiche tem andamento mais contido.",
               "instruments": "Cumbia tradicional: gaitas, flautas, tambores alegre e llamador, tambora e maracas. Cumbia orquestral: acordeão, clarinete, metais, piano, baixo e percussão. Merengue: acordeão ou saxofone, güira, tambora, baixo e vozes.",
-              "roots": "Cumbia: tradições afro-colombianas, indígenas da costa caribenha e contribuições europeias. Merengue: práticas musicais rurais dominicanas, heranças africanas e europeias e circulação caribenha."
+              "roots": "Cumbia: tradições afro-colombianas, indígenas da costa caribenha e contribuições europeias. Merengue: práticas musicais rurais dominicanas, heranças africanas e europeias e circulação caribenha.",
+              "relationship": "Diálogo e intercâmbio tropical regional"
             },
             "de": {
               "name": "Cumbia und Merengue (einschließlich Pambiche)",
@@ -999,7 +1028,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Cumbia verbreitete sich in Lateinamerika und entwickelte kolumbianische, mexikanische, peruanische, argentinische und weitere lokale Szenen; eine einheitliche panregionale Cumbia gibt es nicht. Merengue wandelte sich von ländlichen Akkordeonformaten zu Güira-Tambora-Ensembles und später zu Orchestern sowie Gitarren- und Saxophonformationen. Pambiche bleibt Teil der Merengue-Familie und ist kein eigenständiges Genre.",
               "characteristics": "Cumbia: binärer Zyklus, Dialog zwischen Melodie und Perkussion und Paartanzmuster; die Besetzung variiert regional. Merengue: binärer Puls, Synkopen und Zusammenspiel von Güira, Tambora und Bass; Pambiche wirkt zurückhaltender.",
               "instruments": "Traditionelle Cumbia: Gaitas, Flöten, Alegre- und Llamador-Trommeln, Tambora und Maracas. Orchester-Cumbia: Akkordeon, Klarinette, Bläser, Klavier, Bass und Perkussion. Merengue: Akkordeon oder Saxophon, Güira, Tambora, Bass und Gesang.",
-              "roots": "Cumbia: afro-kolumbianische, indigene Traditionen der Karibikküste und europäische Einflüsse. Merengue: ländliche dominikanische Musikpraktiken, afrikanische und europäische Erbschaften und karibischer Austausch."
+              "roots": "Cumbia: afro-kolumbianische, indigene Traditionen der Karibikküste und europäische Einflüsse. Merengue: ländliche dominikanische Musikpraktiken, afrikanische und europäische Erbschaften und karibischer Austausch.",
+              "relationship": "Regionaler tropischer Dialog und Austausch"
             }
           }
         },
@@ -1119,7 +1149,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Timba expanded during the Special Period and came to dominate much of Cuba’s dance-music scene. Bands such as NG La Banda, La Charanga Habanera, Manolín, Los Van Van and Havana D’Primera developed different approaches, incorporating jazz, funk, rap and Cuban popular music.",
               "characteristics": "Abrupt dynamic changes, brass blocks, breaks, highly active bass and piano tumbaos, polyrhythm, vocal improvisation and an intense relationship between band, dancers and audience.",
               "instruments": "Piano, electric bass, drums, timbales, congas, bongos, güiro, brass—trumpets, trombones and saxophones—voices and, depending on the group, synthesizers.",
-              "roots": "Cuban son, son montuno, songo, rumba, Cuban dance music, Afro-Cuban jazz, funk and other urban musics."
+              "roots": "Cuban son, son montuno, songo, rumba, Cuban dance music, Afro-Cuban jazz, funk and other urban musics.",
+              "relationship": "Related Cuban development"
             },
             "it": {
               "name": "Timba",
@@ -1129,7 +1160,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "La timba si espanse durante il Periodo Speciale e arrivò a dominare gran parte della scena cubana da ballo. Gruppi come NG La Banda, La Charanga Habanera, Manolín, Los Van Van e Havana D’Primera svilupparono approcci diversi, integrando jazz, funk, rap e musica popolare cubana.",
               "characteristics": "Cambi improvvisi di dinamica, blocchi di fiati, breaks, tumbaos di basso e pianoforte molto attivi, poliritmia, improvvisazione vocale e rapporto intenso tra band, ballerini e pubblico.",
               "instruments": "Pianoforte, basso elettrico, batteria, timbales, congas, bonghi, güiro, fiati —trombe, tromboni e sassofoni—, voci e, secondo il gruppo, sintetizzatori.",
-              "roots": "Son cubano, son montuno, songo, rumba, musica popolare da ballo cubana, jazz afro-cubano, funk e altre musiche urbane."
+              "roots": "Son cubano, son montuno, songo, rumba, musica popolare da ballo cubana, jazz afro-cubano, funk e altre musiche urbane.",
+              "relationship": "Sviluppo cubano correlato"
             },
             "fr": {
               "name": "Timba",
@@ -1139,7 +1171,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "La timba s’est développée pendant la Période spéciale et a dominé une grande partie de la scène cubaine de danse. Des groupes comme NG La Banda, La Charanga Habanera, Manolín, Los Van Van et Havana D’Primera ont élaboré des approches différentes, intégrant jazz, funk, rap et musique populaire cubaine.",
               "characteristics": "Changements brusques de dynamique, blocs de cuivres, breaks, tumbaos de basse et de piano très actifs, polyrythmie, improvisation vocale et relation intense entre groupe, danseurs et public.",
               "instruments": "Piano, basse électrique, batterie, timbales, congas, bongos, güiro, cuivres —trompettes, trombones et saxophones—, voix et, selon le groupe, synthétiseurs.",
-              "roots": "Son cubain, son montuno, songo, rumba, musique populaire dansante cubaine, jazz afro-cubain, funk et autres musiques urbaines."
+              "roots": "Son cubain, son montuno, songo, rumba, musique populaire dansante cubaine, jazz afro-cubain, funk et autres musiques urbaines.",
+              "relationship": "Développement cubain apparenté"
             },
             "pt-BR": {
               "name": "Timba",
@@ -1149,7 +1182,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "A timba se expandiu durante o Período Especial e passou a dominar boa parte da cena dançante cubana. Bandas como NG La Banda, La Charanga Habanera, Manolín, Los Van Van e Havana D’Primera desenvolveram abordagens distintas, incorporando jazz, funk, rap e música popular cubana.",
               "characteristics": "Mudanças bruscas de dinâmica, blocos de metais, breaks, tumbaos muito ativos de baixo e piano, polirritmia, improvisação vocal e relação intensa entre banda, dançarinos e público.",
               "instruments": "Piano, baixo elétrico, bateria, timbales, congas, bongôs, güiro, metais —trompetes, trombones e saxofones—, vozes e, conforme o grupo, sintetizadores.",
-              "roots": "Son cubano, son montuno, songo, rumba, música popular dançante cubana, jazz afro-cubano, funk e outras músicas urbanas."
+              "roots": "Son cubano, son montuno, songo, rumba, música popular dançante cubana, jazz afro-cubano, funk e outras músicas urbanas.",
+              "relationship": "Desenvolvimento cubano relacionado"
             },
             "de": {
               "name": "Timba",
@@ -1159,7 +1193,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Timba verbreitete sich während der Sonderperiode und prägte einen großen Teil der kubanischen Tanzmusikszene. Bands wie NG La Banda, La Charanga Habanera, Manolín, Los Van Van und Havana D’Primera entwickelten unterschiedliche Ansätze und integrierten Jazz, Funk, Rap und kubanische Popularmusik.",
               "characteristics": "Abrupte Dynamikwechsel, Bläserblöcke, Breaks, sehr aktive Bass- und Piano-Tumbaos, Polyrhythmik, vokale Improvisation und ein intensives Verhältnis zwischen Band, Tänzern und Publikum.",
               "instruments": "Klavier, E-Bass, Schlagzeug, Timbales, Congas, Bongos, Güiro, Bläser —Trompeten, Posaunen und Saxophone—, Gesang und je nach Gruppe Synthesizer.",
-              "roots": "Kubanischer Son, Son Montuno, Songo, Rumba, kubanische Tanzmusik, afro-kubanischer Jazz, Funk und andere urbane Musikformen."
+              "roots": "Kubanischer Son, Son Montuno, Songo, Rumba, kubanische Tanzmusik, afro-kubanischer Jazz, Funk und andere urbane Musikformen.",
+              "relationship": "Verwandte kubanische Entwicklung"
             }
           }
         },
@@ -1284,7 +1319,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "It enjoyed a brief but intense boom before salsa consolidated in the 1970s. Although parts of the music industry moved away from it, its musicians and repertoire survived and it experienced a revival in the twenty-first century. Its legacy remains in the history of Latin soul and salsa.",
               "characteristics": "Syncopated Latin rhythms, son montuno patterns, piano and Afro-Cuban percussion combined with soul and R&B grooves; often bilingual lyrics and catchy choruses.",
               "instruments": "Piano, organ, bass, drums, congas, bongos, timbales, brass, electric guitar and vocals; combinations vary by ensemble.",
-              "roots": "Son montuno, mambo, cha-cha-chá, African American soul, rhythm and blues, doo-wop, funk and New York Latino youth culture."
+              "roots": "Son montuno, mambo, cha-cha-chá, African American soul, rhythm and blues, doo-wop, funk and New York Latino youth culture.",
+              "relationship": "Afro-Caribbean and New York fusion"
             },
             "it": {
               "name": "Boogaloo",
@@ -1294,7 +1330,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Conobbe un boom breve ma intenso prima della consolidazione della salsa negli anni Settanta. Sebbene parte dell’industria musicale lo abbia messo da parte, musicisti e repertorio sono sopravvissuti e nel XXI secolo è tornato a suscitare interesse. La sua eredità resta nella storia del Latin soul e della salsa.",
               "characteristics": "Ritmi latini sincopati, schemi di son montuno, pianoforte e percussioni afro-cubane combinati con groove soul e R&B; testi spesso bilingui e ritornelli orecchiabili.",
               "instruments": "Pianoforte, organo, basso, batteria, congas, bonghi, timbales, fiati, chitarra elettrica e voci; le combinazioni variano secondo il gruppo.",
-              "roots": "Son montuno, mambo, cha-cha-chá, soul afroamericano, rhythm and blues, doo-wop, funk e cultura giovanile latina di New York."
+              "roots": "Son montuno, mambo, cha-cha-chá, soul afroamericano, rhythm and blues, doo-wop, funk e cultura giovanile latina di New York.",
+              "relationship": "Fusione afro-caraibica e newyorkese"
             },
             "fr": {
               "name": "Boogaloo",
@@ -1304,7 +1341,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Il a connu un essor bref mais intense avant la consolidation de la salsa dans les années 1970. Malgré son recul dans une partie de l’industrie musicale, ses musiciens et son répertoire ont survécu et ont connu un regain d’intérêt au XXIe siècle. Son héritage demeure dans l’histoire du Latin soul et de la salsa.",
               "characteristics": "Rythmes latins syncopés, motifs de son montuno, piano et percussions afro-cubaines associés aux grooves de soul et de R&B ; paroles souvent bilingues et refrains accrocheurs.",
               "instruments": "Piano, orgue, basse, batterie, congas, bongos, timbales, cuivres, guitare électrique et voix ; les combinaisons varient selon les ensembles.",
-              "roots": "Son montuno, mambo, cha-cha-chá, soul afro-américaine, rhythm and blues, doo-wop, funk et culture de la jeunesse latino de New York."
+              "roots": "Son montuno, mambo, cha-cha-chá, soul afro-américaine, rhythm and blues, doo-wop, funk et culture de la jeunesse latino de New York.",
+              "relationship": "Fusion afro-caribéenne et new-yorkaise"
             },
             "pt-BR": {
               "name": "Boogaloo",
@@ -1314,7 +1352,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Teve um auge breve, mas intenso, antes da consolidação da salsa nos anos 1970. Embora parte da indústria musical tenha se afastado dele, seus músicos e repertório sobreviveram e houve uma retomada de interesse no século XXI. Seu legado permanece na história do Latin soul e da salsa.",
               "characteristics": "Ritmos latinos sincopados, padrões de son montuno, piano e percussão afro-cubana combinados com grooves de soul e R&B; letras frequentemente bilíngues e refrões marcantes.",
               "instruments": "Piano, órgão, baixo, bateria, congas, bongôs, timbales, metais, guitarra elétrica e vozes; as combinações variam conforme o conjunto.",
-              "roots": "Son montuno, mambo, cha-cha-chá, soul afro-americano, rhythm and blues, doo-wop, funk e cultura juvenil latina de Nova York."
+              "roots": "Son montuno, mambo, cha-cha-chá, soul afro-americano, rhythm and blues, doo-wop, funk e cultura juvenil latina de Nova York.",
+              "relationship": "Fusão afro-caribenha e nova-iorquina"
             },
             "de": {
               "name": "Boogaloo",
@@ -1324,7 +1363,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "evolution": "Vor der Festigung der Salsa in den 1970er-Jahren erlebte Boogaloo einen kurzen, intensiven Aufschwung. Obwohl Teile der Musikindustrie sich davon abwandten, überlebten Musiker und Repertoire; im 21. Jahrhundert kam es zu einer Wiederentdeckung. Das Erbe bleibt in der Geschichte von Latin Soul und Salsa präsent.",
               "characteristics": "Synkopierte lateinamerikanische Rhythmen, Son-Montuno-Muster, Klavier und afro-kubanische Perkussion treffen auf Soul- und R&B-Grooves; häufig zweisprachige Texte und eingängige Refrains.",
               "instruments": "Klavier, Orgel, Bass, Schlagzeug, Congas, Bongos, Timbales, Bläser, E-Gitarre und Gesang; die Besetzungen variieren je nach Ensemble.",
-              "roots": "Son Montuno, Mambo, Cha-Cha-Chá, afroamerikanischer Soul, Rhythm and Blues, Doo-Wop, Funk und die Latino-Jugendkultur New Yorks."
+              "roots": "Son Montuno, Mambo, Cha-Cha-Chá, afroamerikanischer Soul, Rhythm and Blues, Doo-Wop, Funk und die Latino-Jugendkultur New Yorks.",
+              "relationship": "Afrokaribische Fusion aus New York"
             }
           }
         }
