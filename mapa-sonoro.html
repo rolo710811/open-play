@@ -44,6 +44,64 @@
 .atlas-related button:hover{background:#28658b}.atlas-open-genre{display:inline-flex;margin-top:14px;padding:10px 15px;border-radius:999px;background:#214f6b;border:1px solid #75bce2;color:#fff!important;text-decoration:none;font-weight:800}.atlas-open-genre:hover{background:#28658b}
 @media(max-width:600px){.atlas-graph-toolbar{align-items:flex-start;flex-direction:column}.atlas-graph-toolbar span{line-height:1.5}#atlas-graph{height:540px}.atlas-node-label{font-size:11px}.atlas-hub-label{font-size:14px}}
 
+
+/* OPEN PLAY · Atlas visual refresh · 2026 */
+.atlas-wrap{max-width:1400px;padding-top:clamp(18px,3vw,38px)}
+.atlas-intro{max-width:980px;margin-bottom:24px}
+.atlas-kicker{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid #78bce744;border-radius:999px;background:#16364d99;color:#9ddcff;letter-spacing:.12em}
+.atlas-kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:#e98c91;box-shadow:0 0 14px #e98c91}
+.atlas-intro h1{letter-spacing:-.055em;text-shadow:0 8px 35px #0005}
+.atlas-intro h1 span{background:linear-gradient(95deg,#8bd3f4,#b9d8ff 52%,#e9a1a7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.atlas-intro p{max-width:760px;margin:14px auto 0;font-size:1.03rem}
+.atlas-switches{gap:8px;margin:18px 0}
+.atlas-switches button{min-width:180px;padding:11px 18px;font-weight:800;transition:.2s}
+.atlas-switches button[aria-pressed=true]{background:linear-gradient(110deg,#28658b,#367fa5);box-shadow:0 7px 24px #24688c55}
+.atlas-panel{border-radius:26px;background:linear-gradient(155deg,#122b3eeb,#091a29f5);border-color:#82c8ec35;box-shadow:0 26px 75px #020b14aa,inset 0 1px #ffffff0a}
+.atlas-tools{gap:10px;margin-bottom:12px}
+.atlas-tools input{flex:1;min-width:min(100%,280px);border-radius:14px;background:#0b2030;border-color:#78bce755;padding:13px 16px}
+.atlas-tools input:focus,.atlas-tools select:focus{outline:2px solid #83c9ed;outline-offset:2px}
+.atlas-tools select{border-radius:14px;background:#0b2030}
+.atlas-filter{gap:7px;margin:12px 0 16px}
+.atlas-filter button{padding:8px 13px;font-size:.82rem;font-weight:700;transition:transform .18s,background .18s}
+.atlas-filter button:hover{transform:translateY(-2px)}
+.atlas-filter button[aria-pressed=true]{background:#d06b78;border-color:#ffc0c4;box-shadow:0 4px 16px #c35e6940}
+.atlas-genealogy{border-radius:22px!important;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#1d4c69 0%,#102d43 48%,#081725 100%)!important;box-shadow:inset 0 0 100px #020d1a88,0 12px 38px #020b1470}
+.atlas-genealogy:before{content:"";position:absolute;inset:42px 0 36px;pointer-events:none;opacity:.35;background:radial-gradient(circle at 50% 50%,transparent 0 17%,#9bd8f31c 17.15% 17.3%,transparent 17.45% 31%,#9bd8f318 31.15% 31.3%,transparent 31.45% 46%,#9bd8f314 46.15% 46.3%,transparent 46.45%),linear-gradient(90deg,transparent 49.9%,#9bd8f310 50%,transparent 50.1%),linear-gradient(0deg,transparent 49.9%,#9bd8f310 50%,transparent 50.1%)}
+.atlas-graph-toolbar{background:linear-gradient(90deg,#0b1e2cdd,#153a52bb);backdrop-filter:blur(10px);padding:13px 18px;color:#c9e8fa;border-bottom-color:#8ac9ec30}
+.atlas-graph-toolbar span{font-size:.75rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.atlas-graph-toolbar div{gap:7px;flex-wrap:wrap}
+.atlas-graph-toolbar button{border-radius:999px;border-color:#79b9da55;background:#173e59;padding:7px 12px;font-weight:800;transition:.18s}
+.atlas-graph-toolbar button:hover{background:#347fa8;transform:translateY(-1px)}
+#atlas-graph{height:clamp(580px,67vw,790px);position:relative;z-index:1}
+.atlas-hub{filter:drop-shadow(0 0 17px #70c5ed42);stroke-width:2.5}
+.atlas-hub-label{font-size:18px;font-weight:800;letter-spacing:-.025em}
+.atlas-hub-count{fill:#d4e9f7;font-size:12px}
+.atlas-node-circle{stroke-width:2;filter:drop-shadow(0 5px 8px #020c18a8)}
+.atlas-graph-node{transition:opacity .2s}
+.atlas-graph-node:hover .atlas-node-circle,.atlas-graph-node:focus .atlas-node-circle{filter:drop-shadow(0 0 13px #b5e9ff)}
+.atlas-node-label{font-size:14px;font-weight:800;paint-order:stroke;stroke:#0b2030;stroke-width:4px;stroke-linejoin:round}
+.atlas-graph-hint{position:relative;z-index:2;background:#07172599;color:#b7d7e9;padding:11px 14px;font-size:.76rem}
+.atlas-detail{gap:16px;margin-top:20px;padding:clamp(16px,2.5vw,24px);border:1px solid #7dbfe044;border-radius:20px;background:linear-gradient(125deg,#163a52aa,#0b2030aa)}
+.atlas-detail h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:#e6f6ff}
+.atlas-detail p{color:#c5d9e7}
+.atlas-meta div{border-left:3px solid #79c4e9;background:#14364c66;border-radius:0 10px 10px 0;padding:10px 12px}
+.atlas-meta b{color:#8ed4f5}
+.atlas-listen a{box-shadow:0 6px 18px #0003;transition:transform .18s,filter .18s}
+.atlas-listen a:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.atlas-related button{background:#163c55;border-color:#77b9dc66}
+.atlas-open-genre{background:linear-gradient(110deg,#28658b,#347fa5);box-shadow:0 7px 20px #0b0f1640}
+.atlas-cards{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.atlas-card{position:relative;overflow:hidden;border-radius:16px;background:linear-gradient(140deg,#173b53cc,#0d2537cc);border-color:#83c9ed33;padding:16px;transition:transform .2s,border-color .2s,background .2s}
+.atlas-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(#7cc9ee,#d77c88)}
+.atlas-card:hover{transform:translateY(-3px);border-color:#8ac9ec99;background:#1b4964}
+.atlas-card strong{font-size:1.02rem}
+.atlas-card small{color:#a9c9dc}
+.atlas-geo-secondary{border-top-color:#8ac9ec33}
+.atlas-geo-secondary summary{display:inline-flex;padding:10px 14px;border:1px solid #76b7d755;border-radius:999px;background:#14364c;color:#a8dcf6}
+.atlas-note{padding:14px 16px;border-left:3px solid #d77c88;background:#102a3d;border-radius:0 12px 12px 0}
+@media(max-width:760px){.atlas-wrap{padding-left:13px;padding-right:13px}.atlas-panel{padding:12px}.atlas-switches button{min-width:0;flex:1}.atlas-detail{padding:15px}.atlas-cards{grid-template-columns:repeat(2,minmax(0,1fr))}#atlas-graph{height:570px}.atlas-graph-toolbar{flex-direction:row;align-items:center}.atlas-graph-toolbar span{max-width:48%;font-size:.66rem}}
+@media(max-width:460px){.atlas-cards{grid-template-columns:1fr}.atlas-graph-toolbar{align-items:flex-start;flex-direction:column}.atlas-graph-toolbar span{max-width:none}.atlas-graph-toolbar div{width:100%}.atlas-graph-toolbar button{flex:1}#atlas-graph{height:540px}.atlas-intro h1{font-size:clamp(2.1rem,12vw,3.1rem)}}
+
 </style>
 </head>
 <body>
@@ -71,11 +129,11 @@
 <div class="atlas-tools"><input id="atlas-search" type="search" data-ph="search" placeholder="Buscar ritmo, país o instrumento..." aria-label="Buscar ritmo, país o instrumento"><select id="region-filter" aria-label="Filtrar por región"><option value="all" data-t="allRegions">Todas las regiones</option><option value="Caribe">Caribe</option><option value="México y Centroamérica">México y Centroamérica</option><option value="Andes">Andes</option><option value="Llanos y norte">Llanos y norte</option><option value="Cono Sur">Cono Sur</option><option value="Brasil">Brasil</option></select></div>
 <div id="atlas-filter" class="atlas-filter" aria-label="Familias musicales"></div>
 <div class="atlas-network atlas-genealogy" aria-label="Mapa interactivo de géneros musicales conectados">
-  <div class="atlas-graph-toolbar"><span>MAPA DE GÉNEROS · Explora, acerca y descubre conexiones</span><div><button type="button" id="atlas-back-overview" aria-label="Volver a todas las familias">Todas las familias</button><button type="button" id="atlas-zoom-out" aria-label="Alejar">−</button><button type="button" id="atlas-zoom-in" aria-label="Acercar">+</button><button type="button" id="atlas-zoom-reset">Centrar</button></div></div>
+  <div class="atlas-graph-toolbar"><span>ATLAS SONORO · Explora las familias y sus conexiones</span><div><button type="button" id="atlas-back-overview" aria-label="Volver a todas las familias">Todas las familias</button><button type="button" id="atlas-zoom-out" aria-label="Alejar">−</button><button type="button" id="atlas-zoom-in" aria-label="Acercar">+</button><button type="button" id="atlas-zoom-reset">Centrar</button></div></div>
   <svg id="atlas-graph" viewBox="0 0 1800 1320" role="group" aria-label="Red visual de familias y géneros musicales. Selecciona un género para ver sus conexiones y escuchar ejemplos.">
     <g id="atlas-graph-world"></g>
   </svg>
-  <div class="atlas-graph-hint">Desplaza el mapa arrastrando · Usa la rueda o los botones para acercar y alejar · Selecciona un género para explorar</div>
+  <div class="atlas-graph-hint">Arrastra para recorrer el atlas · Acerca para descubrir cada ritmo · Selecciona un género para abrir su historia y sus subgéneros</div>
 </div>
 <details class="atlas-geo-secondary"><summary>Consultar también el mapa geográfico por países</summary><div id="atlas-geography" class="atlas-geography" role="region" aria-label="Mapa geográfico interactivo de América Latina"></div><p class="atlas-map-caption">Mapa geográfico orientativo · OpenStreetMap</p></details>
 <div class="atlas-detail" id="atlas-detail" aria-live="polite"><div><h2 data-t="choose">Elige un ritmo para comenzar</h2><p data-t="chooseCopy">Selecciona cualquiera de los nodos para conocer su historia, territorio e instrumentos.</p></div></div>
@@ -151,6 +209,9 @@ graphSvg.addEventListener("pointermove",e=>{if(!dragState)return;const r=graphSv
 function stopGraphDrag(){dragState=null;graphSvg.classList.remove("is-dragging")}
 graphSvg.addEventListener("pointerup",stopGraphDrag);graphSvg.addEventListener("pointercancel",stopGraphDrag);
 function svgEl(tag,attrs={},parent=world){const el=document.createElementNS(SVG_NS,tag);Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,String(v)));parent.appendChild(el);return el}
+const familyPalette=["#69bde8","#d77f91","#9bcf9b","#d5ad70","#a995df","#5dc5b5","#e69b68","#8caee8","#d78bc0","#b8c87a"];
+function familyColor(name){const index=Math.max(0,families.indexOf(name));return familyPalette[index%familyPalette.length]}
+
 function graphPositions(list){
  const groups=[...new Set(list.map(g=>g.family))],positions={},centers={};
  if(family==="all"&&!$("atlas-search").value.trim()&&mode==="family"){
@@ -183,7 +244,7 @@ function drawGraph(list){
    Object.entries(centers).forEach(([fam,c])=>{
      const count=genres.filter(g=>g.family===fam).length;
      const node=svgEl("g",{class:"atlas-hub-node",tabindex:"0",role:"button","aria-label":`Explorar familia ${fam}, ${count} géneros`,"data-family":fam});
-     svgEl("circle",{cx:c.x,cy:c.y,r:82,class:"atlas-hub"},node);
+     svgEl("circle",{cx:c.x,cy:c.y,r:104,fill:"none",stroke:familyColor(fam),"stroke-opacity":".22","stroke-width":"2","stroke-dasharray":"4 12"},node);svgEl("circle",{cx:c.x,cy:c.y,r:86,fill:familyColor(fam),"fill-opacity":".12",stroke:familyColor(fam),"stroke-opacity":".8","stroke-width":"2",class:"atlas-hub"},node);svgEl("circle",{cx:c.x+58,cy:c.y-60,r:5,fill:familyColor(fam)});
      const title=svgEl("text",{x:c.x,y:c.y-5,class:"atlas-hub-label"},node);title.textContent=fam;
      const sub=svgEl("text",{x:c.x,y:c.y+23,class:"atlas-hub-count"},node);sub.textContent=`${count} géneros · explorar →`;
      const open=()=>{family=fam;render();graphReset()};
@@ -200,13 +261,13 @@ function drawGraph(list){
    const path=svgEl("path",{d:`M ${p.x} ${p.y} Q ${(p.x+q.x)/2+bend} ${(p.y+q.y)/2-bend} ${q.x} ${q.y}`,class:"atlas-edge atlas-edge--"+type,"data-from":a,"data-to":b,"data-relation":type});
  });
  Object.entries(centers).forEach(([fam,c])=>{
-   svgEl("circle",{cx:c.x,cy:c.y,r:40,class:"atlas-hub"});
+   svgEl("circle",{cx:c.x,cy:c.y,r:57,fill:"none",stroke:familyColor(fam),"stroke-opacity":".25","stroke-width":"2","stroke-dasharray":"3 8"});svgEl("circle",{cx:c.x,cy:c.y,r:43,fill:familyColor(fam),"fill-opacity":".16",stroke:familyColor(fam),"stroke-width":"2",class:"atlas-hub"});
    const t=svgEl("text",{x:c.x,y:c.y+5,class:"atlas-hub-label"});t.textContent=fam;
  });
  list.forEach(g=>{
    const p=positions[g.id];if(!p)return;
    const node=svgEl("g",{class:"atlas-graph-node"+(g.id===active?" is-active":""),tabindex:"0",role:"button","aria-label":"Explorar "+g.name,"data-id":g.id});
-   svgEl("circle",{cx:p.x,cy:p.y,r:27,class:"atlas-node-circle"},node);
+   const genreSubgenres=g.subgenres||g.relatedStyles||[];const nodeRadius=Math.min(34,25+Math.sqrt(genreSubgenres.length)*1.1);svgEl("circle",{cx:p.x,cy:p.y,r:nodeRadius+8,fill:familyColor(g.family),"fill-opacity":".09",stroke:familyColor(g.family),"stroke-opacity":".42","stroke-width":"1"},node);svgEl("circle",{cx:p.x,cy:p.y,r:nodeRadius,fill:familyColor(g.family),"fill-opacity":".38",stroke:familyColor(g.family),class:"atlas-node-circle"},node);
    const label=svgEl("text",{x:p.x,y:p.y+45,class:"atlas-node-label"},node);label.textContent=g.name;
    node.addEventListener("mouseenter",()=>highlightGraph(g.id));node.addEventListener("focus",()=>highlightGraph(g.id));
    node.addEventListener("mouseleave",clearGraphHighlight);node.addEventListener("blur",clearGraphHighlight);
