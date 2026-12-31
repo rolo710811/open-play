@@ -477,11 +477,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "La pollera colorá",
-              "artist": "Orquesta de Lucho Bermúdez",
+              "artist": "Sonora Ponceña",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=ePsvyjinsJg",
-              "youtubeId": "ePsvyjinsJg"
+              "sourceUrl": "https://www.youtube.com/watch?v=Q1ZXx2JJK1M",
+              "youtubeId": "Q1ZXx2JJK1M"
             },
             {
               "title": "La múcura",
