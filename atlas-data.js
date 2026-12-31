@@ -2898,12 +2898,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "Veinte años / Amor de millones",
+              "title": "Amor de millones",
               "artist": "Sara González",
-              "channel": "Fonarte Latino",
-              "youtubeId": "RKTq3HmQ8IY",
-              "source": "Audio oficial de Fonarte Latino; incluye la interpretación de Sara González.",
-              "sourceUrl": "https://www.youtube.com/watch?v=RKTq3HmQ8IY",
+              "channel": "Sara González - Topic",
+              "youtubeId": "DzxJn5RpOMg",
+              "source": "Audio distribuido por The Orchard Enterprises; pista individual de Sara González.",
+              "sourceUrl": "https://www.youtube.com/watch?v=DzxJn5RpOMg",
               "language": "es"
             },
             {
@@ -3058,9 +3058,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "verificationNote": "Las 10 URLs devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador."
+          "verificationNote": "Las 10 URLs devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "classificationNote": "Se presenta como vertiente temática y de repertorio dentro del movimiento de la Nueva Trova, no como un subgénero musical autónomo."
         }
-      ]
+      ],
+      "classificationNote": "La Nueva Trova Cubana es un movimiento de cantautores y canción de autor, no un género definido por un único patrón rítmico. Sus repertorios incorporan formas y ritmos diversos de la música cubana y latinoamericana."
     },
     {
       "id": "sonjarocho",
