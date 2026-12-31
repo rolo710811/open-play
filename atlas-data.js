@@ -2024,7 +2024,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "Baila mi son montuno",
+              "title": "Dundumbanza",
               "artist": "Arsenio Rodríguez",
               "youtubeId": "W15frN6R7ts",
               "sourceUrl": "https://www.youtube.com/watch?v=W15frN6R7ts",
@@ -2380,7 +2380,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "Hay un runrun",
+              "title": "Chan Chan",
               "artist": "Compay Segundo",
               "youtubeId": "WAjRmHODjyQ",
               "sourceUrl": "https://www.youtube.com/watch?v=WAjRmHODjyQ",
