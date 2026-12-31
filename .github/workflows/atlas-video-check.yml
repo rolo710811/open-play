@@ -24,7 +24,7 @@ jobs:
         shell: bash
         run: |
           node <<'NODE'
-          const fs = require('node:fs');
+          import fs from 'node:fs';
 
           const raw = fs.readFileSync('atlas-data.js', 'utf8');
           const match = raw.match(/window\.OPENPLAY_SOUND_ATLAS\s*=\s*([\s\S]*);\s*$/);
