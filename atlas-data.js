@@ -211,87 +211,81 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "La rumba y el guaguancó enriquecen el lenguaje percusivo y la expresión afrocubana; el bolero aporta recursos melódicos y sentimentales.",
           "videos": [
             {
-              "title": "Guaguancó (demostración en vivo)",
+              "title": "Guaguancó",
               "artist": "Los Muñequitos de Matanzas",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=TPqWwldJHI0",
-              "youtubeId": "TPqWwldJHI0"
+              "youtubeId": "TPqWwldJHI0",
+              "sourceUrl": "https://www.youtube.com/watch?v=TPqWwldJHI0"
             },
             {
-              "title": "Rumba: Columbia (demostración en vivo)",
+              "title": "Rumba: Columbia",
               "artist": "Los Muñequitos de Matanzas",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=UammPLtG-sE",
-              "youtubeId": "UammPLtG-sE"
+              "youtubeId": "UammPLtG-sE",
+              "sourceUrl": "https://www.youtube.com/watch?v=UammPLtG-sE"
             },
             {
-              "title": "Rumba en Cuba: Columbia (Fiesta del Tambor)",
-              "artist": "Los Muñequitos de Matanzas",
+              "title": "La polémica",
+              "artist": "Los Papines",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=VoxpSjYVHH0",
-              "youtubeId": "VoxpSjYVHH0"
+              "source": "YouTube"
             },
             {
               "title": "Yambú",
-              "artist": "Los Muñequitos de Matanzas",
+              "artist": "Yoruba Andabo",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=pCilnTcXKk8",
-              "youtubeId": "pCilnTcXKk8"
+              "source": "YouTube"
             },
             {
-              "title": "Yambú (demostración en vivo)",
-              "artist": "Los Muñequitos de Matanzas",
+              "title": "Congo yambumba",
+              "artist": "Mongo Santamaría",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=96TsMtRggAk",
-              "youtubeId": "96TsMtRggAk"
+              "source": "YouTube"
             },
             {
               "title": "Drume negrita",
-              "artist": "Bola de Nieve (interpretación en Classical Baby / HBO)",
+              "artist": "Bola de Nieve",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=jrcgow6hXs0",
-              "youtubeId": "jrcgow6hXs0"
+              "youtubeId": "jrcgow6hXs0",
+              "sourceUrl": "https://www.youtube.com/watch?v=jrcgow6hXs0"
             },
             {
               "title": "Dos gardenias",
               "artist": "Buena Vista Social Club",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=fugRvM6s5fc",
-              "youtubeId": "fugRvM6s5fc"
+              "youtubeId": "fugRvM6s5fc",
+              "sourceUrl": "https://www.youtube.com/watch?v=fugRvM6s5fc"
             },
             {
               "title": "Veinte años",
               "artist": "Omara Portuondo",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=8qkm0TpBOwE",
-              "youtubeId": "8qkm0TpBOwE"
+              "youtubeId": "8qkm0TpBOwE",
+              "sourceUrl": "https://www.youtube.com/watch?v=8qkm0TpBOwE"
             },
             {
               "title": "Lágrimas negras",
               "artist": "Trío Matamoros",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=MupOz-Jp5XA",
-              "youtubeId": "MupOz-Jp5XA"
+              "youtubeId": "MupOz-Jp5XA",
+              "sourceUrl": "https://www.youtube.com/watch?v=MupOz-Jp5XA"
             },
             {
               "title": "Silencio",
               "artist": "Celia Cruz y La Sonora Matancera",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=mUsBhY-OXbs",
-              "youtubeId": "mUsBhY-OXbs"
+              "youtubeId": "mUsBhY-OXbs",
+              "sourceUrl": "https://www.youtube.com/watch?v=mUsBhY-OXbs"
             }
           ],
-          "playlistStatus": "curated-tracklist-video-verification-in-progress"
+          "playlistStatus": "editorial-diversification-video-verification-in-progress"
         },
         {
           "id": "pachanga",
@@ -304,83 +298,73 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Joe Quijano",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=Bb3G-Vjo-XA",
-              "youtubeId": "Bb3G-Vjo-XA"
+              "youtubeId": "Bb3G-Vjo-XA",
+              "sourceUrl": "https://www.youtube.com/watch?v=Bb3G-Vjo-XA"
+            },
+            {
+              "title": "Es ilusión",
+              "artist": "Joe Quijano",
+              "language": "es",
+              "source": "YouTube"
             },
             {
               "title": "El güiro de Macorina",
               "artist": "Johnny Pacheco",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=57x39ktaKNs",
-              "youtubeId": "57x39ktaKNs"
+              "youtubeId": "57x39ktaKNs",
+              "sourceUrl": "https://www.youtube.com/watch?v=57x39ktaKNs"
             },
             {
               "title": "El chéchere",
               "artist": "Johnny Pacheco y Pete Conde Rodríguez",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=BQbD5W_4n0o",
-              "youtubeId": "BQbD5W_4n0o"
-            },
-            {
-              "title": "Con su bataola",
-              "artist": "Johnny Pacheco y su Charanga",
-              "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=ir-sM9GozL0",
-              "youtubeId": "ir-sM9GozL0"
-            },
-            {
-              "title": "Sabroso como el guarapo",
-              "artist": "Johnny Pacheco y Elliot Romero",
-              "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=YyJXazYR5-k",
-              "youtubeId": "YyJXazYR5-k"
+              "youtubeId": "BQbD5W_4n0o",
+              "sourceUrl": "https://www.youtube.com/watch?v=BQbD5W_4n0o"
             },
             {
               "title": "La rueda",
               "artist": "Manolín Morel",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=Cl-xrJfP4n8",
-              "youtubeId": "Cl-xrJfP4n8"
+              "youtubeId": "Cl-xrJfP4n8",
+              "sourceUrl": "https://www.youtube.com/watch?v=Cl-xrJfP4n8"
             },
             {
               "title": "Ponte en la bola",
               "artist": "Manolín Morel",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=1LqsLN8AGYg",
-              "youtubeId": "1LqsLN8AGYg"
-            },
-            {
-              "title": "Vuelvo a vivir, vuelvo a cantar",
-              "artist": "Joe Quijano",
-              "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=HHn6GSkxCig",
-              "youtubeId": "HHn6GSkxCig"
+              "youtubeId": "1LqsLN8AGYg",
+              "sourceUrl": "https://www.youtube.com/watch?v=1LqsLN8AGYg"
             },
             {
               "title": "Pachanga en Changa",
-              "artist": "Joe Quijano",
+              "artist": "Charlie Palmieri",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=quPSCvm3TMg",
-              "youtubeId": "quPSCvm3TMg"
+              "source": "YouTube"
             },
             {
-              "title": "El dulcerito",
-              "artist": "Joe Quijano",
+              "title": "Pachanga with Joe Cuba",
+              "artist": "Joe Cuba Sextet",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=Q0wvDzLQqkE",
-              "youtubeId": "Q0wvDzLQqkE"
+              "source": "YouTube"
+            },
+            {
+              "title": "Pachanga a la charanga",
+              "artist": "Orquesta Aragón",
+              "language": "es",
+              "source": "YouTube"
+            },
+            {
+              "title": "Pachanga",
+              "artist": "Alegre All-Stars",
+              "language": "es",
+              "source": "YouTube"
             }
           ],
-          "playlistStatus": "curated-tracklist-video-verification-in-progress"
+          "playlistStatus": "editorial-diversification-video-verification-in-progress"
         },
         {
           "id": "bomba-plena",
@@ -390,86 +374,70 @@ window.OPENPLAY_SOUND_ATLAS = {
           "videos": [
             {
               "title": "Bámbulae",
-              "artist": "Plena Libre",
+              "artist": "Tradicional puertorriqueña",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=0B9u7FDv-jc",
-              "youtubeId": "0B9u7FDv-jc"
+              "source": "YouTube"
             },
             {
               "title": "Ola de la mar",
-              "artist": "Viento de Agua con Tito Matos y Pedrito Ruiz",
+              "artist": "Pedro Ruiz",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=-5IofyG0Z84",
-              "youtubeId": "-5IofyG0Z84"
+              "source": "YouTube"
             },
             {
-              "title": "Quinto y Tumbador (plena)",
-              "artist": "Viento de Agua",
+              "title": "Juba",
+              "artist": "Raul y Freddy Ayala",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=3jxJiWVo6j0",
-              "youtubeId": "3jxJiWVo6j0"
+              "source": "YouTube"
             },
             {
               "title": "El león",
               "artist": "Richard Martínez (composición de Tite Curet Alonso)",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=Wpi1FPDKY6E",
-              "youtubeId": "Wpi1FPDKY6E"
+              "youtubeId": "Wpi1FPDKY6E",
+              "sourceUrl": "https://www.youtube.com/watch?v=Wpi1FPDKY6E"
             },
             {
               "title": "Somos Boricuas",
               "artist": "Los Pleneros de la 21",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=9HANCoVDn7k",
-              "youtubeId": "9HANCoVDn7k"
+              "youtubeId": "9HANCoVDn7k",
+              "sourceUrl": "https://www.youtube.com/watch?v=9HANCoVDn7k"
             },
             {
-              "title": "El testigo",
+              "title": "Para todos ustedes",
               "artist": "Los Pleneros de la 21",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=5Sz2JvQYaT8",
-              "youtubeId": "5Sz2JvQYaT8"
+              "source": "YouTube"
             },
             {
-              "title": "Viento de Agua llegó",
+              "title": "Mayelá",
               "artist": "Viento de Agua",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=EhGC_XWdPHg",
-              "youtubeId": "EhGC_XWdPHg"
-            },
-            {
-              "title": "Pa' un plenero",
-              "artist": "Viento de Agua",
-              "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=glYhH2qcduU",
-              "youtubeId": "glYhH2qcduU"
+              "source": "YouTube"
             },
             {
               "title": "Siré y Siré",
               "artist": "Viento de Agua",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=JGunBjC0lSM",
-              "youtubeId": "JGunBjC0lSM"
+              "source": "YouTube"
+            },
+            {
+              "title": "Ahora sí",
+              "artist": "Plena Libre",
+              "language": "es",
+              "source": "YouTube"
             },
             {
               "title": "Cucú (bomba)",
-              "artist": "Viento de Agua",
+              "artist": "Hermanos Cepeda",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=mO_PtBSlf7A",
-              "youtubeId": "mO_PtBSlf7A"
+              "source": "YouTube"
             }
           ],
-          "playlistStatus": "curated-tracklist-video-verification-in-progress"
+          "playlistStatus": "editorial-diversification-video-verification-in-progress"
         },
         {
           "id": "cumbia-merengue-pambiche",
