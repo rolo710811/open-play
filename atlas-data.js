@@ -441,7 +441,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Viento de Agua",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Sir%C3%A9%20y%20Sir%C3%A9%20Viento%20de%20Agua"
+              "sourceUrl": "https://www.youtube.com/watch?v=JGunBjC0lSM",
+              "youtubeId": "JGunBjC0lSM"
             },
             {
               "title": "Juba",
@@ -531,10 +532,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Pambiche de novia",
-              "artist": "Fefita La Grande",
+              "artist": "Juan Luis Guerra 4.40",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Pambiche%20de%20novia%20Fefita%20La%20Grande"
+              "sourceUrl": "https://www.youtube.com/watch?v=HkVGJlfP7so",
+              "youtubeId": "HkVGJlfP7so"
             }
           ],
           "playlistStatus": "curated-tracklist-video-verification-in-progress"
