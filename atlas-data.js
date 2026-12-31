@@ -7349,6 +7349,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Registro de banda de pueblo en Píllaro, Tungurahua, con sanjuanitos y pasacalles.",
               "sourceUrl": "https://www.youtube.com/watch?v=TMSTSc_w3Q8",
               "language": "es"
+            },
+            {
+              "title": "San Jerónimo — Sanjuanito de banda de pueblo",
+              "artist": "San Jerónimo La Banda de Bandas",
+              "channel": "SAN JERÓNIMO LA BANDA DE BANDAS",
+              "youtubeId": "15LeZLhUHf4",
+              "source": "Registro de banda de pueblo durante los carnavales de La Merced, Valle de los Chillos.",
+              "sourceUrl": "https://www.youtube.com/watch?v=15LeZLhUHf4",
+              "language": "es"
+            },
+            {
+              "title": "Sanjuanito de mi Tierra",
+              "artist": "Banda Show 24 de Mayo de Patate",
+              "channel": "The Orchard Enterprises",
+              "youtubeId": "SyPdRcgLqIs",
+              "source": "Grabación distribuida por The Orchard; metadatos identifican banda ecuatoriana y sanjuanito.",
+              "sourceUrl": "https://www.youtube.com/watch?v=SyPdRcgLqIs",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -9394,6 +9412,42 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=H_AOtasBxqY",
               "language": "es",
               "artist": "Rafael Escalona"
+            },
+            {
+              "title": "La Caña Guatera",
+              "artist": "Los Violines de Valledupar",
+              "channel": "The Orchard Enterprises",
+              "youtubeId": "-rofGgBtZ_o",
+              "source": "Repertorio educativo de aires vallenatos que clasifica esta grabación dentro del merengue.",
+              "sourceUrl": "https://www.youtube.com/watch?v=-rofGgBtZ_o",
+              "language": "es"
+            },
+            {
+              "title": "Los Sabanales",
+              "artist": "Los Corraleros de Majagual",
+              "channel": "The Orchard Enterprises",
+              "youtubeId": "oeAY5uNOsCA",
+              "source": "Repertorio educativo de aires vallenatos; tema listado en la sección de merengues.",
+              "sourceUrl": "https://www.youtube.com/watch?v=oeAY5uNOsCA",
+              "language": "es"
+            },
+            {
+              "title": "Hace un mes",
+              "artist": "Vallenato tradicional",
+              "channel": "The Orchard Enterprises",
+              "youtubeId": "gh-CaRXjs4",
+              "source": "Repertorio educativo de aires vallenatos; tema listado en la sección de merengues.",
+              "sourceUrl": "https://www.youtube.com/watch?v=gh-CaRXjs4",
+              "language": "es"
+            },
+            {
+              "title": "La Burrita",
+              "artist": "Vallenato tradicional",
+              "channel": "The Orchard Enterprises",
+              "youtubeId": "gvzxuniBHwl",
+              "source": "Repertorio educativo de aires vallenatos; tema listado en la sección de merengues.",
+              "sourceUrl": "https://www.youtube.com/watch?v=gvzxuniBHwl",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -9559,6 +9613,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=0e-ag88Cocw",
               "language": "es",
               "artist": "Raúl Brito y Egidio Cuadrado"
+            },
+            {
+              "title": "Me dejó solito",
+              "artist": "Jorge Celedón",
+              "channel": "The Orchard Enterprises",
+              "youtubeId": "dvqmoa2WAss",
+              "source": "Repertorio educativo de aires vallenatos; tema listado en la sección de puya.",
+              "sourceUrl": "https://www.youtube.com/watch?v=dvqmoa2WAss",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
