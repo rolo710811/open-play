@@ -165,15 +165,97 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Salsa. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "Eddie Santiago — Lluvia (Salsa romántica)",
-              "channel": "Mi Rincon Romantico",
-              "youtubeId": "xmllLw3uYSw",
-              "source": "Registro de un clásico de la salsa romántica puertorriqueña de finales de los años ochenta.",
-              "sourceUrl": "https://www.youtube.com/watch?v=xmllLw3uYSw",
+              "title": "Tú Con Él",
+              "artist": "Frankie Ruiz",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "uvc9uf0we6g",
+              "source": "Grabación clásica de salsa romántica; referencia de escucha de Salsa Vida.",
+              "sourceUrl": "https://www.youtube.com/watch?v=uvc9uf0we6g",
+              "language": "es"
+            },
+            {
+              "title": "Lluvia",
+              "artist": "Eddie Santiago",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "2-S4i-1jai4",
+              "source": "Clásico de Eddie Santiago incluido en la guía de salsa romántica de Salsa Vida.",
+              "sourceUrl": "https://www.youtube.com/watch?v=2-S4i-1jai4",
+              "language": "es"
+            },
+            {
+              "title": "Ven, Devórame Otra Vez",
+              "artist": "Lalo Rodríguez",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "e494zPaEc6A",
+              "source": "Éxito de 1988 citado por Salsa Vida como referente de la corriente sensual.",
+              "sourceUrl": "https://www.youtube.com/watch?v=e494zPaEc6A",
+              "language": "es"
+            },
+            {
+              "title": "Tú No Le Amas, Le Temes",
+              "artist": "Luis Enrique",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "simAxInj004",
+              "source": "Grabación representativa de Luis Enrique en la salsa romántica.",
+              "sourceUrl": "https://www.youtube.com/watch?v=simAxInj004",
+              "language": "es"
+            },
+            {
+              "title": "Conciencia",
+              "artist": "Gilberto Santa Rosa",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "7kbjKCj-rMQ",
+              "source": "Grabación de Gilberto Santa Rosa incluida en la guía de escucha de Salsa Vida.",
+              "sourceUrl": "https://www.youtube.com/watch?v=7kbjKCj-rMQ",
+              "language": "es"
+            },
+            {
+              "title": "No Me Acostumbro",
+              "artist": "Rey Ruiz",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "oW8UfSTQEmo",
+              "source": "Éxito de Rey Ruiz de comienzos de los años noventa.",
+              "sourceUrl": "https://www.youtube.com/watch?v=oW8UfSTQEmo",
+              "language": "es"
+            },
+            {
+              "title": "Amores Como el Nuestro",
+              "artist": "Jerry Rivera",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "TlfbAPW0yF4",
+              "source": "Tema del álbum Cuenta Conmigo (1992).",
+              "sourceUrl": "https://www.youtube.com/watch?v=TlfbAPW0yF4",
+              "language": "es"
+            },
+            {
+              "title": "Hasta Que Te Conocí",
+              "artist": "Marc Anthony",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "jx0uWVg0fp4",
+              "source": "Versión salsera de la composición de Juan Gabriel.",
+              "sourceUrl": "https://www.youtube.com/watch?v=jx0uWVg0fp4",
+              "language": "es"
+            },
+            {
+              "title": "He Tratado",
+              "artist": "Víctor Manuelle",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "7wpVJvRIKYQ",
+              "source": "Grabación de Víctor Manuelle incluida en la guía de Salsa Vida.",
+              "sourceUrl": "https://www.youtube.com/watch?v=7wpVJvRIKYQ",
+              "language": "es"
+            },
+            {
+              "title": "Ese Hombre",
+              "artist": "La India",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "bnv9r-FcD6I",
+              "source": "Interpretación de La India incluida en la guía de Salsa Vida.",
+              "sourceUrl": "https://www.youtube.com/watch?v=bnv9r-FcD6I",
               "language": "es"
             }
           ],
-          "curationStatus": "curated",
+          "curationStatus": "10 canciones seleccionadas; una grabación por artista; videos enlazados desde la guía de escucha de Salsa Vida.",
           "history": "La salsa romántica se desarrolló con fuerza durante la década de 1980, especialmente en Puerto Rico y Nueva York, cuando productores y músicos adaptaron baladas populares y nuevas canciones amorosas a arreglos de salsa. El cambio no fue solamente temático: también favoreció voces más melódicas, arreglos de estudio pulidos y una mayor centralidad del cantante. Es una corriente dentro de la historia plural de la salsa, no una sustitución de sus raíces afrocaribeñas.",
           "origin": "Puerto Rico y Nueva York fueron centros decisivos de su desarrollo y difusión durante los años ochenta; su recepción se extendió rápidamente por América Latina.",
           "evolution": "A partir de los años noventa convivió con la salsa dura, la salsa sensual y otras escenas nacionales. Sus arreglos y repertorios se han renovado con intérpretes de distintas generaciones.",
@@ -195,6 +277,11 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Salsa Choke: una panorámica",
               "publisher": "Universidad de Antioquia",
               "url": "https://revistas.udea.edu.co/index.php/boletin/article/view/344649"
+            },
+            {
+              "title": "Salsa Romántica — 10 canciones esenciales, historia y características",
+              "publisher": "Salsa Vida",
+              "url": "https://www.salsavida.com/es/salsa-dance-terms/salsa-romantica/"
             }
           ],
           "editorialStatus": "documented-first-pass"
@@ -206,15 +293,79 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma, variante o desarrollo regional asociado a Salsa. Su contexto histórico y musical se ampliará con documentación específica.",
           "videos": [
             {
-              "title": "La Salsa Choke (Yeah) — Cali Flow Latino",
+              "title": "La Salsa Choke (Yeah)",
+              "artist": "Cali Flow Latino",
               "channel": "Cali Flow Latino · Official Artist Channel",
               "youtubeId": "ixWuv-jkHs0",
-              "source": "Video oficial; la descripción identifica la salsa choke como expresión nacida en el Pacífico colombiano.",
+              "source": "Video oficial; tema incluido en Los Reyes de la Salsa Choke.",
               "sourceUrl": "https://www.youtube.com/watch?v=ixWuv-jkHs0",
+              "language": "es"
+            },
+            {
+              "title": "Swagga",
+              "artist": "Cali Flow Latino",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "FyW6sk75XF0",
+              "source": "Ejemplo recomendado en la guía de canciones de salsa choke de Salsa Vida.",
+              "sourceUrl": "https://www.youtube.com/watch?v=FyW6sk75XF0",
+              "language": "es"
+            },
+            {
+              "title": "Ras Tas Tas",
+              "artist": "Cali Flow Latino",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "LonKjk9nFcg",
+              "source": "Éxito de Cali Flow Latino destacado en la guía de salsa choke.",
+              "sourceUrl": "https://www.youtube.com/watch?v=LonKjk9nFcg",
+              "language": "es"
+            },
+            {
+              "title": "La Rumba Va Sola",
+              "artist": "Los Traviesos",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "kYNSR496L28",
+              "source": "Tema recomendado en la guía de salsa choke de Salsa Vida.",
+              "sourceUrl": "https://www.youtube.com/watch?v=kYNSR496L28",
+              "language": "es"
+            },
+            {
+              "title": "Trake Que Tra",
+              "artist": "La Gente Pesada",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "TtY_U7yjoxo",
+              "source": "Tema recomendado en la guía de salsa choke de Salsa Vida.",
+              "sourceUrl": "https://www.youtube.com/watch?v=TtY_U7yjoxo",
+              "language": "es"
+            },
+            {
+              "title": "La Tusa",
+              "artist": "Integración Casanova",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "xAJY-B-7yeY",
+              "source": "Tema recomendado en la guía de salsa choke de Salsa Vida.",
+              "sourceUrl": "https://www.youtube.com/watch?v=xAJY-B-7yeY",
+              "language": "es"
+            },
+            {
+              "title": "Chichoky",
+              "artist": "CJ Castro",
+              "channel": "Salsa Vida · selección editorial",
+              "youtubeId": "piKuMPeVsYo",
+              "source": "Tema recomendado en la guía de salsa choke de Salsa Vida.",
+              "sourceUrl": "https://www.youtube.com/watch?v=piKuMPeVsYo",
+              "language": "es"
+            },
+            {
+              "title": "Salsa & Choke",
+              "artist": "ChocQuibTown ft. Ñejo",
+              "channel": "ChocQuibTown · Official Artist Channel",
+              "youtubeId": "q6sPuZkLlHk",
+              "source": "Video oficial de ChocQuibTown con Ñejo; Sony Music describe su fusión de salsa, rumba y sonido urbano del Pacífico.",
+              "sourceUrl": "https://www.youtube.com/watch?v=q6sPuZkLlHk",
               "language": "es"
             }
           ],
-          "curationStatus": "curated",
+          "curationStatus": "8 canciones identificadas en fuentes musicales; faltan 2 selecciones verificadas para alcanzar la meta editorial de 10.",
           "history": "La salsa choke surgió en el Pacífico colombiano en los primeros años del siglo XXI. Las investigaciones sitúan sus primeras experimentaciones en Tumaco y otros núcleos del litoral; su configuración como sonido urbano y baile reconocible se consolidó también en Cali, ciudad que amplificó su circulación. Combina recursos de la salsa con hip-hop, ragga, dancehall, reguetón y sonoridades del Pacífico. Su historia está ligada a la creatividad juvenil afrocolombiana y a la vida de los barrios.",
           "origin": "Pacífico colombiano, con focos de creación en Tumaco y Buenaventura y consolidación, circulación y transformación en Cali.",
           "evolution": "Las primeras mezclas se desarrollaron aproximadamente entre 2004 y 2008. Durante la década siguiente el género alcanzó visibilidad nacional e internacional y continuó cambiando mediante nuevas producciones y formas de baile.",
@@ -231,6 +382,16 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Salsa Choke: una panorámica",
               "publisher": "Universidad de Antioquia",
               "url": "https://revistas.udea.edu.co/index.php/boletin/article/view/344649"
+            },
+            {
+              "title": "Salsa Choke — historia y mejores canciones",
+              "publisher": "Salsa Vida",
+              "url": "https://www.salsavida.com/es/salsa-dance-terms/salsa-choke/"
+            },
+            {
+              "title": "ChocQuibTown presenta el videoclip de Salsa & Choke",
+              "publisher": "Sony Music España",
+              "url": "https://www.sonymusic.es/lanzamientos/chocquibtown-presenta-el-videoclip-de-salsachoke-incluida-en-su-nuevo-disco-el-mismo-salsa/"
             }
           ],
           "editorialStatus": "documented-first-pass"
