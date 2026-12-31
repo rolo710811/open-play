@@ -5333,9 +5333,9 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "Sur",
               "artist": "Aníbal Troilo y Edmundo Rivero",
-              "youtubeId": "I53oD0gUIWA",
-              "sourceUrl": "https://www.youtube.com/watch?v=I53oD0gUIWA",
-              "source": "Aníbal Troilo y Edmundo Rivero · grabación de archivo",
+              "youtubeId": "7FNE87KPNK4",
+              "sourceUrl": "https://www.youtube.com/watch?v=7FNE87KPNK4",
+              "source": "Edmundo Rivero · grabación con la orquesta de Aníbal Troilo",
               "language": "es"
             },
             {
@@ -5593,17 +5593,17 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "Milonga sentimental",
               "artist": "Francisco Canaro y Ernesto Famá",
-              "youtubeId": "TBaVYv4ekB0",
-              "sourceUrl": "https://www.youtube.com/watch?v=TBaVYv4ekB0",
-              "source": "Francisco Canaro y Ernesto Famá · milonga cantada",
+              "youtubeId": "mykGiyqsE0I",
+              "sourceUrl": "https://www.youtube.com/watch?v=mykGiyqsE0I",
+              "source": "Francisco Canaro · audio auto-generado por YouTube / The Orchard",
               "language": "es"
             },
             {
               "title": "Milonga del 900",
               "artist": "Carlos Gardel",
-              "youtubeId": "hv5zI1mM6AY",
-              "sourceUrl": "https://www.youtube.com/watch?v=hv5zI1mM6AY",
-              "source": "Carlos Gardel · milonga rioplatense",
+              "youtubeId": "hSLODVL35mo",
+              "sourceUrl": "https://www.youtube.com/watch?v=hSLODVL35mo",
+              "source": "Carlos Gardel - Topic · grabación de 1933",
               "language": "es"
             },
             {
