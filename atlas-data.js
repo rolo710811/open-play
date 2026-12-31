@@ -578,10 +578,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Pasaporte",
-              "artist": "Alexander Abreu y Havana D' Primera",
+              "artist": "Havana D' Primera",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Pasaporte%20Alexander%20Abreu%20y%20Havana%20D'%20Primera"
+              "sourceUrl": "https://www.youtube.com/watch?v=RoGFYO32lEw",
+              "youtubeId": "RoGFYO32lEw"
             },
             {
               "title": "La vida es un carnaval (timba version)",
