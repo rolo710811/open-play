@@ -7036,6 +7036,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Interpretación del repertorio ancashino del Jilguero del Huascarán, documentada en una publicación audiovisual dedicada al artista.",
               "sourceUrl": "https://www.youtube.com/watch?v=K7-DhFjJ2Yo",
               "language": "es"
+            },
+            {
+              "title": "Verdades que amargan",
+              "artist": "El Jilguero del Huascarán",
+              "channel": "YouTube · Provided to YouTube / Odeon del Perú",
+              "youtubeId": "2zNjCVXSFlc",
+              "source": "Audio oficial distribuido por Sonosuite para Odeon del Perú; composición de Ernesto Sánchez Fajardo, publicado originalmente en el álbum Al Compás de Mi Guitarra.",
+              "sourceUrl": "https://www.youtube.com/watch?v=2zNjCVXSFlc",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -7105,8 +7114,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Lokale andine Traditionen, Quechua-Repertoires und historische Prozesse des kulturellen Austauschs."
             }
           },
-          "playlistStatus": "9 videos directos identificados; falta 1 para completar la lista y queda pendiente la verificación técnica automatizada",
-          "verificationNote": "Se añadió Zorzalito negro, interpretado por El Jilguero del Huascarán. La lista combina repertorio de Pastorita Huaracina y del Jilguero; queda una pista para completar diez."
+          "playlistStatus": "10 videos directos identificados; pendiente verificación técnica automatizada y revisión final de metadatos",
+          "verificationNote": "La décima pista es Verdades que amargan, audio oficial de Odeon del Perú distribuido por Sonosuite y compuesto por Ernesto Sánchez Fajardo. La lista reúne repertorio de Pastorita Huaracina y El Jilguero del Huascarán."
         }
       ],
       "sources": [
