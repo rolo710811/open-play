@@ -132,7 +132,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Smithsonian Folkways Recordings",
               "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW04064.pdf"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Cuban son and son montuno",
+              "description": "They contribute the verse-and-montuno structure, anticipatory bass and rhythmic foundation that underpin much of salsa’s language.",
+              "history": "Son developed in eastern Cuba during the nineteenth century through encounters between rural string and poetic traditions of Hispanic origin and African-rooted rhythmic patterns, call-and-response and percussion practices. It spread to Havana in the early twentieth century. The sextet and later septet format—with tres, guitar, bongos, claves, maracas, double bass and trumpet—helped make it one of Cuba’s most influential popular musics. Son montuno developed a chorus-and-response section with vocal improvisation that became decisive for Cuban dance music and salsa.",
+              "origin": "Eastern Cuba, especially the rural and urban areas around Santiago de Cuba; it spread to Havana during the early twentieth century.",
+              "evolution": "Early formats with tres, guitar, botija or marímbula and bongos evolved into sextets and septets. Arsenio Rodríguez expanded the conjunto and deepened son montuno. Its structures, tumbaos and exchanges between chorus and soloist travelled to New York and the Caribbean and remain in contemporary salsa.",
+              "characteristics": "Syncopation, clave, anticipatory bass, tres or piano guajeo, alternation between verses and montuno, call-and-response and sonero improvisation.",
+              "instruments": "Cuban tres, guitar, bongos, claves, maracas, güiro and double bass; septets add trumpet. Later formats may include piano, congas and brass.",
+              "roots": "Rural traditions of eastern Cuba, Spanish décima and copla, Afro-Caribbean rhythmic and vocal practices, eastern Cuban trova and rumba."
+            },
+            "it": {
+              "name": "Son cubano e son montuno",
+              "description": "Apportano la struttura di strofa e montuno, il basso anticipato e una base ritmica fondamentale per gran parte del linguaggio della salsa.",
+              "history": "Il son si formò nella Cuba orientale nel XIX secolo dall’incontro tra tradizioni rurali di strumenti a corda e poesia di origine ispanica, schemi ritmici, chiamata e risposta e pratiche percussive di radice africana. Raggiunse L’Avana all’inizio del XX secolo. Il sestetto e poi il settetto — con tres, chitarra, bonghi, claves, maracas, contrabbasso e tromba — ne favorirono la diffusione. Il son montuno sviluppò una sezione di coro e risposta con improvvisazione vocale, decisiva per la musica da ballo cubana e la salsa.",
+              "origin": "Cuba orientale, soprattutto le aree rurali e urbane di Santiago de Cuba e dintorni; diffusione a L’Avana nei primi decenni del Novecento.",
+              "evolution": "I primi formati con tres, chitarra, botija o marímbula e bonghi passarono a sestetti e settetti. Arsenio Rodríguez ampliò il formato del conjunto e approfondì il son montuno. Le sue strutture, i tumbaos e il dialogo tra coro e solista raggiunsero New York e i Caraibi e restano nella salsa contemporanea.",
+              "characteristics": "Sincopi, clave, basso anticipato, guajeo del tres o del pianoforte, alternanza tra copla e montuno, chiamata e risposta e improvvisazione del sonero.",
+              "instruments": "Tres cubano, chitarra, bonghi, claves, maracas, güiro e contrabbasso; nei settetti anche tromba. Formati successivi aggiungono pianoforte, congas e fiati.",
+              "roots": "Tradizioni rurali della Cuba orientale, décima e copla ispaniche, pratiche ritmiche e vocali afro-caraibiche, trova orientale e rumba."
+            },
+            "fr": {
+              "name": "Son cubain et son montuno",
+              "description": "Ils apportent la structure couplet-montuno, la basse anticipée et une base rythmique fondamentale à une grande partie du langage de la salsa.",
+              "history": "Le son s’est formé dans l’est de Cuba au XIXe siècle, à la rencontre des traditions rurales de cordes et de poésie hispaniques avec des motifs rythmiques, des appels-réponses et des pratiques de percussion d’origine africaine. Il s’est diffusé à La Havane au début du XXe siècle. Le sextet puis le septet — tres, guitare, bongos, claves, maracas, contrebasse et trompette — ont favorisé son essor. Le son montuno a développé une section de chœur et de réponse avec improvisation vocale, décisive pour la musique dansante cubaine et la salsa.",
+              "origin": "Est de Cuba, notamment les zones rurales et urbaines de Santiago de Cuba et ses environs ; diffusion à La Havane au début du XXe siècle.",
+              "evolution": "Les premières formations avec tres, guitare, botija ou marímbula et bongos ont évolué vers les sextets et septets. Arsenio Rodríguez a élargi le conjunto et approfondi le son montuno. Ses structures, tumbaos et dialogues entre chœur et soliste ont voyagé vers New York et les Caraïbes et restent présents dans la salsa actuelle.",
+              "characteristics": "Syncope, clave, basse anticipée, guajeo du tres ou du piano, alternance entre couplets et montuno, appel-réponse et improvisation du sonero.",
+              "instruments": "Tres cubain, guitare, bongos, claves, maracas, güiro et contrebasse ; les septets ajoutent la trompette. Les formations ultérieures peuvent intégrer piano, congas et cuivres.",
+              "roots": "Traditions rurales de l’est cubain, décima et copla hispaniques, pratiques rythmiques et vocales afro-caribéennes, trova orientale et rumba."
+            },
+            "pt-BR": {
+              "name": "Son cubano e son montuno",
+              "description": "Contribuem com a estrutura de verso e montuno, o baixo antecipado e uma base rítmica fundamental para grande parte da linguagem da salsa.",
+              "history": "O son se formou no leste de Cuba no século XIX, do encontro entre tradições rurais de cordas e poesia hispânica, padrões rítmicos, chamada e resposta e práticas de percussão de matriz africana. Chegou a Havana no início do século XX. O sexteto e depois o septeto — com tres, violão, bongôs, claves, maracas, contrabaixo e trompete — ampliaram sua projeção. O son montuno desenvolveu uma seção de coro e resposta com improvisação vocal, decisiva para a música dançante cubana e a salsa.",
+              "origin": "Leste de Cuba, especialmente as áreas rurais e urbanas de Santiago de Cuba e arredores; expansão para Havana nas primeiras décadas do século XX.",
+              "evolution": "Os primeiros formatos com tres, violão, botija ou marímbula e bongôs deram lugar a sextetos e septetos. Arsenio Rodríguez ampliou o conjunto e aprofundou o son montuno. Suas estruturas, tumbaos e diálogos entre coro e solista chegaram a Nova York e ao Caribe e permanecem na salsa contemporânea.",
+              "characteristics": "Síncope, clave, baixo antecipado, guajeo do tres ou do piano, alternância entre versos e montuno, chamada e resposta e improvisação do sonero.",
+              "instruments": "Tres cubano, violão, bongôs, claves, maracas, güiro e contrabaixo; os septetos acrescentam trompete. Formatos posteriores podem incluir piano, congas e metais.",
+              "roots": "Tradições rurais do leste cubano, décima e copla hispânicas, práticas rítmicas e vocais afro-caribenhas, trova oriental e rumba."
+            },
+            "de": {
+              "name": "Kubanischer Son und Son Montuno",
+              "description": "Sie prägen die Strophen-Montuno-Struktur, den vorgezogenen Bass und ein rhythmisches Fundament, das große Teile der Salsa-Sprache trägt.",
+              "history": "Son entstand im 19. Jahrhundert im Osten Kubas aus Begegnungen ländlicher Saiten- und hispanischer Dichtungstraditionen mit afrikanisch geprägten Rhythmen, Wechselgesang und Perkussionspraktiken. Anfang des 20. Jahrhunderts verbreitete er sich nach Havanna. Sextett und später Septett — mit Tres, Gitarre, Bongos, Claves, Maracas, Kontrabass und Trompete — machten ihn zu einer einflussreichen kubanischen Popularmusik. Son Montuno entwickelte einen Chor-und-Antwort-Teil mit vokaler Improvisation, der für kubanische Tanzmusik und Salsa entscheidend wurde.",
+              "origin": "Ostkubas, besonders die ländlichen und städtischen Gebiete um Santiago de Cuba; Ausbreitung nach Havanna in den ersten Jahrzehnten des 20. Jahrhunderts.",
+              "evolution": "Frühe Besetzungen mit Tres, Gitarre, Botija oder Marímbula und Bongos entwickelten sich zu Sextetten und Septetten. Arsenio Rodríguez erweiterte das Conjunto und vertiefte den Son Montuno. Strukturen, Tumbaos und der Dialog zwischen Chor und Solist gelangten nach New York und in die Karibik und leben in der heutigen Salsa fort.",
+              "characteristics": "Synkopen, Clave, vorgezogener Bass, Guajeo auf Tres oder Klavier, Wechsel zwischen Strophe und Montuno, Ruf und Antwort sowie Improvisation des Sonero.",
+              "instruments": "Kubanischer Tres, Gitarre, Bongos, Claves, Maracas, Güiro und Kontrabass; Septette ergänzen Trompete. Spätere Formate nutzen auch Klavier, Congas und Bläser.",
+              "roots": "Ländliche Traditionen Ostkubas, hispanische Décima und Copla, afrokaribische Rhythmus- und Gesangspraktiken, östliche Trova und Rumba."
+            }
+          }
         },
         {
           "id": "guaracha-mambo-cha-cha-cha",
@@ -245,7 +297,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "UCLA Frontera Collection",
               "url": "https://frontera.library.ucla.edu/blog/2016/10/genre-history-everybody-does-cha-cha-cha"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Guaracha, mambo and cha-cha-chá",
+              "description": "These three traditions contributed dance energy, syncopation, brass vocabulary and different arrangement models that interacted with salsa’s development.",
+              "history": "This entry brings together three distinct traditions that interacted with Cuban dance music and salsa. Guaracha, rooted in Cuban popular culture and theatrical and urban settings, is known for agile, humorous and topical lyrics. Mambo grew from danzón and Afro-Cuban innovations in the 1930s and 1940s and achieved international reach in the 1950s. Cha-cha-chá was developed by Enrique Jorrín and Orquesta América in the early 1950s, with a steadier pulse that made social dancing easier.",
+              "origin": "Cuba, with development centres in Havana and networks reaching Mexico, the United States and the Caribbean.",
+              "evolution": "Guaracha moved from theatre and popular ensembles into son and conjunto repertoires. Mambo incorporated brass arrangements, percussion and jazz resources; cha-cha-chá spread through charangas and orchestras. All three contributed repertoire, arrangements and rhythmic vocabulary to New York’s Latino scenes and to salsa.",
+              "characteristics": "Guaracha: witty lyrics, lively tempo and agile phrasing. Mambo: syncopation, breaks and energetic instrumental sections. Cha-cha-chá: steady pulse, melodic phrasing and a recognisable five-step dance pattern.",
+              "instruments": "Depending on the style: tres, guitar, piano, double bass, bongos, congas, timbales, güiro, maracas, trumpets, trombones, saxophones, flute and charanga violins.",
+              "roots": "Son, danzón, Cuban contradanza, rumba, musical theatre, jazz and dance-orchestra arrangements."
+            },
+            "it": {
+              "name": "Guaracha, mambo e cha-cha-chá",
+              "description": "Queste tre tradizioni hanno contribuito all’energia del ballo, alle sincopi, al linguaggio dei fiati e a diversi modelli di arrangiamento che dialogarono con lo sviluppo della salsa.",
+              "history": "Questa scheda riunisce tre tradizioni distinte che dialogarono con la musica da ballo cubana e con la salsa. La guaracha, radicata nella cultura popolare cubana e nei contesti teatrali e urbani, si distingue per testi agili, umoristici e legati all’attualità. Il mambo nacque dalle innovazioni del danzón e della musica afro-cubana negli anni Trenta e Quaranta e raggiunse una diffusione internazionale negli anni Cinquanta. Il cha-cha-chá fu sviluppato da Enrique Jorrín e dall’Orquesta América all’inizio degli anni Cinquanta, con un ritmo più regolare che facilitava il ballo sociale.",
+              "origin": "Cuba, con centri di sviluppo a L’Avana e reti di diffusione verso Messico, Stati Uniti e Caraibi.",
+              "evolution": "La guaracha passò dal teatro e dai gruppi popolari ai repertori di son e conjunto. Il mambo incorporò fiati, percussioni e risorse del jazz; il cha-cha-chá si diffuse tramite charangas e orchestre. Tutti e tre contribuirono al repertorio, agli arrangiamenti e al vocabolario ritmico delle scene latine di New York e della salsa.",
+              "characteristics": "Guaracha: testi vivaci e umoristici, tempo rapido e fraseggio agile. Mambo: sincopi, stacchi e sezioni strumentali energiche. Cha-cha-chá: pulsazione regolare, fraseggio melodico e schema di danza riconoscibile in cinque passi.",
+              "instruments": "Secondo lo stile: tres, chitarra, pianoforte, contrabbasso, bonghi, congas, timbales, güiro, maracas, trombe, tromboni, sassofoni, flauto e violini delle charangas.",
+              "roots": "Son, danzón, contradanza cubana, rumba, teatro musicale, jazz e arrangiamenti per orchestre da ballo."
+            },
+            "fr": {
+              "name": "Guaracha, mambo et cha-cha-chá",
+              "description": "Ces trois traditions ont apporté énergie dansante, syncopes, langage des cuivres et modèles d’arrangement qui ont dialogué avec le développement de la salsa.",
+              "history": "Cette fiche réunit trois traditions distinctes qui ont dialogué avec la musique dansante cubaine et la salsa. La guaracha, ancrée dans la culture populaire cubaine et les milieux théâtraux et urbains, se caractérise par des textes vifs, humoristiques et liés à l’actualité. Le mambo est issu des innovations du danzón et de la musique afro-cubaine dans les années 1930 et 1940 ; il s’est diffusé à l’international dans les années 1950. Le cha-cha-chá a été développé par Enrique Jorrín et l’Orquesta América au début des années 1950, avec une pulsation plus régulière qui facilitait la danse sociale.",
+              "origin": "Cuba, avec des centres de développement à La Havane et des réseaux de diffusion vers le Mexique, les États-Unis et les Caraïbes.",
+              "evolution": "La guaracha est passée du théâtre et des ensembles populaires aux répertoires de son et de conjunto. Le mambo a intégré les cuivres, les percussions et des ressources du jazz ; le cha-cha-chá s’est diffusé par les charangas et les orchestres. Tous trois ont enrichi le répertoire, les arrangements et le vocabulaire rythmique des scènes latinos de New York et de la salsa.",
+              "characteristics": "Guaracha : textes vifs et humoristiques, tempo rapide et phrasé agile. Mambo : syncopes, breaks et sections instrumentales énergiques. Cha-cha-chá : pulsation régulière, phrasé mélodique et pas de danse caractéristique en cinq temps.",
+              "instruments": "Selon le style : tres, guitare, piano, contrebasse, bongos, congas, timbales, güiro, maracas, trompettes, trombones, saxophones, flûte et violons de charanga.",
+              "roots": "Son, danzón, contradanza cubaine, rumba, théâtre musical, jazz et arrangements d’orchestres de danse."
+            },
+            "pt-BR": {
+              "name": "Guaracha, mambo e cha-cha-chá",
+              "description": "Essas três tradições contribuíram com energia dançante, síncopes, linguagem dos metais e diferentes modelos de arranjo que dialogaram com o desenvolvimento da salsa.",
+              "history": "Esta ficha reúne três tradições distintas que dialogaram com a música dançante cubana e a salsa. A guaracha, enraizada na cultura popular cubana e em ambientes teatrais e urbanos, caracteriza-se por letras ágeis, bem-humoradas e ligadas à atualidade. O mambo surgiu de inovações do danzón e da música afro-cubana nas décadas de 1930 e 1940 e ganhou projeção internacional nos anos 1950. O cha-cha-chá foi desenvolvido por Enrique Jorrín e pela Orquesta América no início dos anos 1950, com pulso mais regular que facilitava a dança social.",
+              "origin": "Cuba, com centros de desenvolvimento em Havana e redes de difusão para México, Estados Unidos e Caribe.",
+              "evolution": "A guaracha passou dos palcos teatrais e conjuntos populares para repertórios de son e conjunto. O mambo incorporou arranjos de metais, percussão e recursos do jazz; o cha-cha-chá se difundiu por meio de charangas e orquestras. Os três contribuíram com repertório, arranjos e vocabulário rítmico para as cenas latinas de Nova York e para a salsa.",
+              "characteristics": "Guaracha: letras bem-humoradas, andamento vivo e fraseado ágil. Mambo: síncopes, cortes e seções instrumentais enérgicas. Cha-cha-chá: pulso regular, fraseado melódico e padrão de dança reconhecível de cinco passos.",
+              "instruments": "Conforme o estilo: tres, violão, piano, contrabaixo, bongôs, congas, timbales, güiro, maracas, trompetes, trombones, saxofones, flauta e violinos de charanga.",
+              "roots": "Son, danzón, contradanza cubana, rumba, teatro musical, jazz e arranjos de orquestras dançantes."
+            },
+            "de": {
+              "name": "Guaracha, Mambo und Cha-Cha-Chá",
+              "description": "Diese drei Traditionen brachten Tanzenergie, Synkopen, Bläserklang und unterschiedliche Arrangementmodelle ein, die mit der Entwicklung der Salsa in Austausch traten.",
+              "history": "Dieser Eintrag vereint drei unterschiedliche Traditionen, die mit kubanischer Tanzmusik und Salsa in Austausch standen. Guaracha ist in der kubanischen Populärkultur sowie in Theater und Stadtleben verwurzelt und für flinke, humorvolle und aktuelle Texte bekannt. Mambo entwickelte sich in den 1930er- und 1940er-Jahren aus Neuerungen des Danzón und der afro-kubanischen Musik und erreichte in den 1950er-Jahren internationale Bekanntheit. Cha-Cha-Chá wurde Anfang der 1950er-Jahre von Enrique Jorrín und dem Orquesta América entwickelt; sein gleichmäßiger Puls erleichterte das Gesellschaftstanzen.",
+              "origin": "Kuba, mit Entwicklungszentren in Havanna und Verbindungen nach Mexiko, in die Vereinigten Staaten und in die Karibik.",
+              "evolution": "Guaracha gelangte von Theaterbühnen und populären Ensembles in Son- und Conjunto-Repertoires. Mambo integrierte Bläsersätze, Perkussion und Jazzmittel; Cha-Cha-Chá verbreitete sich durch Charangas und Orchester. Alle drei bereicherten Repertoire, Arrangements und Rhythmussprache der Latino-Szenen New Yorks und der Salsa.",
+              "characteristics": "Guaracha: witzige Texte, lebhaftes Tempo und bewegliche Phrasierung. Mambo: Synkopen, Breaks und energiegeladene Instrumentalabschnitte. Cha-Cha-Chá: gleichmäßiger Puls, melodische Phrasierung und ein charakteristisches Tanzmuster aus fünf Schritten.",
+              "instruments": "Je nach Stil: Tres, Gitarre, Klavier, Kontrabass, Bongos, Congas, Timbales, Güiro, Maracas, Trompeten, Posaunen, Saxophone, Flöte und Charanga-Geigen.",
+              "roots": "Son, Danzón, kubanische Contradanza, Rumba, Musiktheater, Jazz und Arrangements von Tanzorchestern."
+            }
+          }
         },
         {
           "id": "rumba-bolero",
