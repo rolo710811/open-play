@@ -1170,15 +1170,15 @@ window.OPENPLAY_SOUND_ATLAS = {
       "countries": [
         "Brasil"
       ],
-      "origin": "Nordeste de Brasil.",
-      "roots": "Baião, xote, xaxado y tradiciones regionales.",
-      "instruments": "Sanfona, zabumba y triángulo.",
+      "origin": "Nordeste de Brasil, con una fuerte presencia histórica en Pernambuco, Paraíba, Ceará y otros estados de la región. Forró también nombra un universo de música, baile, fiestas, repertorios y saberes comunitarios.",
+      "roots": "Múltiples tradiciones musicales y de danza del Nordeste brasileño, con aportes afrobrasileños, indígenas y europeos transformados localmente; no deriva de una sola raíz.",
+      "instruments": "Sanfona o acordeón, zabumba y triángulo como núcleo emblemático del trío tradicional; también rabeca, pífano, pandeiro, guitarra y voces.",
       "subgenres": [
         {
           "id": "baiao",
           "name": "Baião",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Forró. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Género musical y de baile nordestino que se consolidó y alcanzó proyección nacional a mediados del siglo XX, especialmente mediante la obra de Luiz Gonzaga y el letrista Humberto Teixeira. Su patrón rítmico se convirtió en una de las matrices centrales del universo del forró.",
           "videos": [
             {
               "title": "Luiz Gonzaga — Asa Branca (Áudio Oficial)",
@@ -1189,13 +1189,42 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El baião tiene antecedentes en prácticas musicales y danzarias del Nordeste, pero su consolidación como género de la industria discográfica se produjo en la década de 1940. La canción “Baião”, de Luiz Gonzaga y Humberto Teixeira, grabada en 1946 por Quatro Ases e um Coringa, fue un hito temprano. Gonzaga desarrolló después una interpretación propia que difundió sonidos, temas y experiencias del sertão a escala nacional. El baião no debe confundirse con todo el forró: es una de sus matrices y también una categoría musical específica.",
+          "origin": "Nordeste de Brasil, con especial vínculo con Pernambuco y el sertão; su difusión nacional estuvo ligada a la migración nordestina y a la radio y la industria discográfica.",
+          "evolution": "En los años cuarenta y cincuenta se consolidó en grabaciones y radio. Su lenguaje continuó transformándose en el forró tradicional, en repertorios instrumentales y en fusiones posteriores con música popular brasileña.",
+          "characteristics": "Pulso binario marcado y sincopado; alternancia de melodías cantadas e instrumentales; patrones característicos de zabumba; puede adoptar tempos vivos para el baile o formas más pausadas y narrativas, como el baião-toada.",
+          "instruments": "Sanfona, zabumba y triángulo; también voz, viola, rabeca y otros instrumentos regionales según el conjunto.",
+          "roots": "Prácticas musicales del Nordeste, ritmos afrobrasileños y tradiciones locales de baile y canto; el formato moderno del género se asocia especialmente a Luiz Gonzaga y Humberto Teixeira.",
+          "sources": [
+            {
+              "title": "Matrizes Tradicionais do Forró",
+              "publisher": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN)",
+              "url": "https://bcr.iphan.gov.br/bens-culturais/matrizes-tradicionais-do-forro/"
+            },
+            {
+              "title": "Sobre o forró",
+              "publisher": "IPHAN",
+              "url": "https://www.gov.br/iphan/pt-br/assuntos/forro-do-mundo/sobre-o-forro"
+            },
+            {
+              "title": "Parecer de registro das Matrizes Tradicionais do Forró",
+              "publisher": "IPHAN",
+              "url": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/banco-de-pareceres/registros/matrizes-tradicionais-do-forro.pdf"
+            },
+            {
+              "title": "Matrizes Tradicionais do Forró reúnem ritmos, danças e saberes transmitidos entre gerações",
+              "publisher": "Ministério da Cultura do Brasil",
+              "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-tradicionais-do-forro-reunem-ritmos-dancas-e-saberes-transmitidos-entre-geracoes/"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "xote",
           "name": "Xote",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Forró. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Ritmo y baile de pareja de andamento geralmente mais moderado, incorporado y transformado por las comunidades del Nordeste brasileño dentro de las matrices tradicionales del forró.",
           "videos": [
             {
               "title": "Dominguinhos — Xote da Navegação (Ao Vivo)",
@@ -1206,13 +1235,42 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El nombre xote procede del abrasileñamiento de schottisch, una danza de salón europea que llegó a Brasil en el siglo XIX. La forma fue apropiada y recreada en distintos contextos regionales. En el Nordeste se integró al repertorio de los sanfoneiros y a las fiestas populares, adquiriendo una cadencia, instrumentación y sensibilidad propias. El dossiê del IPHAN destaca “No Meu Pé de Serra” como una grabación seminal para la presencia del xote en el repertorio discográfico nordestino.",
+          "origin": "Se formó mediante la adaptación brasileña de la schottisch europea; en el Nordeste adquirió una identidad propia dentro de las fiestas y repertorios del forró.",
+          "evolution": "Durante el siglo XX pasó de los salones y repertorios regionales a los trios de forró y a la radio. Sus formas contemporáneas abarcan desde interpretaciones tradicionales hasta arreglos urbanos y universitarios.",
+          "characteristics": "Cadencia generalmente más reposada que el baião; baile de pareja con desplazamiento regular; melodías cantables y repertorio frecuente sobre amor, saudade, vida cotidiana y pertenencia regional.",
+          "instruments": "Sanfona, zabumba y triángulo; pueden sumarse voz, guitarra, bajo, pandeiro y otros instrumentos según la época y el arreglo.",
+          "roots": "Adaptación brasileña de la schottisch europea, transformada por músicos y comunidades regionales del Nordeste y por la práctica social del forró.",
+          "sources": [
+            {
+              "title": "Matrizes Tradicionais do Forró",
+              "publisher": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN)",
+              "url": "https://bcr.iphan.gov.br/bens-culturais/matrizes-tradicionais-do-forro/"
+            },
+            {
+              "title": "Sobre o forró",
+              "publisher": "IPHAN",
+              "url": "https://www.gov.br/iphan/pt-br/assuntos/forro-do-mundo/sobre-o-forro"
+            },
+            {
+              "title": "Parecer de registro das Matrizes Tradicionais do Forró",
+              "publisher": "IPHAN",
+              "url": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/banco-de-pareceres/registros/matrizes-tradicionais-do-forro.pdf"
+            },
+            {
+              "title": "Matrizes Tradicionais do Forró reúnem ritmos, danças e saberes transmitidos entre gerações",
+              "publisher": "Ministério da Cultura do Brasil",
+              "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-tradicionais-do-forro-reunem-ritmos-dancas-e-saberes-transmitidos-entre-geracoes/"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "xaxado",
           "name": "Xaxado",
           "kind": "variant",
-          "description": "Forma, variante o desarrollo regional asociado a Forró. Su contexto histórico y musical se ampliará con documentación específica.",
+          "description": "Expresión musical y danzaria asociada al sertão nordestino y a la memoria del cangaço. Su paso arrastrado y su representación escénica quedaron ligados a repertorios difundidos durante el siglo XX.",
           "videos": [
             {
               "title": "Luiz Gonzaga — Xaxado (Áudio Oficial)",
@@ -1223,13 +1281,42 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "El xaxado se asocia históricamente a los cangaceiros del Nordeste, en particular al imaginario del grupo de Lampião. En la década de 1950, Luiz Gonzaga y Humberto Teixeira contribuyeron a convertirlo en canción y espectáculo musical, presentándolo en escenarios y grabaciones. El proceso de folklorización y difusión escénica debe distinguirse de las prácticas históricas de los grupos del cangaço.",
+          "origin": "Sertão del Nordeste brasileño, especialmente el interior de Pernambuco y zonas vecinas; su memoria está vinculada a la cultura del cangaço.",
+          "evolution": "De práctica danzaria asociada al imaginario del cangaço pasó a formar parte del repertorio grabado y escénico del forró a mediados del siglo XX. Hoy aparece en fiestas, presentaciones folclóricas y recreaciones culturales.",
+          "characteristics": "Paso arrastrado que produce un sonido rítmico con el calzado; coreografía colectiva; carácter marcado y enérgico; letras y representaciones que evocan el sertão y la historia del cangaço.",
+          "instruments": "En las versiones musicales: sanfona, zabumba, triángulo, voz y percusión; las formas escénicas pueden incorporar palmas y zapateo.",
+          "roots": "Prácticas danzarias del sertão y memoria cultural del cangaço; su configuración como género musical escénico fue impulsada por la difusión de Luiz Gonzaga y Humberto Teixeira.",
+          "sources": [
+            {
+              "title": "Matrizes Tradicionais do Forró",
+              "publisher": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN)",
+              "url": "https://bcr.iphan.gov.br/bens-culturais/matrizes-tradicionais-do-forro/"
+            },
+            {
+              "title": "Sobre o forró",
+              "publisher": "IPHAN",
+              "url": "https://www.gov.br/iphan/pt-br/assuntos/forro-do-mundo/sobre-o-forro"
+            },
+            {
+              "title": "Parecer de registro das Matrizes Tradicionais do Forró",
+              "publisher": "IPHAN",
+              "url": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/banco-de-pareceres/registros/matrizes-tradicionais-do-forro.pdf"
+            },
+            {
+              "title": "Matrizes Tradicionais do Forró reúnem ritmos, danças e saberes transmitidos entre gerações",
+              "publisher": "Ministério da Cultura do Brasil",
+              "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-tradicionais-do-forro-reunem-ritmos-dancas-e-saberes-transmitidos-entre-geracoes/"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         },
         {
           "id": "forro-pe-de-serra",
           "name": "Forró pé de serra",
           "kind": "variant",
-          "description": "Forma o variante musical asociada a Forró; su contexto local se documentará con fuentes culturales y musicales.",
+          "description": "Denominación asociada al forró tradicional de raíz, especialmente al formato de trío y a la sonoridad de sanfona, zabumba y triángulo. También designa espacios y prácticas de baile que mantienen viva la tradición.",
           "videos": [
             {
               "title": "Forró pé de serra — Sanfona, zabumba e triângulo",
@@ -1240,9 +1327,61 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             }
           ],
-          "curationStatus": "curated"
+          "curationStatus": "curated",
+          "history": "Forró pé de serra se usa para nombrar una estética tradicional vinculada al repertorio nordestino y al legado de músicos como Luiz Gonzaga. La expresión ganó fuerza como referencia identitaria para diferenciar el sonido de raíz de desarrollos comerciales posteriores. No es una categoría histórica completamente fija: puede referirse al formato instrumental, al repertorio, al baile o al ambiente de los forrós tradicionales.",
+          "origin": "Nordeste de Brasil; la expresión evoca el paisaje rural del sertão y, en particular, la memoria cultural de la región de la Serra do Araripe y de Exu, Pernambuco, asociada a Luiz Gonzaga.",
+          "evolution": "Desde las formaciones tradicionales de trío hasta los circuitos de baile, festivales y encuentros contemporáneos, el pé de serra ha sido preservado y renovado por músicos, bailarines, maestros y comunidades dentro y fuera de Brasil.",
+          "characteristics": "Repertorio de baião, xote, xaxado, arrasta-pé y otras matrices; interpretación centrada en el trío tradicional; baile social; transmisión oral y convivencia comunitaria.",
+          "instruments": "Sanfona, zabumba y triángulo como núcleo; también rabeca, pífano, pandeiro, guitarra y voces.",
+          "roots": "Matrizes tradicionais do forró del Nordeste, fiestas juninas, bailes comunitarios, repertorios regionales y prácticas de transmisión entre generaciones.",
+          "sources": [
+            {
+              "title": "Matrizes Tradicionais do Forró",
+              "publisher": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN)",
+              "url": "https://bcr.iphan.gov.br/bens-culturais/matrizes-tradicionais-do-forro/"
+            },
+            {
+              "title": "Sobre o forró",
+              "publisher": "IPHAN",
+              "url": "https://www.gov.br/iphan/pt-br/assuntos/forro-do-mundo/sobre-o-forro"
+            },
+            {
+              "title": "Parecer de registro das Matrizes Tradicionais do Forró",
+              "publisher": "IPHAN",
+              "url": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/banco-de-pareceres/registros/matrizes-tradicionais-do-forro.pdf"
+            },
+            {
+              "title": "Matrizes Tradicionais do Forró reúnem ritmos, danças e saberes transmitidos entre gerações",
+              "publisher": "Ministério da Cultura do Brasil",
+              "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-tradicionais-do-forro-reunem-ritmos-dancas-e-saberes-transmitidos-entre-geracoes/"
+            }
+          ],
+          "editorialStatus": "documented-first-pass"
         }
-      ]
+      ],
+      "sources": [
+        {
+          "title": "Matrizes Tradicionais do Forró",
+          "publisher": "Instituto do Patrimônio Histórico e Artístico Nacional (IPHAN)",
+          "url": "https://bcr.iphan.gov.br/bens-culturais/matrizes-tradicionais-do-forro/"
+        },
+        {
+          "title": "Sobre o forró",
+          "publisher": "IPHAN",
+          "url": "https://www.gov.br/iphan/pt-br/assuntos/forro-do-mundo/sobre-o-forro"
+        },
+        {
+          "title": "Parecer de registro das Matrizes Tradicionais do Forró",
+          "publisher": "IPHAN",
+          "url": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/banco-de-pareceres/registros/matrizes-tradicionais-do-forro.pdf"
+        },
+        {
+          "title": "Matrizes Tradicionais do Forró reúnem ritmos, danças e saberes transmitidos entre gerações",
+          "publisher": "Ministério da Cultura do Brasil",
+          "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/matrizes-tradicionais-do-forro-reunem-ritmos-dancas-e-saberes-transmitidos-entre-geracoes/"
+        }
+      ],
+      "editorialStatus": "documented-first-pass"
     },
     {
       "id": "huayno",
