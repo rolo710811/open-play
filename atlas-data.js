@@ -187,10 +187,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Cachita",
-              "artist": "Rita Montaner",
+              "artist": "Cuarteto D'Aida",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Cachita%20Rita%20Montaner"
+              "sourceUrl": "https://www.youtube.com/watch?v=LAO-ejFtCno",
+              "youtubeId": "LAO-ejFtCno"
             },
             {
               "title": "La engañadora",
@@ -608,11 +609,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "RoGFYO32lEw"
             },
             {
-              "title": "La vida es un carnaval (timba version)",
-              "artist": "Manolito Simonet y su Trabuco",
+              "title": "De la Habana a Matanzas",
+              "artist": "Los Van Van",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=La%20vida%20es%20un%20carnaval%20(timba%20version)%20Manolito%20Simonet%20y%20su%20Trabuco"
+              "sourceUrl": "https://www.youtube.com/watch?v=99LpFFDPU8s",
+              "youtubeId": "99LpFFDPU8s"
             },
             {
               "title": "Temba, tumba, timba",
