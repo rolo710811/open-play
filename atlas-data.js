@@ -108,7 +108,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "title": "Bonito y sabroso",
               "artist": "Benny Moré",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "Br1otx7yxuI",
+              "sourceUrl": "https://www.youtube.com/watch?v=Br1otx7yxuI"
             }
           ],
           "playlistStatus": "editorial-diversification-video-verification-in-progress"
