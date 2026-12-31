@@ -37,23 +37,23 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Trío Matamoros",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=LfdwBDo2jqA",
-              "youtubeId": "LfdwBDo2jqA"
+              "youtubeId": "LfdwBDo2jqA",
+              "sourceUrl": "https://www.youtube.com/watch?v=LfdwBDo2jqA"
             },
             {
               "title": "Suavecito",
               "artist": "Septeto Nacional de Ignacio Piñeiro",
               "language": "es",
-              "youtubeId": "XUM3tidsX4M",
               "source": "YouTube",
+              "youtubeId": "XUM3tidsX4M",
               "sourceUrl": "https://www.youtube.com/watch?v=XUM3tidsX4M"
             },
             {
               "title": "Chan Chan",
-              "artist": "Compay Segundo / Playing For Change",
+              "artist": "Compay Segundo",
               "language": "es",
-              "youtubeId": "WAjRmHODjyQ",
               "source": "YouTube",
+              "youtubeId": "WAjRmHODjyQ",
               "sourceUrl": "https://www.youtube.com/watch?v=WAjRmHODjyQ"
             },
             {
@@ -61,23 +61,23 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Buena Vista Social Club",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=rtGSLV2sNKE",
-              "youtubeId": "rtGSLV2sNKE"
+              "youtubeId": "rtGSLV2sNKE",
+              "sourceUrl": "https://www.youtube.com/watch?v=rtGSLV2sNKE"
             },
             {
               "title": "Qué bueno baila usted",
               "artist": "Ibrahim Ferrer",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=PBLwaj_8Akg",
-              "youtubeId": "PBLwaj_8Akg"
+              "youtubeId": "PBLwaj_8Akg",
+              "sourceUrl": "https://www.youtube.com/watch?v=PBLwaj_8Akg"
             },
             {
               "title": "Yiri yiri bon",
               "artist": "Eliades Ochoa",
               "language": "es",
-              "youtubeId": "2OKm4jcdPV0",
               "source": "YouTube",
+              "youtubeId": "2OKm4jcdPV0",
               "sourceUrl": "https://www.youtube.com/watch?v=2OKm4jcdPV0"
             },
             {
@@ -85,15 +85,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Vieja Trova Santiaguera",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=DbBXv3-edrE",
-              "youtubeId": "DbBXv3-edrE"
+              "youtubeId": "DbBXv3-edrE",
+              "sourceUrl": "https://www.youtube.com/watch?v=DbBXv3-edrE"
             },
             {
               "title": "Buscando la melodía",
               "artist": "Marcelino Guerra",
               "language": "es",
-              "youtubeId": "i0jdm7zfdqY",
               "source": "YouTube",
+              "youtubeId": "i0jdm7zfdqY",
               "sourceUrl": "https://www.youtube.com/watch?v=i0jdm7zfdqY"
             },
             {
@@ -101,19 +101,17 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Septeto Nacional de Ignacio Piñeiro",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=PwqxsKgi5j0",
-              "youtubeId": "PwqxsKgi5j0"
+              "youtubeId": "PwqxsKgi5j0",
+              "sourceUrl": "https://www.youtube.com/watch?v=PwqxsKgi5j0"
             },
             {
-              "title": "El adiós de este momento",
-              "artist": "Septeto Nacional de Ignacio Piñeiro",
+              "title": "Bonito y sabroso",
+              "artist": "Benny Moré",
               "language": "es",
-              "youtubeId": "9R9sXgNa2m0",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=9R9sXgNa2m0"
+              "source": "YouTube"
             }
           ],
-          "playlistStatus": "curated-tracklist-video-verification-in-progress"
+          "playlistStatus": "editorial-diversification-video-verification-in-progress"
         },
         {
           "id": "guaracha-mambo-cha-cha-cha",
@@ -126,83 +124,79 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Pérez Prado",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=G9f5-KhgCsk",
-              "youtubeId": "G9f5-KhgCsk"
+              "youtubeId": "G9f5-KhgCsk",
+              "sourceUrl": "https://www.youtube.com/watch?v=G9f5-KhgCsk"
             },
             {
               "title": "Patricia",
               "artist": "Pérez Prado y Su Orquesta",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=PuP-CCx9hp4",
-              "youtubeId": "PuP-CCx9hp4"
+              "youtubeId": "PuP-CCx9hp4",
+              "sourceUrl": "https://www.youtube.com/watch?v=PuP-CCx9hp4"
             },
             {
-              "title": "Qué rico el mambo",
-              "artist": "Pérez Prado y Su Orquesta",
+              "title": "Ran Kan Kan",
+              "artist": "Tito Puente",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=vRfeeJ7hfG0",
-              "youtubeId": "vRfeeJ7hfG0"
+              "source": "YouTube"
             },
             {
               "title": "Mambo Inn",
               "artist": "Machito (composición de Mario Bauzá)",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=z2CqMPwmOqc",
-              "youtubeId": "z2CqMPwmOqc"
+              "youtubeId": "z2CqMPwmOqc",
+              "sourceUrl": "https://www.youtube.com/watch?v=z2CqMPwmOqc"
             },
             {
               "title": "Mambo Mucho Mambo",
               "artist": "Machito & His Afro-Cuban Orchestra",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=mUFI07hwqQA",
-              "youtubeId": "mUFI07hwqQA"
+              "youtubeId": "mUFI07hwqQA",
+              "sourceUrl": "https://www.youtube.com/watch?v=mUFI07hwqQA"
             },
             {
               "title": "Los marcianos llegaron ya",
               "artist": "Orquesta Aragón",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=lV3yvAmRze0",
-              "youtubeId": "lV3yvAmRze0"
+              "youtubeId": "lV3yvAmRze0",
+              "sourceUrl": "https://www.youtube.com/watch?v=lV3yvAmRze0"
             },
             {
               "title": "Rico Vacilón",
               "artist": "Orquesta América",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=dz1wGXoVOkw",
-              "youtubeId": "dz1wGXoVOkw"
+              "youtubeId": "dz1wGXoVOkw",
+              "sourceUrl": "https://www.youtube.com/watch?v=dz1wGXoVOkw"
             },
             {
               "title": "El bodeguero",
               "artist": "Orquesta Aragón",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=0ENsA4xyzI0",
-              "youtubeId": "0ENsA4xyzI0"
+              "youtubeId": "0ENsA4xyzI0",
+              "sourceUrl": "https://www.youtube.com/watch?v=0ENsA4xyzI0"
             },
             {
               "title": "Cachita",
               "artist": "Cuarteto D'Aida",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=LAO-ejFtCno",
-              "youtubeId": "LAO-ejFtCno"
+              "youtubeId": "LAO-ejFtCno",
+              "sourceUrl": "https://www.youtube.com/watch?v=LAO-ejFtCno"
             },
             {
               "title": "La engañadora",
-              "artist": "Rubén González",
+              "artist": "Enrique Jorrín",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=82o7mGcBQ9Q",
-              "youtubeId": "82o7mGcBQ9Q"
+              "source": "YouTube"
             }
           ],
-          "playlistStatus": "curated-tracklist-video-verification-in-progress"
+          "playlistStatus": "editorial-diversification-video-verification-in-progress"
         },
         {
           "id": "rumba-bolero",
@@ -539,83 +533,81 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "NG La Banda",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=BWvqBH7buts",
-              "youtubeId": "BWvqBH7buts"
+              "youtubeId": "BWvqBH7buts",
+              "sourceUrl": "https://www.youtube.com/watch?v=BWvqBH7buts"
             },
             {
               "title": "Santa palabra",
               "artist": "NG La Banda (en vivo, Montreux Jazz Festival)",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=G0Gbm-5MVds",
-              "youtubeId": "G0Gbm-5MVds"
+              "youtubeId": "G0Gbm-5MVds",
+              "sourceUrl": "https://www.youtube.com/watch?v=G0Gbm-5MVds"
             },
             {
               "title": "El baile del buey cansao",
-              "artist": "Juan Formell y Los Van Van",
+              "artist": "Los Van Van",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=9XJXosAWmlc",
-              "youtubeId": "9XJXosAWmlc"
+              "youtubeId": "9XJXosAWmlc",
+              "sourceUrl": "https://www.youtube.com/watch?v=9XJXosAWmlc"
             },
             {
               "title": "Esto te pone la cabeza mala",
-              "artist": "Juan Formell y Los Van Van",
+              "artist": "Los Van Van",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=48VjCS6i4Sc",
-              "youtubeId": "48VjCS6i4Sc"
+              "youtubeId": "48VjCS6i4Sc",
+              "sourceUrl": "https://www.youtube.com/watch?v=48VjCS6i4Sc"
             },
             {
               "title": "Me dicen Cuba",
               "artist": "Alexander Abreu y Havana D' Primera",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=jBNgDYJjZP8",
-              "youtubeId": "jBNgDYJjZP8"
+              "youtubeId": "jBNgDYJjZP8",
+              "sourceUrl": "https://www.youtube.com/watch?v=jBNgDYJjZP8"
             },
             {
               "title": "Pasaporte",
               "artist": "Havana D' Primera",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=RoGFYO32lEw",
-              "youtubeId": "RoGFYO32lEw"
+              "youtubeId": "RoGFYO32lEw",
+              "sourceUrl": "https://www.youtube.com/watch?v=RoGFYO32lEw"
             },
             {
               "title": "De la Habana a Matanzas",
               "artist": "Los Van Van",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=99LpFFDPU8s",
-              "youtubeId": "99LpFFDPU8s"
+              "youtubeId": "99LpFFDPU8s",
+              "sourceUrl": "https://www.youtube.com/watch?v=99LpFFDPU8s"
             },
             {
               "title": "Temba, tumba, timba",
-              "artist": "Los Van Van con César «Pupy» Pedroso",
+              "artist": "Bamboleo",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=-YsgSED_j88",
-              "youtubeId": "-YsgSED_j88"
+              "youtubeId": "-YsgSED_j88",
+              "sourceUrl": "https://www.youtube.com/watch?v=-YsgSED_j88"
             },
             {
               "title": "Locos por mi Habana",
               "artist": "Manolito Simonet y Su Trabuco",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=882EIKDUQE4",
-              "youtubeId": "882EIKDUQE4"
+              "youtubeId": "882EIKDUQE4",
+              "sourceUrl": "https://www.youtube.com/watch?v=882EIKDUQE4"
             },
             {
               "title": "La bomba soy yo",
-              "artist": "Los Van Van con César «Pupy» Pedroso",
+              "artist": "Pupy y Los Que Son Son",
               "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=R6xyia8rTZ0",
-              "youtubeId": "R6xyia8rTZ0"
+              "source": "YouTube"
             }
           ],
-          "playlistStatus": "curated-tracklist-video-verification-in-progress"
+          "playlistStatus": "editorial-diversification-video-verification-in-progress"
         },
         {
           "id": "boogaloo",
@@ -628,83 +620,79 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Pete Rodríguez",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=DGuViX8X0aE",
-              "youtubeId": "DGuViX8X0aE"
+              "youtubeId": "DGuViX8X0aE",
+              "sourceUrl": "https://www.youtube.com/watch?v=DGuViX8X0aE"
             },
             {
               "title": "Micaela",
               "artist": "Pete Rodríguez",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=1pVu3qFjFGk",
-              "youtubeId": "1pVu3qFjFGk"
+              "youtubeId": "1pVu3qFjFGk",
+              "sourceUrl": "https://www.youtube.com/watch?v=1pVu3qFjFGk"
             },
             {
               "title": "Bang Bang",
               "artist": "Joe Cuba Sextet",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=vrTdBpjXmsg",
-              "youtubeId": "vrTdBpjXmsg"
+              "youtubeId": "vrTdBpjXmsg",
+              "sourceUrl": "https://www.youtube.com/watch?v=vrTdBpjXmsg"
             },
             {
               "title": "El Pito (I'll Never Go Back to Georgia)",
-              "artist": "Cheo Feliciano y Joe Cuba Sextette",
+              "artist": "Joe Cuba Sextet",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=UXyoP2Dp7yY",
-              "youtubeId": "UXyoP2Dp7yY"
+              "youtubeId": "UXyoP2Dp7yY",
+              "sourceUrl": "https://www.youtube.com/watch?v=UXyoP2Dp7yY"
             },
             {
               "title": "Acid",
               "artist": "Ray Barretto",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=Mhq5cmJG61Y",
-              "youtubeId": "Mhq5cmJG61Y"
-            },
-            {
-              "title": "Soul Drummers",
-              "artist": "Ray Barretto",
-              "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=b70zwphgcFs",
-              "youtubeId": "b70zwphgcFs"
-            },
-            {
-              "title": "Boogaloo Blues",
-              "artist": "Johnny Colón & Orchestra",
-              "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=58LWf6NS0bw",
-              "youtubeId": "58LWf6NS0bw"
-            },
-            {
-              "title": "I Like It Like That",
-              "artist": "Pete Rodríguez",
-              "language": "es",
-              "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=DGuViX8X0aE",
-              "youtubeId": "DGuViX8X0aE"
+              "youtubeId": "Mhq5cmJG61Y",
+              "sourceUrl": "https://www.youtube.com/watch?v=Mhq5cmJG61Y"
             },
             {
               "title": "El Watusi",
               "artist": "Ray Barretto",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=3uZx9KnlTyg",
-              "youtubeId": "3uZx9KnlTyg"
+              "youtubeId": "3uZx9KnlTyg",
+              "sourceUrl": "https://www.youtube.com/watch?v=3uZx9KnlTyg"
             },
             {
-              "title": "Soul Sauce (cruce de latin jazz y boogaloo)",
+              "title": "Boogaloo Blues",
+              "artist": "Johnny Colón & Orchestra",
+              "language": "es",
+              "source": "YouTube",
+              "youtubeId": "58LWf6NS0bw",
+              "sourceUrl": "https://www.youtube.com/watch?v=58LWf6NS0bw"
+            },
+            {
+              "title": "Subway Joe",
+              "artist": "Joe Bataan",
+              "language": "es",
+              "source": "YouTube"
+            },
+            {
+              "title": "Soul Sauce",
               "artist": "Cal Tjader con Willie Bobo",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=dEOjjeYEiRs",
-              "youtubeId": "dEOjjeYEiRs"
+              "youtubeId": "dEOjjeYEiRs",
+              "sourceUrl": "https://www.youtube.com/watch?v=dEOjjeYEiRs"
+            },
+            {
+              "title": "Fuego",
+              "artist": "Pete Rodríguez",
+              "language": "es",
+              "source": "YouTube"
             }
           ],
-          "playlistStatus": "curated-tracklist-video-verification-in-progress"
+          "playlistStatus": "editorial-diversification-video-verification-in-progress"
         }
       ],
       "subgenres": [
