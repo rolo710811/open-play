@@ -255,7 +255,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Omara Portuondo",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Veinte%20a%C3%B1os%20Omara%20Portuondo"
+              "sourceUrl": "https://www.youtube.com/watch?v=8qkm0TpBOwE",
+              "youtubeId": "8qkm0TpBOwE"
             },
             {
               "title": "Lágrimas negras",
@@ -478,10 +479,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Cumbia cienaguera",
-              "artist": "Andrés Paz Barros",
+              "artist": "Vaquero's Musical (composición de Esteban Montaño y Andrés Paz Barros)",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Cumbia%20cienaguera%20Andr%C3%A9s%20Paz%20Barros"
+              "sourceUrl": "https://www.youtube.com/watch?v=6mCM6BgGjW0",
+              "youtubeId": "6mCM6BgGjW0"
             },
             {
               "title": "El alegre pescador",
