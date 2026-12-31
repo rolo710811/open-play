@@ -481,7 +481,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Totó la Momposina",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Curura%20Tot%C3%B3%20la%20Momposina"
+              "sourceUrl": "https://www.youtube.com/watch?v=PXsWLjDglNo",
+              "youtubeId": "PXsWLjDglNo"
             },
             {
               "title": "Cumbia cienaguera",
@@ -518,7 +519,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Johnny Ventura",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Ca%C3%B1a%20brava%20Johnny%20Ventura"
+              "sourceUrl": "https://www.youtube.com/watch?v=AUh25hFTOzc",
+              "youtubeId": "AUh25hFTOzc"
             },
             {
               "title": "Pambiche de novia",
@@ -638,7 +640,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Joe Cuba Sextet",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Bang%20Bang%20Joe%20Cuba%20Sextet"
+              "sourceUrl": "https://www.youtube.com/watch?v=vrTdBpjXmsg",
+              "youtubeId": "vrTdBpjXmsg"
             },
             {
               "title": "El Pito (I'll Never Go Back to Georgia)",
