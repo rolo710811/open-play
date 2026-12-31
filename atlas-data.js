@@ -10621,6 +10621,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Grabación de Mariachi Vargas de Tecalitlán publicada por su canal oficial.",
               "sourceUrl": "https://www.youtube.com/watch?v=oxdDxKYqlZ4",
               "language": "es"
+            },
+            {
+              "title": "Volver, Volver",
+              "artist": "Vicente Fernández",
+              "channel": "Canal oficial de Vicente Fernández",
+              "youtubeId": "ugNQ5uIN09Q",
+              "source": "Video del canal oficial del artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ugNQ5uIN09Q",
+              "language": "es"
+            },
+            {
+              "title": "El Rey",
+              "artist": "Vicente Fernández",
+              "channel": "Canal oficial de Vicente Fernández",
+              "youtubeId": "DjnhGwxQkFk",
+              "source": "Video del canal oficial del artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=DjnhGwxQkFk",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -10650,6 +10668,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "ivqVdgxNCxA",
               "source": "Interpretación de uno de los sones emblemáticos del repertorio de mariachi jalisciense.",
               "sourceUrl": "https://www.youtube.com/watch?v=ivqVdgxNCxA",
+              "language": "es"
+            },
+            {
+              "title": "La Madrugada",
+              "artist": "Mariachi Vargas de Tecalitlán",
+              "channel": "Félix San Martín Fonseca",
+              "youtubeId": "zQ5HRTzQtRM",
+              "source": "Interpretación identificada como son de mariachi; composición de Rubén Fuentes.",
+              "sourceUrl": "https://www.youtube.com/watch?v=zQ5HRTzQtRM",
               "language": "es"
             }
           ],
