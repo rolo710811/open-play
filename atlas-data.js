@@ -113,8 +113,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=Br1otx7yxuI"
             }
           ],
-          "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "history": "El son se formó en el oriente de Cuba durante el siglo XIX, a partir del encuentro entre tradiciones campesinas de cuerda y poesía hispánica con patrones rítmicos, formas de llamada y respuesta y prácticas de percusión de raíz africana. Se difundió hacia La Habana a comienzos del siglo XX. La consolidación del sexteto y luego del septeto —con tres, guitarra, bongó, claves, maracas, contrabajo y trompeta— ayudó a convertirlo en una de las músicas populares cubanas de mayor alcance. El son montuno desarrolló una sección de coro y respuesta con improvisación vocal, que se volvió decisiva para la música bailable cubana y para la salsa.",
           "origin": "Oriente cubano, especialmente las zonas rurales y urbanas de Santiago de Cuba y sus alrededores; expansión a La Habana durante las primeras décadas del siglo XX.",
           "evolution": "De formatos tempranos con tres, guitarra, botija o marímbula y bongó pasó a sextetos y septetos. Arsenio Rodríguez amplió el formato de conjunto y profundizó el son montuno. Sus estructuras, tumbaos y diálogos de coro y solista viajaron a Nueva York y al Caribe y permanecen en la salsa contemporánea.",
@@ -283,8 +283,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=hX7wlk9wLcs"
             }
           ],
-          "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "history": "Esta ficha reúne tres tradiciones distintas que dialogaron con la música bailable cubana y con la salsa. La guaracha, de raíces populares cubanas y antecedentes teatrales y urbanos, se caracteriza por textos ágiles, humorísticos y de actualidad. El mambo se desarrolló a partir de innovaciones del danzón y de la música afrocubana durante las décadas de 1930 y 1940; alcanzó proyección internacional en los años cincuenta. El cha-cha-chá fue desarrollado por Enrique Jorrín y la Orquesta América a comienzos de los años cincuenta, con un pulso más regular que facilitaba el baile social.",
           "origin": "Cuba, con centros de desarrollo en La Habana y redes de difusión hacia México, Estados Unidos y el Caribe.",
           "evolution": "La guaracha pasó de escenarios teatrales y conjuntos populares a repertorios de son y conjuntos. El mambo incorporó arreglos de metales, percusión y recursos del jazz; el cha-cha-chá se difundió mediante charangas y orquestas. Los tres aportaron repertorio, arreglos y vocabulario rítmico a las escenas latinas de Nueva York y a la salsa.",
@@ -454,8 +454,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=mUsBhY-OXbs"
             }
           ],
-          "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "history": "La ficha agrupa dos expresiones cubanas diferentes. La rumba se desarrolló en comunidades afrodescendientes de La Habana y Matanzas, especialmente en barrios populares, puertos y espacios de trabajo, durante el siglo XIX. Reúne canto, percusión, palmas, baile e improvisación; entre sus formas más conocidas están el yambú, el guaguancó y la columbia. El bolero cubano, por su parte, se consolidó como canción urbana y sentimental a fines del siglo XIX y comienzos del XX, con una tradición de guitarra, voz y poesía amorosa.",
           "origin": "Rumba: barrios populares y comunidades afrodescendientes de La Habana y Matanzas. Bolero: tradición trovadoresca cubana, con tempranos centros en Santiago de Cuba y La Habana.",
           "evolution": "La rumba se transmitió en familias, barrios y solares y se convirtió en emblema de identidad y resistencia cultural; desde 2016 integra la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad de UNESCO. El bolero pasó de la trova y los dúos de guitarra a tríos, conjuntos, grandes orquestas y repertorios panlatinos, influyendo en la canción romántica y en la salsa.",
@@ -620,8 +620,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=N6SPUdtGFWs"
             }
           ],
-          "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "history": "La pachanga fue una música y un baile cubanos de gran popularidad a finales de los años cincuenta y comienzos de los sesenta. Se asocia con la charanga, las flautas, los violines y un pulso ligero y saltado. Su expansión internacional estuvo estrechamente ligada a la escena latina de Nueva York: Johnny Pacheco ayudó a popularizarla entre el público de la ciudad y su éxito precedió a la consolidación comercial de la salsa.",
           "origin": "Cuba, en el entorno de las charangas y la música bailable de La Habana; expansión temprana en Nueva York y comunidades latinas de Estados Unidos.",
           "evolution": "En Cuba se desarrolló como una moda bailable a fines de los cincuenta. En Nueva York se adaptó a los conjuntos latinos y a la escena de clubes, contribuyendo al ambiente musical de los años sesenta. Sus patrones, arreglos de flauta y violines y su energía bailable se mantuvieron en repertorios posteriores de salsa y charanga.",
@@ -785,8 +785,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=et2Q_mkubKU"
             }
           ],
-          "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "history": "Bomba y plena son tradiciones afro-puertorriqueñas relacionadas, pero distintas. La bomba se desarrolló entre africanos esclavizados y sus descendientes desde el periodo colonial, con raíces que se remontan al siglo XVII; combina barriles, canto responsorial y baile en el que el tambor dialoga con los movimientos de quien baila. La plena surgió a fines del siglo XIX y comienzos del XX en barrios obreros y comunidades costeras, especialmente en el sur de Puerto Rico. Sus letras narran sucesos y comentan la actualidad, por lo que suele describirse como una crónica o «periódico del pueblo».",
           "origin": "Puerto Rico. La bomba tiene centros históricos en Loíza, Santurce, Ponce y otras comunidades afroboricuas; la plena se documenta tempranamente en el sur de la isla, especialmente Ponce.",
           "evolution": "Ambas tradiciones viajaron con la migración puertorriqueña y se revitalizaron en Nueva York y otras comunidades de la diáspora. Grupos como Los Pleneros de la 21 y Viento de Agua han renovado arreglos y formatos sin abandonar las raíces comunitarias. La bomba conserva múltiples ritmos regionales y la plena mantiene su función narrativa y periodística.",
@@ -960,8 +960,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "HkVGJlfP7so"
             }
           ],
-          "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "history": "Esta ficha reúne músicas tropicales de trayectorias distintas. La cumbia se formó en la región Caribe de Colombia mediante intercambios entre comunidades afrodescendientes, indígenas y europeas; desde mediados del siglo XX pasó de formatos tradicionales de gaitas y tambores a orquestas, conjuntos eléctricos y escenas nacionales en numerosos países. El merengue se desarrolló en República Dominicana durante el siglo XIX, primero en formatos rurales y luego como música bailable de alcance nacional. El pambiche se documenta como una variante del merengue típico con patrón de tambora más sincopado y figuras melódicas elásticas; sus interpretaciones y tempos varían y no se reduce simplemente a un merengue más lento.",
           "origin": "Cumbia: costa Caribe colombiana, con focos rurales y ribereños. Merengue y pambiche: República Dominicana, con expansión por el Caribe y las diásporas.",
           "evolution": "La cumbia viajó por América Latina y produjo variantes colombianas, mexicanas, peruanas, argentinas y otras escenas locales; no existe una sola cumbia panregional. El merengue pasó de formatos rurales con acordeón a conjuntos de güira y tambora y, posteriormente, a orquestas y formaciones con guitarra y saxofón. El pambiche se desarrolló dentro del repertorio del merengue típico, con una identidad rítmica propia y variaciones de interpretación.",
@@ -1140,8 +1140,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=XoZ-xOzn4aM"
             }
           ],
-          "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "history": "La timba se consolidó en Cuba a finales de los años ochenta y alcanzó gran popularidad durante los noventa. Su desarrollo se relaciona con la evolución de la música bailable cubana, el trabajo previo de Los Van Van y la experimentación de músicos vinculados al jazz y a Irakere. La formación de NG La Banda, dirigida por José Luis Cortés, suele señalarse como un momento decisivo en la articulación de su sonido.",
           "origin": "Cuba, especialmente La Habana, en la transición entre los años ochenta y noventa.",
           "evolution": "La timba se expandió durante el llamado Período Especial y pasó a dominar buena parte de la escena bailable cubana. Bandas como NG La Banda, La Charanga Habanera, Manolín, Los Van Van y Havana D’Primera desarrollaron enfoques diferentes, incorporando recursos de jazz, funk, rap y música popular cubana.",
@@ -1305,8 +1305,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=KdXZZvwzZHs"
             }
           ],
-          "playlistStatus": "youtube-links-verified",
-          "verificationNote": "Las 10 URLs de cada lista devolvieron metadatos en YouTube oEmbed y HTTP 200 en el endpoint de inserción. La reproducción dentro de OPEN PLAY aún requiere prueba manual en navegador.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "history": "El Latin boogaloo surgió en Nueva York a mediados de los años sesenta entre jóvenes puertorriqueños, cubanos y afroamericanos. Mezcló son montuno y otros ritmos caribeños con soul, rhythm and blues, doo-wop, funk y rock. Fue una expresión urbana bilingüe que reflejó la vida y la identidad de la juventud latina de East Harlem, el South Bronx y Brooklyn.",
           "origin": "Nueva York, especialmente East Harlem y el South Bronx, durante 1965–1968.",
           "evolution": "Tuvo un auge breve pero intenso antes de la consolidación de la salsa en los años setenta. Aunque parte de la industria lo desplazó, sus músicos y repertorios sobrevivieron y experimentaron un resurgimiento en el siglo XXI. Su huella permanece en la historia del Latin soul y de la salsa.",
@@ -1558,8 +1558,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Kubanischer Son Montuno, Rumba, puerto-ricanische Bomba und Plena, Mambo, Latin Jazz und Erfahrungen der karibischen Diaspora."
             }
           },
-          "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Diez canciones seleccionadas con enlaces directos a videos concretos de YouTube. Los destinos están normalizados; falta repetir la comprobación técnica de metadatos y endpoint de inserción para esta lista y probar la reproducción dentro de la página."
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones."
         },
         {
           "id": "salsa-romantica",
@@ -1725,8 +1725,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Klassische Salsa, Bolero, romantische Ballade, Son Montuno und Arrangements tropischer Orchester."
             }
           },
-          "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Diez canciones seleccionadas con enlaces directos a videos concretos de YouTube. Los destinos están normalizados; falta repetir la comprobación técnica de metadatos y endpoint de inserción para esta lista y probar la reproducción dentro de la página."
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones."
         },
         {
           "id": "salsa-choke",
@@ -1850,7 +1850,7 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "playlistStatus": "direct-links-added-awaiting-technical-check",
+          "playlistStatus": "youtube-links-technically-checked",
           "translations": {
             "en": {
               "name": "Salsa choke",
@@ -1903,7 +1903,7 @@ window.OPENPLAY_SOUND_ATLAS = {
               "roots": "Klassische Salsa und kolumbianische Tropical-Musik, afro-pazifische Traditionen, Rap/Hip-Hop, Ragga, Dancehall, Reggaeton und elektronische Produktion."
             }
           },
-          "verificationNote": "Diez canciones seleccionadas con enlaces directos a videos concretos de YouTube. Los destinos están normalizados; falta repetir la comprobación técnica de metadatos y endpoint de inserción para esta lista y probar la reproducción dentro de la página."
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones."
         }
       ],
       "sources": [
@@ -2105,8 +2105,8 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Los títulos y artistas se contrastaron con fuentes discográficas, archivos musicales y resultados de video. La comprobación automatizada de metadatos y endpoint de inserción y la prueba de reproducción dentro de OPEN PLAY siguen pendientes.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "translations": {
             "en": {
               "name": "Son montuno",
@@ -2272,8 +2272,8 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Los títulos y artistas se contrastaron con fuentes discográficas, archivos musicales y resultados de video. La comprobación automatizada de metadatos y endpoint de inserción y la prueba de reproducción dentro de OPEN PLAY siguen pendientes.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "classificationNote": "«Son oriental» se utiliza aquí como una categoría editorial para agrupar prácticas y repertorios soneros del este de Cuba; no debe entenderse como un género único, uniforme o cerrado.",
           "translations": {
             "en": {
@@ -2450,8 +2450,8 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "editorialStatus": "documented-first-pass",
-          "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Los títulos y artistas se contrastaron con fuentes discográficas, archivos musicales y resultados de video. La comprobación automatizada de metadatos y endpoint de inserción y la prueba de reproducción dentro de OPEN PLAY siguen pendientes.",
+          "playlistStatus": "youtube-links-technically-checked",
+          "verificationNote": "Comprobación automatizada: enlace canónico directo, metadatos de YouTube disponibles y endpoint de inserción con respuesta HTTP 200. Esto confirma la disponibilidad técnica del destino en la fecha de la auditoría, pero no sustituye la prueba manual de reproducción dentro de OPEN PLAY en distintos navegadores y regiones.",
           "classificationNote": "«Son de conjunto» describe principalmente un formato de agrupación y una estética de arreglos ampliados, no un subgénero con límites universalmente fijos.",
           "translations": {
             "en": {
