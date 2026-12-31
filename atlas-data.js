@@ -405,14 +405,16 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Los Pleneros de la 21",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Somos%20Boricuas%20Los%20Pleneros%20de%20la%2021"
+              "sourceUrl": "https://www.youtube.com/watch?v=9HANCoVDn7k",
+              "youtubeId": "9HANCoVDn7k"
             },
             {
               "title": "El testigo",
               "artist": "Los Pleneros de la 21",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20testigo%20Los%20Pleneros%20de%20la%2021"
+              "sourceUrl": "https://www.youtube.com/watch?v=5Sz2JvQYaT8",
+              "youtubeId": "5Sz2JvQYaT8"
             },
             {
               "title": "Ahora sí",
