@@ -1384,17 +1384,20 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "The practice of Cuban Son",
-          "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/en/RL/the-practice-of-cuban-son-02299"
+          "title": "Sextetos Cubanos: An Introduction to the Son",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/ARH07006.pdf"
         },
         {
-          "title": "Music of Cuba and Cuban music in the United States, 1900–1960",
-          "publisher": "University of Southern California",
-          "url": "https://scalar.usc.edu/works/music-in-global-america/music-of-cuba-and-cuban-music-in-usa-1900-1960.72"
+          "title": "Cuban Son: Roots and Development",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW04064.pdf"
         }
       ],
-      "editorialStatus": "documented-first-pass"
+      "editorialStatus": "documented-first-pass",
+      "history": "El son cubano tomó forma en el oriente de Cuba durante el siglo XIX, en el encuentro de tradiciones campesinas de cuerda y poesía con patrones rítmicos, percusión y canto responsorial de raíz africana. Se extendió hacia La Habana a comienzos del siglo XX y se convirtió en una de las bases de la música popular cubana y de numerosos géneros posteriores.",
+      "evolution": "Los primeros formatos incorporaron tres, guitarra, bongó, claves, maracas y bajos como botija o marímbula. La consolidación del sexteto y el septeto en La Habana, y luego los conjuntos ampliados por Arsenio Rodríguez, transformó el sonido. Su difusión internacional y su desarrollo en el son montuno influyeron decisivamente en la salsa y otras músicas del Caribe.",
+      "characteristics": "Síncopa y clave; alternancia entre coplas y montuno; llamada y respuesta entre solista y coro; guajeos de tres o piano; bajo anticipado y espacio para la improvisación del sonero."
     },
     {
       "id": "merengue",
@@ -1496,12 +1499,15 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "La música y el baile del merengue en la República Dominicana",
-          "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/es/RL/la-msica-y-el-baile-del-merengue-en-la-repblica-dominicana-01162"
+          "title": "Merengue Alegre",
+          "publisher": "Smithsonian Folkways",
+          "url": "https://folkways.si.edu/joaquin-diaz/merengue-alegre/world/music/album/smithsonian"
         }
       ],
-      "editorialStatus": "documented-first-pass"
+      "editorialStatus": "documented-first-pass",
+      "history": "El merengue dominicano se desarrolló durante el siglo XIX como música y baile popular, con presencia tanto rural como urbana. En sus primeras etapas fue objeto de disputas sociales y de valoraciones desiguales entre sectores populares y élites. Durante el siglo XX se convirtió en un emblema nacional y en una práctica central de fiestas, bailes y celebraciones dominicanas.",
+      "evolution": "Los conjuntos rurales de acordeón, tambora y güira dieron paso a orquestas y formatos modernos con saxofones, piano, bajo y metales. En el siglo XX, las políticas culturales, la radio, las grabaciones y las migraciones ampliaron su alcance. El merengue típico y el merengue de orquesta conviven con variantes regionales y contemporáneas.",
+      "characteristics": "Compás binario, energía bailable, síncopas y diálogo entre güira y tambora. El acordeón es característico del merengue típico; en el merengue de orquesta los metales y arreglos amplían el sonido."
     },
     {
       "id": "bachata",
@@ -1742,22 +1748,20 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "La cumbia tradicional del Caribe colombiano",
-          "publisher": "Ministerio de Cultura de Colombia",
-          "url": "https://www.mincultura.gov.co/direcciones/patrimonio-y-memoria/Documents/manifestaciones-LRPCI.pdf"
+          "title": "Cumbia Podcast",
+          "publisher": "Indiana University Libraries",
+          "url": "https://libraries.indiana.edu/cumbia"
         },
         {
-          "title": "Everything you need to know about Cumbia",
-          "publisher": "Colombia Country Brand",
-          "url": "https://colombia.co/en/colombia-country/colombia-culture/music/everything-you-need-to-know-about-cumbia"
-        },
-        {
-          "title": "Urban Art and Music · Cumbia Amazónica",
-          "publisher": "Smithsonian Folklife Festival",
-          "url": "https://festival.si.edu/2015/peru/performing-and-visual-arts/urban-art-and-music/smithsonian"
+          "title": "Cumbia with Gregorio",
+          "publisher": "Carnegie Hall · Musical Explorers",
+          "url": "https://www.carnegiehall.org/Education/Programs/Musical-Explorers/New-York-City/Gregorio"
         }
       ],
-      "editorialStatus": "documented-first-pass"
+      "editorialStatus": "documented-first-pass",
+      "history": "La cumbia se formó en la región Caribe de Colombia en contextos rurales, ribereños y populares, mediante procesos históricos de encuentro entre comunidades indígenas, afrodescendientes y europeas. Su genealogía no puede reducirse a una fecha o a un único lugar: distintas comunidades y estudios sitúan sus desarrollos en la costa Caribe y en ciudades portuarias como Cartagena. La música y el baile se convirtieron en parte central de la vida festiva regional.",
+      "evolution": "Durante el siglo XX pasó de conjuntos tradicionales de gaitas y tambores a orquestas, grabaciones comerciales y formatos eléctricos. Desde mediados de siglo se difundió por América Latina, dando lugar a escenas y estilos nacionales en México, Perú, Argentina, Chile y otros países. Esas transformaciones no sustituyen a las tradiciones colombianas de origen: forman un amplio universo de cumbias locales.",
+      "characteristics": "Pulso binario, patrones repetitivos de percusión, diálogo entre melodía y tambor, y baile en pareja. La instrumentación varía: gaitas y tambores en formatos tradicionales; acordeón, metales, teclados, bajo y batería en arreglos modernos."
     },
     {
       "id": "bossa",
@@ -2006,11 +2010,14 @@ window.OPENPLAY_SOUND_ATLAS = {
       "sources": [
         {
           "title": "Samba de Roda of the Recôncavo of Bahia",
-          "publisher": "UNESCO",
+          "publisher": "UNESCO · Intangible Cultural Heritage",
           "url": "https://ich.unesco.org/en/RL/samba-de-roda-from-the-reconcavo-of-bahia-00101"
         }
       ],
-      "editorialStatus": "documented-first-pass"
+      "editorialStatus": "documented-first-pass",
+      "history": "La samba reúne una familia de prácticas musicales y de danza afrobrasileñas. Una de sus expresiones históricas, la samba de roda, se desarrolló en el Recôncavo de Bahía desde el siglo XVII y combina canto, poesía, percusión, palmas y baile en círculo. Migraciones internas llevaron estas prácticas a Río de Janeiro, donde se transformaron en la samba urbana que se convirtió en símbolo de la cultura brasileña.",
+      "evolution": "La samba urbana se expandió en Río durante el siglo XX a través de compositores, rodas, grabaciones, escuelas de samba, carnaval y radio. Se diversificó en samba-enredo, partido-alto, samba-canção, pagode y otras corrientes. La samba de roda de Bahía conserva formas comunitarias y rituales propias, por lo que no debe confundirse con todas las variantes urbanas.",
+      "characteristics": "Ciclos rítmicos sincopados, polirritmia, canto responsorial, percusión de conjunto y relación estrecha con el baile y la reunión comunitaria. Los patrones y arreglos cambian entre samba de roda, samba urbana y escuelas de samba."
     },
     {
       "id": "forro",
@@ -2538,11 +2545,19 @@ window.OPENPLAY_SOUND_ATLAS = {
       "sources": [
         {
           "title": "El tango",
-          "publisher": "UNESCO",
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
           "url": "https://ich.unesco.org/es/RL/el-tango-00258"
+        },
+        {
+          "title": "Tango",
+          "publisher": "Comisión UNESCO Uruguay",
+          "url": "https://comisionunesco.org.uy/rutas-unesco/tango/"
         }
       ],
-      "editorialStatus": "documented-first-pass"
+      "editorialStatus": "documented-first-pass",
+      "history": "El tango nació en la cuenca del Río de la Plata, entre sectores populares de Buenos Aires y Montevideo, durante la segunda mitad del siglo XIX. Su formación refleja el encuentro entre criollos, descendientes de africanos esclavizados y comunidades inmigrantes europeas. Música, danza y poesía se desarrollaron juntas en patios, conventillos, cafés, puertos y salones populares.",
+      "evolution": "Desde sus primeras formas de baile y conjuntos pequeños, el tango pasó a orquestas típicas, al protagonismo del bandoneón, a la canción urbana y a arreglos de concierto. En el siglo XX se proyectó internacionalmente, atravesó etapas de renovación y experimentación y mantuvo una comunidad viva de músicos, bailarines, letristas, docentes y milongas en ambas orillas del Río de la Plata.",
+      "characteristics": "Ritmo marcado y flexible, fraseo expresivo, síncopa, diálogo entre melodía y acompañamiento, poesía urbana y una relación inseparable entre música, baile y canto. La interpretación puede ser instrumental, cantada o coreográfica."
     },
     {
       "id": "chacarera",
@@ -2615,6 +2630,21 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "curationStatus": "curated"
         }
+      ],
+      "history": "La chacarera es una danza, un ritmo y una forma de canción folclórica asociada especialmente a Santiago del Estero y al noroeste argentino. Su historia se transmite en prácticas comunitarias, peñas, reuniones familiares y festividades. Sus orígenes exactos no están completamente establecidos; la tradición combina elementos criollos y regionales y forma parte de la identidad cultural santiagueña.",
+      "evolution": "La chacarera se difundió desde ámbitos locales hacia escenarios nacionales durante el siglo XX, con recopiladores, músicos y compañías folclóricas como las de Andrés Chazarreta. Se desarrollaron formas simples, dobles, truncas y otras variantes coreográficas y musicales, además de repertorios de concierto y nuevas composiciones.",
+      "characteristics": "Danza de pareja suelta e independiente, con vueltas, giros, zapateo y zarandeo. La música alterna secciones instrumentales y cantadas, con acentos rítmicos característicos y espacio para el diálogo entre guitarra, bombo y voz.",
+      "sources": [
+        {
+          "title": "Chacarera",
+          "publisher": "Argentina.gob.ar · Patrimonio Cultural Inmaterial",
+          "url": "https://www.argentina.gob.ar/cultura/manifestaciones-del-patrimonio-cultural-inmaterial/santiago-del-estero/chacarera"
+        },
+        {
+          "title": "¿Cuáles son las danzas típicas de la Argentina?",
+          "publisher": "Cultura · Argentina.gob.ar",
+          "url": "https://cultura.gob.ar/que-conocemos-acerca-de-nuestras-danzas-8433/"
+        }
       ]
     },
     {
@@ -2683,11 +2713,14 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Candombe and its socio-cultural space: a community practice",
-          "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/en/RL/candombe-and-its-socio-cultural-space-a-community-practice-00182"
+          "title": "El candombe y su espacio sociocultural: una práctica comunitaria",
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+          "url": "https://ich.unesco.org/es/RL/el-candombe-y-su-espacio-sociocultural-una-practica-comunitaria-00182"
         }
-      ]
+      ],
+      "history": "El candombe es una práctica musical, coreográfica y comunitaria de las poblaciones afrodescendientes de Uruguay. Se desarrolló en Montevideo y otras localidades a partir de tradiciones africanas mantenidas y transformadas por generaciones. Las llamadas de tambores en barrios como Sur, Palermo y Cordón constituyen espacios de memoria, pertenencia, resistencia y celebración.",
+      "evolution": "Transmitido dentro de familias y comunidades, el candombe pasó de prácticas barriales y celebraciones afro-uruguayas a comparsas y desfiles públicos. Las llamadas mantienen diferencias de toque e identidad entre barrios. La práctica se expandió por Uruguay y la diáspora, y fue inscrita por UNESCO en 2009 como patrimonio cultural inmaterial.",
+      "characteristics": "Cuerdas de tambores organizadas en diálogo y llamada-respuesta; marcha colectiva, baile, comparsa y transmisión comunitaria. El toque de cada barrio expresa una identidad local propia."
     },
     {
       "id": "joropo",
@@ -2764,11 +2797,14 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Joropo in Venezuela",
-          "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/en/RL/joropo-in-venezuela-02092"
+          "title": "El joropo en Venezuela",
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+          "url": "https://ich.unesco.org/es/RL/el-joropo-en-venezuela-02092"
         }
-      ]
+      ],
+      "history": "El joropo es una tradición festiva de los Llanos y otras regiones de Venezuela y Colombia. Surgió del encuentro histórico entre pueblos indígenas, africanos y europeos y articula música, poesía, canto, baile y celebración. Sus formas varían ampliamente entre los llanos, el oriente, Guayana, los Andes y otras regiones; no existe una única versión uniforme.",
+      "evolution": "Se transmite en reuniones familiares, fiestas, festivales y encuentros comunitarios. Las tradiciones llaneras desarrollaron repertorios de contrapunteo, pasaje y golpe, junto a estilos regionales con instrumentaciones distintas. En 2025, el joropo venezolano fue inscrito por UNESCO en la Lista Representativa del Patrimonio Cultural Inmaterial.",
+      "characteristics": "Compases y patrones de acompañamiento que cambian según el golpe o pasaje, canto narrativo o improvisado, zapateo y escobillao en el baile, y diálogo entre arpa, cuatro y maracas."
     },
     {
       "id": "vallenato",
@@ -2849,6 +2885,16 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "El vallenato tradicional surgió en la región del Magdalena Grande, en el Caribe colombiano, a partir del encuentro entre cantos de vaquería, relatos de comunidades rurales, tradiciones indígenas de la Sierra Nevada, herencias africanas y poesía española. Sus músicos recorrían pueblos y caminos llevando noticias, historias, sucesos y comentarios de la vida cotidiana.",
+      "evolution": "El acordeón diatónico se convirtió en un instrumento emblemático junto con la caja y la guacharaca. Las parrandas, festivales, grabaciones y la radio ampliaron su difusión. Se consolidaron cuatro aires tradicionales —paseo, merengue, son y puya— y el género desarrolló corrientes comerciales y contemporáneas. UNESCO inscribió la música vallenata tradicional del Magdalena Grande en 2015 en la Lista de Patrimonio que requiere medidas urgentes de salvaguardia.",
+      "characteristics": "Narración cantada, melodías de acordeón, acompañamiento de caja y guacharaca y cuatro aires con patrones y velocidades diferentes. La improvisación, la memoria oral y el relato local son componentes fundamentales.",
+      "sources": [
+        {
+          "title": "El vallenato, música tradicional de la región del Magdalena Grande",
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+          "url": "https://ich.unesco.org/es/RL/musica-vallenata-tradicional-del-caribe-colombiano-01095"
         }
       ]
     },
@@ -2932,6 +2978,16 @@ window.OPENPLAY_SOUND_ATLAS = {
             }
           ],
           "curationStatus": "curated"
+        }
+      ],
+      "history": "El currulao es una expresión musical y de danza del litoral Pacífico colombiano, vinculada a comunidades afrodescendientes y a la tradición de marimba. Forma parte de un universo cultural que incluye cantos, arrullos, bundes, alabaos y chigualos. La música articula vida familiar, rituales religiosos, celebraciones y memoria territorial.",
+      "evolution": "Se transmite oralmente entre generaciones y se practica en fiestas, encuentros comunitarios y contextos rituales. La migración hacia centros urbanos no ha eliminado su arraigo: las comunidades y agrupaciones mantienen y transforman repertorios, técnicas de marimba, canto y baile. La tradición de marimba y cantos del Pacífico sur de Colombia y Esmeraldas fue inscrita por UNESCO en 2015 como patrimonio compartido de Colombia y Ecuador.",
+      "characteristics": "Marimba de chonta, tambores, guasá, canto responsorial, zapateo y baile en pareja o en rueda. El currulao puede alternar secciones de llamada y respuesta y combina dimensión festiva con una memoria comunitaria profunda.",
+      "sources": [
+        {
+          "title": "Músicas de marimba y cantos tradicionales del Pacífico sur de Colombia y Esmeraldas",
+          "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
+          "url": "https://ich.unesco.org/es/RL/musica-de-marimba-y-cantos-tradicionales-del-pacifico-sur-de-colombia-y-de-la-provincia-ecuatoriana-de-esmeraldas-01099"
         }
       ]
     },
@@ -3434,11 +3490,14 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "sources": [
         {
-          "title": "Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador",
-          "publisher": "UNESCO",
-          "url": "https://ich.unesco.org/en/RL/marimba-music-traditional-chants-and-dances-from-the-colombia-south-pacific-region-01099"
+          "title": "Marimba music and traditional chants and dances from Colombia’s South Pacific region and Esmeraldas Province of Ecuador",
+          "publisher": "UNESCO · Intangible Cultural Heritage",
+          "url": "https://ich.unesco.org/en/RL/marimba-music-traditional-chants-and-dances-from-the-colombia-south-pacific-region-and-esmeraldas-province-of-ecuador-01099"
         }
-      ]
+      ],
+      "history": "La marimba tradicional comprende varias culturas musicales de Mesoamérica, Centroamérica y el Pacífico afrodescendiente. En el Pacífico sur de Colombia y Esmeraldas, Ecuador, la marimba de chonta forma parte de prácticas musicales y rituales de comunidades afrodescendientes. La historia de cada región es distinta y no debe reducirse a un único origen nacional.",
+      "evolution": "Las marimbas y sus repertorios se transmiten mediante familias, maestros, artesanos y celebraciones. En el Pacífico, el instrumento acompaña currulaos, arrullos y otras expresiones; en Guatemala y otros países centroamericanos se desarrollaron conjuntos y repertorios propios. La UNESCO reconoció en 2015 la tradición compartida de música de marimba, cantos y danzas del Pacífico sur de Colombia y Esmeraldas.",
+      "characteristics": "Instrumentos de láminas de madera con resonadores, melodías entrelazadas con percusión y cantos responsoriales. Los repertorios, escalas, técnicas de construcción y usos sociales varían por comunidad y región."
     },
     {
       "id": "bomba-pr",
