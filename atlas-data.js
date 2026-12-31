@@ -265,7 +265,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Trío Matamoros",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=L%C3%A1grimas%20negras%20Tr%C3%ADo%20Matamoros"
+              "sourceUrl": "https://www.youtube.com/watch?v=MupOz-Jp5XA",
+              "youtubeId": "MupOz-Jp5XA"
             },
             {
               "title": "Silencio",
