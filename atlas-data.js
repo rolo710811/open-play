@@ -1546,24 +1546,106 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "bachata-tradicional",
           "name": "Bachata tradicional",
           "kind": "variant",
-          "description": "Forma temprana de la bachata dominicana, basada en guitarra, bolero y son, con letras de amor, nostalgia y vida popular.",
+          "description": "Bachata dominicana de raíz, con guitarras, bolero, son y letras de amor y desengaño; reúne pioneros y voces que consolidaron el género.",
           "videos": [
             {
-              "title": "Music and dance of Dominican Bachata",
-              "channel": "UNESCO",
-              "youtubeId": "C_UkJ3meWII",
-              "source": "UNESCO · Patrimonio Cultural Inmaterial (2019).",
-              "language": "en",
-              "sourceUrl": "https://www.youtube.com/watch?v=C_UkJ3meWII"
+              "title": "Pena por ti",
+              "artist": "Luis Segura",
+              "channel": "Luis Segura",
+              "youtubeId": "b2Ig9IPBtRs",
+              "source": "Video oficial de letra del repertorio de bachata de Luis Segura.",
+              "sourceUrl": "https://www.youtube.com/watch?v=b2Ig9IPBtRs",
+              "language": "es"
+            },
+            {
+              "title": "Llanto a la luna",
+              "artist": "José Manuel Calderón",
+              "channel": "José Manuel Calderón",
+              "youtubeId": "dgIkJRdYA3o",
+              "source": "Grabación publicada por el canal del artista, pionero de la bachata.",
+              "sourceUrl": "https://www.youtube.com/watch?v=dgIkJRdYA3o",
+              "language": "es"
+            },
+            {
+              "title": "Condena (¿Qué será de mí?)",
+              "artist": "José Manuel Calderón",
+              "channel": "José Manuel Calderón",
+              "youtubeId": "tfuuuOgqq6Q",
+              "source": "Grabación del pionero de la bachata.",
+              "sourceUrl": "https://www.youtube.com/watch?v=tfuuuOgqq6Q",
+              "language": "es"
+            },
+            {
+              "title": "Chiquitita",
+              "artist": "Leonardo Paniagua",
+              "channel": "Telemicro",
+              "youtubeId": "nr4aVdLrFYY",
+              "source": "Presentación televisiva del bachatero Leonardo Paniagua.",
+              "sourceUrl": "https://www.youtube.com/watch?v=nr4aVdLrFYY",
+              "language": "es"
+            },
+            {
+              "title": "Amada amante",
+              "artist": "Leonardo Paniagua",
+              "channel": "Leonardo Paniagua - Topic",
+              "youtubeId": "kY1VaK7mAfw",
+              "source": "Audio distribuido por Planet Distribution; repertorio de Leonardo Paniagua.",
+              "sourceUrl": "https://www.youtube.com/watch?v=kY1VaK7mAfw",
+              "language": "es"
+            },
+            {
+              "title": "Mal herido",
+              "artist": "Ramón Cordero",
+              "channel": "Ramon Cordero - Topic",
+              "youtubeId": "RxPI1ytZPpE",
+              "source": "Audio distribuido por el canal oficial de artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=RxPI1ytZPpE",
+              "language": "es"
+            },
+            {
+              "title": "Pelando pa' que otro chupe",
+              "artist": "Blas Durán & Los Peluches",
+              "channel": "Blas Duran & Los Peluches - Topic",
+              "youtubeId": "UbP7mCUrMTI",
+              "source": "Audio distribuido por el canal oficial de artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=UbP7mCUrMTI",
+              "language": "es"
+            },
+            {
+              "title": "Pena de hombre",
+              "artist": "Rafael Encarnación",
+              "channel": "Rafael Encarnacion - Topic",
+              "youtubeId": "0rM77NbV6Lc",
+              "source": "Audio distribuido por el canal oficial de artista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=0rM77NbV6Lc",
+              "language": "es"
+            },
+            {
+              "title": "Porque eres linda",
+              "artist": "Leonardo Paniagua",
+              "channel": "Wade's Channel",
+              "youtubeId": "3w7fv1gwAEg",
+              "source": "Interpretación de Leonardo Paniagua.",
+              "sourceUrl": "https://www.youtube.com/watch?v=3w7fv1gwAEg",
+              "language": "es"
+            },
+            {
+              "title": "El amor es libre",
+              "artist": "Yoskar Sarante",
+              "channel": "Yoskar Sarante",
+              "youtubeId": "5sie0Li_qWo",
+              "source": "Video oficial de Yoskar Sarante; bachata romántica de transición hacia la etapa moderna.",
+              "sourceUrl": "https://www.youtube.com/watch?v=5sie0Li_qWo",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
-          "history": "La bachata dominicana se formó a partir de repertorios de bolero de guitarra y de otros géneros afroantillanos, entre ellos el son, el chachachá y el merengue. Su desarrollo temprano estuvo ligado a barrios populares, reuniones sociales, emisoras y músicos que interpretaban canciones de amor, nostalgia y desengaño. La palabra bachata designaba originalmente una fiesta o reunión animada antes de consolidarse como nombre de género.",
-          "origin": "República Dominicana, con desarrollo urbano especialmente visible en Santo Domingo y transmisión en todo el país.",
-          "evolution": "Desde los formatos de guitarra y trío, la bachata incorporó amplificación, nuevas técnicas de guitarra y producción discográfica. Su reconocimiento social e internacional creció notablemente desde finales del siglo XX.",
-          "characteristics": "Compás de cuatro tiempos; guitarra melódica; letras de amor y nostalgia; patrones de bongó y güira; baile en pareja. Las formas tradicionales presentan diferencias regionales.",
-          "instruments": "Una o dos guitarras, bajo, bongó, güira y voz; en grabaciones posteriores, guitarra eléctrica y recursos de estudio.",
-          "roots": "Bolero, son cubano, chachachá, merengue y prácticas musicales dominicanas.",
+          "history": "La bachata tradicional se desarrolló en República Dominicana durante la segunda mitad del siglo XX, en contextos populares y urbanos. Su sonido inicial combinó guitarra, bajo y percusión con la sensibilidad del bolero y el son. Durante años fue marginada por sectores de la élite, pero encontró un público amplio en barrios, radios y reuniones sociales. Intérpretes como José Manuel Calderón, Luis Segura, Leonardo Paniagua, Blas Durán y Ramón Cordero fueron esenciales para su consolidación.",
+          "origin": "República Dominicana, con raíces en circuitos populares del Cibao, Santo Domingo y otras ciudades.",
+          "evolution": "De los primeros conjuntos de guitarra y grabaciones de los años sesenta y setenta pasó a formatos eléctricos y a nuevas corrientes románticas. En los ochenta y noventa artistas como Blas Durán y otros renovaron la instrumentación y el fraseo, preparando el terreno para la bachata moderna.",
+          "characteristics": "Guitarra melódica y requinto, bajo, bongó y güira; canto expresivo, letras de desamor, nostalgia y vida cotidiana y patrones de baile de pareja.",
+          "instruments": "Guitarra o requinto, segunda guitarra, bajo, bongó, güira y voz.",
+          "roots": "Bolero, son cubano, merengue y tradiciones dominicanas de guitarra.",
           "sources": [
             {
               "title": "Música y baile de la bachata dominicana",
@@ -1576,30 +1658,114 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "youtube-links-verified",
+          "verificationNote": "Las 10 URLs respondieron con metadatos de YouTube y HTTP 200 en el endpoint de inserción. La reproducción en la página debe confirmarse en navegador."
         },
         {
           "id": "bachata-moderna",
           "name": "Bachata moderna",
           "kind": "variant",
-          "description": "Desarrollo contemporáneo de la bachata con producción eléctrica y pop, arreglos ampliados y colaboraciones con otros géneros.",
+          "description": "Bachata contemporánea con producción eléctrica, arreglos pop, guitarras melódicas y colaboraciones que ampliaron su audiencia internacional.",
           "videos": [
             {
-              "title": "Romeo Santos — Propuesta Indecente (Official Video)",
-              "channel": "Romeo Santos · Official Artist Channel",
+              "title": "Obsesión",
+              "artist": "Aventura ft. Judy Santos",
+              "channel": "Aventura",
+              "youtubeId": "8_QY5gFQUTg",
+              "source": "Grabación o video directo del artista o canal distribuidor.",
+              "sourceUrl": "https://www.youtube.com/watch?v=8_QY5gFQUTg",
+              "language": "es"
+            },
+            {
+              "title": "Mi corazoncito",
+              "artist": "Aventura",
+              "channel": "Aventura",
+              "youtubeId": "z2pt4CN4rhc",
+              "source": "Grabación o video directo del artista o canal distribuidor.",
+              "sourceUrl": "https://www.youtube.com/watch?v=z2pt4CN4rhc",
+              "language": "es"
+            },
+            {
+              "title": "Eres mía",
+              "artist": "Romeo Santos",
+              "channel": "RomeoSantosVEVO",
+              "youtubeId": "8iPcqtHoR3U",
+              "source": "Grabación o video directo del artista o canal distribuidor.",
+              "sourceUrl": "https://www.youtube.com/watch?v=8iPcqtHoR3U",
+              "language": "es"
+            },
+            {
+              "title": "Propuesta indecente",
+              "artist": "Romeo Santos",
+              "channel": "RomeoSantosVEVO",
               "youtubeId": "QFs3PIZb3js",
-              "source": "Video oficial de Romeo Santos, referente de la bachata moderna.",
+              "source": "Grabación o video directo del artista o canal distribuidor.",
               "sourceUrl": "https://www.youtube.com/watch?v=QFs3PIZb3js",
+              "language": "es"
+            },
+            {
+              "title": "Darte un beso",
+              "artist": "Prince Royce",
+              "channel": "PrinceRoyceVEVO",
+              "youtubeId": "bdOXnTbyk0g",
+              "source": "Grabación o video directo del artista o canal distribuidor.",
+              "sourceUrl": "https://www.youtube.com/watch?v=bdOXnTbyk0g",
+              "language": "es"
+            },
+            {
+              "title": "Stand by Me",
+              "artist": "Prince Royce",
+              "channel": "Top Stop Music",
+              "youtubeId": "foyH-TEs9D0",
+              "source": "Grabación o video directo del artista o canal distribuidor.",
+              "sourceUrl": "https://www.youtube.com/watch?v=foyH-TEs9D0",
+              "language": "es"
+            },
+            {
+              "title": "Te extraño",
+              "artist": "Xtreme",
+              "channel": "Xtreme - Topic",
+              "youtubeId": "Gw-14MK4NWU",
+              "source": "Grabación o video directo del artista o canal distribuidor.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Gw-14MK4NWU",
+              "language": "es"
+            },
+            {
+              "title": "Princesa",
+              "artist": "Frank Reyes",
+              "channel": "JN Music Group",
+              "youtubeId": "q79vUDskBGQ",
+              "source": "Grabación o video directo del artista o canal distribuidor.",
+              "sourceUrl": "https://www.youtube.com/watch?v=q79vUDskBGQ",
+              "language": "es"
+            },
+            {
+              "title": "Hoja en blanco",
+              "artist": "Monchy & Alexandra",
+              "channel": "JN Music Group",
+              "youtubeId": "xA0DBcsfjTE",
+              "source": "Grabación o video directo del artista o canal distribuidor.",
+              "sourceUrl": "https://www.youtube.com/watch?v=xA0DBcsfjTE",
+              "language": "es"
+            },
+            {
+              "title": "Medicina de amor",
+              "artist": "Raulín Rodríguez",
+              "channel": "Raulin Rodriguez - Topic",
+              "youtubeId": "NPl5j9jXs34",
+              "source": "Grabación o video directo del artista o canal distribuidor.",
+              "sourceUrl": "https://www.youtube.com/watch?v=NPl5j9jXs34",
               "language": "es"
             }
           ],
           "curationStatus": "curated",
-          "history": "La bachata moderna amplía la instrumentación, la producción y los lenguajes de la bachata dominicana. Mantiene elementos reconocibles —la guitarra melódica, el patrón rítmico y la canción sentimental— mientras incorpora timbres eléctricos, arreglos pop y colaboraciones con otros géneros. No existe una fecha única ni una frontera estilística universal para esta denominación.",
-          "origin": "República Dominicana y comunidades de la diáspora dominicana; su desarrollo se relaciona con circuitos discográficos y escenarios internacionales.",
-          "evolution": "Desde los años noventa y especialmente en el siglo XXI, la bachata alcanzó audiencias internacionales y adoptó técnicas de producción contemporáneas, sin perder su vínculo con la tradición dominicana.",
-          "characteristics": "Guitarra eléctrica destacada, arreglos de estudio, letras románticas, producción pop y cruces con R&B, hip-hop y otros lenguajes según el artista.",
-          "instruments": "Guitarras eléctricas y acústicas, bajo, bongó, güira, teclados, programación y voces.",
-          "roots": "Bachata tradicional dominicana, bolero y son; intercambios con el pop latino y la industria musical global.",
+          "history": "La bachata moderna se expandió desde finales de los años noventa y durante el siglo XXI, cuando artistas dominicanos y de la diáspora actualizaron el sonido con guitarras eléctricas, producción de estudio, arreglos pop y colaboraciones internacionales. Aventura, Romeo Santos, Prince Royce, Xtreme, Frank Reyes, Monchy & Alexandra y Raulin Rodríguez contribuyeron a que la bachata alcanzara audiencias globales.",
+          "origin": "República Dominicana y comunidades dominicanas de Nueva York y otras ciudades de Estados Unidos.",
+          "evolution": "La modernización comenzó antes con la bachata eléctrica y se aceleró en los noventa y dos mil. El género incorporó influencias de R&B, pop latino y música urbana, sin abandonar el patrón rítmico, el requinto y la narrativa romántica.",
+          "characteristics": "Guitarras eléctricas y acústicas, bajo más prominente, producción pulida, coros y arreglos pop; letras de amor y desamor, con ritmos diseñados para el baile social.",
+          "instruments": "Guitarra eléctrica y acústica, requinto, bajo, bongó, güira, teclados, batería y voces.",
+          "roots": "Bachata tradicional, bolero, son, pop latino, R&B y producción urbana.",
           "sources": [
             {
               "title": "Música y baile de la bachata dominicana",
@@ -1612,7 +1778,9 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://www.cambridge.org/core/journals/latin-american-research-review/article/from-radio-guarachita-to-el-tieto-eshow-bachatas-imagined-communities/B1507CFD80DC5775668D191F2478AF57"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "playlistStatus": "youtube-links-verified",
+          "verificationNote": "Las 10 URLs respondieron con metadatos de YouTube y HTTP 200 en el endpoint de inserción. La reproducción en la página debe confirmarse en navegador."
         }
       ],
       "sources": [
