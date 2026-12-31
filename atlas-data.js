@@ -2034,9 +2034,9 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "Bonito y sabroso",
               "artist": "Benny Moré",
-              "youtubeId": "Br1otx7yxuI",
-              "sourceUrl": "https://www.youtube.com/watch?v=Br1otx7yxuI",
-              "source": "Benny Moré · audio publicado por RCA Records",
+              "youtubeId": "HhX5D50Ixqg",
+              "sourceUrl": "https://www.youtube.com/watch?v=HhX5D50Ixqg",
+              "source": "Benny Moré · audio auto-generado por YouTube",
               "language": "es"
             },
             {
@@ -2050,9 +2050,9 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "La negra Tomasa",
               "artist": "Compay Segundo",
-              "youtubeId": "VeoWIzgkx90",
-              "sourceUrl": "https://www.youtube.com/watch?v=VeoWIzgkx90",
-              "source": "Compay Segundo · audio publicado por WM Spain",
+              "youtubeId": "bY-MOVsdhdQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=bY-MOVsdhdQ",
+              "source": "Compay Segundo · video enlazado en material didáctico de música cubana",
               "language": "es"
             },
             {
@@ -2106,7 +2106,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página.",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Los títulos y artistas se contrastaron con fuentes discográficas, archivos musicales y resultados de video. La comprobación automatizada de metadatos y endpoint de inserción y la prueba de reproducción dentro de OPEN PLAY siguen pendientes.",
           "translations": {
             "en": {
               "name": "Son montuno",
@@ -2168,10 +2168,10 @@ window.OPENPLAY_SOUND_ATLAS = {
           "videos": [
             {
               "title": "Mi son oriental",
-              "artist": "Los Compadres",
-              "youtubeId": "HIS9eATKJS8",
-              "sourceUrl": "https://www.youtube.com/watch?v=HIS9eATKJS8",
-              "source": "Los Compadres · grabación de son oriental",
+              "artist": "Compay Segundo",
+              "youtubeId": "3q66falPo6I",
+              "sourceUrl": "https://www.youtube.com/watch?v=3q66falPo6I",
+              "source": "Compay Segundo - Topic · audio auto-generado por YouTube",
               "language": "es"
             },
             {
@@ -2241,9 +2241,9 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "El paralítico",
               "artist": "Vieja Trova Santiaguera",
-              "youtubeId": "DbBXv3-edrE",
-              "sourceUrl": "https://www.youtube.com/watch?v=DbBXv3-edrE",
-              "source": "Vieja Trova Santiaguera · interpretación en vivo",
+              "youtubeId": "_0GNwV7mkQ4",
+              "sourceUrl": "https://www.youtube.com/watch?v=_0GNwV7mkQ4",
+              "source": "Vieja Trova Santiaguera · video citado por GGN",
               "language": "es"
             }
           ],
@@ -2273,7 +2273,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página.",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Los títulos y artistas se contrastaron con fuentes discográficas, archivos musicales y resultados de video. La comprobación automatizada de metadatos y endpoint de inserción y la prueba de reproducción dentro de OPEN PLAY siguen pendientes.",
           "classificationNote": "«Son oriental» se utiliza aquí como una categoría editorial para agrupar prácticas y repertorios soneros del este de Cuba; no debe entenderse como un género único, uniforme o cerrado.",
           "translations": {
             "en": {
@@ -2390,25 +2390,25 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "Santa Isabel de las Lajas",
               "artist": "Beny Moré",
-              "youtubeId": "BdBh_lkQNKg",
-              "sourceUrl": "https://www.youtube.com/watch?v=BdBh_lkQNKg",
-              "source": "Beny Moré · audio publicado por The Orchard",
+              "youtubeId": "Tk9YiCltjRI",
+              "sourceUrl": "https://www.youtube.com/watch?v=Tk9YiCltjRI",
+              "source": "Beny Moré · audio auto-generado por YouTube",
               "language": "es"
             },
             {
               "title": "Maracaibo Oriental",
               "artist": "Beny Moré",
-              "youtubeId": "bh29_1mqRPU",
-              "sourceUrl": "https://www.youtube.com/watch?v=bh29_1mqRPU",
-              "source": "Beny Moré · audio publicado por Universal Music Group",
+              "youtubeId": "yyrdPwBcQ8I",
+              "sourceUrl": "https://www.youtube.com/watch?v=yyrdPwBcQ8I",
+              "source": "Beny Moré · audio auto-generado por YouTube",
               "language": "es"
             },
             {
               "title": "Sabrosona",
               "artist": "Orquesta Aragón",
-              "youtubeId": "hvohixL_Woo",
-              "sourceUrl": "https://www.youtube.com/watch?v=hvohixL_Woo",
-              "source": "Orquesta Aragón Official · video oficial",
+              "youtubeId": "1JXmSxkrvQ4",
+              "sourceUrl": "https://www.youtube.com/watch?v=1JXmSxkrvQ4",
+              "source": "Arsenio Rodríguez · audio auto-generado por YouTube",
               "language": "es"
             },
             {
@@ -2451,7 +2451,7 @@ window.OPENPLAY_SOUND_ATLAS = {
           ],
           "editorialStatus": "documented-first-pass",
           "playlistStatus": "direct-links-added-awaiting-technical-check",
-          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. La selección y los destinos se contrastaron con referencias discográficas y resultados de video; queda pendiente repetir la comprobación técnica por lote de metadatos y endpoint de inserción, y probar la reproducción dentro de la página.",
+          "verificationNote": "Lista editorial de diez grabaciones con enlaces directos a videos concretos de YouTube. Los títulos y artistas se contrastaron con fuentes discográficas, archivos musicales y resultados de video. La comprobación automatizada de metadatos y endpoint de inserción y la prueba de reproducción dentro de OPEN PLAY siguen pendientes.",
           "classificationNote": "«Son de conjunto» describe principalmente un formato de agrupación y una estética de arreglos ampliados, no un subgénero con límites universalmente fijos.",
           "translations": {
             "en": {
