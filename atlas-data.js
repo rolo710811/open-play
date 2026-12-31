@@ -10464,39 +10464,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "El Cascabel",
-              "artist": "Tlen Huicani",
-              "channel": "Universidad Veracruzana",
-              "youtubeId": "BUhk43SL7C8",
-              "source": "Referencia audiovisual incluida en el programa académico de la Universidad Veracruzana sobre sones jarochos.",
-              "sourceUrl": "https://www.youtube.com/watch?v=BUhk43SL7C8",
-              "language": "es"
-            },
-            {
-              "title": "El Buscapiés",
+              "title": "El Cascabel (video oficial)",
               "artist": "Los Cojolites",
-              "channel": "Universidad Veracruzana",
-              "youtubeId": "eJwo5II7APg",
-              "source": "Referencia audiovisual incluida en el programa académico de la Universidad Veracruzana sobre sones jarochos.",
-              "sourceUrl": "https://www.youtube.com/watch?v=eJwo5II7APg",
-              "language": "es"
-            },
-            {
-              "title": "El Butaquito",
-              "artist": "Los Utrera",
-              "channel": "Universidad Veracruzana",
-              "youtubeId": "kCJoQ9dRaxI",
-              "source": "Referencia audiovisual incluida en el programa académico de la Universidad Veracruzana sobre sones jarochos.",
-              "sourceUrl": "https://www.youtube.com/watch?v=kCJoQ9dRaxI",
-              "language": "es"
-            },
-            {
-              "title": "El Pájaro Carpintero",
-              "artist": "Ramón Gutiérrez Hernández",
-              "channel": "Universidad Veracruzana",
-              "youtubeId": "4Y5NUkXvwPI",
-              "source": "Referencia audiovisual incluida en el programa académico de la Universidad Veracruzana sobre sones jarochos.",
-              "sourceUrl": "https://www.youtube.com/watch?v=4Y5NUkXvwPI",
+              "channel": "Los Cojolites · canal oficial",
+              "youtubeId": "wJlMOilkZKs",
+              "source": "Son tradicional; video oficial de Los Cojolites, grabado en la presentación del álbum No Tiene Fin.",
+              "sourceUrl": "https://www.youtube.com/watch?v=wJlMOilkZKs",
               "language": "es"
             }
           ],
@@ -10677,6 +10650,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "zQ5HRTzQtRM",
               "source": "Interpretación identificada como son de mariachi; composición de Rubén Fuentes.",
               "sourceUrl": "https://www.youtube.com/watch?v=zQ5HRTzQtRM",
+              "language": "es"
+            },
+            {
+              "title": "El son del perro",
+              "artist": "Mariachi Los Camperos",
+              "channel": "Smithsonian Folkways",
+              "youtubeId": "yJ1dVPn-GGE",
+              "source": "Video musical oficial Smithsonian Folkways; son del repertorio de mariachi, de la región de Tierra Caliente.",
+              "sourceUrl": "https://www.youtube.com/watch?v=yJ1dVPn-GGE",
+              "language": "es"
+            },
+            {
+              "title": "Las olas",
+              "artist": "Mariachi Los Camperos",
+              "channel": "Smithsonian Folkways",
+              "youtubeId": "BhwSUXLYTd4",
+              "source": "Audio oficial Smithsonian Folkways; pieza identificada como uno de los pilares del repertorio de son.",
+              "sourceUrl": "https://www.youtube.com/watch?v=BhwSUXLYTd4",
               "language": "es"
             }
           ],
