@@ -8856,7 +8856,55 @@ window.OPENPLAY_SOUND_ATLAS = {
           "publisher": "UNESCO · Patrimonio Cultural Inmaterial",
           "url": "https://ich.unesco.org/es/RL/musica-de-marimba-y-cantos-tradicionales-del-pacifico-sur-de-colombia-y-de-la-provincia-ecuatoriana-de-esmeraldas-01099"
         }
-      ]
+      ],
+      "description": "Expresión musical y de danza del litoral Pacífico colombiano, vinculada a comunidades afrodescendientes y a la tradición de marimba. Forma parte de un complejo cultural de cantos, bailes, rituales y memoria territorial.",
+      "translations": {
+        "en": {
+          "description": "A musical and dance expression of Colombia’s Pacific coast, linked to Afro-descendant communities and marimba traditions. It belongs to a wider cultural complex of songs, dances, rituals and territorial memory.",
+          "history": "Currulao is a musical and dance expression of Colombia’s Pacific coast, linked to Afro-descendant communities and the marimba tradition. It is part of a cultural world that includes songs, arrullos, bundes, alabaos and chigualos. Music connects family life, religious rituals, celebrations and territorial memory.",
+          "origin": "Colombian Pacific coast and Afro-descendant communities.",
+          "evolution": "It is passed orally across generations and performed at festivals, community gatherings and ritual events. Migration to cities has not erased its roots: communities and ensembles continue to maintain and transform marimba techniques, songs and dances. In 2015, UNESCO inscribed the marimba music and traditional songs of Colombia’s southern Pacific region and Esmeraldas as shared heritage of Colombia and Ecuador.",
+          "characteristics": "Marimba de chonta, drums, guasá, responsorial singing, zapateo and partner or circle dancing. Currulao alternates calls and responses and combines celebration with deep community memory.",
+          "instruments": "Marimba de chonta, cununos, bombo and guasá.",
+          "roots": "Afro-Pacific traditions and community memory."
+        },
+        "it": {
+          "description": "Espressione musicale e di danza del litorale pacifico colombiano, legata alle comunità afrodiscendenti e alla tradizione della marimba. Fa parte di un complesso culturale di canti, danze, rituali e memoria territoriale.",
+          "history": "Il currulao è un’espressione musicale e coreutica del litorale pacifico colombiano, legata alle comunità afrodiscendenti e alla tradizione della marimba. Comprende un universo culturale di canti, arrullos, bundes, alabaos e chigualos. La musica unisce vita familiare, rituali religiosi, celebrazioni e memoria del territorio.",
+          "origin": "Litorale pacifico colombiano e comunità afrodiscendenti.",
+          "evolution": "Si trasmette oralmente tra generazioni e si pratica in feste, incontri comunitari e contesti rituali. La migrazione verso le città non ne ha cancellato le radici: comunità e gruppi mantengono e trasformano repertori, tecniche di marimba, canto e danza. Nel 2015 l’UNESCO ha iscritto la tradizione della marimba e dei canti del Pacifico meridionale colombiano e di Esmeraldas come patrimonio condiviso di Colombia ed Ecuador.",
+          "characteristics": "Marimba de chonta, tamburi, guasá, canto responsoriale, zapateo e danza di coppia o in cerchio. Il currulao alterna chiamata e risposta e unisce festa e memoria comunitaria.",
+          "instruments": "Marimba de chonta, cununos, bombo e guasá.",
+          "roots": "Tradizioni afro-pacifiche e memoria comunitaria."
+        },
+        "fr": {
+          "description": "Expression musicale et dansée du littoral pacifique colombien, liée aux communautés afro-descendantes et à la tradition de la marimba. Elle fait partie d’un complexe culturel de chants, danses, rituels et mémoire territoriale.",
+          "history": "Le currulao est une expression musicale et dansée du littoral pacifique colombien, liée aux communautés afro-descendantes et à la tradition de la marimba. Il appartient à un univers culturel comprenant chants, arrullos, bundes, alabaos et chigualos. La musique relie vie familiale, rituels religieux, célébrations et mémoire du territoire.",
+          "origin": "Littoral pacifique colombien et communautés afro-descendantes.",
+          "evolution": "Il se transmet oralement entre générations et se pratique lors de fêtes, rencontres communautaires et événements rituels. La migration vers les villes n’a pas effacé ses racines : communautés et ensembles maintiennent et transforment répertoires, techniques de marimba, chant et danse. En 2015, l’UNESCO a inscrit la tradition de la marimba et des chants du Pacifique sud colombien et d’Esmeraldas comme patrimoine partagé de la Colombie et de l’Équateur.",
+          "characteristics": "Marimba de chonta, tambours, guasá, chant responsorial, zapateo et danse en couple ou en cercle. Le currulao alterne appels et réponses et associe fête et mémoire communautaire.",
+          "instruments": "Marimba de chonta, cununos, bombo et guasá.",
+          "roots": "Traditions afro-pacifiques et mémoire communautaire."
+        },
+        "pt-BR": {
+          "description": "Expressão musical e de dança do litoral pacífico colombiano, ligada a comunidades afrodescendentes e à tradição da marimba. Faz parte de um complexo cultural de cantos, danças, rituais e memória territorial.",
+          "history": "O currulao é uma expressão musical e de dança do litoral pacífico colombiano, ligada a comunidades afrodescendentes e à tradição da marimba. Faz parte de um universo cultural que inclui cantos, arrullos, bundes, alabaos e chigualos. A música articula vida familiar, rituais religiosos, celebrações e memória territorial.",
+          "origin": "Litoral pacífico colombiano e comunidades afrodescendentes.",
+          "evolution": "É transmitido oralmente entre gerações e praticado em festas, encontros comunitários e contextos rituais. A migração para centros urbanos não apagou suas raízes: comunidades e grupos mantêm e transformam repertórios, técnicas de marimba, canto e dança. Em 2015, a UNESCO inscreveu a tradição da marimba e dos cantos do Pacífico sul da Colômbia e de Esmeraldas como patrimônio compartilhado da Colômbia e do Equador.",
+          "characteristics": "Marimba de chonta, tambores, guasá, canto responsorial, zapateo e dança a dois ou em roda. O currulao alterna chamada e resposta e combina festa com memória comunitária.",
+          "instruments": "Marimba de chonta, cununos, bombo e guasá.",
+          "roots": "Tradições afro-pacíficas e memória comunitária."
+        },
+        "de": {
+          "description": "Musik- und Tanzform der kolumbianischen Pazifikküste, verbunden mit afro-kolumbianischen Gemeinschaften und der Marimba-Tradition. Sie gehört zu einem kulturellen Komplex aus Liedern, Tänzen, Ritualen und territorialer Erinnerung.",
+          "history": "Currulao ist eine Musik- und Tanzform der kolumbianischen Pazifikküste, die mit afro-kolumbianischen Gemeinschaften und der Marimba-Tradition verbunden ist. Sie gehört zu einer Kulturwelt mit Liedern, Arrullos, Bundes, Alabaos und Chigualos. Die Musik verbindet Familienleben, religiöse Rituale, Feiern und territoriale Erinnerung.",
+          "origin": "Kolumbianische Pazifikküste und afro-kolumbianische Gemeinschaften.",
+          "evolution": "Currulao wird mündlich über Generationen weitergegeben und bei Festen, Gemeinschaftstreffen und Ritualen aufgeführt. Die Migration in Städte hat seine Wurzeln nicht ausgelöscht: Gemeinschaften und Ensembles bewahren und verändern Repertoires, Marimbatechniken, Gesang und Tanz. 2015 nahm die UNESCO die Marimba-Tradition und die Lieder des südlichen kolumbianischen Pazifiks und von Esmeraldas als gemeinsames Kulturerbe Kolumbiens und Ecuadors auf.",
+          "characteristics": "Marimba de chonta, Trommeln, Guasá, Wechselgesang, Zapateo und Paar- oder Kreistanz. Currulao wechselt zwischen Ruf und Antwort und verbindet Festlichkeit mit gemeinschaftlicher Erinnerung.",
+          "instruments": "Marimba de chonta, Cununos, Bombo und Guasá.",
+          "roots": "Afro-pazifische Traditionen und gemeinschaftliches Gedächtnis."
+        }
+      }
     },
     {
       "id": "nuevatrova",
