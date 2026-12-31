@@ -4564,7 +4564,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://www.bossanovaproject.us/Mini-Exhibits/exhibits/01.html"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "Instrumental branch of bossa nova in which guitar, piano, bass and percussion develop its harmonies and syncopations without relying on vocals.",
+              "history": "Bossa nova emerged in Rio de Janeiro in the late 1950s as a renewal of urban samba. Its harmonic language interacted with jazz and concert music, while João Gilberto’s guitar introduced a highly subtle rhythmic and harmonic accompaniment. In instrumental settings, composition and the interplay of guitar, piano, bass and percussion take center stage.",
+              "origin": "Rio de Janeiro, Brazil, in the late 1950s.",
+              "evolution": "From its first recordings and musical gatherings, bossa nova spread internationally and generated instrumental repertoires for small ensembles, jazz groups and chamber music.",
+              "characteristics": "Extended harmonies, syncopation, restrained dynamics, flowing melodies and guitar patterns that combine bass notes and chords.",
+              "instruments": "Nylon-string guitar, piano, double bass, light drums, percussion and, in some arrangements, flute, saxophone and strings.",
+              "roots": "Urban samba, choro, jazz harmony and Brazilian popular song."
+            },
+            "it": {
+              "description": "Variante strumentale della bossa nova, nella quale chitarra, pianoforte, basso e percussioni sviluppano armonie e sincopi senza dipendere dalla voce.",
+              "history": "La bossa nova nacque a Rio de Janeiro alla fine degli anni Cinquanta come rinnovamento del samba urbano. Il suo linguaggio armonico dialogò con il jazz e la musica colta, mentre la chitarra di João Gilberto propose un accompagnamento ritmico e armonico molto sottile. Nella forma strumentale, composizione e interazione tra chitarra, pianoforte, basso e percussioni assumono un ruolo centrale.",
+              "origin": "Rio de Janeiro, Brasile, alla fine degli anni Cinquanta.",
+              "evolution": "Dalle prime registrazioni e dagli incontri musicali, la bossa nova si diffuse a livello internazionale e generò repertori strumentali per piccoli ensemble, jazz e musica da camera.",
+              "characteristics": "Armonie estese, sincopi, dinamica contenuta, melodie fluide e pattern chitarristici che combinano note di basso e accordi.",
+              "instruments": "Chitarra con corde di nylon, pianoforte, contrabbasso, batteria leggera, percussioni e, in alcuni arrangiamenti, flauto, sassofono e archi.",
+              "roots": "Samba urbano, choro, armonia jazz e canzone popolare brasiliana."
+            },
+            "fr": {
+              "description": "Branche instrumentale de la bossa nova, où guitare, piano, basse et percussions développent ses harmonies et ses syncopes sans dépendre du chant.",
+              "history": "La bossa nova est apparue à Rio de Janeiro à la fin des années 1950 comme renouvellement de la samba urbaine. Son langage harmonique a dialogué avec le jazz et la musique de concert, tandis que la guitare de João Gilberto proposait un accompagnement rythmique et harmonique d’une grande subtilité. Dans sa forme instrumentale, la composition et l’interaction entre guitare, piano, basse et percussions occupent le premier plan.",
+              "origin": "Rio de Janeiro, Brésil, à la fin des années 1950.",
+              "evolution": "Depuis les premiers disques et rencontres musicales, la bossa nova s’est diffusée à l’international et a donné naissance à des répertoires instrumentaux pour petits ensembles, jazz et musique de chambre.",
+              "characteristics": "Harmonies étendues, syncopes, dynamique retenue, mélodies fluides et motifs de guitare associant basses et accords.",
+              "instruments": "Guitare à cordes nylon, piano, contrebasse, batterie légère, percussions et, selon les arrangements, flûte, saxophone et cordes.",
+              "roots": "Samba urbaine, choro, harmonie du jazz et chanson populaire brésilienne."
+            },
+            "pt-BR": {
+              "description": "Vertente instrumental da bossa nova, na qual violão, piano, baixo e percussão desenvolvem suas harmonias e síncopes sem depender da voz.",
+              "history": "A bossa nova surgiu no Rio de Janeiro no fim dos anos 1950 como renovação do samba urbano. Sua linguagem harmônica dialogou com o jazz e a música de concerto, enquanto o violão de João Gilberto propôs um acompanhamento rítmico e harmônico de grande sutileza. Na vertente instrumental, a composição e a interação entre violão, piano, baixo e percussão ganham protagonismo.",
+              "origin": "Rio de Janeiro, Brasil, no fim da década de 1950.",
+              "evolution": "Desde os primeiros discos e encontros musicais, a bossa nova se expandiu internacionalmente e gerou repertórios instrumentais para pequenos conjuntos, jazz e música de câmara.",
+              "characteristics": "Harmonias estendidas, síncopes, dinâmica contida, melodias fluidas e padrões de violão que combinam notas graves e acordes.",
+              "instruments": "Violão de nylon, piano, contrabaixo, bateria leve, percussão e, em alguns arranjos, flauta, saxofone e cordas.",
+              "roots": "Samba urbano, choro, harmonia do jazz e canção popular brasileira."
+            },
+            "de": {
+              "description": "Instrumentale Ausprägung der Bossa nova, in der Gitarre, Klavier, Bass und Percussion Harmonien und Synkopen ohne Gesang entfalten.",
+              "history": "Bossa nova entstand Ende der 1950er-Jahre in Rio de Janeiro als Erneuerung des urbanen Samba. Ihre Harmonik stand im Austausch mit Jazz und Konzertmusik, während João Gilbertos Gitarre eine äußerst subtile rhythmische und harmonische Begleitung entwickelte. In der instrumentalen Form stehen Komposition und Zusammenspiel von Gitarre, Klavier, Bass und Percussion im Mittelpunkt.",
+              "origin": "Rio de Janeiro, Brasilien, Ende der 1950er-Jahre.",
+              "evolution": "Seit den ersten Aufnahmen und musikalischen Treffen verbreitete sich Bossa nova international und brachte instrumentale Repertoires für kleine Ensembles, Jazzgruppen und Kammermusik hervor.",
+              "characteristics": "Erweiterte Harmonien, Synkopen, zurückhaltende Dynamik, fließende Melodien und Gitarrenmuster aus Bassnoten und Akkorden.",
+              "instruments": "Nylonsaitengitarre, Klavier, Kontrabass, leichtes Schlagzeug, Percussion sowie je nach Arrangement Flöte, Saxophon und Streicher.",
+              "roots": "Urbaner Samba, Choro, Jazzharmonik und brasilianisches populäres Lied."
+            }
+          }
         },
         {
           "id": "samba-cancao",
@@ -4595,7 +4642,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://www.bossanovaproject.us/Mini-Exhibits/exhibits/01.html"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "A Brazilian form of sentimental song connected to samba, predating bossa nova and influencing its melodic and harmonic development.",
+              "history": "Samba-canção is a Brazilian song form linked to samba, marked by a more lyrical and sentimental approach. It developed before bossa nova and contributed to an urban romantic-song repertoire that influenced later generations. Although grouped here with the bossa nova family because of historical and stylistic connections, it should not be confused with bossa nova itself.",
+              "origin": "Brazil, especially twentieth-century urban popular-song and radio circuits.",
+              "evolution": "It became established in Brazilian popular song before bossa nova and continued to evolve through radio, vocal performers and orchestral arrangements.",
+              "characteristics": "Expressive melodies, generally moderate or slow tempos, sentimental lyrics and arrangements ranging from intimate to symphonic.",
+              "instruments": "Voice, guitar, piano, double bass, light percussion and, in many recordings, strings and winds.",
+              "roots": "Urban samba, modinha, bolero and Brazilian popular song."
+            },
+            "it": {
+              "description": "Forma di canzone sentimentale brasiliana legata al samba, precedente alla bossa nova e influente sul suo sviluppo melodico e armonico.",
+              "history": "La samba-canção è una forma di canzone brasiliana legata al samba, caratterizzata da un trattamento più lirico e sentimentale. Si sviluppò prima della bossa nova e contribuì a un repertorio urbano di canzone romantica che influenzò le generazioni successive. Pur essendo collocata qui accanto alla famiglia della bossa nova per i legami storici e stilistici, non va confusa con la bossa nova come genere.",
+              "origin": "Brasile, soprattutto nei circuiti urbani della canzone popolare e della radio del XX secolo.",
+              "evolution": "Si consolidò nella canzone popolare brasiliana prima della bossa nova e continuò a trasformarsi attraverso radio, interpreti vocali e arrangiamenti orchestrali.",
+              "characteristics": "Melodie espressive, tempi generalmente moderati o lenti, testi sentimentali e arrangiamenti intimi o sinfonici.",
+              "instruments": "Voce, chitarra, pianoforte, contrabbasso, percussioni leggere e, in molte registrazioni, archi e fiati.",
+              "roots": "Samba urbano, modinha, bolero e canzone popolare brasiliana."
+            },
+            "fr": {
+              "description": "Forme de chanson sentimentale brésilienne liée à la samba, antérieure à la bossa nova et ayant influencé son évolution mélodique et harmonique.",
+              "history": "La samba-canção est une forme de chanson brésilienne liée à la samba, caractérisée par un traitement plus lyrique et sentimental. Elle s’est développée avant la bossa nova et a contribué à un répertoire urbain de chanson romantique qui a influencé les générations suivantes. Bien qu’elle soit présentée ici dans la famille de la bossa nova en raison de liens historiques et stylistiques, elle ne doit pas être confondue avec la bossa nova elle-même.",
+              "origin": "Brésil, notamment les circuits urbains de chanson populaire et de radio au XXe siècle.",
+              "evolution": "Elle s’est imposée dans la chanson populaire brésilienne avant la bossa nova et a continué d’évoluer au contact de la radio, des interprètes vocaux et des arrangements orchestraux.",
+              "characteristics": "Mélodies expressives, tempos généralement modérés ou lents, paroles sentimentales et arrangements intimes ou symphoniques.",
+              "instruments": "Voix, guitare, piano, contrebasse, percussions légères et, dans de nombreux enregistrements, cordes et vents.",
+              "roots": "Samba urbaine, modinha, boléro et chanson populaire brésilienne."
+            },
+            "pt-BR": {
+              "description": "Forma brasileira de canção sentimental ligada ao samba, anterior à bossa nova e influente em seu desenvolvimento melódico e harmônico.",
+              "history": "A samba-canção é uma forma de canção brasileira ligada ao samba, caracterizada por um tratamento mais lírico e sentimental. Desenvolveu-se antes da bossa nova e contribuiu para um repertório urbano de canção romântica que influenciou gerações posteriores. Embora esteja situada aqui junto à família da bossa nova por suas conexões históricas e estilísticas, não deve ser confundida com a própria bossa nova.",
+              "origin": "Brasil, especialmente os circuitos urbanos de canção popular e rádio do século XX.",
+              "evolution": "Consolidou-se na canção popular brasileira antes da bossa nova e continuou a se transformar em diálogo com o rádio, intérpretes vocais e arranjos orquestrais.",
+              "characteristics": "Melodias expressivas, andamento geralmente moderado ou lento, letras sentimentais e arranjos que podem ser intimistas ou sinfônicos.",
+              "instruments": "Voz, violão, piano, contrabaixo, percussão leve e, em muitas gravações, cordas e sopros.",
+              "roots": "Samba urbano, modinha, bolero e canção popular brasileira."
+            },
+            "de": {
+              "description": "Brasilianische Form des gefühlvollen Liedes mit Bezug zum Samba, älter als Bossa nova und ein Einfluss auf deren melodische und harmonische Entwicklung.",
+              "history": "Samba-canção ist eine brasilianische Liedform, die mit Samba verbunden ist und einen stärker lyrischen, gefühlvollen Ausdruck pflegt. Sie entwickelte sich vor der Bossa nova und trug zu einem urbanen Repertoire romantischer Lieder bei, das spätere Generationen beeinflusste. Wegen historischer und stilistischer Verbindungen wird sie hier in der Nähe der Bossa-nova-Familie behandelt, darf aber nicht mit Bossa nova selbst verwechselt werden.",
+              "origin": "Brasilien, besonders die urbanen Kreise populärer Lieder und des Radios im 20. Jahrhundert.",
+              "evolution": "Sie etablierte sich vor der Bossa nova im brasilianischen Populärlied und entwickelte sich im Austausch mit Radio, Gesangskünstlern und orchestralen Arrangements weiter.",
+              "characteristics": "Ausdrucksstarke Melodien, meist gemäßigte oder langsame Tempi, gefühlvolle Texte und intime bis sinfonische Arrangements.",
+              "instruments": "Gesang, Gitarre, Klavier, Kontrabass, leichte Percussion und bei vielen Aufnahmen Streicher und Bläser.",
+              "roots": "Urbaner Samba, Modinha, Bolero und brasilianisches populäres Lied."
+            }
+          }
         },
         {
           "id": "bossa-nova-cancion",
@@ -4626,7 +4720,54 @@ window.OPENPLAY_SOUND_ATLAS = {
               "url": "https://www.bossanovaproject.us/Mini-Exhibits/exhibits/01.html"
             }
           ],
-          "editorialStatus": "documented-first-pass"
+          "editorialStatus": "documented-first-pass",
+          "translations": {
+            "en": {
+              "description": "Vocal bossa nova song, characterized by intimate phrasing, syncopated guitar and the sophisticated harmony of the Rio movement.",
+              "history": "Bossa nova song combines intimate vocal delivery with the harmonic and rhythmic language that emerged in Rio de Janeiro in the late 1950s. Its ideal performance favors natural phrasing, as if the voice were conversing with the melody, alongside guitar syncopation and rich harmony.",
+              "origin": "Rio de Janeiro, Brazil, in the urban musical environment of the late 1950s.",
+              "evolution": "Bossa nova song spread through Brazil and around the world through composers, singers and recordings that connected samba, jazz and popular song.",
+              "characteristics": "Close, restrained vocals, refined melodies, extended-chord harmony, syncopation and poetic lyrics in Portuguese.",
+              "instruments": "Voice, nylon-string guitar, piano, double bass, drums and soft percussion; occasional flute and string arrangements.",
+              "roots": "Urban samba, choro, Brazilian song and jazz."
+            },
+            "it": {
+              "description": "Canzone vocale di bossa nova, caratterizzata da fraseggio intimo, sincope chitarristica e armonia sofisticata del movimento carioca.",
+              "history": "La canzone di bossa nova combina un’interpretazione vocale intima con il linguaggio armonico e ritmico nato a Rio de Janeiro alla fine degli anni Cinquanta. L’ideale interpretativo privilegia un fraseggio naturale, come se la voce conversasse con la melodia, insieme alla sincope della chitarra e alla ricchezza armonica.",
+              "origin": "Rio de Janeiro, Brasile, nell’ambiente musicale urbano della fine degli anni Cinquanta.",
+              "evolution": "La canzone di bossa nova si diffuse in Brasile e nel mondo attraverso compositori, cantanti e registrazioni che collegavano samba, jazz e canzone popolare.",
+              "characteristics": "Voce ravvicinata e contenuta, melodie raffinate, armonie con accordi estesi, sincope e testi poetici in portoghese.",
+              "instruments": "Voce, chitarra con corde di nylon, pianoforte, contrabbasso, batteria e percussioni leggere; talvolta flauto e archi.",
+              "roots": "Samba urbano, choro, canzone brasiliana e jazz."
+            },
+            "fr": {
+              "description": "Chanson vocale de bossa nova, caractérisée par un phrasé intimiste, la syncope de la guitare et l’harmonie sophistiquée du mouvement carioca.",
+              "history": "La chanson de bossa nova associe une interprétation vocale intimiste au langage harmonique et rythmique apparu à Rio de Janeiro à la fin des années 1950. L’idéal d’interprétation privilégie un phrasé naturel, comme si la voix conversait avec la mélodie, accompagné de la syncope de la guitare et d’une grande richesse harmonique.",
+              "origin": "Rio de Janeiro, Brésil, dans le milieu musical urbain de la fin des années 1950.",
+              "evolution": "La chanson de bossa nova s’est diffusée au Brésil et dans le monde grâce aux compositeurs, chanteurs et enregistrements qui reliaient samba, jazz et chanson populaire.",
+              "characteristics": "Voix proche et retenue, mélodies raffinées, harmonies à accords étendus, syncopes et paroles poétiques en portugais.",
+              "instruments": "Voix, guitare à cordes nylon, piano, contrebasse, batterie et percussions légères ; parfois flûte et cordes.",
+              "roots": "Samba urbaine, choro, chanson brésilienne et jazz."
+            },
+            "pt-BR": {
+              "description": "Canção vocal de bossa nova, caracterizada pelo fraseado intimista, pela síncope do violão e pela harmonia sofisticada do movimento carioca.",
+              "history": "A canção de bossa nova combina interpretação vocal intimista com a linguagem harmônica e rítmica surgida no Rio de Janeiro no fim dos anos 1950. Seu ideal interpretativo costuma privilegiar a naturalidade do fraseado, como se a voz conversasse com a melodia, junto à síncope do violão e à riqueza harmônica.",
+              "origin": "Rio de Janeiro, Brasil, no ambiente musical urbano do fim dos anos 1950.",
+              "evolution": "A canção de bossa nova se difundiu pelo Brasil e pelo mundo por meio de compositores, cantores e gravações que conectaram samba, jazz e canção popular.",
+              "characteristics": "Voz próxima e contida, melodias refinadas, harmonias com acordes estendidos, síncope e letras poéticas em português.",
+              "instruments": "Voz, violão de nylon, piano, contrabaixo, bateria e percussão suave; ocasionalmente flauta e cordas.",
+              "roots": "Samba urbano, choro, canção brasileira e jazz."
+            },
+            "de": {
+              "description": "Gesungene Bossa-nova-Lieder mit intimer Phrasierung, synkopierter Gitarre und der anspruchsvollen Harmonik der Bewegung aus Rio.",
+              "history": "Das Bossa-nova-Lied verbindet intimen Gesang mit der harmonischen und rhythmischen Sprache, die Ende der 1950er-Jahre in Rio de Janeiro entstand. Der ideale Vortrag bevorzugt eine natürliche Phrasierung, als würde die Stimme mit der Melodie sprechen, begleitet von Gitarrensynkopen und reicher Harmonik.",
+              "origin": "Rio de Janeiro, Brasilien, im urbanen Musikmilieu der späten 1950er-Jahre.",
+              "evolution": "Bossa-nova-Lieder verbreiteten sich in Brasilien und weltweit durch Komponisten, Sänger und Aufnahmen, die Samba, Jazz und populäres Lied miteinander verbanden.",
+              "characteristics": "Naher, zurückhaltender Gesang, raffinierte Melodien, Akkorde mit Erweiterungen, Synkopen und poetische portugiesische Texte.",
+              "instruments": "Gesang, Nylonsaitengitarre, Klavier, Kontrabass, Schlagzeug und leichte Percussion; gelegentlich Flöte und Streicher.",
+              "roots": "Urbaner Samba, Choro, brasilianisches Lied und Jazz."
+            }
+          }
         }
       ],
       "sources": [
@@ -4648,8 +4789,56 @@ window.OPENPLAY_SOUND_ATLAS = {
       ],
       "editorialStatus": "documented-first-pass",
       "history": "La bossa nova nació en Río de Janeiro a finales de los años cincuenta, especialmente en los barrios de la Zona Sul y en reuniones de jóvenes músicos y compositores. João Gilberto desarrolló una nueva manera de acompañar con la guitarra, sintetizando la síncopa del samba con armonías sofisticadas y recursos del jazz. Tom Jobim, Vinícius de Moraes, Nara Leão, Roberto Menescal y otros artistas contribuyeron a formar el movimiento.",
-      "evolution": "A partir de grabaciones como «Chega de Saudade» y de la colaboración entre João Gilberto y Tom Jobim, la bossa nova se difundió por Brasil y luego internacionalmente. El concierto de Carnegie Hall de 1962 y las colaboraciones con músicos de jazz estadounidense ampliaron su audiencia. Dentro de Brasil dialogó con la MPB, el tropicalismo y otras corrientes, sin dejar de influir en el jazz y la canción popular mundial.",
-      "characteristics": "Batida de guitarra sincopada que incorpora el patrón del samba, armonías extendidas y acordes disonantes, voz íntima y contenida, melodías fluidas y letras urbanas y poéticas. Su sonido suele ser más ligero y menos percusivo que el samba de conjunto."
+      "evolution": "A partir de grabaciones como «Chega de Saudade» y de la colaboración entre João Gilberto y Tom Jobim, la bossa nova se difundió por Brasil y luego internacionalmente. El concierto de Carnegie Hall de 1962 y las colaboraciones con músicos de jazz estadounidense ampliaron su audiencia. En Brasil dialogó con la MPB, el tropicalismo y otras corrientes, e influyó en el jazz y la canción popular mundial.",
+      "characteristics": "Batida de guitarra sincopada que incorpora el patrón del samba, armonías extendidas y acordes disonantes, voz íntima y contenida, melodías fluidas y letras urbanas y poéticas. Su sonido suele ser más ligero y menos percusivo que el samba de conjunto.",
+      "description": "Movimiento musical brasileño nacido en Río de Janeiro a finales de los años cincuenta, que renovó la samba urbana mediante una guitarra sincopada, armonías sofisticadas y una interpretación vocal íntima.",
+      "translations": {
+        "en": {
+          "description": "A Brazilian musical movement born in Rio de Janeiro in the late 1950s. It renewed urban samba through syncopated guitar, sophisticated harmony and intimate singing.",
+          "history": "Bossa nova emerged in Rio de Janeiro in the late 1950s, especially in the city’s Zona Sul neighborhoods and gatherings of young musicians and composers. João Gilberto developed a new guitar accompaniment that combined samba syncopation with sophisticated harmony and jazz ideas. Tom Jobim, Vinícius de Moraes, Nara Leão, Roberto Menescal and others helped shape the movement.",
+          "origin": "Rio de Janeiro, Brazil.",
+          "evolution": "Recordings such as “Chega de Saudade” and the collaboration between João Gilberto and Tom Jobim helped bossa nova spread across Brazil and internationally. The 1962 Carnegie Hall concert and collaborations with U.S. jazz musicians broadened its audience. In Brazil it interacted with MPB, tropicalismo and other currents, while influencing jazz and popular song worldwide.",
+          "characteristics": "A syncopated guitar pattern derived from samba, extended and dissonant chords, intimate restrained vocals, flowing melodies and poetic urban lyrics. Its sound is generally lighter and less percussive than large samba ensembles.",
+          "instruments": "Guitar, piano, double bass, soft drums and voice.",
+          "roots": "Samba, jazz harmony and Brazilian urban song."
+        },
+        "it": {
+          "description": "Movimento musicale brasiliano nato a Rio de Janeiro alla fine degli anni Cinquanta, che rinnovò il samba urbano con chitarra sincopata, armonie sofisticate e canto intimo.",
+          "history": "La bossa nova nacque a Rio de Janeiro alla fine degli anni Cinquanta, soprattutto nei quartieri della Zona Sul e negli incontri di giovani musicisti e compositori. João Gilberto sviluppò un nuovo accompagnamento chitarristico che univa la sincope del samba ad armonie sofisticate e risorse del jazz. Tom Jobim, Vinícius de Moraes, Nara Leão, Roberto Menescal e altri contribuirono a definire il movimento.",
+          "origin": "Rio de Janeiro, Brasile.",
+          "evolution": "Registrazioni come «Chega de Saudade» e la collaborazione tra João Gilberto e Tom Jobim diffusero la bossa nova in Brasile e all’estero. Il concerto alla Carnegie Hall del 1962 e le collaborazioni con musicisti jazz statunitensi ne ampliarono il pubblico. In Brasile dialogò con MPB, tropicalismo e altre correnti, influenzando il jazz e la canzone popolare mondiale.",
+          "characteristics": "Ritmo di chitarra sincopato derivato dal samba, accordi estesi e dissonanti, voce intima e contenuta, melodie fluide e testi urbani e poetici. Il suono è generalmente più leggero e meno percussivo rispetto alle grandi formazioni di samba.",
+          "instruments": "Chitarra, pianoforte, contrabbasso, batteria leggera e voce.",
+          "roots": "Samba, armonia jazz e canzone urbana brasiliana."
+        },
+        "fr": {
+          "description": "Mouvement musical brésilien né à Rio de Janeiro à la fin des années 1950, qui a renouvelé la samba urbaine par la guitare syncopée, l’harmonie sophistiquée et un chant intimiste.",
+          "history": "La bossa nova est née à Rio de Janeiro à la fin des années 1950, notamment dans les quartiers de la Zona Sul et lors de rencontres de jeunes musiciens et compositeurs. João Gilberto a créé un nouvel accompagnement de guitare, associant la syncope de la samba à des harmonies sophistiquées et à des éléments du jazz. Tom Jobim, Vinícius de Moraes, Nara Leão, Roberto Menescal et d’autres ont contribué à façonner le mouvement.",
+          "origin": "Rio de Janeiro, Brésil.",
+          "evolution": "Des enregistrements comme « Chega de Saudade » et la collaboration entre João Gilberto et Tom Jobim ont diffusé la bossa nova au Brésil puis à l’international. Le concert du Carnegie Hall en 1962 et les collaborations avec des musiciens de jazz américains ont élargi son public. Au Brésil, elle a dialogué avec la MPB, le tropicalisme et d’autres courants, tout en influençant le jazz et la chanson populaire mondiale.",
+          "characteristics": "Motif de guitare syncopé issu de la samba, accords étendus et dissonants, voix intime et retenue, mélodies fluides et paroles urbaines et poétiques. Son son est généralement plus léger et moins percussif que celui des grands ensembles de samba.",
+          "instruments": "Guitare, piano, contrebasse, batterie légère et voix.",
+          "roots": "Samba, harmonie du jazz et chanson urbaine brésilienne."
+        },
+        "pt-BR": {
+          "description": "Movimento musical brasileiro nascido no Rio de Janeiro no fim dos anos 1950, que renovou o samba urbano com violão sincopado, harmonia sofisticada e interpretação vocal intimista.",
+          "history": "A bossa nova nasceu no Rio de Janeiro no fim dos anos 1950, especialmente nos bairros da Zona Sul e em encontros de jovens músicos e compositores. João Gilberto desenvolveu uma nova forma de acompanhamento ao violão, sintetizando a síncope do samba com harmonias sofisticadas e recursos do jazz. Tom Jobim, Vinícius de Moraes, Nara Leão, Roberto Menescal e outros artistas ajudaram a formar o movimento.",
+          "origin": "Rio de Janeiro, Brasil.",
+          "evolution": "Gravações como “Chega de Saudade” e a colaboração entre João Gilberto e Tom Jobim difundiram a bossa nova pelo Brasil e internacionalmente. O concerto no Carnegie Hall em 1962 e as colaborações com músicos de jazz dos Estados Unidos ampliaram seu público. No Brasil, dialogou com a MPB, o tropicalismo e outras correntes, influenciando o jazz e a canção popular mundial.",
+          "characteristics": "Batida sincopada de violão derivada do samba, acordes estendidos e dissonantes, voz intimista e contida, melodias fluidas e letras urbanas e poéticas. Seu som costuma ser mais leve e menos percussivo que o dos grandes conjuntos de samba.",
+          "instruments": "Violão, piano, contrabaixo, bateria suave e voz.",
+          "roots": "Samba, harmonia do jazz e canção urbana brasileira."
+        },
+        "de": {
+          "description": "Brasilianische Musikbewegung, die Ende der 1950er-Jahre in Rio de Janeiro entstand und den urbanen Samba mit synkopierter Gitarre, anspruchsvoller Harmonik und intimem Gesang erneuerte.",
+          "history": "Bossa nova entstand Ende der 1950er-Jahre in Rio de Janeiro, besonders in den Vierteln der Zona Sul und bei Treffen junger Musiker und Komponisten. João Gilberto entwickelte eine neue Gitarrenbegleitung, die die Synkopen des Samba mit anspruchsvoller Harmonik und Elementen des Jazz verband. Tom Jobim, Vinícius de Moraes, Nara Leão, Roberto Menescal und weitere Künstler prägten die Bewegung.",
+          "origin": "Rio de Janeiro, Brasilien.",
+          "evolution": "Aufnahmen wie „Chega de Saudade“ und die Zusammenarbeit von João Gilberto und Tom Jobim verbreiteten Bossa nova in Brasilien und international. Das Carnegie-Hall-Konzert von 1962 und Kooperationen mit US-amerikanischen Jazzmusikern erweiterten das Publikum. In Brasilien trat sie in Dialog mit MPB, Tropicalismo und anderen Strömungen und beeinflusste Jazz und populäre Musik weltweit.",
+          "characteristics": "Synkopiertes Gitarrenmuster aus dem Samba, erweiterte und dissonante Akkorde, zurückhaltender intimer Gesang, fließende Melodien und poetische urbane Texte. Der Klang ist meist leichter und weniger perkussiv als der großer Samba-Ensembles.",
+          "instruments": "Gitarre, Klavier, Kontrabass, leichtes Schlagzeug und Gesang.",
+          "roots": "Samba, Jazzharmonik und brasilianisches urbanes Lied."
+        }
+      }
     },
     {
       "id": "samba",
