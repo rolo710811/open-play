@@ -61,7 +61,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Buena Vista Social Club",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20cuarto%20de%20Tula%20Buena%20Vista%20Social%20Club"
+              "sourceUrl": "https://www.youtube.com/watch?v=CYxv6N_gUhE",
+              "youtubeId": "CYxv6N_gUhE"
             },
             {
               "title": "Qué bueno baila usted",
@@ -172,7 +173,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Orquesta Aragón",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20bodeguero%20Orquesta%20Arag%C3%B3n"
+              "sourceUrl": "https://www.youtube.com/watch?v=0ENsA4xyzI0",
+              "youtubeId": "0ENsA4xyzI0"
             },
             {
               "title": "Cachita",
