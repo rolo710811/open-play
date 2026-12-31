@@ -195,10 +195,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "La engañadora",
-              "artist": "Enrique Jorrín",
+              "artist": "Rubén González",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=La%20enga%C3%B1adora%20Enrique%20Jorr%C3%ADn"
+              "sourceUrl": "https://www.youtube.com/watch?v=82o7mGcBQ9Q",
+              "youtubeId": "82o7mGcBQ9Q"
             }
           ],
           "playlistStatus": "curated-tracklist-video-verification-in-progress"
@@ -360,11 +361,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "HHn6GSkxCig"
             },
             {
-              "title": "No hace falta papel",
-              "artist": "Cesta All-Stars",
+              "title": "Pachanga en Changa",
+              "artist": "Joe Quijano",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=No%20hace%20falta%20papel%20Cesta%20All-Stars"
+              "sourceUrl": "https://www.youtube.com/watch?v=quPSCvm3TMg",
+              "youtubeId": "quPSCvm3TMg"
             },
             {
               "title": "El dulcerito",
