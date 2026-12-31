@@ -5127,11 +5127,11 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             },
             {
-              "title": "Sou da Raiz",
-              "artist": "Samba de Roda do Recôncavo",
+              "title": "Samba de Roda no Recôncavo Baiano",
+              "artist": "Grupo Sou da Raiz (registro de campo de Janco Boy Bystron)",
               "youtubeId": "CSlnL67F4Xk",
               "sourceUrl": "https://www.youtube.com/watch?v=CSlnL67F4Xk",
-              "source": "Samba de Roda · performance no Recôncavo Baiano",
+              "source": "Janco Boy Bystron · registro de campo de percussão brasileira; apresenta o grupo Sou da Raiz, de Santo Amaro, Bahia",
               "language": "pt-BR"
             },
             {
