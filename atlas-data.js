@@ -493,11 +493,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "6mCM6BgGjW0"
             },
             {
-              "title": "El alegre pescador",
-              "artist": "José Barros",
+              "title": "El Pescador (El alegre pescador)",
+              "artist": "Isaac et Nora (composición de José Barros)",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=El%20alegre%20pescador%20Jos%C3%A9%20Barros"
+              "sourceUrl": "https://www.youtube.com/watch?v=iESsgdG1dhY",
+              "youtubeId": "iESsgdG1dhY"
             },
             {
               "title": "Compadre Pedro Juan",
@@ -593,10 +594,11 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Temba, tumba, timba",
-              "artist": "Bamboleo",
+              "artist": "Los Van Van con César «Pupy» Pedroso",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Temba%2C%20tumba%2C%20timba%20Bamboleo"
+              "sourceUrl": "https://www.youtube.com/watch?v=-YsgSED_j88",
+              "youtubeId": "-YsgSED_j88"
             },
             {
               "title": "Locos por mi Habana",
