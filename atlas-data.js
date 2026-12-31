@@ -7267,6 +7267,33 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Referencia pedagógica dedicada a la pieza identificada como sanjuanito.",
               "sourceUrl": "https://www.youtube.com/watch?v=X9xfjgYgRGM",
               "language": "es"
+            },
+            {
+              "title": "Sanjuanito de Sanjuan",
+              "artist": "Repertorio tradicional ecuatoriano",
+              "channel": "Registro audiovisual educativo",
+              "youtubeId": "CVhFZAoVJ8E",
+              "source": "Manual pedagógico de música ecuatoriana que incluye esta grabación entre los ejemplos auditivos del sanjuanito.",
+              "sourceUrl": "https://www.youtube.com/watch?v=CVhFZAoVJ8E",
+              "language": "es"
+            },
+            {
+              "title": "Lamento del Indio",
+              "artist": "Repertorio tradicional ecuatoriano",
+              "channel": "Registro audiovisual educativo",
+              "youtubeId": "r1-jvYO8wd8",
+              "source": "Manual pedagógico de música ecuatoriana que incluye esta grabación entre los ejemplos auditivos del sanjuanito.",
+              "sourceUrl": "https://www.youtube.com/watch?v=r1-jvYO8wd8",
+              "language": "es"
+            },
+            {
+              "title": "Sanjuanito de mi pueblo",
+              "artist": "Repertorio tradicional ecuatoriano",
+              "channel": "Registro audiovisual educativo",
+              "youtubeId": "gPd_Ndz8wvs",
+              "source": "Manual pedagógico de música ecuatoriana que incluye esta grabación entre los ejemplos auditivos del sanjuanito.",
+              "sourceUrl": "https://www.youtube.com/watch?v=gPd_Ndz8wvs",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
