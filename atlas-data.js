@@ -61,8 +61,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Buena Vista Social Club",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=CYxv6N_gUhE",
-              "youtubeId": "CYxv6N_gUhE"
+              "sourceUrl": "https://www.youtube.com/watch?v=rtGSLV2sNKE",
+              "youtubeId": "rtGSLV2sNKE"
             },
             {
               "title": "Qué bueno baila usted",
@@ -199,11 +199,12 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "La rumba y el guaguancó enriquecen el lenguaje percusivo y la expresión afrocubana; el bolero aporta recursos melódicos y sentimentales.",
           "videos": [
             {
-              "title": "Los muñequitos",
+              "title": "Guaguancó (demostración en vivo)",
               "artist": "Los Muñequitos de Matanzas",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Los%20mu%C3%B1equitos%20Los%20Mu%C3%B1equitos%20de%20Matanzas"
+              "sourceUrl": "https://www.youtube.com/watch?v=TPqWwldJHI0",
+              "youtubeId": "TPqWwldJHI0"
             },
             {
               "title": "Guaguancó pa' los rumberos",
@@ -245,7 +246,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Buena Vista Social Club",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Dos%20gardenias%20Buena%20Vista%20Social%20Club"
+              "sourceUrl": "https://www.youtube.com/watch?v=fugRvM6s5fc",
+              "youtubeId": "fugRvM6s5fc"
             },
             {
               "title": "Veinte años",
@@ -608,7 +610,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Pete Rodríguez",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=I%20Like%20It%20Like%20That%20Pete%20Rodr%C3%ADguez"
+              "sourceUrl": "https://www.youtube.com/watch?v=DGuViX8X0aE",
+              "youtubeId": "DGuViX8X0aE"
             },
             {
               "title": "Micaela",
