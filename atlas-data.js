@@ -9376,12 +9376,13 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Samba de Coco Irmãs Lopes"
             },
             {
-              "title": "Mestre Assis Calixto — Coco de Roda",
+              "title": "Andrelina — Coco do Sertão de Arcoverde",
               "channel": "Mestre Assis Calixto",
-              "youtubeId": "Za4uXhkvcAI",
-              "source": "Catálogo de Patrimônio Vivo de Pernambuco.",
-              "sourceUrl": "https://www.youtube.com/watch?v=Za4uXhkvcAI",
-              "language": "pt-BR"
+              "youtubeId": "oj8rhMobm0s",
+              "source": "Procult UFC · presentación del Grupo de Música Percussiva Acadêmicos de Casa Caiada",
+              "sourceUrl": "https://www.youtube.com/watch?v=oj8rhMobm0s",
+              "language": "pt-BR",
+              "artist": "Acadêmicos de Casa Caiada (composición de Mestre Assis Calixto)"
             }
           ],
           "curationStatus": "curated",
