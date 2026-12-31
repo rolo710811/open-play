@@ -1,4 +1,3 @@
-/* OPEN PLAY · Atlas Sonoro Latinoamericano · Datos editoriales */
 window.OPENPLAY_SOUND_ATLAS = {
   "version": "1.0.0",
   "languages": [
@@ -6642,11 +6641,11 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "Palomita blanca — Huayno de Pauza",
-              "artist": "Intérprete tradicional",
-              "channel": "Biblioteca Nacional del Perú · Canciones Viajeras",
+              "title": "Paloma Blanca Q'orichracha",
+              "artist": "Pepita García-Miró",
+              "channel": "Pepita García Miró - Topic",
               "youtubeId": "njMuQEtWzGk",
-              "source": "Repertorio identificado como huayno de Pauza, Ayacucho, en la colección Canciones Viajeras de la Biblioteca Nacional del Perú.",
+              "source": "Grabación publicada en el canal de artista Pepita García Miró - Topic; el título del video identifica la pieza como Paloma Blanca Q'orichracha.",
               "sourceUrl": "https://www.youtube.com/watch?v=njMuQEtWzGk",
               "language": "es"
             },
@@ -6696,11 +6695,11 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "Popurrí de carnavales ayacuchanos",
-              "artist": "Dúo Hermanos Gaitán Castro",
-              "channel": "Dúo Hermanos Gaitán Castro",
+              "title": "Condorcunca — Estudiantina Típica Ayacucho (1930)",
+              "artist": "Estudiantina Típica Ayacucho",
+              "channel": "Alex Allen",
               "youtubeId": "M3BX9fcbOu4",
-              "source": "Repertorio ayacuchano recomendado por PROMPERÚ.",
+              "source": "Registro histórico de la Estudiantina Típica Ayacucho fechado en junio de 1930; el título del video identifica la pieza como Condorcunca.",
               "sourceUrl": "https://www.youtube.com/watch?v=M3BX9fcbOu4",
               "language": "es"
             },
