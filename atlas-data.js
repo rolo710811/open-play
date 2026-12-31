@@ -2025,10 +2025,10 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Baila mi son montuno",
-              "artist": "Benny Moré",
-              "youtubeId": "wg08I2In5pM",
-              "sourceUrl": "https://www.youtube.com/watch?v=wg08I2In5pM",
-              "source": "Benny Moré · interpretación de son montuno",
+              "artist": "Arsenio Rodríguez",
+              "youtubeId": "W15frN6R7ts",
+              "sourceUrl": "https://www.youtube.com/watch?v=W15frN6R7ts",
+              "source": "Arsenio Rodríguez - Topic · audio auto-generado por YouTube",
               "language": "es"
             },
             {
@@ -2050,9 +2050,9 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "La negra Tomasa",
               "artist": "Compay Segundo",
-              "youtubeId": "bY-MOVsdhdQ",
-              "sourceUrl": "https://www.youtube.com/watch?v=bY-MOVsdhdQ",
-              "source": "Compay Segundo · video enlazado en material didáctico de música cubana",
+              "youtubeId": "VeoWIzgkx90",
+              "sourceUrl": "https://www.youtube.com/watch?v=VeoWIzgkx90",
+              "source": "Compay Segundo · video musical con título coincidente",
               "language": "es"
             },
             {
@@ -2241,9 +2241,9 @@ window.OPENPLAY_SOUND_ATLAS = {
             {
               "title": "El paralítico",
               "artist": "Vieja Trova Santiaguera",
-              "youtubeId": "_0GNwV7mkQ4",
-              "sourceUrl": "https://www.youtube.com/watch?v=_0GNwV7mkQ4",
-              "source": "Vieja Trova Santiaguera · video citado por GGN",
+              "youtubeId": "DbBXv3-edrE",
+              "sourceUrl": "https://www.youtube.com/watch?v=DbBXv3-edrE",
+              "source": "Vieja Trova Santiaguera · interpretación de son tradicional",
               "language": "es"
             }
           ],
@@ -2381,10 +2381,10 @@ window.OPENPLAY_SOUND_ATLAS = {
             },
             {
               "title": "Hay un runrun",
-              "artist": "José Alberto El Canario y Septeto Santiaguero",
-              "youtubeId": "vfd3US84HmM",
-              "sourceUrl": "https://www.youtube.com/watch?v=vfd3US84HmM",
-              "source": "Video musical difundido por Salserísimo Perú",
+              "artist": "Compay Segundo",
+              "youtubeId": "WAjRmHODjyQ",
+              "sourceUrl": "https://www.youtube.com/watch?v=WAjRmHODjyQ",
+              "source": "Compay Segundo · audio auto-generado por YouTube",
               "language": "es"
             },
             {
