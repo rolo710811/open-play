@@ -10690,6 +10690,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Audio oficial distribuido por MCM México/WMI; son tradicional del repertorio jalisciense.",
               "sourceUrl": "https://www.youtube.com/watch?v=Yu5uGB7wb-Q",
               "language": "es"
+            },
+            {
+              "title": "La Negra (Son Jalisciense)",
+              "artist": "Mariachi Vargas de Tecalitlán",
+              "channel": "The Orchard Enterprises / Vintage Music",
+              "youtubeId": "YfRic7MHgqw",
+              "source": "Audio distribuido por The Orchard Enterprises; metadatos de YouTube identifican la pieza expresamente como Son Jalisciense.",
+              "sourceUrl": "https://www.youtube.com/watch?v=YfRic7MHgqw",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
