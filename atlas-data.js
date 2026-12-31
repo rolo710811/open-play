@@ -30,49 +30,639 @@ window.OPENPLAY_SOUND_ATLAS = {
           "id": "son-cubano-son-montuno",
           "name": "Son cubano y son montuno",
           "relationship": "Raíz estructural",
-          "description": "Aportan la estructura de verso y montuno, el bajo anticipado y una base rítmica fundamental para gran parte del lenguaje salsero."
+          "description": "Aportan la estructura de verso y montuno, el bajo anticipado y una base rítmica fundamental para gran parte del lenguaje salsero.",
+          "videos": [
+            {
+              "title": "Son de la loma",
+              "artist": "Trío Matamoros",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Son%20de%20la%20loma%20Tr%C3%ADo%20Matamoros"
+            },
+            {
+              "title": "Suavecito",
+              "artist": "Septeto Nacional de Ignacio Piñeiro",
+              "language": "es",
+              "youtubeId": "XUM3tidsX4M",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Suavecito%20Septeto%20Nacional%20de%20Ignacio%20Pi%C3%B1eiro"
+            },
+            {
+              "title": "Chan Chan",
+              "artist": "Compay Segundo",
+              "language": "es",
+              "youtubeId": "WAjRmHODjyQ",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Chan%20Chan%20Compay%20Segundo"
+            },
+            {
+              "title": "El cuarto de Tula",
+              "artist": "Buena Vista Social Club",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20cuarto%20de%20Tula%20Buena%20Vista%20Social%20Club"
+            },
+            {
+              "title": "Qué bueno baila usted",
+              "artist": "Benny Moré y su Banda Gigante",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Qu%C3%A9%20bueno%20baila%20usted%20Benny%20Mor%C3%A9%20y%20su%20Banda%20Gigante"
+            },
+            {
+              "title": "Yiri yiri bon",
+              "artist": "Eliades Ochoa",
+              "language": "es",
+              "youtubeId": "2OKm4jcdPV0",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Yiri%20yiri%20bon%20Eliades%20Ochoa"
+            },
+            {
+              "title": "El paralítico",
+              "artist": "Vieja Trova Santiaguera",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20paral%C3%ADtico%20Vieja%20Trova%20Santiaguera"
+            },
+            {
+              "title": "Buscando la melodía",
+              "artist": "Marcelino Guerra",
+              "language": "es",
+              "youtubeId": "i0jdm7zfdqY",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Buscando%20la%20melod%C3%ADa%20Marcelino%20Guerra"
+            },
+            {
+              "title": "Échale salsita",
+              "artist": "Septeto Nacional de Ignacio Piñeiro",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=%C3%89chale%20salsita%20Septeto%20Nacional%20de%20Ignacio%20Pi%C3%B1eiro"
+            },
+            {
+              "title": "El adiós de este momento",
+              "artist": "Septeto Nacional de Ignacio Piñeiro",
+              "language": "es",
+              "youtubeId": "9R9sXgNa2m0",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20adi%C3%B3s%20de%20este%20momento%20Septeto%20Nacional%20de%20Ignacio%20Pi%C3%B1eiro"
+            }
+          ],
+          "playlistStatus": "curated-tracklist-video-verification-in-progress"
         },
         {
           "id": "guaracha-mambo-cha-cha-cha",
           "name": "Guaracha, mambo y cha-cha-chá",
           "relationship": "Antecedentes e influencias",
-          "description": "Contribuyen energía bailable, síncopas, recursos de metales y distintos modelos de arreglo que dialogaron con el desarrollo de la salsa."
+          "description": "Contribuyen energía bailable, síncopas, recursos de metales y distintos modelos de arreglo que dialogaron con el desarrollo de la salsa.",
+          "videos": [
+            {
+              "title": "La flauta mágica",
+              "artist": "Enrique Jorrín",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=La%20flauta%20m%C3%A1gica%20Enrique%20Jorr%C3%ADn"
+            },
+            {
+              "title": "Patricia",
+              "artist": "Pérez Prado",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Patricia%20P%C3%A9rez%20Prado"
+            },
+            {
+              "title": "Mambo No. 5",
+              "artist": "Pérez Prado",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Mambo%20No.%205%20P%C3%A9rez%20Prado"
+            },
+            {
+              "title": "Mambo Inn",
+              "artist": "Mario Bauzá",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Mambo%20Inn%20Mario%20Bauz%C3%A1"
+            },
+            {
+              "title": "Mambo Mucho Mambo",
+              "artist": "Machito",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Mambo%20Mucho%20Mambo%20Machito"
+            },
+            {
+              "title": "Cuban Fantasy",
+              "artist": "Bebo Valdés",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Cuban%20Fantasy%20Bebo%20Vald%C3%A9s"
+            },
+            {
+              "title": "Rico Vacilón",
+              "artist": "Rosendo Ruiz Jr.",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Rico%20Vacil%C3%B3n%20Rosendo%20Ruiz%20Jr."
+            },
+            {
+              "title": "El bodeguero",
+              "artist": "Orquesta Aragón",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20bodeguero%20Orquesta%20Arag%C3%B3n"
+            },
+            {
+              "title": "Cachita",
+              "artist": "Rita Montaner",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Cachita%20Rita%20Montaner"
+            },
+            {
+              "title": "La engañadora",
+              "artist": "Enrique Jorrín",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=La%20enga%C3%B1adora%20Enrique%20Jorr%C3%ADn"
+            }
+          ],
+          "playlistStatus": "curated-tracklist-video-verification-in-progress"
         },
         {
           "id": "rumba-bolero",
           "name": "Rumba (incluido el guaguancó) y bolero",
           "relationship": "Raíces rítmicas y melódicas",
-          "description": "La rumba y el guaguancó enriquecen el lenguaje percusivo y la expresión afrocubana; el bolero aporta recursos melódicos y sentimentales."
+          "description": "La rumba y el guaguancó enriquecen el lenguaje percusivo y la expresión afrocubana; el bolero aporta recursos melódicos y sentimentales.",
+          "videos": [
+            {
+              "title": "Los muñequitos",
+              "artist": "Los Muñequitos de Matanzas",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Los%20mu%C3%B1equitos%20Los%20Mu%C3%B1equitos%20de%20Matanzas"
+            },
+            {
+              "title": "Guaguancó pa' los rumberos",
+              "artist": "Los Muñequitos de Matanzas",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Guaguanc%C3%B3%20pa'%20los%20rumberos%20Los%20Mu%C3%B1equitos%20de%20Matanzas"
+            },
+            {
+              "title": "La polémica",
+              "artist": "Los Papines",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=La%20pol%C3%A9mica%20Los%20Papines"
+            },
+            {
+              "title": "Yambú",
+              "artist": "Grupo Yoruba Andabo",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Yamb%C3%BA%20Grupo%20Yoruba%20Andabo"
+            },
+            {
+              "title": "Congo yambumba",
+              "artist": "Mongo Santamaría",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Congo%20yambumba%20Mongo%20Santamar%C3%ADa"
+            },
+            {
+              "title": "Drume negrita",
+              "artist": "Bola de Nieve",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Drume%20negrita%20Bola%20de%20Nieve"
+            },
+            {
+              "title": "Dos gardenias",
+              "artist": "Buena Vista Social Club",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Dos%20gardenias%20Buena%20Vista%20Social%20Club"
+            },
+            {
+              "title": "Veinte años",
+              "artist": "Omara Portuondo",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Veinte%20a%C3%B1os%20Omara%20Portuondo"
+            },
+            {
+              "title": "Lágrimas negras",
+              "artist": "Trío Matamoros",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=L%C3%A1grimas%20negras%20Tr%C3%ADo%20Matamoros"
+            },
+            {
+              "title": "Silencio",
+              "artist": "Celia Cruz",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Silencio%20Celia%20Cruz"
+            }
+          ],
+          "playlistStatus": "curated-tracklist-video-verification-in-progress"
         },
         {
           "id": "pachanga",
           "name": "Pachanga",
           "relationship": "Corriente bailable relacionada",
-          "description": "Su pulso festivo y rápido tuvo una influencia importante en la escena latina de Nueva York y en el ambiente musical del que emergió la salsa."
+          "description": "Su pulso festivo y rápido tuvo una influencia importante en la escena latina de Nueva York y en el ambiente musical del que emergió la salsa.",
+          "videos": [
+            {
+              "title": "La pachanga se baila así",
+              "artist": "Joe Quijano",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=La%20pachanga%20se%20baila%20as%C3%AD%20Joe%20Quijano"
+            },
+            {
+              "title": "El güiro de Macorina",
+              "artist": "Johnny Pacheco y su Charanga",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20g%C3%BCiro%20de%20Macorina%20Johnny%20Pacheco%20y%20su%20Charanga"
+            },
+            {
+              "title": "El chéchere",
+              "artist": "Johnny Pacheco y Pete Conde Rodríguez",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20ch%C3%A9chere%20Johnny%20Pacheco%20y%20Pete%20Conde%20Rodr%C3%ADguez"
+            },
+            {
+              "title": "Con su bataola",
+              "artist": "Johnny Pacheco y su Charanga",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Con%20su%20bataola%20Johnny%20Pacheco%20y%20su%20Charanga"
+            },
+            {
+              "title": "Sabroso como el guarapo",
+              "artist": "Johnny Pacheco y Elliot Romero",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Sabroso%20como%20el%20guarapo%20Johnny%20Pacheco%20y%20Elliot%20Romero"
+            },
+            {
+              "title": "La rueda",
+              "artist": "Manolín Morel",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=La%20rueda%20Manol%C3%ADn%20Morel"
+            },
+            {
+              "title": "Ponte en la bola",
+              "artist": "Manolín Morel",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Ponte%20en%20la%20bola%20Manol%C3%ADn%20Morel"
+            },
+            {
+              "title": "Vuelvo a vivir, vuelvo a cantar",
+              "artist": "Joe Quijano",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Vuelvo%20a%20vivir%2C%20vuelvo%20a%20cantar%20Joe%20Quijano"
+            },
+            {
+              "title": "No hace falta papel",
+              "artist": "Cesta All-Stars",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=No%20hace%20falta%20papel%20Cesta%20All-Stars"
+            },
+            {
+              "title": "El dulcerito",
+              "artist": "Joe Quijano",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20dulcerito%20Joe%20Quijano"
+            }
+          ],
+          "playlistStatus": "curated-tracklist-video-verification-in-progress"
         },
         {
           "id": "bomba-plena",
           "name": "Bomba y plena (Puerto Rico)",
           "relationship": "Tradiciones afro-puertorriqueñas",
-          "description": "Aportan patrones de percusión, canto responsorial y expresiones rítmicas vinculadas a la identidad musical puertorriqueña."
+          "description": "Aportan patrones de percusión, canto responsorial y expresiones rítmicas vinculadas a la identidad musical puertorriqueña.",
+          "videos": [
+            {
+              "title": "Bámbulae sea allá",
+              "artist": "Tradicional puertorriqueña",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=B%C3%A1mbulae%20sea%20all%C3%A1%20Tradicional%20puertorrique%C3%B1a"
+            },
+            {
+              "title": "Ola de la mar",
+              "artist": "Pedro Ruiz",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Ola%20de%20la%20mar%20Pedro%20Ruiz"
+            },
+            {
+              "title": "Puerto Rico, Puerto Rico",
+              "artist": "Marcial Reyes Arvelo",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Puerto%20Rico%2C%20Puerto%20Rico%20Marcial%20Reyes%20Arvelo"
+            },
+            {
+              "title": "El león",
+              "artist": "Catalino Tite Curet Alonso",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20le%C3%B3n%20Catalino%20Tite%20Curet%20Alonso"
+            },
+            {
+              "title": "Somos Boricuas",
+              "artist": "Los Pleneros de la 21",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Somos%20Boricuas%20Los%20Pleneros%20de%20la%2021"
+            },
+            {
+              "title": "El testigo",
+              "artist": "Los Pleneros de la 21",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20testigo%20Los%20Pleneros%20de%20la%2021"
+            },
+            {
+              "title": "Ahora sí",
+              "artist": "Plena Libre",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Ahora%20s%C3%AD%20Plena%20Libre"
+            },
+            {
+              "title": "Mayelá",
+              "artist": "Viento de Agua",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Mayel%C3%A1%20Viento%20de%20Agua"
+            },
+            {
+              "title": "Siré y Siré",
+              "artist": "Viento de Agua",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Sir%C3%A9%20y%20Sir%C3%A9%20Viento%20de%20Agua"
+            },
+            {
+              "title": "Juba",
+              "artist": "Raul y Freddy Ayala",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Juba%20Raul%20y%20Freddy%20Ayala"
+            }
+          ],
+          "playlistStatus": "curated-tracklist-video-verification-in-progress"
         },
         {
           "id": "cumbia-merengue-pambiche",
           "name": "Cumbia y merengue (incluido el pambiche)",
           "relationship": "Diálogo e intercambio tropical regional",
-          "description": "La cumbia colombiana y el merengue dominicano ampliaron el diálogo de la salsa con otras escenas tropicales latinoamericanas; el pambiche es una modalidad de merengue dominicano."
+          "description": "La cumbia colombiana y el merengue dominicano ampliaron el diálogo de la salsa con otras escenas tropicales latinoamericanas; el pambiche es una modalidad de merengue dominicano.",
+          "videos": [
+            {
+              "title": "La piragua",
+              "artist": "Gabriel Romero y Los Black Stars",
+              "language": "es",
+              "youtubeId": "UEa_vtYNf3Q",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=La%20piragua%20Gabriel%20Romero%20y%20Los%20Black%20Stars"
+            },
+            {
+              "title": "La pollera colorá",
+              "artist": "Wilson Choperena y Juan Bautista Madera",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=La%20pollera%20color%C3%A1%20Wilson%20Choperena%20y%20Juan%20Bautista%20Madera"
+            },
+            {
+              "title": "La múcura",
+              "artist": "Carmen Rivero",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=La%20m%C3%BAcura%20Carmen%20Rivero"
+            },
+            {
+              "title": "Curura",
+              "artist": "Totó la Momposina",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Curura%20Tot%C3%B3%20la%20Momposina"
+            },
+            {
+              "title": "Cumbia cienaguera",
+              "artist": "Andrés Paz Barros",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Cumbia%20cienaguera%20Andr%C3%A9s%20Paz%20Barros"
+            },
+            {
+              "title": "El alegre pescador",
+              "artist": "José Barros",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20alegre%20pescador%20Jos%C3%A9%20Barros"
+            },
+            {
+              "title": "Compadre Pedro Juan",
+              "artist": "Luis Alberti",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Compadre%20Pedro%20Juan%20Luis%20Alberti"
+            },
+            {
+              "title": "A bailar merengue",
+              "artist": "Joseíto Mateo",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=A%20bailar%20merengue%20Jose%C3%ADto%20Mateo"
+            },
+            {
+              "title": "Caña brava",
+              "artist": "Johnny Ventura",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Ca%C3%B1a%20brava%20Johnny%20Ventura"
+            },
+            {
+              "title": "Pambiche de novia",
+              "artist": "Fefita La Grande",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Pambiche%20de%20novia%20Fefita%20La%20Grande"
+            }
+          ],
+          "playlistStatus": "curated-tracklist-video-verification-in-progress"
         },
         {
           "id": "timba",
           "name": "Timba",
           "relationship": "Desarrollo cubano relacionado",
-          "description": "Corriente cubana contemporánea que dialoga con la salsa y combina alta complejidad rítmica, cambios de dinámica, breaks, improvisación y solos."
+          "description": "Corriente cubana contemporánea que dialoga con la salsa y combina alta complejidad rítmica, cambios de dinámica, breaks, improvisación y solos.",
+          "videos": [
+            {
+              "title": "La bruja",
+              "artist": "NG La Banda",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=La%20bruja%20NG%20La%20Banda"
+            },
+            {
+              "title": "Santa palabra",
+              "artist": "NG La Banda",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Santa%20palabra%20NG%20La%20Banda"
+            },
+            {
+              "title": "El baile del buey cansao",
+              "artist": "Los Van Van",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20baile%20del%20buey%20cansao%20Los%20Van%20Van"
+            },
+            {
+              "title": "Esto te pone la cabeza mala",
+              "artist": "Los Van Van",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Esto%20te%20pone%20la%20cabeza%20mala%20Los%20Van%20Van"
+            },
+            {
+              "title": "Me dicen Cuba",
+              "artist": "Alexander Abreu y Havana D' Primera",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Me%20dicen%20Cuba%20Alexander%20Abreu%20y%20Havana%20D'%20Primera"
+            },
+            {
+              "title": "Pasaporte",
+              "artist": "Alexander Abreu y Havana D' Primera",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Pasaporte%20Alexander%20Abreu%20y%20Havana%20D'%20Primera"
+            },
+            {
+              "title": "La vida es un carnaval (timba version)",
+              "artist": "Manolito Simonet y su Trabuco",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=La%20vida%20es%20un%20carnaval%20(timba%20version)%20Manolito%20Simonet%20y%20su%20Trabuco"
+            },
+            {
+              "title": "Temba, tumba, timba",
+              "artist": "Bamboleo",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Temba%2C%20tumba%2C%20timba%20Bamboleo"
+            },
+            {
+              "title": "Locos por mi Habana",
+              "artist": "Manolito Simonet y su Trabuco",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Locos%20por%20mi%20Habana%20Manolito%20Simonet%20y%20su%20Trabuco"
+            },
+            {
+              "title": "La bomba soy yo",
+              "artist": "Pupy y Los Que Son Son",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=La%20bomba%20soy%20yo%20Pupy%20y%20Los%20Que%20Son%20Son"
+            }
+          ],
+          "playlistStatus": "curated-tracklist-video-verification-in-progress"
         },
         {
           "id": "boogaloo",
           "name": "Boogaloo",
           "relationship": "Fusión afrocaribeña y neoyorquina",
-          "description": "Fusión surgida en el ambiente latino de Nueva York que combina elementos afrocubanos y caribeños con soul y rhythm and blues."
+          "description": "Fusión surgida en el ambiente latino de Nueva York que combina elementos afrocubanos y caribeños con soul y rhythm and blues.",
+          "videos": [
+            {
+              "title": "I Like It Like That",
+              "artist": "Pete Rodríguez",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=I%20Like%20It%20Like%20That%20Pete%20Rodr%C3%ADguez"
+            },
+            {
+              "title": "Micaela",
+              "artist": "Pete Rodríguez",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Micaela%20Pete%20Rodr%C3%ADguez"
+            },
+            {
+              "title": "Bang Bang",
+              "artist": "Joe Cuba Sextet",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Bang%20Bang%20Joe%20Cuba%20Sextet"
+            },
+            {
+              "title": "El Pito (I'll Never Go Back to Georgia)",
+              "artist": "Joe Cuba Sextet",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=El%20Pito%20(I'll%20Never%20Go%20Back%20to%20Georgia)%20Joe%20Cuba%20Sextet"
+            },
+            {
+              "title": "Acid",
+              "artist": "Ray Barretto",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Acid%20Ray%20Barretto"
+            },
+            {
+              "title": "Soul Drummers",
+              "artist": "Ray Barretto",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Soul%20Drummers%20Ray%20Barretto"
+            },
+            {
+              "title": "Boogaloo Blues",
+              "artist": "Johnny Colón",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Boogaloo%20Blues%20Johnny%20Col%C3%B3n"
+            },
+            {
+              "title": "Fuego",
+              "artist": "Pete Rodríguez",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Fuego%20Pete%20Rodr%C3%ADguez"
+            },
+            {
+              "title": "At the Party",
+              "artist": "Hector Rivera",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=At%20the%20Party%20Hector%20Rivera"
+            },
+            {
+              "title": "Get Out of My Way",
+              "artist": "The Lebron Brothers",
+              "language": "es",
+              "source": "YouTube",
+              "sourceUrl": "https://www.youtube.com/results?search_query=Get%20Out%20of%20My%20Way%20The%20Lebron%20Brothers"
+            }
+          ],
+          "playlistStatus": "curated-tracklist-video-verification-in-progress"
         }
       ],
       "subgenres": [
