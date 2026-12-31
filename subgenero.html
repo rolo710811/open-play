@@ -76,16 +76,16 @@ function youtubeIdFor(video){if(video?.youtubeId)return String(video.youtubeId);
 function setPlayer(video){const id=youtubeIdFor(video);if(!id)return;const player=$("youtube-player"),frame=$("player-frame");frame.innerHTML="";const iframe=document.createElement("iframe");iframe.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id)+"?autoplay=1&rel=0";iframe.title=video.title||"Video musical de YouTube";iframe.loading="lazy";iframe.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";iframe.allowFullscreen=true;iframe.referrerPolicy="strict-origin-when-cross-origin";frame.appendChild(iframe);$("player-title").textContent=video.title||"Video de YouTube";player.hidden=false;player.scrollIntoView({behavior:"smooth",block:"start"})}
 function render(){
  if(!genre||!sub){$("subgenre-name").textContent=t().missing;$("subgenre-description").textContent=t().missing;return}
- document.title=sub.name+" · "+genre.name+" | OPEN PLAY";
+ const localized=sub.translations?.[lang]||{};const genreLocalized=genre.translations?.[lang]||{};const subName=localized.name||sub.name;const genreName=genreLocalized.name||genre.name;\n document.title=subName+" · "+genreName+" | OPEN PLAY";
  document.querySelector('link[rel="canonical"]').href="https://openplayculture.com/subgenero.html?g="+encodeURIComponent(genre.id)+"&s="+encodeURIComponent(sub.id);
  document.querySelector('meta[name="description"]').content=sub.name+" — historia, variantes y videos en OPEN PLAY.";
- $("genre-back").href="genero.html?g="+encodeURIComponent(genre.id);$("genre-back").textContent=t().back+genre.name;
- $("subgenre-name").textContent=sub.name;$("subgenre-description").textContent=sub.description||("Expresión musical vinculada a "+genre.name+".");if(sub.relationship){$("subgenre-facts").dataset.relationship=sub.relationship;}
+ $("genre-back").href="genero.html?g="+encodeURIComponent(genre.id);$("genre-back").textContent=t().back+genreName;
+ $("subgenre-name").textContent=subName;$("subgenre-description").textContent=localized.description||sub.description||("Expresión musical vinculada a "+genreName+".");if(sub.relationship){$("subgenre-facts").dataset.relationship=sub.relationship;}
  $("history-heading").textContent=t().history;$("variants-heading").textContent=t().variants;$("songs-heading").textContent=t().songs;document.querySelectorAll("[data-tab-label]").forEach(el=>{const key=el.dataset.tabLabel;el.textContent=key==="history"?t().history:key==="variants"?t().variants:t().songs});
- const facts=[[t().factGenre,genre.name],[t().factTerritory,genre.countries.join(" · ")],[t().factFamily,genre.family]];
+ const facts=[[t().factGenre,genreName],[t().factTerritory,(genreLocalized.countries||genre.countries).join(" · ")],[t().factFamily,genreLocalized.family||genre.family]];
  $("subgenre-facts").innerHTML=facts.map(([k,v])=>'<div class="sound-fact"><b>'+safe(k)+'</b><span>'+safe(v)+'</span></div>').join("");
- const history=sub.history||sub.historicalContext||sub.culturalContext||"";
- const historyParts=[[t().historyLabel,history],[t().originLabel,sub.origin],[t().evolutionLabel,sub.evolution],[t().characteristicsLabel,sub.characteristics],[t().instrumentsLabel,sub.instruments],[t().rootsLabel,sub.roots]].filter(x=>x[1]);
+ const history=localized.history||sub.history||sub.historicalContext||sub.culturalContext||"";
+ const historyParts=[[t().historyLabel,history],[t().originLabel,localized.origin||sub.origin],[t().evolutionLabel,localized.evolution||sub.evolution],[t().characteristicsLabel,localized.characteristics||sub.characteristics],[t().instrumentsLabel,localized.instruments||sub.instruments],[t().rootsLabel,localized.roots||sub.roots]].filter(x=>x[1]);
  $("subgenre-history").innerHTML=historyParts.length?historyParts.map(([h,v])=>'<h3>'+safe(h)+'</h3><p>'+safe(v)+'</p>').join(""):'<p>'+safe(t().historyPending)+'</p>';
  if(sub.classificationNote){$("subgenre-history").innerHTML='<p class="sound-note">'+safe(sub.classificationNote)+'</p>'+$("subgenre-history").innerHTML;}
  const sourceItems=Array.isArray(sub.sources)?sub.sources.filter(src=>/^https:\/\//i.test(String(src.url||""))):[];
@@ -102,7 +102,7 @@ function render(){
  const total=allVideos.reduce((n,list)=>n+list.length,0);
  $("playlist-progress").textContent=total+" "+t().coverage+". "+t().target;
  $("youtube-player").hidden=true;$("player-frame").innerHTML="";
- $("translation-notice").hidden=lang==="es";$("translation-notice").textContent=lang==="es"?"": "La ficha editorial principal se muestra en español mientras se preparan traducciones completas.";
+ const requiredFields=["description","history","origin","evolution","characteristics","instruments","roots"];const fullyTranslated=requiredFields.every(k=>typeof localized[k]==="string"&&localized[k].trim());$("translation-notice").hidden=lang==="es"||fullyTranslated;$("translation-notice").textContent=lang==="es"||fullyTranslated?"":"Esta ficha todavía conserva algunos campos en español; la traducción editorial se completará antes de publicar la versión final.";
  document.querySelectorAll("[data-language]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.language===lang)));
 }
 document.querySelectorAll("[data-language]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.language;render()}));
