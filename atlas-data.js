@@ -389,10 +389,12 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Aportan patrones de percusión, canto responsorial y expresiones rítmicas vinculadas a la identidad musical puertorriqueña.",
           "videos": [
             {
-              "title": "Bámbulae",
-              "artist": "Tradicional puertorriqueña",
+              "title": "El Conde de Loíza / Bambulae Sea Ya",
+              "artist": "Hermanos Ayala",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "rKfXI4-D_sc",
+              "sourceUrl": "https://www.youtube.com/watch?v=rKfXI4-D_sc"
             },
             {
               "title": "Ola de la mar",
@@ -449,10 +451,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=JGunBjC0lSM"
             },
             {
-              "title": "Ahora sí",
-              "artist": "Plena Libre",
+              "title": "Ahora Sí (plena)",
+              "artist": "Viento de Agua",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "9y4-wYxLfn0",
+              "sourceUrl": "https://www.youtube.com/watch?v=9y4-wYxLfn0"
             },
             {
               "title": "Cucú",
@@ -722,10 +726,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=dEOjjeYEiRs"
             },
             {
-              "title": "Fuego",
-              "artist": "Pete Rodríguez",
+              "title": "Richie's Jala Jala",
+              "artist": "Ricardo «Richie» Ray y Bobby Cruz",
               "language": "es",
-              "source": "YouTube"
+              "source": "YouTube",
+              "youtubeId": "KdXZZvwzZHs",
+              "sourceUrl": "https://www.youtube.com/watch?v=KdXZZvwzZHs"
             }
           ],
           "playlistStatus": "editorial-diversification-video-verification-in-progress"
