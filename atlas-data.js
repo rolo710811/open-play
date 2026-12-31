@@ -2404,11 +2404,11 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "Sabrosona",
-              "artist": "Orquesta Aragón",
+              "title": "Para bailar el montuno",
+              "artist": "Arsenio Rodríguez",
               "youtubeId": "1JXmSxkrvQ4",
               "sourceUrl": "https://www.youtube.com/watch?v=1JXmSxkrvQ4",
-              "source": "Arsenio Rodríguez · audio auto-generado por YouTube",
+              "source": "Arsenio Rodríguez - Topic · audio auto-generado por YouTube",
               "language": "es"
             },
             {
