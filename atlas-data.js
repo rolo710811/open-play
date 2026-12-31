@@ -134,8 +134,8 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Pérez Prado y Su Orquesta",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=pJAXpHpMoEY",
-              "youtubeId": "pJAXpHpMoEY"
+              "sourceUrl": "https://www.youtube.com/watch?v=PuP-CCx9hp4",
+              "youtubeId": "PuP-CCx9hp4"
             },
             {
               "title": "Qué rico el mambo",
@@ -304,16 +304,16 @@ window.OPENPLAY_SOUND_ATLAS = {
               "artist": "Joe Quijano",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=XDwqnvU_RvA",
-              "youtubeId": "XDwqnvU_RvA"
+              "sourceUrl": "https://www.youtube.com/watch?v=Bb3G-Vjo-XA",
+              "youtubeId": "Bb3G-Vjo-XA"
             },
             {
               "title": "El güiro de Macorina",
-              "artist": "Johnny Pacheco y su Charanga",
+              "artist": "Johnny Pacheco",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/watch?v=EYX-XHsNGVc",
-              "youtubeId": "EYX-XHsNGVc"
+              "sourceUrl": "https://www.youtube.com/watch?v=57x39ktaKNs",
+              "youtubeId": "57x39ktaKNs"
             },
             {
               "title": "El chéchere",
