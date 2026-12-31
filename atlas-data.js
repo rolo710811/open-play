@@ -454,11 +454,12 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "JGunBjC0lSM"
             },
             {
-              "title": "Juba",
-              "artist": "Raul y Freddy Ayala",
+              "title": "Cucú (bomba)",
+              "artist": "Viento de Agua",
               "language": "es",
               "source": "YouTube",
-              "sourceUrl": "https://www.youtube.com/results?search_query=Juba%20Raul%20y%20Freddy%20Ayala"
+              "sourceUrl": "https://www.youtube.com/watch?v=mO_PtBSlf7A",
+              "youtubeId": "mO_PtBSlf7A"
             }
           ],
           "playlistStatus": "curated-tracklist-video-verification-in-progress"
