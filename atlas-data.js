@@ -4763,15 +4763,6 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             },
             {
-              "title": "Stan Getz feat. João Gilberto — Desafinado",
-              "artist": "Stan Getz y João Gilberto",
-              "channel": "Verve Records",
-              "youtubeId": "fE4Ks8Aj934",
-              "source": "Visualizador oficial de Verve Records.",
-              "sourceUrl": "https://www.youtube.com/watch?v=fE4Ks8Aj934",
-              "language": "pt-BR"
-            },
-            {
               "title": "Stan Getz & Charlie Byrd — Samba de Uma Nota Só",
               "artist": "Stan Getz y Charlie Byrd",
               "channel": "Verve Records",
@@ -4826,12 +4817,21 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             },
             {
-              "title": "Stan Getz feat. Astrud Gilberto — Corcovado (Quiet Nights of Quiet Stars)",
-              "artist": "Stan Getz, João Gilberto y Astrud Gilberto",
-              "channel": "UMG / Verve Records",
-              "youtubeId": "s3nfZ_aRRV0",
-              "source": "Audio oficial distribuido por UMG.",
-              "sourceUrl": "https://www.youtube.com/watch?v=s3nfZ_aRRV0",
+              "title": "Samba da Benção (instrumental)",
+              "artist": "Márcio Resende, Tito Freitas, Carlinhos Patriolino, Adriano Azevedo y Yuri Batista",
+              "channel": "TVDD · Projeto Palco Aberto",
+              "youtubeId": "Qq9C4AZDTOE",
+              "source": "Interpretación instrumental de la composición de Baden Powell y Vinicius de Moraes; el registro la identifica como bossa nova instrumental.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Qq9C4AZDTOE",
+              "language": "pt"
+            },
+            {
+              "title": "Bossa Nova Instrumental – Medley Jobim y Menescal",
+              "artist": "Máximo Spodek",
+              "channel": "Máximo Spodek",
+              "youtubeId": "hmmVj_EiRJY",
+              "source": "Interpretación instrumental para piano; incluye composiciones de Antônio Carlos Jobim y Roberto Menescal.",
+              "sourceUrl": "https://www.youtube.com/watch?v=hmmVj_EiRJY",
               "language": "en"
             }
           ],
@@ -5087,15 +5087,6 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "en"
             },
             {
-              "title": "Antônio Carlos Jobim — Wave",
-              "artist": "Antônio Carlos Jobim",
-              "channel": "Verve Records",
-              "youtubeId": "c1a1imMYO6g",
-              "source": "Visualizador oficial de Verve Records.",
-              "sourceUrl": "https://www.youtube.com/watch?v=c1a1imMYO6g",
-              "language": "en"
-            },
-            {
               "title": "Stan Getz feat. João Gilberto — Desafinado",
               "artist": "Stan Getz y João Gilberto",
               "channel": "Verve Records",
@@ -5141,15 +5132,6 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             },
             {
-              "title": "Luiz Bonfá — Manhã de Carnaval",
-              "artist": "Luiz Bonfá",
-              "channel": "Smithsonian Folkways Recordings",
-              "youtubeId": "FNK-OaWhwGU",
-              "source": "Grabación de Solo in Rio 1959, distribuida por Smithsonian Folkways.",
-              "sourceUrl": "https://www.youtube.com/watch?v=FNK-OaWhwGU",
-              "language": "pt-BR"
-            },
-            {
               "title": "Stan Getz & João Gilberto — Só Danço Samba",
               "artist": "Stan Getz y João Gilberto",
               "channel": "Registro audiovisual de concierto",
@@ -5157,6 +5139,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Interpretación del repertorio de bossa nova en un registro audiovisual.",
               "sourceUrl": "https://www.youtube.com/watch?v=POXvY53pJcQ",
               "language": "pt-BR"
+            },
+            {
+              "title": "Samba de Verão",
+              "artist": "Marcos Valle",
+              "channel": "YouTube · Universal Music Group",
+              "youtubeId": "Xa19z7BdGk4",
+              "source": "Audio distribuido por Universal Music Group; metadatos identifican a Marcos Valle como intérprete y vocalista.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Xa19z7BdGk4",
+              "language": "pt"
+            },
+            {
+              "title": "O Barquinho",
+              "artist": "Nara Leão",
+              "channel": "BossaNovaVEVO",
+              "youtubeId": "1v-NeQrmm3E",
+              "source": "Videoclip oficial de Nara Leão publicado por BossaNovaVEVO.",
+              "sourceUrl": "https://www.youtube.com/watch?v=1v-NeQrmm3E",
+              "language": "pt"
             }
           ],
           "curationStatus": "curated",
