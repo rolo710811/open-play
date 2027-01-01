@@ -102,6 +102,69 @@
 @media(max-width:760px){.atlas-wrap{padding-left:13px;padding-right:13px}.atlas-panel{padding:12px}.atlas-switches button{min-width:0;flex:1}.atlas-detail{padding:15px}.atlas-cards{grid-template-columns:repeat(2,minmax(0,1fr))}#atlas-graph{height:570px}.atlas-graph-toolbar{flex-direction:row;align-items:center}.atlas-graph-toolbar span{max-width:48%;font-size:.66rem}}
 @media(max-width:460px){.atlas-cards{grid-template-columns:1fr}.atlas-graph-toolbar{align-items:flex-start;flex-direction:column}.atlas-graph-toolbar span{max-width:none}.atlas-graph-toolbar div{width:100%}.atlas-graph-toolbar button{flex:1}#atlas-graph{height:540px}.atlas-intro h1{font-size:clamp(2.1rem,12vw,3.1rem)}}
 
+
+/* Rediseño editorial 2027 · mapa como pieza protagonista */
+.atlas-intro{position:relative;padding:clamp(22px,4vw,46px) 18px 30px;margin-bottom:18px}
+.atlas-intro:before{content:"";position:absolute;z-index:-1;left:50%;top:0;width:min(920px,100%);height:100%;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 25%,#2b739044,transparent 68%);pointer-events:none}
+.atlas-kicker{font-size:.7rem;letter-spacing:.16em}
+.atlas-intro h1{max-width:900px;margin:18px auto 12px;font-size:clamp(2.5rem,6.5vw,5.3rem);line-height:.98}
+.atlas-intro p{font-size:clamp(.96rem,1.5vw,1.12rem);max-width:700px;color:#c8dbe8}
+.atlas-switches{display:inline-flex;position:relative;left:50%;transform:translateX(-50%);padding:5px;border:1px solid #7abce344;border-radius:999px;background:#091b2a;box-shadow:0 10px 32px #0004}
+.atlas-switches button{min-width:190px;border:0;border-radius:999px;background:transparent;color:#b9d5e6}
+.atlas-switches button[aria-pressed=true]{background:linear-gradient(120deg,#27749b,#3b91b6);color:#fff;box-shadow:0 4px 15px #0003}
+.atlas-panel{padding:clamp(14px,2.2vw,26px);border-radius:28px}
+.atlas-tools{max-width:980px;margin:0 auto 14px}
+.atlas-filter{justify-content:center;margin:14px auto 22px}
+.atlas-filter button{background:#102b40;border-color:#5c91ad66}
+.atlas-genealogy{position:relative!important;border-radius:26px!important;border:1px solid #8bd2f055!important;background:radial-gradient(ellipse at 50% 48%,#225b7b 0%,#12364e 44%,#091a2a 100%)!important;box-shadow:inset 0 0 100px #020b18aa,0 20px 55px #0005}
+.atlas-genealogy:after{content:"";position:absolute;inset:55px 12% 45px;pointer-events:none;background:radial-gradient(ellipse at center,transparent 38%,#7ec9ec0b 39%,transparent 70%);border:1px solid #8bd2f012;border-radius:50%}
+.atlas-graph-toolbar{position:relative;z-index:3;background:#081b2bd9;padding:15px 20px}
+.atlas-graph-toolbar span{color:#a9d9f3}
+.atlas-graph-toolbar button{background:#143b55;border-color:#75bde066}
+#atlas-graph{position:relative;z-index:2;height:clamp(620px,66vw,850px)}
+.atlas-edge{stroke:#a9d9f4;stroke-opacity:.2;stroke-width:2.4}
+.atlas-edge--influence{stroke:#f2c17d;stroke-opacity:.55}
+.atlas-edge--roots{stroke:#a9d9a8;stroke-opacity:.58}
+.atlas-edge--family{stroke:#d1b4f0;stroke-opacity:.55}
+.atlas-edge--derivation{stroke:#f1a1a8;stroke-opacity:.65}
+.atlas-edge--dialogue{stroke:#83c9ec;stroke-opacity:.35}
+.atlas-hub{fill:#143c56;stroke-width:3;filter:drop-shadow(0 0 20px #7ec9ec55)}
+.atlas-hub-node:hover .atlas-hub,.atlas-hub-node:focus .atlas-hub{fill:#286f94}
+.atlas-hub-label{font-size:17px;paint-order:stroke;stroke:#102c40;stroke-width:5px;stroke-linejoin:round}
+.atlas-node-circle{fill:#1d5676;fill-opacity:.9;stroke-width:2.5;filter:drop-shadow(0 5px 9px #020c18aa)}
+.atlas-graph-node:hover .atlas-node-circle,.atlas-graph-node:focus .atlas-node-circle{fill:#3b91b6;stroke:#fff;filter:drop-shadow(0 0 16px #a8e4ff)}
+.atlas-graph-node.is-active .atlas-node-circle{fill:#d56f7b;stroke:#ffe0e3;filter:drop-shadow(0 0 16px #d56f7b99)}
+.atlas-node-label{font-size:14px;font-weight:800;fill:#f5fbff;stroke:#0a2233;stroke-width:5px;paint-order:stroke;letter-spacing:-.01em}
+.atlas-graph-hint{z-index:3;background:#071725d9;color:#c5e3f4;padding:13px 16px}
+.atlas-detail{margin-top:22px;border-radius:22px;background:linear-gradient(125deg,#173e57,#0b2030);box-shadow:0 12px 35px #0003}
+.atlas-detail h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+.atlas-cards{margin-top:18px}
+.atlas-card{min-height:90px;display:flex;flex-direction:column;justify-content:center}
+.atlas-geo-secondary{margin-top:24px;padding-top:18px}
+.atlas-geo-secondary summary{font-size:.84rem;letter-spacing:.04em}
+.atlas-geo-secondary:not([open]){padding-bottom:2px}
+@media(max-width:760px){
+ .atlas-intro{padding:18px 4px 22px}
+ .atlas-intro h1{font-size:clamp(2.35rem,10vw,3.5rem)}
+ .atlas-switches{width:100%;display:flex;left:auto;transform:none}
+ .atlas-switches button{min-width:0;flex:1;padding:11px 10px;font-size:.84rem}
+ .atlas-panel{padding:10px;border-radius:20px}
+ .atlas-tools{display:grid;grid-template-columns:1fr}
+ .atlas-filter{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:3px 2px 9px;scrollbar-width:thin}
+ .atlas-filter button{white-space:nowrap;flex:0 0 auto}
+ .atlas-genealogy{overflow-x:auto!important;overscroll-behavior-x:contain}
+ #atlas-graph{width:760px;max-width:none;height:560px}
+ .atlas-graph-toolbar{position:sticky;left:0;width:100%;min-width:760px;flex-direction:row;align-items:center}
+ .atlas-graph-toolbar span{max-width:none;font-size:.68rem}
+ .atlas-graph-hint{position:sticky;left:0;min-width:760px}
+ .atlas-detail{grid-template-columns:1fr;padding:16px}
+}
+@media(max-width:460px){
+ .atlas-intro h1{font-size:2.35rem}
+ .atlas-graph-toolbar{align-items:center;flex-direction:row}
+ .atlas-graph-toolbar button{flex:0 0 auto}
+}
+
 </style>
 </head>
 <body>
@@ -128,7 +191,7 @@
 <section class="atlas-panel" aria-label="Explorador musical">
 <div class="atlas-tools"><input id="atlas-search" type="search" data-ph="search" placeholder="Buscar ritmo, país o instrumento..." aria-label="Buscar ritmo, país o instrumento"><select id="region-filter" aria-label="Filtrar por región"><option value="all" data-t="allRegions">Todas las regiones</option><option value="Caribe">Caribe</option><option value="México y Centroamérica">México y Centroamérica</option><option value="Andes">Andes</option><option value="Llanos y norte">Llanos y norte</option><option value="Cono Sur">Cono Sur</option><option value="Brasil">Brasil</option></select></div>
 <div id="atlas-filter" class="atlas-filter" aria-label="Familias musicales"></div>
-<details class="atlas-geo-secondary" open><summary>MAPA GEOGRÁFICO · explora los territorios musicales</summary><p class="atlas-map-caption">Explora los territorios de cada tradición. Los marcadores regionales abren directamente su historia y playlist.</p><div id="atlas-geography" class="atlas-geography" role="region" aria-label="Mapa geográfico interactivo de América Latina y sus regiones musicales"></div><p class="atlas-map-caption">Ubicaciones culturales orientativas · © OpenStreetMap</p></details>
+<details class="atlas-geo-secondary"><summary>MAPA GEOGRÁFICO · explora los territorios musicales</summary><p class="atlas-map-caption">Explora los territorios de cada tradición. Los marcadores regionales abren directamente su historia y playlist.</p><div id="atlas-geography" class="atlas-geography" role="region" aria-label="Mapa geográfico interactivo de América Latina y sus regiones musicales"></div><p class="atlas-map-caption">Ubicaciones culturales orientativas · © OpenStreetMap</p></details>
 <div class="atlas-network atlas-genealogy" aria-label="Mapa interactivo de géneros musicales conectados">
   <div class="atlas-graph-toolbar"><span>ATLAS SONORO · Explora las familias y sus conexiones</span><div><button type="button" id="atlas-back-overview" aria-label="Volver a todas las familias">Todas las familias</button><button type="button" id="atlas-zoom-out" aria-label="Alejar">−</button><button type="button" id="atlas-zoom-in" aria-label="Acercar">+</button><button type="button" id="atlas-zoom-reset">Centrar</button></div></div>
   <svg id="atlas-graph" viewBox="0 0 1800 1320" role="group" aria-label="Red visual de familias y géneros musicales. Selecciona un género para ver sus conexiones y escuchar ejemplos.">
