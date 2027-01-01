@@ -14400,6 +14400,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "El título y la descripción identifican expresamente una polca kyre’y tradicional paraguaya",
               "sourceUrl": "https://www.youtube.com/watch?v=wF9FetwyEv8",
               "language": "es"
+            },
+            {
+              "title": "Pájaro Campana",
+              "artist": "Marcelo Rojas",
+              "channel": "marcelharp",
+              "youtubeId": "RrsyNPxqnCI",
+              "source": "Interpretación en arpa paraguaya; el repertorio de Pájaro Campana está documentado como polca paraguaya de carácter rápido y enérgico.",
+              "sourceUrl": "https://www.youtube.com/watch?v=RrsyNPxqnCI",
+              "language": "gn"
             }
           ],
           "curationStatus": "curated",
@@ -14670,6 +14679,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "UNESCO · Representative List (2012).",
               "sourceUrl": "https://www.youtube.com/watch?v=dOjtXpl77_E",
               "language": "en"
+            },
+            {
+              "title": "Vassourinhas (Frevo de Rua)",
+              "artist": "Orquestra de Frevo da Banda Sinfônica do Recife",
+              "channel": "Banda Sinfônica do Recife",
+              "youtubeId": "lIkf50sQrMA",
+              "source": "Grabación identificada expresamente como frevo de rua; arreglo de Nenéu Liberalquino.",
+              "sourceUrl": "https://www.youtube.com/watch?v=lIkf50sQrMA",
+              "language": "pt"
+            },
+            {
+              "title": "Último Dia",
+              "artist": "Levino Ferreira",
+              "channel": "Registro de repertorio frevo pernambucano",
+              "youtubeId": "fwo6eis3VPU",
+              "source": "Obra citada como frevo de rua instrumental de Levino Ferreira.",
+              "sourceUrl": "https://www.youtube.com/watch?v=fwo6eis3VPU",
+              "language": "pt"
             }
           ],
           "curationStatus": "curated",
@@ -14757,6 +14784,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "SG5X0aTuaOY",
               "source": "Grabación histórica citada en material didáctico de frevo como versión de frevo de bloco.",
               "sourceUrl": "https://www.youtube.com/watch?v=SG5X0aTuaOY",
+              "language": "pt"
+            },
+            {
+              "title": "Madeira Que Cupim Não Rói",
+              "artist": "Bloco Mocambinho na Folia; Coral Feminino",
+              "channel": "YouTube · Believe SAS",
+              "youtubeId": "fr7s12__daU",
+              "source": "Audio distribuido por Believe SAS; aparece en el álbum 20 Super Sucessos Frevo de Bloco.",
+              "sourceUrl": "https://www.youtube.com/watch?v=fr7s12__daU",
               "language": "pt"
             }
           ],
