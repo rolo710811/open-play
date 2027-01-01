@@ -12240,6 +12240,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=zT-agQYBUL8",
               "language": "en",
               "artist": "Conjunto de Tumba Francesa de Guantánamo"
+            },
+            {
+              "title": "Tumba francesa: masón-yubá-frenté (Guantánamo)",
+              "artist": "Tumba Francesa La Pompadour – Santa Catalina de Riccis",
+              "channel": "D Ritmacuba",
+              "youtubeId": "U8lHupr3nW8",
+              "source": "Registro de la sociedad La Pompadour en Guantánamo; la descripción identifica la apertura con danza masón y explica su lugar en la secuencia ritual.",
+              "sourceUrl": "https://www.youtube.com/watch?v=U8lHupr3nW8",
+              "language": "fr"
             }
           ],
           "curationStatus": "curated",
