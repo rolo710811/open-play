@@ -13553,6 +13553,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Registro audiovisual de músicos ayarachi de Cusco, Perú.",
               "sourceUrl": "https://www.youtube.com/watch?v=aGXJ6LYLjfQ",
               "language": "es"
+            },
+            {
+              "title": "Pitay Phullu — Música y danza Ayarachi",
+              "artist": "Tradición Ayarachi de Puno",
+              "channel": "Angel Romero Pacheco / Cine y Sonido",
+              "youtubeId": "bQcpkjzEvUs",
+              "source": "Registro audiovisual identificado como música Ayarachi de Lampa, Puno, Perú.",
+              "sourceUrl": "https://www.youtube.com/watch?v=bQcpkjzEvUs",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
