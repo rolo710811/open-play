@@ -13277,7 +13277,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Travel Belize",
               "url": "https://www.travelbelize.org/blog/the-rhythms-of-garifuna-music-in-belize/"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Contemporary punta",
+              "description": "Modern Garifuna punta with electric guitar, bass, keyboards and popular production, while retaining traditional rhythmic patterns.",
+              "history": "It emerged through dialogue between Garifuna music and urban popular formats. In Belize, Pen Cayetano and Turtle Shell Band helped launch the electrified style known as punta rock in the late 1970s.",
+              "origin": "Belize and Garifuna communities in Honduras and Central America, later spreading through the diaspora.",
+              "evolution": "Punta rock and other contemporary forms added studio production, electric guitars and new arrangements, reaching international audiences while keeping ties to community songs, rhythms and dances.",
+              "characteristics": "Garifuna drum patterns and syncopation combined with electric bass, guitar, keyboards, backing vocals and modern production.",
+              "instruments": "Garifuna drums, electric guitar, bass, keyboards, drum kit, maracas and voices.",
+              "roots": "Traditional punta, Afro-Caribbean music, rock, reggae and Central American popular music."
+            },
+            "it": {
+              "name": "Punta contemporanea",
+              "description": "Punta garifuna moderna con chitarra elettrica, basso, tastiere e produzione popolare, mantenendo i ritmi tradizionali.",
+              "history": "È nata dal dialogo tra la musica garifuna e i formati della musica popolare urbana. In Belize, Pen Cayetano e i Turtle Shell Band contribuirono alla nascita della versione elettrificata nota come punta rock alla fine degli anni Settanta.",
+              "origin": "Belize e comunità garifuna di Honduras e America Centrale, con diffusione successiva nella diaspora.",
+              "evolution": "La punta rock e altre forme contemporanee hanno aggiunto produzione in studio, chitarre elettriche e nuovi arrangiamenti, mantenendo legami con canti, ritmi e danze comunitarie.",
+              "characteristics": "Ritmi dei tamburi garifuna e sincopi uniti a basso elettrico, chitarra, tastiere, cori e produzione moderna.",
+              "instruments": "Tamburi garifuna, chitarra elettrica, basso, tastiere, batteria, maracas e voci.",
+              "roots": "Punta tradizionale, musiche afro-caraibiche, rock, reggae e musica popolare centroamericana."
+            },
+            "fr": {
+              "name": "Punta contemporaine",
+              "description": "Punta garifuna moderne avec guitare électrique, basse, claviers et production populaire, tout en conservant les rythmes traditionnels.",
+              "history": "Elle est née du dialogue entre la musique garifuna et les formats de la musique populaire urbaine. Au Belize, Pen Cayetano et le Turtle Shell Band ont contribué à lancer la punta rock électrifiée à la fin des années 1970.",
+              "origin": "Belize et communautés garifunas du Honduras et d’Amérique centrale, puis diaspora.",
+              "evolution": "La punta rock et d’autres formes contemporaines ont intégré production en studio, guitares électriques et nouveaux arrangements, tout en gardant des liens avec les chants, rythmes et danses communautaires.",
+              "characteristics": "Rythmes de tambours garifunas et syncopes associés à la basse électrique, la guitare, aux claviers, aux chœurs et à une production moderne.",
+              "instruments": "Tambours garifunas, guitare électrique, basse, claviers, batterie, maracas et voix.",
+              "roots": "Punta traditionnelle, musiques afro-caribéennes, rock, reggae et musique populaire d’Amérique centrale."
+            },
+            "pt-BR": {
+              "name": "Punta contemporânea",
+              "description": "Punta garífuna moderna com guitarra elétrica, baixo, teclados e produção popular, preservando padrões rítmicos tradicionais.",
+              "history": "Surgiu do diálogo entre a música garífuna e formatos da música popular urbana. Em Belize, Pen Cayetano e a Turtle Shell Band impulsionaram a versão eletrificada conhecida como punta rock no fim dos anos 1970.",
+              "origin": "Belize e comunidades garífunas de Honduras e da América Central, com expansão posterior pela diáspora.",
+              "evolution": "A punta rock e outras formas contemporâneas incorporaram produção de estúdio, guitarras elétricas e novos arranjos, mantendo vínculos com cantos, ritmos e danças comunitárias.",
+              "characteristics": "Padrões de tambores garífunas e síncopes combinados com baixo elétrico, guitarra, teclados, coros e produção moderna.",
+              "instruments": "Tambores garífunas, guitarra elétrica, baixo, teclados, bateria, maracas e vozes.",
+              "roots": "Punta tradicional, músicas afro-caribenhas, rock, reggae e música popular centro-americana."
+            },
+            "de": {
+              "name": "Zeitgenössische Punta",
+              "description": "Moderne Garifuna-Punta mit E-Gitarre, Bass, Keyboards und Popproduktion, die traditionelle Rhythmen bewahrt.",
+              "history": "Sie entstand im Austausch zwischen Garifuna-Musik und urbanen Popformaten. In Belize trugen Pen Cayetano und die Turtle Shell Band Ende der 1970er-Jahre zur elektrifizierten Form Punta Rock bei.",
+              "origin": "Belize sowie Garifuna-Gemeinschaften in Honduras und Mittelamerika; später Verbreitung in der Diaspora.",
+              "evolution": "Punta Rock und andere zeitgenössische Formen ergänzten Studioproduktion, E-Gitarren und neue Arrangements, blieben aber mit gemeinschaftlichen Liedern, Rhythmen und Tänzen verbunden.",
+              "characteristics": "Garifuna-Trommelrhythmen und Synkopen treffen auf E-Bass, Gitarre, Keyboards, Chöre und moderne Produktion.",
+              "instruments": "Garifuna-Trommeln, E-Gitarre, Bass, Keyboards, Schlagzeug, Maracas und Gesang.",
+              "roots": "Traditionelle Punta, afrokaribische Musik, Rock, Reggae und mittelamerikanische Popmusik."
+            }
+          }
         }
       ],
       "history": "La punta garífuna es una de las expresiones musicales y coreográficas más reconocidas del pueblo garífuna, comunidad afroindígena asentada en la costa caribeña de Belice, Guatemala, Honduras y Nicaragua. Sus raíces se relacionan con la historia de desplazamiento desde San Vicente hacia Centroamérica a fines del siglo XVIII y con la continuidad de lenguas, cantos, danzas y conocimientos comunitarios. La punta acompaña celebraciones, reuniones familiares, bodas y velorios.",
