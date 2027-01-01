@@ -12347,7 +12347,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Fundación BAT Colombia",
               "url": "https://www.fundacionbat.com.co/site2012/file/Documento/115567.Msicapalenquera.pdf"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Traditional mapalé",
+              "description": "A community form of Afro-Colombian mapalé, featuring percussion and dance in festive settings and local memory.",
+              "history": "Traditional mapalé is associated with Afro-descendant communities on Colombia’s Caribbean coast and with memories of work, celebration and cultural resistance. Oral traditions preserve different accounts of its early contexts and the origin of its name.",
+              "origin": "Colombia’s Caribbean coast, especially Palenquero communities and coastal towns.",
+              "evolution": "It has been passed on through community celebrations and entered folk ensembles and festivals. Communities retain their own musical and dance practices, which may differ from staged choreography.",
+              "characteristics": "Drums, handclaps, singing and vigorous dance; movement responds to rhythmic accents and group interaction.",
+              "instruments": "Tambor alegre, llamador, bass drum, handclaps and voices.",
+              "roots": "Afro-Colombian traditions, Palenquero memory, African percussion and community dance practices."
+            },
+            "it": {
+              "name": "Mapalé tradizionale",
+              "description": "Forma comunitaria del mapalé afrocolombiano, con percussioni e danza in contesti festivi e nella memoria locale.",
+              "history": "Il mapalé tradizionale è legato alle comunità afrodiscendenti della costa caraibica colombiana e alle memorie del lavoro, della festa e della resistenza culturale. La tradizione orale conserva racconti diversi sui suoi primi contesti e sull’origine del nome.",
+              "origin": "Costa caraibica colombiana, in particolare comunità palenqueras e centri costieri.",
+              "evolution": "Si è trasmesso nelle celebrazioni comunitarie ed è entrato nei repertori folcloristici e nei festival. Le comunità mantengono pratiche musicali e coreutiche proprie, talvolta diverse dalle coreografie sceniche.",
+              "characteristics": "Percussioni, battiti di mani, canto e danza vigorosa; i movimenti dialogano con gli accenti ritmici e con il gruppo.",
+              "instruments": "Tambor alegre, llamador, tambora, battiti di mani e voci.",
+              "roots": "Tradizioni afrocolombiane, memoria palenquera, percussioni africane e pratiche comunitarie di danza."
+            },
+            "fr": {
+              "name": "Mapalé traditionnel",
+              "description": "Pratique communautaire du mapalé afro-colombien, fondée sur les percussions et la danse dans les fêtes et la mémoire locale.",
+              "history": "Le mapalé traditionnel est associé aux communautés afrodescendantes de la côte caraïbe colombienne et aux mémoires du travail, de la célébration et de la résistance culturelle. La tradition orale conserve plusieurs récits sur ses premiers contextes et l’origine de son nom.",
+              "origin": "Côte caraïbe de la Colombie, notamment les communautés palenqueras et les localités côtières.",
+              "evolution": "Transmis lors des célébrations communautaires, il a rejoint les répertoires folkloriques et les festivals. Les communautés conservent leurs propres pratiques musicales et chorégraphiques, parfois différentes des versions scéniques.",
+              "characteristics": "Percussions, frappements de mains, chant et danse vigoureuse ; les mouvements dialoguent avec les accents rythmiques et le groupe.",
+              "instruments": "Tambor alegre, llamador, tambora, frappements de mains et voix.",
+              "roots": "Traditions afro-colombiennes, mémoire palenquera, percussions africaines et pratiques communautaires de danse."
+            },
+            "pt-BR": {
+              "name": "Mapalé tradicional",
+              "description": "Prática comunitária do mapalé afro-colombiano, com percussão e dança em festas e na memória local.",
+              "history": "O mapalé tradicional está ligado às comunidades afrodescendentes da costa caribenha colombiana e às memórias do trabalho, da celebração e da resistência cultural. A tradição oral preserva diferentes relatos sobre seus primeiros contextos e a origem do nome.",
+              "origin": "Costa caribenha da Colômbia, especialmente comunidades palenqueras e povoados costeiros.",
+              "evolution": "Foi transmitido em celebrações comunitárias e passou a integrar repertórios folclóricos e festivais. As comunidades mantêm práticas próprias de música e dança, que podem diferir das coreografias de palco.",
+              "characteristics": "Percussão, palmas, canto e dança vigorosa; os movimentos dialogam com os acentos rítmicos e com o grupo.",
+              "instruments": "Tambor alegre, llamador, tambora, palmas e vozes.",
+              "roots": "Tradições afro-colombianas, memória palenquera, percussão africana e práticas comunitárias de dança."
+            },
+            "de": {
+              "name": "Traditioneller Mapalé",
+              "description": "Gemeinschaftliche Form des afro-kolumbianischen Mapalé mit Perkussion und Tanz bei Festen und in der lokalen Erinnerung.",
+              "history": "Der traditionelle Mapalé ist mit afro-kolumbianischen Gemeinschaften an der Karibikküste sowie mit Erinnerungen an Arbeit, Feiern und kulturellen Widerstand verbunden. Mündliche Überlieferungen bewahren unterschiedliche Erzählungen über frühe Aufführungskontexte und die Herkunft des Namens.",
+              "origin": "Kolumbiens Karibikküste, besonders Palenquero-Gemeinschaften und Küstenorte.",
+              "evolution": "Er wurde bei Gemeinschaftsfesten weitergegeben und gelangte in Folkloregruppen und Festivals. Die Gemeinden bewahren eigene Musik- und Tanzformen, die sich von Bühnenchoreografien unterscheiden können.",
+              "characteristics": "Trommelrhythmen, Händeklatschen, Gesang und kraftvoller Tanz; die Bewegungen reagieren auf rhythmische Akzente und die Gruppe.",
+              "instruments": "Tambor alegre, llamador, Basstrommel, Händeklatschen und Stimmen.",
+              "roots": "Afro-kolumbianische Traditionen, Palenquero-Erinnerung, afrikanische Perkussion und gemeinschaftliche Tanzpraktiken."
+            }
+          }
         },
         {
           "id": "mapale-escenico",
@@ -12554,7 +12606,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Fundación BAT Colombia",
               "url": "https://www.fundacionbat.com.co/site2012/file/Documento/115567.Msicapalenquera.pdf"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Chalupa",
+              "description": "A faster, festive form of bullerengue, with call-and-response singing and percussion patterns that encourage dancing.",
+              "history": "Chalupa is a lively form of bullerengue performed at community celebrations and dances. Its quicker pulse allows more energetic movement and alternation between short verses, choruses and drum breaks.",
+              "origin": "Colombia’s Caribbean region, especially Afro-descendant communities in Bolívar, Córdoba and Urabá.",
+              "evolution": "Chalupa has spread through bullerengue groups, cantadoras and regional festivals. Contemporary stage arrangements have expanded, while call-and-response remains essential.",
+              "characteristics": "Lively tempo, short vocal phrases, repeated chorus, tambor alegre breaks and circle or partner dancing.",
+              "instruments": "Tambor alegre, llamador, handclaps, voices and, in some ensembles, tambora.",
+              "roots": "Traditional bullerengue, Afro-Colombian responsorial singing and community festive practices."
+            },
+            "it": {
+              "name": "Chalupa",
+              "description": "Variante più rapida e festosa del bullerengue, con canto responsoriale e ritmi di percussione che favoriscono la danza.",
+              "history": "La chalupa è una forma vivace del bullerengue che accompagna feste e danze comunitarie. Il ritmo più rapido consente movimenti energici e l’alternanza tra versi brevi, cori e interventi del tamburo.",
+              "origin": "Regione caraibica colombiana, soprattutto comunità afrodiscendenti di Bolívar, Córdoba e Urabá.",
+              "evolution": "Si è diffusa attraverso gruppi di bullerengue, cantadoras e festival regionali. Gli arrangiamenti contemporanei si sono ampliati, ma il dialogo tra voce solista e coro resta essenziale.",
+              "characteristics": "Tempo vivace, frasi vocali brevi, coro ripetuto, interventi del tambor alegre e danza in cerchio o in coppia.",
+              "instruments": "Tambor alegre, llamador, battiti di mani, voci e, in alcuni gruppi, tambora.",
+              "roots": "Bullerengue tradizionale, canto responsoriale afrocolombiano e pratiche festive comunitarie."
+            },
+            "fr": {
+              "name": "Chalupa",
+              "description": "Variante plus rapide et festive du bullerengue, avec chant responsorial et rythmes de percussion propices à la danse.",
+              "history": "La chalupa est une forme vive du bullerengue qui accompagne les fêtes et les danses communautaires. Son rythme plus rapide favorise les mouvements énergiques et l’alternance entre couplets brefs, refrains et interventions du tambour.",
+              "origin": "Région caraïbe de la Colombie, notamment les communautés afrodescendantes de Bolívar, Córdoba et Urabá.",
+              "evolution": "Elle s’est diffusée grâce aux groupes de bullerengue, aux cantadoras et aux festivals régionaux. Les arrangements contemporains se sont élargis, mais le dialogue entre soliste et chœur reste essentiel.",
+              "characteristics": "Tempo vif, phrases vocales courtes, refrain répétitif, interventions du tambor alegre et danse en cercle ou en couple.",
+              "instruments": "Tambor alegre, llamador, frappements de mains, voix et, selon l’ensemble, tambora.",
+              "roots": "Bullerengue traditionnel, chant responsorial afro-colombien et pratiques festives communautaires."
+            },
+            "pt-BR": {
+              "name": "Chalupa",
+              "description": "Variante mais rápida e festiva do bullerengue, com canto responsorial e padrões de percussão que favorecem a dança.",
+              "history": "A chalupa é uma forma vivaz do bullerengue que acompanha festas e danças comunitárias. Seu ritmo mais rápido permite movimentos mais intensos e alternância entre versos curtos, refrões e repiques do tambor.",
+              "origin": "Região caribenha da Colômbia, especialmente comunidades afrodescendentes de Bolívar, Córdoba e Urabá.",
+              "evolution": "A chalupa se difundiu por meio de grupos de bullerengue, cantadoras e festivais regionais. Os arranjos contemporâneos se ampliaram, mas o chamado e resposta continuam essenciais.",
+              "characteristics": "Andamento vivo, frases vocais curtas, refrão repetitivo, repiques do tambor alegre e dança em roda ou em pares.",
+              "instruments": "Tambor alegre, llamador, palmas, vozes e, conforme o conjunto, tambora.",
+              "roots": "Bullerengue tradicional, canto responsorial afro-colombiano e práticas festivas comunitárias."
+            },
+            "de": {
+              "name": "Chalupa",
+              "description": "Eine schnellere, festliche Form des Bullerengue mit Wechselgesang und Perkussionsmustern, die zum Tanzen einladen.",
+              "history": "Chalupa ist eine lebhafte Form des Bullerengue, die Gemeinschaftsfeste und Tänze begleitet. Das schnellere Tempo ermöglicht energische Bewegungen und den Wechsel zwischen kurzen Strophen, Refrains und Trommelakzenten.",
+              "origin": "Kolumbiens Karibikregion, besonders afrodescendente Gemeinschaften in Bolívar, Córdoba und Urabá.",
+              "evolution": "Chalupa verbreitete sich durch Bullerengue-Gruppen, Cantadoras und regionale Festivals. Zeitgenössische Bühnenarrangements wurden erweitert, doch Wechselgesang bleibt wesentlich.",
+              "characteristics": "Lebhaftes Tempo, kurze Gesangsphrasen, wiederkehrender Refrain, Trommelbreaks und Kreis- oder Paartanz.",
+              "instruments": "Tambor alegre, llamador, Händeklatschen, Stimmen und je nach Ensemble Tambora.",
+              "roots": "Traditioneller Bullerengue, afro-kolumbianischer Wechselgesang und gemeinschaftliche Festpraktiken."
+            }
+          }
         },
         {
           "id": "fandango-de-lengua",
