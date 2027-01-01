@@ -11719,6 +11719,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Canción del repertorio de méringues carnavalesques del carnaval haitiano 2017.",
               "sourceUrl": "https://www.youtube.com/watch?v=EoXuRTKSpbY",
               "language": "ht"
+            },
+            {
+              "title": "Rèv – Ayiti Nan Rèv (Kanaval 2020)",
+              "artist": "Ayiti Nan Rèv",
+              "channel": "HMI Gaye",
+              "youtubeId": "JXOwnYMyuAc",
+              "source": "Canción publicada para el Carnaval haitiano de 2020; la descripción la identifica como meringue carnavalesque.",
+              "sourceUrl": "https://www.youtube.com/watch?v=JXOwnYMyuAc",
+              "language": "ht"
             }
           ],
           "curationStatus": "curated",
