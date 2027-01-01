@@ -16074,15 +16074,6 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Videoclipe del canal oficial de Lia de Itamaracá, identificada como Rainha da Ciranda.",
               "sourceUrl": "https://www.youtube.com/watch?v=8QIYLKAUmKA",
               "language": "pt"
-            },
-            {
-              "title": "Ciranda de Lia",
-              "artist": "Lia de Itamaracá",
-              "channel": "Blue Tape Media",
-              "youtubeId": "o1rTUnZSW18",
-              "source": "Videoclip documentado de la artista tradicional de la Isla de Itamaracá.",
-              "sourceUrl": "https://www.youtube.com/watch?v=o1rTUnZSW18",
-              "language": "pt"
             }
           ],
           "curationStatus": "curated",
@@ -16118,6 +16109,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Video filmado en la playa de Jaguaribe, donde Lia nació y vive, con música y rueda de ciranda.",
               "sourceUrl": "https://www.youtube.com/watch?v=o1rTUnZSWl8",
               "language": "pt-BR"
+            },
+            {
+              "title": "Ciranda de Lia",
+              "artist": "Lia de Itamaracá",
+              "channel": "Blue Tape Media",
+              "youtubeId": "o1rTUnZSW18",
+              "source": "Videoclip filmado na praia do Jaguaribe, lugar de origem y residencia de Lia de Itamaracá; incluye repertorio de ciranda vinculado a la playa.",
+              "sourceUrl": "https://www.youtube.com/watch?v=o1rTUnZSW18",
+              "language": "pt"
             }
           ],
           "curationStatus": "curated",
