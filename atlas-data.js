@@ -14372,6 +14372,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Guía educativa de música argentina identifica expresamente la obra como cueca tradicional de Argentina.",
               "sourceUrl": "https://www.youtube.com/watch?v=xNN7OZq1wv0",
               "language": "es"
+            },
+            {
+              "title": "Calle Angosta (Official Audio)",
+              "artist": "Los Chalchaleros",
+              "channel": "Los Chalchaleros · Official Artist Channel",
+              "youtubeId": "0fqjTjSmJ-M",
+              "source": "Audio oficial del grupo; Calle Angosta está documentada como cueca tradicional argentina de San Luis.",
+              "sourceUrl": "https://www.youtube.com/watch?v=0fqjTjSmJ-M",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
