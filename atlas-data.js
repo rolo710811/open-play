@@ -11511,6 +11511,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Audio distribuido por CDBaby; álbum Ce La Ou Ye, sello Mini Records, 2010. El grupo Shleu-Shleu es identificado históricamente como pionero del mini-jazz haitiano.",
               "sourceUrl": "https://www.youtube.com/watch?v=C12jiEigo2s",
               "language": "fr"
+            },
+            {
+              "title": "Haiti",
+              "artist": "Les Shleu Shleu",
+              "channel": "CDBaby / publicación automática de YouTube",
+              "youtubeId": "gGQnMO99ZBE",
+              "source": "Audio distribuido por CDBaby; álbum Ce La Ou Ye, Mini Records, 2010. Les Shleu-Shleu son una de las formaciones fundacionales del mini-djaz haitiano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=gGQnMO99ZBE",
+              "language": "fr"
             }
           ],
           "curationStatus": "curated",
