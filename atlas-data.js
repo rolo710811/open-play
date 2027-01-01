@@ -13952,6 +13952,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Registro de cueca tradicional chilena.",
               "sourceUrl": "https://www.youtube.com/watch?v=Xz6PJTGA-i8",
               "language": "es"
+            },
+            {
+              "title": "Los Lagos de Chile",
+              "artist": "Conjunto Tierra Chilena y Petronila Orellana",
+              "channel": "YouTube · The Orchard",
+              "youtubeId": "c--hV3Cg54M",
+              "source": "Audio distribuido por The Orchard; clasificado como cueca y grabación de Petronila Orellana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=c--hV3Cg54M",
+              "language": "es"
+            },
+            {
+              "title": "La Consentida",
+              "artist": "Jaime Atria",
+              "channel": "YouTube",
+              "youtubeId": "660flk1hiDM",
+              "source": "Recurso educativo chileno identifica la obra como cueca de Jaime Atria (1961).",
+              "sourceUrl": "https://www.youtube.com/watch?v=660flk1hiDM",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -14021,6 +14039,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "5VjqlOB0plg",
               "source": "Interpretación de una cueca argentina compuesta por el salteño Cuchi Leguizamón.",
               "sourceUrl": "https://www.youtube.com/watch?v=5VjqlOB0plg",
+              "language": "es"
+            },
+            {
+              "title": "Calle Angosta",
+              "artist": "Tradicional argentina",
+              "channel": "YouTube · recurso educativo",
+              "youtubeId": "xNN7OZq1wv0",
+              "source": "Guía educativa de música argentina identifica expresamente la obra como cueca tradicional de Argentina.",
+              "sourceUrl": "https://www.youtube.com/watch?v=xNN7OZq1wv0",
               "language": "es"
             }
           ],
