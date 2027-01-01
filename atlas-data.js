@@ -14447,6 +14447,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Presentación en el Festival Nacional del Chamamé Federal, Entre Ríos.",
               "sourceUrl": "https://www.youtube.com/watch?v=VLgvGGlAIa4",
               "language": "es"
+            },
+            {
+              "title": "María va",
+              "artist": "Antonio Tarragó Ros",
+              "channel": "Antonio Tarragó Ros · Official Artist Channel",
+              "youtubeId": "lDwdHqK6Rq4",
+              "source": "Publicación del canal oficial del artista, identificada expresamente como Chamamé Canción (1986).",
+              "sourceUrl": "https://www.youtube.com/watch?v=lDwdHqK6Rq4",
+              "language": "es"
+            },
+            {
+              "title": "Serenatero Entrerriano",
+              "artist": "Marcos Pereyra",
+              "channel": "ESTUDIOS RIO DIAMANTE",
+              "youtubeId": "w8GUBSA3nWI",
+              "source": "La descripción identifica la pieza como chamamé canción de Antonio Tarragó Ros y Orlando Vera.",
+              "sourceUrl": "https://www.youtube.com/watch?v=w8GUBSA3nWI",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
