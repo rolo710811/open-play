@@ -12628,6 +12628,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Demostración de la gaita de tambora del sur del Lago de Maracaibo.",
               "sourceUrl": "https://www.youtube.com/watch?v=epXIv04yCk8",
               "language": "es"
+            },
+            {
+              "title": "Esta es la Gaita",
+              "artist": "Un Solo Pueblo / Francisco Pacheco",
+              "channel": "PayolitiK",
+              "youtubeId": "FJCdpBEH4XU",
+              "source": "Interpretación identificada expresamente como gaita de tambora zuliana; agrupación Un Solo Pueblo.",
+              "sourceUrl": "https://www.youtube.com/watch?v=FJCdpBEH4XU",
+              "language": "es"
+            },
+            {
+              "title": "A San Benito",
+              "artist": "Francisco Pacheco",
+              "channel": "PayolitiK",
+              "youtubeId": "Lz8BaPesueM",
+              "source": "Interpretación identificada expresamente como gaita de tambora zuliana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Lz8BaPesueM",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
