@@ -12264,6 +12264,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=e3uwekDGczA",
               "language": "es",
               "artist": "Pabla Flores"
+            },
+            {
+              "title": "Pal' lereo Pabla pa la cuña yaya",
+              "artist": "Bulla y Tambó",
+              "channel": "Jhonny Rentería Martínez",
+              "youtubeId": "n15sOh3gkaU",
+              "source": "Video publicado por el canal del autor; la ficha del EP identifica la pieza como bullerengue sentao.",
+              "sourceUrl": "https://www.youtube.com/watch?v=n15sOh3gkaU",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
