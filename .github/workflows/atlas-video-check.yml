@@ -36,17 +36,26 @@ jobs:
           for (const genre of data.genres || []) {
             const entries = [...(genre.subgenres || []), ...(genre.relatedStyles || [])];
             for (const entry of entries) {
-              for (const track of entry.videos || []) {
-                if (!track.youtubeId) continue;
-                const id = track.youtubeId.trim();
-                if (!grouped.has(id)) grouped.set(id, []);
-                grouped.get(id).push({
-                  genre: genre.name,
-                  section: entry.name,
-                  title: track.title,
-                  artist: track.artist,
-                  sourceUrl: track.sourceUrl || ''
-                });
+              const playlists = [
+                { name: entry.name, videos: entry.videos || [] },
+                ...(entry.variants || []).map(variant => ({
+                  name: entry.name + ' · ' + (variant.name || 'Variante'),
+                  videos: variant.videos || []
+                }))
+              ];
+              for (const playlist of playlists) {
+                for (const track of playlist.videos) {
+                  if (!track.youtubeId) continue;
+                  const id = track.youtubeId.trim();
+                  if (!grouped.has(id)) grouped.set(id, []);
+                  grouped.get(id).push({
+                    genre: genre.name,
+                    section: playlist.name,
+                    title: track.title,
+                    artist: track.artist,
+                    sourceUrl: track.sourceUrl || ''
+                  });
+                }
               }
             }
           }
@@ -153,7 +162,9 @@ jobs:
             checkedAt: new Date().toISOString(),
             records: (data.genres || []).reduce((sum, genre) =>
               sum + [...(genre.subgenres || []), ...(genre.relatedStyles || [])]
-                .reduce((n, entry) => n + (entry.videos || []).length, 0), 0),
+                .reduce((n, entry) => n + (entry.videos || []).length +
+                  (entry.variants || []).reduce((variantTotal, variant) =>
+                    variantTotal + (variant.videos || []).length, 0), 0), 0),
             uniqueVideos: videos.length,
             passed: results.length - failed.length,
             failed: failed.length,
