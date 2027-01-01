@@ -14094,6 +14094,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Presentación de Saya Afroboliviana en el festival Suma Qamaña.",
               "sourceUrl": "https://www.youtube.com/watch?v=qNa4TUgNDAA",
               "language": "en"
+            },
+            {
+              "title": "Saya Afroboliviana – Mauchi (Carnaval Afro de Arica)",
+              "artist": "Asociación Afroboliviana Mauchi",
+              "channel": "indigeno9 Gianni Pais Becher",
+              "youtubeId": "W_f5Bb7M7tw",
+              "source": "Registro de la asociación afroboliviana Mauchi; la descripción identifica la interpretación como saya afroboliviana tradicional de los Yungas.",
+              "sourceUrl": "https://www.youtube.com/watch?v=W_f5Bb7M7tw",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -14128,6 +14137,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "AmTow9rbSaQ",
               "source": "Grabación identificada por el artista como saya afroboliviana contemporánea.",
               "sourceUrl": "https://www.youtube.com/watch?v=AmTow9rbSaQ",
+              "language": "es"
+            },
+            {
+              "title": "Ritmo Caliente (Afro Saya)",
+              "artist": "Yareta",
+              "channel": "AYNI Studios",
+              "youtubeId": "sLrKLGjD9Zc",
+              "source": "Videoclip del grupo Yareta de Cochabamba; la publicación identifica la propuesta como Afro Saya.",
+              "sourceUrl": "https://www.youtube.com/watch?v=sLrKLGjD9Zc",
               "language": "es"
             }
           ],
