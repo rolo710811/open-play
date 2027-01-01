@@ -14649,6 +14649,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Presentación del sencillo contemporáneo de Andrea Valobra, descrito como guarania.",
               "sourceUrl": "https://www.youtube.com/watch?v=_XMokK5qBz4",
               "language": "es"
+            },
+            {
+              "title": "Recuerdo de Ypacaraí – Ecos de una Guarania",
+              "artist": "Menchi Barriocanal, Chirola Ruiz Díaz, Tierra Adentro, Juan Cancio Barreto y otros",
+              "channel": "Ecos de una Guarania",
+              "youtubeId": "ogTKlFiLC98",
+              "source": "Producción contemporánea con nuevos intérpretes y arreglos; la publicación la identifica como versión de una guarania clásica paraguaya.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ogTKlFiLC98",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
