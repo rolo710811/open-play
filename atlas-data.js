@@ -14234,7 +14234,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
               "url": "https://www.memoriachilena.gob.cl/602/w3-article-93131.html"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Chilean cueca",
+              "description": "Chile’s national form of cueca, with regional singing and dance styles sharing the handkerchief courtship dance.",
+              "history": "Chilean cueca consolidated in the nineteenth century as a partner dance in salons, chinganas and popular venues. Its history is linked to zamacueca and exchanges among Peru, Chile and Bolivia. It became Chile’s national dance in 1979.",
+              "origin": "Chile, with regional forms throughout the country.",
+              "evolution": "It developed into urban, larga, nortina, chilota and brava forms while retaining shared choreographic and musical elements.",
+              "characteristics": "A partner dance with handkerchiefs, turns, escobillado and zapateo; strophic singing and regional accompaniment.",
+              "instruments": "Guitar, harp, pandero, piano, accordion, double bass and voices, depending on the region.",
+              "roots": "Zamacueca, Creole traditions, Afro-American and Arab-Andalusian influences."
+            },
+            "it": {
+              "name": "Cueca cilena",
+              "description": "Forma nazionale cilena della cueca, con stili regionali di canto e danza che condividono il corteggiamento con il fazzoletto.",
+              "history": "La cueca cilena si consolidò nel XIX secolo come danza di coppia nei salotti, nelle chinganas e negli spazi popolari. È legata alla zamacueca e agli scambi musicali tra Perù, Cile e Bolivia. Nel 1979 fu dichiarata danza nazionale del Cile.",
+              "origin": "Cile, con varianti regionali in tutto il territorio.",
+              "evolution": "Si è sviluppata nelle forme urbana, larga, nortina, chilota e brava, mantenendo elementi coreografici e musicali comuni.",
+              "characteristics": "Danza di coppia con fazzoletto, giri, escobillado e zapateo; canto strofico e accompagnamento regionale.",
+              "instruments": "Chitarra, arpa, pandero, pianoforte, fisarmonica, contrabbasso e voci, secondo la regione.",
+              "roots": "Zamacueca, tradizioni creole, influenze afroamericane e arabo-andaluse."
+            },
+            "fr": {
+              "name": "Cueca chilienne",
+              "description": "Forme nationale chilienne de la cueca, avec des styles régionaux de chant et de danse partageant le jeu de séduction au mouchoir.",
+              "history": "La cueca chilienne s’est consolidée au XIXe siècle comme danse de couple dans les salons, les chinganas et les lieux populaires. Elle est liée à la zamacueca et aux échanges entre le Pérou, le Chili et la Bolivie. Elle est devenue la danse nationale du Chili en 1979.",
+              "origin": "Chili, avec des variantes régionales dans tout le pays.",
+              "evolution": "Elle a évolué en cueca urbaine, larga, nortina, chilota et brava, tout en conservant des éléments chorégraphiques et musicaux communs.",
+              "characteristics": "Danse de couple avec mouchoir, tours, escobillado et zapateo ; chant strophique et accompagnement régional.",
+              "instruments": "Guitare, harpe, pandero, piano, accordéon, contrebasse et voix selon la région.",
+              "roots": "Zamacueca, traditions créoles, influences afro-américaines et arabo-andalouses."
+            },
+            "pt-BR": {
+              "name": "Cueca chilena",
+              "description": "Forma nacional chilena da cueca, com estilos regionais de canto e dança que compartilham o cortejo com lenço.",
+              "history": "A cueca chilena se consolidou no século XIX como dança de casal em salões, chinganas e espaços populares. Está ligada à zamacueca e às trocas musicais entre Peru, Chile e Bolívia. Foi declarada dança nacional do Chile em 1979.",
+              "origin": "Chile, com variantes regionais em todo o território.",
+              "evolution": "Desenvolveu-se nas formas urbana, larga, nortina, chilota e brava, mantendo elementos comuns de coreografia e estrutura musical.",
+              "characteristics": "Dança de casal com lenço, voltas, escobillado e zapateo; canto estrófico e acompanhamento regional.",
+              "instruments": "Violão, harpa, pandero, piano, acordeão, contrabaixo e vozes, conforme a região.",
+              "roots": "Zamacueca, tradições crioulas, influências afro-americanas e árabe-andaluzas."
+            },
+            "de": {
+              "name": "Chilenische Cueca",
+              "description": "Chiles nationale Form der Cueca mit regionalen Gesangs- und Tanzstilen, die den Werbetanz mit dem Taschentuch teilen.",
+              "history": "Die chilenische Cueca festigte sich im 19. Jahrhundert als Paartanz in Salons, Chinganas und volkstümlichen Räumen. Sie steht mit der Zamacueca und dem musikalischen Austausch zwischen Peru, Chile und Bolivien in Verbindung. 1979 wurde sie zum Nationaltanz Chiles erklärt.",
+              "origin": "Chile, mit regionalen Formen im ganzen Land.",
+              "evolution": "Sie entwickelte sich zu urbaner Cueca, Cueca larga, nortina, chilota und brava und bewahrte gemeinsame choreografische und musikalische Elemente.",
+              "characteristics": "Paartanz mit Taschentuch, Drehungen, Escobillado und Zapateo; strophischer Gesang und regionale Begleitung.",
+              "instruments": "Gitarre, Harfe, Pandero, Klavier, Akkordeon, Kontrabass und Gesang je nach Region.",
+              "roots": "Zamacueca, kreolische Traditionen sowie afroamerikanische und arabisch-andalusische Einflüsse."
+            }
+          }
         },
         {
           "id": "cueca-boliviana",
