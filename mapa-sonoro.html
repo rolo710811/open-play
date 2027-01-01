@@ -285,6 +285,7 @@ function drawGraph(list){
 }
 $("atlas-back-overview")?.addEventListener("click",()=>{family="all";$("atlas-search").value="";render();graphReset()});
 function render(){
+ const localize=x=>x?.translations?.[lang]||{};
  const q=$("atlas-search").value.trim().toLocaleLowerCase(),region=$("region-filter").value;
  const list=genres.filter(g=>(region==="all"||g.region===region)&&(!q||[g.name,g.family,g.region,...g.countries,g.origin,g.roots,g.instruments].join(" ").toLocaleLowerCase().includes(q))&&(family==="all"||(mode==="family"?g.family===family:g.countries.includes(family))));
  renderGeoMap(list);
@@ -299,7 +300,6 @@ function render(){
    $("atlas-cards").innerHTML=families.map(fam=>'<button class="atlas-card" type="button" data-family="'+fam.replace(/"/g,"&quot;")+'"><strong>'+fam+'</strong><small>'+genres.filter(x=>x.family===fam).length+' géneros · entrar en la familia →</small></button>').join("");
    $("atlas-cards").querySelectorAll("[data-family]").forEach(b=>b.addEventListener("click",()=>{family=b.dataset.family;render();graphReset()}));
  }else if(g&&list.some(x=>x.id===active)){
-   const localize=x=>x?.translations?.[lang]||{};
    const gt=localize(g),gName=gt.name||g.name,gOrigin=gt.origin||g.origin,gRoots=gt.roots||g.roots,gInstruments=gt.instruments||g.instruments;
    const familyName=familyTranslations[lang]?.[g.family]||g.family;
    const countryNames=g.countries.map(c=>countryTranslations[lang]?.[c]||c);
