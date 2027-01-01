@@ -11395,6 +11395,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Presentación en vivo identificada por el canal Plena Brava como plena puertorriqueña.",
               "sourceUrl": "https://www.youtube.com/watch?v=uPljZ7SvMVU",
               "language": "es"
+            },
+            {
+              "title": "Mi Plena",
+              "artist": "Plena Libre",
+              "channel": "Plena Libre — canal oficial",
+              "youtubeId": "MpKfj7rEocU",
+              "source": "Sencillo publicado por el canal oficial de Plena Libre; cantado por Víctor Vélez, composición de Gary Núñez.",
+              "sourceUrl": "https://www.youtube.com/watch?v=MpKfj7rEocU",
+              "language": "es"
+            },
+            {
+              "title": "Rayo de Sol",
+              "artist": "Los Pleneros de la Cresta",
+              "channel": "Los Pleneros de la Cresta — canal oficial",
+              "youtubeId": "4IE1RBhHI3s",
+              "source": "El canal oficial identifica expresamente la interpretación como plena puertorriqueña contemporánea.",
+              "sourceUrl": "https://www.youtube.com/watch?v=4IE1RBhHI3s",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
