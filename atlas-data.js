@@ -12080,6 +12080,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Registro de la agrupación profesional Changüí de Guantánamo durante el festival nacional en 2007.",
               "sourceUrl": "https://www.youtube.com/watch?v=lboz0Tkz0gc",
               "language": "en"
+            },
+            {
+              "title": "Hay un no sé qué",
+              "artist": "Changüí de Guantánamo con Elito Revé y cantantes de Orquesta Revé",
+              "channel": "International Timba Conspiracy",
+              "youtubeId": "Ohc_3nbGY_4",
+              "source": "Registro de Cubavisión; la descripción identifica la actuación del grupo Changüí de Guantánamo con Elito Revé.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Ohc_3nbGY_4",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
