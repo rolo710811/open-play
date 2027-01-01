@@ -12484,6 +12484,33 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Interpretación de chalupa bullerenguera por el grupo Tonada.",
               "sourceUrl": "https://www.youtube.com/watch?v=NNXxk55YH3A",
               "language": "es"
+            },
+            {
+              "title": "Las Penas Alegres (bullerengue chalupiao)",
+              "artist": "Petrona Martínez",
+              "channel": "YouTube · CDBaby",
+              "youtubeId": "rZF92ZGjNzA",
+              "source": "Audio oficial distribuido por CDBaby; el título y metadatos identifican bullerengue chalupiao.",
+              "sourceUrl": "https://www.youtube.com/watch?v=rZF92ZGjNzA",
+              "language": "es"
+            },
+            {
+              "title": "El Congo No Va A Mi Rosa (chalupa)",
+              "artist": "Petrona Martínez",
+              "channel": "YouTube · CDBaby",
+              "youtubeId": "-3vXmvt1FSo",
+              "source": "Audio oficial distribuido por CDBaby; identificado expresamente como chalupa.",
+              "sourceUrl": "https://www.youtube.com/watch?v=-3vXmvt1FSo",
+              "language": "es"
+            },
+            {
+              "title": "El Niño Roncón (Bullerengue Chalupiao)",
+              "artist": "Petrona Martínez y Susana Baca",
+              "channel": "Chaco World Music",
+              "youtubeId": "JujnGg7EKdY",
+              "source": "Videoclip del canal oficial Chaco World Music; créditos identifican bullerengue chalupiao.",
+              "sourceUrl": "https://www.youtube.com/watch?v=JujnGg7EKdY",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
