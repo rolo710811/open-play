@@ -15223,15 +15223,6 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "pt-BR"
             },
             {
-              "title": "Ijexá",
-              "artist": "Clara Nunes",
-              "channel": "Registro musical",
-              "youtubeId": "zGusU1wWTUc",
-              "source": "Grabación citada en estudio académico sobre el ritmo ijexá y su presencia en la música popular brasileña.",
-              "sourceUrl": "https://www.youtube.com/watch?v=zGusU1wWTUc",
-              "language": "pt"
-            },
-            {
               "title": "Filhos de Gandhy (Ao Vivo na Escola Politécnica da USP, 1973)",
               "artist": "Gilberto Gil",
               "channel": "Registro histórico",
@@ -15247,6 +15238,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "HzaxfBN8-ZE",
               "source": "Fragmento del documental Tempo Rei publicado por el canal oficial de Gilberto Gil; la canción fue compuesta en homenaje al afoxé Filhos de Gandhy y está vinculada al ijexá.",
               "sourceUrl": "https://www.youtube.com/watch?v=HzaxfBN8-ZE",
+              "language": "pt"
+            },
+            {
+              "title": "Ijexá",
+              "artist": "Clara Nunes",
+              "channel": "ClaraNunesVEVO",
+              "youtubeId": "J3TW7zpwS3A",
+              "source": "Videoclip oficial verificado de Clara Nunes; el título identifica el ritmo ijexá.",
+              "sourceUrl": "https://www.youtube.com/watch?v=J3TW7zpwS3A",
+              "language": "pt"
+            },
+            {
+              "title": "Ijexá (Filhos de Gandhy)",
+              "artist": "Clara Nunes",
+              "channel": "YouTube · Universal Music Group",
+              "youtubeId": "VLybzYhvaJg",
+              "source": "Audio distribuido por Universal Music Group; metadatos identifican el tema y el ritmo ijexá.",
+              "sourceUrl": "https://www.youtube.com/watch?v=VLybzYhvaJg",
               "language": "pt"
             }
           ],
