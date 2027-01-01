@@ -8688,6 +8688,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Registro audiovisual de una llamada de candombe en Montevideo.",
               "sourceUrl": "https://www.youtube.com/watch?v=NjokmvxGPkA",
               "language": "es"
+            },
+            {
+              "title": "Llamadas a ritmo de candombe en Uruguay",
+              "artist": "Comparsas de candombe",
+              "channel": "AFP Español",
+              "youtubeId": "zaKlfKWykYs",
+              "source": "Reportaje AFP sobre el desfile de Llamadas y su expresión musical afro-uruguaya",
+              "sourceUrl": "https://www.youtube.com/watch?v=zaKlfKWykYs",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -10951,6 +10960,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "0TB_Qno5lfQ",
               "source": "Smithsonian Folkways Recordings · ¡Arriba Suena Marimba! (2006)",
               "sourceUrl": "https://www.youtube.com/watch?v=0TB_Qno5lfQ",
+              "language": "es"
+            },
+            {
+              "title": "Mirando — Live at Smithsonian Folklife Festival 2009",
+              "artist": "Cantadoras del Pacífico",
+              "channel": "Smithsonian Folkways",
+              "youtubeId": "a4Twz5Vigxk",
+              "source": "Smithsonian Folkways identifica la pieza como currulao con marimba y tambores",
+              "sourceUrl": "https://www.youtube.com/watch?v=a4Twz5Vigxk",
               "language": "es"
             }
           ],
