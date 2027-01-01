@@ -14740,6 +14740,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Selección de frevos de bloco interpretados por Bloco da Saudade.",
               "sourceUrl": "https://www.youtube.com/watch?v=jre2nzziqyU",
               "language": "pt-BR"
+            },
+            {
+              "title": "Madeira Que Cupim Não Rói",
+              "artist": "Letícia Bastos",
+              "channel": "Letícia Bastos",
+              "youtubeId": "uoFMUqLQOHY",
+              "source": "Clipe oficial; releitura de frevo de bloco de Capiba, hino do Bloco Madeira do Rosarinho.",
+              "sourceUrl": "https://www.youtube.com/watch?v=uoFMUqLQOHY",
+              "language": "pt"
+            },
+            {
+              "title": "Madeira que cupim não rói (1963)",
+              "artist": "Bloco Mocambinho na Folia",
+              "channel": "Registro de repertorio histórico",
+              "youtubeId": "SG5X0aTuaOY",
+              "source": "Grabación histórica citada en material didáctico de frevo como versión de frevo de bloco.",
+              "sourceUrl": "https://www.youtube.com/watch?v=SG5X0aTuaOY",
+              "language": "pt"
             }
           ],
           "curationStatus": "curated",
