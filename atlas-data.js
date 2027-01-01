@@ -12173,6 +12173,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Propuesta escénica y coreográfica de danza mapalé colombiana.",
               "sourceUrl": "https://www.youtube.com/watch?v=8Q9NjMAZ0lA",
               "language": "es"
+            },
+            {
+              "title": "Mapalé — Agrupación Artística Danzar",
+              "artist": "Agrupación Artística Danzar",
+              "channel": "Folk Dances Around the World",
+              "youtubeId": "mJg-IpblfXc",
+              "source": "Interpretación escénica de danza folclórica del Caribe colombiano, presentada por una agrupación de Cali.",
+              "sourceUrl": "https://www.youtube.com/watch?v=mJg-IpblfXc",
+              "language": "es"
+            },
+            {
+              "title": "Mapalé — Ballet Folclórico Nacional Jaime Orozco",
+              "artist": "Ballet Folclórico Nacional de Jaime Orozco",
+              "channel": "Folk Dances Around the World",
+              "youtubeId": "zUu11AUIB3o",
+              "source": "Interpretación escénica del mapalé colombiano por compañía folclórica de Bogotá.",
+              "sourceUrl": "https://www.youtube.com/watch?v=zUu11AUIB3o",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
