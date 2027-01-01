@@ -10916,6 +10916,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Pista oficial del repertorio de marimba del Pacífico colombiano; álbum Smithsonian Folkways.",
               "sourceUrl": "https://www.youtube.com/watch?v=gqtP7_vG6tY",
               "language": "es"
+            },
+            {
+              "title": "Oí, ve (Listen, Look)",
+              "artist": "Grupo Naidy",
+              "channel": "The Orchard Enterprises",
+              "youtubeId": "0TB_Qno5lfQ",
+              "source": "Smithsonian Folkways Recordings · ¡Arriba Suena Marimba! (2006)",
+              "sourceUrl": "https://www.youtube.com/watch?v=0TB_Qno5lfQ",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
