@@ -13252,6 +13252,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Videoclip con copyright de Great Belize Productions; PBS identifica la canción y el álbum Keimoun como ejemplo representativo de Punta Rock.",
               "sourceUrl": "https://www.youtube.com/watch?v=PLBM3F5CLYI",
               "language": "en"
+            },
+            {
+              "title": "Bugudura (Aurelio Tribute)",
+              "artist": "Aurelio Martínez & Lil June Afro Punta",
+              "channel": "Lil June Afro Punta",
+              "youtubeId": "aq980XKOHZk",
+              "source": "Lanzamiento del proyecto Lil June Afro Punta; el propio título del artista y la descripción identifican el estilo Afro Punta.",
+              "sourceUrl": "https://www.youtube.com/watch?v=aq980XKOHZk",
+              "language": "en"
             }
           ],
           "curationStatus": "curated",
