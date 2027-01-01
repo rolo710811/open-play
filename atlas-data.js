@@ -12838,7 +12838,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "La Academia de la Gaita · Universidad del Zulia",
               "url": "https://www.youtube.com/watch?v=RZQqMwhHHnI"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Gaita de tambora",
+              "description": "An Afro-descendant branch of Zulia’s gaita, centred on drums and community traditions south of Lake Maracaibo.",
+              "history": "Gaita de tambora is one of the oldest Afro-descendant expressions in the Zulia musical complex. It is associated with communities around Lake Maracaibo and with religious and community celebrations built on drum patterns and responsorial singing.",
+              "origin": "Southern Lake Maracaibo and Afro-descendant communities in Zulia, Venezuela.",
+              "evolution": "It has remained active in local and religious settings and has been documented alongside other gaita forms. The national spread of urban gaita did not displace regional practices, which remain important to Zulia’s cultural memory.",
+              "characteristics": "Drum-led percussion, call-and-response singing and Afro-Venezuelan rhythmic patterns; format and lyrics vary by locality.",
+              "instruments": "Traditional drums, voices, maracas and other local instruments.",
+              "roots": "Afro-Venezuelan traditions, devotional practices and community music around Lake Maracaibo."
+            },
+            "it": {
+              "name": "Gaita de tambora",
+              "description": "Ramo afrodiscendente della gaita zuliana, incentrato sui tamburi e sulle tradizioni comunitarie a sud del lago di Maracaibo.",
+              "history": "La gaita de tambora è una delle espressioni più antiche e afrodiscendenti del complesso musicale zuliano. È legata alle comunità del bacino del lago di Maracaibo e alle celebrazioni religiose e comunitarie basate su ritmi di tamburo e canto responsoriale.",
+              "origin": "Sud del lago di Maracaibo e comunità afrodiscendenti dello Zulia, Venezuela.",
+              "evolution": "È rimasta viva in contesti locali e religiosi ed è stata documentata insieme ad altre forme di gaita. La diffusione nazionale della gaita urbana non ha cancellato le pratiche regionali, importanti per la memoria culturale zuliana.",
+              "characteristics": "Percussioni di tamburi, canto di chiamata e risposta e ritmi afrovenezuelani; formato e testi variano secondo la località.",
+              "instruments": "Tamburi tradizionali, voci, maracas e altri strumenti locali.",
+              "roots": "Tradizioni afrovenezuelane, pratiche devozionali e musiche comunitarie del lago di Maracaibo."
+            },
+            "fr": {
+              "name": "Gaita de tambora",
+              "description": "Branche afrodescendante de la gaita zulienne, centrée sur les tambours et les traditions communautaires au sud du lac Maracaibo.",
+              "history": "La gaita de tambora est l’une des expressions les plus anciennes et afrodescendantes du complexe musical zulien. Elle est liée aux communautés du bassin du lac Maracaibo et aux célébrations religieuses et communautaires fondées sur les rythmes de tambour et le chant responsorial.",
+              "origin": "Sud du lac Maracaibo et communautés afrodescendantes du Zulia, au Venezuela.",
+              "evolution": "Elle s’est maintenue dans des contextes locaux et religieux et a été documentée avec d’autres formes de gaita. La diffusion nationale de la gaita urbaine n’a pas fait disparaître les pratiques régionales, importantes pour la mémoire culturelle du Zulia.",
+              "characteristics": "Percussions de tambours, chant responsorial et rythmes afro-vénézuéliens ; le format et les paroles varient selon les localités.",
+              "instruments": "Tambours traditionnels, voix, maracas et autres instruments locaux.",
+              "roots": "Traditions afro-vénézuéliennes, pratiques dévotionnelles et musiques communautaires du lac Maracaibo."
+            },
+            "pt-BR": {
+              "name": "Gaita de tambora",
+              "description": "Vertente afrodescendente da gaita zuliana, centrada nos tambores e nas tradições comunitárias ao sul do Lago de Maracaibo.",
+              "history": "A gaita de tambora é uma das expressões mais antigas e afrodescendentes do complexo musical zuliano. Está ligada às comunidades da bacia do Lago de Maracaibo e a celebrações religiosas e comunitárias baseadas em padrões de tambor e canto responsorial.",
+              "origin": "Sul do Lago de Maracaibo e comunidades afrodescendentes de Zulia, Venezuela.",
+              "evolution": "Permaneceu em contextos locais e religiosos e foi documentada junto a outras formas de gaita. A difusão nacional da gaita urbana não eliminou as práticas regionais, importantes para a memória cultural zuliana.",
+              "characteristics": "Percussão de tambores, canto de chamada e resposta e padrões rítmicos afro-venezuelanos; formato e letras variam conforme a localidade.",
+              "instruments": "Tambores tradicionais, vozes, maracas e outros instrumentos locais.",
+              "roots": "Tradições afro-venezuelanas, práticas devocionais e músicas comunitárias do Lago de Maracaibo."
+            },
+            "de": {
+              "name": "Gaita de tambora",
+              "description": "Afrodescendente Ausprägung der Gaita aus Zulia, geprägt von Trommeln und Gemeinschaftstraditionen südlich des Maracaibo-Sees.",
+              "history": "Gaita de tambora gehört zu den ältesten afrodescendenten Ausdrucksformen des musikalischen Komplexes von Zulia. Sie ist mit Gemeinden am Maracaibo-See sowie mit religiösen und gemeinschaftlichen Feiern verbunden, in denen Trommelmuster und Wechselgesang zentral sind.",
+              "origin": "Südlicher Maracaibo-See und afrodescendente Gemeinden in Zulia, Venezuela.",
+              "evolution": "Sie blieb in lokalen und religiösen Zusammenhängen lebendig und wurde neben anderen Gaita-Formen dokumentiert. Die landesweite Verbreitung der urbanen Gaita verdrängte die regionalen Praktiken nicht; sie bleiben für das kulturelle Gedächtnis von Zulia wichtig.",
+              "characteristics": "Trommelpercussion, Wechselgesang und afro-venezolanische Rhythmen; Besetzung und Texte unterscheiden sich je nach Ort.",
+              "instruments": "Traditionelle Trommeln, Stimmen, Maracas und weitere lokale Instrumente.",
+              "roots": "Afro-venezolanische Traditionen, religiöse Praktiken und gemeinschaftliche Musik rund um den Maracaibo-See."
+            }
+          }
         },
         {
           "id": "gaita-perijanera",
