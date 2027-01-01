@@ -12488,6 +12488,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Descripción de la manifestación musical, dancística y devocional de la subregión Perijá.",
               "sourceUrl": "https://www.youtube.com/watch?v=YZ3olID8mBc",
               "language": "es"
+            },
+            {
+              "title": "Gaita perijanera — música y danza tradicional",
+              "artist": "Grupo Folklórico Trapichito",
+              "channel": "Grupo Folklórico Trapichito",
+              "youtubeId": "9p_mk1maVxg",
+              "source": "Registro de música y danza tradicional del occidente de Venezuela, estado Zulia; identificado como gaita perijanera.",
+              "sourceUrl": "https://www.youtube.com/watch?v=9p_mk1maVxg",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
