@@ -15983,6 +15983,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=VFiY4ceKmOg",
               "language": "en",
               "artist": "Geovane e Pena Branca"
+            },
+            {
+              "title": "Os Reis da Embolada – Caju e Castanha",
+              "artist": "Caju e Castanha",
+              "channel": "Festa Popular Oficial",
+              "youtubeId": "INNxFb6Sbs0",
+              "source": "Registro de apresentação de Caju e Castanha, dupla reconocida por la embolada nordestina.",
+              "sourceUrl": "https://www.youtube.com/watch?v=INNxFb6Sbs0",
+              "language": "pt"
+            },
+            {
+              "title": "Caju e Castanha (Show de Embolada)",
+              "artist": "Caju e Castanha",
+              "channel": "Amigos da Embolada",
+              "youtubeId": "oCcDeexO750",
+              "source": "Presentación en vivo publicada por Amigos da Embolada; la descripción identifica expresamente el estilo embolada.",
+              "sourceUrl": "https://www.youtube.com/watch?v=oCcDeexO750",
+              "language": "pt"
             }
           ],
           "curationStatus": "curated",
