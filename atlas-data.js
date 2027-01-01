@@ -11859,6 +11859,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Library of Congress · músicos formados en la tradición changüí de Guantánamo.",
               "sourceUrl": "https://www.youtube.com/watch?v=bRsvGNEoLKU",
               "language": "en"
+            },
+            {
+              "title": "Changüí de Guantánamo — National Changüí Festival",
+              "artist": "Grupo Changüí de Guantánamo",
+              "channel": "International Timba Conspiracy",
+              "youtubeId": "lboz0Tkz0gc",
+              "source": "Filmación posterior a un seminario del Festival Nacional del Changüí, Guantánamo (2007)",
+              "sourceUrl": "https://www.youtube.com/watch?v=lboz0Tkz0gc",
+              "language": "es"
+            },
+            {
+              "title": "Grupo Changüí de Guantánamo",
+              "artist": "Grupo Changüí de Guantánamo",
+              "channel": "guarachon63",
+              "youtubeId": "8ZGek0v-YjQ",
+              "source": "Fragmento documental de Yves Billon, Salsa Opus",
+              "sourceUrl": "https://www.youtube.com/watch?v=8ZGek0v-YjQ",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
