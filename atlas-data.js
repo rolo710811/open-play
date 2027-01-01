@@ -14019,6 +14019,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Ejemplo de sikumoreno con referencia al catálogo de música tradicional de Puno de Virgilio Palacios.",
               "sourceUrl": "https://www.youtube.com/watch?v=W5wmGo5a1q0",
               "language": "es"
+            },
+            {
+              "title": "Qosqo Taky (Estilo Siku Moreno)",
+              "artist": "Qosqo Taky",
+              "channel": "Jhon Arce Vlogs",
+              "youtubeId": "WdBxgg6-Qrc",
+              "source": "Registro de música andina identificado expresamente como estilo Siku Moreno.",
+              "sourceUrl": "https://www.youtube.com/watch?v=WdBxgg6-Qrc",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
