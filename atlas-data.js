@@ -15035,6 +15035,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Interpretación de una milonga campera en el repertorio de Atahualpa Yupanqui.",
               "sourceUrl": "https://www.youtube.com/watch?v=noPUoRgGy0E",
               "language": "es"
+            },
+            {
+              "title": "Milonga Campera",
+              "artist": "Martín Tincho Morales",
+              "channel": "MARTIN TINCHO MORALES OFICIAL · ONErpm",
+              "youtubeId": "WPnN8J02vzM",
+              "source": "Audio oficial distribuido por ONErpm; metadatos identifican el tema como Milonga Campera y acreditan la interpretación a Martín Tincho Morales.",
+              "sourceUrl": "https://www.youtube.com/watch?v=WPnN8J02vzM",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
