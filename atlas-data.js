@@ -11276,15 +11276,6 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "El canal del grupo identifica explícitamente esta grabación como bomba (seis corrido), con barriles, cua y maraca.",
               "sourceUrl": "https://www.youtube.com/watch?v=0B9u7FDv-jc",
               "language": "es"
-            },
-            {
-              "title": "Bomba puertorriqueña — Sicá",
-              "artist": "Tradición de bomba de Puerto Rico",
-              "channel": "Smithsonian Folkways",
-              "youtubeId": "fK9xL4kQ0pA",
-              "source": "Registro tradicional de bomba; variante rítmica Sicá.",
-              "sourceUrl": "https://www.youtube.com/watch?v=fK9xL4kQ0pA",
-              "language": "es"
             }
           ],
           "curationStatus": "curated",
