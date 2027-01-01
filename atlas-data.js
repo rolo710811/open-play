@@ -13028,6 +13028,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Ejemplo identificado como Tambor Norte en material didáctico sobre ritmos y danzas de Panamá.",
               "sourceUrl": "https://www.youtube.com/watch?v=_OCZiVIgXt8",
               "language": "es"
+            },
+            {
+              "title": "Tambor Norteño Chorrerano – Festival Tambor Folklórico",
+              "artist": "Estudiantes de La Chorrera, Panamá",
+              "channel": "Ministerio de Educación de Panamá",
+              "youtubeId": "6o9SNZTMeLg",
+              "source": "Registro del Ministerio de Educación de Panamá; identifica la interpretación como Tambor Norteño Chorrerano y Tambor Ciénega en el Festival Nacional de Tambor Folklórico.",
+              "sourceUrl": "https://www.youtube.com/watch?v=6o9SNZTMeLg",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
