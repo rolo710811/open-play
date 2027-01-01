@@ -11267,6 +11267,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Archivo de videos históricos de música y danza puertorriqueña.",
               "sourceUrl": "https://www.youtube.com/watch?v=-EfGR4IrPrE",
               "language": "es"
+            },
+            {
+              "title": "Bambulae (Seis corrido)",
+              "artist": "Plena Libre",
+              "channel": "Plena Libre",
+              "youtubeId": "0B9u7FDv-jc",
+              "source": "El canal del grupo identifica explícitamente esta grabación como bomba (seis corrido), con barriles, cua y maraca.",
+              "sourceUrl": "https://www.youtube.com/watch?v=0B9u7FDv-jc",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
