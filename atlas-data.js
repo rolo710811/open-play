@@ -12687,6 +12687,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Folclore panameño · Provincia de Darién.",
               "sourceUrl": "https://www.youtube.com/watch?v=4g7tITdznrQ",
               "language": "es"
+            },
+            {
+              "title": "¿Qué te untas en el pelo? — Tamborito darienita",
+              "artist": "Celedonia Girón",
+              "channel": "CumbieroPanama",
+              "youtubeId": "84t8wpDWsRQ",
+              "source": "Grabación identificada como tamborito darienita; intérprete Celedonia Girón, originaria de Garachiné, Panamá.",
+              "sourceUrl": "https://www.youtube.com/watch?v=84t8wpDWsRQ",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
