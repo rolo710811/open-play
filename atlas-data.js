@@ -13645,6 +13645,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Grabación de música y poesía tradicional de la Costa Chica de Oaxaca.",
               "sourceUrl": "https://www.youtube.com/watch?v=r6e3jOCeIEQ",
               "language": "es"
+            },
+            {
+              "title": "Soy pescador (Chilena tradicional)",
+              "artist": "Germán Habana Silva y Enrique Ayona",
+              "channel": "fulanodetal4",
+              "youtubeId": "Yn4-UNjN8Vw",
+              "source": "Fonoteca del INAH, volumen 33; grabación de 1967 en Río Grande, Oaxaca, con descripción etnomusicológica de la interpretación tradicional.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Yn4-UNjN8Vw",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -13679,6 +13688,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "RkfcIlbO7Qw",
               "source": "Grabación de Thomas Stanford realizada en Pinotepa Nacional, Oaxaca, en 1959.",
               "sourceUrl": "https://www.youtube.com/watch?v=RkfcIlbO7Qw",
+              "language": "es"
+            },
+            {
+              "title": "Arenita Azul (Chilena tradicional)",
+              "artist": "Enrique Ayona",
+              "channel": "Colectivo Chacahua Discos y Videos",
+              "youtubeId": "r6e3jOCeIEQ",
+              "source": "Canción de Río Grande, Oaxaca; descripción la sitúa expresamente en la tradición de la Costa Chica y aborda la experiencia de sus comunidades afromestizas.",
+              "sourceUrl": "https://www.youtube.com/watch?v=r6e3jOCeIEQ",
               "language": "es"
             }
           ],
