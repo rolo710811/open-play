@@ -14437,7 +14437,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Memoria Chilena · Biblioteca Nacional de Chile",
               "url": "https://www.memoriachilena.gob.cl/602/w3-article-93131.html"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Argentine cueca",
+              "description": "A form of cueca practised in western and northwestern Argentina, with its own repertoire and choreography.",
+              "history": "Argentine cueca developed in western and northwestern provinces, especially Cuyo and neighbouring areas, through the nineteenth-century circulation of zamacueca and cueca. It became part of popular festivities, peñas and Creole repertoire.",
+              "origin": "Cuyo and northwestern Argentina, especially Mendoza, San Juan, La Rioja and nearby provinces.",
+              "evolution": "It remained in regional folk repertoires and spread through ensembles, festivals and recordings. Local forms preserve differences in choreography, rhythm and accompaniment.",
+              "characteristics": "Partner dance with handkerchief, turns and zapateo; regional melodies and verses accompanied by guitar and percussion.",
+              "instruments": "Guitar, bombo, violin and voices; other instruments may be added regionally.",
+              "roots": "Zamacueca, Chilean and Bolivian cueca, Creole music and Cuyo dance traditions."
+            },
+            "it": {
+              "name": "Cueca argentina",
+              "description": "Forma di cueca praticata nell’ovest e nel nord-ovest argentino, con repertori e coreografie proprie.",
+              "history": "La cueca argentina si sviluppò nelle province occidentali e nordoccidentali, soprattutto a Cuyo e nelle aree vicine, attraverso la circolazione della zamacueca e della cueca nel XIX secolo. Entrò nelle feste popolari, nelle peñas e nei repertori creoli.",
+              "origin": "Cuyo e nord-ovest argentino, in particolare Mendoza, San Juan, La Rioja e province vicine.",
+              "evolution": "È rimasta nei repertori folcloristici regionali e si è diffusa tramite gruppi, festival e registrazioni. Le varianti locali conservano differenze di coreografia, ritmo e accompagnamento.",
+              "characteristics": "Danza di coppia con fazzoletto, giri e zapateo; melodie e coplas regionali accompagnate da chitarra e percussioni.",
+              "instruments": "Chitarra, bombo, violino e voci; secondo la regione si aggiungono altri strumenti.",
+              "roots": "Zamacueca, cueca cilena e boliviana, musica creola e tradizioni di danza di Cuyo."
+            },
+            "fr": {
+              "name": "Cueca argentine",
+              "description": "Forme de cueca pratiquée dans l’ouest et le nord-ouest de l’Argentine, avec son propre répertoire et ses chorégraphies.",
+              "history": "La cueca argentine s’est développée dans les provinces de l’ouest et du nord-ouest, notamment à Cuyo et dans les régions voisines, grâce à la circulation de la zamacueca et de la cueca au XIXe siècle. Elle s’est intégrée aux fêtes populaires, aux peñas et aux répertoires créoles.",
+              "origin": "Cuyo et nord-ouest de l’Argentine, notamment Mendoza, San Juan, La Rioja et les provinces voisines.",
+              "evolution": "Elle est restée présente dans les répertoires folkloriques régionaux et s’est diffusée par les ensembles, les festivals et les enregistrements. Les formes locales conservent des différences de chorégraphie, de rythme et d’accompagnement.",
+              "characteristics": "Danse de couple avec mouchoir, tours et zapateo ; mélodies et coplas régionales accompagnées de guitare et de percussions.",
+              "instruments": "Guitare, bombo, violon et voix ; d’autres instruments s’ajoutent selon la région.",
+              "roots": "Zamacueca, cueca chilienne et bolivienne, musique créole et traditions dansées de Cuyo."
+            },
+            "pt-BR": {
+              "name": "Cueca argentina",
+              "description": "Forma de cueca praticada no oeste e no noroeste da Argentina, com repertório e coreografias próprios.",
+              "history": "A cueca argentina se desenvolveu nas províncias do oeste e noroeste, especialmente em Cuyo e regiões vizinhas, durante a circulação da zamacueca e da cueca no século XIX. Passou a integrar festas populares, peñas e repertórios crioulos.",
+              "origin": "Cuyo e noroeste argentino, especialmente Mendoza, San Juan, La Rioja e províncias próximas.",
+              "evolution": "Permaneceu nos repertórios folclóricos regionais e se difundiu por conjuntos, festivais e gravações. As variantes locais preservam diferenças de coreografia, ritmo e acompanhamento.",
+              "characteristics": "Dança de casal com lenço, voltas e zapateo; melodias e coplas regionais acompanhadas por violão e percussão.",
+              "instruments": "Violão, bombo, violino e vozes; outros instrumentos podem ser incorporados conforme a região.",
+              "roots": "Zamacueca, cueca chilena e boliviana, música crioula e tradições de dança de Cuyo."
+            },
+            "de": {
+              "name": "Argentinische Cueca",
+              "description": "Eine Cueca-Form aus West- und Nordwestargentinien mit eigenem Repertoire und eigener Choreografie.",
+              "history": "Die argentinische Cueca entwickelte sich im 19. Jahrhundert in den westlichen und nordwestlichen Provinzen, besonders in Cuyo und den Nachbarregionen, im Zuge der Verbreitung von Zamacueca und Cueca. Sie wurde Teil von Volksfesten, Peñas und kreolischen Repertoires.",
+              "origin": "Cuyo und Nordwestargentinien, besonders Mendoza, San Juan, La Rioja und benachbarte Provinzen.",
+              "evolution": "Sie blieb in regionalen Folklore-Repertoires lebendig und verbreitete sich durch Ensembles, Festivals und Aufnahmen. Lokale Formen bewahren Unterschiede in Choreografie, Rhythmus und Begleitung.",
+              "characteristics": "Paartanz mit Taschentuch, Drehungen und Zapateo; regionale Melodien und Coplas mit Gitarren- und Perkussionsbegleitung.",
+              "instruments": "Gitarre, Bombo, Violine und Gesang; regional kommen weitere Instrumente hinzu.",
+              "roots": "Zamacueca, chilenische und bolivianische Cueca, kreolische Musik und Tanztraditionen von Cuyo."
+            }
+          }
         }
       ],
       "history": "La cueca chilena es una danza y música de pareja con presencia en todo Chile y numerosas variantes regionales. Su genealogía se relaciona con la zamacueca y con intercambios musicales entre Perú, Chile, Bolivia y Argentina durante el siglo XIX. Las teorías sobre su origen son diversas; la investigación histórica reconoce influencias criollas, afroamericanas y arábigo-andaluzas, sin reducirla a una sola fuente.",
@@ -14737,7 +14789,59 @@ window.OPENPLAY_SOUND_ATLAS = {
               "publisher": "Agencia IP · Paraguay",
               "url": "https://www.ip.gov.py/ip/2018/08/27/creacion-de-la-guarania-legado-universal-de-jose-a-flores/"
             }
-          ]
+          ],
+          "translations": {
+            "en": {
+              "name": "Contemporary guarania",
+              "description": "A modern development of guarania with new arrangements, voices and instrumental languages, while preserving its slow, poetic character.",
+              "history": "Contemporary guarania includes compositions and reinterpretations after the founding generation. Musicians have expanded arrangements, explored new harmonies and combined traditional instruments with electric and orchestral formats.",
+              "origin": "Paraguay, with reach into cities and Paraguayan diaspora communities.",
+              "evolution": "Since the second half of the twentieth century, composers and performers have brought guarania into popular music, jazz, singer-songwriter traditions and symphonic orchestras. UNESCO inscription in 2024 strengthened its visibility and transmission.",
+              "characteristics": "It retains guarania’s slow tempo and lyrical expression while allowing contemporary harmonies, timbres and arrangements; lyrics address intimate, social and identity themes.",
+              "instruments": "Guitar, Paraguayan harp, double bass, piano, electric bass, drums, strings and voice.",
+              "roots": "Classic guarania, Paraguayan polka, singer-songwriter traditions and contemporary Paraguayan popular music."
+            },
+            "it": {
+              "name": "Guarania contemporanea",
+              "description": "Sviluppo moderno della guarania con nuovi arrangiamenti, voci e linguaggi strumentali, senza perdere il carattere lento e poetico.",
+              "history": "La guarania contemporanea comprende composizioni e reinterpretazioni successive alla generazione fondatrice. I musicisti hanno ampliato gli arrangiamenti, esplorato nuove armonie e combinato strumenti tradizionali con formazioni elettriche e orchestrali.",
+              "origin": "Paraguay, con diffusione nelle città e nelle comunità della diaspora paraguaiana.",
+              "evolution": "Dalla seconda metà del XX secolo, compositori e interpreti hanno portato la guarania nella musica popolare, nel jazz, nella canzone d’autore e nelle orchestre sinfoniche. Il riconoscimento UNESCO del 2024 ne ha rafforzato la diffusione e la trasmissione.",
+              "characteristics": "Conserva il tempo lento e l’espressività melodica della guarania, ma accoglie armonie, timbri e arrangiamenti contemporanei; i testi trattano temi intimi, sociali e identitari.",
+              "instruments": "Chitarra, arpa paraguaiana, contrabbasso, pianoforte, basso elettrico, batteria, archi e voce.",
+              "roots": "Guarania classica, polca paraguaiana, canzone d’autore e musica popolare paraguaiana contemporanea."
+            },
+            "fr": {
+              "name": "Guarania contemporaine",
+              "description": "Évolution moderne de la guarania avec de nouveaux arrangements, voix et langages instrumentaux, tout en préservant son caractère lent et poétique.",
+              "history": "La guarania contemporaine regroupe des compositions et réinterprétations postérieures à la génération fondatrice. Les musiciens ont élargi les arrangements, exploré de nouvelles harmonies et associé instruments traditionnels, formats électriques et orchestres.",
+              "origin": "Paraguay, avec une diffusion dans les villes et les communautés de la diaspora paraguayenne.",
+              "evolution": "Depuis la seconde moitié du XXe siècle, compositeurs et interprètes ont intégré la guarania à la musique populaire, au jazz, à la chanson d’auteur et aux orchestres symphoniques. L’inscription à l’UNESCO en 2024 a renforcé sa visibilité et sa transmission.",
+              "characteristics": "Elle conserve le tempo lent et l’expression mélodique de la guarania, tout en accueillant harmonies, timbres et arrangements contemporains ; les textes abordent des thèmes intimes, sociaux et identitaires.",
+              "instruments": "Guitare, harpe paraguayenne, contrebasse, piano, basse électrique, batterie, cordes et voix.",
+              "roots": "Guarania classique, polca paraguayenne, chanson d’auteur et musique populaire paraguayenne contemporaine."
+            },
+            "pt-BR": {
+              "name": "Guarania contemporânea",
+              "description": "Desenvolvimento moderno da guarania, com novos arranjos, vozes e linguagens instrumentais, preservando seu caráter lento e poético.",
+              "history": "A guarania contemporânea reúne composições e releituras posteriores à geração fundadora. Músicos ampliaram os arranjos, exploraram novas harmonias e combinaram instrumentos tradicionais com formações elétricas e orquestrais.",
+              "origin": "Paraguai, com presença nas cidades e nas comunidades da diáspora paraguaia.",
+              "evolution": "Desde a segunda metade do século XX, compositores e intérpretes levaram a guarania à música popular, ao jazz, à canção autoral e às orquestras sinfônicas. O reconhecimento da UNESCO em 2024 reforçou sua difusão e transmissão.",
+              "characteristics": "Mantém o andamento lento e a expressão melódica da guarania, mas admite harmonias, timbres e arranjos contemporâneos; as letras abordam temas íntimos, sociais e de identidade.",
+              "instruments": "Violão, harpa paraguaia, contrabaixo, piano, baixo elétrico, bateria, cordas e voz.",
+              "roots": "Guarania clássica, polca paraguaia, canção autoral e música popular paraguaia contemporânea."
+            },
+            "de": {
+              "name": "Zeitgenössische Guarania",
+              "description": "Moderne Weiterentwicklung der Guarania mit neuen Arrangements, Stimmen und Instrumentalsprachen, die ihren langsamen, poetischen Charakter bewahrt.",
+              "history": "Die zeitgenössische Guarania umfasst Kompositionen und Neuinterpretationen nach der Gründergeneration. Musiker erweiterten Arrangements, erkundeten neue Harmonien und verbanden traditionelle Instrumente mit elektrischen und orchestralen Besetzungen.",
+              "origin": "Paraguay, mit Verbreitung in Städten und paraguayischen Diasporagemeinschaften.",
+              "evolution": "Seit der zweiten Hälfte des 20. Jahrhunderts brachten Komponisten und Interpreten die Guarania in Popmusik, Jazz, Liedermachertraditionen und Sinfonieorchester. Die UNESCO-Anerkennung 2024 stärkte Sichtbarkeit und Weitergabe.",
+              "characteristics": "Sie bewahrt das langsame Tempo und den melodischen Ausdruck der Guarania, lässt aber zeitgenössische Harmonien, Klangfarben und Arrangements zu; die Texte behandeln persönliche, soziale und identitätsbezogene Themen.",
+              "instruments": "Gitarre, paraguayische Harfe, Kontrabass, Klavier, E-Bass, Schlagzeug, Streicher und Gesang.",
+              "roots": "Klassische Guarania, paraguayische Polka, Liedermachertraditionen und zeitgenössische paraguayische Popmusik."
+            }
+          }
         }
       ],
       "history": "La guarania fue creada en Asunción, Paraguay, por el músico José Asunción Flores en 1925. Flores transformó una polca paraguaya de tempo rápido en una canción más lenta, melancólica y reflexiva, capaz de expresar experiencias, sentimientos e identidad del pueblo paraguayo. El poeta Manuel Ortiz Guerrero fue un colaborador fundamental en algunas de sus obras más conocidas.",
