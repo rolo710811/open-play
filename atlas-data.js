@@ -12562,6 +12562,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Referencia de repertorio regional panameño.",
               "sourceUrl": "https://www.youtube.com/watch?v=q_JNHULexyA",
               "language": "es"
+            },
+            {
+              "title": "Vámonos caminando — Tamborito tradicional panameño",
+              "artist": "CumbieroPanama",
+              "channel": "CumbieroPanama",
+              "youtubeId": "RpaMdHDsODI",
+              "source": "Tamborito corrido santeño; el video identifica explícitamente la modalidad.",
+              "sourceUrl": "https://www.youtube.com/watch?v=RpaMdHDsODI",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
