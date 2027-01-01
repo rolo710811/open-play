@@ -189,6 +189,12 @@
 @media(max-width:700px){.atlas-geo-intro{display:block}.atlas-geo-legend{margin-top:14px;min-width:0;grid-template-columns:1fr 1fr}.atlas-geography{height:440px;border-radius:16px}.atlas-geo-secondary{margin-top:22px}}
 @media(max-width:430px){.atlas-geo-legend{grid-template-columns:1fr}.atlas-geography{height:390px}}
 
+
+.atlas-country-profile{grid-column:1/-1;margin-top:20px;padding:clamp(18px,3vw,30px);border:1px solid #78bce755;border-radius:20px;background:linear-gradient(145deg,#17364d,#10283b 70%,#0d2233);color:#eaf6ff}
+.atlas-country-profile-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}.atlas-country-kicker{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#80c8eb}.atlas-country-profile h2{font-size:clamp(1.45rem,3vw,2.25rem);line-height:1.12;margin:8px 0}.atlas-country-subtitle{margin:0;color:#a9d2e8;font-weight:700}.atlas-country-count{padding:7px 11px;border-radius:999px;background:#28658b;color:white;font-size:.78rem;font-weight:800}
+.atlas-country-intro{font-size:1rem;line-height:1.85;color:#d3e5f0;margin:20px 0 24px;max-width:1050px}.atlas-country-regions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.atlas-country-region{padding:17px;border:1px solid #83b9d52e;border-radius:14px;background:#0b2030aa}.atlas-country-region-head h3{font-size:1rem;margin:0 0 5px;color:#a9d9f2}.atlas-country-region-head span{font-size:.72rem;color:#91aebf}.atlas-country-region p{font-size:.86rem;line-height:1.72;color:#c5d7e2;margin:12px 0}.atlas-country-styles{display:flex;flex-wrap:wrap;gap:6px}.atlas-country-styles span{font-size:.72rem;padding:5px 8px;border-radius:999px;background:#214b66;color:#e4f5ff;border:1px solid #6aabc94a}
+.atlas-country-editorial{margin-top:16px;padding:15px 17px;border-left:3px solid #d97882;background:#132e42}.atlas-country-editorial b,.atlas-country-sources b{color:#a9d9f2}.atlas-country-editorial p{margin:7px 0 0;color:#c8dce8;font-size:.84rem;line-height:1.7}.atlas-country-sources{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:15px}.atlas-country-sources b{width:100%;font-size:.82rem}.atlas-country-sources a{font-size:.74rem;color:#a8d9f3;text-decoration:underline;text-underline-offset:3px}.atlas-country-language{font-size:.72rem;color:#91aebf;margin:14px 0 0}
+@media(max-width:700px){.atlas-country-regions{grid-template-columns:1fr}.atlas-country-profile{padding:17px}.atlas-country-intro{font-size:.9rem}}
 </style>
 </head>
 <body>
@@ -240,6 +246,7 @@
 </main>
 <footer><a class="brand" href="index.html"><span>OPEN</span><b>PLAY</b><i>●</i></a><p>La cultura no es un destino: es una forma de mirar, preguntar y transformar el mundo.</p><small>© 2026 OPEN PLAY. Creado y desarrollado por Rolando Camelo. Los contenidos y derechos de terceros pertenecen a sus respectivos titulares.</small></footer>
 <script src="atlas-data.js"></script>
+<script src="country-atlas-data.js"></script>
 <script>
 (()=>{
 const translations={
@@ -401,6 +408,19 @@ function render(){
    $("atlas-cards").innerHTML=list.map(item=>{const it=localize(item);return '<button class="atlas-card" type="button" data-id="'+item.id+'"><strong>'+(it.name||item.name)+'</strong><small>'+(familyTranslations[lang]?.[item.family]||item.family)+' · '+item.countries.slice(0,3).map(c=>countryTranslations[lang]?.[c]||c).join(", ")+'</small></button>'}).join("");
    $("atlas-cards").querySelectorAll("[data-id]").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.id;render()}));
  }
+ if(mode==="country"&&family!=="all"&&window.OPENPLAY_COUNTRY_PROFILES?.[family]){
+   const profile=window.OPENPLAY_COUNTRY_PROFILES[family];
+   const safe=s=>String(s||"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+   const regionCards=profile.regions.map(region=>'<article class="atlas-country-region"><div class="atlas-country-region-head"><h3>'+safe(region.name)+'</h3><span>'+safe(region.places)+'</span></div><p>'+safe(region.story)+'</p><div class="atlas-country-styles">'+region.styles.map(style=>'<span>'+safe(style)+'</span>').join("")+'</div></article>').join("");
+   const sourceLinks=(profile.sources||[]).map(source=>'<a href="'+safe(source.url)+'" target="_blank" rel="noopener">'+safe(source.title)+' ↗</a>').join("");
+   const label={es:"Atlas regional del país",en:"Regional country atlas",it:"Atlante regionale del paese",fr:"Atlas régional du pays","pt-BR":"Atlas regional do país",de:"Regionalatlas des Landes"}[lang]||"Atlas regional";
+   const editorial={es:"Criterio editorial",en:"Editorial approach",it:"Criterio editoriale",fr:"Approche éditoriale","pt-BR":"Critério editorial",de:"Redaktioneller Ansatz"}[lang]||"Criterio editorial";
+   const sourceLabel={es:"Fuentes de referencia",en:"Reference sources",it:"Fonti di riferimento",fr:"Sources de référence","pt-BR":"Fontes de referência",de:"Referenzquellen"}[lang]||"Fuentes de referencia";
+   const status={es:"Edición ampliada en español · traducciones a los otros cinco idiomas en preparación",en:"Expanded Spanish edition · translations into the other five languages are in preparation",it:"Edizione ampliata in spagnolo · traduzioni nelle altre cinque lingue in preparazione",fr:"Édition approfondie en espagnol · traductions dans les cinq autres langues en préparation","pt-BR":"Edição ampliada em espanhol · traduções para os outros cinco idiomas em preparação",de:"Ausführliche spanische Ausgabe · Übersetzungen in die fünf weiteren Sprachen in Vorbereitung"}[lang]||"Edición ampliada en español";
+   const panel=document.createElement("section");panel.className="atlas-country-profile";panel.innerHTML='<div class="atlas-country-profile-top"><div><span class="atlas-country-kicker">'+safe(label)+'</span><h2>'+safe(profile.title)+'</h2><p class="atlas-country-subtitle">'+safe(profile.subtitle)+'</p></div><span class="atlas-country-count">'+profile.regions.length+' '+(lang==="es"?"regiones":lang==="pt-BR"?"regiões":"regions")+'</span></div><p class="atlas-country-intro">'+safe(profile.intro)+'</p><div class="atlas-country-regions">'+regionCards+'</div><div class="atlas-country-editorial"><b>'+safe(editorial)+'</b><p>'+safe(profile.editorial)+'</p></div><div class="atlas-country-sources"><b>'+safe(sourceLabel)+'</b>'+sourceLinks+'</div><p class="atlas-country-language">'+safe(status)+'</p>';
+   $("atlas-detail").appendChild(panel);
+ }
+
 }
 $("by-family").addEventListener("click",()=>setMode("family"));$("by-country").addEventListener("click",()=>setMode("country"));$("atlas-search").addEventListener("input",render);$("region-filter").addEventListener("change",render);document.querySelectorAll("[data-language]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.language;applyLanguage()}));applyLanguage();
 })();
