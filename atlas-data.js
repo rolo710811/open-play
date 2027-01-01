@@ -13971,6 +13971,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Descripción del intérprete: sikuri tradicional del altiplano peruano-boliviano.",
               "sourceUrl": "https://www.youtube.com/watch?v=QnIwfVomkUg",
               "language": "es"
+            },
+            {
+              "title": "Sariri (Sikuriada)",
+              "artist": "Centro Cultural Sajama",
+              "channel": "AYNI Studios",
+              "youtubeId": "r0YvKoz-zTM",
+              "source": "Videoclip del Centro Cultural Sajama de Oruro; título y metadatos identifican la forma sikuriada.",
+              "sourceUrl": "https://www.youtube.com/watch?v=r0YvKoz-zTM",
+              "language": "es"
+            },
+            {
+              "title": "Mayurus Payurus (Sikuriada)",
+              "artist": "Centro Cultural Sajama",
+              "channel": "AYNI Studios",
+              "youtubeId": "XEJfGreDw_w",
+              "source": "Videoclip del Centro Cultural Sajama de Oruro; la publicación identifica expresamente la sikuriada.",
+              "sourceUrl": "https://www.youtube.com/watch?v=XEJfGreDw_w",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
