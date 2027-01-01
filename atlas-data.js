@@ -12581,6 +12581,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Videoclip del canal oficial Chaco World Music; créditos identifican bullerengue chalupiao.",
               "sourceUrl": "https://www.youtube.com/watch?v=JujnGg7EKdY",
               "language": "es"
+            },
+            {
+              "title": "La Cruz de lata (Chalupa)",
+              "artist": "Petrona Martínez y conjunto",
+              "channel": "Ocora Radio France",
+              "youtubeId": "9C24bfUz-rc",
+              "source": "Audio oficial de Ocora Radio France; el título y los metadatos identifican expresamente la chalupa en el álbum Petrona Martínez, El Bullerengue.",
+              "sourceUrl": "https://www.youtube.com/watch?v=9C24bfUz-rc",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
