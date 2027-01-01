@@ -11520,6 +11520,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Audio distribuido por CDBaby; álbum Ce La Ou Ye, Mini Records, 2010. Les Shleu-Shleu son una de las formaciones fundacionales del mini-djaz haitiano.",
               "sourceUrl": "https://www.youtube.com/watch?v=gGQnMO99ZBE",
               "language": "fr"
+            },
+            {
+              "title": "Solange",
+              "artist": "Les Shleu Shleu",
+              "channel": "CDBaby / publicación automática de YouTube",
+              "youtubeId": "CGb9Upu5aqg",
+              "source": "Audio distribuido por CDBaby; álbum Ace Frape, Mini Records, 2010.",
+              "sourceUrl": "https://www.youtube.com/watch?v=CGb9Upu5aqg",
+              "language": "fr"
+            },
+            {
+              "title": "Vacances",
+              "artist": "Les Shleu Shleu",
+              "channel": "TheMuzikaholic",
+              "youtubeId": "H3tPpQET6U8",
+              "source": "Grabación titulada Les Shleu Shleu (Haiti, Mon Pays) — Vacances.",
+              "sourceUrl": "https://www.youtube.com/watch?v=H3tPpQET6U8",
+              "language": "fr"
             }
           ],
           "curationStatus": "curated",
