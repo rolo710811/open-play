@@ -9531,15 +9531,6 @@ window.OPENPLAY_SOUND_ATLAS = {
               "language": "es"
             },
             {
-              "title": "Hace un mes",
-              "artist": "Vallenato tradicional",
-              "channel": "The Orchard Enterprises",
-              "youtubeId": "gh-CaRXjs4",
-              "source": "Repertorio educativo de aires vallenatos; tema listado en la sección de merengues.",
-              "sourceUrl": "https://www.youtube.com/watch?v=gh-CaRXjs4",
-              "language": "es"
-            },
-            {
               "title": "La Burrita",
               "artist": "Vallenato tradicional",
               "channel": "The Orchard Enterprises",
