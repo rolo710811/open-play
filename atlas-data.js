@@ -15221,6 +15221,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Canción de Edil Pacheco inspirada en el afoxé Filhos de Gandhy y el ritmo ijexá.",
               "sourceUrl": "https://www.youtube.com/watch?v=xaHCmmVPdBQ",
               "language": "pt-BR"
+            },
+            {
+              "title": "Ijexá",
+              "artist": "Clara Nunes",
+              "channel": "Registro musical",
+              "youtubeId": "zGusU1wWTUc",
+              "source": "Grabación citada en estudio académico sobre el ritmo ijexá y su presencia en la música popular brasileña.",
+              "sourceUrl": "https://www.youtube.com/watch?v=zGusU1wWTUc",
+              "language": "pt"
+            },
+            {
+              "title": "Filhos de Gandhy (Ao Vivo na Escola Politécnica da USP, 1973)",
+              "artist": "Gilberto Gil",
+              "channel": "Registro histórico",
+              "youtubeId": "ut5quRAhkqg",
+              "source": "Registro histórico de Gilberto Gil interpretando la canción dedicada al afoxé Filhos de Gandhy; documentado en estudio sobre el ijexá.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ut5quRAhkqg",
+              "language": "pt"
             }
           ],
           "curationStatus": "curated",
@@ -15285,6 +15303,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Recurso educativo de la Prefeitura do Rio sobre las tradiciones del jongo.",
               "sourceUrl": "https://www.youtube.com/watch?v=aSxf99pcZxQ",
               "language": "pt-BR"
+            },
+            {
+              "title": "Jongo da Serrinha – Tava 'Durumindo' / Vida ao Jongo",
+              "artist": "Grupo Cultural Jongo da Serrinha",
+              "channel": "Itaú Cultural / Rumos Música",
+              "youtubeId": "jpRhX7uHILQ",
+              "source": "Registro de presentación y entrevista del grupo; la ficha documenta la interpretación de dos jongos tradicionales.",
+              "sourceUrl": "https://www.youtube.com/watch?v=jpRhX7uHILQ",
+              "language": "pt"
             }
           ],
           "curationStatus": "curated",
@@ -15502,6 +15529,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Referencia educativa y documental sobre la tradición de ciranda de Pernambuco.",
               "sourceUrl": "https://www.youtube.com/watch?v=8QlYLKAUmKA",
               "language": "pt-BR"
+            },
+            {
+              "title": "Essa Ciranda",
+              "artist": "Lia de Itamaracá",
+              "channel": "Lia de Itamaracá OFICIAL",
+              "youtubeId": "8QIYLKAUmKA",
+              "source": "Videoclipe del canal oficial de Lia de Itamaracá, identificada como Rainha da Ciranda.",
+              "sourceUrl": "https://www.youtube.com/watch?v=8QIYLKAUmKA",
+              "language": "pt"
+            },
+            {
+              "title": "Ciranda de Lia",
+              "artist": "Lia de Itamaracá",
+              "channel": "Blue Tape Media",
+              "youtubeId": "o1rTUnZSW18",
+              "source": "Videoclip documentado de la artista tradicional de la Isla de Itamaracá.",
+              "sourceUrl": "https://www.youtube.com/watch?v=o1rTUnZSW18",
+              "language": "pt"
             }
           ],
           "curationStatus": "curated",
