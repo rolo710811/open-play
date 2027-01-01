@@ -15239,6 +15239,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Registro histórico de Gilberto Gil interpretando la canción dedicada al afoxé Filhos de Gandhy; documentado en estudio sobre el ijexá.",
               "sourceUrl": "https://www.youtube.com/watch?v=ut5quRAhkqg",
               "language": "pt"
+            },
+            {
+              "title": "Filhos de Gandhi",
+              "artist": "Gilberto Gil",
+              "channel": "Gilberto Gil · Canal oficial",
+              "youtubeId": "HzaxfBN8-ZE",
+              "source": "Fragmento del documental Tempo Rei publicado por el canal oficial de Gilberto Gil; la canción fue compuesta en homenaje al afoxé Filhos de Gandhy y está vinculada al ijexá.",
+              "sourceUrl": "https://www.youtube.com/watch?v=HzaxfBN8-ZE",
+              "language": "pt"
             }
           ],
           "curationStatus": "curated",
