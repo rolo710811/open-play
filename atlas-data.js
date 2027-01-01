@@ -15031,12 +15031,22 @@ window.OPENPLAY_SOUND_ATLAS = {
           "description": "Forma cantada del frevo, con melodías y letras que se interpretan sobre el ritmo carnavalesco.",
           "videos": [
             {
-              "title": "Madeira Que Cupim Não Rói — Letícia Bastos (Frevo pop)",
-              "channel": "Letícia Bastos",
-              "youtubeId": "uoFMUqLQOHY",
-              "source": "Relectura contemporánea de una composición de Capiba, con frevo y voz.",
-              "sourceUrl": "https://www.youtube.com/watch?v=uoFMUqLQOHY",
-              "language": "pt-BR"
+              "title": "Voltei, Recife",
+              "artist": "Alceu Valença",
+              "channel": "jose ivanio (Hinos, Canções e Outros...)",
+              "youtubeId": "vjVqowWsA1U",
+              "source": "La publicación identifica expresamente la grabación como frevo-canção.",
+              "sourceUrl": "https://www.youtube.com/watch?v=vjVqowWsA1U",
+              "language": "pt"
+            },
+            {
+              "title": "Frevo da Solidão",
+              "artist": "Expedito Baracho (Capiba)",
+              "channel": "RÁDIO FREVO PE",
+              "youtubeId": "umZZ6_CDa8s",
+              "source": "La descripción identifica la pista como parte del álbum Frevo Canção, colección de interpretaciones de repertorio pernambucano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=umZZ6_CDa8s",
+              "language": "pt"
             }
           ],
           "curationStatus": "curated",
