@@ -13826,6 +13826,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "El conjunto identifica expresamente la interpretación como chamamé bien maceta.",
               "sourceUrl": "https://www.youtube.com/watch?v=jqPyLx8ASu4",
               "language": "es"
+            },
+            {
+              "title": "El Petiso Maceta",
+              "artist": "Tarragó Ros",
+              "channel": "El Musiquero",
+              "youtubeId": "yqwkIypiqf8",
+              "source": "La descripción identifica la pieza como chamamé; Tarragó Ros es el intérprete",
+              "sourceUrl": "https://www.youtube.com/watch?v=yqwkIypiqf8",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -14039,6 +14048,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "hb94eKi6pEE",
               "source": "Interpretación en vivo de repertorio tradicional paraguayo con arpa y guitarra.",
               "sourceUrl": "https://www.youtube.com/watch?v=hb94eKi6pEE",
+              "language": "es"
+            },
+            {
+              "title": "Valle'i (Polka Kyre'y)",
+              "artist": "Intérprete del video: muslitodepollo2",
+              "channel": "muslitodepollo2",
+              "youtubeId": "wF9FetwyEv8",
+              "source": "El título y la descripción identifican expresamente una polca kyre’y tradicional paraguaya",
+              "sourceUrl": "https://www.youtube.com/watch?v=wF9FetwyEv8",
               "language": "es"
             }
           ],
