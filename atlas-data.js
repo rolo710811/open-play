@@ -14310,6 +14310,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Presentación de estilos de cueca de las regiones del altiplano, valles y oriente de Bolivia.",
               "sourceUrl": "https://www.youtube.com/watch?v=2FyYORZj7JY",
               "language": "es"
+            },
+            {
+              "title": "Clavelito (Cueca)",
+              "artist": "Bonanza",
+              "channel": "Bonanza · Official Artist Channel",
+              "youtubeId": "ljlI__wlAJY",
+              "source": "Videoclip oficial de Bonanza; título y descripción identifican la pieza como cueca boliviana.",
+              "sourceUrl": "https://www.youtube.com/watch?v=ljlI__wlAJY",
+              "language": "es"
+            },
+            {
+              "title": "Mi Cochabamba (Cueca)",
+              "artist": "Bonanza",
+              "channel": "Bonanza · Official Artist Channel",
+              "youtubeId": "wafCkJUi6XE",
+              "source": "Videoclip oficial de Bonanza; la canción está identificada expresamente como cueca.",
+              "sourceUrl": "https://www.youtube.com/watch?v=wafCkJUi6XE",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
