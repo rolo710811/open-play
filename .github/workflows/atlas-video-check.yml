@@ -1,0 +1,231 @@
+name: Atlas YouTube link audit
+
+on:
+  push:
+    branches:
+      - feature/mapa-sonoro-latinoamericano
+    paths:
+      - .github/workflows/atlas-video-check.yml
+      - atlas-data.js
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    name: Check direct video links
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Verify YouTube metadata and embed endpoints
+        shell: bash
+        run: |
+          node <<'NODE'
+          import fs from 'node:fs';
+
+          const raw = fs.readFileSync('atlas-data.js', 'utf8');
+          const match = raw.match(/window\.OPENPLAY_SOUND_ATLAS\s*=\s*([\s\S]*);\s*$/);
+          if (!match) throw new Error('Could not parse OPENPLAY_SOUND_ATLAS assignment.');
+          const data = JSON.parse(match[1]);
+
+          const grouped = new Map();
+          for (const genre of data.genres || []) {
+            const entries = [...(genre.subgenres || []), ...(genre.relatedStyles || [])];
+            for (const entry of entries) {
+              const playlists = [
+                { name: entry.name, videos: entry.videos || [] },
+                ...(entry.variants || []).map(variant => ({
+                  name: entry.name + ' · ' + (variant.name || 'Variante'),
+                  videos: variant.videos || []
+                }))
+              ];
+              for (const playlist of playlists) {
+                for (const track of playlist.videos) {
+                  if (!track.youtubeId) continue;
+                  const id = track.youtubeId.trim();
+                  if (!grouped.has(id)) grouped.set(id, []);
+                  grouped.get(id).push({
+                    genre: genre.name,
+                    section: playlist.name,
+                    title: track.title,
+                    artist: track.artist,
+                    sourceUrl: track.sourceUrl || ''
+                  });
+                }
+              }
+            }
+          }
+
+          const videos = [...grouped.entries()].map(([id, tracks]) => ({ id, tracks }));
+          const results = new Array(videos.length);
+          let cursor = 0;
+
+          const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+          const request = async url => {
+            let lastError;
+            for (let attempt = 0; attempt < 2; attempt++) {
+              try {
+                const response = await fetch(url, { signal: AbortSignal.timeout(20000) });
+                if ((response.status === 429 || response.status >= 500) && attempt === 0) {
+                  await response.body?.cancel();
+                  await sleep(1000);
+                  continue;
+                }
+                return response;
+              } catch (error) {
+                lastError = error;
+                if (attempt === 0) await sleep(1000);
+              }
+            }
+            throw lastError || new Error('Request failed');
+          };
+
+          const norm = value => String(value || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .replace(/[^a-z0-9]+/g, ' ')
+            .trim();
+
+          async function worker() {
+            while (cursor < videos.length) {
+              const index = cursor++;
+              const item = videos[index];
+              const canonicalUrl = 'https://www.youtube.com/watch?v=' + item.id;
+              const canonical = item.tracks.every(track => track.sourceUrl === canonicalUrl);
+              let oembedStatus = 0, embedStatus = 0, title = '', author = '', playability = '', unavailable = false, error = '';
+
+              try {
+                const oembedUrl = 'https://www.youtube.com/oembed?url=' + encodeURIComponent(canonicalUrl) + '&format=json';
+                const oembed = await request(oembedUrl);
+                oembedStatus = oembed.status;
+                if (oembed.ok) {
+                  const metadata = await oembed.json();
+                  title = metadata.title || '';
+                  author = metadata.author_name || '';
+                } else {
+                  await oembed.body?.cancel();
+                }
+
+                const embed = await request('https://www.youtube.com/embed/' + item.id);
+                embedStatus = embed.status;
+                if (embed.ok) {
+                  const html = await embed.text();
+                  const statusMatch = html.match(/"playabilityStatus"\s*:\s*\{\s*"status"\s*:\s*"([^"]+)"/);
+                  playability = statusMatch?.[1] || '';
+                  unavailable = /video unavailable|this video is private|playback on other websites has been disabled|not available in your country/i.test(html);
+                } else {
+                  await embed.body?.cancel();
+                }
+              } catch (err) {
+                error = String(err);
+              }
+
+              const expected = norm(item.tracks[0]?.title).replace(/\([^)]*\)/g, '').trim();
+              const actual = norm(title);
+              const titleMatch = !title || !expected || actual.includes(expected) || expected.includes(actual);
+              const metadataEndpointIssue = oembedStatus !== 200;
+              const ok = canonical && embedStatus === 200 &&
+                (!playability || playability === 'OK') && !unavailable && !error;
+
+              results[index] = {
+                id: item.id,
+                canonical,
+                oembedStatus,
+                metadataEndpointIssue,
+                embedStatus,
+                playability: playability || 'not exposed by endpoint',
+                title,
+                author,
+                titleMatch,
+                unavailable,
+                error,
+                tracks: item.tracks,
+                ok
+              };
+
+              if ((index + 1) % 25 === 0 || index + 1 === videos.length) {
+                console.log('Checked ' + (index + 1) + '/' + videos.length);
+              }
+            }
+          }
+
+          await Promise.all(Array.from({ length: 6 }, () => worker()));
+
+          const failed = results.filter(result => !result.ok);
+          const mismatches = results.filter(result => !result.titleMatch);
+          const report = {
+            checkedAt: new Date().toISOString(),
+            records: (data.genres || []).reduce((sum, genre) =>
+              sum + [...(genre.subgenres || []), ...(genre.relatedStyles || [])]
+                .reduce((n, entry) => n + (entry.videos || []).length +
+                  (entry.variants || []).reduce((variantTotal, variant) =>
+                    variantTotal + (variant.videos || []).length, 0), 0), 0),
+            uniqueVideos: videos.length,
+            passed: results.length - failed.length,
+            failed: failed.length,
+            metadataTitleMismatches: mismatches.length,
+            metadataEndpointIssues: results.filter(result => result.oembedStatus !== 200).length,
+            failures: failed,
+            mismatches
+          };
+
+          const summary = [
+            '# Atlas YouTube link audit',
+            '',
+            '- Playlist records: **' + report.records + '**',
+            '- Unique video IDs checked: **' + report.uniqueVideos + '**',
+            '- Passed metadata/embed endpoint checks: **' + report.passed + '**',
+            '- Failed technical checks: **' + report.failed + '**',
+            '- Titles requiring editorial review: **' + report.metadataTitleMismatches + '**',
+            '- Metadata endpoint issues (video may still be reachable by direct link): **' + report.metadataEndpointIssues + '**',
+            '',
+            'A successful HTTP check does not guarantee playback in every browser, country or account. Manual in-page playback testing remains a separate QA step.'
+          ];
+          if (failed.length) {
+            summary.push('', '## Failed links');
+            for (const result of failed.slice(0, 80)) {
+              summary.push('- ID ' + result.id + ' — oEmbed ' + result.oembedStatus +
+                ', embed ' + result.embedStatus + ', playability: ' + result.playability +
+                (result.error ? ', error: ' + result.error : ''));
+            }
+          }
+          if (mismatches.length) {
+            summary.push('', '## Metadata title mismatches');
+            for (const result of mismatches.slice(0, 80)) {
+              summary.push('- ID ' + result.id + ' — expected: "' +
+                (result.tracks[0]?.title || '') + '"; YouTube: "' + result.title + '"');
+            }
+          }
+
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary.join('\n') + '\n');
+          console.log('METADATA_ENDPOINT_DETAILS=' + JSON.stringify(results.filter(x => x.metadataEndpointIssue).map(x => ({
+            id: x.id, oembedStatus: x.oembedStatus, embedStatus: x.embedStatus,
+            title: x.title, author: x.author,
+            tracks: x.tracks.map(t => ({genre:t.genre, section:t.section, title:t.title, artist:t.artist}))
+          }))));
+          console.log('FAILED_VIDEO_DETAILS=' + JSON.stringify(failed.map(x => ({
+            id: x.id, oembedStatus: x.oembedStatus, embedStatus: x.embedStatus,
+            playability: x.playability, title: x.title, author: x.author,
+            unavailable: x.unavailable, error: x.error,
+            tracks: x.tracks.map(t => ({genre:t.genre, section:t.section, title:t.title, artist:t.artist}))
+          }))));
+          console.log('TITLE_MISMATCH_DETAILS=' + JSON.stringify(mismatches.map(x => ({
+            id: x.id, title: x.title, author: x.author,
+            tracks: x.tracks.map(t => ({genre:t.genre, section:t.section, title:t.title, artist:t.artist}))
+          }))));
+          console.log(JSON.stringify({
+            records: report.records,
+            uniqueVideos: report.uniqueVideos,
+            passed: report.passed,
+            failed: report.failed,
+            metadataTitleMismatches: report.metadataTitleMismatches,
+            metadataEndpointIssues: report.metadataEndpointIssues
+          }, null, 2));
+
+          if (failed.length) process.exit(1);
+          NODE
