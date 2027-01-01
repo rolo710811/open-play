@@ -10996,6 +10996,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Presentación con marimba de chonta; la publicación del artista la identifica con el sonido tradicional del currulao.",
               "sourceUrl": "https://www.youtube.com/watch?v=H3q07JgFKwg",
               "language": "es"
+            },
+            {
+              "title": "Con el corazón",
+              "artist": "Grupo Bahía",
+              "channel": "Grupo Bahía",
+              "youtubeId": "oMj8pkaledk",
+              "source": "Álbum Con el corazón cerca de las raíces; el canal oficial identifica el ritmo como currulao",
+              "sourceUrl": "https://www.youtube.com/watch?v=oMj8pkaledk",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
