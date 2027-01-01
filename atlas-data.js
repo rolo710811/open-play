@@ -13069,6 +13069,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Producción contemporánea de punta rock con tambores garífunas, guitarra eléctrica y caracol.",
               "sourceUrl": "https://www.youtube.com/watch?v=BIVZHDFLlPg",
               "language": "en"
+            },
+            {
+              "title": "Gimme Punta Rock",
+              "artist": "Andy Palacio",
+              "channel": "Greater Belize Media",
+              "youtubeId": "PLBM3F5CLYI",
+              "source": "Videoclip con copyright de Great Belize Productions; PBS identifica la canción y el álbum Keimoun como ejemplo representativo de Punta Rock.",
+              "sourceUrl": "https://www.youtube.com/watch?v=PLBM3F5CLYI",
+              "language": "en"
             }
           ],
           "curationStatus": "curated",
