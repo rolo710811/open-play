@@ -11413,6 +11413,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "El canal oficial identifica expresamente la interpretación como plena puertorriqueña contemporánea.",
               "sourceUrl": "https://www.youtube.com/watch?v=4IE1RBhHI3s",
               "language": "es"
+            },
+            {
+              "title": "Cuatro Esquinas",
+              "artist": "Plena Libre",
+              "channel": "The Orchard Enterprises / publicación automática de YouTube",
+              "youtubeId": "A9Urz7GFaPI",
+              "source": "Grabación distribuida por The Orchard; álbum Cuatro Esquinas, Plena Libre, 2023; composición y arreglos de Gary Núñez.",
+              "sourceUrl": "https://www.youtube.com/watch?v=A9Urz7GFaPI",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
