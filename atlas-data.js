@@ -12664,6 +12664,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Interpretación tradicional de fandango de lengua por un grupo de Apartadó, Antioquia.",
               "sourceUrl": "https://www.youtube.com/watch?v=tLGCPLwIa6g",
               "language": "es"
+            },
+            {
+              "title": "San Antonio (Bullerengue Fandango de Lengua)",
+              "artist": "Carolina Oliveros",
+              "channel": "Carolina Oliveros",
+              "youtubeId": "MjMF226tRvU",
+              "source": "Videoclip de la cantadora y compositora; la descripción identifica expresamente el género como bullerengue fandango de lengua.",
+              "sourceUrl": "https://www.youtube.com/watch?v=MjMF226tRvU",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
