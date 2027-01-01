@@ -9943,6 +9943,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Pista oficial distribuida por The Orchard Enterprises; álbum ¡Arriba Suena Marimba!, Smithsonian Folkways Recordings.",
               "sourceUrl": "https://www.youtube.com/watch?v=gqtP7_vG6tY",
               "language": "es"
+            },
+            {
+              "title": "Cantadoras del Pacífico — Colombian Currulao Music (Smithsonian Folklife Festival)",
+              "artist": "Cantadoras del Pacífico",
+              "channel": "Smithsonian Folklife",
+              "youtubeId": "7iT4LghYzp8",
+              "source": "Smithsonian Folklife Festival 2009; performance documented by Smithsonian Institution",
+              "sourceUrl": "https://www.youtube.com/watch?v=7iT4LghYzp8",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
