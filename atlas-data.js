@@ -11001,6 +11001,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=L322siLwK_o",
               "language": "en",
               "artist": "Cantoras del Pacífico"
+            },
+            {
+              "title": "Arrullo del Pacífico colombiano",
+              "artist": "Tradición afrocolombiana",
+              "channel": "Ernesto Buzzi",
+              "youtubeId": "bCLja8JYu9E",
+              "source": "Registro titulado Arrullo del Pacífico Colombiano; descrito como arrullo de cuna afrocolombiano.",
+              "sourceUrl": "https://www.youtube.com/watch?v=bCLja8JYu9E",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
@@ -11376,6 +11385,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "youtubeId": "3RrAuD1uwVE",
               "source": "Grabación de Plena Libre, agrupación que fusiona la plena tradicional con influencias afrocaribeñas contemporáneas.",
               "sourceUrl": "https://www.youtube.com/watch?v=3RrAuD1uwVE",
+              "language": "es"
+            },
+            {
+              "title": "Los de la Isla",
+              "artist": "Los Pleneros de la Cresta",
+              "channel": "Plena Brava",
+              "youtubeId": "uPljZ7SvMVU",
+              "source": "Presentación en vivo identificada por el canal Plena Brava como plena puertorriqueña.",
+              "sourceUrl": "https://www.youtube.com/watch?v=uPljZ7SvMVU",
               "language": "es"
             }
           ],
