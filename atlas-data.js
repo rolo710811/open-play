@@ -11877,6 +11877,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Fragmento documental de Yves Billon, Salsa Opus",
               "sourceUrl": "https://www.youtube.com/watch?v=8ZGek0v-YjQ",
               "language": "es"
+            },
+            {
+              "title": "Mi changüí es un tizón",
+              "artist": "Grupo Changüí de Guantánamo",
+              "channel": "elAle Guerrero",
+              "youtubeId": "Jv7n3YwKU-U",
+              "source": "Registro audiovisual del grupo tradicional de Guantánamo; descripción identifica expresamente el changüí.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Jv7n3YwKU-U",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
