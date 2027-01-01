@@ -11538,6 +11538,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Grabación titulada Les Shleu Shleu (Haiti, Mon Pays) — Vacances.",
               "sourceUrl": "https://www.youtube.com/watch?v=H3tPpQET6U8",
               "language": "fr"
+            },
+            {
+              "title": "7 Jours de la Semaine",
+              "artist": "Les Shleu Shleu",
+              "channel": "fanfi777",
+              "youtubeId": "hJ_Y4ICEjaE",
+              "source": "Grabación atribuida a los miembros originales de Les Shleu Shleu; composición y arreglos de Tony Moïse.",
+              "sourceUrl": "https://www.youtube.com/watch?v=hJ_Y4ICEjaE",
+              "language": "fr"
             }
           ],
           "curationStatus": "curated",
