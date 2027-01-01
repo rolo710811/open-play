@@ -8766,6 +8766,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "sourceUrl": "https://www.youtube.com/watch?v=iY7ZER3y1pY",
               "language": "es",
               "artist": "Comparsa La Melaza"
+            },
+            {
+              "title": "Comparsa Explanada — Candombe, Llamadas de Montevideo",
+              "artist": "Comparsa Explanada",
+              "channel": "Aires de Milonga",
+              "youtubeId": "Dtzm2pX5HN4",
+              "source": "Registro audiovisual de desfile de comparsa y llamadas de Montevideo",
+              "sourceUrl": "https://www.youtube.com/watch?v=Dtzm2pX5HN4",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
