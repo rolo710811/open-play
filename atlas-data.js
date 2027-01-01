@@ -11895,6 +11895,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Capítulo educativo sobre el desarrollo del danzón y su relación con el chachachá, con música grabada en vivo.",
               "sourceUrl": "https://www.youtube.com/watch?v=t5QoHhG0W3Y",
               "language": "es"
+            },
+            {
+              "title": "Nosotros (Danzón, 1974)",
+              "artist": "Orquesta Aragón",
+              "channel": "La Milonguita Pereira",
+              "youtubeId": "UCzhezPHfQo",
+              "source": "La publicación identifica expresamente la grabación como Danzón (1974) de Orquesta Aragón.",
+              "sourceUrl": "https://www.youtube.com/watch?v=UCzhezPHfQo",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
