@@ -11422,6 +11422,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Grabación distribuida por The Orchard; álbum Cuatro Esquinas, Plena Libre, 2023; composición y arreglos de Gary Núñez.",
               "sourceUrl": "https://www.youtube.com/watch?v=A9Urz7GFaPI",
               "language": "es"
+            },
+            {
+              "title": "Rica que está",
+              "artist": "Plena Libre",
+              "channel": "Plena Libre",
+              "youtubeId": "0ELIVoGBtB8",
+              "source": "El propio canal oficial identifica la pieza como plena; composición de Gary Núñez.",
+              "sourceUrl": "https://www.youtube.com/watch?v=0ELIVoGBtB8",
+              "language": "es"
+            },
+            {
+              "title": "Tu Cintura con la mía",
+              "artist": "Plena Libre feat. Luisga Núñez",
+              "channel": "Plena Libre",
+              "youtubeId": "uL520kUxUCs",
+              "source": "Video publicado en el canal oficial de Plena Libre; composición de Toñín Romero.",
+              "sourceUrl": "https://www.youtube.com/watch?v=uL520kUxUCs",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
