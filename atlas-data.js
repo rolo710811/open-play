@@ -12318,6 +12318,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Tema identificado como mapalé emblemático en la publicación Paisajes Musicales de Colombia.",
               "sourceUrl": "https://www.youtube.com/watch?v=Vptjlofa70w",
               "language": "es"
+            },
+            {
+              "title": "Mapalé",
+              "artist": "Totó La Momposina",
+              "channel": "YouTube · PIAS / Real World Records",
+              "youtubeId": "zEMREndhUFU",
+              "source": "Audio oficial distribuido por PIAS y Real World Records en el álbum La Candela Viva.",
+              "sourceUrl": "https://www.youtube.com/watch?v=zEMREndhUFU",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
