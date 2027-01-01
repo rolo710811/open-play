@@ -11276,6 +11276,33 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "El canal del grupo identifica explícitamente esta grabación como bomba (seis corrido), con barriles, cua y maraca.",
               "sourceUrl": "https://www.youtube.com/watch?v=0B9u7FDv-jc",
               "language": "es"
+            },
+            {
+              "title": "Rulé Sondá",
+              "artist": "Ballet Folklórico Hermanos Ayala",
+              "channel": "puertoricopop",
+              "youtubeId": "dWPJQfZrv84",
+              "source": "Presentación de 1997 descrita por la publicación como bomba de Loíza; tema del álbum Bomba de Loíza.",
+              "sourceUrl": "https://www.youtube.com/watch?v=dWPJQfZrv84",
+              "language": "es"
+            },
+            {
+              "title": "El Conde de Loíza",
+              "artist": "Hermanos Ayala",
+              "channel": "Virgin Music Group",
+              "youtubeId": "UvFht0g_Ayw",
+              "source": "Audio oficial distribuido por Virgin Music Group; álbum Bomba de Loíza, 2006.",
+              "sourceUrl": "https://www.youtube.com/watch?v=UvFht0g_Ayw",
+              "language": "es"
+            },
+            {
+              "title": "Traditional Bomba — Gracimá y Hoyoemula",
+              "artist": "Viento de Agua",
+              "channel": "Smithsonian Folklife",
+              "youtubeId": "2KcFR3JWp3s",
+              "source": "Presentación tradicional; Smithsonian describe los ritmos gracimá y hoyoemula en la interpretación.",
+              "sourceUrl": "https://www.youtube.com/watch?v=2KcFR3JWp3s",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
