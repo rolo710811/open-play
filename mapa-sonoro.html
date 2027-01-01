@@ -311,7 +311,7 @@ function render(){
    $("atlas-cards").querySelectorAll("button[data-id]").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.id;render()}));
  }else{
    $("atlas-detail").innerHTML='<p class="atlas-empty">'+tr("empty")+'</p>';
-   $("atlas-cards").innerHTML=list.map(g=>'<button class="atlas-card" type="button" data-id="'+g.id+'"><strong>'+g.name+'</strong><small>'+g.family+' · '+g.countries.slice(0,3).join(", ")+'</small></button>').join("");
+   $("atlas-cards").innerHTML=list.map(item=>{const it=localize(item);return '<button class="atlas-card" type="button" data-id="'+item.id+'"><strong>'+(it.name||item.name)+'</strong><small>'+(familyTranslations[lang]?.[item.family]||item.family)+' · '+item.countries.slice(0,3).map(c=>countryTranslations[lang]?.[c]||c).join(", ")+'</small></button>'}).join("");
    $("atlas-cards").querySelectorAll("[data-id]").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.id;render()}));
  }
 }
