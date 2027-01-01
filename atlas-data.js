@@ -8879,6 +8879,15 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Registro audiovisual de aprendizaje y práctica de candombe.",
               "sourceUrl": "https://www.youtube.com/watch?v=ADTHjJza_WE",
               "language": "es"
+            },
+            {
+              "title": "Candombe — Cuerda de tambores en Barrio Sur, Montevideo",
+              "artist": "Comparsa de Barrio Sur",
+              "channel": "Echoes & Footprints",
+              "youtubeId": "18P4ELHBPgo",
+              "source": "Registro documental de comparsa filmado en Montevideo; descripción explica la cuerda de tambores y el reconocimiento UNESCO",
+              "sourceUrl": "https://www.youtube.com/watch?v=18P4ELHBPgo",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
