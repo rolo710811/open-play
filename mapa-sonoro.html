@@ -295,7 +295,7 @@ function render(){
  const overview=family==="all"&&!q&&mode==="family";
  const g=genres.find(x=>x.id===active);
  if(overview){
-   $("atlas-detail").innerHTML='<div><h2>'+tr("choose")+'</h2><p>Selecciona una familia musical en el mapa para entrar en sus géneros, explorar sus conexiones y abrir cada ficha.</p></div>';
+   $("atlas-detail").innerHTML='<div><h2>'+tr("choose")+'</h2><p>'+tr("chooseCopy")+'</p></div>';
    $("atlas-cards").innerHTML=families.map(fam=>'<button class="atlas-card" type="button" data-family="'+fam.replace(/"/g,"&quot;")+'"><strong>'+fam+'</strong><small>'+genres.filter(x=>x.family===fam).length+' géneros · entrar en la familia →</small></button>').join("");
    $("atlas-cards").querySelectorAll("[data-family]").forEach(b=>b.addEventListener("click",()=>{family=b.dataset.family;render();graphReset()}));
  }else if(g&&list.some(x=>x.id===active)){
