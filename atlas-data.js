@@ -12291,6 +12291,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Presentación de estudiantes de Arte Danzario con músicos de la Corporación Cultural Humarí.",
               "sourceUrl": "https://www.youtube.com/watch?v=w196tabuoYY",
               "language": "es"
+            },
+            {
+              "title": "Soy Guerrera, Soy Tamborera (Mapalé)",
+              "artist": "Orito Cantora y Jenn del Tambó",
+              "channel": "ORITO CANTORA Y JENN DEL TAMBÓ",
+              "youtubeId": "cqcTg2KWrTw",
+              "source": "Video oficial con créditos de composición, voces y percusión; identificado expresamente como Mapalé.",
+              "sourceUrl": "https://www.youtube.com/watch?v=cqcTg2KWrTw",
+              "language": "es"
+            },
+            {
+              "title": "Prende la Vela",
+              "artist": "Tradicional del mapalé",
+              "channel": "Paisajes Musicales de Colombia",
+              "youtubeId": "Vptjlofa70w",
+              "source": "Tema identificado como mapalé emblemático en la publicación Paisajes Musicales de Colombia.",
+              "sourceUrl": "https://www.youtube.com/watch?v=Vptjlofa70w",
+              "language": "es"
             }
           ],
           "curationStatus": "curated",
