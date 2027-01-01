@@ -14259,6 +14259,24 @@ window.OPENPLAY_SOUND_ATLAS = {
               "source": "Interpretación orquestal de una composición emblemática de la guarania.",
               "sourceUrl": "https://www.youtube.com/watch?v=ta_8wHT37Co",
               "language": "es"
+            },
+            {
+              "title": "India (Guarania)",
+              "artist": "José Asunción Flores; voz de Ricardo Flecha",
+              "channel": "Banda de Músicos de la Policía Nacional del Paraguay",
+              "youtubeId": "KaLg7K5VGpk",
+              "source": "Interpretación de la Orquesta Sinfónica de la Policía Nacional del Paraguay; identificada como guarania de José Asunción Flores.",
+              "sourceUrl": "https://www.youtube.com/watch?v=KaLg7K5VGpk",
+              "language": "es"
+            },
+            {
+              "title": "Ne Rendápe Aju (Guarania)",
+              "artist": "Los Troveros de América",
+              "channel": "Alfredo Esquivel Ortíz",
+              "youtubeId": "fmxyXUG1uRY",
+              "source": "Grabación identificada como guarania; obra de Manuel Ortiz Guerrero y José Asunción Flores.",
+              "sourceUrl": "https://www.youtube.com/watch?v=fmxyXUG1uRY",
+              "language": "gn"
             }
           ],
           "curationStatus": "curated",
